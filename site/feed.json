@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T15:41:19.716683+00:00",
+  "updated": "2026-12-01T18:04:14.902079+00:00",
   "posts": [
+    {
+      "id": "1e86739a8ffad6ae64972b58fb6c8312f1e7f34bb69ca4cbf1532f16f705ff74",
+      "created_at": "2026-12-01T18:04:14.902079+00:00",
+      "category": "tech",
+      "headline": "Xbox finds a way forward for its Blade game and Arkane",
+      "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with Xbox's plans tell me that Microsoft's gaming arm has weighed up several options for the French studio, including…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/yXT9Lzrt7E8-HD.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1e86739a8ffad6ae64972b58fb6c8312f1e7f34bb69ca4cbf1532f16f705ff74"
+    },
+    {
+      "id": "a597ba18bb0cabb41243978c05ecf19c50292ea6982d5407306e52bd0ffac59d",
+      "created_at": "2026-12-01T18:04:14.901592+00:00",
+      "category": "science",
+      "headline": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s…",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg?w=2048&#038;h=1636&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a597ba18bb0cabb41243978c05ecf19c50292ea6982d5407306e52bd0ffac59d"
+    },
+    {
+      "id": "4be39d1effee844fab1dfa989959da28aff89754986d78c0ccdeaeabd35a9b56",
+      "created_at": "2026-12-01T18:04:14.899598+00:00",
+      "category": "ai",
+      "headline": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4be39d1effee844fab1dfa989959da28aff89754986d78c0ccdeaeabd35a9b56"
+    },
+    {
+      "id": "6065a881a06355cd91a961db17a7edafc0b9a45f0c3e37f261fadcf1e7954eae",
+      "created_at": "2026-12-01T18:04:14.851597+00:00",
+      "category": "ai",
+      "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6065a881a06355cd91a961db17a7edafc0b9a45f0c3e37f261fadcf1e7954eae"
+    },
+    {
+      "id": "c9eacd53b12b8d4b50001fe914ade8ea7e0dbe352dc698523cd6d172dd1a7b67",
+      "created_at": "2026-12-01T18:04:14.805316+00:00",
+      "category": "music",
+      "headline": "My Bloody Valentine’s Deb Googe Releases Hypnotic Solo Track ‘The Last One’ For World AIDS Day",
+      "summary": "The title of the meditative track from the shoegaze band's bassist was inspired by a panel created for the U.S. AIDS Memorial Quilt.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rock/my-bloody-valentine-deb-googe-solo-song-last-one-world-aids-day-1236391765/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c9eacd53b12b8d4b50001fe914ade8ea7e0dbe352dc698523cd6d172dd1a7b67"
+    },
+    {
+      "id": "6b6631a01d42f52f1083dcceddb641a50ce6817a0736dcde3cda217352a26895",
+      "created_at": "2026-12-01T18:04:14.765029+00:00",
+      "category": "music",
+      "headline": "Alicia Keys Will Kick Off Super Bowl LXI With Opening Ceremony Performance",
+      "summary": "The singer and songwriter will be in the building for the big game, which will feature a halftime show headlined by Jay-Z",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/alicia-keys-super-bowl-lxi-opening-ceremony-1235666906/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/alicia-keys-superbowl-ceremony.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6b6631a01d42f52f1083dcceddb641a50ce6817a0736dcde3cda217352a26895"
+    },
     {
       "id": "2e90d8a4a2f792a83503870793895e9d12bdbff05ca3308d72fc767ebbf6c638",
       "created_at": "2026-12-01T15:41:19.716683+00:00",
