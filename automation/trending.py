@@ -122,6 +122,17 @@ def coverage_counts(articles: list[dict]) -> dict[str, int]:
     return counts
 
 
+def keyed(articles: list[dict]) -> list[tuple[str, set[str]]]:
+    """(source, headline keywords) for each article — computed once, reused for matching."""
+    return [(a["source"], keywords(a["title"])) for a in articles]
+
+
+def count_outlets(title: str, keyed_articles: list[tuple[str, set[str]]]) -> int:
+    """How many different outlets in our feeds are running this story right now."""
+    words = keywords(title)
+    return max(1, len({source for source, other in keyed_articles if same_story(words, other)}))
+
+
 def trend_score(article: dict, signals: dict, outlets: int) -> tuple[int, list[str]]:
     """Popularity score for one article, plus the reasons (for logs)."""
     words = keywords(article["title"])

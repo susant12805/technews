@@ -166,6 +166,40 @@
     .card h3 { margin: 10px 0 10px; font: 700 23px/1.15 var(--display); letter-spacing: -0.025em; }
     .card p { margin: 0 0 12px; font-size: 15.5px; color: var(--ink-soft); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .dark .card p { color: #b9b4ab; }
+
+    /* ---------- Hot ---------- */
+    .hot-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 5px 9px 5px 7px; border-radius: 999px;
+      background: var(--rose); color: var(--ink);
+      font: 700 11px/1 var(--text); letter-spacing: .06em; text-transform: uppercase;
+      vertical-align: middle;
+    }
+    .hot-badge svg { width: 12px; height: 12px; }
+    .card .media .hot-badge { position: absolute; top: 12px; right: 12px; z-index: 2; }
+    .latest-item .hot-badge, .kicker .hot-badge, .post-head .hot-badge { margin-left: 8px; }
+    .flame-icon { display: inline-block; width: .8em; height: .8em; margin-right: .12em; color: var(--rose); vertical-align: -0.04em; }
+    .band.hot { background: var(--rose); color: var(--ink); }
+    .band.hot .flame-icon { color: var(--ink); }
+    .band.hot .section-head p { color: rgba(13, 13, 13, .72); }
+    .band.hot .section-head h2 .dot { background: var(--ink); }
+    .band.hot .see-all { border-color: var(--ink); }
+    .band.hot .see-all:hover { color: var(--paper); }
+    .hot-card { display: block; padding: 10px 10px 20px; border-radius: 22px; background: var(--paper); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+    .hot-card:hover { transform: translateY(-4px); box-shadow: 0 22px 40px -24px rgba(13, 13, 13, .55); }
+    .hot-card .media { aspect-ratio: 16 / 10; margin-bottom: 16px; }
+    .hot-card .rank {
+      position: absolute; left: 12px; bottom: 12px; z-index: 2;
+      min-width: 46px; padding: 8px 10px; border-radius: 12px;
+      background: var(--ink); color: var(--paper); text-align: center;
+      font: 800 22px/1 var(--display); letter-spacing: -0.03em;
+    }
+    .hot-card .body { padding: 0 8px; }
+    .hot-card h3 { margin: 10px 0 10px; font: 700 22px/1.15 var(--display); letter-spacing: -0.025em; }
+    .heat { display: flex; align-items: center; gap: 10px; margin-top: 10px; font: 700 12px/1 var(--text); letter-spacing: .06em; text-transform: uppercase; color: var(--rose); }
+    .heat .bars { display: inline-flex; gap: 3px; }
+    .heat .bars i { width: 14px; height: 6px; border-radius: 3px; background: rgba(255, 46, 126, .2); }
+    .heat .bars i.on { background: var(--rose); }
     .dark .media { background: var(--ink-2); }
 
     /* ---------- Article page ---------- */
@@ -319,9 +353,11 @@
       return new DOMParser().parseFromString(String(text || ""), "text/html").body.textContent || "";
     }
     // "AI News & Artificial Intelligence | TechCrunch" -> "TechCrunch"
+    // "Hacker News: Front Page" -> "Hacker News", "Eurogamer.net Latest Articles Feed" -> "Eurogamer.net"
     function shortSource(name) {
       const parts = String(name || "").split(/\s+[|–—-]\s+/);
-      return parts[parts.length - 1].trim() || String(name || "");
+      const short = parts[parts.length - 1].replace(/:\s.*$/, "").replace(/\s+(latest\s+)?(articles\s+)?feed$/i, "").trim();
+      return short || String(name || "");
     }
     function hostname(url) {
       try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
@@ -383,13 +419,31 @@
     }
     const ARROW = `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
+    const FLAME_PATH = `<path d="M12 2c.9 3.3-1.2 5.3-2.7 7.2C7.8 11.1 7 12.7 7 14.6a5 5 0 0 0 10 0c0-2.5-1.4-4.2-2.5-5.6-.3 1.3-1.1 2.3-2.1 2.7.5-3.3-.1-6.6-.4-9.7z"/>`;
+    const FLAME = `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${FLAME_PATH}</svg>`;
+    const flameIcon = `<svg class="flame-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${FLAME_PATH}</svg>`;
+
+    // Hot = trending (scored by the automation from Google News, outlet coverage, HN, Google Trends).
+    const isHot = (post) => post.hot === true;
+    function hotBadge(post) {
+      return isHot(post) ? `<span class="hot-badge" title="Trending score ${Number(post.trend) || 0}">${FLAME}Hot</span>` : "";
+    }
+    function heat(post) {
+      const score = Number(post.trend) || 0;
+      const label = score >= 6 ? "Breaking" : score >= 5 ? "Very hot" : "Hot";
+      const bars = Math.max(1, Math.min(5, Math.round(score / 2)));
+      return `<div class="heat">${label}<span class="bars">${[1, 2, 3, 4, 5].map((n) => `<i class="${n <= bars ? "on" : ""}"></i>`).join("")}</span></div>`;
+    }
+    // Hottest first; equally hot -> newest first.
+    const byHeat = (a, b) => (Number(b.trend) || 0) - (Number(a.trend) || 0) || (a.created_at < b.created_at ? 1 : -1);
+
     // ---------- Components ----------
 
     function leadStory(post) {
       return `<a class="wrap lead" href="${postLink(post)}">
           <div class="media reveal">${media(post, true)}</div>
           <div class="reveal" ${delay(1)}>
-            <div class="kicker"><span class="top">Top story</span>${tag(post)}</div>
+            <div class="kicker"><span class="top">Top story</span>${tag(post)}${hotBadge(post)}</div>
             <h1><span class="uline">${escapeHtml(post.headline)}</span></h1>
             <p>${escapeHtml(stripTags(post.summary))}</p>
             ${meta(post)}
@@ -400,14 +454,14 @@
     function latestItem(post, i) {
       return `<a class="latest-item reveal" ${delay(i)} href="${postLink(post)}">
           <span class="num">${pad(i + 1)}</span>
-          ${tag(post)}
+          ${tag(post)}${hotBadge(post)}
           <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
           ${meta(post)}
         </a>`;
     }
     function card(post, i) {
       return `<a class="card reveal" ${delay(i)} href="${postLink(post)}">
-          <div class="media">${media(post)}</div>
+          <div class="media">${media(post)}${hotBadge(post)}</div>
           ${tag(post)}
           <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
           <p>${escapeHtml(stripTags(post.summary))}</p>
@@ -425,11 +479,34 @@
         </section>`;
     }
 
+    function hotCard(post, i) {
+      return `<a class="hot-card reveal" ${delay(i)} href="${postLink(post)}">
+          <div class="media">${media(post)}<span class="rank">#${i + 1}</span></div>
+          <div class="body">
+            ${tag(post)}
+            <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
+            ${meta(post)}
+            ${heat(post)}
+          </div>
+        </a>`;
+    }
+    function hotBand(posts, showSeeAll) {
+      if (!posts.length) return "";
+      const seeAll = showSeeAll ? `<a class="see-all" href="#hot">See all hot stories →</a>` : "";
+      return `<section class="band hot">
+          <div class="wrap">
+            <div class="section-head"><h2>${flameIcon}Hot right now<span class="dot"></span></h2><div class="section-side"><p>The stories everyone is talking about.</p>${seeAll}</div></div>
+            <div class="grid">${posts.map(hotCard).join("")}</div>
+          </div>
+        </section>`;
+    }
+
     function renderNav() {
       const count = (cat) => allPosts.filter((p) => p.category === cat).length;
-      const btn = (key, label, n) => `<button type="button" data-filter="${key}" aria-pressed="${activeFilter === key}">${escapeHtml(label)}<span class="n">${n}</span></button>`;
+      const btn = (key, label, n) => `<button type="button" data-filter="${key}" aria-pressed="${activeFilter === key}">${label}<span class="n">${n}</span></button>`;
       navEl.innerHTML = btn("all", "All", allPosts.length)
-        + Object.keys(CATEGORIES).map((key) => btn(key, CATEGORIES[key].label, count(key))).join("");
+        + btn("hot", `${flameIcon}Hot`, allPosts.filter(isHot).length)
+        + Object.keys(CATEGORIES).map((key) => btn(key, escapeHtml(CATEGORIES[key].label), count(key))).join("");
       navEl.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
         const hash = b.dataset.filter === "all" ? "" : "#" + b.dataset.filter;
         // On an article page, section buttons go back to the home page.
@@ -445,7 +522,7 @@
     // The URL hash picks the section: /#music, /#gaming, ... (empty = all).
     function showSection() {
       const key = location.hash.slice(1);
-      activeFilter = CATEGORIES[key] ? key : "all";
+      activeFilter = CATEGORIES[key] || key === "hot" ? key : "all";
       renderNav();
       renderHome();
       window.scrollTo(0, 0);
@@ -461,15 +538,24 @@
     // ---------- Pages ----------
 
     function renderHome() {
+      if (activeFilter === "hot") return renderHot();
       const posts = activeFilter === "all" ? allPosts : allPosts.filter((p) => p.category === activeFilter);
       if (!posts.length) {
         app.innerHTML = `<div class="wrap notice"><strong>${allPosts.length ? "Nothing here yet" : "No stories yet"}</strong><p>New stories arrive as they break.</p></div><div class="spacer"></div>`;
         return;
       }
-      const [lead, ...rest] = posts;
-      const latest = rest.slice(0, 4);
-      const remaining = rest.slice(4);
+      // Top story = the hottest story from the last 12 hours; otherwise the newest.
+      const recentHot = posts.filter((p) => isHot(p) && Date.now() - new Date(p.created_at) < 12 * 3600e3).sort(byHeat);
+      const lead = recentHot[0] || posts[0];
+      const shown = new Set([lead.id]);
+      const take = (list, n) => list.filter((p) => !shown.has(p.id)).slice(0, n).map((p) => (shown.add(p.id), p));
 
+      const hot = take(posts.filter(isHot).sort(byHeat), 6);
+      const latest = take(posts, 4);
+      const remaining = posts.filter((p) => !shown.has(p.id));
+      const totalHot = posts.filter(isHot).length;
+
+      const hotHtml = hotBand(hot, totalHot > hot.length + (isHot(lead) ? 1 : 0));
       let sections = "";
       if (activeFilter === "all") {
         // One section per category (up to 6 stories each), alternating black and paper.
@@ -482,16 +568,30 @@
           dark = !dark;
         }
       } else {
-        sections = band("More in " + category(activeFilter).title, "Newest first.", remaining, true);
+        sections += band("More in " + category(activeFilter).title, "Newest first.", remaining, true);
       }
 
+      // Order: top story, Hot band, Latest row, then category sections.
       app.innerHTML = `
         ${leadStory(lead)}
-        ${latest.length ? `<section class="wrap latest">
+        ${hotHtml}
+        ${latest.length ? `<section class="wrap latest" style="padding-top:${hotHtml ? 72 : 0}px">
             <div class="section-head"><h2>Latest</h2><p>As it happens</p></div>
             <div class="latest-grid">${latest.map(latestItem).join("")}</div>
           </section>` : ""}
         ${sections}`;
+      wireImages();
+    }
+
+    // The Hot tab: every hot story, hottest first.
+    function renderHot() {
+      const hot = allPosts.filter(isHot).sort(byHeat);
+      if (!hot.length) {
+        app.innerHTML = `<div class="wrap notice"><strong>Nothing hot right now</strong><p>Stories appear here as soon as they start trending.</p></div><div class="spacer"></div>`;
+        return;
+      }
+      const [lead, ...rest] = hot;
+      app.innerHTML = leadStory(lead) + hotBand(rest, false);
       wireImages();
     }
 
@@ -507,7 +607,7 @@
           <a class="back" href="/">← All stories</a>
           <header class="post-head">
             <div class="reveal">
-              ${tag(post)}
+              ${tag(post)}${hotBadge(post)}
               <h1>${escapeHtml(post.headline)}</h1>
               <div class="byline">
                 <span class="avatar">${escapeHtml(sourceName.charAt(0).toUpperCase())}</span>

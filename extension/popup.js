@@ -62,7 +62,7 @@ function render(feed, cached) {
 
   listEl.innerHTML = posts.map((post, i) => `
     <button class="item" data-index="${i}">
-      <span class="${post.category === "ai" ? "badge ai" : "badge"}">${escapeHtml(post.category)}</span>
+      <span class="${post.category === "ai" ? "badge ai" : "badge"}">${escapeHtml(post.category)}</span>${post.hot === true ? '<span class="hot">&#128293; Hot</span>' : ""}
       <div class="headline">${escapeHtml(post.headline)}</div>
       <div class="meta">${escapeHtml(relativeTime(post.created_at))} · ${escapeHtml(post.source_name)}</div>
     </button>`).join("");

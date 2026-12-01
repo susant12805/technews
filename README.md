@@ -38,9 +38,9 @@ site/ served over HTTPS with CORS headers
 
 **The LLM never invents news.** It only gets the category, title, source name and summary text that were actually fetched. It's told to use only those facts, and it runs at temperature 0. If the call fails in any way (bad key, timeout, malformed reply), the post is built from the source text instead, and the run still succeeds.
 
-## Only trending news gets published
+## Hot stories
 
-RSS feeds have no view counts, so `automation/trending.py` estimates popularity from free signals and gives every new story a **trending score**:
+Every story that passes the quality filters below is published. On top of that, `automation/trending.py` estimates how popular each story is and gives it a **trending score** from free signals:
 
 | Signal | Points |
 |---|---|
@@ -49,13 +49,14 @@ RSS feeds have no view counts, so `automation/trending.py` estimates popularity 
 | **Hacker News** front page with 200+ points | +3 |
 | Headline contains a current **Google Trends** search term | +2 |
 
-- A story is published only if it scores **3 or more** (`TRENDING_THRESHOLD`). The most popular stories go out first.
-- A story that isn't trending *yet* is **re-checked on every run** while it's fresh, so it still goes out if it catches on.
-- Stories scoring **6 or more** (`BREAKING_SCORE` in `main.py`) count as major news and skip the daily per-category cap.
-- Headlines are matched as "the same story" by shared *distinctive* words. Rare words like names count far more than common ones like "tour" or "2027", so different stories with similar wording aren't merged.
-- Preview decisions without posting: `python automation/main.py --dry-run` prints every candidate's score and verdict.
+- Posts scoring **3 or more** (`TRENDING_THRESHOLD`) are flagged `"hot": true`, with their score in `"trend"`. The site shows them in the **🔥 Hot right now** section, in the **Hot** tab and with a flame badge. The extension popup marks them too.
+- **Stories can turn hot later:** every run re-scores posts from the last `HOT_WINDOW_HOURS` (24), so a story that catches on after it was published gets the Hot label then.
+- The site's **top story** is the hottest story from the last 12 hours, or the newest story if none is hot.
+- Hot candidates are published first in each run. Stories scoring **6 or more** (`BREAKING_SCORE`) skip the daily per-category cap.
+- Headlines are matched as "the same story" by shared *distinctive* words, so rare words like names count far more than common words like "tour" or "2027".
+- Preview without posting: `python automation/main.py --dry-run` prints every candidate's verdict and score.
 
-Before the trending check, every story must also pass the basic filters:
+Every story must pass these basic filters to be published:
 
 | Check | Rule |
 |---|---|

@@ -1,10 +1,11 @@
-"""Entry point (run every ~10 min): fetch -> quality gate -> trending check -> post.
+"""Entry point (run every few minutes): fetch -> quality gate -> post -> mark hot stories.
 
-Only stories that are actually trending get published (see trending.py), most
-popular first. A fresh story that isn't trending yet is re-checked on later
-runs, so it still goes out if it catches on.
+Every story that passes the quality checks is published. Each post also gets a
+trending score (see trending.py); posts scoring TRENDING_THRESHOLD or more are
+flagged "hot" and shown in the site's Hot section. Recent posts are re-scored
+on every run, so a story that catches on after it was published becomes hot too.
 
-Run with --dry-run to see every candidate's trending score without posting.
+Run with --dry-run to see every candidate's verdict and score without posting.
 """
 
 from __future__ import annotations
@@ -37,6 +38,7 @@ MAX_POSTS_PER_RUN = 6          # safety cap per run
 MAX_PER_CATEGORY_PER_RUN = 2   # so one busy category can't take over a run
 DAILY_CAP_PER_CATEGORY = 15    # hard ceiling per category per UTC day
 BREAKING_SCORE = 6             # stories this popular skip the daily cap (still max 6 per run)
+HOT_WINDOW_HOURS = 24          # posts this recent are re-scored and can still become hot
 ITEMS_PER_FEED = 15            # recent items read per feed (more = better coverage detection)
 STATE_KEEP = 5000              # how many seen ids / titles to remember
 # Trending threshold and signal points live in trending.py.
@@ -109,6 +111,29 @@ def rebuild_feed() -> dict:
     return feed
 
 
+def refresh_hot(fetched: list[dict], signals: dict, now: datetime) -> int:
+    """Re-score recent posts; flag the ones that have started trending. Returns how many changed."""
+    keyed = trending.keyed(fetched)
+    changed = 0
+    for path in POSTS_DIR.glob("*.json"):
+        try:
+            post = json.loads(path.read_text(encoding="utf-8"))
+            created = datetime.fromisoformat(post["created_at"])
+        except (ValueError, KeyError):
+            continue
+        if post.get("hot") or now - created > timedelta(hours=HOT_WINDOW_HOURS):
+            continue
+        title = post.get("source_title") or post["headline"]
+        as_article = {"title": title, "url": post["source_url"], "source": post["source_name"]}
+        score, reasons = trending.trend_score(as_article, signals, trending.count_outlets(title, keyed))
+        if score >= trending.TRENDING_THRESHOLD:
+            post.update(trend=score, hot=True, hot_since=now.isoformat())
+            write_json(path, post)
+            changed += 1
+            print(f"[main] now hot (trend {score}: {', '.join(reasons)}): {post['headline']}")
+    return changed
+
+
 def main(dry_run: bool = False) -> int:
     now = datetime.now(timezone.utc)
     today = now.date().isoformat()
@@ -128,7 +153,7 @@ def main(dry_run: bool = False) -> int:
             continue
         article["trend"], article["trend_reasons"] = trending.trend_score(article, signals, outlets[article["id"]])
         candidates.append(article)
-    # Most popular first; among equals, prefer stories with a picture, then the newest.
+    # Hot stories first (so caps never hold them back), then ones with a picture, then newest.
     candidates.sort(key=lambda a: (a["trend"], bool(a.get("image")), a["published"]), reverse=True)
     print(f"[main] {len(candidates)} new candidates")
 
@@ -150,9 +175,6 @@ def main(dry_run: bool = False) -> int:
             skipped[reason] += 1
             mark_seen(article)  # never reconsider rejected stories
             continue
-        if article["trend"] < trending.TRENDING_THRESHOLD:
-            skipped["not trending yet (re-checked next run)"] += 1
-            continue  # not marked seen: it can still go out if it catches on
         cat = article["category"]
         over_daily = daily[cat] >= DAILY_CAP_PER_CATEGORY and article["trend"] < BREAKING_SCORE
         if this_run[cat] >= MAX_PER_CATEGORY_PER_RUN or over_daily:
@@ -167,12 +189,19 @@ def main(dry_run: bool = False) -> int:
             skipped["LLM: not newsworthy"] += 1
             continue
 
+        hot = article["trend"] >= trending.TRENDING_THRESHOLD
+        post.update(source_title=article["title"], trend=article["trend"], hot=hot)
+        if hot:
+            post["hot_since"] = post["created_at"]
         write_json(POSTS_DIR / f"{post['id']}.json", post)
         state["titles"].append(article["title"])
         posted.append(post)
         this_run[cat] += 1
         daily[cat] += 1
-        print(f"[main] posted [{cat}] (trend {article['trend']}: {', '.join(article['trend_reasons'])}) {post['headline']}")
+        label = f"HOT {article['trend']}" if hot else f"trend {article['trend']}"
+        print(f"[main] posted [{cat}] ({label}) {post['headline']}")
+
+    newly_hot = refresh_hot(fetched, signals, now)
 
     state["seen"] = state["seen"][-STATE_KEEP:]
     state["titles"] = state["titles"][-300:]
@@ -181,32 +210,31 @@ def main(dry_run: bool = False) -> int:
 
     if skipped:
         print("[main] skipped: " + ", ".join(f"{n} {why}" for why, n in skipped.items()))
-    if not posted:
-        print("[main] no great new stories this run")
+    if not posted and not newly_hot:
+        print("[main] nothing new this run")
         return 0
     feed = rebuild_feed()
-    print(f"[main] posted {len(posted)} stories; feed.json has {len(feed['posts'])}")
+    hot_count = sum(1 for p in feed["posts"] if p.get("hot"))
+    print(f"[main] posted {len(posted)}, {newly_hot} became hot; feed.json has {len(feed['posts'])} ({hot_count} hot)")
     return 0
 
 
 def print_dry_run(candidates: list[dict], state: dict, now: datetime) -> int:
     """Show what would happen to each candidate, without writing anything."""
-    would_post = 0
+    counts = Counter()
     titles = list(state["titles"])  # copy: simulate posting so same-story repeats show as duplicates
     for a in candidates:
         reason = rejection_reason(a, titles, now)
         if reason:
             verdict = f"skip: {reason}"
-        elif a["trend"] < trending.TRENDING_THRESHOLD:
-            verdict = "wait: not trending yet"
         else:
-            verdict = "POST"
-            would_post += 1
+            verdict = "POST (HOT)" if a["trend"] >= trending.TRENDING_THRESHOLD else "POST"
             titles.append(a["title"])
-        if verdict == "POST" or a["trend"] > 0:
+        counts[verdict.split(":")[0]] += 1
+        if not reason:
             why = ", ".join(a["trend_reasons"]) or "-"
-            print(f"  {verdict:24} trend {a['trend']:>2} [{a['category']}] {a['title'][:70]}  ({why})")
-    print(f"[dry-run] {would_post} trending stories would be eligible (before per-run caps)")
+            print(f"  {verdict:11} trend {a['trend']:>2} [{a['category']}] {a['title'][:72]}  ({why})")
+    print(f"[dry-run] {dict(counts)} (before per-run and daily caps)")
     return 0
 
 
