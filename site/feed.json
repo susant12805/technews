@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T15:41:04.516846+00:00",
+  "updated": "2026-12-01T15:41:19.716683+00:00",
   "posts": [
+    {
+      "id": "2e90d8a4a2f792a83503870793895e9d12bdbff05ca3308d72fc767ebbf6c638",
+      "created_at": "2026-12-01T15:41:19.716683+00:00",
+      "category": "ai",
+      "headline": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2e90d8a4a2f792a83503870793895e9d12bdbff05ca3308d72fc767ebbf6c638"
+    },
+    {
+      "id": "284377c1a768d3a0c3d91aec1118a885b014da2f1fa5e2029298dd485adbb27a",
+      "created_at": "2026-12-01T15:41:19.713586+00:00",
+      "category": "ai",
+      "headline": "Huang defends China chip strategy, denies national security violations",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=284377c1a768d3a0c3d91aec1118a885b014da2f1fa5e2029298dd485adbb27a"
+    },
+    {
+      "id": "8c5bc2f146f7b1006ae2e1e8f9b76bdfbb7883ecb3632898ead75e6c07bf736d",
+      "created_at": "2026-12-01T15:41:19.600691+00:00",
+      "category": "music",
+      "headline": "‘Sunrise on the Reaping’: Here’s How to Shop the Hunger Games Prequel Book Online",
+      "summary": "The box office success of The Hunger Games: Sunrise on the Reaping means more demand for the fifth book in series — now on sale for nearly 50% off its list price.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/culture/product-recommendations/sunrise-on-the-reaping-hunger-games-how-to-buy-online-1235924552/",
+      "image": "https://www.billboard.com/wp-content/uploads/2025/03/The-Hunger-Games-Sunrise-on-the-Reaping-Book-Embed.jpg?w=942&amp;h=623&amp;crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8c5bc2f146f7b1006ae2e1e8f9b76bdfbb7883ecb3632898ead75e6c07bf736d"
+    },
+    {
+      "id": "bc2cfe2027d34e06e1bbe6f812699e4b6379e1740d31470078ffb834946616f5",
+      "created_at": "2026-12-01T15:41:19.600087+00:00",
+      "category": "science",
+      "headline": "Is accountability coming for Trump administration's war on science?",
+      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bc2cfe2027d34e06e1bbe6f812699e4b6379e1740d31470078ffb834946616f5"
+    },
+    {
+      "id": "3256ac0cba533b94e30d610c10fcf091b081995ab3f77ff0f2b850f4bd505020",
+      "created_at": "2026-12-01T15:41:19.599140+00:00",
+      "category": "gaming",
+      "headline": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+      "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet . The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S - but the most headline-catching fix related to a sneaky first-person mode players had managed to…",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+      "image": "https://assetsio.gnwcdn.com/Pink-Growler-dog-drawing.png?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3256ac0cba533b94e30d610c10fcf091b081995ab3f77ff0f2b850f4bd505020"
+    },
+    {
+      "id": "d86ce54d3e7ddeb8dd3a9e56a4391c7828eba21fe0897e3989b63c413b0b8f43",
+      "created_at": "2026-12-01T15:41:19.598427+00:00",
+      "category": "music",
+      "headline": "Loathe Announce Spring 2027 North American Tour",
+      "summary": "The outing features support from Lip Critic, Truck Violence, and bucki sugar. Loathe Announce Spring 2027 North American Tour Langdon Hickman",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/loathe-spring-2027-north-amercan-tour/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Loathe_2027AllDates.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d86ce54d3e7ddeb8dd3a9e56a4391c7828eba21fe0897e3989b63c413b0b8f43"
+    },
     {
       "id": "ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a",
       "created_at": "2026-12-01T15:41:04.516846+00:00",
