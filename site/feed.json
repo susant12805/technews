@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T12:34:59.655923+00:00",
+  "updated": "2026-12-01T15:41:04.516846+00:00",
   "posts": [
+    {
+      "id": "ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a",
+      "created_at": "2026-12-01T15:41:04.516846+00:00",
+      "category": "tech",
+      "headline": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a"
+    },
+    {
+      "id": "4dd76c423be826d892e213d2ad00514f6a798311b77a6471231b270b070c43ac",
+      "created_at": "2026-12-01T15:41:04.516081+00:00",
+      "category": "music",
+      "headline": "Dave Grohl, David Byrne Help LCD Soundsystem Celebrate 100th NYC Residency Show",
+      "summary": "Grohl drummed on \"Movement,\" while Byrne sang \"Home\" and the Talking Heads classic \"Once In a Lifetime\"",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/dave-grohl-david-byrne-lcd-soundsystem-brooklyn-show-1235666735/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2292999484.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4dd76c423be826d892e213d2ad00514f6a798311b77a6471231b270b070c43ac"
+    },
+    {
+      "id": "84120723f1ed7c327820b0e33023d17df04bb68d84ec0a31a8f552332cc1389d",
+      "created_at": "2026-12-01T15:41:04.452044+00:00",
+      "category": "gaming",
+      "headline": "Level-5 Announces New Professor Layton Game Set In Japan",
+      "summary": "Professor Layton and Moon Princess Kaguya brings the puzzle-solving professor to Japan for the first time in the series",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/level-5-announces-new-professor-layton-game-set-in-japan-2001002073",
+      "image": "https://kotaku.com/app/uploads/2026/12/princesskaguya-1280x719.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=84120723f1ed7c327820b0e33023d17df04bb68d84ec0a31a8f552332cc1389d"
+    },
+    {
+      "id": "ef456713788d0169eff581729c45c5315ead8cb7e3c2663ee206863ad7a1b198",
+      "created_at": "2026-12-01T15:41:04.451297+00:00",
+      "category": "music",
+      "headline": "Blake Shelton-Inspired Restaurant Ole Red To Close Oklahoma Location",
+      "summary": "The Tishomingo, Okla. location opened in 2017.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/country/blake-shelton-restaurant-ole-red-closing-oklahoma-1236391721/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ef456713788d0169eff581729c45c5315ead8cb7e3c2663ee206863ad7a1b198"
+    },
+    {
+      "id": "0fd729261598f6f53ade1a4b37f12d3d7376e5a14764913ee83efe56ebec163b",
+      "created_at": "2026-12-01T15:41:04.388083+00:00",
+      "category": "gaming",
+      "headline": "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival",
+      "summary": "'80s sci-fi fantasy classic Voltron officially returns in 2027 with Henry Cavill's live-action movie for Prime Video. Watch the first trailer.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/voltron-movie-trailer-henry-cavill/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/voltron-official-teaser-trailer-_-prime-video-1-43-screenshot-1.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0fd729261598f6f53ade1a4b37f12d3d7376e5a14764913ee83efe56ebec163b"
+    },
+    {
+      "id": "ad347817a1433584deb9f79ea6651b5ae75c085fe8789496160eae7ea673327e",
+      "created_at": "2026-12-01T15:41:04.386984+00:00",
+      "category": "business",
+      "headline": "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
+      "summary": "The Nvidia CEO will face questions from members of two congressional committees on Capitol Hill today.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc9f/live/72c2ae60-ed94-11f1-99b6-a35a62fa4264.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ad347817a1433584deb9f79ea6651b5ae75c085fe8789496160eae7ea673327e"
+    },
     {
       "id": "2fc848859302827a7027b1c5f3e44e84b76f3e39769420194177fd94f9bd54f1",
       "created_at": "2026-12-01T12:34:59.655923+00:00",
