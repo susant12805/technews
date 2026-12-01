@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-01T18:15:26.458947+00:00",
+  "updated": "2026-12-01T18:25:21.701104+00:00",
   "posts": [
+    {
+      "id": "b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10",
+      "created_at": "2026-12-01T18:25:21.701104+00:00",
+      "category": "tech",
+      "headline": "Anthropic suspended us in the most critical time of the year",
+      "summary": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/ https://news.ycombinator.com/item?id=50716345",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10"
+    },
     {
       "id": "2ef6e3eb8a7ef0e79299300d6f5ee478bc2f8c0dbb543ac84a11a0fcaee1f03b",
       "created_at": "2026-12-01T18:15:26.458947+00:00",

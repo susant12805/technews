@@ -249,7 +249,11 @@
     "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c",
     "7ad44f990f0c53ef2e2a537716dcd0f4d19ea5c4fbcd3c1cf3877b1b8eae8965",
     "8145fefb47ff1ca9fa5560e62b69bf54a222274ffe6f44de71f6b3dfaaa8f955",
-    "bf55936ea038f1c94f6e713870f7288b65c647ecf893f62c43d69d6591800858"
+    "bf55936ea038f1c94f6e713870f7288b65c647ecf893f62c43d69d6591800858",
+    "b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10",
+    "24778b3544eeb3f9b4cdafb000da4d040daf2a59d523583a9500cd44528157d7",
+    "cffd466b68a8be74ba80fc421ae2073f51fdd62360e6a16d28b919c641cc1f2a",
+    "f16e3c38dfc38ebd1901d50d200441b6bdc4d9e65726a2fe2e5415bae6809cc7"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -331,7 +335,8 @@
     "Ford to end car production in Germany after more than 100 years",
     "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
     "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-    "Michael Caine Dies at 93"
+    "Michael Caine Dies at 93",
+    "Anthropic suspended us in the most critical time of the year"
   ],
   "daily": {
     "2026-12-01": {
@@ -341,7 +346,7 @@
       "music": 15,
       "science": 10,
       "ai": 9,
-      "tech": 5
+      "tech": 6
     }
   }
 }
