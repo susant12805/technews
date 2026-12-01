@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T12:23:03.471028+00:00",
+  "updated": "2026-12-01T12:28:05.664832+00:00",
   "posts": [
+    {
+      "id": "b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
+      "created_at": "2026-12-01T12:28:05.664832+00:00",
+      "category": "tech",
+      "headline": "Hetzner Inference API",
+      "summary": "https://www.hetzner.com/ai/inference-api/ https://news.ycombinator.com/item?id=50712416",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.hetzner.com/ai/inference-api/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691"
+    },
+    {
+      "id": "803caca24be411c4bc4227c66620a23108f1168d9889f7de2d5a194d8591d052",
+      "created_at": "2026-12-01T12:28:05.132229+00:00",
+      "category": "music",
+      "headline": "‘From The Artist-Comes-First, Big-Picture School of Management’: Jon Landau Remembers Paul McGuinness",
+      "summary": "\"We loved the occasional three-hour marathon, rambling on and on about music, the business, and life,\" Landau recounts.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rock/jon-landau-remembers-ex-u2-manager-paul-mcguinness-1236391688/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=803caca24be411c4bc4227c66620a23108f1168d9889f7de2d5a194d8591d052"
+    },
+    {
+      "id": "ba1c103ca835489ec427bf2ab3a8f841856253852fbffdb2aa0f38ada44f7c29",
+      "created_at": "2026-12-01T12:28:05.116410+00:00",
+      "category": "gaming",
+      "headline": "Hideo Kojima Jokes That OD: Knock Is So Scary You’ll Do ‘Not Just Number One, But Number Two’",
+      "summary": "However, there will also be a mode for those who can't handle horror",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/hideo-kojima-od-knock-death-stranding-xbox-horror-games-2001002012",
+      "image": "https://kotaku.com/app/uploads/2026/12/OD-KNOCK.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ba1c103ca835489ec427bf2ab3a8f841856253852fbffdb2aa0f38ada44f7c29"
+    },
+    {
+      "id": "2f9694aa7ca60712f5a880573efcaf2262e64f8282846e15f1b5d7d9f27690c5",
+      "created_at": "2026-12-01T12:28:05.116150+00:00",
+      "category": "entertainment",
+      "headline": "Jimmy Mulville Becoming Exec Chairman At Hat Trick",
+      "summary": "Storied British comedy producer Jimmy Mulville is becoming Executive Chairman of his Hat Trick Productions after 40 years at the helm. His place as MD will be taken by Paul Cohen and Jessica Sharkey. Andy Dugdale becomes Chief Operating Officer and ex-BBC comedy boss Jon Petrie…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/jimmy-mulville-exec-chairman-hat-trick-1237236799/",
+      "image": "https://deadline.com/wp-content/uploads/2021/09/Derry-Girls-2.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2f9694aa7ca60712f5a880573efcaf2262e64f8282846e15f1b5d7d9f27690c5"
+    },
+    {
+      "id": "60993635ad8fe931549ae305620214aa6871f90d3a18915e6b9c65b6ccdc4b80",
+      "created_at": "2026-12-01T12:28:05.115868+00:00",
+      "category": "gaming",
+      "headline": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
+      "summary": "While Warhammer 40,000: Dawn of War 4 doesn't get its general release until 3rd December, players who opted for its more expensive Commander Edition are already playing the real-time strategy game. And there are enough of them that this latest instalment has already set a new…",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
+      "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=60993635ad8fe931549ae305620214aa6871f90d3a18915e6b9c65b6ccdc4b80"
+    },
+    {
+      "id": "c371b54c41d9f95d46252a9fbcf64a1f70ef335e4fa6637e6707c300a861b87c",
+      "created_at": "2026-12-01T12:28:05.115366+00:00",
+      "category": "entertainment",
+      "headline": "Pioneering European Microdrama Platform SNÄXX Goes Live",
+      "summary": "SNÄXX, one of Europe’s first premium microdrama Apps, has gone live overnight with an offering of 23 series. A brand of Germany’s Kirchzarten–based Black Forest Studios, the platform is putting the onus on European creative identity and an international outlook. The inaugural…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/snaxx-european-premium-microdrama-platform-live-1237236815/",
+      "image": "https://deadline.com/wp-content/uploads/2026/09/Black-Forest-Studios.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c371b54c41d9f95d46252a9fbcf64a1f70ef335e4fa6637e6707c300a861b87c"
+    },
     {
       "id": "bd31e26af4de2e84f3e42f315180a9ddc86122dc059282cc47f1ed71f18e5006",
       "created_at": "2026-12-01T12:23:03.471028+00:00",
