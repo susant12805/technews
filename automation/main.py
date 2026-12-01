@@ -32,7 +32,7 @@ FEED_FILE = SITE / "feed.json"
 SITE_DOMAIN = os.environ.get("SITE_DOMAIN") or "https://tech.susantgyawali.com.np"
 
 # ---- Tuning knobs ----
-FEED_SIZE = 100                # posts kept in feed.json
+FEED_SIZE = 150                # posts kept in feed.json (8 categories share it)
 MAX_AGE_HOURS = 12             # ignore stories older than this (keeps the site "breaking")
 MAX_POSTS_PER_RUN = 6          # safety cap per run
 MAX_PER_CATEGORY_PER_RUN = 2   # so one busy category can't take over a run
@@ -50,7 +50,7 @@ LOW_VALUE_RE = re.compile(
     r"|wordle|connections hints?|strands|crossword|horoscope|quiz|giveaway|sponsored"
     r"|codes|redeem|walkthrough|tier list|how to (get|unlock|beat|find|play)|tips and tricks"
     r"|everything we know|release date and time|what time does|ending explained|recap"
-    r"|review roundup|podcast|newsletter|weekly roundup|this week in|apod)\b",
+    r"|review roundup|podcast|newsletter|weekly roundup|this week in|apod|in a nutshell|news in brief)\b",
     re.IGNORECASE,
 )
 # "Watch: ..." / "... on 'Fallon': Watch" — video-clip posts, not news.
@@ -113,7 +113,7 @@ def rebuild_feed() -> dict:
 
 def refresh_hot(fetched: list[dict], signals: dict, now: datetime) -> int:
     """Re-score recent posts; flag the ones that have started trending. Returns how many changed."""
-    keyed = trending.keyed(fetched)
+    keyed = trending.keyed(fetched) + signals["coverage_pool"]
     changed = 0
     for path in POSTS_DIR.glob("*.json"):
         try:
@@ -143,9 +143,11 @@ def main(dry_run: bool = False) -> int:
 
     fetched = fetch_candidates(ITEMS_PER_FEED)
     signals = trending.fetch_signals()
-    trending.learn_word_weights([a["title"] for a in fetched] + signals["top_story_titles"])
-    # Coverage counts use every fetched story, including ones already posted/seen.
-    outlets = trending.coverage_counts(fetched)
+    trending.learn_word_weights(
+        [a["title"] for a in fetched] + signals["top_story_titles"] + signals["coverage_titles"]
+    )
+    # Coverage counts use every fetched story (including ones already posted) plus coverage searches.
+    outlets = trending.coverage_counts(fetched, signals["coverage_pool"])
 
     candidates = []
     for article in fetched:

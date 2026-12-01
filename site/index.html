@@ -67,7 +67,7 @@
     .logo { display: inline-flex; align-items: center; gap: 12px; }
     .logo-mark { display: block; width: 42px; height: 42px; flex: none; transition: transform .3s cubic-bezier(.2, .7, .2, 1); }
     .logo:hover .logo-mark { transform: rotate(-6deg) scale(1.05); }
-    .logo-text { font: 800 26px/1 var(--display); letter-spacing: -0.035em; }
+    .logo-text { font: 800 26px/1 var(--display); letter-spacing: -0.035em; white-space: nowrap; }
     .logo-text span { color: var(--rose); }
     .nav { display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--paper-2); max-width: 100%; overflow-x: auto; scrollbar-width: none; }
     .nav::-webkit-scrollbar { display: none; }
@@ -262,7 +262,7 @@
     .reveal { opacity: 0; transform: translateY(18px); animation: rise .8s cubic-bezier(.2, .7, .2, 1) forwards; }
     @keyframes rise { to { opacity: 1; transform: none; } }
 
-    @media (max-width: 1100px) {
+    @media (max-width: 1320px) {
       .header .wrap { flex-wrap: wrap; }
       .nav { width: 100%; }
     }
@@ -392,6 +392,7 @@
 
     // Categories in display order. Add one here (and in fetcher.py FEEDS) to create a section.
     const CATEGORIES = {
+      nepal:         { label: "Nepal",         title: "Nepal",                   blurb: "Politics, economy and life across Nepal.",  color: "rose" },
       ai:            { label: "AI",            title: "Artificial Intelligence", blurb: "Models, labs and the people building them.", color: "rose" },
       tech:          { label: "Tech",          title: "Technology",              blurb: "Devices, software, security and the web.",  color: "cerulean" },
       science:       { label: "Science",       title: "Science",                 blurb: "Discoveries, space and research.",          color: "cerulean" },
@@ -400,6 +401,11 @@
       entertainment: { label: "Entertainment", title: "Entertainment",           blurb: "Film, TV and streaming.",                   color: "rose" },
       music:         { label: "Music",         title: "Music",                   blurb: "Artists, releases and the industry.",       color: "cerulean" },
     };
+    // Categories kept out of the global top story, Hot section, Latest row and ticker.
+    // They have their own tab (and their own top story / hot stories inside it).
+    const SEPARATE = new Set(["nepal"]);
+    const mainPosts = () => allPosts.filter((p) => !SEPARATE.has(p.category));
+
     function category(key) {
       return CATEGORIES[key] || { label: String(key || "News"), title: String(key || "News"), blurb: "", color: "cerulean" };
     }
@@ -516,7 +522,7 @@
       const count = (cat) => allPosts.filter((p) => p.category === cat).length;
       const btn = (key, label, n) => `<button type="button" data-filter="${key}" aria-pressed="${activeFilter === key}">${label}<span class="n">${n}</span></button>`;
       navEl.innerHTML = btn("all", "All", allPosts.length)
-        + btn("hot", `${flameIcon}Hot`, allPosts.filter(isHot).length)
+        + btn("hot", `${flameIcon}Hot`, mainPosts().filter(isHot).length)
         + Object.keys(CATEGORIES).map((key) => btn(key, escapeHtml(CATEGORIES[key].label), count(key))).join("");
       navEl.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
         const hash = b.dataset.filter === "all" ? "" : "#" + b.dataset.filter;
@@ -541,7 +547,7 @@
 
     function renderTicker() {
       if (!allPosts.length) return;
-      const items = allPosts.slice(0, 12).map((p) => `<a href="${postLink(p)}">${escapeHtml(p.headline)}</a>`).join("");
+      const items = mainPosts().slice(0, 12).map((p) => `<a href="${postLink(p)}">${escapeHtml(p.headline)}</a>`).join("");
       document.getElementById("ticker-viewport").innerHTML = `<div class="ticker-track">${items}${items}</div>`; // doubled for a seamless loop
       ticker.hidden = false;
     }
@@ -550,7 +556,7 @@
 
     function renderHome() {
       if (activeFilter === "hot") return renderHot();
-      const posts = activeFilter === "all" ? allPosts : allPosts.filter((p) => p.category === activeFilter);
+      const posts = activeFilter === "all" ? mainPosts() : allPosts.filter((p) => p.category === activeFilter);
       if (!posts.length) {
         app.innerHTML = `<div class="wrap notice"><strong>${allPosts.length ? "Nothing here yet" : "No stories yet"}</strong><p>New stories arrive as they break.</p></div><div class="spacer"></div>`;
         return;
@@ -572,7 +578,8 @@
         // One section per category (up to 6 stories each), alternating black and paper.
         let dark = true;
         for (const key of Object.keys(CATEGORIES)) {
-          const inCat = remaining.filter((p) => p.category === key);
+          // Separate categories (Nepal) aren't in the top/Hot/Latest blocks, so draw from all their posts.
+          const inCat = (SEPARATE.has(key) ? allPosts : remaining).filter((p) => p.category === key);
           if (!inCat.length) continue;
           const c = CATEGORIES[key];
           sections += band(c.title, c.blurb, inCat.slice(0, 6), dark, inCat.length > 6 ? key : null);
@@ -596,7 +603,7 @@
 
     // The Hot tab: every hot story, hottest first.
     function renderHot() {
-      const hot = allPosts.filter(isHot).sort(byHeat);
+      const hot = mainPosts().filter(isHot).sort(byHeat);
       if (!hot.length) {
         app.innerHTML = `<div class="wrap notice"><strong>Nothing hot right now</strong><p>Stories appear here as soon as they start trending.</p></div><div class="spacer"></div>`;
         return;
@@ -611,7 +618,8 @@
       const summary = stripTags(post.summary);
       const source = safeUrl(post.source_url);
       const sourceName = shortSource(post.source_name);
-      const more = allPosts.filter((p) => p.id !== post.id).slice(0, 3);
+      const pool = SEPARATE.has(post.category) ? allPosts.filter((p) => p.category === post.category) : mainPosts();
+      const more = pool.filter((p) => p.id !== post.id).slice(0, 3);
 
       app.innerHTML = `
         <div class="wrap">

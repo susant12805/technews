@@ -1,6 +1,6 @@
 # Tech News
 
-Tech News publishes the biggest stories in **AI, tech, science, business, gaming, entertainment and music** to **your own domain**, as they break.
+Tech News publishes the biggest stories in **AI, tech, science, business, gaming, entertainment and music**, plus a separate **Nepal** section, to **your own domain**, as they break.
 
 Every 20 minutes, a GitHub Action checks 22 RSS feeds. Every new story that passes a quality filter is rewritten into a short original post (with an LLM if you've set a key, otherwise with a plain template) and saved as static JSON. A Chrome extension reads that JSON and shows the latest headlines. Clicking one opens the full post on your site.
 
@@ -78,8 +78,13 @@ Every story must pass these basic filters to be published:
 | Gaming | Polygon, Eurogamer, Kotaku |
 | Entertainment | Variety, Deadline, The Hollywood Reporter, BBC Entertainment & Arts |
 | Music | Pitchfork News, Billboard, Rolling Stone Music, Consequence |
+| **Nepal** (own tab) | The Kathmandu Post (world section skipped), OnlineKhabar English, Nepali Times, Khabarhub, The Rising Nepal |
 
 \* keyword-filtered, because these feeds mix topics.
+
+**Nepal is a separate section.** Its stories have their own tab (`/#nepal`), with their own top story, Hot section and Latest row. On the home page they appear as a Nepal section, and they're kept out of the global top story, Hot section, Latest row and ticker (`SEPARATE` in `site/index.html`). Nepal "hot" detection also counts how many publishers Google News lists for the same story (`COVERAGE_SEARCHES` in `trending.py`). The Kathmandu Post feed has no dates, so the date is read from each link (`date_from_url` in `fetcher.py`).
+
+Checked but unusable (no working RSS feed): The Himalayan Times, Republica, Kantipur, Nepal Press, TechLekh, Gadgetbyte Nepal.
 
 ## Setup
 

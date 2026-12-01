@@ -13,6 +13,7 @@ import math
 import re
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlparse
 
 import feedparser
 
@@ -21,6 +22,9 @@ from fetcher import USER_AGENT
 _GN = "https://news.google.com/rss/headlines/section/topic/{}?hl=en-US&gl=US&ceid=US:en"
 GOOGLE_NEWS_TOPICS = ["TECHNOLOGY", "SCIENCE", "BUSINESS", "ENTERTAINMENT"]
 GOOGLE_TRENDS_FEEDS = ["https://trends.google.com/trending/rss?geo=US"]
+# Extra coverage evidence: everything Google News indexed about Nepal in the last day.
+# Each result names its publisher, so it shows how many outlets are running a story.
+COVERAGE_SEARCHES = ["https://news.google.com/rss/search?q=Nepal+when:1d&hl=en-NP&gl=NP&ceid=NP:en"]
 
 # Points per signal, and the score a story needs to count as trending.
 POINTS_GOOGLE_TOP_STORY = 3
@@ -91,13 +95,21 @@ def _fetch(url: str) -> list:
         return []
 
 
+def domain(url: str) -> str:
+    """Outlet identity for coverage counting: 'kathmandupost.com', 'variety.com', ..."""
+    host = urlparse(url or "").netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
 def fetch_signals() -> dict:
-    """Download Google News top stories and Google Trends terms. Never raises."""
-    urls = [_GN.format(t) for t in GOOGLE_NEWS_TOPICS] + GOOGLE_TRENDS_FEEDS
+    """Download Google News top stories, coverage searches and Google Trends. Never raises."""
+    groups = [[_GN.format(t) for t in GOOGLE_NEWS_TOPICS], GOOGLE_TRENDS_FEEDS, COVERAGE_SEARCHES]
+    urls = [u for group in groups for u in group]
     with ThreadPoolExecutor(max_workers=len(urls)) as pool:
-        results = list(pool.map(_fetch, urls))
-    gn_entries = [e for batch in results[: len(GOOGLE_NEWS_TOPICS)] for e in batch]
-    trend_entries = [e for batch in results[len(GOOGLE_NEWS_TOPICS):] for e in batch]
+        results = iter(list(pool.map(_fetch, urls)))
+    gn_entries, trend_entries, search_entries = (
+        [e for _ in group for e in next(results)] for group in groups
+    )
     signals = {
         "top_story_titles": [_strip_publisher(e.get("title", "")) for e in gn_entries],
         "top_stories": [keywords(_strip_publisher(e.get("title", ""))) for e in gn_entries],
@@ -106,31 +118,34 @@ def fetch_signals() -> dict:
             t for t in (e.get("title", "").strip().lower() for e in trend_entries)
             if len(t) >= 6
         ],
+        # (publisher domain, headline keywords) from coverage searches
+        "coverage_pool": [
+            (domain((e.get("source") or {}).get("href", "")), keywords(_strip_publisher(e.get("title", ""))))
+            for e in search_entries
+        ],
+        "coverage_titles": [_strip_publisher(e.get("title", "")) for e in search_entries],
     }
     print(f"[trending] {len(signals['top_stories'])} Google top stories, "
-          f"{len(signals['search_terms'])} search trends")
+          f"{len(signals['search_terms'])} search trends, "
+          f"{len(signals['coverage_pool'])} coverage-search results")
     return signals
 
 
-def coverage_counts(articles: list[dict]) -> dict[str, int]:
-    """For each article id: how many different outlets in our feeds ran the same story."""
-    keys = [(a, keywords(a["title"])) for a in articles]
-    counts = {}
-    for article, words in keys:
-        sources = {other["source"] for other, other_words in keys if same_story(words, other_words)}
-        counts[article["id"]] = max(1, len(sources))
-    return counts
-
-
 def keyed(articles: list[dict]) -> list[tuple[str, set[str]]]:
-    """(source, headline keywords) for each article — computed once, reused for matching."""
-    return [(a["source"], keywords(a["title"])) for a in articles]
+    """(outlet domain, headline keywords) for each article — computed once, reused for matching."""
+    return [(domain(a["url"]), keywords(a["title"])) for a in articles]
 
 
 def count_outlets(title: str, keyed_articles: list[tuple[str, set[str]]]) -> int:
-    """How many different outlets in our feeds are running this story right now."""
+    """How many different outlets are running this story right now."""
     words = keywords(title)
-    return max(1, len({source for source, other in keyed_articles if same_story(words, other)}))
+    return max(1, len({outlet for outlet, other in keyed_articles if outlet and same_story(words, other)}))
+
+
+def coverage_counts(articles: list[dict], extra: list[tuple[str, set[str]]] = ()) -> dict[str, int]:
+    """For each article id: how many different outlets (our feeds + coverage searches) ran it."""
+    pool = keyed(articles) + list(extra)
+    return {a["id"]: count_outlets(a["title"], pool) for a in articles}
 
 
 def trend_score(article: dict, signals: dict, outlets: int) -> tuple[int, list[str]]:

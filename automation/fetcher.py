@@ -6,7 +6,8 @@ import hashlib
 import html
 import re
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urlparse
 
 import feedparser
 import requests
@@ -44,7 +45,25 @@ FEEDS = [
     ("music", "https://www.billboard.com/feed/", False),
     ("music", "https://www.rollingstone.com/music/music-news/feed/", False),
     ("music", "https://consequence.net/feed/", False),
+    # Nepal (English-language Nepali outlets)
+    ("nepal", "https://kathmandupost.com/rss", False),
+    ("nepal", "https://english.onlinekhabar.com/feed", False),
+    ("nepal", "https://www.nepalitimes.com/feed", False),
+    ("nepal", "https://english.khabarhub.com/feed", False),
+    ("nepal", "https://risingnepaldaily.com/rss", False),
 ]
+
+# Clean display names for outlets whose feed title is messy (keyed by domain).
+SOURCE_NAMES = {
+    "kathmandupost.com": "The Kathmandu Post",       # feed calls itself "Kathamndu post RSS"
+    "english.onlinekhabar.com": "OnlineKhabar English",
+    "nepalitimes.com": "Nepali Times",
+    "english.khabarhub.com": "Khabarhub",
+    "risingnepaldaily.com": "The Rising Nepal",
+}
+
+# Skip links containing these parts (e.g. world news in a Nepal feed).
+EXCLUDE_URL_PARTS = ["kathmandupost.com/world/"]
 
 KEYWORDS = [
     "ai", "artificial intelligence", "machine learning", "llm", "gpt", "claude",
@@ -64,6 +83,30 @@ _HN_JUNK_RE = re.compile(r"(Article URL|Comments URL|Points|# Comments):\s*[^<\s
 
 # Some sites block requests without a browser-like User-Agent.
 USER_AGENT = "Mozilla/5.0 (compatible; TechNewsBot/1.0)"
+
+
+def _domain(url: str) -> str:
+    host = urlparse(url).netloc.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def date_from_url(url: str, now: datetime) -> str | None:
+    """For feeds without dates (Kathmandu Post): read /YYYY/MM/DD/ from the link.
+
+    Only the day is known, so stories from today or yesterday (Nepal time) count
+    as fresh; anything older keeps its real date and is filtered out as old.
+    """
+    match = re.search(r"/(20\d\d)/(\d{2})/(\d{2})/", url)
+    if not match:
+        return None
+    try:
+        day = datetime(int(match[1]), int(match[2]), int(match[3]), tzinfo=timezone.utc).date()
+    except ValueError:
+        return None
+    nepal_today = (now + timedelta(hours=5, minutes=45)).date()
+    if (nepal_today - day).days <= 1:
+        return now.isoformat()
+    return datetime(day.year, day.month, day.day, tzinfo=timezone.utc).isoformat()
 
 
 def make_id(url: str) -> str:
@@ -135,7 +178,14 @@ def normalize(entry, category: str, source: str, keyword_filter: bool) -> dict |
     title = html.unescape((entry.get("title") or "").strip())
     if not url or not title:
         return None
+    if any(part in url for part in EXCLUDE_URL_PARTS):
+        return None
     published = entry.get("published_parsed") or entry.get("updated_parsed")
+    if published:
+        published_iso = to_iso(published)
+    else:  # no date in the feed: try the link, else assume it's new
+        now = datetime.now(timezone.utc)
+        published_iso = date_from_url(url, now) or now.isoformat()
     summary = _HN_JUNK_RE.sub("", entry.get("summary") or "")
     return {
         "id": make_id(url),
@@ -144,8 +194,8 @@ def normalize(entry, category: str, source: str, keyword_filter: bool) -> dict |
         "url": url,
         # Raw (may contain HTML); stripped later by the generator / escaped by the site.
         "summary": summary[:600],
-        "source": source,
-        "published": to_iso(published),
+        "source": SOURCE_NAMES.get(_domain(url), source),
+        "published": published_iso,
         "image": feed_image(entry),  # may be None; main.py tries the page's og:image
         "keyword_filter": keyword_filter,
     }
