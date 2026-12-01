@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T11:01:00.762978+00:00",
+  "updated": "2026-12-01T12:23:03.471028+00:00",
   "posts": [
+    {
+      "id": "bd31e26af4de2e84f3e42f315180a9ddc86122dc059282cc47f1ed71f18e5006",
+      "created_at": "2026-12-01T12:23:03.471028+00:00",
+      "category": "tech",
+      "headline": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bd31e26af4de2e84f3e42f315180a9ddc86122dc059282cc47f1ed71f18e5006"
+    },
+    {
+      "id": "0c597bb3637d70306bc94e6cb71c8a4f0cffc411c2ba30ce1cdbd550bb721904",
+      "created_at": "2026-12-01T12:23:03.470598+00:00",
+      "category": "entertainment",
+      "headline": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+      "summary": "The former BBC News presenter pleaded guilty in 2024 to making indecent images of children.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d39/live/0fc75000-ed6b-11f1-a094-5fdc692f3e33.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0c597bb3637d70306bc94e6cb71c8a4f0cffc411c2ba30ce1cdbd550bb721904"
+    },
+    {
+      "id": "c9f5c0d7dd8fc7a34538d088b61774a9eb2eba85f8e7ae8bae8bc5ac12c508e3",
+      "created_at": "2026-12-01T12:23:03.470179+00:00",
+      "category": "entertainment",
+      "headline": "Julia Garner Says a Director Once Called Her and Another Actress ‘Warm Props’: ‘It Was Crazy’",
+      "summary": "Julia Garner is opening up about one of her worst experiences with a director, saying that she and another actress were once referred to as “warm props.” During an appearance on Josh Horowitz’s “Happy Sad Confused” podcast on Monday, the Emmy winner was asked the worst note…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/global/julia-garner-director-called-her-warm-prop-1236961761/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/julia-garner.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c9f5c0d7dd8fc7a34538d088b61774a9eb2eba85f8e7ae8bae8bc5ac12c508e3"
+    },
+    {
+      "id": "869fa5709944f22bd646ab62c5a7e1bbea5fb1ce6ceeda463cffae23c1cfcae5",
+      "created_at": "2026-12-01T12:23:03.469489+00:00",
+      "category": "ai",
+      "headline": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=869fa5709944f22bd646ab62c5a7e1bbea5fb1ce6ceeda463cffae23c1cfcae5"
+    },
+    {
+      "id": "90c5c47404c3621c48bda5e6590000bf3d71e04b3c166f3d72ac3851f081a14f",
+      "created_at": "2026-12-01T12:23:03.469056+00:00",
+      "category": "gaming",
+      "headline": "Anime Delivery Sims Are Taking Over Gaming After GTA 6",
+      "summary": "Delivery sims make fetch quests fun. They're a rising trend in cozy gaming as players flock to the relaxing rhythm of making deliveries.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/cozy-games-week-delivery-sims-rising-popularity/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/tanuki-pon-s-summer.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=90c5c47404c3621c48bda5e6590000bf3d71e04b3c166f3d72ac3851f081a14f"
+    },
+    {
+      "id": "2f94b2cb785ac75f8ba349fcadcb0496a9af76953b050b2e5d4a0e5c899dbeb4",
+      "created_at": "2026-12-01T12:23:03.468550+00:00",
+      "category": "gaming",
+      "headline": "MiHoYo Defeats Unofficial Genshin Impact Server Offering Unlimited Access To Paid Content",
+      "summary": "The Chinese studio won $345,000 from the four-person team",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/mihoyo-unofficial-genshin-impact-server-free-to-play-court-victory-2001002026",
+      "image": "https://kotaku.com/app/uploads/2026/12/Genshin-Impact-1280x720.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2f94b2cb785ac75f8ba349fcadcb0496a9af76953b050b2e5d4a0e5c899dbeb4"
+    },
     {
       "id": "1b51d121d5cce962b374c3a3cfd0b0d40142b07d1a4a1455aa8177daf32c31de",
       "created_at": "2026-12-01T11:01:00.762978+00:00",
