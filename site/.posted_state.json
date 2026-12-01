@@ -323,7 +323,11 @@
     "41b73c708de24762a1dc9b39fb771dfd2fb4a5f60669819f423303246c91a9d0",
     "4c479d2495df79173d8bedc061c98e0f678196aef342bd2bed8fcca32220b6d1",
     "caa4a2eed88f1a3e282665e950da6e4f1d9ebb093b97c7c44ae367561d6f23f8",
-    "e6d1531b4070463b3cd2493ce0468b374a400e383111ec736aa64d2cad5448a8"
+    "e6d1531b4070463b3cd2493ce0468b374a400e383111ec736aa64d2cad5448a8",
+    "d7fc64141297a4b7c29d3f5694a3f21a8921ac45e6ba6dd7ad585465529361b3",
+    "ea03362c1dc1e93660996b7e8ffdfa83f53a9d877624ee8f30933d61c7a19d69",
+    "07f12cb937b11a775b567862ea274c10b4c86a68bf6e8c8986805a2165f421fa",
+    "0a4b900d9397bff61ef3f0b7fd86dc2a84fff92182d598ca0083c097c851d5de"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -432,7 +436,8 @@
     "Erasmus for All workshop concludes in Kathmandu, promoting higher education opportunities for students with disabilities",
     "NEPSE gains 11.87 points to close at 2,628.51",
     "No one is guilty until proven: Home Minister Gurung",
-    "AI data startup Eon raises $250M at $7B valuation"
+    "AI data startup Eon raises $250M at $7B valuation",
+    "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
   ],
   "daily": {
     "2026-12-01": {
@@ -442,7 +447,7 @@
       "music": 15,
       "science": 11,
       "ai": 11,
-      "tech": 12,
+      "tech": 13,
       "nepal": 15
     }
   }

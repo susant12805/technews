@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-01T19:41:01.087488+00:00",
+  "updated": "2026-12-01T19:45:28.396151+00:00",
   "posts": [
+    {
+      "id": "d7fc64141297a4b7c29d3f5694a3f21a8921ac45e6ba6dd7ad585465529361b3",
+      "created_at": "2026-12-01T19:45:28.396151+00:00",
+      "category": "tech",
+      "headline": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache https://news.ycombinator.com/item?id=50717029",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d7fc64141297a4b7c29d3f5694a3f21a8921ac45e6ba6dd7ad585465529361b3",
+      "source_title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T19:45:28.396151+00:00"
+    },
     {
       "id": "e6d1531b4070463b3cd2493ce0468b374a400e383111ec736aa64d2cad5448a8",
       "created_at": "2026-12-01T19:41:01.087488+00:00",
@@ -421,7 +436,10 @@
       "source_name": "Startups | TechCrunch",
       "source_url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Colossal-Biosciences.png?w=1024",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=769e80ba1916236b8f8ee806562694b42b30bd096683872d71bc0c214f08a900"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=769e80ba1916236b8f8ee806562694b42b30bd096683872d71bc0c214f08a900",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T19:45:24.746259+00:00"
     },
     {
       "id": "fa68750eab711b50862ac0f1c212611e2aa9179d245a8a2d6ff77b77752ce79e",
