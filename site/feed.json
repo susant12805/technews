@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T12:28:05.664832+00:00",
+  "updated": "2026-12-01T12:34:20.553457+00:00",
   "posts": [
+    {
+      "id": "c13f7e55aa568d5095b9d7fbec04c2be1dd3ad9c95a1f13147f85daf994ef6e9",
+      "created_at": "2026-12-01T12:34:20.553457+00:00",
+      "category": "music",
+      "headline": "Bonnie Raitt Announces 2027 “The Tide Will Rise” Tour With Bruce Hornsby",
+      "summary": "The blues guitarist hits stages with her frequent collaborator in New York, Boston, Philadelphia, and more. Bonnie Raitt Announces 2027 “The Tide Will Rise” Tour With Bruce Hornsby Travis Bland",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/11/bonnie-raitt-2027-the-tide-will-rise-tour/",
+      "image": "https://consequence.net/wp-content/uploads/2026/11/Bonnie-Raitt-and-Bruce-Hornsby.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c13f7e55aa568d5095b9d7fbec04c2be1dd3ad9c95a1f13147f85daf994ef6e9"
+    },
+    {
+      "id": "25f7eb02da8367dac0946d9b5248354ea77d310c2c3dc9f28c52cd787748fb14",
+      "created_at": "2026-12-01T12:34:20.552712+00:00",
+      "category": "music",
+      "headline": "Jon Landau Remembers U2’s Manager Paul McGuinness: ‘We Should Have Put Him in the Hall of Fame’",
+      "summary": "Bruce Springsteen manager paid tribute to McGuinness, who died at age 75 on Monday",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/u2-manager-paul-mcguinness-jon-landau-tribute-1235666659/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/11/Paul-McGuinness.png?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=25f7eb02da8367dac0946d9b5248354ea77d310c2c3dc9f28c52cd787748fb14"
+    },
+    {
+      "id": "43ab6fe77e8e7e0d6dbd48d2db1f1026295d3a655db82681adc9348af22ea266",
+      "created_at": "2026-12-01T12:34:20.453211+00:00",
+      "category": "science",
+      "headline": "Nor’easter Churns Atlantic Waters",
+      "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=43ab6fe77e8e7e0d6dbd48d2db1f1026295d3a655db82681adc9348af22ea266"
+    },
+    {
+      "id": "a0137e56a3606f29e62d0f4e076f9bcaa8f85f5dcf1b8efa34df7d8d745a42f0",
+      "created_at": "2026-12-01T12:34:20.452021+00:00",
+      "category": "gaming",
+      "headline": "Avengers: Doomsday Is Officially Coming to Fortnite",
+      "summary": "Fortnite Infinite Season 1 kicks off with an Lego Odyssey x Avengers: Doomsday collaboration.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/fortnite-lego-odyssey-avengers-doomsday/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a0137e56a3606f29e62d0f4e076f9bcaa8f85f5dcf1b8efa34df7d8d745a42f0"
+    },
+    {
+      "id": "e21241e915158416f6a8cac315584b020169de9c0446c5e0be25732862b2502c",
+      "created_at": "2026-12-01T12:34:20.451543+00:00",
+      "category": "gaming",
+      "headline": "Valve Cancels Steam Next Fest, Leaving Game Developers Scrambling",
+      "summary": "Valve's cancellation of the Steam Next Fest disrupts indie developer plans for the future.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/valve-cancels-steam-next-fest/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/steam-personal-calendar.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e21241e915158416f6a8cac315584b020169de9c0446c5e0be25732862b2502c"
+    },
+    {
+      "id": "39e6d222855e39199045f5b2ed537d29159c32f0f6c29bb841fb52211e3c98fd",
+      "created_at": "2026-12-01T12:34:20.449636+00:00",
+      "category": "entertainment",
+      "headline": "Pluto TV’s Chief Thinks There’s Too Many FAST Channels",
+      "summary": "Olivier Jollet, executive vp of the free streaming service, also shared at Content London that he believes the streaming ad biz will overtake linear television within five years.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/skydance-pluto-tv-head-says-streaming-ad-will-top-tv-ads-1236764738/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=39e6d222855e39199045f5b2ed537d29159c32f0f6c29bb841fb52211e3c98fd"
+    },
     {
       "id": "b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
       "created_at": "2026-12-01T12:28:05.664832+00:00",
