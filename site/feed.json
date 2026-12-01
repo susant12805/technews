@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T18:04:14.902079+00:00",
+  "updated": "2026-12-01T18:05:21.979297+00:00",
   "posts": [
+    {
+      "id": "9c2cfa9b806c65b8a2d3a31015ed356424af22294bfdc36fde82e41077770300",
+      "created_at": "2026-12-01T18:05:21.979297+00:00",
+      "category": "business",
+      "headline": "Khosla Ventures files to raise more than $6B across three new funds",
+      "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9c2cfa9b806c65b8a2d3a31015ed356424af22294bfdc36fde82e41077770300"
+    },
+    {
+      "id": "fe31cdcbca9f5b4015d5fa1b4b1721b2ee90e46c34ec5b61168257c62b33379d",
+      "created_at": "2026-12-01T18:05:21.909684+00:00",
+      "category": "business",
+      "headline": "Pure raises $13 million to build a modern market for precious metals",
+      "summary": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/gold-bars-doj.jpg?resize=1200,908",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fe31cdcbca9f5b4015d5fa1b4b1721b2ee90e46c34ec5b61168257c62b33379d"
+    },
+    {
+      "id": "53c5b660660e3b26293c4fa5e8759ffcc80dd9394971e1611412a090c415d2df",
+      "created_at": "2026-12-01T18:05:21.845070+00:00",
+      "category": "science",
+      "headline": "The best new popular science books of December 2026",
+      "summary": "From a year spent exploring how animals mate to the neuroscience of our last moments, there are rich pickings among the best popular science books published in December, says Liz Else",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322658326.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=53c5b660660e3b26293c4fa5e8759ffcc80dd9394971e1611412a090c415d2df"
+    },
+    {
+      "id": "fbdc02e0bded591a05a98ec7b0905bc8a3c6fd09ce3d545165919f775a63e540",
+      "created_at": "2026-12-01T18:05:21.844293+00:00",
+      "category": "ai",
+      "headline": "Google expands its tools for publishers as search traffic dries up",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fbdc02e0bded591a05a98ec7b0905bc8a3c6fd09ce3d545165919f775a63e540"
+    },
+    {
+      "id": "8785a21bc4b5969fd6d0fad0fd80d186fbe3b7be5407c2e0395d96f2a5a12935",
+      "created_at": "2026-12-01T18:05:21.698457+00:00",
+      "category": "science",
+      "headline": "Hubble Spots Sea of Stars",
+      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8785a21bc4b5969fd6d0fad0fd80d186fbe3b7be5407c2e0395d96f2a5a12935"
+    },
+    {
+      "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
+      "created_at": "2026-12-01T18:05:21.696556+00:00",
+      "category": "ai",
+      "headline": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862"
+    },
     {
       "id": "1e86739a8ffad6ae64972b58fb6c8312f1e7f34bb69ca4cbf1532f16f705ff74",
       "created_at": "2026-12-01T18:04:14.902079+00:00",
