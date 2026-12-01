@@ -14,7 +14,8 @@ GitHub Actions (cron "*/20 * * * *")
   ▼
 automation/ (Python 3.12)
   fetcher.py   -> 22 RSS feeds (fetched in parallel) -> normalize -> candidates
-  main.py      -> quality filter: fresh? not filler? on-topic? not a duplicate?
+  trending.py  -> popularity: Google News top stories, outlet coverage, HN points, Google Trends
+  main.py      -> quality filter: fresh? not filler? on-topic? not a duplicate? trending?
                   -> caps (per run / per category / per day)
                   -> write site/posts/<id>.json for EVERY story that passes
                   -> rebuild site/feed.json (latest 100, newest first)
@@ -37,19 +38,33 @@ site/ served over HTTPS with CORS headers
 
 **The LLM never invents news.** It only gets the category, title, source name and summary text that were actually fetched. It's told to use only those facts, and it runs at temperature 0. If the call fails in any way (bad key, timeout, malformed reply), the post is built from the source text instead, and the run still succeeds.
 
-## What counts as "great news"
+## Only trending news gets published
 
-A static site has no server that a feed could notify, so the closest free option is to check often. The Action runs every 20 minutes, which in practice means 20–30 minutes because GitHub can start late (every 20 rather than 15 keeps it under Vercel's daily deploy limit). Each run publishes **every** new story that passes these checks:
+RSS feeds have no view counts, so `automation/trending.py` estimates popularity from free signals and gives every new story a **trending score**:
+
+| Signal | Points |
+|---|---|
+| Matches a **Google News Top Story** (Technology, Science, Business, Entertainment) | +3 |
+| **Covered by several outlets** in our own 22 feeds | +2 per extra outlet (max +4) |
+| **Hacker News** front page with 200+ points | +3 |
+| Headline contains a current **Google Trends** search term | +2 |
+
+- A story is published only if it scores **3 or more** (`TRENDING_THRESHOLD`). The most popular stories go out first.
+- A story that isn't trending *yet* is **re-checked on every run** while it's fresh, so it still goes out if it catches on.
+- Stories scoring **6 or more** (`BREAKING_SCORE` in `main.py`) count as major news and skip the daily per-category cap.
+- Headlines are matched as "the same story" by shared *distinctive* words. Rare words like names count far more than common ones like "tour" or "2027", so different stories with similar wording aren't merged.
+- Preview decisions without posting: `python automation/main.py --dry-run` prints every candidate's score and verdict.
+
+Before the trending check, every story must also pass the basic filters:
 
 | Check | Rule |
 |---|---|
 | Fresh | Published within the last `MAX_AGE_HOURS` (12) |
-| Not filler | Titles matching deals and sales, puzzle hints (Wordle and similar), horoscopes, guides and codes, recaps, "how to watch", "…: Watch" clips, podcasts and newsletters are skipped |
+| Not filler | Titles matching deals and sales, puzzle hints, horoscopes, guides and codes, recaps, "how to watch", "…: Watch" clips, podcasts and newsletters are skipped |
 | On topic | General feeds (The Verge, Ars Technica, Hacker News) must match a tech keyword |
-| Popular | Hacker News comes from its front page, filtered to stories with 200+ points |
-| Not a duplicate | Skipped if its title overlaps at least 50% with a recently posted story, e.g. the same news from another outlet |
-| **LLM score** (only with a key) | The rewrite call also rates newsworthiness from 1 to 10, at no extra cost. Stories below `LLM_MIN_SCORE` (6) are skipped. This is the best filter: without a key, celebrity gossip and fluff that doesn't match a pattern still gets through. |
-| Volume caps | At most 6 posts per run, 2 per category per run, and 15 per category per day. A story that hits a cap waits for the next run, as long as it's still fresh. |
+| Not a duplicate | Skipped if we already posted the same story, even from another outlet |
+| **LLM score** (only with a key) | The rewrite call also rates newsworthiness from 1 to 10. Stories below `LLM_MIN_SCORE` (6) are skipped. |
+| Volume caps | At most 6 posts per run, 2 per category per run, and 15 per category per day (breaking stories excepted) |
 
 ## Categories and sources
 
@@ -140,7 +155,8 @@ To start fresh before going live: `rm site/posts/*.json site/feed.json site/.pos
 | Feeds | `FEEDS` in `automation/fetcher.py`: `(category, url, keyword_filter)` |
 | New category | Add feeds with the new category name in `fetcher.py`, then add an entry to `CATEGORIES` in `site/index.html` (label, title, blurb, color) |
 | Filler patterns | `LOW_VALUE_RE` / `WATCH_CLIP_RE` in `automation/main.py` |
-| Freshness, caps, duplicate sensitivity | `MAX_AGE_HOURS`, `MAX_POSTS_PER_RUN`, `MAX_PER_CATEGORY_PER_RUN`, `DAILY_CAP_PER_CATEGORY`, `DUPLICATE_SIMILARITY` at the top of `automation/main.py` |
+| Freshness and caps | `MAX_AGE_HOURS`, `MAX_POSTS_PER_RUN`, `MAX_PER_CATEGORY_PER_RUN`, `DAILY_CAP_PER_CATEGORY`, `BREAKING_SCORE` at the top of `automation/main.py` |
+| Trending rules | `TRENDING_THRESHOLD`, signal points and Google News topics at the top of `automation/trending.py` |
 | LLM strictness | `LLM_MIN_SCORE` in `publish.yml` (1–10) |
 | Keywords for general feeds | `KEYWORDS` in `automation/fetcher.py` |
 | Feed size | `FEED_SIZE = 100` in `automation/main.py` |

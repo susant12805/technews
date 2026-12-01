@@ -1,7 +1,10 @@
-"""Entry point (run every 15 min): fetch -> quality gate -> post every great new story.
+"""Entry point (run every ~10 min): fetch -> quality gate -> trending check -> post.
 
-Each run publishes every new story that passes the quality checks, up to a few
-per run, so big news appears on the site within minutes instead of hourly.
+Only stories that are actually trending get published (see trending.py), most
+popular first. A fresh story that isn't trending yet is re-checked on later
+runs, so it still goes out if it catches on.
+
+Run with --dry-run to see every candidate's trending score without posting.
 """
 
 from __future__ import annotations
@@ -14,6 +17,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import trending
 from fetcher import fetch_candidates, page_image, relevant
 from generator import build_post
 
@@ -32,8 +36,10 @@ MAX_AGE_HOURS = 12             # ignore stories older than this (keeps the site 
 MAX_POSTS_PER_RUN = 6          # safety cap per run
 MAX_PER_CATEGORY_PER_RUN = 2   # so one busy category can't take over a run
 DAILY_CAP_PER_CATEGORY = 15    # hard ceiling per category per UTC day
-DUPLICATE_SIMILARITY = 0.5     # title word overlap that counts as "same story"
+BREAKING_SCORE = 6             # stories this popular skip the daily cap (still max 6 per run)
+ITEMS_PER_FEED = 15            # recent items read per feed (more = better coverage detection)
 STATE_KEEP = 5000              # how many seen ids / titles to remember
+# Trending threshold and signal points live in trending.py.
 
 # Titles that are almost never "great news": shopping, puzzles, filler.
 LOW_VALUE_RE = re.compile(
@@ -68,20 +74,10 @@ def load_state() -> dict:
     return {"seen": data.get("seen", []), "titles": data.get("titles", []), "daily": data.get("daily", {})}
 
 
-def title_words(title: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if len(w) > 3}
-
-
 def is_duplicate(title: str, recent_titles: list[str]) -> bool:
-    """Same story from another outlet? Compare word overlap with recent titles."""
-    words = title_words(title)
-    if not words:
-        return False
-    for other in recent_titles:
-        other_words = title_words(other)
-        if other_words and len(words & other_words) / len(words | other_words) >= DUPLICATE_SIMILARITY:
-            return True
-    return False
+    """Did we already post this story (possibly from another outlet)?"""
+    words = trending.keywords(title)
+    return bool(words) and any(trending.same_story(words, trending.keywords(t)) for t in recent_titles)
 
 
 def rejection_reason(article: dict, recent_titles: list[str], now: datetime) -> str | None:
@@ -113,16 +109,31 @@ def rebuild_feed() -> dict:
     return feed
 
 
-def main() -> int:
+def main(dry_run: bool = False) -> int:
     now = datetime.now(timezone.utc)
     today = now.date().isoformat()
     state = load_state()
     seen = set(state["seen"])
     daily = Counter(state["daily"].get(today, {}))  # only today's counts are kept
 
-    candidates = [a for a in fetch_candidates() if a["id"] not in seen]
-    candidates.sort(key=lambda a: a["published"], reverse=True)
+    fetched = fetch_candidates(ITEMS_PER_FEED)
+    signals = trending.fetch_signals()
+    trending.learn_word_weights([a["title"] for a in fetched] + signals["top_story_titles"])
+    # Coverage counts use every fetched story, including ones already posted/seen.
+    outlets = trending.coverage_counts(fetched)
+
+    candidates = []
+    for article in fetched:
+        if article["id"] in seen:
+            continue
+        article["trend"], article["trend_reasons"] = trending.trend_score(article, signals, outlets[article["id"]])
+        candidates.append(article)
+    # Most popular first; among equals, prefer stories with a picture, then the newest.
+    candidates.sort(key=lambda a: (a["trend"], bool(a.get("image")), a["published"]), reverse=True)
     print(f"[main] {len(candidates)} new candidates")
+
+    if dry_run:
+        return print_dry_run(candidates, state, now)
 
     posted, this_run = [], Counter()
     skipped = Counter()
@@ -139,8 +150,12 @@ def main() -> int:
             skipped[reason] += 1
             mark_seen(article)  # never reconsider rejected stories
             continue
+        if article["trend"] < trending.TRENDING_THRESHOLD:
+            skipped["not trending yet (re-checked next run)"] += 1
+            continue  # not marked seen: it can still go out if it catches on
         cat = article["category"]
-        if this_run[cat] >= MAX_PER_CATEGORY_PER_RUN or daily[cat] >= DAILY_CAP_PER_CATEGORY:
+        over_daily = daily[cat] >= DAILY_CAP_PER_CATEGORY and article["trend"] < BREAKING_SCORE
+        if this_run[cat] >= MAX_PER_CATEGORY_PER_RUN or over_daily:
             skipped["capped (retry next run)"] += 1
             continue  # not marked seen: it can still go out next run while fresh
 
@@ -157,7 +172,7 @@ def main() -> int:
         posted.append(post)
         this_run[cat] += 1
         daily[cat] += 1
-        print(f"[main] posted [{cat}] {post['headline']}")
+        print(f"[main] posted [{cat}] (trend {article['trend']}: {', '.join(article['trend_reasons'])}) {post['headline']}")
 
     state["seen"] = state["seen"][-STATE_KEEP:]
     state["titles"] = state["titles"][-300:]
@@ -174,5 +189,26 @@ def main() -> int:
     return 0
 
 
+def print_dry_run(candidates: list[dict], state: dict, now: datetime) -> int:
+    """Show what would happen to each candidate, without writing anything."""
+    would_post = 0
+    titles = list(state["titles"])  # copy: simulate posting so same-story repeats show as duplicates
+    for a in candidates:
+        reason = rejection_reason(a, titles, now)
+        if reason:
+            verdict = f"skip: {reason}"
+        elif a["trend"] < trending.TRENDING_THRESHOLD:
+            verdict = "wait: not trending yet"
+        else:
+            verdict = "POST"
+            would_post += 1
+            titles.append(a["title"])
+        if verdict == "POST" or a["trend"] > 0:
+            why = ", ".join(a["trend_reasons"]) or "-"
+            print(f"  {verdict:24} trend {a['trend']:>2} [{a['category']}] {a['title'][:70]}  ({why})")
+    print(f"[dry-run] {would_post} trending stories would be eligible (before per-run caps)")
+    return 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(dry_run="--dry-run" in sys.argv))
