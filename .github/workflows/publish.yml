@@ -2,7 +2,7 @@ name: Publish news
 
 on:
   schedule:
-    - cron: "*/20 * * * *"   # every 20 min = max 72 deploys/day, under Vercel Hobby's daily limit
+    - cron: "7,27,47 * * * *"   # every 20 min, off the busy top of the hour (max 72 deploys/day)
   workflow_dispatch:         # "Run workflow" button for manual runs
 
 permissions:
