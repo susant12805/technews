@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tech News</title>
+  <style>
+    body {
+      width: 340px;
+      margin: 0;
+      background: #0d1117;
+      color: #e6edf3;
+      font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 14px;
+      border-bottom: 1px solid #30363d;
+      position: sticky;
+      top: 0;
+      background: #0d1117;
+    }
+    header h1 { margin: 0; font-size: 14px; font-weight: 600; }
+    #status { color: #8b949e; font-size: 12px; white-space: nowrap; }
+    .cached {
+      margin-left: 4px;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #3d2e00;
+      color: #e3b341;
+      font-size: 11px;
+    }
+    #list { max-height: 520px; overflow-y: auto; }
+    .item {
+      display: block;
+      width: 100%;
+      padding: 10px 14px;
+      border: 0;
+      border-bottom: 1px solid #21262d;
+      background: none;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+    .item:hover, .item:focus { background: #161b22; outline: none; }
+    .badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 1px 6px;
+      border-radius: 999px;
+      border: 1px solid currentColor;
+      color: #3fb950;
+    }
+    .badge.ai { color: #a371f7; }
+    .headline { margin: 4px 0 3px; font-size: 13px; font-weight: 600; }
+    .meta { color: #8b949e; font-size: 11px; }
+    .message { padding: 24px 16px; color: #8b949e; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tech News</h1>
+    <span id="status">Loading…</span>
+  </header>
+  <div id="list"></div>
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

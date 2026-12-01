@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Tech News",
+  "version": "1.0.0",
+  "description": "Breaking tech, science, gaming, entertainment and music headlines.",
+  "action": {
+    "default_title": "Tech News",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["alarms", "storage"],
+  "host_permissions": ["https://tech.susantgyawali.com.np/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,5 @@
+/*
+  Access-Control-Allow-Origin: *
+
+/feed.json
+  Cache-Control: public, max-age=300

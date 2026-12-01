@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech News — Breaking Tech, Science, Entertainment &amp; Music</title>
+  <meta name="description" content="The biggest stories in AI, tech, science, business, gaming, entertainment and music, published as they break.">
+  <meta name="theme-color" content="#f4f1ea">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Palette: paper + black ink, cerulean and neon rose */
+      --paper: #f4f1ea;
+      --paper-2: #e8e3d7;
+      --ink: #0d0d0d;
+      --ink-2: #1b1b1d;
+      --ink-soft: #45413b;
+      --muted: #807a71;
+      --line: rgba(13, 13, 13, 0.14);
+      --cerulean: #007ba7;
+      --cerulean-light: #34b3e4; /* cerulean for text on black */
+      --rose: #ff2e7e;
+      --display: "Bricolage Grotesque", "Schibsted Grotesk", system-ui, sans-serif;
+      --text: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --wrap: 1240px;
+      --radius: 18px;
+    }
+    @view-transition { navigation: auto; }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.55 var(--text);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    ::selection { background: var(--rose); color: var(--ink); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--cerulean); outline-offset: 3px; }
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
+
+    /* ---------- Top bar ---------- */
+    .topbar { background: var(--ink); color: #cfcac0; font-size: 12.5px; }
+    .topbar .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; padding-bottom: 8px; }
+    .live { display: inline-flex; align-items: center; gap: 8px; color: var(--paper); font-weight: 500; }
+    .live i { width: 7px; height: 7px; border-radius: 50%; background: var(--rose); box-shadow: 0 0 0 0 rgba(255, 46, 126, .6); animation: ping 2s infinite; }
+    @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(255, 46, 126, .6); } 80%, 100% { box-shadow: 0 0 0 7px rgba(255, 46, 126, 0); } }
+
+    /* ---------- Header ---------- */
+    .header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+    .logo { display: inline-flex; align-items: center; gap: 12px; }
+    .logo-mark {
+      position: relative;
+      width: 40px; height: 40px; border-radius: 11px;
+      display: grid; place-items: center;
+      background: var(--ink); color: var(--paper);
+      font: 800 16px/1 var(--display); letter-spacing: -0.04em;
+    }
+    .logo-mark::after { content: ""; position: absolute; right: -3px; top: -3px; width: 11px; height: 11px; border-radius: 50%; background: var(--rose); border: 2px solid var(--paper); }
+    .logo-text { font: 800 26px/1 var(--display); letter-spacing: -0.035em; }
+    .logo-text span { color: var(--cerulean); }
+    .nav { display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: var(--paper-2); max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav button {
+      flex: none; white-space: nowrap;
+      cursor: pointer; border: 0; border-radius: 999px;
+      padding: 9px 16px;
+      background: transparent; color: var(--ink-soft);
+      font: 600 14px/1 var(--text);
+      transition: background .2s, color .2s;
+    }
+    .nav button:hover { color: var(--ink); }
+    .nav button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+    .nav .n { margin-left: 6px; font-weight: 500; opacity: .55; }
+
+    /* ---------- Ticker ---------- */
+    .ticker { display: flex; align-items: stretch; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); overflow: hidden; }
+    .ticker .label { flex: none; display: flex; align-items: center; gap: 8px; padding: 0 16px; background: var(--rose); color: var(--ink); font: 700 12px/1 var(--text); letter-spacing: .08em; text-transform: uppercase; }
+    .ticker .viewport { flex: 1; overflow: hidden; }
+    .ticker-track { display: flex; width: max-content; animation: scroll 70s linear infinite; }
+    .ticker:hover .ticker-track { animation-play-state: paused; }
+    .ticker a { display: inline-flex; align-items: center; gap: 22px; padding: 11px 0 11px 22px; font-size: 14px; font-weight: 500; white-space: nowrap; }
+    .ticker a::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--cerulean); }
+    .ticker a:hover { color: var(--cerulean); }
+    @keyframes scroll { to { transform: translateX(-50%); } }
+
+    /* ---------- Shared ---------- */
+    .tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      font: 700 12px/1 var(--text); letter-spacing: .08em; text-transform: uppercase;
+      color: var(--cerulean);
+    }
+    .tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: currentColor; }
+    .tag.c-rose { color: var(--rose); }
+    .tag.c-ink { color: var(--ink); }
+    .meta { font-size: 13.5px; color: var(--muted); }
+    .meta b { color: var(--ink-soft); font-weight: 600; }
+    .dark .meta { color: #8f8a82; }
+    .dark .meta b { color: #d8d3ca; }
+    .dark .tag { color: var(--cerulean-light); }
+    .dark .tag.c-rose { color: var(--rose); }
+    .dark .tag.c-ink { color: var(--paper); }
+
+    /* headline underline that slides in on hover */
+    .uline {
+      background-image: linear-gradient(var(--rose), var(--rose));
+      background-size: 0% 3px; background-position: 0 100%; background-repeat: no-repeat;
+      transition: background-size .4s cubic-bezier(.6, 0, .2, 1);
+      padding-bottom: 2px;
+    }
+    a:hover .uline, a:focus-visible .uline { background-size: 100% 3px; }
+
+    .media { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--paper-2); }
+    .media img {
+      position: absolute; inset: 0; z-index: 1;
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform .9s cubic-bezier(.2, .7, .2, 1);
+    }
+    a:hover .media img { transform: scale(1.05); }
+    /* Cover for stories without a picture */
+    .fallback { position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 18px; background: var(--cerulean); overflow: hidden; }
+    .fallback::before { content: ""; position: absolute; width: 70%; aspect-ratio: 1; right: -18%; top: -30%; border-radius: 50%; background: var(--rose); }
+    .fallback::after { content: ""; position: absolute; width: 38%; aspect-ratio: 1; left: 12%; top: 14%; border-radius: 50%; border: 3px solid var(--ink); }
+    .fallback span { position: relative; z-index: 1; font: 800 clamp(20px, 2.6vw, 32px)/1 var(--display); letter-spacing: -0.03em; color: var(--paper); }
+
+    .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+    .section-head h2 { margin: 0; font: 800 clamp(32px, 4.6vw, 56px)/0.95 var(--display); letter-spacing: -0.04em; }
+    .section-head p { margin: 0; color: var(--muted); font-size: 15px; }
+    .section-side { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; justify-content: flex-end; }
+    .see-all { font-weight: 600; font-size: 15px; white-space: nowrap; border-bottom: 2px solid var(--rose); padding-bottom: 2px; transition: color .2s; }
+    .see-all:hover { color: var(--rose); }
+
+    /* ---------- Lead story ---------- */
+    .lead { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: center; padding-top: 44px; padding-bottom: 56px; }
+    .lead .media { aspect-ratio: 4 / 3; border-radius: 24px; }
+    .kicker { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .kicker .top { padding: 6px 10px; border-radius: 6px; background: var(--ink); color: var(--paper); font: 700 11.5px/1 var(--text); letter-spacing: .08em; text-transform: uppercase; }
+    .lead h1 { margin: 0 0 18px; font: 800 clamp(34px, 4.4vw, 60px)/1.0 var(--display); letter-spacing: -0.04em; }
+    .lead p { margin: 0 0 22px; font-size: 19px; color: var(--ink-soft); }
+    .read-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; padding: 14px 22px; border-radius: 999px; background: var(--ink); color: var(--paper); font-weight: 600; font-size: 15px; transition: background .25s, color .25s; }
+    .read-link svg { transition: transform .25s; }
+    a:hover .read-link { background: var(--rose); color: var(--ink); }
+    a:hover .read-link svg { transform: translateX(4px); }
+
+    /* ---------- Latest (numbered) ---------- */
+    .latest { padding-bottom: 72px; }
+    .latest-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+    .latest-item { display: block; padding-top: 18px; border-top: 2px solid var(--ink); }
+    .latest-item .num { display: block; margin-bottom: 12px; font: 800 44px/1 var(--display); letter-spacing: -0.04em; color: var(--rose); }
+    .latest-item h3 { margin: 10px 0 10px; font: 700 19px/1.25 var(--display); letter-spacing: -0.02em; }
+
+    /* ---------- Category bands ---------- */
+    .band { padding: 72px 0; }
+    .band.dark { background: var(--ink); color: var(--paper); }
+    .band.dark .section-head p { color: #8f8a82; }
+    .band .section-head h2 .dot { display: inline-block; width: .32em; height: .32em; margin-left: .08em; border-radius: 50%; background: var(--cerulean); }
+    .band.dark .section-head h2 .dot { background: var(--rose); }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 28px; }
+    .card { display: block; }
+    .card .media { aspect-ratio: 16 / 10; margin-bottom: 18px; }
+    .card h3 { margin: 10px 0 10px; font: 700 23px/1.15 var(--display); letter-spacing: -0.025em; }
+    .card p { margin: 0 0 12px; font-size: 15.5px; color: var(--ink-soft); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .dark .card p { color: #b9b4ab; }
+    .dark .media { background: var(--ink-2); }
+
+    /* ---------- Article page ---------- */
+    .progress { position: fixed; top: 0; left: 0; height: 4px; width: 0; z-index: 20; background: var(--rose); }
+    .back { display: inline-flex; align-items: center; gap: 8px; margin-top: 28px; padding: 9px 16px; border-radius: 999px; background: var(--paper-2); font-size: 14px; font-weight: 600; transition: background .2s, color .2s; }
+    .back:hover { background: var(--ink); color: var(--paper); }
+    .post-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 52px; align-items: center; padding: 36px 0 56px; }
+    .post-head h1 { margin: 16px 0 26px; font: 800 clamp(36px, 4.8vw, 66px)/0.98 var(--display); letter-spacing: -0.045em; }
+    .byline { display: flex; align-items: center; gap: 12px; }
+    .avatar { width: 44px; height: 44px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--rose); color: var(--ink); font: 800 18px/1 var(--display); }
+    .byline strong { display: block; font-size: 15.5px; }
+    .post-head figure { margin: 0; }
+    .post-head .media { aspect-ratio: 4 / 3; border-radius: 24px; }
+    .post-head .media img { animation: kenburns 18s ease-out both; }
+    @keyframes kenburns { from { transform: scale(1.12); } to { transform: scale(1); } }
+    .credit { margin-top: 10px; font-size: 12.5px; color: var(--muted); text-align: right; }
+    .post-body { max-width: 720px; margin: 0 auto; padding: 8px 0 24px; border-top: 2px solid var(--ink); }
+    .story { margin: 36px 0 0; font-size: 23px; line-height: 1.6; color: var(--ink-2); }
+    .story::first-line { font-weight: 600; }
+    .source-card {
+      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+      margin-top: 44px; padding: 26px 28px;
+      border-radius: 22px; background: var(--ink); color: var(--paper);
+    }
+    .source-card small { display: block; margin-bottom: 4px; color: #8f8a82; font-size: 13px; }
+    .source-card strong { font: 800 26px/1.1 var(--display); letter-spacing: -0.03em; }
+    .source-card .host { color: var(--cerulean-light); font-size: 14px; }
+    .actions { display: flex; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 20px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+      border: 1.5px solid #4a4741; background: transparent; color: var(--paper);
+      font: 600 15px/1 var(--text);
+      transition: background .2s, color .2s, border-color .2s;
+    }
+    .btn:hover { border-color: var(--paper); }
+    .btn.primary { border-color: var(--rose); background: var(--rose); color: var(--ink); }
+    .btn.primary:hover { background: var(--paper); border-color: var(--paper); }
+    .disclaimer { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+    .keep { margin-top: 72px; }
+
+    /* ---------- States & footer ---------- */
+    .notice { max-width: 560px; margin: 72px auto; text-align: center; }
+    .notice strong { display: block; margin-bottom: 8px; font: 800 36px/1 var(--display); letter-spacing: -0.04em; }
+    .notice p { color: var(--muted); }
+    .sk { border-radius: var(--radius); background: var(--paper-2); animation: pulse 1.1s ease-in-out infinite alternate; }
+    @keyframes pulse { to { opacity: .45; } }
+    footer { background: var(--ink); color: var(--paper); overflow: hidden; border-top: 4px solid var(--rose); }
+    footer .wrap { padding-top: 56px; padding-bottom: 28px; }
+    .footer-word { margin: 0; font: 800 clamp(64px, 15.5vw, 210px)/0.82 var(--display); letter-spacing: -0.06em; white-space: nowrap; }
+    .footer-word span { color: var(--rose); }
+    .footer-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 36px; padding-top: 20px; border-top: 1px solid #2c2b29; color: #8f8a82; font-size: 14px; }
+    .spacer { height: 80px; }
+
+    .reveal { opacity: 0; transform: translateY(18px); animation: rise .8s cubic-bezier(.2, .7, .2, 1) forwards; }
+    @keyframes rise { to { opacity: 1; transform: none; } }
+
+    @media (max-width: 1100px) {
+      .header .wrap { flex-wrap: wrap; }
+      .nav { width: 100%; }
+    }
+    @media (max-width: 960px) {
+      .lead, .post-head { grid-template-columns: 1fr; gap: 28px; }
+      .lead { padding-top: 28px; }
+      .latest-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .post-head figure { order: -1; }
+    }
+    @media (max-width: 620px) {
+      body { font-size: 16px; }
+      .section-head { flex-direction: column; align-items: flex-start; }
+      .section-side { justify-content: flex-start; }
+      .topbar .date-long { display: none; }
+      .latest-grid, .grid { grid-template-columns: 1fr; }
+      .lead p { font-size: 17px; }
+      .band { padding: 56px 0; }
+      .story { font-size: 19px; }
+      .actions { width: 100%; }
+      .actions .btn { flex: 1; justify-content: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress" hidden></div>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span id="today"></span>
+      <span class="live"><i></i><span id="live-text">Live</span></span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap">
+      <a class="logo" href="/" aria-label="Tech News home">
+        <span class="logo-mark">TN</span>
+        <span class="logo-text">Tech News<span>.</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Sections"></nav>
+    </div>
+  </header>
+
+  <div class="ticker" id="ticker" hidden><span class="label">Latest</span><div class="viewport" id="ticker-viewport"></div></div>
+
+  <main id="app">
+    <div class="wrap lead">
+      <div class="sk" style="aspect-ratio:4/3"></div>
+      <div><div class="sk" style="height:18px;width:30%"></div><div class="sk" style="height:110px;margin-top:20px"></div></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="footer-word">Tech News<span>.</span></p>
+      <div class="footer-row"><span>The biggest stories in tech, science, entertainment &amp; music, as they break.</span><span>Summaries link to their original sources.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const app = document.getElementById("app");
+    const navEl = document.getElementById("nav");
+    const ticker = document.getElementById("ticker");
+    const liveText = document.getElementById("live-text");
+    const progress = document.getElementById("progress");
+    let allPosts = [];
+    let activeFilter = "all";
+
+    document.getElementById("today").innerHTML = (() => {
+      const d = new Date();
+      return `<span class="date-long">${d.toLocaleDateString(undefined, { weekday: "long" })}, </span>`
+        + d.toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" });
+    })();
+
+    // ---------- Helpers ----------
+
+    // Escape anything coming from JSON before putting it in the page.
+    function escapeHtml(value) {
+      return String(value == null ? "" : value)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    // Only allow http(s) links (blocks javascript: URLs).
+    function safeUrl(url) { return /^https?:\/\//i.test(url || "") ? url : "#"; }
+    function safeImage(url) { return /^https:\/\//i.test(url || "") ? url : ""; }
+    // Source summaries may contain HTML; render them as plain text.
+    function stripTags(text) {
+      return new DOMParser().parseFromString(String(text || ""), "text/html").body.textContent || "";
+    }
+    // "AI News & Artificial Intelligence | TechCrunch" -> "TechCrunch"
+    function shortSource(name) {
+      const parts = String(name || "").split(/\s+[|–—-]\s+/);
+      return parts[parts.length - 1].trim() || String(name || "");
+    }
+    function hostname(url) {
+      try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
+    }
+    function relativeTime(iso) {
+      const s = Math.round((Date.now() - new Date(iso).getTime()) / 1000);
+      if (isNaN(s)) return "";
+      if (s < 60) return "just now";
+      const m = Math.round(s / 60); if (m < 60) return m + " min ago";
+      const h = Math.round(m / 60); if (h < 24) return h + (h === 1 ? " hour ago" : " hours ago");
+      const d = Math.round(h / 24); return d + (d === 1 ? " day ago" : " days ago");
+    }
+    function absoluteTime(iso) {
+      const d = new Date(iso);
+      return isNaN(d) ? "" : d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    }
+    function readTime(text) { return Math.max(1, Math.round(String(text).split(/\s+/).length / 200)) + " min read"; }
+    function postLink(post) { return "/?slug=" + encodeURIComponent(post.id); }
+    const pad = (n) => String(n).padStart(2, "0");
+    const delay = (i) => `style="animation-delay:${Math.min(i, 8) * 70}ms"`;
+
+    // Categories in display order. Add one here (and in fetcher.py FEEDS) to create a section.
+    const CATEGORIES = {
+      ai:            { label: "AI",            title: "Artificial Intelligence", blurb: "Models, labs and the people building them.", color: "rose" },
+      tech:          { label: "Tech",          title: "Technology",              blurb: "Devices, software, security and the web.",  color: "cerulean" },
+      science:       { label: "Science",       title: "Science",                 blurb: "Discoveries, space and research.",          color: "cerulean" },
+      business:      { label: "Business",      title: "Business",                blurb: "Startups, markets and money.",              color: "ink" },
+      gaming:        { label: "Gaming",        title: "Gaming",                  blurb: "Games, studios and the industry.",          color: "rose" },
+      entertainment: { label: "Entertainment", title: "Entertainment",           blurb: "Film, TV and streaming.",                   color: "rose" },
+      music:         { label: "Music",         title: "Music",                   blurb: "Artists, releases and the industry.",       color: "cerulean" },
+    };
+    function category(key) {
+      return CATEGORIES[key] || { label: String(key || "News"), title: String(key || "News"), blurb: "", color: "cerulean" };
+    }
+
+    function tag(post) {
+      const c = category(post.category);
+      return `<span class="tag c-${c.color}">${escapeHtml(c.label)}</span>`;
+    }
+    function meta(post) {
+      return `<div class="meta"><b>${escapeHtml(shortSource(post.source_name))}</b> · `
+        + `<time datetime="${escapeHtml(post.created_at)}" title="${escapeHtml(absoluteTime(post.created_at))}">${escapeHtml(relativeTime(post.created_at))}</time></div>`;
+    }
+    // Picture, or a graphic cover with the publisher's name if there is none.
+    function media(post, eager) {
+      const src = safeImage(post.image);
+      const img = src
+        ? `<img src="${escapeHtml(src)}" alt="" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} referrerpolicy="no-referrer" data-cover>`
+        : "";
+      return `<div class="fallback"><span>${escapeHtml(shortSource(post.source_name))}</span></div>${img}`;
+    }
+    // If a publisher blocks the image, hide it so the fallback cover shows.
+    function wireImages() {
+      app.querySelectorAll("img[data-cover]").forEach((img) => {
+        const hide = () => { img.style.display = "none"; };
+        if (img.complete && img.naturalWidth === 0) hide();
+        else img.addEventListener("error", hide, { once: true });
+      });
+    }
+    const ARROW = `<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+    // ---------- Components ----------
+
+    function leadStory(post) {
+      return `<a class="wrap lead" href="${postLink(post)}">
+          <div class="media reveal">${media(post, true)}</div>
+          <div class="reveal" ${delay(1)}>
+            <div class="kicker"><span class="top">Top story</span>${tag(post)}</div>
+            <h1><span class="uline">${escapeHtml(post.headline)}</span></h1>
+            <p>${escapeHtml(stripTags(post.summary))}</p>
+            ${meta(post)}
+            <span class="read-link">Read the story ${ARROW}</span>
+          </div>
+        </a>`;
+    }
+    function latestItem(post, i) {
+      return `<a class="latest-item reveal" ${delay(i)} href="${postLink(post)}">
+          <span class="num">${pad(i + 1)}</span>
+          ${tag(post)}
+          <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
+          ${meta(post)}
+        </a>`;
+    }
+    function card(post, i) {
+      return `<a class="card reveal" ${delay(i)} href="${postLink(post)}">
+          <div class="media">${media(post)}</div>
+          ${tag(post)}
+          <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
+          <p>${escapeHtml(stripTags(post.summary))}</p>
+          ${meta(post)}
+        </a>`;
+    }
+    function band(title, subtitle, posts, dark, seeAllKey) {
+      if (!posts.length) return "";
+      const seeAll = seeAllKey ? `<a class="see-all" href="#${seeAllKey}">See all ${escapeHtml(category(seeAllKey).label)} →</a>` : "";
+      return `<section class="band ${dark ? "dark" : ""}">
+          <div class="wrap">
+            <div class="section-head"><h2>${escapeHtml(title)}<span class="dot"></span></h2><div class="section-side"><p>${escapeHtml(subtitle)}</p>${seeAll}</div></div>
+            <div class="grid">${posts.map(card).join("")}</div>
+          </div>
+        </section>`;
+    }
+
+    function renderNav() {
+      const count = (cat) => allPosts.filter((p) => p.category === cat).length;
+      const btn = (key, label, n) => `<button type="button" data-filter="${key}" aria-pressed="${activeFilter === key}">${escapeHtml(label)}<span class="n">${n}</span></button>`;
+      navEl.innerHTML = btn("all", "All", allPosts.length)
+        + Object.keys(CATEGORIES).map((key) => btn(key, CATEGORIES[key].label, count(key))).join("");
+      navEl.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+        const hash = b.dataset.filter === "all" ? "" : "#" + b.dataset.filter;
+        // On an article page, section buttons go back to the home page.
+        if (location.search) { location.href = "/" + hash; return; }
+        if (location.hash === hash) return;
+        if (hash) location.hash = hash;
+        else { history.pushState(null, "", "/"); showSection(); }
+      }));
+      const active = navEl.querySelector('[aria-pressed="true"]');
+      if (active) active.scrollIntoView({ block: "nearest", inline: "center" });
+    }
+
+    // The URL hash picks the section: /#music, /#gaming, ... (empty = all).
+    function showSection() {
+      const key = location.hash.slice(1);
+      activeFilter = CATEGORIES[key] ? key : "all";
+      renderNav();
+      renderHome();
+      window.scrollTo(0, 0);
+    }
+
+    function renderTicker() {
+      if (!allPosts.length) return;
+      const items = allPosts.slice(0, 12).map((p) => `<a href="${postLink(p)}">${escapeHtml(p.headline)}</a>`).join("");
+      document.getElementById("ticker-viewport").innerHTML = `<div class="ticker-track">${items}${items}</div>`; // doubled for a seamless loop
+      ticker.hidden = false;
+    }
+
+    // ---------- Pages ----------
+
+    function renderHome() {
+      const posts = activeFilter === "all" ? allPosts : allPosts.filter((p) => p.category === activeFilter);
+      if (!posts.length) {
+        app.innerHTML = `<div class="wrap notice"><strong>${allPosts.length ? "Nothing here yet" : "No stories yet"}</strong><p>New stories arrive as they break.</p></div><div class="spacer"></div>`;
+        return;
+      }
+      const [lead, ...rest] = posts;
+      const latest = rest.slice(0, 4);
+      const remaining = rest.slice(4);
+
+      let sections = "";
+      if (activeFilter === "all") {
+        // One section per category (up to 6 stories each), alternating black and paper.
+        let dark = true;
+        for (const key of Object.keys(CATEGORIES)) {
+          const inCat = remaining.filter((p) => p.category === key);
+          if (!inCat.length) continue;
+          const c = CATEGORIES[key];
+          sections += band(c.title, c.blurb, inCat.slice(0, 6), dark, inCat.length > 6 ? key : null);
+          dark = !dark;
+        }
+      } else {
+        sections = band("More in " + category(activeFilter).title, "Newest first.", remaining, true);
+      }
+
+      app.innerHTML = `
+        ${leadStory(lead)}
+        ${latest.length ? `<section class="wrap latest">
+            <div class="section-head"><h2>Latest</h2><p>As it happens</p></div>
+            <div class="latest-grid">${latest.map(latestItem).join("")}</div>
+          </section>` : ""}
+        ${sections}`;
+      wireImages();
+    }
+
+    function renderPost(post) {
+      document.title = post.headline + " — Tech News";
+      const summary = stripTags(post.summary);
+      const source = safeUrl(post.source_url);
+      const sourceName = shortSource(post.source_name);
+      const more = allPosts.filter((p) => p.id !== post.id).slice(0, 3);
+
+      app.innerHTML = `
+        <div class="wrap">
+          <a class="back" href="/">← All stories</a>
+          <header class="post-head">
+            <div class="reveal">
+              ${tag(post)}
+              <h1>${escapeHtml(post.headline)}</h1>
+              <div class="byline">
+                <span class="avatar">${escapeHtml(sourceName.charAt(0).toUpperCase())}</span>
+                <div><strong>${escapeHtml(sourceName)}</strong><span class="meta">${escapeHtml(absoluteTime(post.created_at))} · ${escapeHtml(readTime(summary))}</span></div>
+              </div>
+            </div>
+            <figure class="reveal" ${delay(1)}>
+              <div class="media">${media(post, true)}</div>
+              ${safeImage(post.image) ? `<figcaption class="credit">Image: ${escapeHtml(sourceName)}</figcaption>` : ""}
+            </figure>
+          </header>
+          <div class="post-body reveal" ${delay(2)}>
+            <p class="story">${escapeHtml(summary)}</p>
+            <div class="source-card">
+              <div><small>Read the full story on</small><strong>${escapeHtml(sourceName)}</strong>${hostname(source) ? `<div class="host">${escapeHtml(hostname(source))}</div>` : ""}</div>
+              <div class="actions">
+                <button class="btn" type="button" id="share">Share</button>
+                <a class="btn primary" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer">Read article ${ARROW}</a>
+              </div>
+            </div>
+            <p class="disclaimer">This is a short summary. All reporting belongs to ${escapeHtml(sourceName)}. Read the original for the complete story.</p>
+          </div>
+        </div>
+        ${band("Keep reading", "More from the last few hours.", more, true)}`;
+
+      // Share: native share sheet on phones, copy link elsewhere.
+      const shareBtn = document.getElementById("share");
+      shareBtn.addEventListener("click", async () => {
+        try {
+          if (navigator.share) await navigator.share({ title: post.headline, url: location.href });
+          else { await navigator.clipboard.writeText(location.href); shareBtn.textContent = "Copied ✓"; }
+        } catch (e) { /* user cancelled */ }
+        setTimeout(() => { shareBtn.textContent = "Share"; }, 1800);
+      });
+
+      // Reading progress bar
+      progress.hidden = false;
+      const onScroll = () => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        progress.style.width = (max > 0 ? (scrollY / max) * 100 : 100) + "%";
+      };
+      addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+      wireImages();
+    }
+
+    function renderError(title, message) {
+      app.innerHTML = `<div class="wrap notice reveal"><strong>${escapeHtml(title)}</strong><p>${escapeHtml(message)}</p><a class="back" href="/">← All stories</a></div><div class="spacer"></div>`;
+    }
+
+    // ---------- Start ----------
+
+    async function start() {
+      let feed;
+      try {
+        const response = await fetch("/feed.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        feed = await response.json();
+      } catch (err) {
+        liveText.textContent = "Offline";
+        renderError("Couldn't load the news", "Please try again in a moment.");
+        console.error(err);
+        return;
+      }
+
+      allPosts = Array.isArray(feed.posts) ? feed.posts : [];
+      if (feed.updated) liveText.textContent = "Live · updated " + relativeTime(feed.updated);
+      renderTicker();
+
+      const slug = new URLSearchParams(location.search).get("slug");
+      if (!slug) {
+        addEventListener("hashchange", showSection);
+        addEventListener("popstate", showSection);
+        showSection();
+        return;
+      }
+      renderNav();
+
+      // feed.json holds the latest 50; older posts are still in /posts/<id>.json.
+      let post = allPosts.find((p) => p.id === slug);
+      if (!post && /^[a-f0-9]{64}$/.test(slug)) {
+        try {
+          const response = await fetch(`/posts/${slug}.json`, { cache: "no-store" });
+          if (response.ok) post = await response.json();
+        } catch (err) { /* fall through to "not found" */ }
+      }
+      if (post) renderPost(post);
+      else renderError("Story not found", "It may have been removed, or the link is incomplete.");
+    }
+
+    start();
+  </script>
+</body>
+</html>
