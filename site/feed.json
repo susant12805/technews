@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-01T18:25:21.701104+00:00",
+  "updated": "2026-12-01T18:30:44.352555+00:00",
   "posts": [
+    {
+      "id": "7796d838d19118741e8becd45fde3a2678cb0b7fa46d94e010b08db74c9d30a7",
+      "created_at": "2026-12-01T18:30:44.352555+00:00",
+      "category": "ai",
+      "headline": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-e-Brief-cover.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7796d838d19118741e8becd45fde3a2678cb0b7fa46d94e010b08db74c9d30a7",
+      "source_title": "Securing the enterprise with AI detection and response",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "1c8a7979f7d76820afc09da9f2d3ac5febac55df606c49a9b9dc3010f4f3da69",
+      "created_at": "2026-12-01T18:30:44.350631+00:00",
+      "category": "tech",
+      "headline": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1c8a7979f7d76820afc09da9f2d3ac5febac55df606c49a9b9dc3010f4f3da69",
+      "source_title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "c7aa971cba49f1d392525ebe3b1cc037ea17e05701a4727c48c94ee66fd842f8",
+      "created_at": "2026-12-01T18:30:44.348664+00:00",
+      "category": "tech",
+      "headline": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+      "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system. The partnership will initially focus on streamlining audio-based interactions between a driver wearing Meta…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c7aa971cba49f1d392525ebe3b1cc037ea17e05701a4727c48c94ee66fd842f8",
+      "source_title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "4a5461ba127f89fbfedd7b88d1fd86d8be498ac5d03659a563e9ddbd0f4ae458",
+      "created_at": "2026-12-01T18:30:44.341982+00:00",
+      "category": "business",
+      "headline": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f2f/live/b603a640-ed38-11f1-bcdc-3d2bc943d843.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4a5461ba127f89fbfedd7b88d1fd86d8be498ac5d03659a563e9ddbd0f4ae458",
+      "source_title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10",
       "created_at": "2026-12-01T18:25:21.701104+00:00",
@@ -10,7 +66,10 @@
       "source_name": "Hacker News: Front Page",
       "source_url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
       "image": "https://weli.dev/images/social_card_bg_hu_656ba5a49c23f352.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "2ef6e3eb8a7ef0e79299300d6f5ee478bc2f8c0dbb543ac84a11a0fcaee1f03b",
@@ -21,7 +80,10 @@
       "source_name": "Variety",
       "source_url": "https://variety.com/2026/film/news/michael-caine-dead-dies-1236962103/",
       "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-53072718.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2ef6e3eb8a7ef0e79299300d6f5ee478bc2f8c0dbb543ac84a11a0fcaee1f03b"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2ef6e3eb8a7ef0e79299300d6f5ee478bc2f8c0dbb543ac84a11a0fcaee1f03b",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "76917a54d39979775158d644b150661dd7a19da4e48a48c95ddde959518cc5a4",
@@ -32,7 +94,10 @@
       "source_name": "Hacker News: Front Page",
       "source_url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
       "image": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=76917a54d39979775158d644b150661dd7a19da4e48a48c95ddde959518cc5a4"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=76917a54d39979775158d644b150661dd7a19da4e48a48c95ddde959518cc5a4",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "769e80ba1916236b8f8ee806562694b42b30bd096683872d71bc0c214f08a900",
@@ -54,7 +119,10 @@
       "source_name": "BBC News",
       "source_url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fa68750eab711b50862ac0f1c212611e2aa9179d245a8a2d6ff77b77752ce79e"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fa68750eab711b50862ac0f1c212611e2aa9179d245a8a2d6ff77b77752ce79e",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "80d45f56748b03f3f3eee223cce95d9d8ac8dd7f6855d5ac490852ef9cb838b4",
@@ -439,7 +507,10 @@
       "source_name": "Hacker News: Front Page",
       "source_url": "https://www.hetzner.com/ai/inference-api/",
       "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "803caca24be411c4bc4227c66620a23108f1168d9889f7de2d5a194d8591d052",
@@ -483,7 +554,10 @@
       "source_name": "Eurogamer.net Latest Articles Feed",
       "source_url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
       "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=60993635ad8fe931549ae305620214aa6871f90d3a18915e6b9c65b6ccdc4b80"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=60993635ad8fe931549ae305620214aa6871f90d3a18915e6b9c65b6ccdc4b80",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "c371b54c41d9f95d46252a9fbcf64a1f70ef335e4fa6637e6707c300a861b87c",
@@ -505,7 +579,10 @@
       "source_name": "The Verge",
       "source_url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bd31e26af4de2e84f3e42f315180a9ddc86122dc059282cc47f1ed71f18e5006"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bd31e26af4de2e84f3e42f315180a9ddc86122dc059282cc47f1ed71f18e5006",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "0c597bb3637d70306bc94e6cb71c8a4f0cffc411c2ba30ce1cdbd550bb721904",
@@ -582,7 +659,10 @@
       "source_name": "Polygon.com",
       "source_url": "https://www.polygon.com/dressmaker-impressions/",
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/dressmaker-purple-dress.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=51f2207efdef0f67f92796e924aed9230425673ff7c6045a552f716f03fea070"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=51f2207efdef0f67f92796e924aed9230425673ff7c6045a552f716f03fea070",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "ddd992cd573930a08038c5ebcd7cea48fdd5bcac48b6877161b30b237f4076bd",
@@ -681,7 +761,10 @@
       "source_name": "BBC News",
       "source_url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f7b72fdc559fb7776b2f503f19d6d9e670227d4679c1fb77c2a7824c119f1042"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f7b72fdc559fb7776b2f503f19d6d9e670227d4679c1fb77c2a7824c119f1042",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "08bf064b1b5b41bb752c743380cfa9bb44009dcb5b23cf4fcf2108f4e3fbc5ac",
@@ -824,7 +907,10 @@
       "source_name": "Polygon.com",
       "source_url": "https://www.polygon.com/hela-of-mice-and-magic-impressions/",
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/hela-of-mice-and-magic-wheelbarrow.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=234b70781782687c0c8cf1133744ce10f5e0c70137ee04d52f43852750efb362"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=234b70781782687c0c8cf1133744ce10f5e0c70137ee04d52f43852750efb362",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "11eef9d34d563ca29e7ee44c2331c7abdf17a5baeeafd66c1e5ef879713fdc3a",
@@ -835,7 +921,10 @@
       "source_name": "Variety",
       "source_url": "https://variety.com/2026/film/global/netflix-fined-italy-david-statue-penis-joke-6-underground-1236961703/",
       "image": "https://variety.com/wp-content/uploads/2026/12/david-ryan-reynolds.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=11eef9d34d563ca29e7ee44c2331c7abdf17a5baeeafd66c1e5ef879713fdc3a"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=11eef9d34d563ca29e7ee44c2331c7abdf17a5baeeafd66c1e5ef879713fdc3a",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "59d8992840575935ca1bccaa26cd01d1a784b374c2546e04c0af4a3ebe07e172",
@@ -934,7 +1023,10 @@
       "source_name": "Ars Technica",
       "source_url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6db22c0ed12a63b288272d79ab69586abb691355b599e7789d46c50b0d29bab0"
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6db22c0ed12a63b288272d79ab69586abb691355b599e7789d46c50b0d29bab0",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "c9c73bfea33d2e9f6b3fc27bc1a1da036337abb307405d4f0ee6ff589a585559",
@@ -956,7 +1048,10 @@
       "source_name": "Hacker News",
       "source_url": "https://cirg.org/statements/1/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=e6ef8a218293403a3a38b0996729d9e0fae0157084734035ce4fe84dc7322c20",
-      "image": null
+      "image": null,
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     },
     {
       "id": "812e6766f5b0989cbaef9e589edebbc857e42fe409f29b9f289e64673a802f9b",

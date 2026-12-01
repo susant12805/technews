@@ -253,7 +253,11 @@
     "b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10",
     "24778b3544eeb3f9b4cdafb000da4d040daf2a59d523583a9500cd44528157d7",
     "cffd466b68a8be74ba80fc421ae2073f51fdd62360e6a16d28b919c641cc1f2a",
-    "f16e3c38dfc38ebd1901d50d200441b6bdc4d9e65726a2fe2e5415bae6809cc7"
+    "f16e3c38dfc38ebd1901d50d200441b6bdc4d9e65726a2fe2e5415bae6809cc7",
+    "4a5461ba127f89fbfedd7b88d1fd86d8be498ac5d03659a563e9ddbd0f4ae458",
+    "c7aa971cba49f1d392525ebe3b1cc037ea17e05701a4727c48c94ee66fd842f8",
+    "1c8a7979f7d76820afc09da9f2d3ac5febac55df606c49a9b9dc3010f4f3da69",
+    "7796d838d19118741e8becd45fde3a2678cb0b7fa46d94e010b08db74c9d30a7"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -336,17 +340,21 @@
     "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
     "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
     "Michael Caine Dies at 93",
-    "Anthropic suspended us in the most critical time of the year"
+    "Anthropic suspended us in the most critical time of the year",
+    "Below-inflation public sector pay would be a 'disgrace', union says",
+    "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+    "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "Securing the enterprise with AI detection and response"
   ],
   "daily": {
     "2026-12-01": {
       "gaming": 15,
       "entertainment": 16,
-      "business": 10,
+      "business": 11,
       "music": 15,
       "science": 10,
-      "ai": 9,
-      "tech": 6
+      "ai": 10,
+      "tech": 8
     }
   }
 }
