@@ -1,6 +1,72 @@
 {
-  "updated": "2026-12-01T10:20:06.984946+00:00",
+  "updated": "2026-12-01T11:01:00.762978+00:00",
   "posts": [
+    {
+      "id": "1b51d121d5cce962b374c3a3cfd0b0d40142b07d1a4a1455aa8177daf32c31de",
+      "created_at": "2026-12-01T11:01:00.762978+00:00",
+      "category": "ai",
+      "headline": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell”…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1b51d121d5cce962b374c3a3cfd0b0d40142b07d1a4a1455aa8177daf32c31de"
+    },
+    {
+      "id": "51f2207efdef0f67f92796e924aed9230425673ff7c6045a552f716f03fea070",
+      "created_at": "2026-12-01T11:01:00.711779+00:00",
+      "category": "gaming",
+      "headline": "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
+      "summary": "Breakout Steam hit Dressmaker proves that left-field game concepts can lead to surprising design innovations.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/dressmaker-impressions/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/dressmaker-purple-dress.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=51f2207efdef0f67f92796e924aed9230425673ff7c6045a552f716f03fea070"
+    },
+    {
+      "id": "ddd992cd573930a08038c5ebcd7cea48fdd5bcac48b6877161b30b237f4076bd",
+      "created_at": "2026-12-01T11:01:00.711566+00:00",
+      "category": "entertainment",
+      "headline": "Megan G. Wells Teams With Finance & Strategy Veterans To Launch Unbranded",
+      "summary": "EXCLUSIVE: Showrunner and filmmaker Megan G. Wells is one of three players behind IP studio Unbranded, which they say “bridges Hollywood packaging with corporate brand financing.” The former Red Bull Media House exec producer has formed the company alongside Harvey Cossell, the…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/megan-g-wells-finance-strategy-veterans-launch-unbranded-1237235264/",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/Unbranded-execs-e1796050304419.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ddd992cd573930a08038c5ebcd7cea48fdd5bcac48b6877161b30b237f4076bd"
+    },
+    {
+      "id": "83bbf1549451442e253c38c2f1d154e23a989ee8202ee50eb00c9a01b7c233b4",
+      "created_at": "2026-12-01T11:01:00.711326+00:00",
+      "category": "entertainment",
+      "headline": "This Exec Helped Spearhead the ‘WandaVision’ Trilogy. Now She’s Championing AI-Hybrid Projects at This New Startup (EXCLUSIVE)",
+      "summary": "What does one do when they’ve helped round-out a critically acclaimed, Emmy-nominated television trilogy of Marvel CInematic Universe icons including the Scarlet Witch and Agatha Harkness with “VisionQuest,” a show about a synthezoid whose mind is filled with AI companions?…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/digital/news/marvel-wandavision-producer-mary-livanos-joins-ai-absurd-1236961440/",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Absurd-leaders.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=83bbf1549451442e253c38c2f1d154e23a989ee8202ee50eb00c9a01b7c233b4"
+    },
+    {
+      "id": "649232d8291769df0983665e8748defe83e1a1da4d025a7395e66555bf3fe76d",
+      "created_at": "2026-12-01T11:01:00.711056+00:00",
+      "category": "science",
+      "headline": "We could keep CO2 locked up by pumping fizzy water underground",
+      "summary": "Most large-scale carbon capture and storage systems rely on depleted gas fields or saline aquifers, but a UK start-up is dissolving carbon dioxide into saline water and pumping it underground instead",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322117814.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=649232d8291769df0983665e8748defe83e1a1da4d025a7395e66555bf3fe76d"
+    },
+    {
+      "id": "5a59f0da1bd720a71fde95ab6456e58380fae60fc4f8d82f3125b6848cd248d1",
+      "created_at": "2026-12-01T11:01:00.710559+00:00",
+      "category": "gaming",
+      "headline": "20 Years Later, 'Doctor Who' Editor Reveals Why 1 Scene Was Erased From Sci-Fi History",
+      "summary": "'The Satan Pit' extended cut is a major victory for Doctor Who, but according to Charlie Lowe, one scene almost didn't make the cut.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/doctor-who-extended-edition-deleted-scenes/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/doctor-who-danny-ten-rose.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a59f0da1bd720a71fde95ab6456e58380fae60fc4f8d82f3125b6848cd248d1"
+    },
     {
       "id": "ed3af0445b9f2440f85d80a20fbc44a982ebf1866979ac37c704a15d3c4717ee",
       "created_at": "2026-12-01T10:20:06.984946+00:00",
