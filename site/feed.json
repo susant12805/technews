@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=9eb7396f448f455ef9906c0a80ec8b198522eb1dbec86d60850d6fd7a7df48f5",
       "source_title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "अल्गोरिदम डिजे प्रो को ट्र्याकसेन्सले डिजेइङलाई अझ सहज बनाउँछ",
+      "summary_ne": "अल्गोरिदमको डिजे प्रो ६ मा आर्टिफिसियल इन्टेलिजेन्स (AI) मा आधारित थुप्रै नयाँ फिचरहरू थपिएका छन्, जसले तपाईंको लागि डिजेइङको काम समेत गर्न सक्छ। ट्र्याकसेन्सले तपाईंको स्थानीय रूपमा सेभ गरिएका वा एप्पल म्युजिक र स्पोटिफाइबाट स्ट्रिम गरिएका सबै गीतहरूको विश्लेषण गर्छ र व्यक्तिगत संगीतिक वाक्यांश तथा पदहरू पहिचान गर्न सक्छ..."
     },
     {
       "id": "1fc9d902cc71bf03503c4a7da3449ceaaff02d5dcf13da59479b8e2e5eecb307",
@@ -89,10 +91,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
       "post_url": "https://tech.susantgyawali.com.np/?slug=b2e297b851d6969d2b018c9b550bd0fefcd03851841e2c4512f79a49d0414d59",
       "source_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "ओपनएआईले च्याटजीपीटी प्लसमा 'डट्स' एजेन्ट सार्वजनिक गर्यो",
-      "summary_ne": "ओपनएआईले डट्सका लागि एउटा छुट्टै ट्याबसहित च्याटजीपीटी मोबाइल एपको डिजाइन पनि अपडेट गर्दैछ।"
+      "summary_ne": "ओपनएआईले डट्सका लागि एउटा छुट्टै ट्याबसहित च्याटजीपीटी मोबाइल एपको डिजाइन पनि अपडेट गर्दैछ।",
+      "hot_since": "2026-12-02T16:05:29.552704+00:00"
     },
     {
       "id": "056fa1be8b007179adb80b90d1ac4c47958496298b5db7dd0a8bae4003335278",
