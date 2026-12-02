@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-02T17:20:30.854579+00:00",
+  "updated": "2026-12-02T17:55:30.945546+00:00",
   "posts": [
+    {
+      "id": "77bb2a391de8856fd4e565f144b5e4ea88ba0b252b6ff6fcbb340363acbc476b",
+      "created_at": "2026-12-02T17:55:30.945546+00:00",
+      "category": "music",
+      "headline": "Foo Fighters Announce 2027 Take Cover Tour",
+      "summary": "फु फाइटर्सले उत्तर अमेरिका र युरोपभर 'टेक कभर' टुर तय गरेका छन्। यस टुरमा गार्बेज र पब्लिक इनेमी लगायतका कलाकारहरूको सहयोग रहनेछ।",
+      "source_name": "RSS: News",
+      "source_url": "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
+      "image": "https://media.pitchfork.com/photos/6b10381c621ddbfbc49fe105/master/pass/foo-fighters-2027-tour.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=77bb2a391de8856fd4e565f144b5e4ea88ba0b252b6ff6fcbb340363acbc476b",
+      "source_title": "Foo Fighters Plot 2027 Tour",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-02T17:55:30.945546+00:00"
+    },
     {
       "id": "f42a61d2e5988b74671b965f9c3fbc239deba8bc24edbd72a5612cde2765a165",
       "created_at": "2026-12-02T17:20:30.854579+00:00",
@@ -288,10 +303,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
       "post_url": "https://tech.susantgyawali.com.np/?slug=48e73841b742e24868596ea250b202a5c62c97b2c1e6c60ef1ce355c1d507aea",
       "source_title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एडब्लुएसले पहिलो पटक एन्थ्रोपिकको क्लाउडलाई अन-प्रिमाइसेस (आफ्नै डेटा सेन्टरमा) उपलब्ध गराउँदै",
-      "summary_ne": "एडब्लुएसको पूर्ण रूपमा व्यवस्थापन गरिएको एआई फ्याक्ट्रीज पूर्वाधारमा एउटा विकल्पको रूपमा उपलब्ध भएर, एन्थ्रोपिकले पहिलो पटक आफ्ना ग्राहकहरूको डेटा सेन्टरहरूमा क्लाउडलाई लैजाँदैछ।"
+      "summary_ne": "एडब्लुएसको पूर्ण रूपमा व्यवस्थापन गरिएको एआई फ्याक्ट्रीज पूर्वाधारमा एउटा विकल्पको रूपमा उपलब्ध भएर, एन्थ्रोपिकले पहिलो पटक आफ्ना ग्राहकहरूको डेटा सेन्टरहरूमा क्लाउडलाई लैजाँदैछ।",
+      "hot_since": "2026-12-02T17:55:25.152921+00:00"
     },
     {
       "id": "6c120223d771b73fa4e000095ce1ea32093688449b707c9ed3fd847e85e93e90",
@@ -2277,17 +2293,6 @@
       "source_url": "https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
       "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321138937.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=3691bd7e02f36d126ad4ee07e66f35719a3bdebf31a8a634a67f47bb1ead6dae"
-    },
-    {
-      "id": "9c2cfa9b806c65b8a2d3a31015ed356424af22294bfdc36fde82e41077770300",
-      "created_at": "2026-12-01T18:05:21.979297+00:00",
-      "category": "business",
-      "headline": "Khosla Ventures files to raise more than $6B across three new funds",
-      "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
-      "source_name": "Startups | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9c2cfa9b806c65b8a2d3a31015ed356424af22294bfdc36fde82e41077770300"
     }
   ]
 }
