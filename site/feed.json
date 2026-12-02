@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-02T15:30:38.979823+00:00",
+  "updated": "2026-12-02T15:35:25.337807+00:00",
   "posts": [
+    {
+      "id": "1fc9d902cc71bf03503c4a7da3449ceaaff02d5dcf13da59479b8e2e5eecb307",
+      "created_at": "2026-12-02T15:35:25.337807+00:00",
+      "category": "business",
+      "headline": "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
+      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1fc9d902cc71bf03503c4a7da3449ceaaff02d5dcf13da59479b8e2e5eecb307",
+      "source_title": "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
+      "created_at": "2026-12-02T15:35:25.295697+00:00",
+      "category": "tech",
+      "headline": "Objections to AI discussed on Hacker News",
+      "summary": "ह्याकर न्युजमा भएको हालैको छलफले कृत्रिम बौद्धिकताबारे विभिन्न आपत्ति र चिन्ताहरू प्रकाश पारेको छ। प्रयोगकर्ताहरूले एआई प्रविधिलाई घेरिरहेका चलिरहेका बहसहरूसँग सम्बन्धित दृष्टिकोण र लिङ्कहरू साझा गरेका छन्।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://eugenrochko.com/robots",
+      "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
+      "source_title": "Objections to \"AI\"",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-02T15:35:25.295697+00:00"
+    },
     {
       "id": "d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
       "created_at": "2026-12-02T15:30:38.979823+00:00",
@@ -2204,31 +2233,6 @@
       "source_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2261705846.jpg?w=840",
       "post_url": "https://tech.susantgyawali.com.np/?slug=2e90d8a4a2f792a83503870793895e9d12bdbff05ca3308d72fc767ebbf6c638"
-    },
-    {
-      "id": "284377c1a768d3a0c3d91aec1118a885b014da2f1fa5e2029298dd485adbb27a",
-      "created_at": "2026-12-01T15:41:19.713586+00:00",
-      "category": "ai",
-      "headline": "Huang defends China chip strategy, denies national security violations",
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=284377c1a768d3a0c3d91aec1118a885b014da2f1fa5e2029298dd485adbb27a"
-    },
-    {
-      "id": "8c5bc2f146f7b1006ae2e1e8f9b76bdfbb7883ecb3632898ead75e6c07bf736d",
-      "created_at": "2026-12-01T15:41:19.600691+00:00",
-      "category": "music",
-      "headline": "‘Sunrise on the Reaping’: Here’s How to Shop the Hunger Games Prequel Book Online",
-      "summary": "The box office success of The Hunger Games: Sunrise on the Reaping means more demand for the fifth book in series — now on sale for nearly 50% off its list price.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/product-recommendations/sunrise-on-the-reaping-hunger-games-how-to-buy-online-1235924552/",
-      "image": "https://www.billboard.com/wp-content/uploads/2025/03/The-Hunger-Games-Sunrise-on-the-Reaping-Book-Embed.jpg?w=942&amp;h=623&amp;crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8c5bc2f146f7b1006ae2e1e8f9b76bdfbb7883ecb3632898ead75e6c07bf736d",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T20:20:22.986869+00:00"
     }
   ]
 }
