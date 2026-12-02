@@ -620,7 +620,8 @@
     "80b27bc8a8a7251d4ca65c2399b567eacb5fbe735dd8f7c3453ed4080dab2df9",
     "679e4bcc40aad5e53e4d69dfd3e87080e787cf4db3ab8a0a5b7c71d5f3d7ec48",
     "c557f9efe51158772d7c33d9f0a0073ddb8169350175d14b2dd93e1efe5ae126",
-    "c69551d7fd4e208e3654c1f8d5dd63e13289304a90d1fa013d984e847574048b"
+    "c69551d7fd4e208e3654c1f8d5dd63e13289304a90d1fa013d984e847574048b",
+    "7a855a768ae00d4f14be3cae4af2471b5f1fba58eef65542371ab380f5d73f2e"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -857,7 +858,8 @@
     "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
     "Want to do your own peptide research? There’s a data problem",
     "What is the world actually like, if what we see is just our brain’s interpretations? part 4",
-    "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?"
+    "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?",
+    "What will AI’s powers of prediction do to our understanding of science?"
   ],
   "daily": {
     "2026-12-02": {
@@ -868,11 +870,11 @@
       "business": 8,
       "nepal": 17,
       "ai": 9,
-      "science": 16
+      "science": 17
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 161
+    "calls": 162
   }
 }
