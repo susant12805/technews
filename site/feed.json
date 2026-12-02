@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-02T00:45:25.644172+00:00",
+  "updated": "2026-12-02T00:50:26.252091+00:00",
   "posts": [
+    {
+      "id": "cbc2c755c53ff06a54b812230ca8ec894c7a8206e821f3a3ddf71a66702f8184",
+      "created_at": "2026-12-02T00:50:26.252091+00:00",
+      "category": "nepal",
+      "headline": "Design delay leaves Gulmi-Syangja bridge unfinished after 14 years",
+      "summary": "A decade-long wait for approval of a revised foundation design held up the Rs205.3 million project. The bridge is now 83 percent complete.",
+      "source_name": "The Kathmandu Post",
+      "source_url": "https://kathmandupost.com/national/2026/12/01/design-delay-leaves-gulmi-syangja-bridge-unfinished-after-14-years",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/RidiPakkiPul-1796125563.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cbc2c755c53ff06a54b812230ca8ec894c7a8206e821f3a3ddf71a66702f8184",
+      "source_title": "Design delay leaves Gulmi-Syangja bridge unfinished after 14 years",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "773151630d2812edbf57dd1879decfbe9ccde8ef99b92d5fec277a9e1e14cb28",
+      "created_at": "2026-12-02T00:50:25.296815+00:00",
+      "category": "nepal",
+      "headline": "Partly cloudy conditions expected today",
+      "summary": "KATHMANDU: The influence of a westerly wind is currently prevailing over the country, bringing partial cloud cover to parts of the Terai in Lumbini and Sudurpaschim provinces. The weather remains generally clear in other regions. According to the Department of Hydrology and…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/02/577683/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2025/11/Kathmndu-weather-5-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=773151630d2812edbf57dd1879decfbe9ccde8ef99b92d5fec277a9e1e14cb28",
+      "source_title": "Partly cloudy conditions expected today",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "019b4423fc9b0bdff1bbaf1fa9480d3310df27bf99d8b4817fc35b5fa1716576",
       "created_at": "2026-12-02T00:45:25.644172+00:00",
@@ -1976,28 +2004,6 @@
       "source_url": "https://deadline.com/2026/12/megan-g-wells-finance-strategy-veterans-launch-unbranded-1237235264/",
       "image": "https://deadline.com/wp-content/uploads/2026/11/Unbranded-execs-e1796050304419.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=ddd992cd573930a08038c5ebcd7cea48fdd5bcac48b6877161b30b237f4076bd"
-    },
-    {
-      "id": "83bbf1549451442e253c38c2f1d154e23a989ee8202ee50eb00c9a01b7c233b4",
-      "created_at": "2026-12-01T11:01:00.711326+00:00",
-      "category": "entertainment",
-      "headline": "This Exec Helped Spearhead the ‘WandaVision’ Trilogy. Now She’s Championing AI-Hybrid Projects at This New Startup (EXCLUSIVE)",
-      "summary": "What does one do when they’ve helped round-out a critically acclaimed, Emmy-nominated television trilogy of Marvel CInematic Universe icons including the Scarlet Witch and Agatha Harkness with “VisionQuest,” a show about a synthezoid whose mind is filled with AI companions?…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/digital/news/marvel-wandavision-producer-mary-livanos-joins-ai-absurd-1236961440/",
-      "image": "https://variety.com/wp-content/uploads/2026/11/Absurd-leaders.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=83bbf1549451442e253c38c2f1d154e23a989ee8202ee50eb00c9a01b7c233b4"
-    },
-    {
-      "id": "649232d8291769df0983665e8748defe83e1a1da4d025a7395e66555bf3fe76d",
-      "created_at": "2026-12-01T11:01:00.711056+00:00",
-      "category": "science",
-      "headline": "We could keep CO2 locked up by pumping fizzy water underground",
-      "summary": "Most large-scale carbon capture and storage systems rely on depleted gas fields or saline aquifers, but a UK start-up is dissolving carbon dioxide into saline water and pumping it underground instead",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601110-we-could-keep-co2-locked-up-by-pumping-fizzy-water-underground/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322117814.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=649232d8291769df0983665e8748defe83e1a1da4d025a7395e66555bf3fe76d"
     }
   ]
 }
