@@ -65,7 +65,18 @@ Every story must pass these basic filters to be published:
 | On topic | General feeds (The Verge, Ars Technica, Hacker News) must match a tech keyword |
 | Not a duplicate | Skipped if we already posted the same story, even from another outlet |
 | **LLM score** (only with a key) | The rewrite call also rates newsworthiness from 1 to 10. Stories below `LLM_MIN_SCORE` (6) are skipped. |
-| Volume caps | At most 6 posts per run, 2 per category per run, and 15 per category per day (breaking stories excepted) |
+| Volume caps | At most 6 posts per run, 2 per category per run, and 20 per category per day, spread evenly over the day so categories never go quiet by morning (breaking stories excepted) |
+
+## English / नेपाली (Nepali translation)
+
+Visitors can switch the whole site between **EN** and **नेपाली** using the switch in the top bar. The choice is remembered on their device, and `?lang=ne` links open in Nepali.
+
+- **How translations are made:** when a story is published, one Gemini call returns the English rewrite, the newsworthiness score **and** the Nepali headline and summary (`headline_ne`, `summary_ne` in the post JSON). The prompt translates only our own summary and forbids adding facts.
+- **Older posts:** each run also translates up to `TRANSLATE_PER_RUN` (4) recent posts that don't have Nepali yet, within the last `TRANSLATE_WINDOW_HOURS` (72).
+- **Free-tier safety:** at most `LLM_CALLS_PER_RUN` (8) calls per run and `LLM_DAILY_BUDGET` (200) per day, tracked in the state file. If Gemini answers "429 too many requests", the run stops calling it and falls back to English template posts. Nothing breaks.
+- **In Nepali mode:** menus, sections, dates and numbers are in Nepali (formatted by hand, because browsers often lack Nepali locale data). Translated stories show an "AI-translated" note. Untranslated ones show in English with a short explanation. Publisher names stay as they are.
+- **Setup:** create a key at https://aistudio.google.com (Get API key) and save it as the GitHub secret `LLM_API_KEY`. The model is set by `LLM_MODEL` in `publish.yml`.
+- The Chrome extension popup stays in English.
 
 ## Categories and sources
 

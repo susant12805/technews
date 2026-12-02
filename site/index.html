@@ -19,7 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&family=Noto+Sans+Devanagari:wght@400..800&display=swap" rel="stylesheet">
   <style>
     :root {
       /* Palette: paper + black ink, cerulean and neon rose */
@@ -33,8 +33,8 @@
       --cerulean: #007ba7;
       --cerulean-light: #34b3e4; /* cerulean for text on black */
       --rose: #ff2e7e;
-      --display: "Bricolage Grotesque", "Schibsted Grotesk", system-ui, sans-serif;
-      --text: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --display: "Bricolage Grotesque", "Noto Sans Devanagari", "Schibsted Grotesk", system-ui, sans-serif;
+      --text: "Schibsted Grotesk", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
       --wrap: 1240px;
       --radius: 18px;
     }
@@ -289,6 +289,19 @@
       *, *::before, *::after { animation: none !important; transition: none !important; }
       .reveal { opacity: 1; transform: none; }
     }
+
+    /* ---------- Language switch & Nepali typography ---------- */
+    .topbar-right { display: inline-flex; align-items: center; gap: 16px; }
+    .lang { display: inline-flex; padding: 2px; border-radius: 999px; background: #222; }
+    .lang button {
+      cursor: pointer; border: 0; border-radius: 999px; padding: 3px 10px;
+      background: transparent; color: #cfcac0; font: 600 12px/1.4 var(--text);
+    }
+    .lang button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
+    /* Devanagari has tall vowel marks above and below the line: give headings room. */
+    html[lang="ne"] h1, html[lang="ne"] h2, html[lang="ne"] h3 { line-height: 1.32; letter-spacing: 0; }
+    html[lang="ne"] .story, html[lang="ne"] .lead p { line-height: 1.8; }
+    .translated-note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
   </style>
 </head>
 <body>
@@ -297,7 +310,13 @@
   <div class="topbar">
     <div class="wrap">
       <span id="today"></span>
-      <span class="live"><i></i><span id="live-text">Live</span></span>
+      <span class="topbar-right">
+        <span class="lang" id="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="ne" lang="ne">नेपाली</button>
+        </span>
+        <span class="live"><i></i><span id="live-text">Live</span></span>
+      </span>
     </div>
   </div>
 
@@ -317,7 +336,7 @@
     </div>
   </header>
 
-  <div class="ticker" id="ticker" hidden><span class="label">Latest</span><div class="viewport" id="ticker-viewport"></div></div>
+  <div class="ticker" id="ticker" hidden><span class="label" id="ticker-label">Latest</span><div class="viewport" id="ticker-viewport"></div></div>
 
   <main id="app">
     <div class="wrap lead">
@@ -329,7 +348,7 @@
   <footer>
     <div class="wrap">
       <p class="footer-word">Tech News<span>.</span></p>
-      <div class="footer-row"><span>The biggest stories in tech, science, entertainment &amp; music, as they break.</span><span>Summaries link to their original sources.</span></div>
+      <div class="footer-row"><span id="foot-1">The biggest stories in tech, science, entertainment &amp; music, as they break.</span><span id="foot-2">Summaries link to their original sources.</span></div>
     </div>
   </footer>
 
@@ -341,12 +360,117 @@
     const progress = document.getElementById("progress");
     let allPosts = [];
     let activeFilter = "all";
+    let feedUpdated = null;
+    let currentPost = null;   // set on article pages, so a language switch can re-render it
 
-    document.getElementById("today").innerHTML = (() => {
+    // ---------- Language (English / Nepali) ----------
+    // Interface text lives here. Story headlines/summaries come translated from the
+    // automation (headline_ne / summary_ne); missing translations fall back to English.
+    const STRINGS = {
+      en: {
+        live: "Live", liveUpdated: (r) => `Live · updated ${r}`, offline: "Offline", tickerLabel: "Latest",
+        all: "All", hot: "Hot", topStory: "Top story", readStory: "Read the story",
+        latest: "Latest", asItHappens: "As it happens",
+        hotRightNow: "Hot right now", hotBlurb: "The stories everyone is talking about.",
+        seeAllHot: "See all hot stories →", seeAll: (l) => `See all ${l} →`,
+        moreIn: (t) => `More in ${t}`, newestFirst: "Newest first.",
+        nothingHere: "Nothing here yet", noStories: "No stories yet", arriveSoon: "New stories arrive as they break.",
+        nothingHot: "Nothing hot right now", hotSoon: "Stories appear here as soon as they start trending.",
+        allStories: "← All stories", readFullOn: "Read the full story on", share: "Share", copied: "Copied ✓",
+        readArticle: "Read article",
+        disclaimer: (s) => `This is a short summary. All reporting belongs to ${s}. Read the original for the complete story.`,
+        aiTranslated: "", notTranslated: "",
+        keepReading: "Keep reading", moreRecent: "More from the last few hours.",
+        image: (s) => `Image: ${s}`, minRead: (n) => `${n} min read`,
+        breaking: "Breaking", veryHot: "Very hot", hotLabel: "Hot", trendScore: (n) => `Trending score ${n}`,
+        couldntLoad: "Couldn't load the news", tryAgain: "Please try again in a moment.",
+        notFound: "Story not found", notFoundMsg: "It may have been removed, or the link is incomplete.",
+        foot1: "The biggest stories in tech, science, entertainment & music, as they break.",
+        foot2: "Summaries link to their original sources.",
+      },
+      ne: {
+        live: "लाइभ", liveUpdated: (r) => `लाइभ · ${r} अपडेट`, offline: "अफलाइन", tickerLabel: "ताजा",
+        all: "सबै", hot: "चर्चित", topStory: "मुख्य समाचार", readStory: "पूरा पढ्नुहोस्",
+        latest: "ताजा समाचार", asItHappens: "घटनासँगै",
+        hotRightNow: "अहिले चर्चित", hotBlurb: "सबैले चर्चा गरिरहेका समाचार।",
+        seeAllHot: "सबै चर्चित समाचार हेर्नुहोस् →", seeAll: (l) => `सबै ${l} समाचार हेर्नुहोस् →`,
+        moreIn: (t) => `${t}: थप समाचार`, newestFirst: "नयाँ पहिले।",
+        nothingHere: "यहाँ अहिले केही छैन", noStories: "अहिलेसम्म कुनै समाचार छैन", arriveSoon: "नयाँ समाचार आउनेबित्तिकै यहाँ देखिन्छ।",
+        nothingHot: "अहिले कुनै चर्चित समाचार छैन", hotSoon: "समाचार चर्चामा आउनेबित्तिकै यहाँ देखिन्छ।",
+        allStories: "← सबै समाचार", readFullOn: "पूरा समाचार पढ्नुहोस्", share: "सेयर", copied: "कपी भयो ✓",
+        readArticle: "मूल लेख पढ्नुहोस्",
+        disclaimer: (s) => `यो छोटो सारांश हो। सबै रिपोर्टिङ ${s} को हो। पूरा समाचारका लागि मूल लेख पढ्नुहोस्।`,
+        aiTranslated: "यो सारांश AI ले अंग्रेजीबाट अनुवाद गरेको हो।",
+        notTranslated: "यो समाचारको नेपाली अनुवाद अझै तयार भएको छैन, त्यसैले अंग्रेजीमा देखाइएको छ।",
+        keepReading: "थप पढ्नुहोस्", moreRecent: "पछिल्ला केही घण्टाका थप समाचार।",
+        image: (s) => `तस्बिर: ${s}`, minRead: (n) => `${n} मिनेट पढाइ`,
+        breaking: "ब्रेकिङ", veryHot: "अति चर्चित", hotLabel: "चर्चित", trendScore: (n) => `चर्चा स्कोर ${n}`,
+        couldntLoad: "समाचार लोड हुन सकेन", tryAgain: "केही बेरपछि फेरि प्रयास गर्नुहोस्।",
+        notFound: "समाचार भेटिएन", notFoundMsg: "यो हटाइएको हुन सक्छ, वा लिङ्क अपूर्ण छ।",
+        foot1: "प्रविधि, विज्ञान, मनोरञ्जन र सङ्गीतका ठूला समाचार, घटनासँगै।",
+        foot2: "सारांशहरू मूल स्रोतमा लिङ्क हुन्छन्।",
+      },
+    };
+
+    // ?lang=ne in the link wins, then the visitor's saved choice, then English.
+    function initialLang() {
+      const fromUrl = new URLSearchParams(location.search).get("lang");
+      if (fromUrl === "ne" || fromUrl === "en") return fromUrl;
+      try { const saved = localStorage.getItem("lang"); if (saved === "ne" || saved === "en") return saved; } catch (e) { /* storage blocked */ }
+      return "en";
+    }
+    let lang = initialLang();
+    const t = (key, ...args) => { const v = STRINGS[lang][key] ?? STRINGS.en[key]; return typeof v === "function" ? v(...args) : v; };
+    // Browsers often don't ship Nepali date/number formats, so Nepali is formatted by hand.
+    const NE_DIGITS = "०१२३४५६७८९";
+    const NE_MONTHS = ["जनवरी", "फेब्रुअरी", "मार्च", "अप्रिल", "मे", "जुन", "जुलाई", "अगस्ट", "सेप्टेम्बर", "अक्टोबर", "नोभेम्बर", "डिसेम्बर"];
+    const NE_DAYS = ["आइतबार", "सोमबार", "मङ्गलबार", "बुधबार", "बिहीबार", "शुक्रबार", "शनिबार"];
+    const neDigits = (text) => String(text).replace(/[0-9]/g, (d) => NE_DIGITS[d]);
+    const num = (n, digits = 1) => {
+      const text = String(Math.trunc(Number(n) || 0)).padStart(digits, "0");
+      return lang === "ne" ? neDigits(text) : text;
+    };
+    const two = (n) => String(n).padStart(2, "0");
+    // "Wednesday, December 2, 2026" / "बुधबार, डिसेम्बर २, २०२६"
+    function fullDate(d) {
+      if (lang === "ne") return `${NE_DAYS[d.getDay()]}, ${NE_MONTHS[d.getMonth()]} ${num(d.getDate())}, ${num(d.getFullYear())}`;
+      return d.toLocaleDateString("en", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+    }
+
+    // Story text in the chosen language (falls back to English if not translated yet).
+    const isTranslated = (post) => lang === "ne" && Boolean(post.headline_ne && post.summary_ne);
+    const headlineOf = (post) => (isTranslated(post) ? post.headline_ne : post.headline);
+    const summaryOf = (post) => (isTranslated(post) ? post.summary_ne : post.summary);
+
+    // Text outside the main area: date, live label, ticker label, footer, switch state.
+    function renderChrome() {
+      document.documentElement.lang = lang;
       const d = new Date();
-      return `<span class="date-long">${d.toLocaleDateString(undefined, { weekday: "long" })}, </span>`
-        + d.toLocaleDateString(undefined, { month: "long", day: "numeric", year: "numeric" });
-    })();
+      const [weekday, ...rest] = fullDate(d).split(", ");
+      document.getElementById("today").innerHTML =
+        `<span class="date-long">${escapeHtml(weekday)}, </span>${escapeHtml(rest.join(", "))}`;
+      liveText.textContent = feedUpdated ? t("liveUpdated", relativeTime(feedUpdated)) : t("live");
+      document.getElementById("ticker-label").textContent = t("tickerLabel");
+      document.getElementById("foot-1").textContent = t("foot1");
+      document.getElementById("foot-2").textContent = t("foot2");
+      document.querySelectorAll("#lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    }
+
+    function setLang(next) {
+      if (next === lang) return;
+      lang = next;
+      try { localStorage.setItem("lang", lang); } catch (e) { /* storage blocked: choice lasts for this page only */ }
+      // Keep the URL shareable: ?lang=ne in Nepali, no parameter in English.
+      const url = new URL(location.href);
+      if (lang === "ne") url.searchParams.set("lang", "ne"); else url.searchParams.delete("lang");
+      history.replaceState(null, "", url);
+      renderChrome();
+      renderNav();
+      renderTicker();
+      if (currentPost) renderPost(currentPost, true);
+      else if (allPosts.length) renderHome();
+    }
+    document.querySelectorAll("#lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
 
     // ---------- Helpers ----------
 
@@ -373,41 +497,64 @@
     function hostname(url) {
       try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return ""; }
     }
+    // "5 minutes ago" / "५ मिनेट अघि"
     function relativeTime(iso) {
       const s = Math.round((Date.now() - new Date(iso).getTime()) / 1000);
       if (isNaN(s)) return "";
+      const m = Math.round(s / 60), h = Math.round(m / 60), d = Math.round(h / 24);
+      if (lang === "ne") {
+        if (s < 60) return "भर्खरै";
+        if (m < 60) return `${num(m)} मिनेट अघि`;
+        if (h < 24) return `${num(h)} घण्टा अघि`;
+        return `${num(d)} दिन अघि`;
+      }
       if (s < 60) return "just now";
-      const m = Math.round(s / 60); if (m < 60) return m + " min ago";
-      const h = Math.round(m / 60); if (h < 24) return h + (h === 1 ? " hour ago" : " hours ago");
-      const d = Math.round(h / 24); return d + (d === 1 ? " day ago" : " days ago");
+      if (m < 60) return m + " min ago";
+      if (h < 24) return h + (h === 1 ? " hour ago" : " hours ago");
+      return d + (d === 1 ? " day ago" : " days ago");
     }
+    // "Dec 2, 5:35 AM" / "डिसेम्बर २, ०५:३५"
     function absoluteTime(iso) {
       const d = new Date(iso);
-      return isNaN(d) ? "" : d.toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+      if (isNaN(d)) return "";
+      if (lang === "ne") return `${NE_MONTHS[d.getMonth()]} ${num(d.getDate())}, ${neDigits(two(d.getHours()) + ":" + two(d.getMinutes()))}`;
+      return d.toLocaleString("en", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
     }
-    function readTime(text) { return Math.max(1, Math.round(String(text).split(/\s+/).length / 200)) + " min read"; }
+    function readTime(text) { return t("minRead", num(Math.max(1, Math.round(String(text).split(/\s+/).length / 200)))); }
     function postLink(post) { return "/?slug=" + encodeURIComponent(post.id); }
-    const pad = (n) => String(n).padStart(2, "0");
+    const pad = (n) => num(n, 2);
     const delay = (i) => `style="animation-delay:${Math.min(i, 8) * 70}ms"`;
 
     // Categories in display order. Add one here (and in fetcher.py FEEDS) to create a section.
     const CATEGORIES = {
-      nepal:         { label: "Nepal",         title: "Nepal",                   blurb: "Politics, economy and life across Nepal.",  color: "rose" },
-      ai:            { label: "AI",            title: "Artificial Intelligence", blurb: "Models, labs and the people building them.", color: "rose" },
-      tech:          { label: "Tech",          title: "Technology",              blurb: "Devices, software, security and the web.",  color: "cerulean" },
-      science:       { label: "Science",       title: "Science",                 blurb: "Discoveries, space and research.",          color: "cerulean" },
-      business:      { label: "Business",      title: "Business",                blurb: "Startups, markets and money.",              color: "ink" },
-      gaming:        { label: "Gaming",        title: "Gaming",                  blurb: "Games, studios and the industry.",          color: "rose" },
-      entertainment: { label: "Entertainment", title: "Entertainment",           blurb: "Film, TV and streaming.",                   color: "rose" },
-      music:         { label: "Music",         title: "Music",                   blurb: "Artists, releases and the industry.",       color: "cerulean" },
+      nepal:         { color: "rose",     en: ["Nepal", "Nepal", "Politics, economy and life across Nepal."],
+                                          ne: ["नेपाल", "नेपाल", "देशभरका राजनीति, अर्थतन्त्र र जनजीवन।"] },
+      ai:            { color: "rose",     en: ["AI", "Artificial Intelligence", "Models, labs and the people building them."],
+                                          ne: ["एआई", "आर्टिफिसियल इन्टेलिजेन्स", "मोडेल, प्रयोगशाला र तिनलाई बनाउने मानिसहरू।"] },
+      tech:          { color: "cerulean", en: ["Tech", "Technology", "Devices, software, security and the web."],
+                                          ne: ["प्रविधि", "प्रविधि", "उपकरण, सफ्टवेयर, सुरक्षा र इन्टरनेट।"] },
+      science:       { color: "cerulean", en: ["Science", "Science", "Discoveries, space and research."],
+                                          ne: ["विज्ञान", "विज्ञान", "खोज, अन्तरिक्ष र अनुसन्धान।"] },
+      business:      { color: "ink",      en: ["Business", "Business", "Startups, markets and money."],
+                                          ne: ["व्यापार", "व्यापार", "स्टार्टअप, बजार र अर्थ।"] },
+      gaming:        { color: "rose",     en: ["Gaming", "Gaming", "Games, studios and the industry."],
+                                          ne: ["गेमिङ", "गेमिङ", "खेल, स्टुडियो र उद्योग।"] },
+      entertainment: { color: "rose",     en: ["Entertainment", "Entertainment", "Film, TV and streaming."],
+                                          ne: ["मनोरञ्जन", "मनोरञ्जन", "चलचित्र, टिभी र स्ट्रिमिङ।"] },
+      music:         { color: "cerulean", en: ["Music", "Music", "Artists, releases and the industry."],
+                                          ne: ["सङ्गीत", "सङ्गीत", "कलाकार, नयाँ गीत र उद्योग।"] },
     };
     // Categories kept out of the global top story, Hot section, Latest row and ticker.
     // They have their own tab (and their own top story / hot stories inside it).
     const SEPARATE = new Set(["nepal"]);
     const mainPosts = () => allPosts.filter((p) => !SEPARATE.has(p.category));
 
+    // {label, title, blurb, color} for a category, in the current language.
     function category(key) {
-      return CATEGORIES[key] || { label: String(key || "News"), title: String(key || "News"), blurb: "", color: "cerulean" };
+      const c = CATEGORIES[key];
+      if (!c) return { label: String(key || "News"), title: String(key || "News"), blurb: "", color: "cerulean" };
+      const [label, title, blurb] = c[lang] || c.en;
+      return { label, title, blurb, color: c.color };
     }
 
     function tag(post) {
@@ -443,11 +590,11 @@
     // Hot = trending (scored by the automation from Google News, outlet coverage, HN, Google Trends).
     const isHot = (post) => post.hot === true;
     function hotBadge(post) {
-      return isHot(post) ? `<span class="hot-badge" title="Trending score ${Number(post.trend) || 0}">${FLAME}Hot</span>` : "";
+      return isHot(post) ? `<span class="hot-badge" title="${escapeHtml(t("trendScore", num(Number(post.trend) || 0)))}">${FLAME}${t("hotLabel")}</span>` : "";
     }
     function heat(post) {
       const score = Number(post.trend) || 0;
-      const label = score >= 6 ? "Breaking" : score >= 5 ? "Very hot" : "Hot";
+      const label = score >= 6 ? t("breaking") : score >= 5 ? t("veryHot") : t("hotLabel");
       const bars = Math.max(1, Math.min(5, Math.round(score / 2)));
       return `<div class="heat">${label}<span class="bars">${[1, 2, 3, 4, 5].map((n) => `<i class="${n <= bars ? "on" : ""}"></i>`).join("")}</span></div>`;
     }
@@ -460,11 +607,11 @@
       return `<a class="wrap lead" href="${postLink(post)}">
           <div class="media reveal">${media(post, true)}</div>
           <div class="reveal" ${delay(1)}>
-            <div class="kicker"><span class="top">Top story</span>${tag(post)}${hotBadge(post)}</div>
-            <h1><span class="uline">${escapeHtml(post.headline)}</span></h1>
-            <p>${escapeHtml(stripTags(post.summary))}</p>
+            <div class="kicker"><span class="top">${t("topStory")}</span>${tag(post)}${hotBadge(post)}</div>
+            <h1><span class="uline">${escapeHtml(headlineOf(post))}</span></h1>
+            <p>${escapeHtml(stripTags(summaryOf(post)))}</p>
             ${meta(post)}
-            <span class="read-link">Read the story ${ARROW}</span>
+            <span class="read-link">${t("readStory")} ${ARROW}</span>
           </div>
         </a>`;
     }
@@ -472,7 +619,7 @@
       return `<a class="latest-item reveal" ${delay(i)} href="${postLink(post)}">
           <span class="num">${pad(i + 1)}</span>
           ${tag(post)}${hotBadge(post)}
-          <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
+          <h3><span class="uline">${escapeHtml(headlineOf(post))}</span></h3>
           ${meta(post)}
         </a>`;
     }
@@ -480,14 +627,14 @@
       return `<a class="card reveal" ${delay(i)} href="${postLink(post)}">
           <div class="media">${media(post)}${hotBadge(post)}</div>
           ${tag(post)}
-          <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
-          <p>${escapeHtml(stripTags(post.summary))}</p>
+          <h3><span class="uline">${escapeHtml(headlineOf(post))}</span></h3>
+          <p>${escapeHtml(stripTags(summaryOf(post)))}</p>
           ${meta(post)}
         </a>`;
     }
     function band(title, subtitle, posts, dark, seeAllKey) {
       if (!posts.length) return "";
-      const seeAll = seeAllKey ? `<a class="see-all" href="#${seeAllKey}">See all ${escapeHtml(category(seeAllKey).label)} →</a>` : "";
+      const seeAll = seeAllKey ? `<a class="see-all" href="#${seeAllKey}">${escapeHtml(t("seeAll", category(seeAllKey).label))}</a>` : "";
       return `<section class="band ${dark ? "dark" : ""}">
           <div class="wrap">
             <div class="section-head"><h2>${escapeHtml(title)}<span class="dot"></span></h2><div class="section-side"><p>${escapeHtml(subtitle)}</p>${seeAll}</div></div>
@@ -498,10 +645,10 @@
 
     function hotCard(post, i) {
       return `<a class="hot-card reveal" ${delay(i)} href="${postLink(post)}">
-          <div class="media">${media(post)}<span class="rank">#${i + 1}</span></div>
+          <div class="media">${media(post)}<span class="rank">#${num(i + 1)}</span></div>
           <div class="body">
             ${tag(post)}
-            <h3><span class="uline">${escapeHtml(post.headline)}</span></h3>
+            <h3><span class="uline">${escapeHtml(headlineOf(post))}</span></h3>
             ${meta(post)}
             ${heat(post)}
           </div>
@@ -509,10 +656,10 @@
     }
     function hotBand(posts, showSeeAll) {
       if (!posts.length) return "";
-      const seeAll = showSeeAll ? `<a class="see-all" href="#hot">See all hot stories →</a>` : "";
+      const seeAll = showSeeAll ? `<a class="see-all" href="#hot">${t("seeAllHot")}</a>` : "";
       return `<section class="band hot">
           <div class="wrap">
-            <div class="section-head"><h2>${flameIcon}Hot right now<span class="dot"></span></h2><div class="section-side"><p>The stories everyone is talking about.</p>${seeAll}</div></div>
+            <div class="section-head"><h2>${flameIcon}${t("hotRightNow")}<span class="dot"></span></h2><div class="section-side"><p>${t("hotBlurb")}</p>${seeAll}</div></div>
             <div class="grid">${posts.map(hotCard).join("")}</div>
           </div>
         </section>`;
@@ -521,13 +668,13 @@
     function renderNav() {
       const count = (cat) => allPosts.filter((p) => p.category === cat).length;
       const btn = (key, label, n) => `<button type="button" data-filter="${key}" aria-pressed="${activeFilter === key}">${label}<span class="n">${n}</span></button>`;
-      navEl.innerHTML = btn("all", "All", allPosts.length)
-        + btn("hot", `${flameIcon}Hot`, mainPosts().filter(isHot).length)
-        + Object.keys(CATEGORIES).map((key) => btn(key, escapeHtml(CATEGORIES[key].label), count(key))).join("");
+      navEl.innerHTML = btn("all", t("all"), num(allPosts.length))
+        + btn("hot", `${flameIcon}${t("hot")}`, num(mainPosts().filter(isHot).length))
+        + Object.keys(CATEGORIES).map((key) => btn(key, escapeHtml(category(key).label), num(count(key)))).join("");
       navEl.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
         const hash = b.dataset.filter === "all" ? "" : "#" + b.dataset.filter;
         // On an article page, section buttons go back to the home page.
-        if (location.search) { location.href = "/" + hash; return; }
+        if (currentPost) { location.href = "/" + hash; return; }
         if (location.hash === hash) return;
         if (hash) location.hash = hash;
         else { history.pushState(null, "", "/"); showSection(); }
@@ -547,7 +694,7 @@
 
     function renderTicker() {
       if (!allPosts.length) return;
-      const items = mainPosts().slice(0, 12).map((p) => `<a href="${postLink(p)}">${escapeHtml(p.headline)}</a>`).join("");
+      const items = mainPosts().slice(0, 12).map((p) => `<a href="${postLink(p)}">${escapeHtml(headlineOf(p))}</a>`).join("");
       document.getElementById("ticker-viewport").innerHTML = `<div class="ticker-track">${items}${items}</div>`; // doubled for a seamless loop
       ticker.hidden = false;
     }
@@ -558,7 +705,7 @@
       if (activeFilter === "hot") return renderHot();
       const posts = activeFilter === "all" ? mainPosts() : allPosts.filter((p) => p.category === activeFilter);
       if (!posts.length) {
-        app.innerHTML = `<div class="wrap notice"><strong>${allPosts.length ? "Nothing here yet" : "No stories yet"}</strong><p>New stories arrive as they break.</p></div><div class="spacer"></div>`;
+        app.innerHTML = `<div class="wrap notice"><strong>${allPosts.length ? t("nothingHere") : t("noStories")}</strong><p>${t("arriveSoon")}</p></div><div class="spacer"></div>`;
         return;
       }
       // Top story = the hottest story from the last 12 hours; otherwise the newest.
@@ -581,12 +728,12 @@
           // Separate categories (Nepal) aren't in the top/Hot/Latest blocks, so draw from all their posts.
           const inCat = (SEPARATE.has(key) ? allPosts : remaining).filter((p) => p.category === key);
           if (!inCat.length) continue;
-          const c = CATEGORIES[key];
+          const c = category(key);
           sections += band(c.title, c.blurb, inCat.slice(0, 6), dark, inCat.length > 6 ? key : null);
           dark = !dark;
         }
       } else {
-        sections += band("More in " + category(activeFilter).title, "Newest first.", remaining, true);
+        sections += band(t("moreIn", category(activeFilter).title), t("newestFirst"), remaining, true);
       }
 
       // Order: top story, Hot band, Latest row, then category sections.
@@ -594,7 +741,7 @@
         ${leadStory(lead)}
         ${hotHtml}
         ${latest.length ? `<section class="wrap latest" style="padding-top:${hotHtml ? 72 : 0}px">
-            <div class="section-head"><h2>Latest</h2><p>As it happens</p></div>
+            <div class="section-head"><h2>${t("latest")}</h2><p>${t("asItHappens")}</p></div>
             <div class="latest-grid">${latest.map(latestItem).join("")}</div>
           </section>` : ""}
         ${sections}`;
@@ -605,7 +752,7 @@
     function renderHot() {
       const hot = mainPosts().filter(isHot).sort(byHeat);
       if (!hot.length) {
-        app.innerHTML = `<div class="wrap notice"><strong>Nothing hot right now</strong><p>Stories appear here as soon as they start trending.</p></div><div class="spacer"></div>`;
+        app.innerHTML = `<div class="wrap notice"><strong>${t("nothingHot")}</strong><p>${t("hotSoon")}</p></div><div class="spacer"></div>`;
         return;
       }
       const [lead, ...rest] = hot;
@@ -613,9 +760,12 @@
       wireImages();
     }
 
-    function renderPost(post) {
-      document.title = post.headline + " — Tech News";
-      const summary = stripTags(post.summary);
+    function renderPost(post, keepScroll) {
+      currentPost = post;
+      document.title = headlineOf(post) + " — Tech News";
+      const summary = stripTags(summaryOf(post));
+      // In Nepali mode: say whether this summary is an AI translation or still English.
+      const note = lang !== "ne" ? "" : isTranslated(post) ? t("aiTranslated") : t("notTranslated");
       const source = safeUrl(post.source_url);
       const sourceName = shortSource(post.source_name);
       const pool = SEPARATE.has(post.category) ? allPosts.filter((p) => p.category === post.category) : mainPosts();
@@ -623,11 +773,11 @@
 
       app.innerHTML = `
         <div class="wrap">
-          <a class="back" href="/">← All stories</a>
+          <a class="back" href="/">${t("allStories")}</a>
           <header class="post-head">
             <div class="reveal">
               ${tag(post)}${hotBadge(post)}
-              <h1>${escapeHtml(post.headline)}</h1>
+              <h1>${escapeHtml(headlineOf(post))}</h1>
               <div class="byline">
                 <span class="avatar">${escapeHtml(sourceName.charAt(0).toUpperCase())}</span>
                 <div><strong>${escapeHtml(sourceName)}</strong><span class="meta">${escapeHtml(absoluteTime(post.created_at))} · ${escapeHtml(readTime(summary))}</span></div>
@@ -635,31 +785,32 @@
             </div>
             <figure class="reveal" ${delay(1)}>
               <div class="media">${media(post, true)}</div>
-              ${safeImage(post.image) ? `<figcaption class="credit">Image: ${escapeHtml(sourceName)}</figcaption>` : ""}
+              ${safeImage(post.image) ? `<figcaption class="credit">${escapeHtml(t("image", sourceName))}</figcaption>` : ""}
             </figure>
           </header>
           <div class="post-body reveal" ${delay(2)}>
-            <p class="story">${escapeHtml(summary)}</p>
+            <p class="story"${lang === "ne" && !isTranslated(post) ? ' lang="en"' : ""}>${escapeHtml(summary)}</p>
+            ${note ? `<p class="translated-note">${note}</p>` : ""}
             <div class="source-card">
-              <div><small>Read the full story on</small><strong>${escapeHtml(sourceName)}</strong>${hostname(source) ? `<div class="host">${escapeHtml(hostname(source))}</div>` : ""}</div>
+              <div><small>${t("readFullOn")}</small><strong>${escapeHtml(sourceName)}</strong>${hostname(source) ? `<div class="host">${escapeHtml(hostname(source))}</div>` : ""}</div>
               <div class="actions">
-                <button class="btn" type="button" id="share">Share</button>
-                <a class="btn primary" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer">Read article ${ARROW}</a>
+                <button class="btn" type="button" id="share">${t("share")}</button>
+                <a class="btn primary" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer">${t("readArticle")} ${ARROW}</a>
               </div>
             </div>
-            <p class="disclaimer">This is a short summary. All reporting belongs to ${escapeHtml(sourceName)}. Read the original for the complete story.</p>
+            <p class="disclaimer">${escapeHtml(t("disclaimer", sourceName))}</p>
           </div>
         </div>
-        ${band("Keep reading", "More from the last few hours.", more, true)}`;
+        ${band(t("keepReading"), t("moreRecent"), more, true)}`;
 
       // Share: native share sheet on phones, copy link elsewhere.
       const shareBtn = document.getElementById("share");
       shareBtn.addEventListener("click", async () => {
         try {
-          if (navigator.share) await navigator.share({ title: post.headline, url: location.href });
-          else { await navigator.clipboard.writeText(location.href); shareBtn.textContent = "Copied ✓"; }
+          if (navigator.share) await navigator.share({ title: headlineOf(post), url: location.href });
+          else { await navigator.clipboard.writeText(location.href); shareBtn.textContent = t("copied"); }
         } catch (e) { /* user cancelled */ }
-        setTimeout(() => { shareBtn.textContent = "Share"; }, 1800);
+        setTimeout(() => { shareBtn.textContent = t("share"); }, 1800);
       });
 
       // Reading progress bar
@@ -670,11 +821,12 @@
       };
       addEventListener("scroll", onScroll, { passive: true });
       onScroll();
+      if (!keepScroll) window.scrollTo(0, 0);
       wireImages();
     }
 
     function renderError(title, message) {
-      app.innerHTML = `<div class="wrap notice reveal"><strong>${escapeHtml(title)}</strong><p>${escapeHtml(message)}</p><a class="back" href="/">← All stories</a></div><div class="spacer"></div>`;
+      app.innerHTML = `<div class="wrap notice reveal"><strong>${escapeHtml(title)}</strong><p>${escapeHtml(message)}</p><a class="back" href="/">${t("allStories")}</a></div><div class="spacer"></div>`;
     }
 
     // ---------- Start ----------
@@ -686,14 +838,16 @@
         if (!response.ok) throw new Error("HTTP " + response.status);
         feed = await response.json();
       } catch (err) {
-        liveText.textContent = "Offline";
-        renderError("Couldn't load the news", "Please try again in a moment.");
+        renderChrome();
+        liveText.textContent = t("offline");
+        renderError(t("couldntLoad"), t("tryAgain"));
         console.error(err);
         return;
       }
 
       allPosts = Array.isArray(feed.posts) ? feed.posts : [];
-      if (feed.updated) liveText.textContent = "Live · updated " + relativeTime(feed.updated);
+      feedUpdated = feed.updated || null;
+      renderChrome();
       renderTicker();
 
       const slug = new URLSearchParams(location.search).get("slug");
@@ -714,7 +868,7 @@
         } catch (err) { /* fall through to "not found" */ }
       }
       if (post) renderPost(post);
-      else renderError("Story not found", "It may have been removed, or the link is incomplete.");
+      else renderError(t("notFound"), t("notFoundMsg"));
     }
 
     start();

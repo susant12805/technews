@@ -11,6 +11,7 @@ Run with --dry-run to see every candidate's verdict and score without posting.
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 import sys
@@ -20,6 +21,7 @@ from pathlib import Path
 
 import trending
 from fetcher import fetch_candidates, page_image, relevant
+import generator
 from generator import build_post
 
 ROOT = Path(__file__).resolve().parent.parent  # repo root
@@ -36,9 +38,14 @@ FEED_SIZE = 150                # posts kept in feed.json (8 categories share it)
 MAX_AGE_HOURS = 12             # ignore stories older than this (keeps the site "breaking")
 MAX_POSTS_PER_RUN = 6          # safety cap per run
 MAX_PER_CATEGORY_PER_RUN = 2   # so one busy category can't take over a run
-DAILY_CAP_PER_CATEGORY = 15    # hard ceiling per category per UTC day
+DAILY_CAP_PER_CATEGORY = 20    # ceiling per category per UTC day (spread over the day, see paced())
 BREAKING_SCORE = 6             # stories this popular skip the daily cap (still max 6 per run)
 HOT_WINDOW_HOURS = 24          # posts this recent are re-scored and can still become hot
+# LLM (Gemini free tier) call budget. Each new post = 1 call (rewrite + score + Nepali).
+LLM_CALLS_PER_RUN = 8          # stays under the free tier's requests-per-minute limit
+LLM_DAILY_BUDGET = int(os.environ.get("LLM_DAILY_BUDGET") or 200)  # per UTC day
+TRANSLATE_PER_RUN = 4          # older posts translated per run (uses leftover budget)
+TRANSLATE_WINDOW_HOURS = 72    # only posts this recent get translated afterwards
 ITEMS_PER_FEED = 15            # recent items read per feed (more = better coverage detection)
 STATE_KEEP = 5000              # how many seen ids / titles to remember
 # Trending threshold and signal points live in trending.py.
@@ -57,6 +64,17 @@ LOW_VALUE_RE = re.compile(
 WATCH_CLIP_RE = re.compile(r"^\s*watch\b|\bwatch\s*$", re.IGNORECASE)
 
 
+def paced(daily_limit: int, now: datetime) -> int:
+    """How much of a daily limit may be used by now (UTC), so it lasts all day.
+
+    With runs every few minutes, a plain daily cap is used up by morning and the
+    rest of the day goes quiet. This allows the day's share up to the current
+    hour, plus one hour of headroom for bursts of news.
+    """
+    elapsed_minutes = now.hour * 60 + now.minute
+    return math.ceil(daily_limit * min(1.0, (elapsed_minutes + 60) / 1440))
+
+
 def write_json(path: Path, data) -> None:
     """Write JSON atomically (temp file + rename) so a crash never leaves half a file."""
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -73,7 +91,12 @@ def load_state() -> dict:
         data = {}
     if isinstance(data, list):  # older format was a plain list of ids
         data = {"seen": data}
-    return {"seen": data.get("seen", []), "titles": data.get("titles", []), "daily": data.get("daily", {})}
+    return {
+        "seen": data.get("seen", []),
+        "titles": data.get("titles", []),
+        "daily": data.get("daily", {}),
+        "llm": data.get("llm", {}),  # {"date": "YYYY-MM-DD", "calls": n}
+    }
 
 
 def is_duplicate(title: str, recent_titles: list[str]) -> bool:
@@ -134,12 +157,41 @@ def refresh_hot(fetched: list[dict], signals: dict, now: datetime) -> int:
     return changed
 
 
+def translate_missing(now: datetime) -> int:
+    """Add Nepali to recent posts that don't have it yet (newest first). Returns how many."""
+    posts = []
+    for path in POSTS_DIR.glob("*.json"):
+        try:
+            post = json.loads(path.read_text(encoding="utf-8"))
+            created = datetime.fromisoformat(post["created_at"])
+        except (ValueError, KeyError):
+            continue
+        if not post.get("headline_ne") and now - created <= timedelta(hours=TRANSLATE_WINDOW_HOURS):
+            posts.append((post["created_at"], path, post))
+    done = 0
+    for _, path, post in sorted(posts, key=lambda x: x[0], reverse=True)[:TRANSLATE_PER_RUN]:
+        if not generator.llm_available():
+            break
+        nepali = generator.translate(post["headline"], post["summary"])
+        if nepali:
+            post["headline_ne"], post["summary_ne"] = nepali
+            write_json(path, post)
+            done += 1
+    if done:
+        print(f"[main] translated {done} older posts to Nepali")
+    return done
+
+
 def main(dry_run: bool = False) -> int:
     now = datetime.now(timezone.utc)
     today = now.date().isoformat()
     state = load_state()
     seen = set(state["seen"])
     daily = Counter(state["daily"].get(today, {}))  # only today's counts are kept
+
+    # How many LLM calls this run may use: per-run cap, and what's left of today's budget.
+    llm_today = state["llm"].get("calls", 0) if state["llm"].get("date") == today else 0
+    generator.set_budget(max(0, min(LLM_CALLS_PER_RUN, paced(LLM_DAILY_BUDGET, now) - llm_today)))
 
     fetched = fetch_candidates(ITEMS_PER_FEED)
     signals = trending.fetch_signals()
@@ -178,7 +230,7 @@ def main(dry_run: bool = False) -> int:
             mark_seen(article)  # never reconsider rejected stories
             continue
         cat = article["category"]
-        over_daily = daily[cat] >= DAILY_CAP_PER_CATEGORY and article["trend"] < BREAKING_SCORE
+        over_daily = daily[cat] >= paced(DAILY_CAP_PER_CATEGORY, now) and article["trend"] < BREAKING_SCORE
         if this_run[cat] >= MAX_PER_CATEGORY_PER_RUN or over_daily:
             skipped["capped (retry next run)"] += 1
             continue  # not marked seen: it can still go out next run while fresh
@@ -204,6 +256,10 @@ def main(dry_run: bool = False) -> int:
         print(f"[main] posted [{cat}] ({label}) {post['headline']}")
 
     newly_hot = refresh_hot(fetched, signals, now)
+    translated = translate_missing(now)
+    state["llm"] = {"date": today, "calls": llm_today + generator.calls_used()}
+    if generator.calls_used():
+        print(f"[main] LLM calls: {generator.calls_used()} this run, {state['llm']['calls']}/{LLM_DAILY_BUDGET} today")
 
     state["seen"] = state["seen"][-STATE_KEEP:]
     state["titles"] = state["titles"][-300:]
@@ -212,12 +268,12 @@ def main(dry_run: bool = False) -> int:
 
     if skipped:
         print("[main] skipped: " + ", ".join(f"{n} {why}" for why, n in skipped.items()))
-    if not posted and not newly_hot:
+    if not posted and not newly_hot and not translated:
         print("[main] nothing new this run")
         return 0
     feed = rebuild_feed()
     hot_count = sum(1 for p in feed["posts"] if p.get("hot"))
-    print(f"[main] posted {len(posted)}, {newly_hot} became hot; feed.json has {len(feed['posts'])} ({hot_count} hot)")
+    print(f"[main] posted {len(posted)}, {newly_hot} became hot, {translated} translated; feed.json has {len(feed['posts'])} ({hot_count} hot)")
     return 0
 
 
