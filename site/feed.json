@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T21:50:32.641140+00:00",
+  "updated": "2026-12-02T22:01:14.538013+00:00",
   "posts": [
+    {
+      "id": "d67d6b0ca268bc5356ceb4c69de6c8f9caec93e8f70cc99b56bff01c1fe06d15",
+      "created_at": "2026-12-02T22:01:14.538013+00:00",
+      "category": "tech",
+      "headline": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "summary": "Nvidia has partnered with SpaceX to launch datacenters into space. The initiative marks a new collaboration between the two companies in orbital computing infrastructure.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "image": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d67d6b0ca268bc5356ceb4c69de6c8f9caec93e8f70cc99b56bff01c1fe06d15",
+      "headline_ne": "एनभिडियाले अन्तरिक्षमा डाटासेन्टर पठाउन स्पेसएक्ससँग साझेदारी गर्‍यो",
+      "summary_ne": "एनभिडियाले अन्तरिक्षमा डाटासेन्टरहरू प्रक्षेपण गर्न स्पेसएक्ससँग साझेदारी गरेको छ। यो पहलले कक्षीय कम्प्युटिङ पूर्वाधारमा दुई कम्पनीहरूबीच नयाँ सहकार्यको संकेत गरेको छ।",
+      "source_title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-02T22:01:14.538013+00:00"
+    },
     {
       "id": "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
       "created_at": "2026-12-02T21:50:32.641140+00:00",
@@ -2354,20 +2371,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-01T22:15:39.487208+00:00"
-    },
-    {
-      "id": "df997dde80897a4114f284d622f65fec3d33ba4ed8037872906fe7a190a8021f",
-      "created_at": "2026-12-01T20:21:32.271146+00:00",
-      "category": "ai",
-      "headline": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2151031610.jpeg?resize=1200,900",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=df997dde80897a4114f284d622f65fec3d33ba4ed8037872906fe7a190a8021f",
-      "source_title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
