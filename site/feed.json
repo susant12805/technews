@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T20:50:28.356332+00:00",
+  "updated": "2026-12-02T21:40:46.553460+00:00",
   "posts": [
+    {
+      "id": "46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
+      "created_at": "2026-12-02T21:40:46.553460+00:00",
+      "category": "business",
+      "headline": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
+      "source_title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "92c8a776335a37becf0ccd45bb195bde74e0ed6b48f684864eb38385ce4569ca",
       "created_at": "2026-12-02T20:50:28.356332+00:00",
@@ -2348,20 +2362,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-01T22:35:18.277808+00:00"
-    },
-    {
-      "id": "e4ca4d443567513ed1c29f14b50363a977dfa7258aa1470cf29138a5c5a5d595",
-      "created_at": "2026-12-01T19:20:46.729177+00:00",
-      "category": "tech",
-      "headline": "Wrapped 2026: the annual app recaps are back again",
-      "summary": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e4ca4d443567513ed1c29f14b50363a977dfa7258aa1470cf29138a5c5a5d595",
-      "source_title": "Wrapped 2026: the annual app recaps are back again",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
