@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T12:30:45.498314+00:00",
+  "updated": "2026-12-02T12:35:40.760892+00:00",
   "posts": [
+    {
+      "id": "866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba",
+      "created_at": "2026-12-02T12:35:40.760892+00:00",
+      "category": "business",
+      "headline": "Warren Buffett pledges over 99% of wealth to philanthropy",
+      "summary": "Warren Buffett, widely considered the world's most successful investor, has pledged to donate more than 99% of his fortune to philanthropic causes.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60cd/live/56dc2500-ee48-11f1-99a1-253766e7ad8b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba",
+      "headline_ne": "वारेन बफेटले आफ्नो ९९ प्रतिशतभन्दा बढी सम्पत्ति परोपकारी कार्यमा दिने प्रतिज्ञा गरे",
+      "summary_ne": "विश्वका सबैभन्दा सफल लगानीकर्ता मानिने वारेन बफेटले आफ्नो सम्पत्तिको ९९ प्रतिशतभन्दा बढी हिस्सा परोपकारी कार्यहरूका लागि दान गर्ने प्रतिबद्धता जनाएका छन्।",
+      "source_title": "Where will Warren Buffett's billions go?",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
       "created_at": "2026-12-02T12:30:45.498314+00:00",
@@ -2167,17 +2183,6 @@
       "source_url": "https://www.rollingstone.com/music/music-news/fuerza-regida-legal-war-rancho-humilde-jop-sony-1235666240/",
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/11/fuerza-regida-rancho-humilde.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
       "post_url": "https://tech.susantgyawali.com.np/?slug=2fc848859302827a7027b1c5f3e44e84b76f3e39769420194177fd94f9bd54f1"
-    },
-    {
-      "id": "c13f7e55aa568d5095b9d7fbec04c2be1dd3ad9c95a1f13147f85daf994ef6e9",
-      "created_at": "2026-12-01T12:34:20.553457+00:00",
-      "category": "music",
-      "headline": "Bonnie Raitt Announces 2027 “The Tide Will Rise” Tour With Bruce Hornsby",
-      "summary": "The blues guitarist hits stages with her frequent collaborator in New York, Boston, Philadelphia, and more. Bonnie Raitt Announces 2027 “The Tide Will Rise” Tour With Bruce Hornsby Travis Bland",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/11/bonnie-raitt-2027-the-tide-will-rise-tour/",
-      "image": "https://consequence.net/wp-content/uploads/2026/11/Bonnie-Raitt-and-Bruce-Hornsby.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c13f7e55aa568d5095b9d7fbec04c2be1dd3ad9c95a1f13147f85daf994ef6e9"
     }
   ]
 }

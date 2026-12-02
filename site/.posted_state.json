@@ -524,7 +524,8 @@
     "d832e4bfa4fb1034ee71711339ac3c00d7bcf2dd63b818c7b48afb71cd53c6c7",
     "96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
     "0a21c9c08ca7a2be44bd0039e5afba1cef347e07b51008c09a374e776baa87ad",
-    "731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52"
+    "731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
+    "866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -723,7 +724,8 @@
     "Will Congress hunt Jensen Huang for sport?",
     "2026 was a bumper year for tech films. But which ones should you actually watch?",
     "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode"
+    "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "Where will Warren Buffett's billions go?"
   ],
   "daily": {
     "2026-12-02": {
@@ -731,7 +733,7 @@
       "music": 15,
       "gaming": 15,
       "tech": 10,
-      "business": 6,
+      "business": 7,
       "nepal": 15,
       "ai": 1,
       "science": 3
@@ -739,6 +741,6 @@
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 113
+    "calls": 114
   }
 }
