@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T05:05:26.158164+00:00",
+  "updated": "2026-12-02T05:50:32.820011+00:00",
   "posts": [
+    {
+      "id": "3e405e1fa12376f45d73d72c03e72d39fa0a56d8b856453805e75c7be5cc11fa",
+      "created_at": "2026-12-02T05:50:32.820011+00:00",
+      "category": "business",
+      "headline": "Republicans accuse Nvidia CEO Jensen Huang of evasiveness in hearing",
+      "summary": "Nvidia CEO Jensen Huang was questioned by lawmakers for about 12 hours regarding the events surrounding his brief departure from the company. Republicans stated that Huang was evasive and showed wilful blindness in a Chinese spy scandal.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3e405e1fa12376f45d73d72c03e72d39fa0a56d8b856453805e75c7be5cc11fa",
+      "headline_ne": "रिपब्लिकनहरूले एनभिडियाका सीईओ जेन्सेन ह्वाङ सुनुवाइमा छक्कछक्का भएको आरोप लगाए",
+      "summary_ne": "एनभिडियाका सीईओ जेन्सेन ह्वाङ कम्पनीबाट उनको छोटो समयको प्रस्थानको कारण बनेका घटनाहरूबारे करिब १२ घण्टासम्म सांसदहरूको प्रश्नको सामना गरेका थिए। रिपब्लिकनहरूले ह्वाङ सुनुवाइमा छक्कछक्का भएको र चिनियाँ जासुस काण्डमा जानाजानी आँखा चिम्लिएको बताएका छन्।",
+      "source_title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "844fe6b2203b831e28837aecdffda00faf9d6a44cf39bf7f1e17b0fea93c05c2",
       "created_at": "2026-12-02T05:05:26.158164+00:00",
@@ -76,7 +92,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=5a132e4368908f3ae93be5605dc14ec874b91717d5f95817d445774caf58d1a1",
       "source_title": "NZ-India series drawn as rain washes out second Test",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "वर्षाका कारण दोस्रो टेस्ट रोकिएपछि न्युजिल्यान्ड-भारत सिरिज बराबरी",
+      "summary_ne": "क्रिस्टचर्च, डिसेम्बर २: न्युजिल्यान्ड र भारतबीचको दोस्रो क्रिकेट टेस्ट वर्षाका कारण बराबरीमा टुंगिएको छ र सिरिज ०-..."
     },
     {
       "id": "9dd96e6a3e8f59d7ef32fb4ac3bc16ed94a900ab11f9ad404b9d4656511866ec",
@@ -90,7 +108,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=9dd96e6a3e8f59d7ef32fb4ac3bc16ed94a900ab11f9ad404b9d4656511866ec",
       "source_title": "NKorean leader meets Xi",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "उत्तर कोरियाली नेता र सीबीच भेटवार्ता",
+      "summary_ne": "बेइजिङ, डिसेम्बर २: उत्तर कोरियाली नेता किम जोङ उनले मङ्गलवार बेइजिङमा भव्य स्वागत प्राप्त गरे र राष्ट्रपति सीसँग भेटवार्ता गरे।"
     },
     {
       "id": "9fc1a91b02fe043cf6dca07220eeb7dc94dc8d01a00c3b4c644bd91293392d77",
@@ -104,7 +124,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=9fc1a91b02fe043cf6dca07220eeb7dc94dc8d01a00c3b4c644bd91293392d77",
       "source_title": "Natural beauty and culture draw tourists to Suntale, Bhojpur",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "प्राकृतिक सौन्दर्य र संस्कृतिले भोजपुरको सुन्तलेतर्फ आकर्षित गरे पर्यटक",
+      "summary_ne": "भोजपुर: प्राकृतिक सौन्दर्य, हिमालको मनमोहक दृश्य र समृद्ध सांस्कृतिक विविधताका कारण भोजपुरको सुन्तले आन्तरिक पर्यटकका लागि आकर्षक गन्तव्य बनेको छ। जिल्ला सदरमुकाम नजिकै अवस्थित यस क्षेत्रमा अवलोकनका लागि आउने आगन्तुकहरूको सङ्ख्या बढ्दै गएको छ।"
     },
     {
       "id": "626a4bcc12cf950a9fbd0704dcd0a598db3747a47385a60e659a3e8da3431499",
@@ -2031,20 +2053,6 @@
       "source_url": "https://deadline.com/2026/12/jimmy-mulville-exec-chairman-hat-trick-1237236799/",
       "image": "https://deadline.com/wp-content/uploads/2021/09/Derry-Girls-2.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=2f9694aa7ca60712f5a880573efcaf2262e64f8282846e15f1b5d7d9f27690c5"
-    },
-    {
-      "id": "60993635ad8fe931549ae305620214aa6871f90d3a18915e6b9c65b6ccdc4b80",
-      "created_at": "2026-12-01T12:28:05.115868+00:00",
-      "category": "gaming",
-      "headline": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
-      "summary": "While Warhammer 40,000: Dawn of War 4 doesn't get its general release until 3rd December, players who opted for its more expensive Commander Edition are already playing the real-time strategy game. And there are enough of them that this latest instalment has already set a new…",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
-      "image": "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=60993635ad8fe931549ae305620214aa6871f90d3a18915e6b9c65b6ccdc4b80",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     }
   ]
 }
