@@ -611,7 +611,16 @@
     "bd1a12d953ed11ebd1d7a53b26ac5f2d09386e58c97560c21ca0135dc6a60384",
     "bd846d9f6228d947f8044d558fefdf5fbcf1b967e319453fa2693effffb24e1d",
     "c787108bd49e3f21683b88fbc1c376d17eb1c7016d9e7917dfa5b42788aa4abf",
-    "94c74f3b1c72f204217709e70ec90bf104c9960c3a5afd4a6f108373ca15c98e"
+    "94c74f3b1c72f204217709e70ec90bf104c9960c3a5afd4a6f108373ca15c98e",
+    "a375849f9e9dde378183da6109d906c48707f84255c239c5a9085857d7e80466",
+    "4d1f2f9d30bd79b91c974bf71263e8df92e34431bf7176775451b1fa489dd84e",
+    "81c361bd8be7f6f2b61b07382a57b02773181d84260e7bb0c2591c4b8b35f05d",
+    "b36a3e58dc23c1cec14c2fa2436f926eb32f6aed2b0c2ff29f43c3e6bfc224b0",
+    "de152c50eb3fe3f5e0c3448b117d8bdf3c2f58878e0cb457f1dc8b1132d2b3e0",
+    "80b27bc8a8a7251d4ca65c2399b567eacb5fbe735dd8f7c3453ed4080dab2df9",
+    "679e4bcc40aad5e53e4d69dfd3e87080e787cf4db3ab8a0a5b7c71d5f3d7ec48",
+    "c557f9efe51158772d7c33d9f0a0073ddb8169350175d14b2dd93e1efe5ae126",
+    "c69551d7fd4e208e3654c1f8d5dd63e13289304a90d1fa013d984e847574048b"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -842,22 +851,28 @@
     "Tom Gauld on a winter migration",
     "We have a new Bond. Could his next mission be stopping the fridge hackers?",
     "This week’s new questions",
-    "Why don’t dogs look up when a low-flying plane passes overhead? part 8"
+    "Why don’t dogs look up when a low-flying plane passes overhead? part 8",
+    "‘Hunting Wives’ Season 3 Casts Felicity Huffman",
+    "Foreign Secretary urges ambassadors to prioritise national interests",
+    "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+    "Want to do your own peptide research? There’s a data problem",
+    "What is the world actually like, if what we see is just our brain’s interpretations? part 4",
+    "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?"
   ],
   "daily": {
     "2026-12-02": {
-      "entertainment": 16,
+      "entertainment": 17,
       "music": 17,
-      "gaming": 16,
-      "tech": 16,
+      "gaming": 17,
+      "tech": 17,
       "business": 8,
-      "nepal": 16,
+      "nepal": 17,
       "ai": 9,
-      "science": 14
+      "science": 16
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 160
+    "calls": 161
   }
 }
