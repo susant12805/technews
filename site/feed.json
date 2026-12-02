@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T20:40:35.080706+00:00",
+  "updated": "2026-12-02T20:50:28.356332+00:00",
   "posts": [
+    {
+      "id": "92c8a776335a37becf0ccd45bb195bde74e0ed6b48f684864eb38385ce4569ca",
+      "created_at": "2026-12-02T20:50:28.356332+00:00",
+      "category": "ai",
+      "headline": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=92c8a776335a37becf0ccd45bb195bde74e0ed6b48f684864eb38385ce4569ca",
+      "source_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d7a4a1e1febff055c3406f02f20f56332038460e2d73d31373502b5f22e0198c",
       "created_at": "2026-12-02T20:40:35.080706+00:00",
@@ -2332,20 +2346,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/apple-music-replay.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=e4ca4d443567513ed1c29f14b50363a977dfa7258aa1470cf29138a5c5a5d595",
       "source_title": "Wrapped 2026: the annual app recaps are back again",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "52f9516406a61f47ce15c2d291cfd153ae06da9ca11e935fe6e47700413e9f00",
-      "created_at": "2026-12-01T19:15:37.821921+00:00",
-      "category": "nepal",
-      "headline": "Headmaster dies in motorcycle accident in Bardiya",
-      "summary": "BARDIYA: A school headmaster has died after being hit by a motorcycle in Dakshinbhakari, Badhaiyatal Rural Municipality-4, Bardiya. The deceased has been identified as Tilak Budha of Bansgadhi Municipality-3. According to Police Inspector Birendra Bohara of the District Police…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/01/577677/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/06/motorcycle-accident-bike-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=52f9516406a61f47ce15c2d291cfd153ae06da9ca11e935fe6e47700413e9f00",
-      "source_title": "Headmaster dies in motorcycle accident in Bardiya",
       "trend": 0,
       "hot": false
     }
