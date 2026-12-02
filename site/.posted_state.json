@@ -533,7 +533,10 @@
     "37f9dc7d072a1114414b5cf06fd5a940b899b6520976f389e50ea91fad390338",
     "d94ed2518c62e2d5b2848c6c1475f17dd5f0744483f5ed0aaf2126c1feb96d07",
     "7106374290161853888a1179534e1c72cb3b48a036eb9c4e01c50ca49d0f769e",
-    "349d35f6d7ad2ac1909eddbb73a201805b972763cbcc152af3a19608d55a829e"
+    "349d35f6d7ad2ac1909eddbb73a201805b972763cbcc152af3a19608d55a829e",
+    "a9378ddb05f35164422a2d87920890762020537f7d39468e784c61a26e7583f3",
+    "eb890834b9db8071e77c42b31dfd439751c7d9c4a03092395012c3d13938e790",
+    "155d82526fe9c0d3458940f1b361f5afc0f0c941f3082893d87f8044e3e234f2"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -734,22 +737,25 @@
     "CellGemma – Model built to help accelerate discovery of new cancer therapies",
     "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
     "Where will Warren Buffett's billions go?",
-    "GPU chips could be vital for quantum computing as well as AI"
+    "GPU chips could be vital for quantum computing as well as AI",
+    "Spotify Wrapped 2026 ships you with your favorite artists",
+    "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents"
   ],
   "daily": {
     "2026-12-02": {
       "entertainment": 15,
       "music": 15,
       "gaming": 15,
-      "tech": 10,
+      "tech": 11,
       "business": 7,
       "nepal": 15,
-      "ai": 1,
+      "ai": 3,
       "science": 4
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 117
+    "calls": 118
   }
 }
