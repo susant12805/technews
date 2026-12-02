@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T12:25:22.371311+00:00",
+  "updated": "2026-12-02T12:30:45.498314+00:00",
   "posts": [
+    {
+      "id": "731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
+      "created_at": "2026-12-02T12:30:45.498314+00:00",
+      "category": "tech",
+      "headline": "Google Updates Search With New Favorites Feature for Preferred Websites",
+      "summary": "गुगलले सर्च, डिस्कभर, एआई मोड र टप स्टोरीजमा प्रयोगकर्ताका मनपर्ने वेबसाइटहरूबाट बढी सामग्री देखाउन नयाँ फेभरेट फिचरसहितको सर्च अपडेट सार्वजनिक गर्दैछ। यो परिवर्तनले प्रकाशकहरूलाई उनीहरूका सामग्री एआई सर्च फिचरमा कति पटक देखा परेका छन् भनेर ट्र्याक गर्न पनि मद्दत गर्दछ।",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
+      "source_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
       "created_at": "2026-12-02T12:25:22.371311+00:00",
@@ -2164,20 +2178,6 @@
       "source_url": "https://consequence.net/2026/11/bonnie-raitt-2027-the-tide-will-rise-tour/",
       "image": "https://consequence.net/wp-content/uploads/2026/11/Bonnie-Raitt-and-Bruce-Hornsby.jpg?quality=80",
       "post_url": "https://tech.susantgyawali.com.np/?slug=c13f7e55aa568d5095b9d7fbec04c2be1dd3ad9c95a1f13147f85daf994ef6e9"
-    },
-    {
-      "id": "25f7eb02da8367dac0946d9b5248354ea77d310c2c3dc9f28c52cd787748fb14",
-      "created_at": "2026-12-01T12:34:20.552712+00:00",
-      "category": "music",
-      "headline": "Jon Landau Remembers U2’s Manager Paul McGuinness: ‘We Should Have Put Him in the Hall of Fame’",
-      "summary": "Bruce Springsteen manager paid tribute to McGuinness, who died at age 75 on Monday",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/u2-manager-paul-mcguinness-jon-landau-tribute-1235666659/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/11/Paul-McGuinness.png?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=25f7eb02da8367dac0946d9b5248354ea77d310c2c3dc9f28c52cd787748fb14",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-02T04:20:22.935008+00:00"
     }
   ]
 }
