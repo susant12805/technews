@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-02T14:31:32.244601+00:00",
+  "updated": "2026-12-02T14:35:27.454573+00:00",
   "posts": [
+    {
+      "id": "b2e297b851d6969d2b018c9b550bd0fefcd03851841e2c4512f79a49d0414d59",
+      "created_at": "2026-12-02T14:35:27.454573+00:00",
+      "category": "ai",
+      "headline": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b2e297b851d6969d2b018c9b550bd0fefcd03851841e2c4512f79a49d0414d59",
+      "source_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "056fa1be8b007179adb80b90d1ac4c47958496298b5db7dd0a8bae4003335278",
+      "created_at": "2026-12-02T14:35:27.310854+00:00",
+      "category": "tech",
+      "headline": "OpenAI just dropped the cost of Dots by $80 a month",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=056fa1be8b007179adb80b90d1ac4c47958496298b5db7dd0a8bae4003335278",
+      "source_title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "48e73841b742e24868596ea250b202a5c62c97b2c1e6c60ef1ce355c1d507aea",
       "created_at": "2026-12-02T14:31:32.244601+00:00",
@@ -2189,31 +2217,6 @@
       "source_url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=bc2cfe2027d34e06e1bbe6f812699e4b6379e1740d31470078ffb834946616f5"
-    },
-    {
-      "id": "3256ac0cba533b94e30d610c10fcf091b081995ab3f77ff0f2b850f4bd505020",
-      "created_at": "2026-12-01T15:41:19.599140+00:00",
-      "category": "gaming",
-      "headline": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
-      "summary": "Yesterday, Rockstar pushed out GTA 6's biggest update yet . The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S - but the most headline-catching fix related to a sneaky first-person mode players had managed to…",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
-      "image": "https://assetsio.gnwcdn.com/Pink-Growler-dog-drawing.png?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3256ac0cba533b94e30d610c10fcf091b081995ab3f77ff0f2b850f4bd505020",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-02T04:35:19.050017+00:00"
-    },
-    {
-      "id": "d86ce54d3e7ddeb8dd3a9e56a4391c7828eba21fe0897e3989b63c413b0b8f43",
-      "created_at": "2026-12-01T15:41:19.598427+00:00",
-      "category": "music",
-      "headline": "Loathe Announce Spring 2027 North American Tour",
-      "summary": "The outing features support from Lip Critic, Truck Violence, and bucki sugar. Loathe Announce Spring 2027 North American Tour Langdon Hickman",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/loathe-spring-2027-north-amercan-tour/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Loathe_2027AllDates.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d86ce54d3e7ddeb8dd3a9e56a4391c7828eba21fe0897e3989b63c413b0b8f43"
     }
   ]
 }
