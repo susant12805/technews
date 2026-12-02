@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-02T09:55:26.126363+00:00",
+  "updated": "2026-12-02T12:00:52.609191+00:00",
   "posts": [
+    {
+      "id": "85d69edc80416622806a03ae0df7e203abf75f29580236180d17169559f60b7a",
+      "created_at": "2026-12-02T12:00:52.609191+00:00",
+      "category": "science",
+      "headline": "2026 was a bumper year for tech films. But which ones should you actually watch?",
+      "summary": "From You Can See Everything to The Social Reckoning, it has been an unexpectedly tech-heavy year at the movies. But how many have anything novel to say about Silicon Valley, asks Bethan Ackerley",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601223-2026-was-a-bumper-year-for-tech-films-but-which-ones-should-you-actually-watch/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321875744.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=85d69edc80416622806a03ae0df7e203abf75f29580236180d17169559f60b7a",
+      "source_title": "2026 was a bumper year for tech films. But which ones should you actually watch?",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "0834003b9a9c3910ead5b3a13c2bca700c985de93af94d3ae31c13165ce66f4c",
+      "created_at": "2026-12-02T12:00:52.607858+00:00",
+      "category": "tech",
+      "headline": "Silicon Valley pursues the Great Man theory through Nvidia CEO Jensen Huang",
+      "summary": "Silicon Valley is focusing on the Great Man theory of company value through Nvidia CEO Jensen Huang. This strategic move could provide entertainment as developments unfold.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0834003b9a9c3910ead5b3a13c2bca700c985de93af94d3ae31c13165ce66f4c",
+      "headline_ne": "सिलिकन भ्यालीले एनभिडियाका सीईओ जेन्सेन हुआङमार्फत ग्रेट म्यान सिद्धान्त पछ्याउँदै",
+      "summary_ne": "सिलिकन भ्यालीले एनभिडियाका सीईओ जेन्सेन हुआङमार्फत कम्पनीको मूल्यसम्बन्धी ग्रेट म्यान सिद्धान्तलाई पछ्याइरहेको छ। यो रणनीतिक कदमले घटनाक्रम विकसित हुँदै जाँदा मनोरञ्जन प्रदान गर्न सक्छ।",
+      "source_title": "Will Congress hunt Jensen Huang for sport?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "38241f8adddb75a617ffd784b4a9337751246e44a5416bb8fedc3b5d89b356bf",
       "created_at": "2026-12-02T09:55:26.126363+00:00",
@@ -2141,28 +2171,6 @@
       "source_url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=43ab6fe77e8e7e0d6dbd48d2db1f1026295d3a655db82681adc9348af22ea266"
-    },
-    {
-      "id": "a0137e56a3606f29e62d0f4e076f9bcaa8f85f5dcf1b8efa34df7d8d745a42f0",
-      "created_at": "2026-12-01T12:34:20.452021+00:00",
-      "category": "gaming",
-      "headline": "Avengers: Doomsday Is Officially Coming to Fortnite",
-      "summary": "Fortnite Infinite Season 1 kicks off with an Lego Odyssey x Avengers: Doomsday collaboration.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/fortnite-lego-odyssey-avengers-doomsday/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/dr-doom-avengers-fortnite.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a0137e56a3606f29e62d0f4e076f9bcaa8f85f5dcf1b8efa34df7d8d745a42f0"
-    },
-    {
-      "id": "e21241e915158416f6a8cac315584b020169de9c0446c5e0be25732862b2502c",
-      "created_at": "2026-12-01T12:34:20.451543+00:00",
-      "category": "gaming",
-      "headline": "Valve Cancels Steam Next Fest, Leaving Game Developers Scrambling",
-      "summary": "Valve's cancellation of the Steam Next Fest disrupts indie developer plans for the future.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/valve-cancels-steam-next-fest/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/steam-personal-calendar.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e21241e915158416f6a8cac315584b020169de9c0446c5e0be25732862b2502c"
     }
   ]
 }
