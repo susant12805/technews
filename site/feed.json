@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-02T12:00:52.609191+00:00",
+  "updated": "2026-12-02T12:25:22.371311+00:00",
   "posts": [
+    {
+      "id": "96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
+      "created_at": "2026-12-02T12:25:22.371311+00:00",
+      "category": "tech",
+      "headline": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "https://deepmind.google/models/gemma/cellgemma/ https://news.ycombinator.com/item?id=50726701",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://deepmind.google/models/gemma/cellgemma/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
+      "source_title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-02T12:25:22.371311+00:00"
+    },
     {
       "id": "85d69edc80416622806a03ae0df7e203abf75f29580236180d17169559f60b7a",
       "created_at": "2026-12-02T12:00:52.609191+00:00",
@@ -2163,17 +2178,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-02T04:20:22.935008+00:00"
-    },
-    {
-      "id": "43ab6fe77e8e7e0d6dbd48d2db1f1026295d3a655db82681adc9348af22ea266",
-      "created_at": "2026-12-01T12:34:20.453211+00:00",
-      "category": "science",
-      "headline": "Nor’easter Churns Atlantic Waters",
-      "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=43ab6fe77e8e7e0d6dbd48d2db1f1026295d3a655db82681adc9348af22ea266"
     }
   ]
 }
