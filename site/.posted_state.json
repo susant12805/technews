@@ -548,7 +548,9 @@
     "484e4b7f9cf2a478f06e7c528a503493b62b4d1e0ab8b1b7b24dba63a74c2f5f",
     "6c120223d771b73fa4e000095ce1ea32093688449b707c9ed3fd847e85e93e90",
     "5c4671c5bbeb539cfc0c8a8961250384099c012f250d34f3b3513d24b470587e",
-    "c50385de4d96e5bab0df3c583739862006f1bfbeaa676c700485e38216e69efe"
+    "c50385de4d96e5bab0df3c583739862006f1bfbeaa676c700485e38216e69efe",
+    "ebefef5f4d1fb6e521c5850c68eb013ff92b3fc79dac2a25381d6981babf5ef3",
+    "48e73841b742e24868596ea250b202a5c62c97b2c1e6c60ef1ce355c1d507aea"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -754,7 +756,8 @@
     "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
     "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
     "Motional goes driverless in Las Vegas",
-    "‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons"
+    "‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons",
+    "AWS is making Anthropic Claude available on-premises for the first time"
   ],
   "daily": {
     "2026-12-02": {
@@ -764,12 +767,12 @@
       "tech": 11,
       "business": 7,
       "nepal": 15,
-      "ai": 4,
+      "ai": 5,
       "science": 5
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 129
+    "calls": 130
   }
 }

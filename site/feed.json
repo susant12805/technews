@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T14:00:44.696539+00:00",
+  "updated": "2026-12-02T14:31:32.244601+00:00",
   "posts": [
+    {
+      "id": "48e73841b742e24868596ea250b202a5c62c97b2c1e6c60ef1ce355c1d507aea",
+      "created_at": "2026-12-02T14:31:32.244601+00:00",
+      "category": "ai",
+      "headline": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=48e73841b742e24868596ea250b202a5c62c97b2c1e6c60ef1ce355c1d507aea",
+      "source_title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6c120223d771b73fa4e000095ce1ea32093688449b707c9ed3fd847e85e93e90",
       "created_at": "2026-12-02T14:00:44.696539+00:00",
@@ -2200,17 +2214,6 @@
       "source_url": "https://consequence.net/2026/12/loathe-spring-2027-north-amercan-tour/",
       "image": "https://consequence.net/wp-content/uploads/2026/12/Loathe_2027AllDates.jpg?quality=80",
       "post_url": "https://tech.susantgyawali.com.np/?slug=d86ce54d3e7ddeb8dd3a9e56a4391c7828eba21fe0897e3989b63c413b0b8f43"
-    },
-    {
-      "id": "ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a",
-      "created_at": "2026-12-01T15:41:04.516846+00:00",
-      "category": "tech",
-      "headline": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-      "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where lawmakers will question him over the national security…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a"
     }
   ]
 }
