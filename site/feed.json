@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-02T18:05:25.985459+00:00",
+  "updated": "2026-12-02T18:10:28.840069+00:00",
   "posts": [
+    {
+      "id": "c787108bd49e3f21683b88fbc1c376d17eb1c7016d9e7917dfa5b42788aa4abf",
+      "created_at": "2026-12-02T18:10:28.840069+00:00",
+      "category": "science",
+      "headline": "Why don’t dogs look up when a low-flying plane passes overhead? part 8",
+      "summary": "This question was posed as part of New Scientist’s Last Word series, in which readers give scientific answers to each other’s questions. Here’s what our readers had to say",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601232-why-dont-dogs-look-up-when-a-low-flying-plane-passes-overhead-part-8/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_304354522_731e0f.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c787108bd49e3f21683b88fbc1c376d17eb1c7016d9e7917dfa5b42788aa4abf",
+      "source_title": "Why don’t dogs look up when a low-flying plane passes overhead? part 8",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "bd846d9f6228d947f8044d558fefdf5fbcf1b967e319453fa2693effffb24e1d",
+      "created_at": "2026-12-02T18:10:28.839011+00:00",
+      "category": "science",
+      "headline": "This week’s new questions",
+      "summary": "How might an extraterrestrial intelligence alert other sentient beings of their existence? And why do most dogs become distressed when they hear fireworks but not in other equally noisy environments?",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601233-this-weeks-new-questions-374/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321801943.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bd846d9f6228d947f8044d558fefdf5fbcf1b967e319453fa2693effffb24e1d",
+      "source_title": "This week’s new questions",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dc6396d70dc622bed089eb71ac122e728634f61aa75d57241ccea06fe9079063",
       "created_at": "2026-12-02T18:05:25.985459+00:00",
@@ -2274,34 +2302,6 @@
       "trend": 7,
       "hot": true,
       "hot_since": "2026-12-01T18:30:40.132443+00:00"
-    },
-    {
-      "id": "76917a54d39979775158d644b150661dd7a19da4e48a48c95ddde959518cc5a4",
-      "created_at": "2026-12-01T18:10:32.866554+00:00",
-      "category": "tech",
-      "headline": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "summary": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/ https://news.ycombinator.com/item?id=50714812",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "image": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=76917a54d39979775158d644b150661dd7a19da4e48a48c95ddde959518cc5a4",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T18:30:40.132443+00:00"
-    },
-    {
-      "id": "769e80ba1916236b8f8ee806562694b42b30bd096683872d71bc0c214f08a900",
-      "created_at": "2026-12-01T18:10:30.215332+00:00",
-      "category": "business",
-      "headline": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
-      "summary": "These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.",
-      "source_name": "Startups | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Colossal-Biosciences.png?w=1024",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=769e80ba1916236b8f8ee806562694b42b30bd096683872d71bc0c214f08a900",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T19:45:24.746259+00:00"
     }
   ]
 }
