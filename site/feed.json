@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T03:15:24.794212+00:00",
+  "updated": "2026-12-02T05:05:26.158164+00:00",
   "posts": [
+    {
+      "id": "844fe6b2203b831e28837aecdffda00faf9d6a44cf39bf7f1e17b0fea93c05c2",
+      "created_at": "2026-12-02T05:05:26.158164+00:00",
+      "category": "business",
+      "headline": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+      "summary": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210c/live/6c917f30-edee-11f1-a497-7300d6c09caa.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=844fe6b2203b831e28837aecdffda00faf9d6a44cf39bf7f1e17b0fea93c05c2",
+      "source_title": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "055d22012f22f68eac1fb1d430890db8ddf3991be26f2dd98c266e35d6ff1c1d",
       "created_at": "2026-12-02T03:15:24.794212+00:00",
@@ -2025,17 +2039,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-01T18:30:40.132443+00:00"
-    },
-    {
-      "id": "c371b54c41d9f95d46252a9fbcf64a1f70ef335e4fa6637e6707c300a861b87c",
-      "created_at": "2026-12-01T12:28:05.115366+00:00",
-      "category": "entertainment",
-      "headline": "Pioneering European Microdrama Platform SNÄXX Goes Live",
-      "summary": "SNÄXX, one of Europe’s first premium microdrama Apps, has gone live overnight with an offering of 23 series. A brand of Germany’s Kirchzarten–based Black Forest Studios, the platform is putting the onus on European creative identity and an international outlook. The inaugural…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/snaxx-european-premium-microdrama-platform-live-1237236815/",
-      "image": "https://deadline.com/wp-content/uploads/2026/09/Black-Forest-Studios.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c371b54c41d9f95d46252a9fbcf64a1f70ef335e4fa6637e6707c300a861b87c"
     }
   ]
 }
