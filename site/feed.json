@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-02T09:35:24.707988+00:00",
+  "updated": "2026-12-02T09:55:26.126363+00:00",
   "posts": [
+    {
+      "id": "38241f8adddb75a617ffd784b4a9337751246e44a5416bb8fedc3b5d89b356bf",
+      "created_at": "2026-12-02T09:55:26.126363+00:00",
+      "category": "business",
+      "headline": "Britons advised to open second bank account in case of cyber attack",
+      "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=38241f8adddb75a617ffd784b4a9337751246e44a5416bb8fedc3b5d89b356bf",
+      "source_title": "Britons advised to open second bank account in case of cyber attack",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f87c55ddab5bd833e1e9d4a39714fa212af91692e267b0e73e6004d15e1d61e0",
+      "created_at": "2026-12-02T09:55:26.095289+00:00",
+      "category": "business",
+      "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/481d/live/735a1ab0-ee08-11f1-99b6-a35a62fa4264.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f87c55ddab5bd833e1e9d4a39714fa212af91692e267b0e73e6004d15e1d61e0",
+      "source_title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-02T09:55:26.095289+00:00"
+    },
     {
       "id": "dd05f6b63cb654859afd28303c40982726d9342603a9ae68bbfe306c5573651a",
       "created_at": "2026-12-02T09:35:24.707988+00:00",
@@ -2129,31 +2158,6 @@
       "source_url": "https://www.polygon.com/valve-cancels-steam-next-fest/",
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/steam-personal-calendar.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=e21241e915158416f6a8cac315584b020169de9c0446c5e0be25732862b2502c"
-    },
-    {
-      "id": "39e6d222855e39199045f5b2ed537d29159c32f0f6c29bb841fb52211e3c98fd",
-      "created_at": "2026-12-01T12:34:20.449636+00:00",
-      "category": "entertainment",
-      "headline": "Pluto TV’s Chief Thinks There’s Too Many FAST Channels",
-      "summary": "Olivier Jollet, executive vp of the free streaming service, also shared at Content London that he believes the streaming ad biz will overtake linear television within five years.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/skydance-pluto-tv-head-says-streaming-ad-will-top-tv-ads-1236764738/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=39e6d222855e39199045f5b2ed537d29159c32f0f6c29bb841fb52211e3c98fd"
-    },
-    {
-      "id": "b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
-      "created_at": "2026-12-01T12:28:05.664832+00:00",
-      "category": "tech",
-      "headline": "Hetzner Inference API",
-      "summary": "https://www.hetzner.com/ai/inference-api/ https://news.ycombinator.com/item?id=50712416",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.hetzner.com/ai/inference-api/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T18:30:40.132443+00:00"
     }
   ]
 }
