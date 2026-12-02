@@ -622,7 +622,10 @@
     "c557f9efe51158772d7c33d9f0a0073ddb8169350175d14b2dd93e1efe5ae126",
     "c69551d7fd4e208e3654c1f8d5dd63e13289304a90d1fa013d984e847574048b",
     "7a855a768ae00d4f14be3cae4af2471b5f1fba58eef65542371ab380f5d73f2e",
-    "cd011d3acc716c85c849d5f05d9cd2f38e50980b6e71ff4fa34a65c428a014bd"
+    "cd011d3acc716c85c849d5f05d9cd2f38e50980b6e71ff4fa34a65c428a014bd",
+    "fe5e34562fbcd33d146e6021a5f5eaa16ebb0b2bdf16bdb8eca52d7c920d2a9a",
+    "fc993d8c0709824a67d6ee2914f2cb2411138a62db7fe81ed442df6f15789fc2",
+    "d92b88b5b88a442da20630008507b0704c1c718e593213ce0172f1ef251d429b"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -860,11 +863,12 @@
     "Want to do your own peptide research? There’s a data problem",
     "What is the world actually like, if what we see is just our brain’s interpretations? part 4",
     "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?",
-    "What will AI’s powers of prediction do to our understanding of science?"
+    "What will AI’s powers of prediction do to our understanding of science?",
+    "Maceo Parker, Saxophonist Who Served as James Brown’s Longtime Foil and a Prince Sideman, Dies at 71"
   ],
   "daily": {
     "2026-12-02": {
-      "entertainment": 17,
+      "entertainment": 18,
       "music": 17,
       "gaming": 17,
       "tech": 17,
@@ -876,6 +880,6 @@
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 165
+    "calls": 166
   }
 }

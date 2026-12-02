@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-02T18:20:33.007445+00:00",
+  "updated": "2026-12-02T18:50:37.664079+00:00",
   "posts": [
+    {
+      "id": "fe5e34562fbcd33d146e6021a5f5eaa16ebb0b2bdf16bdb8eca52d7c920d2a9a",
+      "created_at": "2026-12-02T18:50:37.664079+00:00",
+      "category": "entertainment",
+      "headline": "Soul-Funk Saxophonist Maceo Parker Dies at 83",
+      "summary": "Pioneering soul-funk saxophonist Maceo Parker, known for his work with James Brown, Prince, and Parliament-Funkadelic, has died at age 83 in Raleigh, North Carolina. His death was confirmed through a statement on his Facebook page.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/music/obituaries-people-news/maceo-parker-dead-saxophone-player-james-brown-prince-1236963376/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1445955470.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fe5e34562fbcd33d146e6021a5f5eaa16ebb0b2bdf16bdb8eca52d7c920d2a9a",
+      "headline_ne": "सोल-फंक स्याक्सोफोनिस्ट मेसियो पार्करको ८३ वर्षको उमेरमा निधन",
+      "summary_ne": "जेम्स ब्राउन, प्रिन्स र पार्लियामेन्ट-फङ्काडेलिकसँगको सहकार्यका लागि परिचित अग्रणी सोल-फंक स्याक्सोफोनिस्ट मेसियो पार्करको उत्तर क्यारोलिनाको रालेईमा ८३ वर्षको उमेरमा निधन भएको छ। उनको निधनको पुष्टि उनको फेसबुक पेजमार्फत गरिएको हो।",
+      "source_title": "Maceo Parker, Saxophonist Who Served as James Brown’s Longtime Foil and a Prince Sideman, Dies at 71",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-02T18:50:37.664079+00:00"
+    },
     {
       "id": "7a855a768ae00d4f14be3cae4af2471b5f1fba58eef65542371ab380f5d73f2e",
       "created_at": "2026-12-02T18:20:33.007445+00:00",
@@ -548,10 +565,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
       "post_url": "https://tech.susantgyawali.com.np/?slug=155d82526fe9c0d3458940f1b361f5afc0f0c941f3082893d87f8044e3e234f2",
       "source_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "ओराको ७५ मिलियन डलरको लगानीमा सेकुइया, इन्डेक्स र बेसेमरको साथ, लक्ष्य वेबलाई एआई एजेन्टहरूको लागि तयार पार्ने",
-      "summary_ne": "स्थापना भएको छ महिनामै ४३५ मिलियन डलर मूल्य निर्धारण गरिएको ओराले गुगल, एन्थ्रोपिक र ओपनएआईसँग मिलेर एआई एजेन्ट अनुसन्धानमा काम गरिरहेको छ।"
+      "summary_ne": "स्थापना भएको छ महिनामै ४३५ मिलियन डलर मूल्य निर्धारण गरिएको ओराले गुगल, एन्थ्रोपिक र ओपनएआईसँग मिलेर एआई एजेन्ट अनुसन्धानमा काम गरिरहेको छ।",
+      "hot_since": "2026-12-02T18:50:34.118884+00:00"
     },
     {
       "id": "eb890834b9db8071e77c42b31dfd439751c7d9c4a03092395012c3d13938e790",
@@ -2302,21 +2320,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-01T18:50:26.178083+00:00"
-    },
-    {
-      "id": "e2e9cc2fcde9d83e338ff956f6d0d638fc91465ef42b7904df7a035729fbfc74",
-      "created_at": "2026-12-01T18:50:26.177348+00:00",
-      "category": "nepal",
-      "headline": "Former Chief Secretary Aryal’s remand extended by four days",
-      "summary": "KATHMANDU: Former Chief Secretary Ek Narayan Aryal, who was arrested on charges of involvement in the illegal transfer of money collected from migrant workers through fraudulent means to Malaysia, has been remanded in custody for further investigation. On Tuesday, the court…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/01/577661/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/11/Ek-Narayan--400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e2e9cc2fcde9d83e338ff956f6d0d638fc91465ef42b7904df7a035729fbfc74",
-      "source_title": "Former Chief Secretary Aryal’s remand extended by four days",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-01T18:50:26.177348+00:00"
     }
   ]
 }
