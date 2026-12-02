@@ -576,7 +576,9 @@
     "eb30ba2b1a318a2376bc81e60532fe3b0338d3c68b0a38bd38f747cf1f9a98e9",
     "2db142d8280fa13333777dde1194055d3bdf09a1189e7108b313c7179362787a",
     "cc755601990bba4c706c640f09916188ee490ddd71face811c8023d8d61f49c8",
-    "9332dde5987f832fb269ac566603874705d3334ee4ade2bad4178acf08ff0253"
+    "9332dde5987f832fb269ac566603874705d3334ee4ade2bad4178acf08ff0253",
+    "83f5d3a71c067a01ba7607695b84a472af87863330166d75fee9d95b3d31dbd2",
+    "f171c9b3b361ab4d511f718529ef1f522b8d80841a80d36a76d7d4ed7d33771c"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -791,7 +793,8 @@
     "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
     "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
     "An expert guide to the lost art of guesstimation",
-    "Instagram cracks down on undisclosed realistic AI-generated content"
+    "Instagram cracks down on undisclosed realistic AI-generated content",
+    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
   ],
   "daily": {
     "2026-12-02": {
@@ -801,12 +804,12 @@
       "tech": 15,
       "business": 8,
       "nepal": 15,
-      "ai": 7,
+      "ai": 8,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 149
+    "calls": 150
   }
 }
