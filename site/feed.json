@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-02T17:55:30.945546+00:00",
+  "updated": "2026-12-02T18:00:45.270426+00:00",
   "posts": [
+    {
+      "id": "d1d50e5e4aa1c30a933c2f90517ba7866e06ee8a0cd0334dd98168590ce7b4cf",
+      "created_at": "2026-12-02T18:00:45.270426+00:00",
+      "category": "science",
+      "headline": "Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?",
+      "summary": "This question was posed as part of New Scientist’s Last Word series, in which readers give scientific answers to each other’s questions. Here’s what our readers had to say",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601229-would-the-total-eradication-of-mosquitoes-cause-any-specific-or-irreparable-destruction-to-the-ecosystem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_319274850_43013d.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d1d50e5e4aa1c30a933c2f90517ba7866e06ee8a0cd0334dd98168590ce7b4cf",
+      "source_title": "Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "7a270544353a8f78afa6ecb26c6fd30908c06d8c7efd9eef7dfa64c2f9dda984",
+      "created_at": "2026-12-02T18:00:45.268894+00:00",
+      "category": "science",
+      "headline": "New CRISPR Method Allows Scientists to Control Genes",
+      "summary": "भर्खरै विकसित गरिएको CRISPR प्रविधिले अन्वेषकहरूलाई जीनहरू मेटाउनुको सट्टा अन र अफ गर्न सक्षम बनाउँछ। यस प्रगतिले जीवविज्ञान बुझ्न र रोगहरूको उपचार गर्न ठूलो प्रभाव पार्छ।",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601671-weve-long-sought-a-way-to-control-genes-we-may-have-finally-found-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322532080.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7a270544353a8f78afa6ecb26c6fd30908c06d8c7efd9eef7dfa64c2f9dda984",
+      "source_title": "We’ve long sought a way to control genes. We may have finally found it",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "77bb2a391de8856fd4e565f144b5e4ea88ba0b252b6ff6fcbb340363acbc476b",
       "created_at": "2026-12-02T17:55:30.945546+00:00",
@@ -2271,28 +2299,6 @@
       "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/01.png?resize=1200,1200",
       "post_url": "https://tech.susantgyawali.com.np/?slug=80d45f56748b03f3f3eee223cce95d9d8ac8dd7f6855d5ac490852ef9cb838b4"
-    },
-    {
-      "id": "94090180c74ae83d6c361914075880acc390358760eb6c1855dec083897289b2",
-      "created_at": "2026-12-01T18:10:30.066438+00:00",
-      "category": "science",
-      "headline": "Earth just spent a full week above 2° C of warming for the first time",
-      "summary": "A warming planet crosses a troubling new temperature milestone.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=94090180c74ae83d6c361914075880acc390358760eb6c1855dec083897289b2"
-    },
-    {
-      "id": "3691bd7e02f36d126ad4ee07e66f35719a3bdebf31a8a634a67f47bb1ead6dae",
-      "created_at": "2026-12-01T18:10:30.064508+00:00",
-      "category": "science",
-      "headline": "Understanding how hair grows could help us finally reverse balding",
-      "summary": "Biologist Maksim Plikus has been studying hair growth for decades, and his findings are now paving the way for the next generation of hair-loss treatments",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2599737-understanding-how-hair-grows-could-help-us-finally-reverse-balding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321138937.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3691bd7e02f36d126ad4ee07e66f35719a3bdebf31a8a634a67f47bb1ead6dae"
     }
   ]
 }
