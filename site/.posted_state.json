@@ -503,7 +503,9 @@
     "31f15ec1251c14d64de532e4eaa891adb954dd79e8f34e43619b757cdf0bfd87",
     "94ef928362d93c602069d698386bb9e04f9eeeaf48fe9c68410d6865c550d5ad",
     "fdd779614d21662ab09439f7b7c06b30837eef92cf9617a2cfd3c23d287a8196",
-    "b1b53bc4d48631db09e22642fa7a5a93fa4176706012a018da78f812f691893a"
+    "b1b53bc4d48631db09e22642fa7a5a93fa4176706012a018da78f812f691893a",
+    "dd05f6b63cb654859afd28303c40982726d9342603a9ae68bbfe306c5573651a",
+    "a069d06888ec31a449643ced61b61b9a287a4f3060290ef28a771333ff3b5426"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -695,14 +697,15 @@
     "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
     "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
     "Shades of Autumn and Winter in Japan",
-    "The Gaia space telescope has made an extraordinary map of our galaxy"
+    "The Gaia space telescope has made an extraordinary map of our galaxy",
+    "Code-driven AI illustrations are more useful than images from image models"
   ],
   "daily": {
     "2026-12-02": {
       "entertainment": 15,
       "music": 15,
       "gaming": 15,
-      "tech": 6,
+      "tech": 7,
       "business": 4,
       "nepal": 15,
       "ai": 1,
@@ -711,6 +714,6 @@
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 88
+    "calls": 89
   }
 }
