@@ -558,7 +558,10 @@
     "37317d75b1dc896740b5823e17e05b1974ae74b3c2db606a9bfb3413a80975f6",
     "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
     "bdd2d3c2f2f80acfdfe7804235d14b3406681365acc6a2f9f0d786fb502afb36",
-    "1617da4041a36ee684f25d75f9c1afa06f289190a9a3bc2b59a6d022b2dfa11d"
+    "1617da4041a36ee684f25d75f9c1afa06f289190a9a3bc2b59a6d022b2dfa11d",
+    "7dff61bc444051e3ea59dd703a3352a523ab176a792002cde5d64fdde18c8791",
+    "d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
+    "141b1ad12a716ceeaf7cea7f3626cd07e6782395c46a1c427dd947d22ef26f9c"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -767,14 +770,15 @@
     "‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons",
     "AWS is making Anthropic Claude available on-premises for the first time",
     "OpenAI just dropped the cost of Dots by $80 a month",
-    "OpenAI rolls out Dots agent to ChatGPT Plus"
+    "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "The tech that defined 2026, according to Verge Staff"
   ],
   "daily": {
     "2026-12-02": {
       "entertainment": 15,
       "music": 15,
       "gaming": 15,
-      "tech": 12,
+      "tech": 13,
       "business": 7,
       "nepal": 15,
       "ai": 6,
@@ -783,6 +787,6 @@
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 137
+    "calls": 138
   }
 }

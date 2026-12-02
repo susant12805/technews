@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T14:35:27.454573+00:00",
+  "updated": "2026-12-02T15:30:38.979823+00:00",
   "posts": [
+    {
+      "id": "d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
+      "created_at": "2026-12-02T15:30:38.979823+00:00",
+      "category": "tech",
+      "headline": "The Tech That Defined 2026, According to The Verge",
+      "summary": "The Verge looks back at the technology of 2026, highlighting major developments such as agentic coding, self-driving cars, RAMageddon, and AI chip developments. Staff members note that the year was defined by practical, real-world execution across the tech industry.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_TEC_ranking_defining_tech.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
+      "headline_ne": "द भर्जका अनुसार सन् २०२६ लाई परिभाषित गर्ने प्रविधि",
+      "summary_ne": "द भर्जले सन् २०२६ का प्रविधिहरूको समीक्षा गर्दै एजेन्टिक कोडिङ, सेल्फ ड्राइभिङ कार, रामागेडोन र एआई चिप विकासजस्ता प्रमुख घटनाहरूलाई समेटेको छ। प्रविधि क्षेत्रमा यो वर्ष वास्तविक र व्यावहारिक कार्यहरूको वर्ष रहेको कर्मचारीहरूले उल्लेख गरेका छन्।",
+      "source_title": "The tech that defined 2026, according to Verge Staff",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b2e297b851d6969d2b018c9b550bd0fefcd03851841e2c4512f79a49d0414d59",
       "created_at": "2026-12-02T14:35:27.454573+00:00",
@@ -2213,17 +2229,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-01T20:20:22.986869+00:00"
-    },
-    {
-      "id": "bc2cfe2027d34e06e1bbe6f812699e4b6379e1740d31470078ffb834946616f5",
-      "created_at": "2026-12-01T15:41:19.600087+00:00",
-      "category": "science",
-      "headline": "Is accountability coming for Trump administration's war on science?",
-      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bc2cfe2027d34e06e1bbe6f812699e4b6379e1740d31470078ffb834946616f5"
     }
   ]
 }
