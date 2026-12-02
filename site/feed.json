@@ -237,7 +237,9 @@
       "source_title": "The unfolding Jensen Huang scandal: a timeline",
       "trend": 3,
       "hot": true,
-      "hot_since": "2026-12-02T04:45:22.100299+00:00"
+      "hot_since": "2026-12-02T04:45:22.100299+00:00",
+      "headline_ne": "जेन्सेन हुआङसँग जोडिएको विवाद: घटनाक्रमको एक कालक्रम",
+      "summary_ne": "एनभिडियाका सह-संस्थापक तथा सीईओ जेन्सेन हुआङको राजीनामा र पुनर्बहालीपछि घटेका घटनाहरूको हाम्रो अद्यावधिक गरिएको कालक्रम।"
     },
     {
       "id": "5e099a26f059f27991f3c1207918ef7650010218cb1505d6df5144d79c46c439",
@@ -251,7 +253,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=5e099a26f059f27991f3c1207918ef7650010218cb1505d6df5144d79c46c439",
       "source_title": "Kathmandu administration moves to reclaim Tribhuvan University land",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "काठमाडौं प्रशासनद्वारा त्रिभुवन विश्वविद्यालयको जग्गा फिर्ता ल्याउने तयारी",
+      "summary_ne": "अधिकारीहरूले माइकिङमार्फत खाली गर्न आग्रह गर्ने योजना बनाएका छन्, जस अन्तर्गत एउटा पेट्रोल पम्प र दुईवटा नर्सरी हटाउने तयारी गरिएको छ भने धार्मिक केन्द्रको विषयमा भने निर्णय हुन बाँकी छ।"
     },
     {
       "id": "fdc01fff9e9fb97cb38defb9c30622ba6c76b3f557e62b4c1ac457fb2a6099d4",
@@ -265,7 +269,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=fdc01fff9e9fb97cb38defb9c30622ba6c76b3f557e62b4c1ac457fb2a6099d4",
       "source_title": "Oh No, My Kingdom Hearts Replay May Have Finally Made Me Into A KH1 Detractor",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "ए होइन, किङडम हार्ट्स खेल्दा म त यसको आलोचक पो बन्न पुगेँ कि!",
+      "summary_ne": "कुराहरू त्यति सजिलो र सफা छैनन्।"
     },
     {
       "id": "5253b8eadf504f6746552878b7b02c6824076e0fde6fa5687d55de27d96bfbd5",
