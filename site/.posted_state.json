@@ -644,7 +644,15 @@
     "f0443aa7578e4393f166089b63bd2bd95769e4d161f741ae110cbd7323c4b4b3",
     "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
     "71aee62ea66896d6a78be75a2a779663c87d628bcc4b66ac4709d760cbc1f9b0",
-    "82822248d84d64de0110d17e6aed9b8ba3155aacd256c70c8e0598029e3aa5fe"
+    "82822248d84d64de0110d17e6aed9b8ba3155aacd256c70c8e0598029e3aa5fe",
+    "b1a05fd157fd4cd2ee90d7846af187250688a1f61bd7e3cee9feb3de6ee86b49",
+    "61ca11c9ace2e6b9735d911a1f73b4247b23b6911296418fe0695fdba556cc43",
+    "1518f3446aeb56ac3a663adfcfb265dd3769c6002b8eed3eef215d3cbd635360",
+    "2668c25d9d64faf2b23a9a9f4bfdfc222d78bc60e6fa34bbffbf2f803ee962a6",
+    "c04922503c5f1f5af60e43f41db5a392e41f27c76c2cc247e30c8335ecd14ddc",
+    "9d8f863aee94bf5bc63e33f55c733b1c0c7b56b3788db7de78e752d82156e52d",
+    "6e3abaea826f10368d783ff9462229a2e81fc4ede119e800d326e350f76be191",
+    "d7a4a1e1febff055c3406f02f20f56332038460e2d73d31373502b5f22e0198c"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -890,22 +898,28 @@
     "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
     "Hotter summers may drive obesity by making it harder to exercise",
     "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "The demand for frontier intelligence"
+    "The demand for frontier intelligence",
+    "Maceo Parker, Saxophone Giant Who Played With James Brown, Prince and George Clinton’s Parliament Dies at 83",
+    "Congress wants Prime Minister Shah summoned to parliamentary committee over Sapkota case",
+    "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
+    "Owen Wilson Confirms Return as Mobius in ‘Avengers: Doomsday’",
+    "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+    "Google says its new Gemini 4 voice model is faster — and can speak before you do"
   ],
   "daily": {
     "2026-12-02": {
-      "entertainment": 18,
-      "music": 18,
-      "gaming": 18,
-      "tech": 18,
+      "entertainment": 19,
+      "music": 19,
+      "gaming": 19,
+      "tech": 19,
       "business": 8,
-      "nepal": 18,
+      "nepal": 19,
       "ai": 11,
-      "science": 18
+      "science": 19
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 180
+    "calls": 181
   }
 }
