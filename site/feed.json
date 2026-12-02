@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-02T01:00:47.155351+00:00",
+  "updated": "2026-12-02T01:05:37.716022+00:00",
   "posts": [
+    {
+      "id": "c3f59d1a4a0c5d8ea1267ca0ad454d645dfcd01b52a179b4300dc5ba84cfa04b",
+      "created_at": "2026-12-02T01:05:37.716022+00:00",
+      "category": "nepal",
+      "headline": "Vital Economic Package",
+      "summary": "Nepal is long struggling with uncertain economic policies. It has posed difficulties of economic hardships, job cuts and...",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/89258",
+      "image": "https://risingnepaldaily.com/storage/media/113006/edtoril.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c3f59d1a4a0c5d8ea1267ca0ad454d645dfcd01b52a179b4300dc5ba84cfa04b",
+      "source_title": "Vital Economic Package",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "5a132e4368908f3ae93be5605dc14ec874b91717d5f95817d445774caf58d1a1",
+      "created_at": "2026-12-02T01:05:36.787476+00:00",
+      "category": "nepal",
+      "headline": "NZ-India series drawn as rain washes out second Test",
+      "summary": "Christchurch, Dec. 2: The second cricket test between New Zealand and India ended in a soggy draw and the series in a 0-...",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/89259",
+      "image": "https://risingnepaldaily.com/storage/media/113007/Untitled-1.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a132e4368908f3ae93be5605dc14ec874b91717d5f95817d445774caf58d1a1",
+      "source_title": "NZ-India series drawn as rain washes out second Test",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9dd96e6a3e8f59d7ef32fb4ac3bc16ed94a900ab11f9ad404b9d4656511866ec",
       "created_at": "2026-12-02T01:00:47.155351+00:00",
@@ -222,8 +250,9 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/marathon-rooks-ganging-up-header-2.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a2e0a0b784b9c28badfac29ddd2819d0dbf521595458aec015bc578cc295510d",
       "source_title": "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-02T01:05:32.500783+00:00"
     },
     {
       "id": "f45b9257de8eeda2d447d29b65aa9b8d9beb279de92d533e7581fa0498f5cc5f",
@@ -1991,31 +2020,6 @@
       "source_url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d39/live/0fc75000-ed6b-11f1-a094-5fdc692f3e33.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=0c597bb3637d70306bc94e6cb71c8a4f0cffc411c2ba30ce1cdbd550bb721904"
-    },
-    {
-      "id": "c9f5c0d7dd8fc7a34538d088b61774a9eb2eba85f8e7ae8bae8bc5ac12c508e3",
-      "created_at": "2026-12-01T12:23:03.470179+00:00",
-      "category": "entertainment",
-      "headline": "Julia Garner Says a Director Once Called Her and Another Actress ‘Warm Props’: ‘It Was Crazy’",
-      "summary": "Julia Garner is opening up about one of her worst experiences with a director, saying that she and another actress were once referred to as “warm props.” During an appearance on Josh Horowitz’s “Happy Sad Confused” podcast on Monday, the Emmy winner was asked the worst note…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/global/julia-garner-director-called-her-warm-prop-1236961761/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/julia-garner.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c9f5c0d7dd8fc7a34538d088b61774a9eb2eba85f8e7ae8bae8bc5ac12c508e3",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T18:50:23.365367+00:00"
-    },
-    {
-      "id": "869fa5709944f22bd646ab62c5a7e1bbea5fb1ce6ceeda463cffae23c1cfcae5",
-      "created_at": "2026-12-01T12:23:03.469489+00:00",
-      "category": "ai",
-      "headline": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more…",
-      "source_name": "Artificial intelligence – MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Tata-report-cover.jpg?w=840",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=869fa5709944f22bd646ab62c5a7e1bbea5fb1ce6ceeda463cffae23c1cfcae5"
     }
   ]
 }
