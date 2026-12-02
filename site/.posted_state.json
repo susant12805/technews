@@ -568,7 +568,13 @@
     "40c41f84d9813518e8925638cb4d4dd0bd45c8d1dd9fcde9e9ca04ff432d71c5",
     "ab8aa3015f9c7a10eb0cdcc27f4167ad8856e62bcb9006d62808ee735180d57a",
     "9eb7396f448f455ef9906c0a80ec8b198522eb1dbec86d60850d6fd7a7df48f5",
-    "a31c43fc76fa27e571c4a41e276d528124336ea9bba2f146f4c8086fa746ec0b"
+    "a31c43fc76fa27e571c4a41e276d528124336ea9bba2f146f4c8086fa746ec0b",
+    "56afe1f3602affce2f42f58dbe570f0972e8cd9858d2735344d4984ec0b3bb0d",
+    "3b849f5844b9605127a68f678f7f3d00ce6fe3235fe18922f96e3ad74af2cf39",
+    "3454aad188ff2fa4d9f42cd421ae45150fb668129de69a8a5082f05231e09e01",
+    "06a301303b3f522d5e664c4548a8f9f343c14a117a59ca778a5dd1184b5983fc",
+    "eb30ba2b1a318a2376bc81e60532fe3b0338d3c68b0a38bd38f747cf1f9a98e9",
+    "2db142d8280fa13333777dde1194055d3bdf09a1189e7108b313c7179362787a"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -781,7 +787,8 @@
     "The tech that defined 2026, according to Verge Staff",
     "Objections to \"AI\"",
     "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
-    "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing"
+    "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+    "An expert guide to the lost art of guesstimation"
   ],
   "daily": {
     "2026-12-02": {
@@ -792,11 +799,11 @@
       "business": 8,
       "nepal": 15,
       "ai": 6,
-      "science": 5
+      "science": 6
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 141
+    "calls": 142
   }
 }

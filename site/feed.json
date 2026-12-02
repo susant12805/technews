@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T15:50:31.844107+00:00",
+  "updated": "2026-12-02T16:00:46.843271+00:00",
   "posts": [
+    {
+      "id": "3b849f5844b9605127a68f678f7f3d00ce6fe3235fe18922f96e3ad74af2cf39",
+      "created_at": "2026-12-02T16:00:46.843271+00:00",
+      "category": "science",
+      "headline": "Fermi problems help sharpen critical-thinking skills through guesstimation",
+      "summary": "Fermi problems tackle absurd questions, such as estimating how much spit Miles Davis emptied from his trumpet. Although these questions seem impossible to answer, they help sharpen critical-thinking skills.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2590728-an-expert-guide-to-the-lost-art-of-guesstimation/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321110790.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3b849f5844b9605127a68f678f7f3d00ce6fe3235fe18922f96e3ad74af2cf39",
+      "headline_ne": "फर्मी समस्याहरूले अनुमानको माध्यमबाट आलोचनात्मक सोच क्षमता तिखार्न मद्दत गर्छन्",
+      "summary_ne": "फर्मी समस्याहरूले माइल्स डेभिसले आफ्नो ट्रम्पेटबाट आफ्नो क्यारियरमा कति थुक बाहिर निकाले भन्ने जस्ता अनौठा प्रश्नहरूको सामना गर्छन्। यी प्रश्नहरूको उत्तर दिन असम्भवजस्तो देखिए पनि, तिनीहरूले हाम्रो आलोचनात्मक सोच सीपलाई तिखार्न मद्दत गर्न सक्छन्।",
+      "source_title": "An expert guide to the lost art of guesstimation",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9eb7396f448f455ef9906c0a80ec8b198522eb1dbec86d60850d6fd7a7df48f5",
       "created_at": "2026-12-02T15:50:31.844107+00:00",
@@ -2227,17 +2243,6 @@
       "source_url": "https://www.billboard.com/music/rock/my-bloody-valentine-deb-googe-solo-song-last-one-world-aids-day-1236391765/",
       "image": null,
       "post_url": "https://tech.susantgyawali.com.np/?slug=c9eacd53b12b8d4b50001fe914ade8ea7e0dbe352dc698523cd6d172dd1a7b67"
-    },
-    {
-      "id": "6b6631a01d42f52f1083dcceddb641a50ce6817a0736dcde3cda217352a26895",
-      "created_at": "2026-12-01T18:04:14.765029+00:00",
-      "category": "music",
-      "headline": "Alicia Keys Will Kick Off Super Bowl LXI With Opening Ceremony Performance",
-      "summary": "The singer and songwriter will be in the building for the big game, which will feature a halftime show headlined by Jay-Z",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/alicia-keys-super-bowl-lxi-opening-ceremony-1235666906/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/alicia-keys-superbowl-ceremony.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6b6631a01d42f52f1083dcceddb641a50ce6817a0736dcde3cda217352a26895"
     }
   ]
 }
