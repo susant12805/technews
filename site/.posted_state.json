@@ -528,7 +528,12 @@
     "866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba",
     "a5fa209b849453edeba47a79f44fad45948123ff99d1fe05a8cff700f270f06e",
     "f6f6e1fca5807d643f76f46b5bd4401200b17eb751e6860d6081d8ea54873bd9",
-    "829eedf9260ce8c8436186259176cd7e74034edd27c57363efde219e068a2b7b"
+    "829eedf9260ce8c8436186259176cd7e74034edd27c57363efde219e068a2b7b",
+    "160c5a7d6418cfbf161c888bc6a76d76a0ff9f210248431942440d10955db16e",
+    "37f9dc7d072a1114414b5cf06fd5a940b899b6520976f389e50ea91fad390338",
+    "d94ed2518c62e2d5b2848c6c1475f17dd5f0744483f5ed0aaf2126c1feb96d07",
+    "7106374290161853888a1179534e1c72cb3b48a036eb9c4e01c50ca49d0f769e",
+    "349d35f6d7ad2ac1909eddbb73a201805b972763cbcc152af3a19608d55a829e"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -728,7 +733,8 @@
     "2026 was a bumper year for tech films. But which ones should you actually watch?",
     "CellGemma – Model built to help accelerate discovery of new cancer therapies",
     "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-    "Where will Warren Buffett's billions go?"
+    "Where will Warren Buffett's billions go?",
+    "GPU chips could be vital for quantum computing as well as AI"
   ],
   "daily": {
     "2026-12-02": {
@@ -739,11 +745,11 @@
       "business": 7,
       "nepal": 15,
       "ai": 1,
-      "science": 3
+      "science": 4
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 116
+    "calls": 117
   }
 }

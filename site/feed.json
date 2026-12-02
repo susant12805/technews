@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T12:35:40.760892+00:00",
+  "updated": "2026-12-02T13:00:43.469148+00:00",
   "posts": [
+    {
+      "id": "d94ed2518c62e2d5b2848c6c1475f17dd5f0744483f5ed0aaf2126c1feb96d07",
+      "created_at": "2026-12-02T13:00:43.469148+00:00",
+      "category": "science",
+      "headline": "GPU chips could prove vital for quantum computing and AI",
+      "summary": "An experiment by Quantinuum indicates that NVIDIA graphics processing units, essential for AI advancements, may help make quantum computers more practical.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322764046.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d94ed2518c62e2d5b2848c6c1475f17dd5f0744483f5ed0aaf2126c1feb96d07",
+      "headline_ne": "क्वान्टम कम्प्युटिङ र एआईका लागि जिपीयू चिपहरू महत्त्वपूर्ण बन्न सक्ने",
+      "summary_ne": "क्वान्टुअमको एक प्रयोगले एआईको विकासमा महत्त्वपूर्ण रहेका एनभिडिया ग्राफिक्स प्रशोधन युनिटहरूले क्वान्टम कम्प्युटरलाई अझ व्यावहारिक बनाउन भूमिका खेल्न सक्ने संकेत गरेको छ।",
+      "source_title": "GPU chips could be vital for quantum computing as well as AI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba",
       "created_at": "2026-12-02T12:35:40.760892+00:00",
@@ -14,8 +30,9 @@
       "headline_ne": "वारेन बफेटले आफ्नो ९९ प्रतिशतभन्दा बढी सम्पत्ति परोपकारी कार्यमा दिने प्रतिज्ञा गरे",
       "summary_ne": "विश्वका सबैभन्दा सफल लगानीकर्ता मानिने वारेन बफेटले आफ्नो सम्पत्तिको ९९ प्रतिशतभन्दा बढी हिस्सा परोपकारी कार्यहरूका लागि दान गर्ने प्रतिबद्धता जनाएका छन्।",
       "source_title": "Where will Warren Buffett's billions go?",
-      "trend": 2,
-      "hot": false
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-02T13:00:39.000097+00:00"
     },
     {
       "id": "731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
@@ -2174,17 +2191,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-01T18:35:22.491304+00:00"
-    },
-    {
-      "id": "2fc848859302827a7027b1c5f3e44e84b76f3e39769420194177fd94f9bd54f1",
-      "created_at": "2026-12-01T12:34:59.655923+00:00",
-      "category": "music",
-      "headline": "Inside Fuerza Regida’s Legal War With Rancho Humilde as Two Related Lawsuits Fly",
-      "summary": "The band scored a major court victory when a judge ruled its members were no longer bound by their personal-services contract, but label Rancho Humilde vowed to appeal",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/fuerza-regida-legal-war-rancho-humilde-jop-sony-1235666240/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/11/fuerza-regida-rancho-humilde.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2fc848859302827a7027b1c5f3e44e84b76f3e39769420194177fd94f9bd54f1"
     }
   ]
 }
