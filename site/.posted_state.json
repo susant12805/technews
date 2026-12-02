@@ -440,7 +440,12 @@
     "a943a656f9b20078f192101bca335856a2a83f361bd2d7ef07c1459861aa12e8",
     "4527a02554233d783ce4d789e0c04dafc3db2831ea2eddedaad9a1ac7fae4802",
     "7c25bcd9be67385b86484addd3ff57cd0ace0e49f257167cd69ff4a761068c64",
-    "6901630ac493320d58a6b2ba1ad363478c91a5dc6abfc03aa27d0b96e2791541"
+    "6901630ac493320d58a6b2ba1ad363478c91a5dc6abfc03aa27d0b96e2791541",
+    "5253b8eadf504f6746552878b7b02c6824076e0fde6fa5687d55de27d96bfbd5",
+    "fdc01fff9e9fb97cb38defb9c30622ba6c76b3f557e62b4c1ac457fb2a6099d4",
+    "5e099a26f059f27991f3c1207918ef7650010218cb1505d6df5144d79c46c439",
+    "019b4423fc9b0bdff1bbaf1fa9480d3310df27bf99d8b4817fc35b5fa1716576",
+    "7a2132c5ead1b3dcf29b08393a9b7bc7937317ae432ac5acde8f6a46651605af"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -613,16 +618,21 @@
     "elbow Announce Asleep in the Back 25th Anniversary North American Tour",
     "Lana Del Rey Announces New Christmas Song to Celebrate New Album Being Finished",
     "Special Court continues final hearings in corruption case against former PM Nepal",
-    "Three years after contract, Narayani bridge is just 3 percent complete"
+    "Three years after contract, Narayani bridge is just 3 percent complete",
+    "PM Shah to inaugurate 10th National Sports Competition in Surkhet today",
+    "Oh No, My Kingdom Hearts Replay May Have Finally Made Me Into A KH1 Detractor",
+    "Kathmandu administration moves to reclaim Tribhuvan University land",
+    "The unfolding Jensen Huang scandal: a timeline"
   ],
   "daily": {
     "2026-12-02": {
       "entertainment": 15,
       "music": 15,
-      "gaming": 14,
+      "gaming": 15,
       "tech": 5,
       "business": 1,
-      "nepal": 4
+      "nepal": 6,
+      "ai": 1
     }
   }
 }
