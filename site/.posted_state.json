@@ -536,7 +536,9 @@
     "349d35f6d7ad2ac1909eddbb73a201805b972763cbcc152af3a19608d55a829e",
     "a9378ddb05f35164422a2d87920890762020537f7d39468e784c61a26e7583f3",
     "eb890834b9db8071e77c42b31dfd439751c7d9c4a03092395012c3d13938e790",
-    "155d82526fe9c0d3458940f1b361f5afc0f0c941f3082893d87f8044e3e234f2"
+    "155d82526fe9c0d3458940f1b361f5afc0f0c941f3082893d87f8044e3e234f2",
+    "9fb8f0178e89ab522678c4b9b54ed00a04e0aa5085d0640854feb27ed1728f75",
+    "50927a770eb83096052002d73519dd1ca1e66cc0d6743da7cb15277b3bdecee4"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -740,7 +742,8 @@
     "GPU chips could be vital for quantum computing as well as AI",
     "Spotify Wrapped 2026 ships you with your favorite artists",
     "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-    "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents"
+    "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "Motional goes driverless in Las Vegas"
   ],
   "daily": {
     "2026-12-02": {
@@ -750,12 +753,12 @@
       "tech": 11,
       "business": 7,
       "nepal": 15,
-      "ai": 3,
+      "ai": 4,
       "science": 4
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 118
+    "calls": 119
   }
 }
