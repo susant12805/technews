@@ -579,7 +579,17 @@
     "9332dde5987f832fb269ac566603874705d3334ee4ade2bad4178acf08ff0253",
     "83f5d3a71c067a01ba7607695b84a472af87863330166d75fee9d95b3d31dbd2",
     "f171c9b3b361ab4d511f718529ef1f522b8d80841a80d36a76d7d4ed7d33771c",
-    "86c83bbc1fba2978b9697cf07775707c1b73daac1108832e2f9f9cf4f4322793"
+    "86c83bbc1fba2978b9697cf07775707c1b73daac1108832e2f9f9cf4f4322793",
+    "e14fba2de45453b6582ece7dd5ea10cfa2b288603d1e590de94176b417e084d2",
+    "b78ec074fd9fab165d9d64c49e536aee2e9b01fa00d24aa57ffc1a33669b75a4",
+    "3b0dc022fce776796b63b02de36877d2276d21c70741e1e290fef781fb38653e",
+    "8067c1397002815780e01b3d4b64e14e23c07715c527303ec389671778fea76e",
+    "373d6e84be6f0aecafc1a14e6eae8009e2c02d5101f1dba9fb5115c367d89462",
+    "a1cc5f9e7e88deb50fa1451e9ed30d24952ab1492709a345819aeded10234fa2",
+    "7d9f122b2a76a504aa9e36231f12e64dd847ca1d73b108b39434f719cd63fa1e",
+    "7a6ada97debcfda0be819409c0bded6551bfcd8da9c31d5c6b27b160a8014ca8",
+    "6f43d6809548357f87df46456910a097fc9986df8965a2dc20c6a19fcae5e8cb",
+    "cb1045228bcfa3ce05eb4fc7c0c398868175f4994d5fb1be837d6493cdc974de"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -795,22 +805,27 @@
     "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
     "An expert guide to the lost art of guesstimation",
     "Instagram cracks down on undisclosed realistic AI-generated content",
-    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
+    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+    "Bad Bunny Is Spotify Wrapped’s Global Top Artist for the Fifth Time",
+    "‘The Body’ Renewed for Season 2 at Netflix",
+    "German ambassador calls on Foreign Minister Khanal",
+    "State Of Decay 3 Finally Has An Early Access Release Date Six Years After Being Announced, But Not On Xbox",
+    "NSA Advises Immediate Transition to Post-Quantum Cryptography"
   ],
   "daily": {
     "2026-12-02": {
-      "entertainment": 15,
-      "music": 15,
-      "gaming": 15,
-      "tech": 15,
+      "entertainment": 16,
+      "music": 16,
+      "gaming": 16,
+      "tech": 16,
       "business": 8,
-      "nepal": 15,
+      "nepal": 16,
       "ai": 8,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 150
+    "calls": 151
   }
 }
