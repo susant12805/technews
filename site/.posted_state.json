@@ -589,7 +589,9 @@
     "7d9f122b2a76a504aa9e36231f12e64dd847ca1d73b108b39434f719cd63fa1e",
     "7a6ada97debcfda0be819409c0bded6551bfcd8da9c31d5c6b27b160a8014ca8",
     "6f43d6809548357f87df46456910a097fc9986df8965a2dc20c6a19fcae5e8cb",
-    "cb1045228bcfa3ce05eb4fc7c0c398868175f4994d5fb1be837d6493cdc974de"
+    "cb1045228bcfa3ce05eb4fc7c0c398868175f4994d5fb1be837d6493cdc974de",
+    "0a4c3f0a4a6fbfb1178d3019585f9a208451385ca63605e10863f966f951c199",
+    "11c889721f6161ad869039cf858b6be250aaa3ce2df3b3a94c8a336472b75106"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -810,7 +812,9 @@
     "‘The Body’ Renewed for Season 2 at Netflix",
     "German ambassador calls on Foreign Minister Khanal",
     "State Of Decay 3 Finally Has An Early Access Release Date Six Years After Being Announced, But Not On Xbox",
-    "NSA Advises Immediate Transition to Post-Quantum Cryptography"
+    "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+    "Building nanowires that conduct better as they get thinner",
+    "AI software factories still need human help, says Sonar CEO Tariq Shaukat"
   ],
   "daily": {
     "2026-12-02": {
@@ -820,12 +824,12 @@
       "tech": 16,
       "business": 8,
       "nepal": 16,
-      "ai": 8,
-      "science": 6
+      "ai": 9,
+      "science": 7
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 151
+    "calls": 152
   }
 }
