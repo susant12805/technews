@@ -502,7 +502,8 @@
     "fd40bb92ce2a07ae3984df504b2549d7de821344b363768f9cc43b02d9b39db1",
     "31f15ec1251c14d64de532e4eaa891adb954dd79e8f34e43619b757cdf0bfd87",
     "94ef928362d93c602069d698386bb9e04f9eeeaf48fe9c68410d6865c550d5ad",
-    "fdd779614d21662ab09439f7b7c06b30837eef92cf9617a2cfd3c23d287a8196"
+    "fdd779614d21662ab09439f7b7c06b30837eef92cf9617a2cfd3c23d287a8196",
+    "b1b53bc4d48631db09e22642fa7a5a93fa4176706012a018da78f812f691893a"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -693,7 +694,8 @@
     "CellGemma: Predicting cell responses to help accelerate cancer research",
     "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
     "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-    "Shades of Autumn and Winter in Japan"
+    "Shades of Autumn and Winter in Japan",
+    "The Gaia space telescope has made an extraordinary map of our galaxy"
   ],
   "daily": {
     "2026-12-02": {
@@ -704,11 +706,11 @@
       "business": 4,
       "nepal": 15,
       "ai": 1,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 83
+    "calls": 84
   }
 }

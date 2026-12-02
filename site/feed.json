@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-02T05:55:26.670496+00:00",
+  "updated": "2026-12-02T09:00:50.136141+00:00",
   "posts": [
+    {
+      "id": "b1b53bc4d48631db09e22642fa7a5a93fa4176706012a018da78f812f691893a",
+      "created_at": "2026-12-02T09:00:50.136141+00:00",
+      "category": "science",
+      "headline": "Gaia space telescope releases first half of major data trove",
+      "summary": "The European Space Agency’s Gaia space telescope has released the first half of its 11-year data collection. The release provides detailed information on billions of stars, black holes, and exoplanets within and beyond the Milky Way.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322676572.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b1b53bc4d48631db09e22642fa7a5a93fa4176706012a018da78f812f691893a",
+      "headline_ne": "गेरिया अन्तरिक्ष टेलिस्कोपले डेटाको पहिलो आधा भाग सार्वजनिक गर्यो",
+      "summary_ne": "युरोपेली अन्तरिक्ष एजेन्सीको गेरिया अन्तरिक्ष टेलिस्कोपले आफ्नो ११ वर्षे डेटाको पहिलो आधा भाग सार्वजनिक गरेको छ। यो डेटाले आकाशगंगा र बाहिरका अर्बौं ताराहरू, कृष्णविवरहरू र बाह्य ग्रहहरूको बारेमा जानकारी प्रदान गर्दछ।",
+      "source_title": "The Gaia space telescope has made an extraordinary map of our galaxy",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "19718042d0feb56cf1dac1632d3b8a72031b0f3ec293e4c285f84bdc9ce76319",
       "created_at": "2026-12-02T05:55:26.670496+00:00",
@@ -2130,17 +2146,6 @@
       "source_url": "https://www.billboard.com/music/rock/jon-landau-remembers-ex-u2-manager-paul-mcguinness-1236391688/",
       "image": null,
       "post_url": "https://tech.susantgyawali.com.np/?slug=803caca24be411c4bc4227c66620a23108f1168d9889f7de2d5a194d8591d052"
-    },
-    {
-      "id": "ba1c103ca835489ec427bf2ab3a8f841856253852fbffdb2aa0f38ada44f7c29",
-      "created_at": "2026-12-01T12:28:05.116410+00:00",
-      "category": "gaming",
-      "headline": "Hideo Kojima Jokes That OD: Knock Is So Scary You’ll Do ‘Not Just Number One, But Number Two’",
-      "summary": "However, there will also be a mode for those who can't handle horror",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/hideo-kojima-od-knock-death-stranding-xbox-horror-games-2001002012",
-      "image": "https://kotaku.com/app/uploads/2026/12/OD-KNOCK.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ba1c103ca835489ec427bf2ab3a8f841856253852fbffdb2aa0f38ada44f7c29"
     }
   ]
 }
