@@ -604,7 +604,11 @@
     "10b8883bd3eb23a11f127784b6bbb72b4b1fed44e1380839436662ced7ddd476",
     "13f5ca7e8ee84f2635e58a8fbc213bca931c1df998d99f1ab855714c83015b21",
     "7a270544353a8f78afa6ecb26c6fd30908c06d8c7efd9eef7dfa64c2f9dda984",
-    "d1d50e5e4aa1c30a933c2f90517ba7866e06ee8a0cd0334dd98168590ce7b4cf"
+    "d1d50e5e4aa1c30a933c2f90517ba7866e06ee8a0cd0334dd98168590ce7b4cf",
+    "c0a1b8da853d06c6b5d0d98db7d0a34597c3ef63a1411201b3f4f750611d589c",
+    "3c4b808791fec0bf1ec8cc9ce78d02e503028d8458aedd79d17bb990187d78e8",
+    "dc6396d70dc622bed089eb71ac122e728634f61aa75d57241ccea06fe9079063",
+    "bd1a12d953ed11ebd1d7a53b26ac5f2d09386e58c97560c21ca0135dc6a60384"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -831,7 +835,9 @@
     "We don’t need more wolves gene-edited to resemble a fantasy animal",
     "Foo Fighters Plot 2027 Tour",
     "We’ve long sought a way to control genes. We may have finally found it",
-    "Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?"
+    "Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?",
+    "Tom Gauld on a winter migration",
+    "We have a new Bond. Could his next mission be stopping the fridge hackers?"
   ],
   "daily": {
     "2026-12-02": {
@@ -842,11 +848,11 @@
       "business": 8,
       "nepal": 16,
       "ai": 9,
-      "science": 10
+      "science": 12
     }
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 159
+    "calls": 160
   }
 }

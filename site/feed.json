@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-02T18:00:45.270426+00:00",
+  "updated": "2026-12-02T18:05:25.985459+00:00",
   "posts": [
+    {
+      "id": "dc6396d70dc622bed089eb71ac122e728634f61aa75d57241ccea06fe9079063",
+      "created_at": "2026-12-02T18:05:25.985459+00:00",
+      "category": "science",
+      "headline": "We have a new Bond. Could his next mission be stopping the fridge hackers?",
+      "summary": "After the news that Robert Pattinson will take up the 007 mantle, Feedback has some ideas for his first mission – including protecting the UK’s fridges from cyberattacks",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601652-we-have-a-new-bond-could-his-next-mission-be-stopping-the-fridge-hackers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322678958.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dc6396d70dc622bed089eb71ac122e728634f61aa75d57241ccea06fe9079063",
+      "source_title": "We have a new Bond. Could his next mission be stopping the fridge hackers?",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "3c4b808791fec0bf1ec8cc9ce78d02e503028d8458aedd79d17bb990187d78e8",
+      "created_at": "2026-12-02T18:05:25.984076+00:00",
+      "category": "science",
+      "headline": "Tom Gauld on a winter migration",
+      "summary": "Tom Gauld's weekly cartoon",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601762-tom-gauld-on-a-winter-migration/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322537804.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3c4b808791fec0bf1ec8cc9ce78d02e503028d8458aedd79d17bb990187d78e8",
+      "source_title": "Tom Gauld on a winter migration",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d1d50e5e4aa1c30a933c2f90517ba7866e06ee8a0cd0334dd98168590ce7b4cf",
       "created_at": "2026-12-02T18:00:45.270426+00:00",
@@ -2274,31 +2302,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-01T19:45:24.746259+00:00"
-    },
-    {
-      "id": "fa68750eab711b50862ac0f1c212611e2aa9179d245a8a2d6ff77b77752ce79e",
-      "created_at": "2026-12-01T18:10:30.145890+00:00",
-      "category": "business",
-      "headline": "Ford to end car production in Germany after more than 100 years",
-      "summary": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa40/live/110a85f0-ed8d-11f1-97fd-45a1fb62e199.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fa68750eab711b50862ac0f1c212611e2aa9179d245a8a2d6ff77b77752ce79e",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T18:30:40.132443+00:00"
-    },
-    {
-      "id": "80d45f56748b03f3f3eee223cce95d9d8ac8dd7f6855d5ac490852ef9cb838b4",
-      "created_at": "2026-12-01T18:10:30.144596+00:00",
-      "category": "ai",
-      "headline": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/01.png?resize=1200,1200",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=80d45f56748b03f3f3eee223cce95d9d8ac8dd7f6855d5ac490852ef9cb838b4"
     }
   ]
 }
