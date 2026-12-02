@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T21:40:46.553460+00:00",
+  "updated": "2026-12-02T21:45:33.245276+00:00",
   "posts": [
+    {
+      "id": "ae02c2092a05cca4509d475abe62d307f998d794533960a706321bb59b2756fb",
+      "created_at": "2026-12-02T21:45:33.245276+00:00",
+      "category": "business",
+      "headline": "Jeff Dean's startup Discovery Loop raises $1.2B in seed funding",
+      "summary": "जेफ डिनको नयाँ स्टार्टअप डिस्कवरी लुपले १.२ अर्ब डलर बीज लगानी उठाएको छ। उत्पादनका विवरणहरू सार्वजनिक गरिएको छैन भने टिमले एजेन्टहरू प्रयोग गरेर आफ्नो सम्पूर्ण पूर्वाधार आफैं निर्माण गरेको जनाएको छ।",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ae02c2092a05cca4509d475abe62d307f998d794533960a706321bb59b2756fb",
+      "source_title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
       "created_at": "2026-12-02T21:40:46.553460+00:00",
@@ -2347,21 +2361,6 @@
       "source_title": "Erasmus for All workshop concludes in Kathmandu, promoting higher education opportunities for students with disabilities",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "47caaf12ea237bb7acd17487447880c7c3edd06aeb5291ea25f772e2d849ec60",
-      "created_at": "2026-12-01T19:20:46.729912+00:00",
-      "category": "tech",
-      "headline": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=47caaf12ea237bb7acd17487447880c7c3edd06aeb5291ea25f772e2d849ec60",
-      "source_title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-01T22:35:18.277808+00:00"
     }
   ]
 }

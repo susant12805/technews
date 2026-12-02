@@ -666,7 +666,10 @@
     "b7e67e15e0577bf26b242bd080e809e608c1771c402036b4e890d71bbf3011f5",
     "46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
     "5a22e38676bc5e85522da16245de025a951943263be2c235f624fc48d0088930",
-    "a3d4796b640050ba7fe16dc6c6dc97b4aa14231d1a6ea4c77a72df49b7b4440d"
+    "a3d4796b640050ba7fe16dc6c6dc97b4aa14231d1a6ea4c77a72df49b7b4440d",
+    "b5d8ab188e06d236875ce964141924e3b805151bc7159efb168d5c32c128db8d",
+    "ae02c2092a05cca4509d475abe62d307f998d794533960a706321bb59b2756fb",
+    "269ef4520bf6cf6e20e5ed1981d969cde70e3a99c5cd5d04a936f7dd5f98693e"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -920,7 +923,8 @@
     "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
     "Google says its new Gemini 4 voice model is faster — and can speak before you do",
     "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks"
+    "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+    "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed"
   ],
   "daily": {
     "2026-12-02": {
@@ -928,7 +932,7 @@
       "music": 19,
       "gaming": 19,
       "tech": 19,
-      "business": 9,
+      "business": 10,
       "nepal": 19,
       "ai": 12,
       "science": 19
@@ -936,6 +940,6 @@
   },
   "llm": {
     "date": "2026-12-02",
-    "calls": 189
+    "calls": 190
   }
 }
