@@ -1017,10 +1017,11 @@
     "1adfa5a2543ec9437229aa1ddce96061c08309f549966809883f56595892e957",
     "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930",
     "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930",
-    "bf91d5cf56f5b7076d42e61dbb697c33ac6fd81db983d6cbff6567b8e0b9bb10"
+    "bf91d5cf56f5b7076d42e61dbb697c33ac6fd81db983d6cbff6567b8e0b9bb10",
+    "bd83d4b0f45a51b8ed6b6712e82dd27750c9c816e5b6551e8dbf5ed8d637d41e",
+    "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4"
   ],
   "titles": [
-    "Wrapped 2026: the annual app recaps are back again",
     "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
     "Erasmus for All workshop concludes in Kathmandu, promoting higher education opportunities for students with disabilities",
     "NEPSE gains 11.87 points to close at 2,628.51",
@@ -1319,7 +1320,8 @@
     "‘The Morning Show’ First Look Revealed, as Final Season Sets Premiere Date",
     "Michelle Zauner Announces 2027 Book Tour for New Memoir",
     "State responsibility to ensure rights to PWD: Chair Oli",
-    "Two intact royal tombs discovered in Guatemalan jungle"
+    "Two intact royal tombs discovered in Guatemalan jungle",
+    "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing"
   ],
   "daily": {
     "2026-12-03": {
@@ -1329,12 +1331,12 @@
       "music": 19,
       "science": 19,
       "nepal": 19,
-      "business": 11,
+      "business": 12,
       "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 183
+    "calls": 184
   }
 }

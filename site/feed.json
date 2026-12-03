@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T20:40:49.093281+00:00",
+  "updated": "2026-12-03T21:01:57.194812+00:00",
   "posts": [
+    {
+      "id": "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
+      "created_at": "2026-12-03T21:01:57.194812+00:00",
+      "category": "business",
+      "headline": "Nvidia Boss Jensen Huang Faces Senate Hearing Over AI Chip Smuggling",
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning from US lawmakers during a Senate hearing regarding potential AI chip smuggling into China. Lawmakers also questioned him about national security concerns and an alleged affair with a Chinese spy.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
+      "headline_ne": "एनभिडियाका हाेम जेन्सन हुआङलाई एआई चिप तस्करीको विषयमा सिनेटको सोधपुछ",
+      "summary_ne": "एनभिडियाका प्रमुख जेन्सन हुआङ चीनमा सम्भावित एआई चिप तस्करीको विषयलाई लिएर अमेरिकी सांसदहरूसँगको सिनेटको सुनुवाइमा तीव्र प्रश्नहरूको सामना गर्नुभएको छ। सांसदहरूले उहाँलाई राष्ट्रिय सुरक्षाको चासो र एक कथित चिनियाँ जासुससँगको सम्बन्धका बारेमा पनि सोधपुछ गरेका थिए।",
+      "source_title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930",
       "created_at": "2026-12-03T20:40:49.093281+00:00",
@@ -44,8 +60,9 @@
       "image": "https://media.pitchfork.com/photos/6b11c386534d653c69fef4d2/master/pass/GettyImages-2283786684.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=f853f06a2fedf49332ac2cc253a8caacfdfbb2e77e76b3b4983a08bb0defc956",
       "source_title": "Michelle Zauner Announces 2027 Book Tour for New Memoir",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-03T21:00:52.987537+00:00"
     },
     {
       "id": "174cf03951e4027d731d9691a9e80f5ce2d2abe85c2426577a8d21c5ee7d962c",
@@ -2416,23 +2433,6 @@
       "headline_ne": "जेफ डिनको स्टार्टअप डिस्कवरी लुपले १.२ अर्ब डलर बीज लगानी उठायो",
       "summary_ne": "जेफ डिनको नयाँ स्टार्टअप डिस्कवरी लुपले १.२ अर्ब डलर बीज लगानी उठाएको छ। उत्पादनका विवरणहरू सार्वजनिक गरिएको छैन भने टिमले एजेन्टहरू प्रयोग गरेर आफ्नो सम्पूर्ण पूर्वाधार आफैं निर्माण गरेको जनाएको छ।",
       "hot_since": "2026-12-03T01:05:29.318561+00:00"
-    },
-    {
-      "id": "46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
-      "created_at": "2026-12-02T21:40:46.553460+00:00",
-      "category": "business",
-      "headline": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-      "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
-      "source_title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "संभावित कार्बन मोनोअक्साइड चुहावटको कारण फोर्डद्वारा ७ लाखभन्दा बढी कार फिर्ता",
-      "summary_ne": "फोर्डले चालकहरूले आफ्ना सवारी साधनहरू \"चलाइरहन सक्ने\" बताएको छ, तथापि सवारी साधनबाट निस्कने धुवाँको गन्धलगायतका समस्याहरूप्रति सचेत रहन आग्रह गरेको छ।",
-      "hot_since": "2026-12-03T00:30:31.661341+00:00"
     }
   ]
 }
