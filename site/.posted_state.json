@@ -879,10 +879,10 @@
     "132782fbe5eb89368c902ff379e6d6fcf390e4b2210faae7ba6f7ca18bb63009",
     "e62d9e7b3b3d8dacbe219866c9a60b79c4436e7e1a2078c4b1fbe2c473052456",
     "83918992c2025da242c2a41a171b822ca0191c2781171f4c44592439830deacd",
-    "bc499e212893359d1ee591da4b91a6b7b45f27414aa31a5306755bc769a240ac"
+    "bc499e212893359d1ee591da4b91a6b7b45f27414aa31a5306755bc769a240ac",
+    "74482f51809718c09fcf1dbd2d70190e290de8007ca28056c78faf234f4748c8"
   ],
   "titles": [
-    "Hetzner Inference API",
     "Pluto TV’s Chief Thinks There’s Too Many FAST Channels",
     "Valve Cancels Steam Next Fest, Leaving Game Developers Scrambling",
     "Avengers: Doomsday Is Officially Coming to Fortnite",
@@ -1181,7 +1181,8 @@
     "President Paudel issues ordinance to amend tourism and civil aviation laws",
     "‘Night Manager’ Creator Launches Indie Backed By BBC Studios",
     "Backstreet Boys Give In to Fan Demand, Announce Two Mexico City Stadium Shows",
-    "AMD gives Ryzen 8000 lineup a second run with 7 new variants"
+    "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+    "Electricity grid operator boss resigns as government backs change in leadership"
   ],
   "daily": {
     "2026-12-03": {
@@ -1191,12 +1192,12 @@
       "music": 12,
       "science": 10,
       "nepal": 12,
-      "business": 9,
+      "business": 10,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 117
+    "calls": 118
   }
 }

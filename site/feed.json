@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T12:25:25.445097+00:00",
+  "updated": "2026-12-03T13:05:23.623829+00:00",
   "posts": [
+    {
+      "id": "74482f51809718c09fcf1dbd2d70190e290de8007ca28056c78faf234f4748c8",
+      "created_at": "2026-12-03T13:05:23.623829+00:00",
+      "category": "business",
+      "headline": "Electricity grid operator boss resigns as government backs change",
+      "summary": "The boss of electricity grid operator Neso has resigned after the government stated it supported the board's decision that fresh leadership was necessary.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fd4/live/f96925a0-ef17-11f1-8cfa-0705f7da6c54.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=74482f51809718c09fcf1dbd2d70190e290de8007ca28056c78faf234f4748c8",
+      "headline_ne": "सरकारले नेतृत्व परिवर्तनको समर्थन गरेपछि बिजुली ग्रिड अपरेटरका प्रमुखले दिए राजीनामा",
+      "summary_ne": "नयाँ नेतृत्व आवश्यक रहेको बोर्डको निर्णयलाई सरकारले समर्थन गरेपछि बिजुली ग्रिड अपरेटर नेसोका प्रमुखले राजीनामा दिनुभएको छ।",
+      "source_title": "Electricity grid operator boss resigns as government backs change in leadership",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e62d9e7b3b3d8dacbe219866c9a60b79c4436e7e1a2078c4b1fbe2c473052456",
       "created_at": "2026-12-03T12:25:25.445097+00:00",
@@ -2447,23 +2463,6 @@
       "hot": false,
       "headline_ne": "साइबर आक्रमणको जोखिमलाई ध्यानमा राख्दै बेलायतीहरूलाई दोस्रो बैंक खाता खोल्न सुझाव",
       "summary_ne": "एआई मन्त्रीले बीबीसीलाई बताए अनुसार मानिसहरूले सावधानीको उपायस्वरूप दुईवटा बैंक खाता राख्ने कुरा विचार गर्नुपर्छ।"
-    },
-    {
-      "id": "f87c55ddab5bd833e1e9d4a39714fa212af91692e267b0e73e6004d15e1d61e0",
-      "created_at": "2026-12-02T09:55:26.095289+00:00",
-      "category": "business",
-      "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "summary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/481d/live/735a1ab0-ee08-11f1-99b6-a35a62fa4264.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f87c55ddab5bd833e1e9d4a39714fa212af91692e267b0e73e6004d15e1d61e0",
-      "source_title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-02T09:55:26.095289+00:00",
-      "headline_ne": "अरबपति लगानीकर्ता वारेन बफेटको ९६ वर्षको उमेरमा निधन भएपछि ओबामा र क्लिन्टनद्वारा श्रद्धाञ्जलि अर्पण",
-      "summary_ne": "फोर्ब्सका अनुसार बफेट विश्वका सातौँ धनी व्यक्ति थिए र उनी आफ्नो अधिकांश सम्पत्ति दान गर्ने प्रतिज्ञाका लागि प्रख्यात थिए।"
     }
   ]
 }
