@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
       "source_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "लिभ ए नेस्टका सीआईओले आफ्नो डटको सहायताले कसरी पुरानो स्लाइड फेला पारे",
+      "summary_ne": "सेमिनार हुनुभन्दा एक दिनअघि जर्ज योशिडाको डटले एउटा पुरानो स्लाइड पत्ता लगायो। लिभ ए नेस्टका सीआईओले स्ल्याकमा आईटी अनुरोधहरू व्यवस्थापन गर्न उनको डटले कसरी सहयोग गर्छ भन्ने बारेमा जानकारी साझा गरेका छन्।"
     },
     {
       "id": "0497ee4ffb01c38f0d90e290f01dbbd04fc87363bac67fd43eb15878f26f62e3",
@@ -410,10 +412,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2190/live/e4b733c0-ee97-11f1-84ef-d165e8353ef2.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
       "source_title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "संभावित कार्बन मोनोअक्साइड चुहावटको कारण फोर्डद्वारा ७ लाखभन्दा बढी कार फिर्ता",
-      "summary_ne": "फोर्डले चालकहरूले आफ्ना सवारी साधनहरू \"चलाइरहन सक्ने\" बताएको छ, तथापि सवारी साधनबाट निस्कने धुवाँको गन्धलगायतका समस्याहरूप्रति सचेत रहन आग्रह गरेको छ।"
+      "summary_ne": "फोर्डले चालकहरूले आफ्ना सवारी साधनहरू \"चलाइरहन सक्ने\" बताएको छ, तथापि सवारी साधनबाट निस्कने धुवाँको गन्धलगायतका समस्याहरूप्रति सचेत रहन आग्रह गरेको छ।",
+      "hot_since": "2026-12-03T00:30:31.661341+00:00"
     },
     {
       "id": "92c8a776335a37becf0ccd45bb195bde74e0ed6b48f684864eb38385ce4569ca",
