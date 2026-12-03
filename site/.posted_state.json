@@ -875,7 +875,8 @@
     "b4a35becf8f8471e789fd747e814ddf76298559a6407847907aa9046446cd095",
     "404c54eae498f18e5011c13c982f87ececb1d6bf6b076a2987cdba1c9430763d",
     "94a287ab4c92f972a18fbc07a2ceb9ab271182d07799fcdad6dee6d16448fde5",
-    "f93bfcaadfcfb76aa0f1fbcb72f0ff2afae189eabb1804248541c495951c17a4"
+    "f93bfcaadfcfb76aa0f1fbcb72f0ff2afae189eabb1804248541c495951c17a4",
+    "132782fbe5eb89368c902ff379e6d6fcf390e4b2210faae7ba6f7ca18bb63009"
   ],
   "titles": [
     "‘From The Artist-Comes-First, Big-Picture School of Management’: Jon Landau Remembers Paul McGuinness",
@@ -1193,6 +1194,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 111
+    "calls": 112
   }
 }
