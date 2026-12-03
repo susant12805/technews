@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T06:15:29.688281+00:00",
+  "updated": "2026-12-03T07:00:40.338767+00:00",
   "posts": [
+    {
+      "id": "f92075de8e5515e83d2031b61e2447041d8df1d5c57468e25dca86227dfb5579",
+      "created_at": "2026-12-03T07:00:40.338767+00:00",
+      "category": "science",
+      "headline": "Super El Niño likely to continue until May 2027",
+      "summary": "The World Meteorological Organization states that the record-breaking El Niño will likely last until at least March next year or longer, bringing worldwide extreme weather. The phenomenon is almost certain to continue.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602084-super-el-nino-likely-to-continue-until-may-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322796230.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f92075de8e5515e83d2031b61e2447041d8df1d5c57468e25dca86227dfb5579",
+      "headline_ne": "सुपर एल निनो सन् २०२७ को मेसम्म रहने सम्भावना",
+      "summary_ne": "विश्व मौसम संगठनका अनुसार कीर्तिमानी एल निनो कम्तीमा अर्को वर्षको मार्च वा त्यसभन्दा लामो समयसम्म रहने लगभग निश्चित छ, जसले विश्वभर थप चरम मौसम ल्याउनेछ।",
+      "source_title": "Super El Niño likely to continue until May 2027",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8f47249cbefc4a269df47b53c6ae417087427e7d3295fe998112c1a1fa5c0f33",
       "created_at": "2026-12-03T06:15:29.688281+00:00",
@@ -2443,22 +2459,6 @@
       "hot": false,
       "headline_ne": "स्टार्डवे भ्यालीका फ्यानहरूले चिन्तित एपले १.७ अपडेटमा सम्भावित जोजा रुट विस्तारको संकेत गरिरहेको अनुमान गरेका छन्",
       "summary_ne": "पूरा कथा Kotaku मा पढ्नुहोस्।"
-    },
-    {
-      "id": "81a045aabd8e6259707f92f567c623dbe7b7f7dbc63ff9bd870a7fed69ddd94b",
-      "created_at": "2026-12-02T00:35:20.649934+00:00",
-      "category": "entertainment",
-      "headline": "Christopher Nolan Praises ‘Digger’ & Alejandro González Iñárritu: “People Will Be Talking About This Film Forever”",
-      "summary": "Despite its box office results, Digger continues to be praised by Hollywood filmmakers, with Christopher Nolan joining the chorus of positive reviews. The Odyssey director recently sat down with director Alejandro González Iñárritu at the Directors Guild of America in Los…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/christopher-nolan-defends-digger-tom-cruise-box-office-1237237729/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/christopher-nolan-digger-tom-cruise.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=81a045aabd8e6259707f92f567c623dbe7b7f7dbc63ff9bd870a7fed69ddd94b",
-      "source_title": "Christopher Nolan Praises ‘Digger’ & Alejandro González Iñárritu: “People Will Be Talking About This Film Forever”",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "क्रिस्टोफर नोलानले फिल्म 'डिगर' र अलेजान्द्रो गोन्जालेज इनारिटुको प्रशंसा गर्दै भने— “मानिसहरूले यस फिल्मको सधैँ कुरा गर्नेछन्”",
-      "summary_ne": "बक्स अफिसको नतिजा जे जस्तो भए पनि, 'डिगर' को हलिउड फिल्म निर्माताहरूबाट प्रशंसा हुने क्रम जारी छ। यसैक्रममा क्रिस्टोफर नोलान पनि यसको सकारात्मक समीक्षा गर्नेहरूको सूचीमा जोडिएका छन्। 'डिडर्स् गिल्ड अफ अमेरिका' मा हालै 'द ओडिसी' का निर्देशकले निर्देशक अलेजान्द्रो गोन्जालेज इनारिटुसँग विशेष कुराकानी गरेका थिए।"
     }
   ]
 }

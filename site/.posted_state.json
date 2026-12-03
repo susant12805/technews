@@ -811,10 +811,11 @@
     "61b628ffeadcf8bc4f045b556ef5cc5dd6314470635678c1dbd404c304adc555",
     "ef34668e442974a3b29c9844541eed7c3ac160e072d05770aa4f049abc6a9223",
     "3c271617871bbfcdeb5a784646aad075bc12493a751090a7d3218ebefc8a0aae",
-    "fd693983e96cdd183f622a2c034d72a30a080706f23c122f93262d64760cf07d"
+    "fd693983e96cdd183f622a2c034d72a30a080706f23c122f93262d64760cf07d",
+    "f92075de8e5515e83d2031b61e2447041d8df1d5c57468e25dca86227dfb5579",
+    "390b4beb566312d3c6cdb5bc0d6b259739d65b338828a9c152cd0363ed028c2a"
   ],
   "titles": [
-    "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
     "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
     "61 Years Later, the Best ‘A Charlie Brown Christmas’ Quote Isn’t Spoken By Charlie Brown",
     "‘Maxton Hall – The World Between Us’ Stars Gather For Final Season World Premiere",
@@ -1113,7 +1114,8 @@
     "Mastodon Cover Black Sabbath’s “Supernaut”",
     "‘Dune 3’ First Reactions: Denis Villeneuve Delivers ‘Show-Stopping Spectacle’; Timothée Chalamet and Zendaya are ‘Oscar-Worthy’ While Robert Pattinson ‘Steals the Show’",
     "AEW Is Taking Its Biggest Shot Yet At The Saudi-Backed WWE",
-    "Independent testing shows Army detonation didn’t spread lead through Iowa"
+    "Independent testing shows Army detonation didn’t spread lead through Iowa",
+    "Super El Niño likely to continue until May 2027"
   ],
   "daily": {
     "2026-12-03": {
@@ -1121,7 +1123,7 @@
       "gaming": 7,
       "tech": 7,
       "music": 7,
-      "science": 5,
+      "science": 6,
       "nepal": 7,
       "business": 6,
       "ai": 1
@@ -1129,6 +1131,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 66
+    "calls": 67
   }
 }
