@@ -749,7 +749,8 @@
     "874f6cd5cc9ac41daddee77d5e640912534fdc032ffada34a539761f0f33e39b",
     "5258aff64462f7de37b5a6697f36bb2e4efefad6345067f2ee7e3bb3d006759a",
     "7dace06dd545d36b5f750d9358891b803ba81de462b6ea5ccd9fc8cec22c9caa",
-    "f8fba594668bc85bee97069171c61bc6459a1dc750de2901bad4044a04fcbf86"
+    "f8fba594668bc85bee97069171c61bc6459a1dc750de2901bad4044a04fcbf86",
+    "f28eb7251ca5a2961f6ac997556c9068a59b6a73038b699cc5f5deca50c6eb31"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -1041,7 +1042,8 @@
     "Anthropic and OpenAI should release their secret internal models",
     "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
     "Billboard’s Music Industry Events Calendar",
-    "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend"
+    "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+    "NASA Town Hall Schedule at AGU Fall Meeting"
   ],
   "daily": {
     "2026-12-03": {
@@ -1049,7 +1051,7 @@
       "gaming": 4,
       "tech": 4,
       "music": 4,
-      "science": 3,
+      "science": 4,
       "nepal": 4,
       "business": 4,
       "ai": 1
@@ -1057,6 +1059,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 31
+    "calls": 32
   }
 }
