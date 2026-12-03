@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-03T13:50:42.462518+00:00",
+  "updated": "2026-12-03T14:00:45.660173+00:00",
   "posts": [
+    {
+      "id": "ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
+      "created_at": "2026-12-03T14:00:45.660173+00:00",
+      "category": "tech",
+      "headline": "Cloudflare will be fully post-quantum in 2027",
+      "summary": "https://blog.cloudflare.com/project-quantum-leap/ https://news.ycombinator.com/item?id=50744609",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
+      "source_title": "Cloudflare will be fully post-quantum in 2027",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-03T14:00:45.660173+00:00"
+    },
     {
       "id": "80fae478e4c8d2700d0c0180bd8155d287e8d717b8da4b1a2d4c384d7d185c6b",
       "created_at": "2026-12-03T13:50:42.462518+00:00",
@@ -2445,23 +2460,6 @@
       "source_title": "GPU chips could be vital for quantum computing as well as AI",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba",
-      "created_at": "2026-12-02T12:35:40.760892+00:00",
-      "category": "business",
-      "headline": "Warren Buffett pledges over 99% of wealth to philanthropy",
-      "summary": "Warren Buffett, widely considered the world's most successful investor, has pledged to donate more than 99% of his fortune to philanthropic causes.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60cd/live/56dc2500-ee48-11f1-99a1-253766e7ad8b.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba",
-      "headline_ne": "वारेन बफेटले आफ्नो ९९ प्रतिशतभन्दा बढी सम्पत्ति परोपकारी कार्यमा दिने प्रतिज्ञा गरे",
-      "summary_ne": "विश्वका सबैभन्दा सफल लगानीकर्ता मानिने वारेन बफेटले आफ्नो सम्पत्तिको ९९ प्रतिशतभन्दा बढी हिस्सा परोपकारी कार्यहरूका लागि दान गर्ने प्रतिबद्धता जनाएका छन्।",
-      "source_title": "Where will Warren Buffett's billions go?",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-02T13:00:39.000097+00:00"
     }
   ]
 }
