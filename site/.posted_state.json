@@ -742,7 +742,14 @@
     "11abfa036c6f70639581981648bc95de24984d46900a115aac365d939b1331b2",
     "013104e1bb712dcebdd31f3e3236bff01eba3a341e2b45b980c933a4e22566fc",
     "f1ccaeb02855a1e70ce856b2dca40335d42f502be74e0c63b680dbdea3e9654a",
-    "98225834297b63c08789bc9b7047e7f14c693491e29f42c2f0907dc008c93a19"
+    "98225834297b63c08789bc9b7047e7f14c693491e29f42c2f0907dc008c93a19",
+    "d4cab157939f44552be35b1702cf1c5fc561f6f7ff1950a7d47ca6785bfa3901",
+    "ebbbe7b5a5fd2fd22930ed0045f08c2077b307994647ae5863da3c087d92c25a",
+    "09371aa900006e47752b731d3e436b6d154dc9191f6005e682217a538a759807",
+    "874f6cd5cc9ac41daddee77d5e640912534fdc032ffada34a539761f0f33e39b",
+    "5258aff64462f7de37b5a6697f36bb2e4efefad6345067f2ee7e3bb3d006759a",
+    "7dace06dd545d36b5f750d9358891b803ba81de462b6ea5ccd9fc8cec22c9caa",
+    "f8fba594668bc85bee97069171c61bc6459a1dc750de2901bad4044a04fcbf86"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -1028,22 +1035,28 @@
     "Russian attacks across Ukraine kill 25, damage German embassy in Kyiv",
     "Petrol prices fall 16p in November in biggest monthly drop on record",
     "The iPhone Duo might have more hinge issues",
-    "Approach Above Africa"
+    "Approach Above Africa",
+    "Gaia maps billions of Milky Way stars",
+    "Elle Fanning and Gus Wenner Are Engaged",
+    "Anthropic and OpenAI should release their secret internal models",
+    "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
+    "Billboard’s Music Industry Events Calendar",
+    "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 3,
-      "gaming": 3,
-      "tech": 3,
-      "music": 3,
+      "entertainment": 4,
+      "gaming": 4,
+      "tech": 4,
+      "music": 4,
       "science": 3,
-      "nepal": 3,
-      "business": 3,
+      "nepal": 4,
+      "business": 4,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 30
+    "calls": 31
   }
 }
