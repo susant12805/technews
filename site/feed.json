@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-03T11:05:24.262554+00:00",
+  "updated": "2026-12-03T11:55:26.720317+00:00",
   "posts": [
+    {
+      "id": "1a9955bd3dee1ca1bfdc784cde2dbbc813c316812d20385b18e80aa6bce24894",
+      "created_at": "2026-12-03T11:55:26.720317+00:00",
+      "category": "tech",
+      "headline": "Anatomy of an AI Kill Chain Resource Published",
+      "summary": "एनाटोमी अफ एन एआई किल चेन शीर्षकको नयाँ स्रोत अनलाइनमा प्रकाशित भएको छ। यो परियोजना ह्याकर न्युजमा साझा गरिएको बाह्य वेब लिङ्कमार्फत उपलब्ध छ।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://ai-killchain.airwars.org",
+      "image": "https://ai-killchain.airwars.org/images/small-og-image.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1a9955bd3dee1ca1bfdc784cde2dbbc813c316812d20385b18e80aa6bce24894",
+      "headline_ne": "एनाटोमी अफ एन एआई किल चेन स्रोत प्रकाशित",
+      "summary_ne": "एनटोमी अफ एन एआई किल चेन शीर्षकको नयाँ स्रोत अनलाइनमा प्रकाशित गरिएको छ। यो परियोजना ह्याकर न्युजमा सेयर गरिएको बाह्य लिङ्कबाट हेर्न सकिन्छ।",
+      "source_title": "Anatomy of an AI Kill Chain",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-03T11:55:26.720317+00:00"
+    },
     {
       "id": "f9799a351443ca60a32b105d3514cae3376293cca33ba30167f818135ac8590e",
       "created_at": "2026-12-03T11:05:24.262554+00:00",
@@ -2447,22 +2464,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-02T03:15:24.794212+00:00"
-    },
-    {
-      "id": "62d791ba5100a0b35205507cde99eeb538e52f504f68ed3f7da36084f54a68ce",
-      "created_at": "2026-12-02T01:10:29.042132+00:00",
-      "category": "nepal",
-      "headline": "Rising cybercrime highlights need for stronger online protection",
-      "summary": "By A Staff Reporter, Kathmandu, Dec. 2: Supreme Court Joint Registrar Amit Upreti has stressed the need for effective le...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/89261",
-      "image": "https://risingnepaldaily.com/storage/media/113009/Untitled-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=62d791ba5100a0b35205507cde99eeb538e52f504f68ed3f7da36084f54a68ce",
-      "source_title": "Rising cybercrime highlights need for stronger online protection",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "साइबर अपराधमा भएको वृद्धिले बलियो अनलाइन सुरक्षाको आवश्यकतालाई उजागर गरेको छ",
-      "summary_ne": "स्टाफ रिपोर्टर, काठमाडौं, डिसेम्बर २: सर्वोच्च अदालतका सहप्रवक्ता वा सहरजिस्ट्रार अमित उप्रेतीले प्रभावकारी..."
     }
   ]
 }

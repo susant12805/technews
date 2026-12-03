@@ -865,10 +865,11 @@
     "1a86dc49dc188e114af2d7799bbee05e5c450e0090248b5433bc6d73558c04c8",
     "2c00dcff40151c419095b0a13247925deb4511c12244673ebe303900782e3ef3",
     "1ce49a068a3216499e62f5f21f286c40b3db538c157f1a69839553e56d72935b",
-    "d2b520b083d610192b255612b6999e0f78a0825cb6cab5ec19de72d78749b186"
+    "d2b520b083d610192b255612b6999e0f78a0825cb6cab5ec19de72d78749b186",
+    "1a9955bd3dee1ca1bfdc784cde2dbbc813c316812d20385b18e80aa6bce24894",
+    "490867a450197f2b7e85e2def4fddeedc37b9a62b9bfc911e5db27bcca6ec8fc"
   ],
   "titles": [
-    "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
     "Valve cancels indie game showcase amid a deluge of AI slop",
     "Pioneering European Microdrama Platform SNÄXX Goes Live",
     "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
@@ -1167,13 +1168,14 @@
     "Foreign Minister Khanal to attend Doha Forum in Qatar",
     "Blueface Reportedly Arrested In Los Angeles Following Domestic Violence Incident",
     "‘Ted Lasso’ Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company’s ‘Richard II’",
-    "Some Of Japan’s Most Respected Developers Share Their Favorite Indie Games Of 2026"
+    "Some Of Japan’s Most Respected Developers Share Their Favorite Indie Games Of 2026",
+    "Anatomy of an AI Kill Chain"
   ],
   "daily": {
     "2026-12-03": {
       "entertainment": 11,
       "gaming": 11,
-      "tech": 8,
+      "tech": 9,
       "music": 11,
       "science": 10,
       "nepal": 11,
@@ -1183,6 +1185,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 107
+    "calls": 108
   }
 }
