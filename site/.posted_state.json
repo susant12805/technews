@@ -963,10 +963,12 @@
     "ed272cc8b9e7cced55907da3d477b658a9643206af94c68eb43addeaabadf83a",
     "d690d797e12f3f8f51e116d3831a39f33192a2c7610a67f16d195195419f2952",
     "457f0ccb68687b7794957996c6130b8f17795fae0b262a817a7c89c84dd01bce",
-    "46660f5fb940ba47ed3a3e3d9a9195735a337290a5d0f4abbe9d65eb5066843a"
+    "46660f5fb940ba47ed3a3e3d9a9195735a337290a5d0f4abbe9d65eb5066843a",
+    "99b5421dfae28939efb8007f409c992ced74aba73fb22ec9c3d3296046865567",
+    "6f60fb9bd072ceda25c02f903535c18b3f5ddcdc4eea82bfa564bbd7a3f9a79a",
+    "1ec849340ce24e62c43076d525c19eb6a55936a65450274f5ab45d43f2742301"
   ],
   "titles": [
-    "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
     "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
     "Michael Caine Dies at 93",
     "Anthropic suspended us in the most critical time of the year",
@@ -1265,7 +1267,8 @@
     "10 Biggest AI Music Stories of 2026",
     "Amazon bans AI toys that taught kids about bondage and finding knives",
     "What is recursive self-improvement – and is AI already doing it?",
-    "Indian Ambassador calls on Chief Justice Sharma"
+    "Indian Ambassador calls on Chief Justice Sharma",
+    "‘The board did not ask me to leave,’ Jensen Huang says"
   ],
   "daily": {
     "2026-12-03": {
@@ -1276,11 +1279,11 @@
       "science": 16,
       "nepal": 16,
       "business": 10,
-      "ai": 9
+      "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 155
+    "calls": 156
   }
 }

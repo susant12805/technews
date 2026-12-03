@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-03T17:05:36.009053+00:00",
+  "updated": "2026-12-03T17:40:27.323437+00:00",
   "posts": [
+    {
+      "id": "99b5421dfae28939efb8007f409c992ced74aba73fb22ec9c3d3296046865567",
+      "created_at": "2026-12-03T17:40:27.323437+00:00",
+      "category": "ai",
+      "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=99b5421dfae28939efb8007f409c992ced74aba73fb22ec9c3d3296046865567",
+      "source_title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-03T17:40:27.323437+00:00"
+    },
     {
       "id": "ed272cc8b9e7cced55907da3d477b658a9643206af94c68eb43addeaabadf83a",
       "created_at": "2026-12-03T17:05:36.009053+00:00",
@@ -2427,22 +2442,6 @@
       "hot": false,
       "headline_ne": "होचो उचाइमा उड्ने विमान देख्दा कुकुरहरू किन आकाशतर्फ हेर्दैनन्? भाग ८",
       "summary_ne": "न्यु साइन्टिस्टको 'ल्यास्ट वर्ड' शृङ्खलाअन्तर्गत पाठकहरूले एक-अर्काका प्रश्नहरूको वैज्ञानिक जवाफ दिने क्रममा यो प्रश्न उठाइएको थियो। यस विषयमा हाम्रा पाठकहरूले के भने त, यहाँ प्रस्तुत छ।"
-    },
-    {
-      "id": "bd846d9f6228d947f8044d558fefdf5fbcf1b967e319453fa2693effffb24e1d",
-      "created_at": "2026-12-02T18:10:28.839011+00:00",
-      "category": "science",
-      "headline": "This week’s new questions",
-      "summary": "How might an extraterrestrial intelligence alert other sentient beings of their existence? And why do most dogs become distressed when they hear fireworks but not in other equally noisy environments?",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601233-this-weeks-new-questions-374/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321801943.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bd846d9f6228d947f8044d558fefdf5fbcf1b967e319453fa2693effffb24e1d",
-      "source_title": "This week’s new questions",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "यस साताका नयाँ प्रश्नहरू",
-      "summary_ne": "कुनै बह्मण्डीय बौद्धिक जीवले आफ्नो अस्तित्वबारे अन्य चेतनशील प्राणीहरूलाई कसरी सचेत गराउन सक्ला? र, धेरैजसो कुकुरहरू अन्य उस्तै हल्ला हुने वातावरणमा नभई पटकाको आवाज सुन्दा मात्र किन त्रसित हुन्छन्?"
     }
   ]
 }
