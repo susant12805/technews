@@ -845,11 +845,11 @@
     "fdeaaf05f277bc0c8d9a89510577a1201a507d290f81ee4ca05201e6aef9f2d0",
     "8e59af09a917ab269e92d222a7228c76e21a78781fcd937e0c648828e30d0f25",
     "7c399cbb552d6a578db7fc5f88d16e26aa200218a6720c622858e7cdd9ea5dfe",
-    "bd43e0c450c938e98a9fe9b9629689abd5bb6cd901c2d2e3cbe2627629d9661d"
+    "bd43e0c450c938e98a9fe9b9629689abd5bb6cd901c2d2e3cbe2627629d9661d",
+    "300d58697b33bf244ae2b10e0a17560a2818eaf9e16b358c890611eafae8aa53",
+    "72e5957c428d5fe86955e05ff391a85db94668a7b925444c078b41f007e2f182"
   ],
   "titles": [
-    "This Exec Helped Spearhead the ‘WandaVision’ Trilogy. Now She’s Championing AI-Hybrid Projects at This New Startup (EXCLUSIVE)",
-    "Megan G. Wells Teams With Finance & Strategy Veterans To Launch Unbranded",
     "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
     "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
     "MiHoYo Defeats Unofficial Genshin Impact Server Offering Unlimited Access To Paid Content",
@@ -1147,7 +1147,9 @@
     "Snoop Dogg Checks In For Christmas With All-Star Special",
     "Home Minister Gurung’s wedding revives memories of Deuba’s marriage",
     "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
-    "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment"
+    "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+    "The 10 best science documentaries of the year – including a mind-bending take on reality",
+    "Humans ventured further than ever from Earth in 2026"
   ],
   "daily": {
     "2026-12-03": {
@@ -1155,7 +1157,7 @@
       "gaming": 10,
       "tech": 7,
       "music": 10,
-      "science": 8,
+      "science": 10,
       "nepal": 10,
       "business": 8,
       "ai": 1
@@ -1163,6 +1165,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 91
+    "calls": 92
   }
 }
