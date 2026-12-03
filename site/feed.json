@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T18:15:34.076790+00:00",
+  "updated": "2026-12-03T18:20:43.975935+00:00",
   "posts": [
+    {
+      "id": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "created_at": "2026-12-03T18:20:43.975935+00:00",
+      "category": "ai",
+      "headline": "OpenAI Explains Methods Used to Measure Model Alignment",
+      "summary": "OpenAI detailed how it measures alignment using static evaluations, monitoring during training and deployment, and adversarial auditing. The organization explained what each approach can reveal and where they fall short.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/how-we-measure-alignment",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
+      "headline_ne": "ओपनएआईले मोडल एलाइनमेन्ट माਪਣ तरिकाहरूको व्याख्या गर्‍यो",
+      "summary_ne": "ओपनएआईले स्थिर मूल्याङ्कन, प्रशिक्षण तथा परिनियोजनको समयमा निगरानी, र adversarial अडिटिङ प्रयोग गरेर एलाइनमेन्ट कसरी मापिन्छ भन्ने विवरण दिएको छ। संस्थाले प्रत्येक दृष्टिकोणले के पत्ता लगाउन सक्छ र कहाँ कमीकमजोरी हुन्छन् भन्ने कुरा पनि स्पष्ट पारेको छ।",
+      "source_title": "How we measure alignment",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6f83f93e7875dd8e957d1015783b17839e6ac0faf2aba8d0b3cb0277fec7ac3d",
       "created_at": "2026-12-03T18:15:34.076790+00:00",
@@ -2420,22 +2436,6 @@
       "source_title": "What will AI’s powers of prediction do to our understanding of science?",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "c69551d7fd4e208e3654c1f8d5dd63e13289304a90d1fa013d984e847574048b",
-      "created_at": "2026-12-02T18:15:40.631476+00:00",
-      "category": "science",
-      "headline": "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?",
-      "summary": "This question was posed as part of New Scientist’s Last Word series, in which readers give scientific answers to each other’s questions. Here’s what our readers had to say",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601230-is-the-order-of-mathematical-operations-given-the-acronym-bodmas-universal-or-does-it-break-down-in-the-quantum-world/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_318371893.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c69551d7fd4e208e3654c1f8d5dd63e13289304a90d1fa013d984e847574048b",
-      "source_title": "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "के गणितीय संक्रियाहरूको क्रम (BODMAS) विश्वव्यापी छ वा यो क्वान्टम संसारमा लागू हुँदैन?",
-      "summary_ne": "यो प्रश्न 'न्यु साइन्टिस्ट' को 'लास्ट वर्ड' शृङ्खलाअन्तर्गत सोधिएको थियो, जसमा पाठहरूले एक-अर्काका प्रश्नहरूको वैज्ञानिक जवाफ दिन्छन्। यसमा हाम्रा पाठकहरूले के भने त, यहाँ प्रस्तुत छ।"
     }
   ]
 }
