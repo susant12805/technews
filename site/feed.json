@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T08:10:31.596464+00:00",
+  "updated": "2026-12-03T08:25:25.306105+00:00",
   "posts": [
+    {
+      "id": "af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
+      "created_at": "2026-12-03T08:25:25.306105+00:00",
+      "category": "business",
+      "headline": "Tech Giants Urge Stronger Encryption Standards Against AI Threats",
+      "summary": "OpenAI, Anthropic, Microsoft, and Google are among major technology companies calling for organizations to enhance their encryption standards. The urgent call is in response to potential threats posed by artificial intelligence.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/589f/live/b980d010-eeee-11f1-943d-5d73e9e65b0c.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
+      "headline_ne": "एआई खतरा विरुद्ध कडा इन्क्रिप्सन मापदण्ड अपनाउन प्रविधि कम्पनीहरूको आग्रह",
+      "summary_ne": "ओपनएआई, एन्थ्रोपिक, माइक्रोसफ्ट र गुगल लगायतका ठूला प्रविधि कम्पनीहरूले संस्थाहरूलाई आफ्ना इन्क्रिप्सन मापदण्डहरू बलियो बनाउन आह्वान गरेका छन्। कृत्रिम बौद्धिकताबाट उत्पन्न हुन सक्ने खतराहरूको जवाफमा यो आग्रह गरिएको हो।",
+      "source_title": "Tech companies issue urgent call for advanced security over AI threat",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9",
       "created_at": "2026-12-03T08:10:31.596464+00:00",
@@ -2446,23 +2462,6 @@
       "headline_ne": "एल्बोले 'अस्लिप इन द ब्याक' को २५औँ वार्षिकोत्सव उत्तर अमेरिकी टुरको घोषणा गर्‍यो",
       "summary_ne": "बेलायती ब्यान्डले टुरको प्रत्येक रात आफ्नो पहिलो एल्बम पूरा प्रस्तुत गर्नेछ। एल्बोले 'अस्लिप इन द ब्याक' २५औँ वार्षिकोत्सव उत्तर अमेरिकी टुरको घोषणा गर्‍यो — पाओलो रागुसा",
       "hot_since": "2026-12-02T18:25:23.467007+00:00"
-    },
-    {
-      "id": "a2e0a0b784b9c28badfac29ddd2819d0dbf521595458aec015bc578cc295510d",
-      "created_at": "2026-12-02T00:40:36.799325+00:00",
-      "category": "gaming",
-      "headline": "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
-      "summary": "Marathon’s Symbiosis update will help Bungie build toward a 2.0 expereince for the extraction shooter’s upcoming anniversary",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/marathon-symbiosis-anniversary-update-details-playstation-bungie/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/marathon-rooks-ganging-up-header-2.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a2e0a0b784b9c28badfac29ddd2819d0dbf521595458aec015bc578cc295510d",
-      "source_title": "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-02T01:05:32.500783+00:00",
-      "headline_ne": "मराथनको विशाल 'सिम्बायोसिस' अपडेट त केवल सुरुवात मात्र हो, बन्जीले दियो संकेत",
-      "summary_ne": "मराथनको 'सिम्बायोसिस' अपडेटले आगामी वार्षिकोत्सवका लागि एक्सट्रक्सनसुटरलाई २.० अनुभवतर्फ लैजान बन्जीलाई मद्दत गर्नेछ।"
     }
   ]
 }
