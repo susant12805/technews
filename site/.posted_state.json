@@ -1034,15 +1034,16 @@
     "eb42f1de36813442179595901f5b45d7d7e3ea51fdd9fd893eecaf437a7bc1b1",
     "2108053113fff6889b63b8e1da6c79b3e6bb438f7d5f9770e301599f870ec8c2",
     "e0d38fec211de3b488074265e1794e9b0f35a7cc9314cbb85aeee5cb559f6f05",
-    "94c632481170f1e9097b97ee311840e73bb4c63d18b81822dd1031b7c361b5de"
+    "94c632481170f1e9097b97ee311840e73bb4c63d18b81822dd1031b7c361b5de",
+    "bd93a48eb33667cf39eaaffb32a0c39ea95490d7d57f8139ed130e99ee764b82",
+    "8b57568065e1aeef2c39eebec75ab9dae06e82c8bee3dd1375c061984111f004",
+    "7831f720c391f1e50f04b09f74f66c560456401ad53da64b95b68b9f9be21cea",
+    "b93f9eeb5bbc17f718288b8428613352bffd42871438ff21f65961be73de0aee",
+    "173ca72e92694fe732e1aea51c148e5300efef2771a16116977f73e5a3f49482",
+    "0a123112d543b26d25429f81cc5f74f7af5551fc369ab5832e866c7bf49cae48",
+    "86e562d96820865018b656a47c39ba32d9d4d4d572334c4f968dae7db3613bb8"
   ],
   "titles": [
-    "Erasmus for All workshop concludes in Kathmandu, promoting higher education opportunities for students with disabilities",
-    "NEPSE gains 11.87 points to close at 2,628.51",
-    "No one is guilty until proven: Home Minister Gurung",
-    "AI data startup Eon raises $250M at $7B valuation",
-    "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-    "Meta is launching a new app to help you find local events",
     "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
     "Google reportedly plans to ‘fundamentally shift’ Search with AI",
     "There’s a lot of open-source robotics data all of a sudden",
@@ -1336,22 +1337,28 @@
     "State responsibility to ensure rights to PWD: Chair Oli",
     "Two intact royal tombs discovered in Guatemalan jungle",
     "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
-    "Cognition reaches $78B valuation just 3 months after hitting $48B"
+    "Cognition reaches $78B valuation just 3 months after hitting $48B",
+    "Disney Names Former Walmart CEO Doug McMillon to Board as Bob Iger Exits",
+    "See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
+    "Nine big moments from Jensen Huang’s hearing",
+    "GTA 6 Lead Says The Game’s Love Story Is ‘The Most Subversive Thing We Could Do’",
+    "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+    "100 days after Nepal’s deadly deluge"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 19,
-      "gaming": 19,
-      "tech": 19,
-      "music": 19,
-      "science": 19,
-      "nepal": 19,
+      "entertainment": 20,
+      "gaming": 20,
+      "tech": 20,
+      "music": 20,
+      "science": 20,
+      "nepal": 20,
       "business": 13,
       "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 190
+    "calls": 191
   }
 }
