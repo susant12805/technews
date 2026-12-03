@@ -909,7 +909,8 @@
     "d84445ff7860f070bd4ab30399b4596a54fbb42610bbbf11377aa3a265a26e7e",
     "9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
     "357fa86dd65488cd9c3f344c54de25f32d87f53f0b2f6523dfaccb9d04aa0d73",
-    "2dea77909b93e76bddc9385e7349630625253acc3ae0e8c87201aae8d1dea0bb"
+    "2dea77909b93e76bddc9385e7349630625253acc3ae0e8c87201aae8d1dea0bb",
+    "b35e3a363a23f3322280857654125658cea492c5c8ebcc3a348890dc99e928d7"
   ],
   "titles": [
     "Is accountability coming for Trump administration's war on science?",
@@ -1227,6 +1228,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 131
+    "calls": 132
   }
 }
