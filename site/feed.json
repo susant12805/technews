@@ -997,8 +997,9 @@
       "headline_ne": "फोर्डको नयाँ इलेक्ट्रिक ट्रकमा ह्यान्ड्स-फ्री हाइवे ड्राइभिङ हुने",
       "summary_ne": "फोर्डको आगामी फ्याथम इलेक्ट्रिक ट्रकमा बाइडाइरेक्शनल चार्जिङ र एम्बेडेड एप्पल म्याक्ससहित ह्यान्ड्स-फ्री हाइवे ड्राइभिङ प्रणाली समावेश हुनेछ। ३०,००० डलरभन्दा कम मूल्यको यो गाडी अर्को वर्ष बिक्रीमा आउनेछ।",
       "source_title": "Can Ford democratize hands-free driving?",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-03T23:20:22.862461+00:00"
     },
     {
       "id": "ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
@@ -2432,10 +2433,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f7c/live/f8796120-ee98-11f1-84ef-d165e8353ef2.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=482ba5973853006486a0b762603ae4b8b6653d57720fd85d3c05ef4ab2a8b52d",
       "source_title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "जेन्सेन ह्वाङ सार्वजनिक सुनुवाइमा उपस्थित हुँदा हामीले के सिक्यौँ र के जान्न बाँकी छ?",
-      "summary_ne": "एनभिडियाका हाकिम बिहीबार अमेरिकी संसद्को सिनेट सुनुवाइमा पुनः प्रश्नहरूको सामना गर्ने तयारीमा छन्।"
+      "summary_ne": "एनभिडियाका हाकिम बिहीबार अमेरिकी संसद्को सिनेट सुनुवाइमा पुनः प्रश्नहरूको सामना गर्ने तयारीमा छन्।",
+      "hot_since": "2026-12-03T23:20:22.862461+00:00"
     }
   ]
 }
