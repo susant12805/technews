@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T21:50:30.081676+00:00",
+  "updated": "2026-12-03T22:25:45.343909+00:00",
   "posts": [
+    {
+      "id": "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
+      "created_at": "2026-12-03T22:25:45.343909+00:00",
+      "category": "ai",
+      "headline": "Vibe-Coding Startups Integrate Google Ads to Drive Growth",
+      "summary": "गुगल समर्थित इमर्जेन्ट र सिलिकन भ्यालीको स्टार्टअप रिप्लिटले प्रयोगकर्ताहरूलाई ग्राहकहरू आकर्षण गर्न मद्दत गर्न आफ्ना एआई कोडिङ प्लेटफर्महरूमा गुगल विज्ञापनहरू एकीकृत गर्दैछन्। यो कदमले विकासमा सघाउने अपेक्षा गरिए पनि स्प्यामको जोखिम रहने सम्भावना औंल्याइएको छ।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
+      "source_title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "86e562d96820865018b656a47c39ba32d9d4d4d572334c4f968dae7db3613bb8",
       "created_at": "2026-12-03T21:50:30.081676+00:00",
@@ -2418,23 +2432,6 @@
       "hot": false,
       "headline_ne": "जेन्सेन ह्वाङ सार्वजनिक सुनुवाइमा उपस्थित हुँदा हामीले के सिक्यौँ र के जान्न बाँकी छ?",
       "summary_ne": "एनभिडियाका हाकिम बिहीबार अमेरिकी संसद्को सिनेट सुनुवाइमा पुनः प्रश्नहरूको सामना गर्ने तयारीमा छन्।"
-    },
-    {
-      "id": "d67d6b0ca268bc5356ceb4c69de6c8f9caec93e8f70cc99b56bff01c1fe06d15",
-      "created_at": "2026-12-02T22:01:14.538013+00:00",
-      "category": "tech",
-      "headline": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "summary": "Nvidia has partnered with SpaceX to launch datacenters into space. The initiative marks a new collaboration between the two companies in orbital computing infrastructure.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "image": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d67d6b0ca268bc5356ceb4c69de6c8f9caec93e8f70cc99b56bff01c1fe06d15",
-      "headline_ne": "एनभिडियाले अन्तरिक्षमा डाटासेन्टर पठाउन स्पेसएक्ससँग साझेदारी गर्‍यो",
-      "summary_ne": "एनभिडियाले अन्तरिक्षमा डाटासेन्टरहरू प्रक्षेपण गर्न स्पेसएक्ससँग साझेदारी गरेको छ। यो पहलले कक्षीय कम्प्युटिङ पूर्वाधारमा दुई कम्पनीहरूबीच नयाँ सहकार्यको संकेत गरेको छ।",
-      "source_title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "trend": 6,
-      "hot": true,
-      "hot_since": "2026-12-02T22:01:14.538013+00:00"
     }
   ]
 }

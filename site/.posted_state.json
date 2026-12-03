@@ -1046,10 +1046,11 @@
     "48ba03ee7d10bae5d8676feab21110806ed256d95fa52dcc0f0920b8b10e57d9",
     "2d9bb7714bb523064a133b34060856200de55c3724d69b8d7eeeacb6bd66a985",
     "a2c4f8d12d11ba7d1c09881a56b968d72cb49e57850fe67b839206b67aa93438",
-    "00376fe7f7d1e42e5089fe6b3f578fd6cfec90db6580f404c85fe0dde7435072"
+    "00376fe7f7d1e42e5089fe6b3f578fd6cfec90db6580f404c85fe0dde7435072",
+    "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
+    "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71"
   ],
   "titles": [
-    "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
     "Google reportedly plans to ‘fundamentally shift’ Search with AI",
     "There’s a lot of open-source robotics data all of a sudden",
     "NASA Launches Foundation Model to Support Medical Research",
@@ -1348,7 +1349,8 @@
     "Nine big moments from Jensen Huang’s hearing",
     "GTA 6 Lead Says The Game’s Love Story Is ‘The Most Subversive Thing We Could Do’",
     "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-    "100 days after Nepal’s deadly deluge"
+    "100 days after Nepal’s deadly deluge",
+    "Vibe-coding startups look to advertising for growth, but spam risks loom"
   ],
   "daily": {
     "2026-12-03": {
@@ -1359,11 +1361,11 @@
       "science": 20,
       "nepal": 20,
       "business": 13,
-      "ai": 14
+      "ai": 15
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 195
+    "calls": 196
   }
 }
