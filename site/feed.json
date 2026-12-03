@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-03T14:25:33.169500+00:00",
+  "updated": "2026-12-03T14:30:40.379118+00:00",
   "posts": [
+    {
+      "id": "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
+      "created_at": "2026-12-03T14:30:40.379118+00:00",
+      "category": "ai",
+      "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/intuit",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
+      "source_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "ab588bf038e299357e2eb5625cc1dc95aee56afc3cf22f5adb8c7a77b965b7be",
+      "created_at": "2026-12-03T14:30:40.292972+00:00",
+      "category": "ai",
+      "headline": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ab588bf038e299357e2eb5625cc1dc95aee56afc3cf22f5adb8c7a77b965b7be",
+      "source_title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
       "created_at": "2026-12-03T14:25:33.169500+00:00",
@@ -2422,40 +2450,6 @@
       "hot": false,
       "headline_ne": "‘हामी यसलाई म्याच ६ सम्म पुर्याउन सक्छौँ’: तोपबाट अन्तरिक्षमा कार्गो प्रक्षेपण गर्ने दौड",
       "summary_ne": "विद्रोही इन्जिनियरहरूले पेलोडलाई कक्षमा पुर्याउने उद्देश्यले अत्यधिक लामा तोपहरू निर्माण गरिरहेका छन्। के यो काम सफल होला?"
-    },
-    {
-      "id": "50927a770eb83096052002d73519dd1ca1e66cc0d6743da7cb15277b3bdecee4",
-      "created_at": "2026-12-02T13:10:31.320610+00:00",
-      "category": "ai",
-      "headline": "Motional Launches Fully Driverless Robotaxi Service in Las Vegas",
-      "summary": "Autonomous vehicle company Motional has launched a fully driverless robotaxi service in Las Vegas. The service is available to users through the Uber platform.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=50927a770eb83096052002d73519dd1ca1e66cc0d6743da7cb15277b3bdecee4",
-      "headline_ne": "मोसनलले लास भेगासमा चालकविहीन रोबोट्याक्सी सेवा सुरु गर्‍यो",
-      "summary_ne": "ह्युन्डाई मोटर ग्रुपको बहुमत स्वामित्व भएको स्वायत्त सवारी साधन कम्पनी मोसनलले लास भेगासमा पूर्ण रूपमा चालकविहीन रोबोट्याक्सी सेवा सुरु गरेको छ। यो सेवा उबरमार्फत उपलब्ध गराइएको छ।",
-      "source_title": "Motional goes driverless in Las Vegas",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-02T18:20:26.707863+00:00"
-    },
-    {
-      "id": "155d82526fe9c0d3458940f1b361f5afc0f0c941f3082893d87f8044e3e234f2",
-      "created_at": "2026-12-02T13:05:22.838326+00:00",
-      "category": "ai",
-      "headline": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=155d82526fe9c0d3458940f1b361f5afc0f0c941f3082893d87f8044e3e234f2",
-      "source_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "ओराको ७५ मिलियन डलरको लगानीमा सेकुइया, इन्डेक्स र बेसेमरको साथ, लक्ष्य वेबलाई एआई एजेन्टहरूको लागि तयार पार्ने",
-      "summary_ne": "स्थापना भएको छ महिनामै ४३५ मिलियन डलर मूल्य निर्धारण गरिएको ओराले गुगल, एन्थ्रोपिक र ओपनएआईसँग मिलेर एआई एजेन्ट अनुसन्धानमा काम गरिरहेको छ।",
-      "hot_since": "2026-12-02T18:50:34.118884+00:00"
     }
   ]
 }

@@ -894,11 +894,14 @@
     "73b5540fadc2d286a25f98840dfd6fca1040d1f0236b4f7293d9f09dd673482f",
     "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
     "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
-    "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20"
+    "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
+    "d075aaf5293aca043e77f9bf845df5f66fd6575edb204d10b6657d8847c61135",
+    "f2961af5ea64aa8f4f4df2afee8dc95cf510c23b4a28e2dd25a2ac857189dbaf",
+    "e2072844c3e14b2045c74abd6195dd5711ef195bf62d7f62ee27f5163fcfd31b",
+    "ab588bf038e299357e2eb5625cc1dc95aee56afc3cf22f5adb8c7a77b965b7be",
+    "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb"
   ],
   "titles": [
-    "Blake Shelton-Inspired Restaurant Ole Red To Close Oklahoma Location",
-    "Level-5 Announces New Professor Layton Game Set In Japan",
     "Dave Grohl, David Byrne Help LCD Soundsystem Celebrate 100th NYC Residency Show",
     "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
     "Loathe Announce Spring 2027 North American Tour",
@@ -1196,7 +1199,9 @@
     "Cloudflare will be fully post-quantum in 2027",
     "Can Ford democratize hands-free driving?",
     "Rethinking governance for AI at scale",
-    "Building for two complementary modes of AI work"
+    "Building for two complementary modes of AI work",
+    "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "Intuit and OpenAI build NightFalcon to secure complex workflows"
   ],
   "daily": {
     "2026-12-03": {
@@ -1207,11 +1212,11 @@
       "science": 11,
       "nepal": 13,
       "business": 10,
-      "ai": 3
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 129
+    "calls": 130
   }
 }
