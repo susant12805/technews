@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T10:00:44.829653+00:00",
+  "updated": "2026-12-03T10:25:21.952634+00:00",
   "posts": [
+    {
+      "id": "1dff0333c380764a48575da2a3d8520e380b27e3808d9742d048478246cf9b42",
+      "created_at": "2026-12-03T10:25:21.952634+00:00",
+      "category": "business",
+      "headline": "Lawmaker Says Suspected China Spy Alice Huang Asked Jensen Huang for Nvidia Job",
+      "summary": "Democratic congressman Gregory Meeks revealed that suspected China spy Alice Huang asked Nvidia boss Jensen Huang for a job. The disclosure came ahead of further testimony scheduled for Thursday.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1dff0333c380764a48575da2a3d8520e380b27e3808d9742d048478246cf9b42",
+      "headline_ne": "चीनको जासुसीको शङ्का गरिएकी एलिस हुआंगले जेन्सेन हुआंगसँग एनभिडियामा नोकरी मागेको सांसदको दाबी",
+      "summary_ne": "Democratic कंग्रेसम्यान Gregory Meeks ले चीनको जासुसीको शङ्का गरिएकी Alice Huang ले Nvidia का प्रमुख Jensen Huang सँग नोकरी मागेको खुलासा गरेका छन्। यो खुलासा बिहीवार हुने थप गवाही अघि आएको हो।",
+      "source_title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "72e5957c428d5fe86955e05ff391a85db94668a7b925444c078b41f007e2f182",
       "created_at": "2026-12-03T10:00:44.829653+00:00",
@@ -2439,22 +2455,6 @@
       "hot": false,
       "headline_ne": "गैरआवासीय नेपालीले पनि नेपाली नागरिकसरह लगानी तथा सम्पत्तिसम्बन्धी अधिकार पाउने",
       "summary_ne": "नागरिकता प्रमाणपत्र लिएका गैरआवासीय नेपालीहरूले नेपाली नागरिकसरह लगानी गर्न, व्यवसाय सञ्चालन गर्न र सम्पत्ति किन्न पाउने सरकारले जनाएको छ, तर त्यसका लागि पहिले केही कानुनहरू संशोधन गर्नुपर्ने हुन्छ।"
-    },
-    {
-      "id": "d14b20c7af53ad46412efd96831f7f73aeb2e3ee0282df001bd1312c6c76bf05",
-      "created_at": "2026-12-02T00:55:22.234913+00:00",
-      "category": "business",
-      "headline": "Could hackers take control of your car?",
-      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d14b20c7af53ad46412efd96831f7f73aeb2e3ee0282df001bd1312c6c76bf05",
-      "source_title": "Could hackers take control of your car?",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "के ह्याकरहरूले तपाईंको कारको नियन्त्रण लिन सक्छन्?",
-      "summary_ne": "अटोमोटिभ सुरक्षा विज्ञहरूले कारहरूमाथि ह्याकरहरूले आक्रमण गर्ने सम्भावना बढ्दै गएको चेतावनी दिएका छन्।"
     }
   ]
 }

@@ -847,10 +847,10 @@
     "7c399cbb552d6a578db7fc5f88d16e26aa200218a6720c622858e7cdd9ea5dfe",
     "bd43e0c450c938e98a9fe9b9629689abd5bb6cd901c2d2e3cbe2627629d9661d",
     "300d58697b33bf244ae2b10e0a17560a2818eaf9e16b358c890611eafae8aa53",
-    "72e5957c428d5fe86955e05ff391a85db94668a7b925444c078b41f007e2f182"
+    "72e5957c428d5fe86955e05ff391a85db94668a7b925444c078b41f007e2f182",
+    "1dff0333c380764a48575da2a3d8520e380b27e3808d9742d048478246cf9b42"
   ],
   "titles": [
-    "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
     "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
     "MiHoYo Defeats Unofficial Genshin Impact Server Offering Unlimited Access To Paid Content",
     "Anime Delivery Sims Are Taking Over Gaming After GTA 6",
@@ -1149,7 +1149,8 @@
     "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
     "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
     "The 10 best science documentaries of the year – including a mind-bending take on reality",
-    "Humans ventured further than ever from Earth in 2026"
+    "Humans ventured further than ever from Earth in 2026",
+    "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
   ],
   "daily": {
     "2026-12-03": {
@@ -1159,12 +1160,12 @@
       "music": 10,
       "science": 10,
       "nepal": 10,
-      "business": 8,
+      "business": 9,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 95
+    "calls": 96
   }
 }
