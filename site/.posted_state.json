@@ -727,7 +727,14 @@
     "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
     "f000f720da4cec46c568733c5a63cbc0e1afd4cf6cad44506a51f91f5d5120ac",
     "1538b60c307e334b9ab74d2447f695fb72a3770a05d5a361f31fd305919b0729",
-    "ccbbdecc8bc44fb1dd9e1aa4bff78b464ed7d4dfeeca76bbc848fe5d13177852"
+    "ccbbdecc8bc44fb1dd9e1aa4bff78b464ed7d4dfeeca76bbc848fe5d13177852",
+    "975c5c53126323da93ffd16454bcaeefcca6d394cc2a93b2cf9afaa4dca5cc99",
+    "d29891eb434956a9d645a274deae04364d6921da23ee5bea197312a62edfb34a",
+    "dc6b9147be4befa052af49ef66d4eccd716f1ba64af5b8668b994afed304d66a",
+    "728081c376f65d632895d214f6fb5a4e1e6dbf2a7aad200c840e575682f7e7e0",
+    "c3bd5fb764bdadc42ca35d76f7ebf432b7561780a53e1a0c45e9c7f5bfa00db1",
+    "ad325e30baaa66864c9baae199a887b34304b4e51d2cda7be3bf887b16f4b546",
+    "32997bbb3c7e5448a514ceaef44c1602d64bcf0a58b5250c57f419ef9211290b"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -1006,22 +1013,28 @@
     "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
     "'It used to be against my morals': The young defence entrepreneurs",
     "Wegovy will be available on the NHS for severe liver disease next year",
-    "How Leave a Nest’s CIO caught an outdated slide with his dot"
+    "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "Taylor Swift on Women in Hollywood Leadership: “A Woman Experiencing Extended Success Is Still Viewed as Quite Suspicious”",
+    "Meme Stock Vulture GameStop Auctions Off Priceless Game Informer Vault",
+    "Angie Martinez to Release Full 2-Hour Interview With 2Pac From ‘The Tupac Tapes’ This Week",
+    "Russian attacks across Ukraine kill 25, damage German embassy in Kyiv",
+    "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "The iPhone Duo might have more hinge issues"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 2,
-      "gaming": 2,
-      "tech": 2,
-      "music": 2,
+      "entertainment": 3,
+      "gaming": 3,
+      "tech": 3,
+      "music": 3,
       "science": 2,
-      "nepal": 2,
-      "business": 2,
+      "nepal": 3,
+      "business": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 20
+    "calls": 21
   }
 }
