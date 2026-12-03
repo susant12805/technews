@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-03T15:06:06.342182+00:00",
+  "updated": "2026-12-03T15:20:40.026096+00:00",
   "posts": [
+    {
+      "id": "1e09a476ae1eea9e48c53d91af05c6be78b254be4d1eba9b8a242c3c2b9c6335",
+      "created_at": "2026-12-03T15:20:40.026096+00:00",
+      "category": "ai",
+      "headline": "Dew’s new web browser is an Arc alternative with AI agents",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1e09a476ae1eea9e48c53d91af05c6be78b254be4d1eba9b8a242c3c2b9c6335",
+      "source_title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "ee4eaa0da369251fa6fb8a8e9cdc4fb57f782b4de33c48061b2287c3c1ec931c",
+      "created_at": "2026-12-03T15:20:39.906159+00:00",
+      "category": "science",
+      "headline": "UK Security Agency Confirms Real Threat to Encryption",
+      "summary": "Following warnings from the US National Security Agency, the UK National Cyber Security Centre has confirmed a genuine new threat to encryption. However, specific details regarding the threat must remain classified.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322925773.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ee4eaa0da369251fa6fb8a8e9cdc4fb57f782b4de33c48061b2287c3c1ec931c",
+      "headline_ne": "बेलायती सुरक्षा एजेन्सीद्वारा इन्क्रिप्सनमा वास्तविक खतरा रहेको पुष्टि",
+      "summary_ne": "अमेरिकी राष्ट्रिय सुरक्षा एजेन्सीको चेतावनीपछि, बेलायती राष्ट्रिय साइबर सुरक्षा केन्द्रले इन्क्रिप्सनमा नयाँ र वास्तविक खतरा रहेको पुष्टि गरेको छ। यद्यपि, यससम्बन्धी विस्तृत विवरणहरू गोप्य राखिनेछन्।",
+      "source_title": "UK security agency confirms there is a real threat to encryption",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7753810c8e083fb3fcffd9639b635390b7a94d1969a027cfc2b1f5e45a5b1a07",
       "created_at": "2026-12-03T15:06:06.342182+00:00",
@@ -848,10 +878,11 @@
       "image": "https://media.pitchfork.com/photos/6b1107244a6b19f83c6b4bf1/master/pass/MixCollage-03-Dec-2026-01-03-AM-7986.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=9b7699f1e42c1bec9e41998524eeb98ea51425e5a10a092f42f73384a3755980",
       "source_title": "Mastodon Cover Black Sabbath’s “Supernaut”",
-      "trend": 0,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "मास्टोडनले ब्ल्याक साबाथको ‘सुपरनॉट’ कभर गरे",
-      "summary_ne": "दिवंगत ओजी ओस्बर्नको जन्मदिनको सम्मानमा"
+      "summary_ne": "दिवंगत ओजी ओस्बर्नको जन्मदिनको सम्मानमा",
+      "hot_since": "2026-12-03T15:20:26.173983+00:00"
     },
     {
       "id": "a0f254a01028d7ee92ee9bc1062dee5c43c5e0d48e50655d73cd0c8bac29ecd1",
@@ -2420,39 +2451,6 @@
       "hot": false,
       "headline_ne": "अल्गोरिदम डिजे प्रो को ट्र्याकसेन्सले डिजेइङलाई अझ सहज बनाउँछ",
       "summary_ne": "अल्गोरिदमको डिजे प्रो ६ मा आर्टिफिसियल इन्टेलिजेन्स (AI) मा आधारित थुप्रै नयाँ फिचरहरू थपिएका छन्, जसले तपाईंको लागि डिजेइङको काम समेत गर्न सक्छ। ट्र्याकसेन्सले तपाईंको स्थानीय रूपमा सेभ गरिएका वा एप्पल म्युजिक र स्पोटिफाइबाट स्ट्रिम गरिएका सबै गीतहरूको विश्लेषण गर्छ र व्यक्तिगत संगीतिक वाक्यांश तथा पदहरू पहिचान गर्न सक्छ..."
-    },
-    {
-      "id": "1fc9d902cc71bf03503c4a7da3449ceaaff02d5dcf13da59479b8e2e5eecb307",
-      "created_at": "2026-12-02T15:35:25.337807+00:00",
-      "category": "business",
-      "headline": "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
-      "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a5/live/584f1ed0-cfb0-11f1-9012-0172b9f73a72.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1fc9d902cc71bf03503c4a7da3449ceaaff02d5dcf13da59479b8e2e5eecb307",
-      "source_title": "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रोजबैंक तेल क्षेत्रसम्बन्धी निर्णय अर्को वर्षसम्म धकेलिन सक्ने सांसदहरूको अनुमान",
-      "summary_ne": "यो तेल क्षेत्रलाई अनुमोदन गर्ने वा नगर्ने भन्ने विषयको विवादले लेबर पार्टीका सांसदहरूबीच ठूलो मतभेद सिर्जना गरेको छ।"
-    },
-    {
-      "id": "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
-      "created_at": "2026-12-02T15:35:25.295697+00:00",
-      "category": "tech",
-      "headline": "Objections to AI discussed on Hacker News",
-      "summary": "ह्याकर न्युजमा भएको हालैको छलफले कृत्रिम बौद्धिकताबारे विभिन्न आपत्ति र चिन्ताहरू प्रकाश पारेको छ। प्रयोगकर्ताहरूले एआई प्रविधिलाई घेरिरहेका चलिरहेका बहसहरूसँग सम्बन्धित दृष्टिकोण र लिङ्कहरू साझा गरेका छन्।",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://eugenrochko.com/robots",
-      "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
-      "source_title": "Objections to \"AI\"",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-02T15:35:25.295697+00:00",
-      "headline_ne": "ह्याकर न्युजमा एआईप्रतिको आपत्तिबारे छलफल",
-      "summary_ne": "ह्याकर न्युजमा भएको हालैको छलफलले कृत्रिम बौद्धिकताबारे विभिन्न आपत्ति र चिन्ताहरू प्रकाश पारेको छ। प्रयोगकर्ताहरूले एआई प्रविधिलाई घेरिरहेका चलिरहेका बहसहरूसँग सम्बन्धित दृष्टिकोण र लिङ्कहरू साझा गरेका छन्।"
     }
   ]
 }

@@ -915,11 +915,13 @@
     "3ae16d9979246cc348f77198ac40d9e0df28e3d4d21d2111532df0b72f85e4c9",
     "0176a0fa0afed424b0eb1e813fab331a2384f34e830282c2bb029e619c2b5336",
     "7753810c8e083fb3fcffd9639b635390b7a94d1969a027cfc2b1f5e45a5b1a07",
-    "b03f646fdeb69c798e11de5e7af4e9cd4ffaa80f8a007a42a91ce0e96c4ff5a5"
+    "b03f646fdeb69c798e11de5e7af4e9cd4ffaa80f8a007a42a91ce0e96c4ff5a5",
+    "36251a307d55489cd081731b64e9283b24733f2daad6964a9dc1f0ddb5567eea",
+    "ee4eaa0da369251fa6fb8a8e9cdc4fb57f782b4de33c48061b2287c3c1ec931c",
+    "a54bf252eac62eac29ee93b29fb71d00797cdfddc89759ba0951f14aad8ad268",
+    "1e09a476ae1eea9e48c53d91af05c6be78b254be4d1eba9b8a242c3c2b9c6335"
   ],
   "titles": [
-    "‘Sunrise on the Reaping’: Here’s How to Shop the Hunger Games Prequel Book Online",
-    "Huang defends China chip strategy, denies national security violations",
     "Building the next cognitive network",
     "Alicia Keys Will Kick Off Super Bowl LXI With Opening Ceremony Performance",
     "My Bloody Valentine’s Deb Googe Releases Hypnotic Solo Track ‘The Last One’ For World AIDS Day",
@@ -1217,7 +1219,9 @@
     "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
     "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
     "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’",
-    "The head of Zocdoc is preparing for a world without websites"
+    "The head of Zocdoc is preparing for a world without websites",
+    "UK security agency confirms there is a real threat to encryption",
+    "Dew’s new web browser is an Arc alternative with AI agents"
   ],
   "daily": {
     "2026-12-03": {
@@ -1225,14 +1229,14 @@
       "gaming": 14,
       "tech": 14,
       "music": 14,
-      "science": 11,
+      "science": 12,
       "nepal": 14,
       "business": 10,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 136
+    "calls": 137
   }
 }
