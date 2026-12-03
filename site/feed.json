@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T10:25:21.952634+00:00",
+  "updated": "2026-12-03T10:30:32.398567+00:00",
   "posts": [
+    {
+      "id": "dc589743ac39496863eb666fd9e4ccb6ff7554a3fcd58d0bc8d6c57394fc8d50",
+      "created_at": "2026-12-03T10:30:32.398567+00:00",
+      "category": "tech",
+      "headline": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dc589743ac39496863eb666fd9e4ccb6ff7554a3fcd58d0bc8d6c57394fc8d50",
+      "source_title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1dff0333c380764a48575da2a3d8520e380b27e3808d9742d048478246cf9b42",
       "created_at": "2026-12-03T10:25:21.952634+00:00",
@@ -2439,22 +2453,6 @@
       "hot": false,
       "headline_ne": "प्राकृतिक सौन्दर्य र संस्कृतिले भोजपुरको सुन्तलेतर्फ आकर्षित गरे पर्यटक",
       "summary_ne": "भोजपुर: प्राकृतिक सौन्दर्य, हिमालको मनमोहक दृश्य र समृद्ध सांस्कृतिक विविधताका कारण भोजपुरको सुन्तले आन्तरिक पर्यटकका लागि आकर्षक गन्तव्य बनेको छ। जिल्ला सदरमुकाम नजिकै अवस्थित यस क्षेत्रमा अवलोकनका लागि आउने आगन्तुकहरूको सङ्ख्या बढ्दै गएको छ।"
-    },
-    {
-      "id": "626a4bcc12cf950a9fbd0704dcd0a598db3747a47385a60e659a3e8da3431499",
-      "created_at": "2026-12-02T00:55:23.329783+00:00",
-      "category": "nepal",
-      "headline": "Non-resident Nepalis to get the same investment and property rights as Nepali citizens",
-      "summary": "The government says non-resident Nepalis with citizenship certificates will be allowed to invest, run businesses and buy property on the same terms as Nepali citizens, but several laws need to be amended first.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/01/non-resident-nepalis-to-get-the-same-investment-and-property-rights-as-nepali-citizens",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/financeministeryoffice03312026dsc595307720260903241000x0-1796130594.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=626a4bcc12cf950a9fbd0704dcd0a598db3747a47385a60e659a3e8da3431499",
-      "source_title": "Non-resident Nepalis to get the same investment and property rights as Nepali citizens",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गैरआवासीय नेपालीले पनि नेपाली नागरिकसरह लगानी तथा सम्पत्तिसम्बन्धी अधिकार पाउने",
-      "summary_ne": "नागरिकता प्रमाणपत्र लिएका गैरआवासीय नेपालीहरूले नेपाली नागरिकसरह लगानी गर्न, व्यवसाय सञ्चालन गर्न र सम्पत्ति किन्न पाउने सरकारले जनाएको छ, तर त्यसका लागि पहिले केही कानुनहरू संशोधन गर्नुपर्ने हुन्छ।"
     }
   ]
 }
