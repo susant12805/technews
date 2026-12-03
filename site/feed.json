@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T19:25:27.226959+00:00",
+  "updated": "2026-12-03T19:55:24.099134+00:00",
   "posts": [
+    {
+      "id": "6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49",
+      "created_at": "2026-12-03T19:55:24.099134+00:00",
+      "category": "ai",
+      "headline": "Nvidia CEO Jensen Huang Blames Supply Chain Leaks for Chip Smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified during a Thursday Senate hearing that the company cannot reliably track its chips if customers decide to sell them. He attributed chip smuggling issues to supply chain leakages.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49",
+      "headline_ne": "एनभिडियाका सीईओ जेन्सेन हुआङले चिप तस्करीका लागि आपूर्ति शृङ्खलाको चुहावटलाई दोष दिए",
+      "summary_ne": "एनभिडियाका सीईओ जेन्सेन हुआङले बिहीबार भएको सिनेतको सुनुवाइमा आफ्ना ग्राहकहरूले बेचेमा कम्पनीले आफ्ना चिपहरू भरपर्दो रूपमा ट्र्याक गर्न नसक्ने बताएका छन्। उनले आपूर्ति शृङ्खलाको चुहावटका कारण चिप तस्करी भएको बताए।",
+      "source_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "aa55be46e5b7723deae47bc58c9173e55c497211ebfd53f46e85e269bcddc291",
       "created_at": "2026-12-03T19:25:27.226959+00:00",
@@ -2426,22 +2442,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-02T20:40:33.887371+00:00"
-    },
-    {
-      "id": "b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
-      "created_at": "2026-12-02T20:00:46.422271+00:00",
-      "category": "ai",
-      "headline": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b29cd02dde08de0185ebe86362fc84a82688c9b09094687ddda67ea37241ce12",
-      "source_title": "The demand for frontier intelligence",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फ्रम्टियर इन्टेलिजेन्सको माग",
-      "summary_ne": "ओपनएआई इकोनोमिक रिसर्चले फ्रन्टियर रिजनिङ मोडलहरूको व्यावसायिक प्रयोग कसरी बढिरहेको छ र विभिन्न भूमिकाहरू तथा क्षमताहरूमा यसको प्रयोग कसरी भिन्न हुन्छ भन्ने अध्ययन गरेको छ।"
     }
   ]
 }
