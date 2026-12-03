@@ -933,11 +933,12 @@
     "8f654bdc343f0f6db83d5b0b1e525f7621493329e6d570bd0a7631494e38dca0",
     "ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9",
     "2b95541b375908ca2c21c565ce96ee740bf866c6c5d42973084dc375a5bec7dd",
-    "c3acc5dacdc840ae88a22b130c4b3d5ace4d257670d9305748cf4eb828a80822"
+    "c3acc5dacdc840ae88a22b130c4b3d5ace4d257670d9305748cf4eb828a80822",
+    "665eccc5347bfde04618e0d6de0aebf1fb57d64353188707884f52c7c316f39a",
+    "9fc51197d021958d0967c92b1b39b1907582b2d6d0105e044dfcc50676b83b19",
+    "b2554afc15fde00eea3417bc794fb7bfbe9edf42553ee9e3bcf5ea159af0942d"
   ],
   "titles": [
-    "OpenAI and AWS expand partnership at re:Invent",
-    "Hubble Spots Sea of Stars",
     "Google expands its tools for publishers as search traffic dries up",
     "The best new popular science books of December 2026",
     "Pure raises $13 million to build a modern market for precious metals",
@@ -1235,7 +1236,9 @@
     "Connie Britton to Chair Canneseries Jury (EXCLUSIVE)",
     "Fallout 76 Is Now Completely Free to Play for a Limited Time",
     "Bitcoin prices plunge after warnings of AI cryptography risks",
-    "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
+    "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+    "Plants can hear – and their music tastes are very different from yours",
+    "Astronaut Installs IROSA"
   ],
   "daily": {
     "2026-12-03": {
@@ -1243,7 +1246,7 @@
       "gaming": 15,
       "tech": 15,
       "music": 15,
-      "science": 13,
+      "science": 15,
       "nepal": 15,
       "business": 10,
       "ai": 7
@@ -1251,6 +1254,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 141
+    "calls": 142
   }
 }
