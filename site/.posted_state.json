@@ -814,13 +814,15 @@
     "fd693983e96cdd183f622a2c034d72a30a080706f23c122f93262d64760cf07d",
     "f92075de8e5515e83d2031b61e2447041d8df1d5c57468e25dca86227dfb5579",
     "390b4beb566312d3c6cdb5bc0d6b259739d65b338828a9c152cd0363ed028c2a",
-    "07b45413380ff5bf05d9f05195a63929396bd4d20e947f6dcd9ec32c46df4228"
+    "07b45413380ff5bf05d9f05195a63929396bd4d20e947f6dcd9ec32c46df4228",
+    "919b32a81098c014e6d33b798ea7c49a472cbf7a070f07f882e736644d30f8bd",
+    "56e58ce9494ffab97c288780e61d3a82cfbc08261e5f668c61a880c0495eb9bf",
+    "82198f55572db090a35443bcbd121712cbb23469ad8ab2b17099326cc0d092a2",
+    "d3279353c70e4c4954be8e2305d7fe54b398cb614a9c6cf2a4225ae830928a99",
+    "6260f29d9fcd60cd5a1c7033d724b0981c08f6922641cd65e0aedb972e55b98f",
+    "ad46b7ee66d60df17650c05ad27964070b7966184545039f8cb7d1162bd53047"
   ],
   "titles": [
-    "61 Years Later, the Best ‘A Charlie Brown Christmas’ Quote Isn’t Spoken By Charlie Brown",
-    "‘Maxton Hall – The World Between Us’ Stars Gather For Final Season World Premiere",
-    "Michael Palin Collects Rose d’Or Honor Weeks After Breaking His Ribs: ‘One of the Worst Injuries of My Life’",
-    "The Strokes Announce Pair of Massive U.K. Headline Shows for Summer 2027",
     "New Degree Offers Provides Launchpad For Australia’s Next Gen of Music Professionals",
     "Anthropic says it has found theoretical weaknesses in encryption technology",
     "Nvidia's Huang faces national security questions from Congress over alleged China spy",
@@ -1116,22 +1118,26 @@
     "AEW Is Taking Its Biggest Shot Yet At The Saudi-Backed WWE",
     "Independent testing shows Army detonation didn’t spread lead through Iowa",
     "Super El Niño likely to continue until May 2027",
-    "Hospitals, schools and power plants to be banned from paying hacker ransoms"
+    "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+    "International Day of Persons with Disabilities being observed today",
+    "Mary Beth Barone Pokes Fun at Taylor Swift’s Wedding, Says Her ‘Fans Scare the F–k Out of Me’ at THR Gala",
+    "‘The Violinist’ Director Ervin Han on Why a Multi-Country Co-Production Was ‘the Only Way’ to Make a Singapore Animated Feature",
+    "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 7,
-      "gaming": 7,
+      "entertainment": 8,
+      "gaming": 8,
       "tech": 7,
-      "music": 7,
+      "music": 8,
       "science": 6,
-      "nepal": 7,
+      "nepal": 8,
       "business": 7,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 70
+    "calls": 71
   }
 }
