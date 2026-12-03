@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T07:00:40.338767+00:00",
+  "updated": "2026-12-03T07:20:37.686956+00:00",
   "posts": [
+    {
+      "id": "07b45413380ff5bf05d9f05195a63929396bd4d20e947f6dcd9ec32c46df4228",
+      "created_at": "2026-12-03T07:20:37.686956+00:00",
+      "category": "business",
+      "headline": "Hospitals and schools face fines for paying hacker ransoms",
+      "summary": "सार्वजनिक रूपमा फन्ड गरिएका संस्था र राष्ट्रिय पूर्वाधारमा संलग्न फर्महरूले हकर्सलाई फिरौती तिरेमा आर्थिक जरिवानाको सामना गर्नुपर्नेछ। प्रस्तावित प्रतिबन्ध अस्पताल, विद्यालय र ऊर्जा संयन्त्रजस्ता संस्थाहरूमा लागु हुनेछ।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d91/live/cd79a270-ee6e-11f1-b90e-97940d1d4fba.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=07b45413380ff5bf05d9f05195a63929396bd4d20e947f6dcd9ec32c46df4228",
+      "source_title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f92075de8e5515e83d2031b61e2447041d8df1d5c57468e25dca86227dfb5579",
       "created_at": "2026-12-03T07:00:40.338767+00:00",
@@ -1479,10 +1493,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
       "post_url": "https://tech.susantgyawali.com.np/?slug=11c889721f6161ad869039cf858b6be250aaa3ce2df3b3a94c8a336472b75106",
       "source_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एआई सफ्टवेयर फ्याक्ट्रीहरूलाई अझै पनि मानवीय सहयोग आवश्यक पर्छ: सोनारका सीईओ तारिक शौकत",
-      "summary_ne": "सोनारका सीईओ तारिक शौकतले कोडिङ एजेन्टसँग सही जानकारी र सही सन्दर्भ छ भन्ने सुनिश्चित गर्न कम्तीमा पनि निकट भविष्यका लागि मानिसहरूको ठूलो भूमिका रहने बताएका छन्।"
+      "summary_ne": "सोनारका सीईओ तारिक शौकतले कोडिङ एजेन्टसँग सही जानकारी र सही सन्दर्भ छ भन्ने सुनिश्चित गर्न कम्तीमा पनि निकट भविष्यका लागि मानिसहरूको ठूलो भूमिका रहने बताएका छन्।",
+      "hot_since": "2026-12-03T07:20:32.500451+00:00"
     },
     {
       "id": "0a4c3f0a4a6fbfb1178d3019585f9a208451385ca63605e10863f966f951c199",
@@ -2444,22 +2459,6 @@
       "hot": false,
       "headline_ne": "GTA ६ को खेल-भित्रको-खेल 'टेनेब्रे लक्स' को अन्तिम पजलमा पिसाबसँग सम्बन्धित अचम्मको इस्टर एग् भेटियो",
       "summary_ne": "पूरा समाचार कोटकु (Kotaku) मा पढ्नुहोस्।"
-    },
-    {
-      "id": "ea526a0b607880ebab34c5c1a63b0ed0988c3d12c2e31234b3d3350f0912e8dc",
-      "created_at": "2026-12-02T00:35:20.653417+00:00",
-      "category": "gaming",
-      "headline": "Stardew Valley Fans Think ConcernedApe Is Hinting At A Possible Joja Route Expansion In The 1.7 Update",
-      "summary": "Read the full story at Kotaku.",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/stardew-valley-fans-think-concernedape-is-hinting-at-a-possible-joja-route-expansion-in-the-1-7-update-2001002090",
-      "image": "https://kotaku.com/app/uploads/2026/12/stardew-1280x1050.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ea526a0b607880ebab34c5c1a63b0ed0988c3d12c2e31234b3d3350f0912e8dc",
-      "source_title": "Stardew Valley Fans Think ConcernedApe Is Hinting At A Possible Joja Route Expansion In The 1.7 Update",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्टार्डवे भ्यालीका फ्यानहरूले चिन्तित एपले १.७ अपडेटमा सम्भावित जोजा रुट विस्तारको संकेत गरिरहेको अनुमान गरेका छन्",
-      "summary_ne": "पूरा कथा Kotaku मा पढ्नुहोस्।"
     }
   ]
 }
