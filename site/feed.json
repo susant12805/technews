@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T07:25:23.097288+00:00",
+  "updated": "2026-12-03T08:10:31.596464+00:00",
   "posts": [
+    {
+      "id": "abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9",
+      "created_at": "2026-12-03T08:10:31.596464+00:00",
+      "category": "science",
+      "headline": "Curiosity Rover Captures Striped Buttes on Mars",
+      "summary": "नासाको क्युरिसिटी रोभरले यस हप्ता आफ्नो वैज्ञानिक समयको ठूलो हिस्सा सयौं मिटर अग्ला स्ट्राइपयुक्त चट्टानहरूको तस्बिर लिन खर्च गरेको छ। यस अवलोकनमा परिदृश्यको फराकिलो सन्दर्भ प्रदान गर्न ३६० डिग्रीको मस्टक्याम प्यानोरामा पनि समावेश थियो।",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&#038;h=896&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9",
+      "source_title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6260f29d9fcd60cd5a1c7033d724b0981c08f6922641cd65e0aedb972e55b98f",
       "created_at": "2026-12-03T07:25:23.097288+00:00",
@@ -2447,22 +2461,6 @@
       "hot_since": "2026-12-02T01:05:32.500783+00:00",
       "headline_ne": "मराथनको विशाल 'सिम्बायोसिस' अपडेट त केवल सुरुवात मात्र हो, बन्जीले दियो संकेत",
       "summary_ne": "मराथनको 'सिम्बायोसिस' अपडेटले आगामी वार्षिकोत्सवका लागि एक्सट्रक्सनसुटरलाई २.० अनुभवतर्फ लैजान बन्जीलाई मद्दत गर्नेछ।"
-    },
-    {
-      "id": "f45b9257de8eeda2d447d29b65aa9b8d9beb279de92d533e7581fa0498f5cc5f",
-      "created_at": "2026-12-02T00:40:36.797662+00:00",
-      "category": "gaming",
-      "headline": "10 Best Commanders from Magic: The Gathering’s New Mystery Booster Set",
-      "summary": "Magic's Mystery Booster Commander Edition breaks the format's biggest rules, and these 10 legends push it furthest.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/magic-gathering-mtg-best-new-mystery-booster-commanders/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/uugguu-mystery-booster-commander-art.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f45b9257de8eeda2d447d29b65aa9b8d9beb279de92d533e7581fa0498f5cc5f",
-      "source_title": "10 Best Commanders from Magic: The Gathering’s New Mystery Booster Set",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "म्याजिक: द ग्यादरिङको नयाँ मिस्ट्रि बुस्टर सेटबाट १० उत्कृष्ट कमाण्डरहरू",
-      "summary_ne": "म्याजिकको मिस्ट्रि बुस्टर कमाण्डर इडिसनले यस फर्म्याटका ठूला नियमहरू भङ्ग गरेको छ र यी १० लेजेन्डहरूले यसलाई अझै अगाडि बढाएका छन्।"
     }
   ]
 }

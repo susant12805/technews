@@ -822,10 +822,10 @@
     "6260f29d9fcd60cd5a1c7033d724b0981c08f6922641cd65e0aedb972e55b98f",
     "ad46b7ee66d60df17650c05ad27964070b7966184545039f8cb7d1162bd53047",
     "c5b79a424eeb6ff05eaf18d6e95e32dcba66e843809e2ca82aa56b53cba5c3d4",
-    "fa9395d4192dec65885c65665fc60722371d069bc74fc2e776024b36716011a9"
+    "fa9395d4192dec65885c65665fc60722371d069bc74fc2e776024b36716011a9",
+    "abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9"
   ],
   "titles": [
-    "New Degree Offers Provides Launchpad For Australia’s Next Gen of Music Professionals",
     "Anthropic says it has found theoretical weaknesses in encryption technology",
     "Nvidia's Huang faces national security questions from Congress over alleged China spy",
     "Tilly Norwood Outfit Particle 6 Hires Teletubbies Star",
@@ -1124,7 +1124,8 @@
     "International Day of Persons with Disabilities being observed today",
     "Mary Beth Barone Pokes Fun at Taylor Swift’s Wedding, Says Her ‘Fans Scare the F–k Out of Me’ at THR Gala",
     "‘The Violinist’ Director Ervin Han on Why a Multi-Country Co-Production Was ‘the Only Way’ to Make a Singapore Animated Feature",
-    "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses"
+    "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
+    "Curiosity Blog, Sols 5077-5083: Investigating the Layers"
   ],
   "daily": {
     "2026-12-03": {
@@ -1132,7 +1133,7 @@
       "gaming": 8,
       "tech": 7,
       "music": 8,
-      "science": 6,
+      "science": 7,
       "nepal": 8,
       "business": 7,
       "ai": 1
@@ -1140,6 +1141,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 76
+    "calls": 77
   }
 }
