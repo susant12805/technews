@@ -840,13 +840,14 @@
     "8b8a78f34e14c114daaf7711da92abbd2cdd3113711e3ff128af2e4a9a774598",
     "e8ed296c45737d4f629e26acdba9e6b332838a288a61cba5a88e30b9d850d1e0",
     "969f73a403d6237a74b5062a7788c23bf877804e1efbc51f095030a4f2793af9",
-    "4317164a850b924a35204d140c36317743617ec57b78400f97ef027afdf42393"
+    "4317164a850b924a35204d140c36317743617ec57b78400f97ef027afdf42393",
+    "94cf7a7715409eeeaea83c9c702e49ac7ce51280bdc2a6e3b5a21e3578c22b5e",
+    "fdeaaf05f277bc0c8d9a89510577a1201a507d290f81ee4ca05201e6aef9f2d0",
+    "8e59af09a917ab269e92d222a7228c76e21a78781fcd937e0c648828e30d0f25",
+    "7c399cbb552d6a578db7fc5f88d16e26aa200218a6720c622858e7cdd9ea5dfe",
+    "bd43e0c450c938e98a9fe9b9629689abd5bb6cd901c2d2e3cbe2627629d9661d"
   ],
   "titles": [
-    "November was the first-ever month to breach 2°C warming benchmark",
-    "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-    "20 Years Later, 'Doctor Who' Editor Reveals Why 1 Scene Was Erased From Sci-Fi History",
-    "We could keep CO2 locked up by pumping fizzy water underground",
     "This Exec Helped Spearhead the ‘WandaVision’ Trilogy. Now She’s Championing AI-Hybrid Projects at This New Startup (EXCLUSIVE)",
     "Megan G. Wells Teams With Finance & Strategy Veterans To Launch Unbranded",
     "Forget Elden Ring, This Difficult Fashion Game Will Crush You",
@@ -1142,22 +1143,26 @@
     "Man killed in tiger attack in Chitwan’s Madi",
     "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
     "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime",
-    "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science"
+    "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+    "Snoop Dogg Checks In For Christmas With All-Star Special",
+    "Home Minister Gurung’s wedding revives memories of Deuba’s marriage",
+    "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
+    "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 9,
-      "gaming": 9,
+      "entertainment": 10,
+      "gaming": 10,
       "tech": 7,
-      "music": 9,
+      "music": 10,
       "science": 8,
-      "nepal": 9,
+      "nepal": 10,
       "business": 8,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 90
+    "calls": 91
   }
 }
