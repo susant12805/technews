@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T22:25:45.343909+00:00",
+  "updated": "2026-12-03T23:50:36.129856+00:00",
   "posts": [
+    {
+      "id": "d6cdfddf3df8b6d68ee71044f7e2d3e1706f0796649dae1e109412744cc14ecc",
+      "created_at": "2026-12-03T23:50:36.129856+00:00",
+      "category": "business",
+      "headline": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d6cdfddf3df8b6d68ee71044f7e2d3e1706f0796649dae1e109412744cc14ecc",
+      "source_title": "Inference startup Baseten raises $3B at $30B valuation",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
       "created_at": "2026-12-03T22:25:45.343909+00:00",
@@ -2421,23 +2435,6 @@
       "hot_since": "2026-12-02T23:40:25.394838+00:00",
       "headline_ne": "‘हवाइ फाइभ-ओ’ र ‘बोस्टन पब्लिक’का अभिनेता चि मब्राइडको ६५ वर्षको उमेरमा निधन",
       "summary_ne": "‘हवाइ फाइभ-ओ’ शृङ्खलाको पुनरुत्पादनमा क्याप्टेन लु ग्रोभर र ‘बोस्टन पब्लिक’मा उच्च माध्यमिक विद्यालयका प्रधानाध्यापक स्टिभेन हार्परको भूमिका निभाएका तथा दर्जनौँ अन्य कार्यक्रमहरूमा अतिथि एवं पुनरावर्ती भूमिकामा देखिएका केनेथ “चि” मब्राइडको निधन भएको છે। उनी ६५ वर्षका थिए। उनका छोरा कोर्टनी मब्राइडलेटीएमजेडलाई बताए अनुसार..."
-    },
-    {
-      "id": "482ba5973853006486a0b762603ae4b8b6653d57720fd85d3c05ef4ab2a8b52d",
-      "created_at": "2026-12-02T23:30:34.820652+00:00",
-      "category": "business",
-      "headline": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f7c/live/f8796120-ee98-11f1-84ef-d165e8353ef2.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=482ba5973853006486a0b762603ae4b8b6653d57720fd85d3c05ef4ab2a8b52d",
-      "source_title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "जेन्सेन ह्वाङ सार्वजनिक सुनुवाइमा उपस्थित हुँदा हामीले के सिक्यौँ र के जान्न बाँकी छ?",
-      "summary_ne": "एनभिडियाका हाकिम बिहीबार अमेरिकी संसद्को सिनेट सुनुवाइमा पुनः प्रश्नहरूको सामना गर्ने तयारीमा छन्।",
-      "hot_since": "2026-12-03T23:20:22.862461+00:00"
     }
   ]
 }

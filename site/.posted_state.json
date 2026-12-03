@@ -1060,10 +1060,12 @@
     "c014c19aef2d7077cd17ccfb6dee8dfc3a02d16f00185b76adb9c6c6df6a9214",
     "36f9425abcc053b9ae76e7945f2241dcec4d57b75077c62910eb73641c64e15e",
     "33c8d187b8a4740eab769e6108939a0fa238301b9729badafaf6a069b95bdc74",
-    "f2f3b4bc899db361c19ab6491d62fd9f887b6c83869db69b7c17ed78ccf1dfb1"
+    "f2f3b4bc899db361c19ab6491d62fd9f887b6c83869db69b7c17ed78ccf1dfb1",
+    "a8e032e13006425a8beac9e9cee95d555ed567f88556a4266e852d2d32352f59",
+    "d6cdfddf3df8b6d68ee71044f7e2d3e1706f0796649dae1e109412744cc14ecc",
+    "7f26471b9232813579579b1419bf5ed302484b75047df0f99c5b308d8f35cd10"
   ],
   "titles": [
-    "Google reportedly plans to ‘fundamentally shift’ Search with AI",
     "There’s a lot of open-source robotics data all of a sudden",
     "NASA Launches Foundation Model to Support Medical Research",
     "Making cement in seconds just needs a really big microwave",
@@ -1362,7 +1364,8 @@
     "GTA 6 Lead Says The Game’s Love Story Is ‘The Most Subversive Thing We Could Do’",
     "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
     "100 days after Nepal’s deadly deluge",
-    "Vibe-coding startups look to advertising for growth, but spam risks loom"
+    "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "Inference startup Baseten raises $3B at $30B valuation"
   ],
   "daily": {
     "2026-12-03": {
@@ -1372,7 +1375,7 @@
       "music": 20,
       "science": 20,
       "nepal": 20,
-      "business": 13,
+      "business": 14,
       "ai": 15
     }
   },
