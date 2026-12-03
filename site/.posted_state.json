@@ -826,7 +826,8 @@
     "abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9",
     "e833e37ba32151ac9e6a2a1713e9aa47864198ff07b2d827704a31ecf99c7c72",
     "4bc0a81032b9e796090b22c4017e954c0bcb4b952f8cd8d9a3be4ae4c8658c12",
-    "af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b"
+    "af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
+    "62f4ad1b563bb3bb391b0feeacfd7b610bf45c93578fdaf8f8735d3c1d8affae"
   ],
   "titles": [
     "Nvidia's Huang faces national security questions from Congress over alleged China spy",
@@ -1144,6 +1145,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 79
+    "calls": 80
   }
 }
