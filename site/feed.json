@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T14:00:45.660173+00:00",
+  "updated": "2026-12-03T14:15:38.646544+00:00",
   "posts": [
+    {
+      "id": "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
+      "created_at": "2026-12-03T14:15:38.646544+00:00",
+      "category": "tech",
+      "headline": "Ford's New Electric Truck Will Feature Hands-Free Highway Driving",
+      "summary": "Ford's upcoming Fathom electric truck will include a hands-free highway driving system, along with bidirectional charging and embedded Apple Maps. The vehicle, priced under $30,000, is scheduled to go on sale next year.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Ford-Fathom-Camo.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
+      "headline_ne": "फोर्डको नयाँ इलेक्ट्रिक ट्रकमा ह्यान्ड्स-फ्री हाइवे ड्राइभिङ हुने",
+      "summary_ne": "फोर्डको आगामी फ्याथम इलेक्ट्रिक ट्रकमा बाइडाइरेक्शनल चार्जिङ र एम्बेडेड एप्पल म्याक्ससहित ह्यान्ड्स-फ्री हाइवे ड्राइभिङ प्रणाली समावेश हुनेछ। ३०,००० डलरभन्दा कम मूल्यको यो गाडी अर्को वर्ष बिक्रीमा आउनेछ।",
+      "source_title": "Can Ford democratize hands-free driving?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
       "created_at": "2026-12-03T14:00:45.660173+00:00",
@@ -2444,22 +2460,6 @@
       "hot": false,
       "headline_ne": "स्पोटिफाइ र्याप्ड २०२६ ले ल्यायो नौ नयाँ फिचर",
       "summary_ne": "स्पोटिफाइले आफ्नो र्याप्ड २०२६ को संस्करणका लागि नौवटा नयाँ फिचरहरू सार्वजनिक गर्नुका साथै केही पुराना फिचरहरूलाई पनि परिमार्जन गरेको छ। वार्षिक रूपमा आउने मिडिया-उपभोगसम्बन्धी यो अद्यावधिक गरिएको सारांशमा बढी कृत्रिम बौद्धिकता (AI) को प्रयोग र प्रतिस्पर्धात्मक तत्त्व समावेश गरिएको छ।"
-    },
-    {
-      "id": "d94ed2518c62e2d5b2848c6c1475f17dd5f0744483f5ed0aaf2126c1feb96d07",
-      "created_at": "2026-12-02T13:00:43.469148+00:00",
-      "category": "science",
-      "headline": "GPU chips could prove vital for quantum computing and AI",
-      "summary": "An experiment by Quantinuum indicates that NVIDIA graphics processing units, essential for AI advancements, may help make quantum computers more practical.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322764046.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d94ed2518c62e2d5b2848c6c1475f17dd5f0744483f5ed0aaf2126c1feb96d07",
-      "headline_ne": "क्वान्टम कम्प्युटिङ र एआईका लागि जिपीयू चिपहरू महत्त्वपूर्ण बन्न सक्ने",
-      "summary_ne": "क्वान्टुअमको एक प्रयोगले एआईको विकासमा महत्त्वपूर्ण रहेका एनभिडिया ग्राफिक्स प्रशोधन युनिटहरूले क्वान्टम कम्प्युटरलाई अझ व्यावहारिक बनाउन भूमिका खेल्न सक्ने संकेत गरेको छ।",
-      "source_title": "GPU chips could be vital for quantum computing as well as AI",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

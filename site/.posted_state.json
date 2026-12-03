@@ -891,10 +891,10 @@
     "ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
     "b315fe1bbd1384932421adbe918434b2285b536c48818a4d8ead36a3e729dab3",
     "1dcbd09a855c17aef5a296e7474791cb89210a8ce9bdfd35a64e2094daa4668f",
-    "73b5540fadc2d286a25f98840dfd6fca1040d1f0236b4f7293d9f09dd673482f"
+    "73b5540fadc2d286a25f98840dfd6fca1040d1f0236b4f7293d9f09dd673482f",
+    "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c"
   ],
   "titles": [
-    "Inside Fuerza Regida’s Legal War With Rancho Humilde as Two Related Lawsuits Fly",
     "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
     "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival",
     "Blake Shelton-Inspired Restaurant Ole Red To Close Oklahoma Location",
@@ -1193,13 +1193,14 @@
     "‘12 12 12’ Producer, ‘The Night Manager’ Creator Launch Electric Showroom, Partner With BBC Studios",
     "GTA 6 Does Right By The Queer Community, Except For When It Doesn’t",
     "Is encryption in danger and do we need to move fast to fix it?",
-    "Cloudflare will be fully post-quantum in 2027"
+    "Cloudflare will be fully post-quantum in 2027",
+    "Can Ford democratize hands-free driving?"
   ],
   "daily": {
     "2026-12-03": {
       "entertainment": 13,
       "gaming": 13,
-      "tech": 12,
+      "tech": 13,
       "music": 13,
       "science": 11,
       "nepal": 13,
@@ -1209,6 +1210,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 127
+    "calls": 128
   }
 }
