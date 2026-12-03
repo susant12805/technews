@@ -828,13 +828,14 @@
     "4bc0a81032b9e796090b22c4017e954c0bcb4b952f8cd8d9a3be4ae4c8658c12",
     "af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
     "62f4ad1b563bb3bb391b0feeacfd7b610bf45c93578fdaf8f8735d3c1d8affae",
-    "4fbc8bf0ed36bee56c975707d17939b626dc10307ff91eaa1a231988debd40c8"
+    "4fbc8bf0ed36bee56c975707d17939b626dc10307ff91eaa1a231988debd40c8",
+    "2000c7f7a2eb1d550bc3a5ca3ba776e8c64024fd85321fe2f82bec0531100274",
+    "93332677d5f13a7e1456e24e4179c4f1e190810db6b1fe3328604f82f8d991b7",
+    "d9d841f8881f965345585c5898e512542d917a7e6aa3f2cd2592ed018674a3c5",
+    "0657d6285b5714e476c92c0d91792f497b50693e364396a603429e063531b549",
+    "9e7e3312f04d5df885b7895291d18ef568a3eb0e960ff3cd09257246e2eee35b"
   ],
   "titles": [
-    "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "Tilly Norwood Outfit Particle 6 Hires Teletubbies Star",
-    "Samsung TV Plus Names EMEA Chief To Replace Gus Grimaldi",
-    "Watch Busta Rhymes Showcase ‘This Woman,’ What We Got in Common’ on ‘Fallon’",
     "Jamie Miller Overcomes Dodgy Mic Moment For Slick ‘Babydoll’ Performance on ‘The Voice’: Watch",
     "November was the first-ever month to breach 2°C warming benchmark",
     "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
@@ -1130,22 +1131,26 @@
     "‘The Violinist’ Director Ervin Han on Why a Multi-Country Co-Production Was ‘the Only Way’ to Make a Singapore Animated Feature",
     "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
     "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-    "Tech companies issue urgent call for advanced security over AI threat"
+    "Tech companies issue urgent call for advanced security over AI threat",
+    "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
+    "Man killed in tiger attack in Chitwan’s Madi",
+    "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
+    "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 8,
-      "gaming": 8,
+      "entertainment": 9,
+      "gaming": 9,
       "tech": 7,
-      "music": 8,
+      "music": 9,
       "science": 7,
-      "nepal": 8,
+      "nepal": 9,
       "business": 8,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 80
+    "calls": 81
   }
 }
