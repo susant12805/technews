@@ -949,15 +949,20 @@
     "a874373c84227709238ac2dedd800b975341289bdba9ffd48efefba6c7470be4",
     "ec4720d75273487aed053cebd4e9f2e4631a04fa1984040473a3679db0e40c38",
     "f7fa94e55d84b0df60b087600cff64310309c99624b2628223bfa340035193f6",
-    "cb19b59db13c62a5f07b9309ae20de34192d2eb3e09db6debd6ea57403f825e4"
+    "cb19b59db13c62a5f07b9309ae20de34192d2eb3e09db6debd6ea57403f825e4",
+    "98e4dae16f052784e33f7d1c52788c6af33bf5fde79fc68d47d5b78575e01a06",
+    "4c2d3d1eda631ea08041f5bf48879d5b90919cf6856696dbe6e29771734f2b75",
+    "d97963f331a185711c7da6d542ef97b23bccd4613e692a52bc2971082f25b7cd",
+    "cf40cf7eacddf02894c62eb614974d2460041ded2ef693c435dd1d890b12f2f6",
+    "a1d082aab68d45e4e0ec54ed61e0308718d1ebae8b77501f59c49b03fcc3643d",
+    "2c722d5df820097971e640e730d26ec4e78eece7a7f24de53e6476d02e05b9e4",
+    "fef9bf853426bc0eee2da2ba1fd2db3a2503a00e60da1c6de6f6440b1bc009cd",
+    "1dc2d84464b138601433f989d49c9cab26066ef950d3ed6e748cfb0960ad1427",
+    "4f25c40a108b53be25009d8c452589326689658b2ee8e0faed5262c524c65e2d",
+    "aed5635698a55ff14ada0eff1195eec1c016c443979cef4913877a5c6448a417",
+    "ed272cc8b9e7cced55907da3d477b658a9643206af94c68eb43addeaabadf83a"
   ],
   "titles": [
-    "Pure raises $13 million to build a modern market for precious metals",
-    "Khosla Ventures files to raise more than $6B across three new funds",
-    "Understanding how hair grows could help us finally reverse balding",
-    "Earth just spent a full week above 2° C of warming for the first time",
-    "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-    "Ford to end car production in Germany after more than 100 years",
     "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
     "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
     "Michael Caine Dies at 93",
@@ -1251,22 +1256,28 @@
     "Plants can hear – and their music tastes are very different from yours",
     "Astronaut Installs IROSA",
     "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-    "Huang explains why Nvidia banned Megaspeed in June 2025"
+    "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "Ella Langley Announces Her First Arena Headlining Tour, the ‘Dandelion Tour,’ for Spring and Summer 2027",
+    "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
+    "10 Biggest AI Music Stories of 2026",
+    "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "What is recursive self-improvement – and is AI already doing it?",
+    "Indian Ambassador calls on Chief Justice Sharma"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 15,
-      "gaming": 15,
-      "tech": 15,
-      "music": 15,
-      "science": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "tech": 16,
+      "music": 16,
+      "science": 16,
+      "nepal": 16,
       "business": 10,
       "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 150
+    "calls": 151
   }
 }
