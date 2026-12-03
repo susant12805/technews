@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T08:40:31.694656+00:00",
+  "updated": "2026-12-03T09:00:46.812997+00:00",
   "posts": [
+    {
+      "id": "8b8a78f34e14c114daaf7711da92abbd2cdd3113711e3ff128af2e4a9a774598",
+      "created_at": "2026-12-03T09:00:46.812997+00:00",
+      "category": "science",
+      "headline": "Curiosity Rover Prepares Science Plan for Thanksgiving Week",
+      "summary": "नासाको क्युरियोसिटी रोभर टोलीले अमेरिकी सहकर्मीहरूले थ्यांक्सगिभिङ मनाउने तयारी गरिरहँदा सोल ५०८४ देखि ५०९० सम्ਰका लागि विज्ञानसम्बन्धी योजना सार्वजनिक गरेको छ। अनुसन्धान वैज्ञानिक क्याथरिन ओ'कोनेल-कुपरले मिसन ब्लगमा आगामी गतिविधिहरूको विवरण साझा गरेकी छिन्।",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&#038;h=1024&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8b8a78f34e14c114daaf7711da92abbd2cdd3113711e3ff128af2e4a9a774598",
+      "source_title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9e7e3312f04d5df885b7895291d18ef568a3eb0e960ff3cd09257246e2eee35b",
       "created_at": "2026-12-03T08:40:31.694656+00:00",
@@ -2444,22 +2458,6 @@
       "hot": false,
       "headline_ne": "ए होइन, किङडम हार्ट्स खेल्दा म त यसको आलोचक पो बन्न पुगेँ कि!",
       "summary_ne": "कुराहरू त्यति सजिलो र सफা छैनन्।"
-    },
-    {
-      "id": "5253b8eadf504f6746552878b7b02c6824076e0fde6fa5687d55de27d96bfbd5",
-      "created_at": "2026-12-02T00:45:24.384724+00:00",
-      "category": "nepal",
-      "headline": "PM Shah to inaugurate 10th National Sports Competition in Surkhet today",
-      "summary": "KATHMANDU: Prime Minister (PM) Balendra Shah is scheduled to inaugurate the 10th National Sports Competition 2083 today at a special ceremony at the Karnali Province Stadium in Birendranagar, Surkhet. The competition, organised by the National Sports Council (NSC) in…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/02/577680/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/05/Balendra-Shah-e1787149769433-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5253b8eadf504f6746552878b7b02c6824076e0fde6fa5687d55de27d96bfbd5",
-      "source_title": "PM Shah to inaugurate 10th National Sports Competition in Surkhet today",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "प्रधानमन्त्री शाहले आज सुर्खेतमा दशौँ राष्ट्रिय खेलकुदको उद्घाटन गर्दै",
-      "summary_ne": "काठमाडौं: प्रधानमन्त्री बालेन्द्र शाहले सुर्खेतको वीरेन्द्रनगरस्थित कर्णाली प्रदेश रङ्गशालामा आज हुने एक विशेष समारोहबीच दशौँ राष्ट्रिय खेलकुद २०८३ को उद्घाटन गर्ने कार्यक्रम रहेको छ। राष्ट्रिय खेलकुद परिषद् (राखेप) द्वारा आयोजित यस प्रतियोगिता..."
     }
   ]
 }

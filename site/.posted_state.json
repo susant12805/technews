@@ -834,10 +834,12 @@
     "d9d841f8881f965345585c5898e512542d917a7e6aa3f2cd2592ed018674a3c5",
     "0657d6285b5714e476c92c0d91792f497b50693e364396a603429e063531b549",
     "9e7e3312f04d5df885b7895291d18ef568a3eb0e960ff3cd09257246e2eee35b",
-    "3f7b01f35e36daef9804bb1513aceb6ea225160a289f877e6668a369fa61df43"
+    "3f7b01f35e36daef9804bb1513aceb6ea225160a289f877e6668a369fa61df43",
+    "3d53e8506e743a6f30cf77bca269e26c2c9bcb2d3c323d05bafa387c1243a26e",
+    "87e38cf4d0402398a58ee525fa42fcef0b1662909a44f559a70292402eef11bf",
+    "8b8a78f34e14c114daaf7711da92abbd2cdd3113711e3ff128af2e4a9a774598"
   ],
   "titles": [
-    "Jamie Miller Overcomes Dodgy Mic Moment For Slick ‘Babydoll’ Performance on ‘The Voice’: Watch",
     "November was the first-ever month to breach 2°C warming benchmark",
     "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
     "20 Years Later, 'Doctor Who' Editor Reveals Why 1 Scene Was Erased From Sci-Fi History",
@@ -1136,7 +1138,8 @@
     "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
     "Man killed in tiger attack in Chitwan’s Madi",
     "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
-    "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime"
+    "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime",
+    "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science"
   ],
   "daily": {
     "2026-12-03": {
@@ -1144,7 +1147,7 @@
       "gaming": 9,
       "tech": 7,
       "music": 9,
-      "science": 7,
+      "science": 8,
       "nepal": 9,
       "business": 8,
       "ai": 1
@@ -1152,6 +1155,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 83
+    "calls": 84
   }
 }
