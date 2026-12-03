@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T14:40:31.411825+00:00",
+  "updated": "2026-12-03T15:06:06.342182+00:00",
   "posts": [
+    {
+      "id": "7753810c8e083fb3fcffd9639b635390b7a94d1969a027cfc2b1f5e45a5b1a07",
+      "created_at": "2026-12-03T15:06:06.342182+00:00",
+      "category": "tech",
+      "headline": "Zocdoc CEO Dr. Oliver Kharraz Prepares for a World Without Websites",
+      "summary": "Zocdoc CEO Dr. Oliver Kharraz discussed the future of healthcare appointment booking. The conversation revisited his previous views on whether AI agents might disrupt the platform by booking directly with doctors and clinics.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7753810c8e083fb3fcffd9639b635390b7a94d1969a027cfc2b1f5e45a5b1a07",
+      "headline_ne": "जोकडकका सीईओ डा. ओलिभर खराज वेबसाइटविहीन संसारको तयारी गर्दै",
+      "summary_ne": "जोकडकका सीईओ डा. ओलिभर खराजले स्वास्थ्य सेवाका अपोइन्टमेन्ट बुक गर्ने भविष्यका बारेमा कुराकानी गर्नुभएको छ। उक्त कुराकानीमा एआई एजेन्टहरूले डाक्टर र क्लिनिकहरूसँग सीधा बुकिङ गरेर प्लेटफर्मलाई असर पार्न सक्ने नस्कन सक्ने विषयमा उहाँको अघिल्लो धारणालाई पुनः हेरिएको थियो।",
+      "source_title": "The head of Zocdoc is preparing for a world without websites",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2dea77909b93e76bddc9385e7349630625253acc3ae0e8c87201aae8d1dea0bb",
       "created_at": "2026-12-03T14:40:31.411825+00:00",
@@ -29,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
       "source_title": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "वाक्सह्याची र केभिन मोर्बीले नयाँ गीतमा «साउथ अन ३५» प्रस्तुत गर्दै",
+      "summary_ne": "नयाँ आमाबुवा बनेका उनीहरूले कालेब हेरोनको एचबीओ विशेष ‘मोडेल कमेडियन’ मा उक्त सांगीतिक ट्र्याक सार्वजनिक गरेका छन्।"
     },
     {
       "id": "d84445ff7860f070bd4ab30399b4596a54fbb42610bbbf11377aa3a265a26e7e",
@@ -44,7 +62,9 @@
       "source_title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
       "trend": 3,
       "hot": true,
-      "hot_since": "2026-12-03T14:40:31.400090+00:00"
+      "hot_since": "2026-12-03T14:40:31.400090+00:00",
+      "headline_ne": "हवाइ फाइभ-ओ का अभिनेता चि म्याब्राइडको ६५ वर्षको उमेरमा निधन, श्रद्धाञ्जलि अर्पण",
+      "summary_ne": "पुशिङ डेजिस का सृष्टिकर्ता ब्रायन फुलरले उनलाई 'व्यावसायिकता र हास्य प्रतिभाका प्रतिमूर्ति' भनेर वर्णन गरेका छन्।"
     },
     {
       "id": "5c5aa411fb81516be88e9052512f81426f48608a3ba461c4f6821c1288f25de3",
@@ -2431,22 +2451,6 @@
       "hot_since": "2026-12-02T15:35:25.295697+00:00",
       "headline_ne": "ह्याकर न्युजमा एआईप्रतिको आपत्तिबारे छलफल",
       "summary_ne": "ह्याकर न्युजमा भएको हालैको छलफलले कृत्रिम बौद्धिकताबारे विभिन्न आपत्ति र चिन्ताहरू प्रकाश पारेको छ। प्रयोगकर्ताहरूले एआई प्रविधिलाई घेरिरहेका चलिरहेका बहसहरूसँग सम्बन्धित दृष्टिकोण र लिङ्कहरू साझा गरेका छन्।"
-    },
-    {
-      "id": "d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
-      "created_at": "2026-12-02T15:30:38.979823+00:00",
-      "category": "tech",
-      "headline": "The Tech That Defined 2026, According to The Verge",
-      "summary": "The Verge looks back at the technology of 2026, highlighting major developments such as agentic coding, self-driving cars, RAMageddon, and AI chip developments. Staff members note that the year was defined by practical, real-world execution across the tech industry.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_TEC_ranking_defining_tech.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
-      "headline_ne": "द भर्जका अनुसार सन् २०२६ लाई परिभाषित गर्ने प्रविधि",
-      "summary_ne": "द भर्जले सन् २०२६ का प्रविधिहरूको समीक्षा गर्दै एजेन्टिक कोडिङ, सेल्फ ड्राइभिङ कार, रामागेडोन र एआई चिप विकासजस्ता प्रमुख घटनाहरूलाई समेटेको छ। प्रविधि क्षेत्रमा यो वर्ष वास्तविक र व्यावहारिक कार्यहरूको वर्ष रहेको कर्मचारीहरूले उल्लेख गरेका छन्।",
-      "source_title": "The tech that defined 2026, according to Verge Staff",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

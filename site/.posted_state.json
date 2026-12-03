@@ -910,10 +910,14 @@
     "9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
     "357fa86dd65488cd9c3f344c54de25f32d87f53f0b2f6523dfaccb9d04aa0d73",
     "2dea77909b93e76bddc9385e7349630625253acc3ae0e8c87201aae8d1dea0bb",
-    "b35e3a363a23f3322280857654125658cea492c5c8ebcc3a348890dc99e928d7"
+    "b35e3a363a23f3322280857654125658cea492c5c8ebcc3a348890dc99e928d7",
+    "266972063a217de346931b7489a92a5a533dc8930384a727e7522db362502d32",
+    "3ae16d9979246cc348f77198ac40d9e0df28e3d4d21d2111532df0b72f85e4c9",
+    "0176a0fa0afed424b0eb1e813fab331a2384f34e830282c2bb029e619c2b5336",
+    "7753810c8e083fb3fcffd9639b635390b7a94d1969a027cfc2b1f5e45a5b1a07",
+    "b03f646fdeb69c798e11de5e7af4e9cd4ffaa80f8a007a42a91ce0e96c4ff5a5"
   ],
   "titles": [
-    "Is accountability coming for Trump administration's war on science?",
     "‘Sunrise on the Reaping’: Here’s How to Shop the Hunger Games Prequel Book Online",
     "Huang defends China chip strategy, denies national security violations",
     "Building the next cognitive network",
@@ -1212,13 +1216,14 @@
     "Tribhuvan Army Club win men’s cricket gold at National Games",
     "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
     "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
-    "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’"
+    "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’",
+    "The head of Zocdoc is preparing for a world without websites"
   ],
   "daily": {
     "2026-12-03": {
       "entertainment": 14,
       "gaming": 14,
-      "tech": 13,
+      "tech": 14,
       "music": 14,
       "science": 11,
       "nepal": 14,
@@ -1228,6 +1233,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 132
+    "calls": 135
   }
 }
