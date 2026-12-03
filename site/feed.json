@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T16:31:40.189956+00:00",
+  "updated": "2026-12-03T16:40:30.043112+00:00",
   "posts": [
+    {
+      "id": "a874373c84227709238ac2dedd800b975341289bdba9ffd48efefba6c7470be4",
+      "created_at": "2026-12-03T16:40:30.043112+00:00",
+      "category": "ai",
+      "headline": "Jensen Huang explains Nvidia's June 2025 ban on Megaspeed",
+      "summary": "Nvidia halted AI chip supplies to Malaysian operator Megaspeed in June 2025. CEO Jensen Huang told lawmakers the ban occurred after Megaspeed resisted equipment inspections amid chip smuggling concerns.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a874373c84227709238ac2dedd800b975341289bdba9ffd48efefba6c7470be4",
+      "headline_ne": "जेनसेन हुआङले जुन २०२५ मा मेगास्पिडमाथिको प्रतिबन्धको कारण स्पष्ट गरे",
+      "summary_ne": "एनभिडियाले जुन २०२५ मा मलेसियाली अपरेटर मेगास्पिडलाई एआई चिपहरूको आपूर्ति बन्द गर्‍यो। चिप तस्करीको चिन्ताबीच मेगास्पिडले उपकरण निरीक्षण गर्न अस्वीकार गरेपछि प्रतिबन्ध लगाइएको सीईओ जेनसेन हुआङले सांसदहरूलाई बताए।",
+      "source_title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
       "created_at": "2026-12-03T16:31:40.189956+00:00",
@@ -2427,23 +2443,6 @@
       "hot": false,
       "headline_ne": "हामीलाई काल्पनिक जन्तुजस्तो देखिने गरी वंशीय रूपमा परिवर्तन गरिएका ब्वाँसाहरूको आवश्यकता छैन",
       "summary_ne": "माइकेल ले पेजका अनुसार कोलोसल बायोसाइन्सेसद्वारा सिर्जना गरिएका वंशीय रूपमा परिवर्तन गरिएका ब्वाँसाका छाउराहरूको हजारौं वर्ष पहिले लोप भइसकेका वास्तविक डाइर वुल्भ्ससँग कुनै सम्बन्ध छैन र तिनीहरू संरक्षणका लागि καθै उपयोगी छैनन्।"
-    },
-    {
-      "id": "11c889721f6161ad869039cf858b6be250aaa3ce2df3b3a94c8a336472b75106",
-      "created_at": "2026-12-02T17:10:31.893107+00:00",
-      "category": "ai",
-      "headline": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=11c889721f6161ad869039cf858b6be250aaa3ce2df3b3a94c8a336472b75106",
-      "source_title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "एआई सफ्टवेयर फ्याक्ट्रीहरूलाई अझै पनि मानवीय सहयोग आवश्यक पर्छ: सोनारका सीईओ तारिक शौकत",
-      "summary_ne": "सोनारका सीईओ तारिक शौकतले कोडिङ एजेन्टसँग सही जानकारी र सही सन्दर्भ छ भन्ने सुनिश्चित गर्न कम्तीमा पनि निकट भविष्यका लागि मानिसहरूको ठूलो भूमिका रहने बताएका छन्।",
-      "hot_since": "2026-12-03T07:20:32.500451+00:00"
     }
   ]
 }

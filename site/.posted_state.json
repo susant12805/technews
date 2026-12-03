@@ -944,10 +944,11 @@
     "199fe7401103284eca9238a22e9d5f0e20936046529e80295c2dd801917e165f",
     "0d20f141c6b49af01f74fb823da39267bf0ead08d05e869d216a7a9f05ae0844",
     "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
-    "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c"
+    "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
+    "815c74b27723682180f990bed48713323eb841c31e76a0a8e0666d06cdb6a579",
+    "a874373c84227709238ac2dedd800b975341289bdba9ffd48efefba6c7470be4"
   ],
   "titles": [
-    "The best new popular science books of December 2026",
     "Pure raises $13 million to build a modern market for precious metals",
     "Khosla Ventures files to raise more than $6B across three new funds",
     "Understanding how hair grows could help us finally reverse balding",
@@ -1246,7 +1247,8 @@
     "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
     "Plants can hear – and their music tastes are very different from yours",
     "Astronaut Installs IROSA",
-    "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup"
+    "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "Huang explains why Nvidia banned Megaspeed in June 2025"
   ],
   "daily": {
     "2026-12-03": {
@@ -1257,11 +1259,11 @@
       "science": 15,
       "nepal": 15,
       "business": 10,
-      "ai": 8
+      "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 147
+    "calls": 148
   }
 }
