@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T05:05:26.253826+00:00",
+  "updated": "2026-12-03T05:10:29.075151+00:00",
   "posts": [
+    {
+      "id": "da759a9d4128e9c45f853ce34b4f38f58ae45cb95d069a3c7221c6999c2cf5a9",
+      "created_at": "2026-12-03T05:10:29.075151+00:00",
+      "category": "business",
+      "headline": "Tiger Global in Discussions to Invest in India's BharatPe",
+      "summary": "Tiger Global is in talks to invest in India-based BharatPe. The company is seeking approximately $100 million in fresh funding at different valuations from new and existing investors.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bharatpe-app.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=da759a9d4128e9c45f853ce34b4f38f58ae45cb95d069a3c7221c6999c2cf5a9",
+      "headline_ne": "भारतको भारतपेमा लगानी गर्न टाइगर ग्लोबलको छलफल",
+      "summary_ne": "टाइगर ग्लोबल भारतको भारतपेमा लगानी गर्न छलफलमा रहेको छ। कम्पनीले नयाँ तथा पुराना लगानीकर्ताहरूबाट विभिन्न मूल्याङ्कनमा करिब १० करोड डलर बराबरको नयाँ लगानीको खोजी गरिरहेको छ।",
+      "source_title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "94bf32db012eac3cc7a48ec10cda08ce387ee2e9728a074996683f452515c5ef",
       "created_at": "2026-12-03T05:05:26.253826+00:00",
@@ -2430,22 +2446,6 @@
       "hot": false,
       "headline_ne": "नेथन लेन र फरेस्ट ह्वाइटकर द नेटवर्कको काल्पनिक/साहसिक शृंखला ‘द रिसरेक्शन क्लब’मा अभिनय गर्ने",
       "summary_ne": "नेथन लेन र फरेस्ट ह्वाइटकर विज्ञापन-समर्थित स्ट्रिमर 'द नेटवर्क'को काल्पनिक तथा साहसिक शृंखला 'द रिसरेक्शन क्लब'मा अभिनय गर्नका लागि आबद्ध भएका छन्। निःशुल्क भिडियो-अन-डिमान्ड सेवा स्थापना गर्नेाराम राप्पापोर्ट यस नयाँ कार्यक्रमका लेखक र निर्देशक हुन्।"
-    },
-    {
-      "id": "512560c206da738d2f72ddd7c6583dbbf41e67cbdef54e4fba96a4372e236f1a",
-      "created_at": "2026-12-02T00:30:34.164795+00:00",
-      "category": "entertainment",
-      "headline": "‘Ocean’s 14’ Director David Leitch Says Long-Awaited Movie Will Take Four Months to Shoot: ‘We Plan on Delivering’",
-      "summary": "“Ocean’s 14” may not have a production start date, but the cast and crew are still confident that the movie will get made. “Everyone’s really excited about it, and we plan on delivering,” David Leitch, who is set to direct the upcoming installment of the heist franchise, told…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/columns/oceans-14-director-david-leitch-four-months-to-shoot-1236962648/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Amazon-MGM-Photocall-OCEANS-ELEVEN-George-Clooney-Brad-Pitt-2001.-1000.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=512560c206da738d2f72ddd7c6583dbbf41e67cbdef54e4fba96a4372e236f1a",
-      "source_title": "‘Ocean’s 14’ Director David Leitch Says Long-Awaited Movie Will Take Four Months to Shoot: ‘We Plan on Delivering’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘ओसियन्स १४’ का निर्देशक डेभिड लेइचले भने— बहुप्रतिक्षित फिल्मको छायांकन चार महिना लाग्नेछ, ‘हामी फिल्म ल्याउने तयारीमा छौं’",
-      "summary_ne": "‘ओसियन्स १४’ को छायांकन सुरु हुने मिति तय नभएको भए पनि यसका कलाकार र प्राविधिक टोली फिल्म बन्नेमा अझै विश्वस्त छन्। हाइस्ट फ्रान्चाइजीको आगामी शृङ्खलाका निर्देशक डेभिड लेइचले भने, “सबैजना यसलाई लिएर वास्तवमै उत्साहित छन् र हामी यो ल्याउने योजनामा छौं।”"
     }
   ]
 }

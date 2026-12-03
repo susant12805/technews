@@ -780,10 +780,11 @@
     "1cd72c5f99306a5007a4323f20d2df3cf4049ae5c1e17aeeafeea8cd2954691e",
     "0f4d334c8ab0e0edc8987a554577bf0fb6a1f8fe0100469518f06c68c3007b3c",
     "5e05fc3e16e884bfd93ee36292a2d49328e4134cf3ebf651c6050176a5a9c6ed",
-    "94bf32db012eac3cc7a48ec10cda08ce387ee2e9728a074996683f452515c5ef"
+    "94bf32db012eac3cc7a48ec10cda08ce387ee2e9728a074996683f452515c5ef",
+    "dc384a35e123d2b0881bdf94be3cef14706662d537928b8ff9caafd417801527",
+    "da759a9d4128e9c45f853ce34b4f38f58ae45cb95d069a3c7221c6999c2cf5a9"
   ],
   "titles": [
-    "Zelda: Breath of the Wild Meets Spider-Man and Big Walk in the Coziest Co-Op Game of 2026",
     "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
     "Snoopy Dogg Says He Smoked His First Joint at Age 7 or 8",
     "Bill Nighy to Receive Richard Harris Award at BIFAs",
@@ -1082,7 +1083,8 @@
     "Our discarded batteries contain billions’ worth of critical materials",
     "New Edition’s Johnny Gill Sues UMG Over Ownership of 1990 Solo Album",
     "Oh, Nintendo",
-    "Google Meet’s new ‘Capturing’ badge shows a call is being recorded"
+    "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+    "Tiger Global in talks to back India’s BharatPe at a steep valuation cut"
   ],
   "daily": {
     "2026-12-03": {
@@ -1092,12 +1094,12 @@
       "music": 6,
       "science": 5,
       "nepal": 6,
-      "business": 5,
+      "business": 6,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 51
+    "calls": 52
   }
 }
