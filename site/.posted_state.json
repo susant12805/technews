@@ -938,7 +938,9 @@
     "9fc51197d021958d0967c92b1b39b1907582b2d6d0105e044dfcc50676b83b19",
     "b2554afc15fde00eea3417bc794fb7bfbe9edf42553ee9e3bcf5ea159af0942d",
     "d9f9c1f77d530f18bd1e7c8f0376dae39a28ae31e9608c245b2ac41837c80db4",
-    "87128f0f060eae299a8e8c7e47de7eebd85b4e66fcb7808374d639d5a06f527c"
+    "87128f0f060eae299a8e8c7e47de7eebd85b4e66fcb7808374d639d5a06f527c",
+    "eeff9df97bf123d80f4b8a3e573d05a96a833f486e390ecf53e4c6f9248add94",
+    "4066a765dda5df282bc5444b9ee0695a4d6452d6cd0f445465ada2a7b7ffbf13"
   ],
   "titles": [
     "Google expands its tools for publishers as search traffic dries up",
@@ -1256,6 +1258,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 144
+    "calls": 145
   }
 }
