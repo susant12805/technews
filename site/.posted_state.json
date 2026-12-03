@@ -902,13 +902,16 @@
     "4cb875fa8c036c79f5f03afb81396bd8981a55c3ae73fd45c5c9816468601cdb",
     "a1a4c3b18ef43fdd301755eaaa376b9797554dbbff326710213f14001b60ff71",
     "361244c508d8b3a36962dbcff1ee044d18cba7e1a638a70847156c54e1897d73",
-    "51db50f8f6e08f78c506f5aa07c698e7f82b04bb5d9f56a06f08b20300a0a366"
+    "51db50f8f6e08f78c506f5aa07c698e7f82b04bb5d9f56a06f08b20300a0a366",
+    "5c5aa411fb81516be88e9052512f81426f48608a3ba461c4f6821c1288f25de3",
+    "d9f223e22538f7a78e364fc353c6a9cf7a873cbef90c0d25cdc0a20b6f176502",
+    "3d19c4697766cb40ab9f16f2b58dc96af95e0376c2bed2448d4302f7e0685fdf",
+    "d84445ff7860f070bd4ab30399b4596a54fbb42610bbbf11377aa3a265a26e7e",
+    "9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
+    "357fa86dd65488cd9c3f344c54de25f32d87f53f0b2f6523dfaccb9d04aa0d73",
+    "2dea77909b93e76bddc9385e7349630625253acc3ae0e8c87201aae8d1dea0bb"
   ],
   "titles": [
-    "Dave Grohl, David Byrne Help LCD Soundsystem Celebrate 100th NYC Residency Show",
-    "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-    "Loathe Announce Spring 2027 North American Tour",
-    "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
     "Is accountability coming for Trump administration's war on science?",
     "‘Sunrise on the Reaping’: Here’s How to Shop the Hunger Games Prequel Book Online",
     "Huang defends China chip strategy, denies national security violations",
@@ -1204,22 +1207,26 @@
     "Rethinking governance for AI at scale",
     "Building for two complementary modes of AI work",
     "Amid reorganization, Automattic buys an AI design tool for WordPress",
-    "Intuit and OpenAI build NightFalcon to secure complex workflows"
+    "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "Tribhuvan Army Club win men’s cricket gold at National Games",
+    "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+    "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
+    "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 13,
-      "gaming": 13,
+      "entertainment": 14,
+      "gaming": 14,
       "tech": 13,
-      "music": 13,
+      "music": 14,
       "science": 11,
-      "nepal": 13,
+      "nepal": 14,
       "business": 10,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 130
+    "calls": 131
   }
 }
