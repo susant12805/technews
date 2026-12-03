@@ -773,12 +773,16 @@
     "7ed064443c9abb50cce7c4b8a329fe9db55b1946dc6de5a1f004e29b832cced1",
     "700217b16703246dfe3552422b605f9c46fcb01c853402c5bfb25f8aff69b98e",
     "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
-    "aa82caeca28250de0c192607fae0fe81d3f1936dcb7cc66681eeaf80bfd656ee"
+    "aa82caeca28250de0c192607fae0fe81d3f1936dcb7cc66681eeaf80bfd656ee",
+    "dbb66aaa317e775742a31f0e7c9330ca77fad144ef001ef52bc40c10bceafeae",
+    "b26297491dd4778bd5a1ff76b69743c2b430d3be3ac1ce2bba807b8508dae152",
+    "2ca3f8676e26f928b2baf08475381ca78059a4dc0298891f064efae16d6c1896",
+    "1cd72c5f99306a5007a4323f20d2df3cf4049ae5c1e17aeeafeea8cd2954691e",
+    "0f4d334c8ab0e0edc8987a554577bf0fb6a1f8fe0100469518f06c68c3007b3c",
+    "5e05fc3e16e884bfd93ee36292a2d49328e4134cf3ebf651c6050176a5a9c6ed",
+    "94bf32db012eac3cc7a48ec10cda08ce387ee2e9728a074996683f452515c5ef"
   ],
   "titles": [
-    "All active Escape From Tarkov codes and rewards",
-    "Jack Lowden Gives Funny Response To Interviewer’s Questions About James Bond Audition",
-    "Netflix Fined by Italian Court Over Penis Joke About Michelangelo’s David in Michael Bay’s ‘6 Underground’",
     "Zelda: Breath of the Wild Meets Spider-Man and Big Walk in the Coziest Co-Op Game of 2026",
     "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
     "Snoopy Dogg Says He Smoked His First Joint at Age 7 or 8",
@@ -1072,22 +1076,28 @@
     "Nvidia’s head lawyer just made Jensen Huang look even worse",
     "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
     "Bath & Body Works’ 15th Annual Candle Day Is Back With New TikTok-Inspired Scents at the Year’s Lowest Prices",
-    "Huang's Nvidia comeback sends troubling message to women, tech leaders say"
+    "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+    "Mustang receives more than 300k foreign tourists in 11 months",
+    "‘Scrubs’ Hits 200 Episodes With a Touching Tribute to a Former Colleague",
+    "Our discarded batteries contain billions’ worth of critical materials",
+    "New Edition’s Johnny Gill Sues UMG Over Ownership of 1990 Solo Album",
+    "Oh, Nintendo",
+    "Google Meet’s new ‘Capturing’ badge shows a call is being recorded"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 5,
-      "gaming": 5,
-      "tech": 5,
-      "music": 5,
-      "science": 4,
-      "nepal": 5,
+      "entertainment": 6,
+      "gaming": 6,
+      "tech": 6,
+      "music": 6,
+      "science": 5,
+      "nepal": 6,
       "business": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 50
+    "calls": 51
   }
 }
