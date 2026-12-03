@@ -1008,15 +1008,17 @@
     "56e91ca4e194aadda8c7d812bc88ae1b1d8ffb7053f1e50084c517fb2b3bde93",
     "c96a6662a947822ad8847491c6c1f39f1d63166d91c38a1202b720ecf66e4750",
     "f1318df539535fd6bfd3d43e7bec6eb55dfdceda2c6a92fff357c7c2471f0e3b",
-    "d2485eae04616677770f4a2cab2cb5c3d089dde602663aff464978776a637dbf"
+    "d2485eae04616677770f4a2cab2cb5c3d089dde602663aff464978776a637dbf",
+    "3f5b74d283ec60a82e7108980018f6ead85f8820b44ed6f7a1ef25de7fb8a92e",
+    "d44ee207c5415fbe8a6ba26dfcf86c701de4bc8624d5930f15ccfe82df7f561d",
+    "174cf03951e4027d731d9691a9e80f5ce2d2abe85c2426577a8d21c5ee7d962c",
+    "f853f06a2fedf49332ac2cc253a8caacfdfbb2e77e76b3b4983a08bb0defc956",
+    "2175e41c00fcc2f736c1eaf9c1e8e33de4df505fd2a6fb86cc90ba0a5642b333",
+    "1adfa5a2543ec9437229aa1ddce96061c08309f549966809883f56595892e957",
+    "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930",
+    "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930"
   ],
   "titles": [
-    "NC will not seek change of govt before five-year term: NC President Gagan Thapa",
-    "Kathmandu-born AI entrepreneur Aaditya Subedi named in Forbes 30 Under 30",
-    "Nepal welcomes 124,000 tourists in November 2026",
-    "Police probe discovery of rotting banknotes in Taplejung cave",
-    "Sagrada Família architect shares lessons on design and innovation in Kathmandu",
-    "Headmaster dies in motorcycle accident in Bardiya",
     "Wrapped 2026: the annual app recaps are back again",
     "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
     "Erasmus for All workshop concludes in Kathmandu, promoting higher education opportunities for students with disabilities",
@@ -1310,22 +1312,28 @@
     "NEPSE falls 6.70 points as trading turnover declines; banking stocks gain",
     "Oldest evidence of humans relocating animals found on remote island",
     "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "The most important indicator in AI hasn’t turned red yet"
+    "The most important indicator in AI hasn’t turned red yet",
+    "One Of GTA 6′s Best (And Creepiest) Side Quests Is Easy To Miss",
+    "LinkedIn still has a ton of AI posts",
+    "‘The Morning Show’ First Look Revealed, as Final Season Sets Premiere Date",
+    "Michelle Zauner Announces 2027 Book Tour for New Memoir",
+    "State responsibility to ensure rights to PWD: Chair Oli",
+    "Two intact royal tombs discovered in Guatemalan jungle"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 18,
-      "gaming": 18,
-      "tech": 18,
-      "music": 18,
-      "science": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "gaming": 19,
+      "tech": 19,
+      "music": 19,
+      "science": 19,
+      "nepal": 19,
       "business": 11,
       "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 180
+    "calls": 181
   }
 }
