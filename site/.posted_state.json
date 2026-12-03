@@ -869,13 +869,15 @@
     "1a9955bd3dee1ca1bfdc784cde2dbbc813c316812d20385b18e80aa6bce24894",
     "490867a450197f2b7e85e2def4fddeedc37b9a62b9bfc911e5db27bcca6ec8fc",
     "c9c8e260a1db75d8d0fac3e1d9c93708781e6aeb9dc76cb4fc7f14e816ceb79b",
-    "aeb3d75f11ae59eade5ab14e121e68f04cbf830040425ee90ab28841a3ead5fd"
+    "aeb3d75f11ae59eade5ab14e121e68f04cbf830040425ee90ab28841a3ead5fd",
+    "3d8f37ec708a74277a834c6a4712c5bb260b0e1d0125f68886e98ebec103859f",
+    "4dc88955f3b393e7590e3c34a5d885b7b5eed4c78b760df8bb6d4b59e74fcb2c",
+    "b4a35becf8f8471e789fd747e814ddf76298559a6407847907aa9046446cd095",
+    "404c54eae498f18e5011c13c982f87ececb1d6bf6b076a2987cdba1c9430763d",
+    "94a287ab4c92f972a18fbc07a2ceb9ab271182d07799fcdad6dee6d16448fde5",
+    "f93bfcaadfcfb76aa0f1fbcb72f0ff2afae189eabb1804248541c495951c17a4"
   ],
   "titles": [
-    "Pioneering European Microdrama Platform SNÄXX Goes Live",
-    "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
-    "Jimmy Mulville Becoming Exec Chairman At Hat Trick",
-    "Hideo Kojima Jokes That OD: Knock Is So Scary You’ll Do ‘Not Just Number One, But Number Two’",
     "‘From The Artist-Comes-First, Big-Picture School of Management’: Jon Landau Remembers Paul McGuinness",
     "Hetzner Inference API",
     "Pluto TV’s Chief Thinks There’s Too Many FAST Channels",
@@ -1171,22 +1173,26 @@
     "‘Ted Lasso’ Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company’s ‘Richard II’",
     "Some Of Japan’s Most Respected Developers Share Their Favorite Indie Games Of 2026",
     "Anatomy of an AI Kill Chain",
-    "2026 showed that Windows cannot be Xbox"
+    "2026 showed that Windows cannot be Xbox",
+    "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
+    "President Paudel issues ordinance to amend tourism and civil aviation laws",
+    "‘Night Manager’ Creator Launches Indie Backed By BBC Studios",
+    "Backstreet Boys Give In to Fan Demand, Announce Two Mexico City Stadium Shows"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 11,
-      "gaming": 11,
+      "entertainment": 12,
+      "gaming": 12,
       "tech": 10,
-      "music": 11,
+      "music": 12,
       "science": 10,
-      "nepal": 11,
+      "nepal": 12,
       "business": 9,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 110
+    "calls": 111
   }
 }
