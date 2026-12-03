@@ -886,10 +886,10 @@
     "5d06131af2bd0bb8e79bf2e125f3d1badbe596726694fa2e7560c4f038af891a",
     "5ef85f9c43ddfe6465f90378025c900c6a6a2a01a9563133ba29d2bf57480cdc",
     "1dd61ed4ce80a5afab038eaf41d9d45b954d124db4125d763c6b1bee66650a37",
-    "ccff3dda6733e6459c1ab2edefc7e834fe927570889b1c37b490f993b7d30e69"
+    "ccff3dda6733e6459c1ab2edefc7e834fe927570889b1c37b490f993b7d30e69",
+    "80fae478e4c8d2700d0c0180bd8155d287e8d717b8da4b1a2d4c384d7d185c6b"
   ],
   "titles": [
-    "Jon Landau Remembers U2’s Manager Paul McGuinness: ‘We Should Have Put Him in the Hall of Fame’",
     "Bonnie Raitt Announces 2027 “The Tide Will Rise” Tour With Bruce Hornsby",
     "Inside Fuerza Regida’s Legal War With Rancho Humilde as Two Related Lawsuits Fly",
     "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
@@ -1188,7 +1188,8 @@
     "NEPSE sheds 6.70 points as daily turnover reaches Rs 4.34 billion",
     "Alicia Keys and Swizz Beatz Talk First Joint Album, ‘Lovers Rose’: ‘An Invitation to Let Your Nervous System Breathe’",
     "‘12 12 12’ Producer, ‘The Night Manager’ Creator Launch Electric Showroom, Partner With BBC Studios",
-    "GTA 6 Does Right By The Queer Community, Except For When It Doesn’t"
+    "GTA 6 Does Right By The Queer Community, Except For When It Doesn’t",
+    "Is encryption in danger and do we need to move fast to fix it?"
   ],
   "daily": {
     "2026-12-03": {
@@ -1196,7 +1197,7 @@
       "gaming": 13,
       "tech": 11,
       "music": 13,
-      "science": 10,
+      "science": 11,
       "nepal": 13,
       "business": 10,
       "ai": 1
@@ -1204,6 +1205,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 123
+    "calls": 124
   }
 }

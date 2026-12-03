@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T13:25:26.203515+00:00",
+  "updated": "2026-12-03T13:50:42.462518+00:00",
   "posts": [
+    {
+      "id": "80fae478e4c8d2700d0c0180bd8155d287e8d717b8da4b1a2d4c384d7d185c6b",
+      "created_at": "2026-12-03T13:50:42.462518+00:00",
+      "category": "science",
+      "headline": "NSA Urges Faster Transition to Post-Quantum Cryptography Due to AI Threat",
+      "summary": "The US National Security Agency has warned companies to immediately accelerate their transition to post-quantum cryptography following the discovery of a new threat from AI. However, the agency has not updated its official deadline for completing the shift.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322908170.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=80fae478e4c8d2700d0c0180bd8155d287e8d717b8da4b1a2d4c384d7d185c6b",
+      "headline_ne": "एआईको खतराका कारण पोष्ट-क्वान्टम क्रिप्टोग्राफीमा छिटो जान NSA को आग्रह",
+      "summary_ne": "अमेरिकी राष्ट्रिय सुरक्षा एजेन्सी (NSA) ले कृत्रिम बौद्धिकता (AI) बाट नयाँ खतरा पत्ता लागेपछि कम्पनीहरूलाई पोष्ट-क्वान्टम क्रिप्टोग्राफीमा जाने प्रक्रिया तुरुन्तै तीव्र पार्न चेतावनी दिएको छ। यद्यपि, एजेन्सीले यसका लागि आफ्नो आधिकारिक समयसीमा भने अद्यावधिक गरेको छैन।",
+      "source_title": "Is encryption in danger and do we need to move fast to fix it?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1dd61ed4ce80a5afab038eaf41d9d45b954d124db4125d763c6b1bee66650a37",
       "created_at": "2026-12-03T13:25:26.203515+00:00",
@@ -2444,23 +2460,6 @@
       "trend": 5,
       "hot": true,
       "hot_since": "2026-12-02T13:00:39.000097+00:00"
-    },
-    {
-      "id": "731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
-      "created_at": "2026-12-02T12:30:45.498314+00:00",
-      "category": "tech",
-      "headline": "Google Updates Search With New Favorites Feature for Preferred Websites",
-      "summary": "गुगलले सर्च, डिस्कभर, एआई मोड र टप स्टोरीजमा प्रयोगकर्ताका मनपर्ने वेबसाइटहरूबाट बढी सामग्री देखाउन नयाँ फेभरेट फिचरसहितको सर्च अपडेट सार्वजनिक गर्दैछ। यो परिवर्तनले प्रकाशकहरूलाई उनीहरूका सामग्री एआई सर्च फिचरमा कति पटक देखा परेका छन् भनेर ट्र्याक गर्न पनि मद्दत गर्दछ।",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
-      "source_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "गुगलले मनपर्ने वेबसाइटहरूको लागि नयाँ 'फेभरेट' फिचरसहित सर्च अपडेट ल्याउँदै",
-      "summary_ne": "गुगलले सर्च, डिस्कभर, एआई मोड र टप स्टोरीजमा प्रयोगकर्ताका मनपर्ने वेबसाइटहरूबाट बढी सामग्री देखाउन नयाँ फेभरेट फिचरसहितको सर्च अपडेट सार्वजनिक गर्दैछ। यो परिवर्तनले प्रकाशकहरूलाई उनीहरूका सामग्री एआई सर्च फिचरमा कति पटक देखा परेका छन् भनेर ट्र्याक गर्न पनि मद्दत गर्दछ।",
-      "hot_since": "2026-12-03T04:55:18.718025+00:00"
     }
   ]
 }
