@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T19:00:54.526958+00:00",
+  "updated": "2026-12-03T19:15:29.765082+00:00",
   "posts": [
+    {
+      "id": "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
+      "created_at": "2026-12-03T19:15:29.765082+00:00",
+      "category": "ai",
+      "headline": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/pillsbury",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
+      "source_title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3e132c1ef0fc036039ff0ebb0abca9352d15ba961cd8858686e0a08e43f3f280",
       "created_at": "2026-12-03T19:00:54.526958+00:00",
@@ -2431,23 +2445,6 @@
       "hot_since": "2026-12-02T19:41:20.107540+00:00",
       "headline_ne": "स्लेइटरले 'वोर्स्ट म्यान इन द वर्ल्ड टुर'को घोषणा गरिन्",
       "summary_ne": "पप कलाकार स्लेइटरले उत्तर अमेरिका र युरोपका लागि एरिना टुरको घोषणा गरेकी छिन्। यो घोषणा उनको आगामी एल्बम 'वोर्स्ट गर्ल इन अमेरिका' शुक्रबार रिलिज हुने समयसँगै आएको छ।"
-    },
-    {
-      "id": "fe5e34562fbcd33d146e6021a5f5eaa16ebb0b2bdf16bdb8eca52d7c920d2a9a",
-      "created_at": "2026-12-02T18:50:37.664079+00:00",
-      "category": "entertainment",
-      "headline": "Soul-Funk Saxophonist Maceo Parker Dies at 83",
-      "summary": "Pioneering soul-funk saxophonist Maceo Parker, known for his work with James Brown, Prince, and Parliament-Funkadelic, has died at age 83 in Raleigh, North Carolina. His death was confirmed through a statement on his Facebook page.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/music/obituaries-people-news/maceo-parker-dead-saxophone-player-james-brown-prince-1236963376/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1445955470.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fe5e34562fbcd33d146e6021a5f5eaa16ebb0b2bdf16bdb8eca52d7c920d2a9a",
-      "headline_ne": "सोल-फंक स्याक्सोफोनिस्ट मेसियो पार्करको ८३ वर्षको उमेरमा निधन",
-      "summary_ne": "जेम्स ब्राउन, प्रिन्स र पार्लियामेन्ट-फङ्काडेलिकसँगको सहकार्यका लागि परिचित अग्रणी सोल-फंक स्याक्सोफोनिस्ट मेसियो पार्करको उत्तर क्यारोलिनाको रालेईमा ८३ वर्षको उमेरमा निधन भएको छ। उनको निधनको पुष्टि उनको फेसबुक पेजमार्फत गरिएको हो।",
-      "source_title": "Maceo Parker, Saxophonist Who Served as James Brown’s Longtime Foil and a Prince Sideman, Dies at 71",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-02T18:50:37.664079+00:00"
     }
   ]
 }

@@ -988,10 +988,10 @@
     "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a",
     "3e132c1ef0fc036039ff0ebb0abca9352d15ba961cd8858686e0a08e43f3f280",
     "7ea0c53b09879a1e5f6b5e1620693bc930c56545e8c84f5f80b95703c4e972c0",
-    "55030b065ad739598c59a3452301cd883e30c7da20036adc86e1ffec6f88850f"
+    "55030b065ad739598c59a3452301cd883e30c7da20036adc86e1ffec6f88850f",
+    "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4"
   ],
   "titles": [
-    "Former Chief Secretary Aryal’s remand extended by four days",
     "Court extends remand of Inam Sapkota and two others by seven days",
     "SAARC secretary general Topgay pays courtesy call on Foreign Minister Khanal",
     "Former PM Deuba reiterates commitment to democracy",
@@ -1290,7 +1290,8 @@
     "Google tapped the studio behind Monument Valley for its new AI game-making tool",
     "I Am Artemis: Patricia Ortiz",
     "How we measure alignment",
-    "China seeks to regulate relationships between humans and robots"
+    "China seeks to regulate relationships between humans and robots",
+    "Pillsbury is rethinking access to its collective legal knowledge"
   ],
   "daily": {
     "2026-12-03": {
@@ -1301,7 +1302,7 @@
       "science": 17,
       "nepal": 17,
       "business": 11,
-      "ai": 11
+      "ai": 12
     }
   },
   "llm": {
