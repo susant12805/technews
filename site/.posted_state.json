@@ -1002,10 +1002,10 @@
     "ca552eb61db1724e31e601f947e000e796547de34eda059cd280b7ae556dff64",
     "419f1e991c7ed7539a6df34951fb40e651efd2c32d09f6e15826bbccfe8e607a",
     "b77da2b54c46bc6cc4ec4b9889855219d758c425045b9ad5c6fc04dab637e2b4",
-    "6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49"
+    "6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49",
+    "d2473b0fef1d2773184b2148d197b044e5999f94bc8fd214f0baaa71a88de167"
   ],
   "titles": [
-    "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
     "NC will not seek change of govt before five-year term: NC President Gagan Thapa",
     "Kathmandu-born AI entrepreneur Aaditya Subedi named in Forbes 30 Under 30",
     "Nepal welcomes 124,000 tourists in November 2026",
@@ -1304,7 +1304,8 @@
     "Introducing MiniMax M4",
     "NEPSE falls 6.70 points as trading turnover declines; banking stocks gain",
     "Oldest evidence of humans relocating animals found on remote island",
-    "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+    "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "The most important indicator in AI hasn’t turned red yet"
   ],
   "daily": {
     "2026-12-03": {
@@ -1315,7 +1316,7 @@
       "science": 18,
       "nepal": 18,
       "business": 11,
-      "ai": 13
+      "ai": 14
     }
   },
   "llm": {
