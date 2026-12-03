@@ -796,14 +796,16 @@
     "ffb001e021861f0cc4c0840c03f9e6585463e44343571f395408f5677dddb557",
     "871679cead2efdb3d178d0d625a053b8dbb9f734f611c39d29108f1bbc82b31b",
     "4c545524bd32de899d7f3149a2280d561c7db2b6c2acea7d1fcadb5ea6280010",
-    "757371dc4b1d52a332f725bc40764884f99d233d083ea637e5a157017787e28d"
+    "757371dc4b1d52a332f725bc40764884f99d233d083ea637e5a157017787e28d",
+    "a0f254a01028d7ee92ee9bc1062dee5c43c5e0d48e50655d73cd0c8bac29ecd1",
+    "ba9bd8470db3db641106797392610bc67c201f61c82202a087524833fbbf53a2",
+    "9b7699f1e42c1bec9e41998524eeb98ea51425e5a10a092f42f73384a3755980",
+    "adcf55768b6bdf7ceba61bca3b312a6ab8ccef1fdb2ede40ccbdc1d510aa25ab",
+    "877d85daaad8994ed6649c9c8c7799a30b4c5fa43313584ccf280d6b2d5e09ff",
+    "8f47249cbefc4a269df47b53c6ae417087427e7d3295fe998112c1a1fa5c0f33",
+    "cab0714be565fa3d00646984adee3394d27bc2be5b4ec0fa7136b82db73552ce"
   ],
   "titles": [
-    "We want action not words, says Post Office Horizon scandal victim as investigation focuses on 15 suspects",
-    "Snoopy Dogg Says He Smoked His First Joint at Age 7 or 8",
-    "Bill Nighy to Receive Richard Harris Award at BIFAs",
-    "Channel 4 News Boss Says Network “Cares Deeply” About Abuse Survivors Amid Huw Edwards Doc Backlash: “This Is Not C4 On One Side & Victims On The Other”",
-    "Thames Water's lenders submit last ditch rescue plan",
     "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
     "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
     "61 Years Later, the Best ‘A Charlie Brown Christmas’ Quote Isn’t Spoken By Charlie Brown",
@@ -1098,22 +1100,27 @@
     "New Edition’s Johnny Gill Sues UMG Over Ownership of 1990 Solo Album",
     "Oh, Nintendo",
     "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-    "Tiger Global in talks to back India’s BharatPe at a steep valuation cut"
+    "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+    "Fire destroys property worth Rs 5 million in Jhapa",
+    "Mastodon Cover Black Sabbath’s “Supernaut”",
+    "‘Dune 3’ First Reactions: Denis Villeneuve Delivers ‘Show-Stopping Spectacle’; Timothée Chalamet and Zendaya are ‘Oscar-Worthy’ While Robert Pattinson ‘Steals the Show’",
+    "AEW Is Taking Its Biggest Shot Yet At The Saudi-Backed WWE",
+    "Independent testing shows Army detonation didn’t spread lead through Iowa"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 6,
-      "gaming": 6,
-      "tech": 6,
-      "music": 6,
+      "entertainment": 7,
+      "gaming": 7,
+      "tech": 7,
+      "music": 7,
       "science": 5,
-      "nepal": 6,
+      "nepal": 7,
       "business": 6,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 60
+    "calls": 61
   }
 }
