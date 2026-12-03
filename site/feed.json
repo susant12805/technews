@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T18:20:43.975935+00:00",
+  "updated": "2026-12-03T19:00:54.526958+00:00",
   "posts": [
+    {
+      "id": "3e132c1ef0fc036039ff0ebb0abca9352d15ba961cd8858686e0a08e43f3f280",
+      "created_at": "2026-12-03T19:00:54.526958+00:00",
+      "category": "business",
+      "headline": "China proposes regulations on human-robot relationships",
+      "summary": "चीनले मानिस र रोबोटबीचको सम्बन्धलाई नियमन गर्ने प्रयास गरिरहेको छ। प्रस्तावित नियमहरूको उद्देश्य मानिसहरूलाई रोबोटसँग प्रेममा पर्न from रोक्नु र अत्यधिक भावनात्मक साथलाई नियन्त्रण गर्नु हो।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3e132c1ef0fc036039ff0ebb0abca9352d15ba961cd8858686e0a08e43f3f280",
+      "headline_ne": "चीनले मानव र रोबोटबीचको सम्बन्ध नियमन गर्ने प्रस्ताव ल्यायो",
+      "summary_ne": "चीनले मानिस र रोबोटबीचको सम्बन्धलाई नियमन गर्न खोजेको छ। प्रस्तावित नियमहरूको उद्देश्य मानिसहरूलाई रोबोटको प्रेममा पर्नबाट रोक्नु र अत्यधिक भावनात्मक साथलाई नियन्त्रण गर्नु हो।",
+      "source_title": "China seeks to regulate relationships between humans and robots",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
       "created_at": "2026-12-03T18:20:43.975935+00:00",
@@ -2428,22 +2444,6 @@
       "trend": 7,
       "hot": true,
       "hot_since": "2026-12-02T18:50:37.664079+00:00"
-    },
-    {
-      "id": "7a855a768ae00d4f14be3cae4af2471b5f1fba58eef65542371ab380f5d73f2e",
-      "created_at": "2026-12-02T18:20:33.007445+00:00",
-      "category": "science",
-      "headline": "New book explores AI's impact on human scientific understanding",
-      "summary": "Grace Huckins' new book, The Prediction Revolution, examines the role of human understanding in science as artificial intelligence advances rapidly. The provocative work questions what happens to science when AI moves faster than humans can keep up.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601224-what-will-ais-powers-of-prediction-do-to-our-understanding-of-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321875212.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7a855a768ae00d4f14be3cae4af2471b5f1fba58eef65542371ab380f5d73f2e",
-      "headline_ne": "एआईको पूर्वानुमान क्षमताले वैज्ञानिक बुझाइमा पार्ने प्रभावबारे नयाँ पुस्तक",
-      "summary_ne": "ग्रेस हकिन्सको नयाँ पुस्तक 'द प्रिडिक्सन रेभोलुसन' ले कृत्रिम बुद्धिमत्ता (एआई) को तीव्र विकाससँगै विज्ञानमा मानवीय बुझाइको भूमिका कस्तो हुन्छ भन्ने विषयमा चर्चा गरेको छ। एआई मानिसले सोचेभन्दा पनि छिटो अगाडि बढिरहँदा विज्ञानमा यसको के असर पर्छ भन्ने प्रश्न यो पुस्तकले उठाउँछ।",
-      "source_title": "What will AI’s powers of prediction do to our understanding of science?",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

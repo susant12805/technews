@@ -982,10 +982,13 @@
     "e80007847ac4e2bdf452d533cc824b6a9cd4e28068073bd852dd835b839fcf0a",
     "6f83f93e7875dd8e957d1015783b17839e6ac0faf2aba8d0b3cb0277fec7ac3d",
     "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
-    "8fca20cfe19ed7dc1c81e5b91b3896d64c66a34eea19932c6466999b9f0deda0"
+    "8fca20cfe19ed7dc1c81e5b91b3896d64c66a34eea19932c6466999b9f0deda0",
+    "30db554b6557e91b52bf9a29b49c5572680f390ef77da6d4aa4fc39787c334b4",
+    "6a21788efd8db6516a902ad02de214197d922215167634e366b30aa7166b1cd8",
+    "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a",
+    "3e132c1ef0fc036039ff0ebb0abca9352d15ba961cd8858686e0a08e43f3f280"
   ],
   "titles": [
-    "Jensen Huang doesn't think he gave secret info to Chinese spy, he tells Congress",
     "Former Chief Secretary Aryal’s remand extended by four days",
     "Court extends remand of Inam Sapkota and two others by seven days",
     "SAARC secretary general Topgay pays courtesy call on Foreign Minister Khanal",
@@ -1284,7 +1287,8 @@
     "Kathmandu Vision 2040",
     "Google tapped the studio behind Monument Valley for its new AI game-making tool",
     "I Am Artemis: Patricia Ortiz",
-    "How we measure alignment"
+    "How we measure alignment",
+    "China seeks to regulate relationships between humans and robots"
   ],
   "daily": {
     "2026-12-03": {
@@ -1294,12 +1298,12 @@
       "music": 17,
       "science": 17,
       "nepal": 17,
-      "business": 10,
+      "business": 11,
       "ai": 11
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 166
+    "calls": 167
   }
 }
