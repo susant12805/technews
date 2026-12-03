@@ -823,7 +823,8 @@
     "ad46b7ee66d60df17650c05ad27964070b7966184545039f8cb7d1162bd53047",
     "c5b79a424eeb6ff05eaf18d6e95e32dcba66e843809e2ca82aa56b53cba5c3d4",
     "fa9395d4192dec65885c65665fc60722371d069bc74fc2e776024b36716011a9",
-    "abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9"
+    "abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9",
+    "e833e37ba32151ac9e6a2a1713e9aa47864198ff07b2d827704a31ecf99c7c72"
   ],
   "titles": [
     "Anthropic says it has found theoretical weaknesses in encryption technology",
@@ -1141,6 +1142,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 77
+    "calls": 78
   }
 }
