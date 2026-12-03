@@ -756,7 +756,15 @@
     "c464999ddb612dac6814d6c6eac13d084b2fbb569a308b838504a13905bfb9d7",
     "f0e786ca1fafdbdcc156712a97cf1be7b6f2821ca4708fbed55112973920ae87",
     "c82eaee0aad5a61c234ed9fedce1510fc27cd21c32726dfec1c6689db11aa0fa",
-    "2eda08e3af3d997b677f84273f7fdd782a7348275646e03bfab696bf9a86d99f"
+    "2eda08e3af3d997b677f84273f7fdd782a7348275646e03bfab696bf9a86d99f",
+    "ab39b552f5e91d191979838b1b65b207e3d2be439b61833addb02c2c545523e3",
+    "25cf5d63fa25d1d608718653314468844cddd2108628eec58b19e491a4393b56",
+    "5491f035f2b2bee1f3027459afbbaf33c3c78bfe677554792622ae9331a57e84",
+    "337f8de4d04d9efad5eb73469e20b6ede1feccc18a375cc029aa9b6aae2590ec",
+    "f6d39816f00b6aa33b8c5bcbc8bffb568bf9ece4a709eec94ff789b4cc399083",
+    "9379e7c132029dbd73aab600d1b6f404e314186be6c5c6d60f7ff163de585442",
+    "4e594df30fd1795f7d706b7ccb82230b3841fa609974170747bb5087320b39f4",
+    "1b679e6e05ea95ad82e838ca9f35c4f19a5d9b2c129faba7b0c6d5ed29c29f6a"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -1049,22 +1057,27 @@
     "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
     "Billboard’s Music Industry Events Calendar",
     "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-    "NASA Town Hall Schedule at AGU Fall Meeting"
+    "NASA Town Hall Schedule at AGU Fall Meeting",
+    "President Paudel calls for inclusive infrastructure and services to ensure rights of persons with disabilities",
+    "‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye",
+    "Nvidia’s head lawyer just made Jensen Huang look even worse",
+    "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
+    "Bath & Body Works’ 15th Annual Candle Day Is Back With New TikTok-Inspired Scents at the Year’s Lowest Prices"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 4,
-      "gaming": 4,
-      "tech": 4,
-      "music": 4,
+      "entertainment": 5,
+      "gaming": 5,
+      "tech": 5,
+      "music": 5,
       "science": 4,
-      "nepal": 4,
+      "nepal": 5,
       "business": 4,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 40
+    "calls": 41
   }
 }
