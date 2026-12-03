@@ -969,15 +969,20 @@
     "1ec849340ce24e62c43076d525c19eb6a55936a65450274f5ab45d43f2742301",
     "cc81c93ee0e11daafa7c40678070a4b725ac0f52e6c6cd1bf1f1247d585d4bc6",
     "0650c97d517b76a097b989c26457e41bf0e958ad05f9fa098c61bd365fdf1109",
-    "35bd35e294e13b8f682697d8fabb1b3468d861d0979dde1bd8e5a9ad372d85c0"
+    "35bd35e294e13b8f682697d8fabb1b3468d861d0979dde1bd8e5a9ad372d85c0",
+    "36ac869cdcf0d0fbef7e01e52d20f2adaf063da74ee10bcdb064f12560d08cdd",
+    "2e5029800db1a5f3e980978c43b44785e6ef36071f8341dd877c37e28ef4cae2",
+    "54b5afa2b37ffd1d02d4ca654b46303b4e08a3510875d8374c69eeca3763c23d",
+    "320357a9447f3d6bc512d9f612a9ed9c7040c2227f974e6b93f14bd1de41f2d6",
+    "a77a33314d7cfd2690295011389f4e45af13f256d25de1ecd3f15550be5bf107",
+    "b55f94ecd9a2d7260eb35368701a4e590429813e7c60b94e56d924074f6c8fdf",
+    "a9750de0aa0a7587f68463b2fefca4bccebb41b0d0c7091689093aa94645d864",
+    "81497f865c0fa69cb893389930125f715deec923d03b68705cf134a2c5deca64",
+    "53d52d403943b58d68f0ff3515a4cb4646ff66fb77f2d81780cfb6669c3ca392",
+    "e80007847ac4e2bdf452d533cc824b6a9cd4e28068073bd852dd835b839fcf0a",
+    "6f83f93e7875dd8e957d1015783b17839e6ac0faf2aba8d0b3cb0277fec7ac3d"
   ],
   "titles": [
-    "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-    "Michael Caine Dies at 93",
-    "Anthropic suspended us in the most critical time of the year",
-    "Below-inflation public sector pay would be a 'disgrace', union says",
-    "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
-    "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
     "Securing the enterprise with AI detection and response",
     "Jensen Huang doesn't think he gave secret info to Chinese spy, he tells Congress",
     "Former Chief Secretary Aryal’s remand extended by four days",
@@ -1271,22 +1276,28 @@
     "Amazon bans AI toys that taught kids about bondage and finding knives",
     "What is recursive self-improvement – and is AI already doing it?",
     "Indian Ambassador calls on Chief Justice Sharma",
-    "‘The board did not ask me to leave,’ Jensen Huang says"
+    "‘The board did not ask me to leave,’ Jensen Huang says",
+    "‘NCIS: New York’ and ‘Cupertino’ Renewed at CBS for Season 2",
+    "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
+    "Helado Negro Teams Up with Sō Percussion for Bilingual New Album and Tour",
+    "Kathmandu Vision 2040",
+    "Google tapped the studio behind Monument Valley for its new AI game-making tool",
+    "I Am Artemis: Patricia Ortiz"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 16,
-      "gaming": 16,
-      "tech": 16,
-      "music": 16,
-      "science": 16,
-      "nepal": 16,
+      "entertainment": 17,
+      "gaming": 17,
+      "tech": 17,
+      "music": 17,
+      "science": 17,
+      "nepal": 17,
       "business": 10,
       "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 160
+    "calls": 161
   }
 }
