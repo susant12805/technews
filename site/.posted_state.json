@@ -707,7 +707,14 @@
     "c1246793d50e9168810af592d7609ccb5a275f81947ac124944b79c640a12324",
     "b16c71def89810101e8f98c46a7b20c4ccb549e9e5be8fec78ef05796f07ac4d",
     "c12d8d75a8c709b432ea8dcb94ebffb961e303e5ceca1268bf2b54466b12d0dd",
-    "63b3d823c912e07cb120b94f66ce0029559c269c05f242869f757b7df2df3731"
+    "63b3d823c912e07cb120b94f66ce0029559c269c05f242869f757b7df2df3731",
+    "a0a17f5f2f38e5f62cf828f45036d96ff228bee73eadfc10d76da012aa97f775",
+    "1bf9e53c9b93f322b67bad44dd7bc503da25fa0b309912472e2140cbda9f45aa",
+    "4f4a14ce32591f0ac6c4e9edaba73fc7949dca762c118b558bbae5eaa0172dc5",
+    "adb57ec5418ab79979c5606fe4af777f11c10a0ef49362052555e3adbb27e153",
+    "97ca317b211b77f01799b5ef04d694948dae9af97fd17bc52a2bfa7ff2b6b90a",
+    "73a4fb4a8abcb7f31b92946d496cf953e73bb919594074490d3ecf1c7b817558",
+    "88eddf976d2276338fbaa740be6401aff8a6258538e4d446d0872cd5e12c0fbd"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -971,22 +978,26 @@
     "The end of freelance web development",
     "Nvidia Partners with SpaceX to Launch Datacenters into Space",
     "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-    "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65"
+    "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+    "Where to Stream 2026 Rockefeller Center Christmas Tree Lighting Live, Hosted by Cynthia Erivo",
+    "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
+    "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+    "Taylor Swift Explains Why She’s Yet to Release Her Wedding Photos",
+    "Why women over the age of 40 should consider taking creatine",
+    "Today’s News in a Nushell"
   ],
   "daily": {
-    "2026-12-02": {
-      "entertainment": 21,
-      "music": 20,
-      "gaming": 20,
-      "tech": 21,
-      "business": 11,
-      "nepal": 20,
-      "ai": 12,
-      "science": 20
+    "2026-12-03": {
+      "entertainment": 1,
+      "gaming": 1,
+      "tech": 1,
+      "music": 1,
+      "science": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-02",
-    "calls": 200
+    "date": "2026-12-03",
+    "calls": 8
   }
 }
