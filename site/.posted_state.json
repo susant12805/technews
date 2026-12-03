@@ -1030,10 +1030,13 @@
     "562f2373dd64fd79982747e5956e82b5b67bfdbd8d550c2e008b9d429279626d",
     "20d7a5244d46e95a277a12a43f6bad6da84bfe2dacc8ee97f5aee762fa1ecbc6",
     "1f5d1b939351be636a5ff2456a3a8eff1d931ede27c60607465dc3af55081870",
-    "fbdc7f5c84f2bb7d30fcd72714695c1700e28c09eb5b0daf5ada022d29d6d20a"
+    "fbdc7f5c84f2bb7d30fcd72714695c1700e28c09eb5b0daf5ada022d29d6d20a",
+    "eb42f1de36813442179595901f5b45d7d7e3ea51fdd9fd893eecaf437a7bc1b1",
+    "2108053113fff6889b63b8e1da6c79b3e6bb438f7d5f9770e301599f870ec8c2",
+    "e0d38fec211de3b488074265e1794e9b0f35a7cc9314cbb85aeee5cb559f6f05",
+    "94c632481170f1e9097b97ee311840e73bb4c63d18b81822dd1031b7c361b5de"
   ],
   "titles": [
-    "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
     "Erasmus for All workshop concludes in Kathmandu, promoting higher education opportunities for students with disabilities",
     "NEPSE gains 11.87 points to close at 2,628.51",
     "No one is guilty until proven: Home Minister Gurung",
@@ -1332,7 +1335,8 @@
     "Michelle Zauner Announces 2027 Book Tour for New Memoir",
     "State responsibility to ensure rights to PWD: Chair Oli",
     "Two intact royal tombs discovered in Guatemalan jungle",
-    "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing"
+    "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+    "Cognition reaches $78B valuation just 3 months after hitting $48B"
   ],
   "daily": {
     "2026-12-03": {
@@ -1342,12 +1346,12 @@
       "music": 19,
       "science": 19,
       "nepal": 19,
-      "business": 12,
+      "business": 13,
       "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 188
+    "calls": 190
   }
 }
