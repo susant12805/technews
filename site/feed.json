@@ -76,10 +76,11 @@
       "image": "https://media.pitchfork.com/photos/6b116be0534d653c69feeb54/master/pass/GettyImages-2296670321.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
       "source_title": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
-      "trend": 2,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "वाक्सह्याची र केभिन मोर्बीले नयाँ गीतमा «साउथ अन ३५» प्रस्तुत गर्दै",
-      "summary_ne": "नयाँ आमाबुवा बनेका उनीहरूले कालेब हेरोनको एचबीओ विशेष ‘मोडेल कमेडियन’ मा उक्त सांगीतिक ट्र्याक सार्वजनिक गरेका छन्।"
+      "summary_ne": "नयाँ आमाबुवा बनेका उनीहरूले कालेब हेरोनको एचबीओ विशेष ‘मोडेल कमेडियन’ मा उक्त सांगीतिक ट्र्याक सार्वजनिक गरेका छन्।",
+      "hot_since": "2026-12-03T15:45:23.131359+00:00"
     },
     {
       "id": "d84445ff7860f070bd4ab30399b4596a54fbb42610bbbf11377aa3a265a26e7e",
@@ -159,7 +160,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
       "source_title": "Building for two complementary modes of AI work",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "कृत्रिम बुद्धिमत्ता (AI) का दुई पूरक कार्यशैलीका लागि संरचना निर्माण",
+      "summary_ne": "एआई प्रणालीलाई कति अधिकार दिने भन्ने निर्णय गर्न, सबैभन्दा पहिले यो सोध्नुपर्छ कि प्रक्रियामा मानिसको संलग्नता हुँदा वास्तवमा नतिजामा सुधार हुन्छ वा हुँदैन। गार्टनरले सन् २०२९ सम्ममा एआईले साधारण ग्राहक सेवाका ८० प्रतिशत समस्याहरू समाधान गर्ने भविष्यवाणी गरेसँगै, धेरै कम्पनीहरूले सीमा कहाँ खिच्ने भनेर विचार गरिरहेका छन्..."
     },
     {
       "id": "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
