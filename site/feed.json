@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-03T14:15:38.646544+00:00",
+  "updated": "2026-12-03T14:25:33.169500+00:00",
   "posts": [
+    {
+      "id": "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
+      "created_at": "2026-12-03T14:25:33.169500+00:00",
+      "category": "ai",
+      "headline": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
+      "source_title": "Building for two complementary modes of AI work",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
+      "created_at": "2026-12-03T14:25:33.167668+00:00",
+      "category": "ai",
+      "headline": "Rethinking governance for artificial intelligence at scale",
+      "summary": "राम्रा डिजाइन सिद्धान्तहरूले सुझाव दिन्छन् कि अत्याधुनिक समाधानहरू प्रयोगकर्ताहरूका लागि अदृश्य र सहज रूपमा सञ्चालन हुनुपर्छ। यस प्रकारको सहज अनुभवको सुरुवात आधारभूत तहमै हुन्छ।",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
+      "source_title": "Rethinking governance for AI at scale",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
       "created_at": "2026-12-03T14:15:38.646544+00:00",
@@ -2428,38 +2456,6 @@
       "headline_ne": "ओराको ७५ मिलियन डलरको लगानीमा सेकुइया, इन्डेक्स र बेसेमरको साथ, लक्ष्य वेबलाई एआई एजेन्टहरूको लागि तयार पार्ने",
       "summary_ne": "स्थापना भएको छ महिनामै ४३५ मिलियन डलर मूल्य निर्धारण गरिएको ओराले गुगल, एन्थ्रोपिक र ओपनएआईसँग मिलेर एआई एजेन्ट अनुसन्धानमा काम गरिरहेको छ।",
       "hot_since": "2026-12-02T18:50:34.118884+00:00"
-    },
-    {
-      "id": "eb890834b9db8071e77c42b31dfd439751c7d9c4a03092395012c3d13938e790",
-      "created_at": "2026-12-02T13:05:22.809132+00:00",
-      "category": "ai",
-      "headline": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=eb890834b9db8071e77c42b31dfd439751c7d9c4a03092395012c3d13938e790",
-      "source_title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अम्बानीको जियोले एक्सेन्चरसँगको ४८० मिलियन डलरको साझेदारीमार्फत अमेरिकी कर्पोरेट एआई बजारलाई लक्ष्य गर्दै",
-      "summary_ne": "यस संयुक्त उद्यमले एआई उत्पादनहरू विकास र परीक्षण गर्न रिनरिएन्सका व्यवसायहरूको प्रयोग गर्नेछ भने ती उत्पादनहरू बिक्री गर्न एक्सेन्चरको विश्वव्यापी ग्राहक आधारलाई उपयोग गर्नेछ।"
-    },
-    {
-      "id": "a9378ddb05f35164422a2d87920890762020537f7d39468e784c61a26e7583f3",
-      "created_at": "2026-12-02T13:05:22.715773+00:00",
-      "category": "tech",
-      "headline": "Spotify Wrapped 2026 Launches Nine New Features",
-      "summary": "Spotify has introduced nine new features and refreshed several classic ones for its Wrapped 2026 release. The updated annual media-consumption recap features increased AI integration and a competitive element.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Spotify_26W_PR_Summary_Share.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a9378ddb05f35164422a2d87920890762020537f7d39468e784c61a26e7583f3",
-      "source_title": "Spotify Wrapped 2026 ships you with your favorite artists",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "स्पोटिफाइ र्याप्ड २०२६ ले ल्यायो नौ नयाँ फिचर",
-      "summary_ne": "स्पोटिफाइले आफ्नो र्याप्ड २०२६ को संस्करणका लागि नौवटा नयाँ फिचरहरू सार्वजनिक गर्नुका साथै केही पुराना फिचरहरूलाई पनि परिमार्जन गरेको छ। वार्षिक रूपमा आउने मिडिया-उपभोगसम्बन्धी यो अद्यावधिक गरिएको सारांशमा बढी कृत्रिम बौद्धिकता (AI) को प्रयोग र प्रतिस्पर्धात्मक तत्त्व समावेश गरिएको छ।"
     }
   ]
 }

@@ -892,11 +892,11 @@
     "b315fe1bbd1384932421adbe918434b2285b536c48818a4d8ead36a3e729dab3",
     "1dcbd09a855c17aef5a296e7474791cb89210a8ce9bdfd35a64e2094daa4668f",
     "73b5540fadc2d286a25f98840dfd6fca1040d1f0236b4f7293d9f09dd673482f",
-    "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c"
+    "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
+    "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
+    "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20"
   ],
   "titles": [
-    "Jensen Huang tells lawmakers he doesn't believe he gave sensitive information to alleged China spy",
-    "First 'Voltron' Trailer Officially Shows Henry Cavill Leading a Live-Action Sci-Fi Revival",
     "Blake Shelton-Inspired Restaurant Ole Red To Close Oklahoma Location",
     "Level-5 Announces New Professor Layton Game Set In Japan",
     "Dave Grohl, David Byrne Help LCD Soundsystem Celebrate 100th NYC Residency Show",
@@ -1194,7 +1194,9 @@
     "GTA 6 Does Right By The Queer Community, Except For When It Doesn’t",
     "Is encryption in danger and do we need to move fast to fix it?",
     "Cloudflare will be fully post-quantum in 2027",
-    "Can Ford democratize hands-free driving?"
+    "Can Ford democratize hands-free driving?",
+    "Rethinking governance for AI at scale",
+    "Building for two complementary modes of AI work"
   ],
   "daily": {
     "2026-12-03": {
@@ -1205,11 +1207,11 @@
       "science": 11,
       "nepal": 13,
       "business": 10,
-      "ai": 1
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 128
+    "calls": 129
   }
 }
