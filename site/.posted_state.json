@@ -1019,7 +1019,8 @@
     "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930",
     "bf91d5cf56f5b7076d42e61dbb697c33ac6fd81db983d6cbff6567b8e0b9bb10",
     "bd83d4b0f45a51b8ed6b6712e82dd27750c9c816e5b6551e8dbf5ed8d637d41e",
-    "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4"
+    "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
+    "822d6d5344cfd5b5c5b3c330665df2f32bc5d8f5be34a7965d4a7fcd059125a5"
   ],
   "titles": [
     "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -1337,6 +1338,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 184
+    "calls": 185
   }
 }
