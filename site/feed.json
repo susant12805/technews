@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T11:55:26.720317+00:00",
+  "updated": "2026-12-03T12:01:00.612137+00:00",
   "posts": [
+    {
+      "id": "aeb3d75f11ae59eade5ab14e121e68f04cbf830040425ee90ab28841a3ead5fd",
+      "created_at": "2026-12-03T12:01:00.612137+00:00",
+      "category": "tech",
+      "headline": "Microsoft's effort to position Windows as the ultimate Xbox destination",
+      "summary": "Microsoft previously stated its goal to make Windows the best place to play games. The company released Xbox handhelds marketed as a way to play all games, while hinting they represented the future of Xbox.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/verge-ally-x20-sean-hollister-1-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aeb3d75f11ae59eade5ab14e121e68f04cbf830040425ee90ab28841a3ead5fd",
+      "headline_ne": "विन्डोजलाई उत्कृष्ट एक्सबक्स गन्तव्य बनाउने माइक्रोसफ्टको प्रयास",
+      "summary_ne": "माइक्रोसफ्टले विन्डोजलाई गेम खेल्ने उत्कृष्ट स्थान बनाउने आफ्नो लक्ष्य बताएको थियो। कम्पनीले सबै गेमहरू खेल्न सकिने भन्दै एक्सबक्स ह्यान्डहेल्डहरू बजारमा ल्याएको थियो र ती यन्त्रहरूलाई एक्सबक्सको भविष्यको रूपमा संकेत गरेको थियो।",
+      "source_title": "2026 showed that Windows cannot be Xbox",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1a9955bd3dee1ca1bfdc784cde2dbbc813c316812d20385b18e80aa6bce24894",
       "created_at": "2026-12-03T11:55:26.720317+00:00",
@@ -2449,21 +2465,6 @@
       "hot": false,
       "headline_ne": "ओमाहादेखि युकुलेसम्म: अर्बपति बफेटलाई अति-धनीहरूबाट कुन कुराले अलग बनायो?",
       "summary_ne": "जीवन र व्यवसायप्रतिको सरल दृष्टिकोणले बफेटलाई वित्तीय जगत् र अति-धनीहरू दुवैमा आफ्ना समकक्षीहरूभन्दा अलग उभ्यायो।"
-    },
-    {
-      "id": "055d22012f22f68eac1fb1d430890db8ddf3991be26f2dd98c266e35d6ff1c1d",
-      "created_at": "2026-12-02T03:15:24.794212+00:00",
-      "category": "tech",
-      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "summary": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ https://news.ycombinator.com/item?id=50717614",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=055d22012f22f68eac1fb1d430890db8ddf3991be26f2dd98c266e35d6ff1c1d",
-      "source_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-02T03:15:24.794212+00:00"
     }
   ]
 }

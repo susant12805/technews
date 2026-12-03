@@ -867,10 +867,11 @@
     "1ce49a068a3216499e62f5f21f286c40b3db538c157f1a69839553e56d72935b",
     "d2b520b083d610192b255612b6999e0f78a0825cb6cab5ec19de72d78749b186",
     "1a9955bd3dee1ca1bfdc784cde2dbbc813c316812d20385b18e80aa6bce24894",
-    "490867a450197f2b7e85e2def4fddeedc37b9a62b9bfc911e5db27bcca6ec8fc"
+    "490867a450197f2b7e85e2def4fddeedc37b9a62b9bfc911e5db27bcca6ec8fc",
+    "c9c8e260a1db75d8d0fac3e1d9c93708781e6aeb9dc76cb4fc7f14e816ceb79b",
+    "aeb3d75f11ae59eade5ab14e121e68f04cbf830040425ee90ab28841a3ead5fd"
   ],
   "titles": [
-    "Valve cancels indie game showcase amid a deluge of AI slop",
     "Pioneering European Microdrama Platform SNÄXX Goes Live",
     "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
     "Jimmy Mulville Becoming Exec Chairman At Hat Trick",
@@ -1169,13 +1170,14 @@
     "Blueface Reportedly Arrested In Los Angeles Following Domestic Violence Incident",
     "‘Ted Lasso’ Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company’s ‘Richard II’",
     "Some Of Japan’s Most Respected Developers Share Their Favorite Indie Games Of 2026",
-    "Anatomy of an AI Kill Chain"
+    "Anatomy of an AI Kill Chain",
+    "2026 showed that Windows cannot be Xbox"
   ],
   "daily": {
     "2026-12-03": {
       "entertainment": 11,
       "gaming": 11,
-      "tech": 9,
+      "tech": 10,
       "music": 11,
       "science": 10,
       "nepal": 11,
@@ -1185,6 +1187,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 108
+    "calls": 109
   }
 }
