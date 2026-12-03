@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T16:01:01.751355+00:00",
+  "updated": "2026-12-03T16:31:40.189956+00:00",
   "posts": [
+    {
+      "id": "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
+      "created_at": "2026-12-03T16:31:40.189956+00:00",
+      "category": "ai",
+      "headline": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
+      "source_title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b2554afc15fde00eea3417bc794fb7bfbe9edf42553ee9e3bcf5ea159af0942d",
       "created_at": "2026-12-03T16:01:01.751355+00:00",
@@ -2428,22 +2442,6 @@
       "headline_ne": "एआई सफ्टवेयर फ्याक्ट्रीहरूलाई अझै पनि मानवीय सहयोग आवश्यक पर्छ: सोनारका सीईओ तारिक शौकत",
       "summary_ne": "सोनारका सीईओ तारिक शौकतले कोडिङ एजेन्टसँग सही जानकारी र सही सन्दर्भ छ भन्ने सुनिश्चित गर्न कम्तीमा पनि निकट भविष्यका लागि मानिसहरूको ठूलो भूमिका रहने बताएका छन्।",
       "hot_since": "2026-12-03T07:20:32.500451+00:00"
-    },
-    {
-      "id": "0a4c3f0a4a6fbfb1178d3019585f9a208451385ca63605e10863f966f951c199",
-      "created_at": "2026-12-02T17:10:31.734937+00:00",
-      "category": "science",
-      "headline": "Building nanowires that conduct better as they get thinner",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance, according to a recent scientific report.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0a4c3f0a4a6fbfb1178d3019585f9a208451385ca63605e10863f966f951c199",
-      "headline_ne": "साँघुरा हुँदा राम्रो चालकता भएका नानोटारहरूको निर्माण",
-      "summary_ne": "वैज्ञानिक प्रतिवेदन अनुसार ट्रान्जिस्टरहरूबीचको तार जडान चिपको कार्यसम्पादनमा प्रमुख अवरोध हो।",
-      "source_title": "Building nanowires that conduct better as they get thinner",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
