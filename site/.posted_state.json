@@ -968,7 +968,8 @@
     "6f60fb9bd072ceda25c02f903535c18b3f5ddcdc4eea82bfa564bbd7a3f9a79a",
     "1ec849340ce24e62c43076d525c19eb6a55936a65450274f5ab45d43f2742301",
     "cc81c93ee0e11daafa7c40678070a4b725ac0f52e6c6cd1bf1f1247d585d4bc6",
-    "0650c97d517b76a097b989c26457e41bf0e958ad05f9fa098c61bd365fdf1109"
+    "0650c97d517b76a097b989c26457e41bf0e958ad05f9fa098c61bd365fdf1109",
+    "35bd35e294e13b8f682697d8fabb1b3468d861d0979dde1bd8e5a9ad372d85c0"
   ],
   "titles": [
     "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
@@ -1286,6 +1287,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 159
+    "calls": 160
   }
 }
