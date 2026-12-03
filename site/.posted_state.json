@@ -990,15 +990,17 @@
     "7ea0c53b09879a1e5f6b5e1620693bc930c56545e8c84f5f80b95703c4e972c0",
     "55030b065ad739598c59a3452301cd883e30c7da20036adc86e1ffec6f88850f",
     "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
-    "601cb41c91f1e2dcaf56ffec2a8c56a4e4f2c39068f4800b2e453b3eabf27b25"
+    "601cb41c91f1e2dcaf56ffec2a8c56a4e4f2c39068f4800b2e453b3eabf27b25",
+    "39de28f56f1be63ea69fd285b5bc11500869701b33e45d7707241997badff709",
+    "80e078d7e4ac237ed4a5a215853e7e49d11d044a7405b918616c2b11c9afb378",
+    "b82ab085c9879b3fb6347a0436b3c0d8db543f72ad29aa83d5c5af6e9e5ac4ee",
+    "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
+    "79fc69a2b85ebff68e0986b8e8f64dfade4fb9a5052a1d6ff5bf7664bbc9ef21",
+    "fa2f233726936d330516406b88d3c1d15a33fa88d7a782c0f860f5fdbdb67317",
+    "a4a18a83db8d3bcf9ba9611469ce9867f6235f99762b0a51a98ed762fad72226",
+    "aa55be46e5b7723deae47bc58c9173e55c497211ebfd53f46e85e269bcddc291"
   ],
   "titles": [
-    "Court extends remand of Inam Sapkota and two others by seven days",
-    "SAARC secretary general Topgay pays courtesy call on Foreign Minister Khanal",
-    "Former PM Deuba reiterates commitment to democracy",
-    "Inam Sapkota taken to court for extension of custody",
-    "Nepal-India Relations Reset and the Need for an Indian Pivot",
-    "Converting American Sign Language into text is coming to more Android devices",
     "The great atom debate has been raging since ancient Greece",
     "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
     "NC will not seek change of govt before five-year term: NC President Gagan Thapa",
@@ -1292,22 +1294,28 @@
     "I Am Artemis: Patricia Ortiz",
     "How we measure alignment",
     "China seeks to regulate relationships between humans and robots",
-    "Pillsbury is rethinking access to its collective legal knowledge"
+    "Pillsbury is rethinking access to its collective legal knowledge",
+    "Activision Acquires Methodical Games to Develop Next ‘Halo’",
+    "Olivia Rodrigo Is Already Planning Her Next Album — But First, She Has Her Eyes on the ‘Glee’ Reboot",
+    "Arc Raiders Gets Surprise Dropped on Xbox Game Pass",
+    "Introducing MiniMax M4",
+    "NEPSE falls 6.70 points as trading turnover declines; banking stocks gain",
+    "Oldest evidence of humans relocating animals found on remote island"
   ],
   "daily": {
     "2026-12-03": {
-      "entertainment": 17,
-      "gaming": 17,
-      "tech": 17,
-      "music": 17,
-      "science": 17,
-      "nepal": 17,
+      "entertainment": 18,
+      "gaming": 18,
+      "tech": 18,
+      "music": 18,
+      "science": 18,
+      "nepal": 18,
       "business": 11,
       "ai": 12
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 170
+    "calls": 171
   }
 }
