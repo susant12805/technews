@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-03T00:15:37.004795+00:00",
+  "updated": "2026-12-03T00:20:30.719251+00:00",
   "posts": [
+    {
+      "id": "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
+      "created_at": "2026-12-03T00:20:30.719251+00:00",
+      "category": "ai",
+      "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
+      "source_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "0497ee4ffb01c38f0d90e290f01dbbd04fc87363bac67fd43eb15878f26f62e3",
+      "created_at": "2026-12-03T00:20:30.464724+00:00",
+      "category": "science",
+      "headline": "Wegovy to be available on NHS for severe liver disease",
+      "summary": "जिएलपी-१ औषधि Wegovy (semaglutide) सन् २०२७ मा बेलायतको नेशनल हेल्थ सर्भिसमा उपलब्ध हुनेछ। यो कलेजोको बोसोसम्बन्धी गम्भीर रोगका बिरामीहरूका लागि उपलब्ध गराइनेछ।",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322792059.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0497ee4ffb01c38f0d90e290f01dbbd04fc87363bac67fd43eb15878f26f62e3",
+      "source_title": "Wegovy will be available on the NHS for severe liver disease next year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e8e679ef89a883b32474445a38460a4aaf19f0beeba60d893d718d22d9aee42a",
       "created_at": "2026-12-03T00:15:37.004795+00:00",
@@ -2374,35 +2402,6 @@
       "source_title": "How To See GTA 6′s Hottest Sex Scenes",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "b1359ed6f105f35200610c7f0ceae3fd323ec38e2e376c2f2eebd472caf33408",
-      "created_at": "2026-12-02T00:05:25.082009+00:00",
-      "category": "music",
-      "headline": "Dolly Parton Looms Large Over Thanksgiving Weekend, Thanks to U2 Halftime & Soul Train Awards Duet",
-      "summary": "On the new Pop Shop Podcast , we're reviewing a jam-packed weekend of entertainment, including 4 halftime shows & a postponed parade.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/media/podcasts/dolly-parton-u2-halftime-soul-train-awards-pop-shop-podcast-1236392131/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b1359ed6f105f35200610c7f0ceae3fd323ec38e2e376c2f2eebd472caf33408",
-      "source_title": "Dolly Parton Looms Large Over Thanksgiving Weekend, Thanks to U2 Halftime & Soul Train Awards Duet",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "369048d119a7204346f603e80c72dc07162dd602d6ead76631c7cbb1c973c28e",
-      "created_at": "2026-12-02T00:05:25.079919+00:00",
-      "category": "music",
-      "headline": "Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
-      "summary": "The guitarist, alongside bandmate Peter Cox, crafted hits like “King of Wishful Thinking\"",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/richard-drummie-go-west-dead-obituary-1235667425/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Richard-Drummie-obit.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=369048d119a7204346f603e80c72dc07162dd602d6ead76631c7cbb1c973c28e",
-      "source_title": "Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-02T05:00:34.395165+00:00"
     }
   ]
 }

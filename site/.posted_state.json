@@ -722,7 +722,9 @@
     "e7398d2446d88f07c83bc277d526ecb80e4b5c233c2d94247bbd8d2c82174077",
     "4a80089923cdaa703532754b1faba7fd5f1beacc535e70bbdbbe91f97b9a6067",
     "78a83ab7c37e593d6790f0b17e1dc486b152fabeb977b0c06b50cfab534b9805",
-    "e8e679ef89a883b32474445a38460a4aaf19f0beeba60d893d718d22d9aee42a"
+    "e8e679ef89a883b32474445a38460a4aaf19f0beeba60d893d718d22d9aee42a",
+    "0497ee4ffb01c38f0d90e290f01dbbd04fc87363bac67fd43eb15878f26f62e3",
+    "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -999,7 +1001,9 @@
     "Thief: The Dark Project Remastered review",
     "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
     "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
-    "'It used to be against my morals': The young defence entrepreneurs"
+    "'It used to be against my morals': The young defence entrepreneurs",
+    "Wegovy will be available on the NHS for severe liver disease next year",
+    "How Leave a Nest’s CIO caught an outdated slide with his dot"
   ],
   "daily": {
     "2026-12-03": {
@@ -1007,13 +1011,14 @@
       "gaming": 2,
       "tech": 2,
       "music": 2,
-      "science": 1,
+      "science": 2,
       "nepal": 2,
-      "business": 2
+      "business": 2,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 11
+    "calls": 12
   }
 }
