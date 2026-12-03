@@ -714,7 +714,8 @@
     "adb57ec5418ab79979c5606fe4af777f11c10a0ef49362052555e3adbb27e153",
     "97ca317b211b77f01799b5ef04d694948dae9af97fd17bc52a2bfa7ff2b6b90a",
     "73a4fb4a8abcb7f31b92946d496cf953e73bb919594074490d3ecf1c7b817558",
-    "88eddf976d2276338fbaa740be6401aff8a6258538e4d446d0872cd5e12c0fbd"
+    "88eddf976d2276338fbaa740be6401aff8a6258538e4d446d0872cd5e12c0fbd",
+    "634b84fb2918497830014a80ae03713d7883ee35bd4eed347a34a4349187fef1"
   ],
   "titles": [
     "All active Escape From Tarkov codes and rewards",
@@ -984,7 +985,8 @@
     "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
     "Taylor Swift Explains Why She’s Yet to Release Her Wedding Photos",
     "Why women over the age of 40 should consider taking creatine",
-    "Today’s News in a Nushell"
+    "Today’s News in a Nushell",
+    "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility"
   ],
   "daily": {
     "2026-12-03": {
@@ -993,11 +995,12 @@
       "tech": 1,
       "music": 1,
       "science": 1,
-      "nepal": 1
+      "nepal": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 8
+    "calls": 10
   }
 }

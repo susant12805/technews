@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-03T00:00:47.870712+00:00",
+  "updated": "2026-12-03T00:05:30.776659+00:00",
   "posts": [
+    {
+      "id": "634b84fb2918497830014a80ae03713d7883ee35bd4eed347a34a4349187fef1",
+      "created_at": "2026-12-03T00:05:30.776659+00:00",
+      "category": "business",
+      "headline": "Made in Chelsea star Jamie Laing discusses building credibility",
+      "summary": "कन्डी किटेन्सका संस्थापक जेमी लेङ्गले विश्वसनीयता प्राप्त गर्न लामो समय लागेको र सर्टकट लिने लागतबारे कुरा गरे। उनले व्यक्तिगत ब्रान्ड निर्माण गर्ने प्रक्रियाको बारेमा पनि चर्चा गरे।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49cb/live/2d3ac9f0-ee83-11f1-a647-5d854ff6b6ff.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=634b84fb2918497830014a80ae03713d7883ee35bd4eed347a34a4349187fef1",
+      "source_title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "trend": 0,
+      "hot": false,
+      "headline_ne": "‘मेड इन चेल्सी’ का स्टार जेमी लेङ्गले विश्वसनीयता निर्माण गर्नेबारे कुरा गरे",
+      "summary_ne": "कन्डी किटेन्सका संस्थापक जेमी लेङ्गले विश्वसनीयता प्राप्त गर्न लामो समय लागेको र सर्टकट लिने लागतबारे कुरा गरे। उनले व्यक्तिगत ब्रान्ड निर्माण गर्ने प्रक्रियाको बारेमा पनि चर्चा गरे।"
+    },
     {
       "id": "88eddf976d2276338fbaa740be6401aff8a6258538e4d446d0872cd5e12c0fbd",
       "created_at": "2026-12-03T00:00:47.870712+00:00",
@@ -2386,21 +2402,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-02T00:00:59.646648+00:00"
-    },
-    {
-      "id": "cc56e5d7a973e2a2b231ae4a08343341464c1ce3b039568aef5ba59e071fe3af",
-      "created_at": "2026-12-02T00:00:59.645438+00:00",
-      "category": "music",
-      "headline": "Snail Mail Sets 2027 North American Tour",
-      "summary": "The jaunt is in further support of Lindsey Jordan’s latest album, Ricochet. Snail Mail Sets 2027 North American Tour Eddie Fu",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/snail-mail-2027-tour-dates/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/snail-mail-2027-north-american-tour-dates.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cc56e5d7a973e2a2b231ae4a08343341464c1ce3b039568aef5ba59e071fe3af",
-      "source_title": "Snail Mail Sets 2027 North American Tour",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-02T00:00:59.645438+00:00"
     }
   ]
 }
