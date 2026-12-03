@@ -931,10 +931,11 @@
     "11e832a1220d27d186b4e57bbd36db82e6641a8f79af544d8cad25eaa548eb70",
     "af7d87b72a07ad066cee24630e19f8dec1a54b91c42f159b113bf4dbfb74ef01",
     "8f654bdc343f0f6db83d5b0b1e525f7621493329e6d570bd0a7631494e38dca0",
-    "ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9"
+    "ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9",
+    "2b95541b375908ca2c21c565ce96ee740bf866c6c5d42973084dc375a5bec7dd",
+    "c3acc5dacdc840ae88a22b130c4b3d5ace4d257670d9305748cf4eb828a80822"
   ],
   "titles": [
-    "Xbox finds a way forward for its Blade game and Arkane",
     "OpenAI and AWS expand partnership at re:Invent",
     "Hubble Spots Sea of Stars",
     "Google expands its tools for publishers as search traffic dries up",
@@ -1233,7 +1234,8 @@
     "What are the different ways that AI could break encryption?",
     "Connie Britton to Chair Canneseries Jury (EXCLUSIVE)",
     "Fallout 76 Is Now Completely Free to Play for a Limited Time",
-    "Bitcoin prices plunge after warnings of AI cryptography risks"
+    "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "Warren tears into Nvidia’s Huang over China chip sales and Trump ties"
   ],
   "daily": {
     "2026-12-03": {
@@ -1244,7 +1246,7 @@
       "science": 13,
       "nepal": 15,
       "business": 10,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {
