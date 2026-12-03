@@ -1048,7 +1048,8 @@
     "a2c4f8d12d11ba7d1c09881a56b968d72cb49e57850fe67b839206b67aa93438",
     "00376fe7f7d1e42e5089fe6b3f578fd6cfec90db6580f404c85fe0dde7435072",
     "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
-    "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71"
+    "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
+    "3c957b4b80ed4b88dd491c792aa772bebd8ddc9845430eb9155cd29d81026ab0"
   ],
   "titles": [
     "Google reportedly plans to ‘fundamentally shift’ Search with AI",
@@ -1366,6 +1367,6 @@
   },
   "llm": {
     "date": "2026-12-03",
-    "calls": 196
+    "calls": 197
   }
 }
