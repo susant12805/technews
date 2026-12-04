@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T16:25:24.448378+00:00",
+  "updated": "2026-12-04T16:40:35.543887+00:00",
   "posts": [
+    {
+      "id": "05924acc0a26bd617ac304700b4c8b901c9677e0e2241e0eae33e34441dd8920",
+      "created_at": "2026-12-04T16:40:35.543887+00:00",
+      "category": "music",
+      "headline": "The Distillers Announce First New Album in 24 Years",
+      "summary": "Brody Dalle's punk band The Distillers will release their upcoming album, Prey, on February 12 as part of the 2026 music comebacks.",
+      "source_name": "RSS: News",
+      "source_url": "https://pitchfork.com/story/the-distillers-unveil-first-album-in-24-years/",
+      "image": "https://media.pitchfork.com/photos/6b12d371c0c934ee308768ce/master/pass/Distillers-Brody-Dalle.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=05924acc0a26bd617ac304700b4c8b901c9677e0e2241e0eae33e34441dd8920",
+      "headline_ne": "द डिस्टिलर्सले २४ वर्षमा पहिलो नयाँ एल्बम घोषणा गर्‍यो",
+      "summary_ne": "ब्रोडी डालेले नेतृत्व गरेको पङ्क ब्यान्ड द डिस्टिलर्सले फेब्रुअरी १२ मा 'प्रे' नामक आफ्नो आगामी एल्बम सार्वजनिक गर्ने भएको छ।",
+      "source_title": "The Distillers Unveil First Album in 24 Years",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-04T16:40:35.543887+00:00"
+    },
     {
       "id": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
       "created_at": "2026-12-04T16:25:24.448378+00:00",
@@ -2432,22 +2449,6 @@
       "headline_ne": "सेन वारेनले चीनमा चिप बिक्री र ट्रम्पसँगको सम्बन्धलाई लिएर एनभिडियाका सीईओ हुआङको आलोचना गरिन्",
       "summary_ne": "एन्भिडियाका सीईओ जेन्सेन हुआङले चीनमा चिप बिक्री गरेको, कथित रूपमा धोका दिएको र ट्रम्प प्रशासनसँग सम्बन्ध राखेको भन्दै सिनेटर एलिजाबेथ वारेनले उनको कडा आलोचना गरेकी छिन्। उनले यो विवादलाई राष्ट्रिय सुरक्षा र राजनीतिक भ्रष्टाचारको काण्डको रूपमा चित्रण गरेकी छिन्।",
       "hot_since": "2026-12-04T14:35:23.141793+00:00"
-    },
-    {
-      "id": "ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9",
-      "created_at": "2026-12-03T15:50:58.370491+00:00",
-      "category": "tech",
-      "headline": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9",
-      "source_title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कृत्रिम बौद्धिकता (एआई) का क्रिप्टोग्राफी जोखिमसम्बन्धी चेतावनीपछि बिटक्वाइनको मूल्यमा भारी गिरावट",
-      "summary_ne": "अमेजन, एन्थ्रोपिक, एप्पल, गुगल, ओपनएआई, माइक्रोसफ्ट, क्लाउडफ्लेयर र ओरकलले खुलाइएका छैनन् एआई सुरक्षा जोखिमहरूका बीच पोस्ट-क्वान्टम क्रिप्टोग्राफी प्रणालीमा जान सरकारी मार्गदर्शनलाई समर्थन गर्ने घोषणा गरेपछि बिटक्वाइनको मूल्य दुई वर्षकै न्यून विन्दुमा झरेको छ। बिहीबार बिटक्वाइनको मूल्यमा गिरावट आएको हो।"
     }
   ]
 }
