@@ -1328,15 +1328,17 @@
     "1810fbfb37b830e4fb35e6a1ff524cc8072625a6c3adea53f1f9e26cce22f9c1",
     "6603fb0782e1d654c72e231b0c32840c28e965656212cba7b94748d0fcbf783b",
     "4914790d28b5971998fa1aae50d06f9ad41b0de38cf227e931388b5bbea330a0",
-    "a41b47309b24b5ddd2a1be89a5355750d6823fe0c3ae8a73726f906bbc441d4e"
+    "a41b47309b24b5ddd2a1be89a5355750d6823fe0c3ae8a73726f906bbc441d4e",
+    "f741c9de6840a39126711d3ab25f3cdd0fc5414b45ecd082749ee2a2c04a94e1",
+    "859dbe43041f1f0f6b1e9ca654f01b6c92531e6d5201ea5a2639c228822f9027",
+    "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
+    "f737ad1974f2826d011f8f6f25c1b59c89169d9724805c72676d5e421cc7da7a",
+    "1132b84e2fc43dc67c82a8624f32d00a256a67dd832a6f35822e42f13d143391",
+    "863f5fdeb6fc7c781012226839d5a1d138f81ec3e930fef5044ab80ee742134c",
+    "2da4d431d11f709959d566c8082748a1b123eb891b55488d819350c100ecb0a8",
+    "ddd30fee48f41ee24c937e0f24b36f98fec23f095bcb936fe7aa6d41f8bc6d7a"
   ],
   "titles": [
-    "Foreign Secretary urges ambassadors to prioritise national interests",
-    "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
-    "Want to do your own peptide research? There’s a data problem",
-    "What is the world actually like, if what we see is just our brain’s interpretations? part 4",
-    "Is the order of mathematical operations, given the acronym BODMAS, universal or does it break down in the quantum world?",
-    "What will AI’s powers of prediction do to our understanding of science?",
     "Maceo Parker, Saxophonist Who Served as James Brown’s Longtime Foil and a Prince Sideman, Dies at 71",
     "Slayyyter Announces North America & Europe Arena Dates for Wor$t Man in the World Tour",
     "Prime Minister Shah inaugurates 10th National Games in Surkhet",
@@ -1630,22 +1632,28 @@
     "Marvel’s Wolverine Officially Gets Huge Update That Overhauls Combat",
     "Robot dogs and drones win DARPA's disaster triage challenge",
     "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-    "State pension and child maintenance sites back online after cyber-attack"
+    "State pension and child maintenance sites back online after cyber-attack",
+    "Marathon Fans Can’t Believe How Dramatically The Game Is About To Change",
+    "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "Elisabeth Moss Set for Lead Role in Peacock Limited Series ‘The Break-In’",
+    "Happy 25th Birthday, Music Streaming: A Tribute to the Service That Started It All (Guest Column)",
+    "Artemis III Crew Inspects Orion",
+    "Good governance key to meeting public expectations: Lamichhane"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 17,
-      "entertainment": 17,
-      "gaming": 17,
-      "music": 17,
-      "science": 17,
-      "nepal": 17,
+      "tech": 18,
+      "entertainment": 18,
+      "gaming": 18,
+      "music": 18,
+      "science": 18,
+      "nepal": 18,
       "business": 12,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 170
+    "calls": 171
   }
 }
