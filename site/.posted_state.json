@@ -1265,10 +1265,11 @@
     "d12a42d21cdf6e1c7517676e7af90ee7915bf0de1f5ade59169106d180e7e453",
     "a8455de1be30d6bc5fa4a17d3f87a348aff80dbe2269e3b3b39645c48e38a313",
     "956687893775674eef0250d0b2fb5f908fea371603420cece9bc1d9e68121726",
-    "c2b076fcd4c63414c92aa96cb027bae798dea89ca84a9d05ec640ca56933b448"
+    "c2b076fcd4c63414c92aa96cb027bae798dea89ca84a9d05ec640ca56933b448",
+    "6606671607f73797e9b9b8f8d50548b4ac6e0d73b876bd7f88d452b1018aee4c",
+    "08d8e5f8e69a683d189abb827d5ab5edb30d11f20bee62bbe33990e5f2f2f3b3"
   ],
   "titles": [
-    "OpenAI just dropped the cost of Dots by $80 a month",
     "OpenAI rolls out Dots agent to ChatGPT Plus",
     "The tech that defined 2026, according to Verge Staff",
     "Objections to \"AI\"",
@@ -1567,7 +1568,8 @@
     "Tim Cunningham, ‘Cheers’ Bar Patron, Dies at 80",
     "Xtreme Free Fire Nepal",
     "Dressmaker review",
-    "DoorDash systems were hacked using ‘automated AI tools’"
+    "DoorDash systems were hacked using ‘automated AI tools’",
+    "Your gut microbiome may be unique enough to single you out in a crowd"
   ],
   "daily": {
     "2026-12-04": {
@@ -1575,7 +1577,7 @@
       "entertainment": 14,
       "gaming": 14,
       "music": 14,
-      "science": 12,
+      "science": 13,
       "nepal": 14,
       "business": 9,
       "ai": 3
@@ -1583,6 +1585,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 133
+    "calls": 134
   }
 }

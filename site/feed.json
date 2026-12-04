@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T14:40:30.150676+00:00",
+  "updated": "2026-12-04T15:01:01.635241+00:00",
   "posts": [
+    {
+      "id": "6606671607f73797e9b9b8f8d50548b4ac6e0d73b876bd7f88d452b1018aee4c",
+      "created_at": "2026-12-04T15:01:01.635241+00:00",
+      "category": "science",
+      "headline": "Gut microbiomes are unique enough to identify individuals, study finds",
+      "summary": "A study of nearly 500 people found that separate stool samples revealing gut microbial signatures could almost always be matched to the same individual. This suggests that a person's gut microbiome is unique enough to single them out.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602609-your-gut-microbiome-may-be-unique-enough-to-single-you-out-in-a-crowd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322941689.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6606671607f73797e9b9b8f8d50548b4ac6e0d73b876bd7f88d452b1018aee4c",
+      "headline_ne": "मानिसको पिठ्युँको माइक्रोबायोम उनीहरूलाई पहिचान गर्न पर्याप्त अद्वितीय हुन सक्ने अध्ययनको निष्कर्ष",
+      "summary_ne": "लगभग ५०० मानिसहरूमा गरिएको एक अध्ययनमा अलग-अलग दिसाका नमुनाहरूले देखाएको पेटको माइक्रोबियल हस्ताक्षरलाई लगभग सधैँ उही व्यक्तिसँग मिलाइएको पाइएको छ। यसले व्यक्तिको पेटको माइक्रोबायोम उसलाई छुट्टै पहिचान दिनका लागि पर्याप्त अद्वितीय हुने सुझाव दिन्छ।",
+      "source_title": "Your gut microbiome may be unique enough to single you out in a crowd",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c2b076fcd4c63414c92aa96cb027bae798dea89ca84a9d05ec640ca56933b448",
       "created_at": "2026-12-04T14:40:30.150676+00:00",
@@ -2425,23 +2441,6 @@
       "headline_ne": "गेम इन्फर्मर भल्ट लिलामीको मूल्य इबेद्वारा १० करोड डलरमा सीमित, पूर्व कर्मचारीहरूले भने– ‘हामीलाई नै फिर्ता दिनुहोस् वा दान गर्नुहोस्’",
       "summary_ne": "यस सङ्ग्रहमा भिडियो गेम उद्योगको इतिहाससँग जोडिएका अनमोल सामग्रीहरू समावेश छन्।",
       "hot_since": "2026-12-03T20:35:21.438790+00:00"
-    },
-    {
-      "id": "9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
-      "created_at": "2026-12-03T14:40:31.401157+00:00",
-      "category": "music",
-      "headline": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
-      "summary": "The new parents debuted the track on Caleb Hearon’s HBO special Model Comedian",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/waxahatchee-and-kevin-morby-head-south-on-95-on-new-song/",
-      "image": "https://media.pitchfork.com/photos/6b116be0534d653c69feeb54/master/pass/GettyImages-2296670321.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
-      "source_title": "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "वाक्सह्याची र केभिन मोर्बीले नयाँ गीतमा «साउथ अन ३५» प्रस्तुत गर्दै",
-      "summary_ne": "नयाँ आमाबुवा बनेका उनीहरूले कालेब हेरोनको एचबीओ विशेष ‘मोडेल कमेडियन’ मा उक्त सांगीतिक ट्र्याक सार्वजनिक गरेका छन्।",
-      "hot_since": "2026-12-03T15:45:23.131359+00:00"
     }
   ]
 }
