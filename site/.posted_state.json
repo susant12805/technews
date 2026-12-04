@@ -1123,7 +1123,8 @@
     "94bcc8641b1b8f6ddf04f86bb3b3d3d627096b31e88755cba2eb1d700baaf8f8",
     "d592c6776e6118f2e266468dc256183c9673b1a355d84f64c4338f089436fd6f",
     "479aad624a0c93775df344964a17a634475ed1ff97360cab49b8bf453acf18b4",
-    "5fad11023c32587961e301aded9afc2f63da4608b1a570312d9b6881b5bbdf38"
+    "5fad11023c32587961e301aded9afc2f63da4608b1a570312d9b6881b5bbdf38",
+    "92ff906ea985f02568b3f0e7780e076da14ec8e44edbcd2736849bbbf16a16a9"
   ],
   "titles": [
     "Sound Designer Johnnie Burn On Cracking The Right Noise For ‘Tuner’",
@@ -1441,6 +1442,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 42
+    "calls": 43
   }
 }
