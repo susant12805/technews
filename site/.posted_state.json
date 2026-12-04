@@ -1226,14 +1226,14 @@
     "e25ea806c60630d8ac4e2552134cd270cdd503a2a5f17c854d700528512960dd",
     "1fb980348f339e898fd6fed2600b7179ed154c263b39f9afbb8517cce4c5c83e",
     "ccbab6739956d5095855809dc6ae37806f80bc2da21f9bbc3c30a6392c938703",
-    "fba5040adb77a33e3cc36954a677a388d0859b397e3dbe145d85844c6058fa59"
+    "fba5040adb77a33e3cc36954a677a388d0859b397e3dbe145d85844c6058fa59",
+    "36f95336ec98857ec219d8f965190ef92634ea359b9a4d45b0242217c3fcdfe0",
+    "ba6e84b552ffe31772409d81656d3a0af1cccfe1b90030b5ea449cb4cff6b4ba",
+    "d592d0856c962dbcb8a8fada7f5288df5fad5b05ab91d6f03d4650bdfb7484a2",
+    "9f8b2ff6d6223842ce52339b766ad3c0bba6fd3f5cd6fbb8a4779cdd04dde5c7",
+    "b98a165271619bd786e86d584f22c868067ea7915345c14ca1bc0a36dab7e698"
   ],
   "titles": [
-    "Vital Economic Package",
-    "Rising cybercrime highlights need for stronger online protection",
-    "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich",
-    "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
     "Shades of Autumn and Winter in Japan",
     "The Gaia space telescope has made an extraordinary map of our galaxy",
     "Code-driven AI illustrations are more useful than images from image models",
@@ -1528,22 +1528,27 @@
     "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
     "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
     "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
-    "Hydrogen planes could avoid contrails as well as CO2 emissions"
+    "Hydrogen planes could avoid contrails as well as CO2 emissions",
+    "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
+    "Intellectual Debt After Generative AI",
+    "Minister Timilsina urges RSS to focus on ensuring its news services more effective",
+    "‘The Violinist’ & ‘Raahk’ Win At Asian Academy Creative Awards",
+    "Chris Columbus Says J.K. Rowling’s Anti-Trans Activism Has “Slightly Tainted” His Harry Potter Memories"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 11,
-      "entertainment": 11,
-      "gaming": 11,
-      "music": 11,
+      "tech": 12,
+      "entertainment": 12,
+      "gaming": 12,
+      "music": 12,
       "science": 8,
-      "nepal": 11,
+      "nepal": 12,
       "business": 7,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 110
+    "calls": 111
   }
 }
