@@ -1094,14 +1094,14 @@
     "3a20649658208c817bb6d496a863fe0b98706caafb4679d39ab35c99d085d266",
     "1b5b5018867965c5975a590ed0409349b3fb00da1aaf390277b9752cce976573",
     "53b7ecd1df683dad4a7aedf0b789128c0f52661b8fda2dc9910cc0023e35ea66",
-    "b1a20e5e8c05cf008e186c9d6c795fafe1a6e6f625aa0cb2351d510e5be359ba"
+    "b1a20e5e8c05cf008e186c9d6c795fafe1a6e6f625aa0cb2351d510e5be359ba",
+    "06ce48c0daf7cfd6c129a5208bd191db852fb4ad9140d9f9db7951383a7c8819",
+    "088be41d99e06b8b05880386f51ce7c336baeb048574041648c2c9d0e7f83a10",
+    "47d7f1d525613ed0fbd462ef272e84bf76549b05b62b186a7df1d3dae9052768",
+    "51890392d81878dbaf09e541b4d524a2b68231515f779161c05068ef2c987808",
+    "1c6f8ebd7a920be919ceb386257c0401294bb46f4c19c3169b3c40a80ce42b2f"
   ],
   "titles": [
-    "How To See GTA 6′s Hottest Sex Scenes",
-    "I Didn’t Know How Much I Wanted To Play Another Animal Well Until I Tried This Adorable Puzzle Adventure",
-    "Versant Chairman David Novak Resigns for ‘Personal Health Reasons’",
-    "‘The Gilded Age’ Shakes Up Showrunner Ranks: Davita Scarlett Elevated To Co-Showrunner For Season 5, Sonja Warfield Remains EP On HBO Series",
-    "Signed: Jill Scott Inks With IAG on Heels of Grammy Nods; blackbear Heats Up at Mercury",
     "Congress passed a giant infrastructure bill",
     "Demi Lovato Says 2018 Overdose Made Her ‘So Humbled & So Appreciative’ of Every Opportunity Since",
     "Jensen Huang’s congressional gauntlet is just getting started",
@@ -1396,22 +1396,27 @@
     "Why people see totally different social media comments",
     "Three pairs of scissors? How to win at Secret Santa gifting",
     "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate"
+    "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "The NSA's six steps to prepare for post-quantum cryptography",
+    "Nepal set for World Cup Qualifier Playoff challenge",
+    "Afrika Bambaataa’s Alleged Sex Abuse Victim Wins $10 Million Judgment After DJ’s Death",
+    "Crouching Tiger, Hidden Bankers: Southeast Asia’s Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil",
+    "10 beginner's tips to help your planet flourish in Petit Planet"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 2,
-      "entertainment": 2,
-      "gaming": 2,
-      "music": 2,
+      "tech": 3,
+      "entertainment": 3,
+      "gaming": 3,
+      "music": 3,
       "science": 2,
-      "nepal": 2,
+      "nepal": 3,
       "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 20
+    "calls": 21
   }
 }
