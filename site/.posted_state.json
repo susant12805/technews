@@ -1358,10 +1358,12 @@
     "3b565d70879582059b7987b3f5ab5a8dfaaafa4b19dad309c11b387a05017e65",
     "0ef0dcd2b67186fd9fb55bb7151872322761ed6203c3331bd4a2c0172056186d",
     "2d687fe6148827bd6f267f57cdda4a65b8ab1c18ce7cf8b3737811c7c1046dc5",
-    "31ba94a411de1d74f0615ea6665f17666cc0ef14a5032d3a326c8cfb9f8ef167"
+    "31ba94a411de1d74f0615ea6665f17666cc0ef14a5032d3a326c8cfb9f8ef167",
+    "8cbd1f5d563e9047ab2dfe65daca7cddf5c12401971c671778f85ff5b595d236",
+    "a087b95f20129626a561ac56249fae26b8388b2093a3505d46fce205a5149fea",
+    "cf575a95683f140af00a0ff15c1974e5cfdd054c4562a4e790d76968b58829cc"
   ],
   "titles": [
-    "Hotter summers may drive obesity by making it harder to exercise",
     "Perplexity caught an autonomous AI hacker trying to steal tokens",
     "The demand for frontier intelligence",
     "Maceo Parker, Saxophone Giant Who Played With James Brown, Prince and George Clinton’s Parliament Dies at 83",
@@ -1660,7 +1662,8 @@
     "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
     "Brandi Carlile & I’m With Her Unveil ‘Coat of Many Colors’ Live EP Benefiting Dolly Parton’s Charity",
     "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
-    "The political architecture of MRR"
+    "The political architecture of MRR",
+    "India gives global startup investors a clearer tax playbook after Tiger Global setback"
   ],
   "daily": {
     "2026-12-04": {
@@ -1670,12 +1673,12 @@
       "music": 19,
       "science": 18,
       "nepal": 19,
-      "business": 12,
+      "business": 13,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 182
+    "calls": 183
   }
 }
