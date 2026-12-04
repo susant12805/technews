@@ -1063,15 +1063,19 @@
     "f2f3b4bc899db361c19ab6491d62fd9f887b6c83869db69b7c17ed78ccf1dfb1",
     "a8e032e13006425a8beac9e9cee95d555ed567f88556a4266e852d2d32352f59",
     "d6cdfddf3df8b6d68ee71044f7e2d3e1706f0796649dae1e109412744cc14ecc",
-    "7f26471b9232813579579b1419bf5ed302484b75047df0f99c5b308d8f35cd10"
+    "7f26471b9232813579579b1419bf5ed302484b75047df0f99c5b308d8f35cd10",
+    "9467ccdf1cda9f575f602987c06065960085c82203a0459e5340cc31c8bdf1b6",
+    "9b601b3db57de6dc1b4878de81077d8c6a75c5b092b246d0b91ae26c3df5f179",
+    "c10eee55d101886f6fccefe089bed9217640218a016e1c154799497b239f8702",
+    "966caf2aae53170e14707e17f89aaa17252f3ead79d3cb51048ea4ae041c449f",
+    "3e0978162dc706be2751c475d2d91c7b4d36924ba2d9d4173bfb9986bddbd740",
+    "f39693ea4e46f1c60067ddd4399b7dcbb92ce0f4ead3ff09725a86219eb01828",
+    "193e870a803f1e663f91fc879952619eb57cff355710d315415fc2fa9700be39",
+    "4643588bf6868d3337d0ed7c4adf298712b67e926cfb4cbc0eb93030f3eb1ec7",
+    "302721d0b0614541a374dac171437804c34e52ea8bd7db643365779c2e204b35",
+    "7fa6b7972ebab4256f1a958bb0a841174a0a4a9a4ea4dfaae3b635578a6efa3b"
   ],
   "titles": [
-    "There’s a lot of open-source robotics data all of a sudden",
-    "NASA Launches Foundation Model to Support Medical Research",
-    "Making cement in seconds just needs a really big microwave",
-    "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "SpaceX is planning to launch $19 billion of chips into space every year",
-    "Warren Buffett Dies: Billionaire Investor, Philanthropist, Former Berkshire Hathaway CEO Was 96",
     "Supervisors Vote To Move Forward With Removing John Wayne’s Name From Orange County Airport",
     "Snail Mail Sets 2027 North American Tour",
     "‘The Hunger Games: Sunrise on the Reaping’ Holds U.K., Ireland Box Office Crown as ‘Focker-In-Law’ and ‘Hexed’ Debut",
@@ -1365,22 +1369,26 @@
     "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
     "100 days after Nepal’s deadly deluge",
     "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "Inference startup Baseten raises $3B at $30B valuation"
+    "Inference startup Baseten raises $3B at $30B valuation",
+    "Post-quantum key exchange in Tailscale v1.106",
+    "Troy Aikman To Leave ESPN After End Of Current NFL Season",
+    "Gamers Are Already Culture-Warring Over New Twitch CEO’s Chat History",
+    "Hans Zimmer Talks ‘Dune: Part Three,’ ‘Harry Potter’ & AI: ‘Music Is Such a Human Endeavor’",
+    "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+    "Two-thirds majority govt should avoid ordinances: Speaker"
   ],
   "daily": {
-    "2026-12-03": {
-      "entertainment": 20,
-      "gaming": 20,
-      "tech": 20,
-      "music": 20,
-      "science": 20,
-      "nepal": 20,
-      "business": 14,
-      "ai": 15
+    "2026-12-04": {
+      "tech": 1,
+      "entertainment": 1,
+      "gaming": 1,
+      "music": 1,
+      "science": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-03",
-    "calls": 200
+    "date": "2026-12-04",
+    "calls": 8
   }
 }
