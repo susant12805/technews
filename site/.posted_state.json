@@ -1131,14 +1131,15 @@
     "a3ebe881297c9dfc66ed7cf4dc08cf3c354d21bf385f502a26f7bd06829de144",
     "2c371a013b3be16db7863d493c3a6ac616b5f3dd3b33265dc37c073025410064",
     "832660188153288c1efe683e8bbdd6540923cf635bd5b84ace34adab3f0bccce",
-    "dbea3f36c6bf1c428aabcc5654bf9449e778ee210d46d5dafe502d09a311cc04"
+    "dbea3f36c6bf1c428aabcc5654bf9449e778ee210d46d5dafe502d09a311cc04",
+    "c3f491c45d5181f47a29e8813b8a0ce3a9586aa35afb46051085c37ab220bfac",
+    "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
+    "37269f5d97852e839af03985044c1410650286b85b62b0d436e253d8d75d43ea",
+    "a30d161117199ce10c2307b0327906031a98a7543954e165da934b3e400f8cf7",
+    "5358c2f31ca44618a4858e9337cdfcb6174869eb892e6d9cbfa3144e25b6f798",
+    "b09b3d9c9b0abf400c1c3a2035a050215f1db41acd246a194ba8bf0583e78ef1"
   ],
   "titles": [
-    "Google will allow you to opt out of AI training without losing your search history",
-    "Mark Lanegan Tribute Concert in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
-    "Dawn Of War IV Has Finally Given Me The Figure Painter Mode I’ve Craved In A Warhammer Game",
-    "ATProto's private data protocol is now in beta",
-    "‘Wave Makers’ Producer DaMou Enters Reality TV With ‘Next Z Chef’ as Koko Takes Taiwan’s ‘No Activity’ Remake to ATF",
     "‘Behemoth!’ Score Ruled Ineligible for Oscars; Tony Gilroy Slams ‘Territorial, Fear-Based, Anti-Imaginative’ Verdict (EXCLUSIVE)",
     "Christina Hendricks Revisits the Albums That Shaped Her for KCRW’s Must Listen",
     "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
@@ -1433,22 +1434,27 @@
     "Robert Pattinson Nearly Quit Acting to Become a Furniture Designer in the Early 2020s",
     "OpenAI slapped with a human rights complaint over its climate pollution",
     "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
-    "Bitcoin at two-year low over AI encryption fears"
+    "Bitcoin at two-year low over AI encryption fears",
+    "Nepal bat first against Italy in World Cup Qualifier Play-off",
+    "I quit big tech to build with AI",
+    "Slayyyter Relases New Album wor$t man in america: Stream",
+    "Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk",
+    "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 5,
-      "entertainment": 5,
-      "gaming": 5,
-      "music": 5,
+      "tech": 6,
+      "entertainment": 6,
+      "gaming": 6,
+      "music": 6,
       "science": 2,
-      "nepal": 5,
+      "nepal": 6,
       "business": 4,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 50
+    "calls": 51
   }
 }
