@@ -1361,10 +1361,10 @@
     "31ba94a411de1d74f0615ea6665f17666cc0ef14a5032d3a326c8cfb9f8ef167",
     "8cbd1f5d563e9047ab2dfe65daca7cddf5c12401971c671778f85ff5b595d236",
     "a087b95f20129626a561ac56249fae26b8388b2093a3505d46fce205a5149fea",
-    "cf575a95683f140af00a0ff15c1974e5cfdd054c4562a4e790d76968b58829cc"
+    "cf575a95683f140af00a0ff15c1974e5cfdd054c4562a4e790d76968b58829cc",
+    "01d91e532b58ddf318b4485a9fc275c887a13f935ec4c853a30774fe81af53c4"
   ],
   "titles": [
-    "Perplexity caught an autonomous AI hacker trying to steal tokens",
     "The demand for frontier intelligence",
     "Maceo Parker, Saxophone Giant Who Played With James Brown, Prince and George Clinton’s Parliament Dies at 83",
     "Congress wants Prime Minister Shah summoned to parliamentary committee over Sapkota case",
@@ -1663,7 +1663,8 @@
     "Brandi Carlile & I’m With Her Unveil ‘Coat of Many Colors’ Live EP Benefiting Dolly Parton’s Charity",
     "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
     "The political architecture of MRR",
-    "India gives global startup investors a clearer tax playbook after Tiger Global setback"
+    "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "OpenAI is restricting its independent evaluators, Apollo Research exec says"
   ],
   "daily": {
     "2026-12-04": {
@@ -1674,11 +1675,11 @@
       "science": 18,
       "nepal": 19,
       "business": 13,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 184
+    "calls": 185
   }
 }

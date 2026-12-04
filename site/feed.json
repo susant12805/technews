@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T20:55:23.726611+00:00",
+  "updated": "2026-12-04T21:05:25.764487+00:00",
   "posts": [
+    {
+      "id": "01d91e532b58ddf318b4485a9fc275c887a13f935ec4c853a30774fe81af53c4",
+      "created_at": "2026-12-04T21:05:25.764487+00:00",
+      "category": "ai",
+      "headline": "OpenAI's independent evaluator pilot faces restrictions, says Apollo Research executive",
+      "summary": "OpenAI's pilot program for hosting independent evaluators in its lab is encountering complaints. An executive from Apollo Research stated that OpenAI is restricting these independent evaluators.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=01d91e532b58ddf318b4485a9fc275c887a13f935ec4c853a30774fe81af53c4",
+      "headline_ne": "ओपनएआईका स्वतन्त्र मूल्याङ्कनकर्ताहरूमाथि प्रतिबन्ध लगाइएको अपोलो रिसर्चका कार्यकारीको भनाइ",
+      "summary_ne": "ओपनएआईको ल्याबमा स्वतन्त्र मूल्याङ्कनकर्ताहरूलाई राख्नेप्रायोगिक कार्यक्रमले गुनासोहरूको सामना गरिरहेको छ। अपोलो रिसर्चका एक कार्यकारीले ओपनएआईले स्वतन्त्र मूल्याङ्कनकर्ताहरूलाई प्रतिबन्धित गरिरहेको बताएका छन्।",
+      "source_title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a087b95f20129626a561ac56249fae26b8388b2093a3505d46fce205a5149fea",
       "created_at": "2026-12-04T20:55:23.726611+00:00",
@@ -2435,22 +2451,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-04T14:35:23.141793+00:00"
-    },
-    {
-      "id": "aa55be46e5b7723deae47bc58c9173e55c497211ebfd53f46e85e269bcddc291",
-      "created_at": "2026-12-03T19:25:27.226959+00:00",
-      "category": "science",
-      "headline": "Oldest evidence of humans relocating animals found on remote island",
-      "summary": "Wallabies colonised an Indonesian island 42,000 years ago, despite being native to New Guinea and Australia. So why did ancient humans take them there?",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601615-oldest-evidence-of-humans-relocating-animals-found-on-remote-island/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322760987.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=aa55be46e5b7723deae47bc58c9173e55c497211ebfd53f46e85e269bcddc291",
-      "source_title": "Oldest evidence of humans relocating animals found on remote island",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "दुर्गम टापुमा मानिसले जनावरहरू सारेको सबैभन्दा पुरानो प्रमाण फेला",
-      "summary_ne": "न्यु गिनी र अष्ट्रेलियाका रैथाने भए पनि वालाबीहरूले ४२,००० वर्ष पहिले इन्डोनेसियाको एउटा टापुमा वस्ती बसाएका थिए। तर प्राचीन मानवहरूले ती जनावरहरूलाई त्यहाँ किन लगेका थिए होला?"
     }
   ]
 }
