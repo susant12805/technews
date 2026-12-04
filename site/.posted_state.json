@@ -1314,14 +1314,14 @@
     "aa097afb49df33f56ca98313dc14a4da85f4cd8ca2a5cdeab4b3b5fbb8ecbc4e",
     "60370bce94a223ba5b2325e6e657c4e720c0bf38a498fc322d7fce8cbc3dda87",
     "1e6d83a77e7e51459d45d689826c0479f47e1b7b89129a34f3d23f005cefa5d4",
-    "0ae979dd63bc9f589a8991272b650930a5a5ab6f44d786ce0582c360b3a5f580"
+    "0ae979dd63bc9f589a8991272b650930a5a5ab6f44d786ce0582c360b3a5f580",
+    "9bc78e826de42435b29bba444d32fdd519a7999d1837c95258d289e5e01fc2ed",
+    "79102cf230badf0ca85e3047b6998c83983da420105df5a3b627db4ba5028395",
+    "1bd2b08237b4574fdbe6506b71fb441952b010dd59d585929e2cbd658f3d4f79",
+    "b293451a525168e85c65486ece0e24bfa846bf7f2899a8629952f503a2538225",
+    "82177ef5a4b731183645d3aa3a3db4bf8f8f222c03cbd4315cc5f51afd35e2c3"
   ],
   "titles": [
-    "We’ve long sought a way to control genes. We may have finally found it",
-    "Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?",
-    "Tom Gauld on a winter migration",
-    "We have a new Bond. Could his next mission be stopping the fridge hackers?",
-    "This week’s new questions",
     "Why don’t dogs look up when a low-flying plane passes overhead? part 8",
     "‘Hunting Wives’ Season 3 Casts Felicity Huffman",
     "Foreign Secretary urges ambassadors to prioritise national interests",
@@ -1616,22 +1616,27 @@
     "President Lamichhane stresses party discipline",
     "Nvidia shares plummet and US markets slide on ongoing AI concerns",
     "Nature recovery needs urban biodiversity management",
-    "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV"
+    "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
+    "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+    "7 New Albums You Should Listen to Now: Slayyyter, Rockie Rode, and More",
+    "Nepal-Japan relations and development cooperation be strengthened",
+    "Marvel’s Wolverine Officially Gets Huge Update That Overhauls Combat",
+    "Robot dogs and drones win DARPA's disaster triage challenge"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 16,
+      "tech": 17,
       "entertainment": 17,
-      "gaming": 16,
-      "music": 16,
-      "science": 16,
-      "nepal": 16,
+      "gaming": 17,
+      "music": 17,
+      "science": 17,
+      "nepal": 17,
       "business": 11,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 160
+    "calls": 161
   }
 }
