@@ -1164,14 +1164,15 @@
     "e69e09f1a8003d8905abf903d2328b5616a0bf7b5660d46701a6098d61321b0e",
     "0caa7e86e9bf10eb9b03c517af051cd83e37b08b676375041bd2d6825999eee7",
     "7e5653f967af80714de70525fd4333879e04a2327629cfd28b529681882ecf4e",
-    "f507dd8766dd5dc28a58dd3ba5f2ed4999b5240e59ed87f559f6c92778211b80"
+    "f507dd8766dd5dc28a58dd3ba5f2ed4999b5240e59ed87f559f6c92778211b80",
+    "6f74fac6791e33bd98753e355624b5e0d09ba5d4e3f9c975dd167fc91563265c",
+    "82332ee49928998389a27078bd79d07549b403aa295dd54d5c7304ee7d1eaad8",
+    "2d88b98453bd5d44494aa4b9394f7812bd5046f0010bd1348e307f61c184f50f",
+    "d41c093f52c3a9c46059cec49067c72412288c2777127b4ed7095e1cc0f83b58",
+    "1d455940003fd12010d445de11ef1cef96dd1f19294b8a65a627a0b406b7865b",
+    "efa07e2751243044723fe48ef42a9883781623df03fd3277e39e4836af9c83c0"
   ],
   "titles": [
-    "Steam's Hit 'Breaking Bad-Meets-GTA' Crime Sim Officially Coming to Xbox Game Pass",
-    "WINWIN Covers Billboard China ‘SPOTLIGHT’ with Debut Solo Mini Album",
-    "Anthropic seemed poised to end privacy — then its research dropped",
-    "Christopher Nolan Praises ‘Digger’ & Alejandro González Iñárritu: “People Will Be Talking About This Film Forever”",
-    "Stardew Valley Fans Think ConcernedApe Is Hinting At A Possible Joja Route Expansion In The 1.7 Update",
     "GTA 6′s Game-Within-A-Game Tenebrae Lux Has A Hilarious, Piss-Themed Easter Egg In Its Final Puzzle",
     "Dua Lipa Picks Patti Smith’s Bread of Angels for December Service95 Book Club",
     "King Gizzard & The Lizard Wizard Unveil “Angel” from Upcoming Album Entropy: Stream",
@@ -1466,22 +1467,27 @@
     "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
     "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
     "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them",
-    "Who are the winners and losers from the Scottish Budget?"
+    "Who are the winners and losers from the Scottish Budget?",
+    "Govt prepares to revise milk prices",
+    "MS Now & WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail",
+    "Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
+    "Silicon Valley, is this your king?",
+    "How to rob ATMs in GTA 6"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 7,
-      "entertainment": 7,
-      "gaming": 7,
-      "music": 7,
+      "tech": 8,
+      "entertainment": 8,
+      "gaming": 8,
+      "music": 8,
       "science": 3,
-      "nepal": 7,
+      "nepal": 8,
       "business": 5,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 70
+    "calls": 71
   }
 }
