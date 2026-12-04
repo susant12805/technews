@@ -1220,7 +1220,8 @@
     "36824bcad91d4bfa952e3b01c7f973e52241a77119dd73c5b8eccc51c9576707",
     "2e72783831507b8b9099615355ada209cc7fc986e00887c6929c76ffa33ca1a1",
     "654148e0a2017749072cccb787095c407eb2c1b319d68fff7640583f3e6ddbc9",
-    "b1c159cd30ac6c99f73d5ffa2ef51249b806a6e6d0dea8cc9a860bc7ff81c58c"
+    "b1c159cd30ac6c99f73d5ffa2ef51249b806a6e6d0dea8cc9a860bc7ff81c58c",
+    "6a41b7836c4fa1a9a2a537ad3faab543f5a5a4b11f93be6beced5e715cf230b7"
   ],
   "titles": [
     "NZ-India series drawn as rain washes out second Test",
@@ -1538,6 +1539,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 105
+    "calls": 106
   }
 }
