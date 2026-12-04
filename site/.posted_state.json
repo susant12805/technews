@@ -1213,14 +1213,15 @@
     "2e1841c81ab4820ce8c8cfe732801c680d713d989b0086d81eb0153a169e5a3c",
     "916d0a29f440de4f41ca8c41c3c858884514a1e5438f1132a26b8fce38b64b66",
     "2e33e5a7aadaf89ff38706abd0724ac2814cfad3b6fe3d6bfd3c5b7d6a3f0af4",
-    "ab09283efa5ed0cec9b68ce53f86c4a5046184c5223a104542e495385ff0b139"
+    "ab09283efa5ed0cec9b68ce53f86c4a5046184c5223a104542e495385ff0b139",
+    "ebdce4d64075dca979b653be97683e6053bb2417d9e28c8924718e1b2ec518c7",
+    "38fe7b024458d216a5f0b777e5d80370494a25a9cd17c010f69e69e2e96b0c42",
+    "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
+    "36824bcad91d4bfa952e3b01c7f973e52241a77119dd73c5b8eccc51c9576707",
+    "2e72783831507b8b9099615355ada209cc7fc986e00887c6929c76ffa33ca1a1",
+    "654148e0a2017749072cccb787095c407eb2c1b319d68fff7640583f3e6ddbc9"
   ],
   "titles": [
-    "Foreign currency exchange rates fixed for today",
-    "Could hackers take control of your car?",
-    "Non-resident Nepalis to get the same investment and property rights as Nepali citizens",
-    "Natural beauty and culture draw tourists to Suntale, Bhojpur",
-    "NKorean leader meets Xi",
     "NZ-India series drawn as rain washes out second Test",
     "Vital Economic Package",
     "Rising cybercrime highlights need for stronger online protection",
@@ -1515,22 +1516,27 @@
     "Brain benefits of exercise could be transferred in a blood sample",
     "Three of the best board games for science lovers",
     "UK growth forecast upgraded for next year by OECD",
-    "Non-drug approaches to preventing dementia now demonstrably effective"
+    "Non-drug approaches to preventing dementia now demonstrably effective",
+    "Nepal, Philippines discuss strengthening bilateral ties",
+    "It’s Official! Dispatch Is Getting A Season 2",
+    "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+    "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
+    "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 10,
-      "entertainment": 10,
-      "gaming": 10,
-      "music": 10,
+      "tech": 11,
+      "entertainment": 11,
+      "gaming": 11,
+      "music": 11,
       "science": 7,
-      "nepal": 10,
+      "nepal": 11,
       "business": 7,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 100
+    "calls": 101
   }
 }
