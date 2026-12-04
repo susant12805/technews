@@ -1282,10 +1282,10 @@
     "9ac8214f59e831b744afcad9562124d6d0a09ae8aefe3ae4c75faf149fc019cd",
     "0174367baa1755426c8196c76b3ac3c4141f5b1510d3312ff2b2b80ad004ef7a",
     "eee241915d7ac03e39f930461db2bf858d9ba3b733ed4fbc82cb1b6c5b99759a",
-    "529a746e77e65bbe0621ab59c3a4093da1ae00fd3b3096dbd248abedec356f2a"
+    "529a746e77e65bbe0621ab59c3a4093da1ae00fd3b3096dbd248abedec356f2a",
+    "270f2503c36147f274d78c293a3d2856d91d7b48bdca0b164560308a472768ce"
   ],
   "titles": [
-    "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
     "Bad Bunny Is Spotify Wrapped’s Global Top Artist for the Fifth Time",
     "‘The Body’ Renewed for Season 2 at Netflix",
     "German ambassador calls on Foreign Minister Khanal",
@@ -1584,7 +1584,8 @@
     "BuzzFeed TV Is Coming: Here’s Byron Allen’s Plan to Reinvent Struggling Company as Free Streaming Platform",
     "Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream",
     "NASA, Italy to Provide Update on Moon Base Plans",
-    "NEA decides to provide jobs to families of Gen Z movement martyrs"
+    "NEA decides to provide jobs to families of Gen Z movement martyrs",
+    "Wall Street to launch all-night share trading"
   ],
   "daily": {
     "2026-12-04": {
@@ -1594,12 +1595,12 @@
       "music": 15,
       "science": 15,
       "nepal": 15,
-      "business": 9,
+      "business": 10,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 141
+    "calls": 142
   }
 }

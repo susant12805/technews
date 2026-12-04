@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T15:50:36.433586+00:00",
+  "updated": "2026-12-04T16:00:47.348452+00:00",
   "posts": [
+    {
+      "id": "270f2503c36147f274d78c293a3d2856d91d7b48bdca0b164560308a472768ce",
+      "created_at": "2026-12-04T16:00:47.348452+00:00",
+      "category": "business",
+      "headline": "Wall Street to launch round-the-clock share trading",
+      "summary": "Five US stock exchanges, including the Nasdaq, will begin round-the-clock trading this Sunday. This move introduces all-night share trading to the markets.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=270f2503c36147f274d78c293a3d2856d91d7b48bdca0b164560308a472768ce",
+      "headline_ne": "वाल स्ट्रिटले २४ घण्टै शेयर कारोबार सुरु गर्ने",
+      "summary_ne": "टेक-हेभी नास्डाकसहित पाँचवटा अमेरिकी स्टक एक्सचेञ्जमा यो आइतबारदेखि २४ घण्टा नै शेयर कारोबार सुरु हुनेछ। यस कदमले बजारमा रातभर शेयर कारोबारको सुरुवात गर्नेछ।",
+      "source_title": "Wall Street to launch all-night share trading",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "529a746e77e65bbe0621ab59c3a4093da1ae00fd3b3096dbd248abedec356f2a",
       "created_at": "2026-12-04T15:50:36.433586+00:00",
@@ -2424,20 +2440,6 @@
       "hot": false,
       "headline_ne": "फॉलआउट ७६ सीमित समयका लागि पूर्ण रूपमा निःशुल्क खेल्न सकिने",
       "summary_ne": "फॉलआउट ७६ सीमित समयका लागि पूर्ण रूपमा निःशुल्क खेल्न सकिने भएको छ र यसमा ८० प्रतिशत छुट पनि उपलब्ध छ।"
-    },
-    {
-      "id": "af7d87b72a07ad066cee24630e19f8dec1a54b91c42f159b113bf4dbfb74ef01",
-      "created_at": "2026-12-03T15:50:58.357257+00:00",
-      "category": "entertainment",
-      "headline": "Connie Britton to Chair Canneseries Jury (EXCLUSIVE)",
-      "summary": "Actress and producer Connie Britton, known for her roles in “American Horror Story,” “Nashville,” “The White Lotus” and “Friday Night Lights,” will chair the jury for the 10th edition of TV drama festival Canneseries. The event runs Feb. 12-17 in Cannes, France. Britton is a…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/global/connie-britton-canneseries-1236964362/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Connie-Britton.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=af7d87b72a07ad066cee24630e19f8dec1a54b91c42f159b113bf4dbfb74ef01",
-      "source_title": "Connie Britton to Chair Canneseries Jury (EXCLUSIVE)",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
