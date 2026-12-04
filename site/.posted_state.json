@@ -1146,10 +1146,10 @@
     "86a16b7fc20d4d700e75629da1b0e0970cbd06549d4769cd1d58366ecdd8603d",
     "5893464f9dbb2b12791f579557a9ad2e509a5ef04c6a76c4c09c19cef94f62de",
     "09af5f2fe7dbc2daed9f8a048908b894075cdf850a0382f2c23190c11e9ef502",
-    "ac2b9f3f2950b2e07ef5a385f48939e48b2a5f767ef5f67da781dfedcc095f9a"
+    "ac2b9f3f2950b2e07ef5a385f48939e48b2a5f767ef5f67da781dfedcc095f9a",
+    "e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7"
   ],
   "titles": [
-    "‘Behemoth!’ Score Ruled Ineligible for Oscars; Tony Gilroy Slams ‘Territorial, Fear-Based, Anti-Imaginative’ Verdict (EXCLUSIVE)",
     "Christina Hendricks Revisits the Albums That Shaped Her for KCRW’s Must Listen",
     "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
     "'The Super Mario Galaxy Movie’ Soars to No. 1 on Netflix After Just One Day",
@@ -1448,7 +1448,8 @@
     "I quit big tech to build with AI",
     "Slayyyter Relases New Album wor$t man in america: Stream",
     "Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk",
-    "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube"
+    "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube",
+    "Major Storm Soaks Southern California"
   ],
   "daily": {
     "2026-12-04": {
@@ -1456,7 +1457,7 @@
       "entertainment": 6,
       "gaming": 6,
       "music": 6,
-      "science": 2,
+      "science": 3,
       "nepal": 6,
       "business": 4,
       "ai": 2
@@ -1464,6 +1465,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 57
+    "calls": 58
   }
 }

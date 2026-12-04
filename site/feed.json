@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T05:05:36.857169+00:00",
+  "updated": "2026-12-04T05:55:25.927790+00:00",
   "posts": [
+    {
+      "id": "e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7",
+      "created_at": "2026-12-04T05:55:25.927790+00:00",
+      "category": "science",
+      "headline": "Major Storm Soaks Southern California",
+      "summary": "A low-pressure system intensified over record-warm coastal waters, bringing extreme rainfall to coastal, mountain, and desert regions. The storm system delivered significant moisture across Southern California.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/explosive-intensification-for-hurricane-polo/hurricanepolo_amo_20260923_th.jpg?fit=clip&#038;w=300&#038;h=200",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7",
+      "headline_ne": "दक्षिण क्यालिफोर्नियामा ठूलो आँधीका कारण भारी वर्षा",
+      "summary_ne": "रेकर्ड रूपमा तातो देखिएको तटीय पानीमा विकसित न्यून चापीय प्रणालीका कारण तटीय, पहाडी र मरुभूमि क्षेत्रमा अत्यधिक वर्षा भएको छ। यस आँधीले दक्षिण क्यालिफोर्नियाभरि ठूलो मात्रामा वर्षा गराएको छ।",
+      "source_title": "Major Storm Soaks Southern California",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b09b3d9c9b0abf400c1c3a2035a050215f1db41acd246a194ba8bf0583e78ef1",
       "created_at": "2026-12-04T05:05:36.857169+00:00",
@@ -1472,8 +1488,9 @@
       "headline_ne": "बेलायती सुरक्षा एजेन्सीद्वारा इन्क्रिप्सनमा वास्तविक खतरा रहेको पुष्टि",
       "summary_ne": "अमेरिकी राष्ट्रिय सुरक्षा एजेन्सीको चेतावनीपछि, बेलायती राष्ट्रिय साइबर सुरक्षा केन्द्रले इन्क्रिप्सनमा नयाँ र वास्तविक खतरा रहेको पुष्टि गरेको छ। यद्यपि, यससम्बन्धी विस्तृत विवरणहरू गोप्य राखिनेछन्।",
       "source_title": "UK security agency confirms there is a real threat to encryption",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-04T05:55:19.149906+00:00"
     },
     {
       "id": "7753810c8e083fb3fcffd9639b635390b7a94d1969a027cfc2b1f5e45a5b1a07",
@@ -2417,22 +2434,6 @@
       "hot": false,
       "headline_ne": "न्यु एडिसनका जोनी गिलले सन् १९९० को सोलो एल्बमको स्वामित्वलाई लिएर युएमजीविरुद्ध मुद्दा हाले",
       "summary_ne": "आर एन्ड बी गायकले प्रतिलिपि अधिकार समाप्ति नियमअन्तर्गत आफ्नो दशकौं पुरानो मास्टर रेकर्डिङ आफूलाई फिर्ता हुनुपर्ने दाबी गरेका छन्। युएमजी यो कुरामा सहमत छैन।"
-    },
-    {
-      "id": "1cd72c5f99306a5007a4323f20d2df3cf4049ae5c1e17aeeafeea8cd2954691e",
-      "created_at": "2026-12-03T05:05:26.214955+00:00",
-      "category": "science",
-      "headline": "Our discarded batteries contain billions’ worth of critical materials",
-      "summary": "The boom in battery sales has led to rapid growth in the amount of battery waste produced each year, which requires a shift to a circular economy, say researchers",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601975-our-discarded-batteries-contain-billions-worth-of-critical-materials/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322787290.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1cd72c5f99306a5007a4323f20d2df3cf4049ae5c1e17aeeafeea8cd2954691e",
-      "source_title": "Our discarded batteries contain billions’ worth of critical materials",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "हामीले फालेका ब्याट्रीमा अर्बौं मूल्यका महत्वपूर्ण सामग्री छन्",
-      "summary_ne": "अनुसन्धानकर्ताहरूका अनुसार ब्याट्रीको बिक्रीमा भएको वृद्धिका कारण प्रत्येक वर्ष उत्पादित ब्याट्रीजन्य फोहोरको मात्रामा तीव्र वृद्धि भएको छ, जसका लागि परिपत्र अर्थतन्त्र (सर्कुलर इकोनोमी) तर्फको परिवर्तन आवश्यक छ।"
     }
   ]
 }
