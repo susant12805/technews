@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T18:55:21.585862+00:00",
+  "updated": "2026-12-04T19:21:18.169402+00:00",
   "posts": [
+    {
+      "id": "a41b47309b24b5ddd2a1be89a5355750d6823fe0c3ae8a73726f906bbc441d4e",
+      "created_at": "2026-12-04T19:21:18.169402+00:00",
+      "category": "business",
+      "headline": "State pension and child maintenance sites restored following cyber-attack",
+      "summary": "State pension and child maintenance websites are back online after a cyber-attack forced services offline and affected millions of people. Officials are currently working to slowly restore the remaining systems.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a41b47309b24b5ddd2a1be89a5355750d6823fe0c3ae8a73726f906bbc441d4e",
+      "headline_ne": "साइबर आक्रमणपछि राज्यको पे पेन्सन र बाल हेरचाह साइटहरू सञ्चालनमा आए",
+      "summary_ne": "साइबर आक्रमणका कारण सेवा बन्द हुँदा लाखौं मानिसहरू प्रभावित भएपछि राज्यको पेन्सन र बाल हेरचाह वेबसाइटहरू पुनः सञ्चालनमा आएका छन्। अधिकारीहरूले प्रणालीलाई बिस्तारै पुनर्स्थापना गर्ने काम गरिरहेका छन्।",
+      "source_title": "State pension and child maintenance sites back online after cyber-attack",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d62c8719f3858e8cd1519689e7113004fab838678b53f6b31ac6f2274b85c154",
       "created_at": "2026-12-04T18:55:21.585862+00:00",
@@ -2437,22 +2453,6 @@
       "hot": false,
       "headline_ne": "हेलाडो नेग्रोले नयाँ द्विभाषी एल्बम र टुरका लागि सो पर्फसनसँग सहकार्य गरे",
       "summary_ne": "यस एल्बममा हेलाडो नेग्रोको सांगीतिक सङ्ग्रहका तीन वटा पुनः परिकल्पना गरिएका गीतहरूका साथै सात वटा मौलिक रचनाहरू समावेश छन्। हेलाडो नेग्रोले नयाँ द्विभाषी एल्बम र टुरका लागि पेड्रो कामाचोसँग मिलेर सो पर्फसनसँग सहकार्य गरेका छन्।"
-    },
-    {
-      "id": "a77a33314d7cfd2690295011389f4e45af13f256d25de1ecd3f15550be5bf107",
-      "created_at": "2026-12-03T18:15:34.043474+00:00",
-      "category": "gaming",
-      "headline": "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
-      "summary": "Activision just announced that Methodical Games will lead development on the next Halo game.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/halo-activision-reveals-new-studio/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/halo-campaign-evolved-ending-explained-header.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a77a33314d7cfd2690295011389f4e45af13f256d25de1ecd3f15550be5bf107",
-      "source_title": "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "एक्टिभिजनले फ्रेन्चाइजीको जिम्मा लिने नयाँ हिलो विकास स्टुडियोको आधिकारिक रूपमा घोषणा गर्‍यो",
-      "summary_ne": "एक्टिभिजनले भर्खरै घोषणा गरेको छ कि मेथोडिकल गेम्सले अर्को हिलो खेलको विकासको नेतृत्व गर्नेछ।"
     }
   ]
 }
