@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T06:16:03.840557+00:00",
+  "updated": "2026-12-04T07:15:27.084545+00:00",
   "posts": [
+    {
+      "id": "f507dd8766dd5dc28a58dd3ba5f2ed4999b5240e59ed87f559f6c92778211b80",
+      "created_at": "2026-12-04T07:15:27.084545+00:00",
+      "category": "business",
+      "headline": "Who are the winners and losers from the Scottish Budget?",
+      "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1baf/live/05d54b50-ef51-11f1-8981-7532b4bad465.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f507dd8766dd5dc28a58dd3ba5f2ed4999b5240e59ed87f559f6c92778211b80",
+      "source_title": "Who are the winners and losers from the Scottish Budget?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a5435f24a4aa70998b0bd036f1bdf7e786dafec7fe7397324843b3da3c187114",
       "created_at": "2026-12-04T06:16:03.840557+00:00",
@@ -2418,23 +2432,6 @@
       "headline_ne": "‘ड्युन ३’ को पहिलो प्रतिक्रिया: डेनिस भिल्लनेभले दिए ‘शानदार दृश्य’; टिमोथी चालमेट र जेन्डाया ‘ओस्कर योग्य’...",
       "summary_ne": "डेनिस भिल्लनेभको फिल्म ‘ड्युन: पार्ट थ्री’ अन्ततः चलचित्र पत्रकारहरूका लागि सार्वजनिक गरिएको छ, जसले यो त्रयको अन्तिम भागलाई एक \"महाकाव्य निष्कर्ष\" भनेका छन् जसले \"तीनवटै फिल्मको कथालाई उत्कृष्ट रूपमा जोड्छ।\" फ्यान्डगोका संवाददाता एरिक डेभिसले एक्समा लेखेका छन्...",
       "hot_since": "2026-12-03T07:05:22.205384+00:00"
-    },
-    {
-      "id": "9b7699f1e42c1bec9e41998524eeb98ea51425e5a10a092f42f73384a3755980",
-      "created_at": "2026-12-03T06:15:29.651244+00:00",
-      "category": "music",
-      "headline": "Mastodon Cover Black Sabbath’s “Supernaut”",
-      "summary": "In honor of the late Ozzy Osbourne’s birthday",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/mastodon-cover-black-sabbaths-supernaut/",
-      "image": "https://media.pitchfork.com/photos/6b1107244a6b19f83c6b4bf1/master/pass/MixCollage-03-Dec-2026-01-03-AM-7986.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9b7699f1e42c1bec9e41998524eeb98ea51425e5a10a092f42f73384a3755980",
-      "source_title": "Mastodon Cover Black Sabbath’s “Supernaut”",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "मास्टोडनले ब्ल्याक साबाथको ‘सुपरनॉट’ कभर गरे",
-      "summary_ne": "दिवंगत ओजी ओस्बर्नको जन्मदिनको सम्मानमा",
-      "hot_since": "2026-12-03T15:20:26.173983+00:00"
     }
   ]
 }
