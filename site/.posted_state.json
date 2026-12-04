@@ -1244,10 +1244,10 @@
     "ce7d463150ab2f6cc5f06b6f121a2f4ae05fec126ed6d7cb01e586ce9caaeda7",
     "1d98dbb7d5a22316b51d1e183df3d20f9c4f87cd6e509ccc0edf7ceaefcdd9de",
     "056e76e6e0699c522104054b7e04dd07bf4b8ca65935ba7e4dcdf295a0eca7ae",
-    "48f4bde22a126992ec901ddc0dd701863ab83d141bc276fd44fa6699cc194763"
+    "48f4bde22a126992ec901ddc0dd701863ab83d141bc276fd44fa6699cc194763",
+    "5be1d72e7c0eb145ee075fc68fee1644fb48c3c801775a8f7072511d3f386d0d"
   ],
   "titles": [
-    "CellGemma – Model built to help accelerate discovery of new cancer therapies",
     "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
     "Where will Warren Buffett's billions go?",
     "GPU chips could be vital for quantum computing as well as AI",
@@ -1546,7 +1546,8 @@
     "Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event",
     "Cold increases in Karnali, snowfall likely in five districts",
     "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-    "AI video can now reframe reality, making it harder than ever to tell what’s real"
+    "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "The biggest obstacle to runaway AI is paying for compute"
   ],
   "daily": {
     "2026-12-04": {
@@ -1557,7 +1558,7 @@
       "science": 10,
       "nepal": 13,
       "business": 7,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
