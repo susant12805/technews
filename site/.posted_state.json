@@ -1292,15 +1292,20 @@
     "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
     "05924acc0a26bd617ac304700b4c8b901c9677e0e2241e0eae33e34441dd8920",
     "df06a0b78a97a5dfbfc610fbbdc1787af78138b7b0e9c7f7ea468f62afe0e99a",
-    "5e567e98321ac3aaea87c80d971b52ae98a0aa8b553393d3594277b1de0165b9"
+    "5e567e98321ac3aaea87c80d971b52ae98a0aa8b553393d3594277b1de0165b9",
+    "59d613786f61790f70e82714284e34628c28cc2b2ea90c84b6fbb69be98d4879",
+    "f303c6ece0a541bc7a4926f76a5723f3665217d08b6f25a30975a66fbc68bd6f",
+    "e7711cec4483655f627696f13d612ee7ff46aaf779bded098f96fe688671bd07",
+    "847b8f3ca48c576a7ffb19fc38c450ff29226b661398fc515a5f659dddac2a1e",
+    "435765f2f86e29123e7c1b93fdc00b19dc50dbcfa8737176a6a0ca98e93a0de4",
+    "d10cb4f613d60fcefcaf3b3d3ed5a7bc7102e18966a8c096e04143f0ce990219",
+    "cb2315ea33200e39630ca0fd541625fa84bd666f4f9f75a00a11165d87a0c70e",
+    "cdfd2c51aaa869b07a1c085098253ce39ee2005b6af6089b9555deca4ecf5b30",
+    "4e61f0147b23a2a06fb86aba4022e808b3ce7325fcea68d7517befb05f0e98c2",
+    "1e1c514442bdfffe071cb35153bdc0c1ea2a4929386c61a9b51c2acd7693800a",
+    "9f92aa32a3be1955ccd399a2fae8d606461db604d1703e0b8997cbe46ebe45a1"
   ],
   "titles": [
-    "German ambassador calls on Foreign Minister Khanal",
-    "State Of Decay 3 Finally Has An Early Access Release Date Six Years After Being Announced, But Not On Xbox",
-    "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-    "Building nanowires that conduct better as they get thinner",
-    "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "We don’t need more wolves gene-edited to resemble a fantasy animal",
     "Foo Fighters Plot 2027 Tour",
     "We’ve long sought a way to control genes. We may have finally found it",
     "Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?",
@@ -1594,22 +1599,28 @@
     "NEA decides to provide jobs to families of Gen Z movement martyrs",
     "Wall Street to launch all-night share trading",
     "Expanding AI access for California’s public servants",
-    "The Distillers Unveil First Album in 24 Years"
+    "The Distillers Unveil First Album in 24 Years",
+    "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’",
+    "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+    "Divinity’s Choices ‘Make Baldur’s Gate 3 Look Like It Was a Linear Game,’ Teases Larian",
+    "President Lamichhane stresses party discipline",
+    "Nvidia shares plummet and US markets slide on ongoing AI concerns",
+    "Nature recovery needs urban biodiversity management"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 15,
-      "entertainment": 15,
-      "gaming": 15,
+      "tech": 16,
+      "entertainment": 16,
+      "gaming": 16,
       "music": 16,
-      "science": 15,
-      "nepal": 15,
-      "business": 10,
+      "science": 16,
+      "nepal": 16,
+      "business": 11,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 150
+    "calls": 151
   }
 }
