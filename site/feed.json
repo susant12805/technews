@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-04T13:50:30.894186+00:00",
+  "updated": "2026-12-04T14:00:40.498764+00:00",
   "posts": [
+    {
+      "id": "ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
+      "created_at": "2026-12-04T14:00:40.498764+00:00",
+      "category": "science",
+      "headline": "OpenAI solved a huge problem in computer science and didn’t even notice",
+      "summary": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
+      "source_title": "OpenAI solved a huge problem in computer science and didn’t even notice",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "a3e3e8cc36f49fe933a5fa24a6082002a2eed54927d397cb2ea259180174cfe6",
+      "created_at": "2026-12-04T14:00:40.496915+00:00",
+      "category": "science",
+      "headline": "New Scientist recommends a modern take on Hamlet, with added Radiohead",
+      "summary": "Hamlet Hail to the Thief is a brilliant, vigorous mix of theatre, music and a dash of science – and as ever in this Shakespeare play, an investigation into what it means to be human, says Rowan Hooper",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI323012042.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a3e3e8cc36f49fe933a5fa24a6082002a2eed54927d397cb2ea259180174cfe6",
+      "source_title": "New Scientist recommends a modern take on Hamlet, with added Radiohead",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b92c22536f07b25e961be732078bdc616242f5d2309d3210c798a399d2882cc4",
       "created_at": "2026-12-04T13:50:30.894186+00:00",
@@ -2405,38 +2433,6 @@
       "source_title": "Rethinking governance for AI at scale",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
-      "created_at": "2026-12-03T14:15:38.646544+00:00",
-      "category": "tech",
-      "headline": "Ford's New Electric Truck Will Feature Hands-Free Highway Driving",
-      "summary": "Ford's upcoming Fathom electric truck will include a hands-free highway driving system, along with bidirectional charging and embedded Apple Maps. The vehicle, priced under $30,000, is scheduled to go on sale next year.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Ford-Fathom-Camo.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
-      "headline_ne": "फोर्डको नयाँ इलेक्ट्रिक ट्रकमा ह्यान्ड्स-फ्री हाइवे ड्राइभिङ हुने",
-      "summary_ne": "फोर्डको आगामी फ्याथम इलेक्ट्रिक ट्रकमा बाइडाइरेक्शनल चार्जिङ र एम्बेडेड एप्पल म्याक्ससहित ह्यान्ड्स-फ्री हाइवे ड्राइभिङ प्रणाली समावेश हुनेछ। ३०,००० डलरभन्दा कम मूल्यको यो गाडी अर्को वर्ष बिक्रीमा आउनेछ।",
-      "source_title": "Can Ford democratize hands-free driving?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-03T23:20:22.862461+00:00"
-    },
-    {
-      "id": "ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
-      "created_at": "2026-12-03T14:00:45.660173+00:00",
-      "category": "tech",
-      "headline": "Cloudflare will be fully post-quantum in 2027",
-      "summary": "https://blog.cloudflare.com/project-quantum-leap/ https://news.ycombinator.com/item?id=50744609",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
-      "source_title": "Cloudflare will be fully post-quantum in 2027",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-03T14:00:45.660173+00:00"
     }
   ]
 }
