@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T14:00:40.498764+00:00",
+  "updated": "2026-12-04T14:20:28.675401+00:00",
   "posts": [
+    {
+      "id": "a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1",
+      "created_at": "2026-12-04T14:20:28.675401+00:00",
+      "category": "business",
+      "headline": "US unexpectedly sheds 6,000 jobs in November",
+      "summary": "Economists had expected the economy to add 90,000 in the month.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1",
+      "source_title": "US unexpectedly sheds 6,000 jobs in November",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
       "created_at": "2026-12-04T14:00:40.498764+00:00",
@@ -2426,20 +2440,6 @@
       "hot": false,
       "headline_ne": "कृत्रिम बुद्धिमत्ता (AI) का दुई पूरक कार्यशैलीका लागि संरचना निर्माण",
       "summary_ne": "एआई प्रणालीलाई कति अधिकार दिने भन्ने निर्णय गर्न, सबैभन्दा पहिले यो सोध्नुपर्छ कि प्रक्रियामा मानिसको संलग्नता हुँदा वास्तवमा नतिजामा सुधार हुन्छ वा हुँदैन। गार्टनरले सन् २०२९ सम्ममा एआईले साधारण ग्राहक सेवाका ८० प्रतिशत समस्याहरू समाधान गर्ने भविष्यवाणी गरेसँगै, धेरै कम्पनीहरूले सीमा कहाँ खिच्ने भनेर विचार गरिरहेका छन्..."
-    },
-    {
-      "id": "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
-      "created_at": "2026-12-03T14:25:33.167668+00:00",
-      "category": "ai",
-      "headline": "Rethinking governance for artificial intelligence at scale",
-      "summary": "राम्रा डिजाइन सिद्धान्तहरूले सुझाव दिन्छन् कि अत्याधुनिक समाधानहरू प्रयोगकर्ताहरूका लागि अदृश्य र सहज रूपमा सञ्चालन हुनुपर्छ। यस प्रकारको सहज अनुभवको सुरुवात आधारभूत तहमै हुन्छ।",
-      "source_name": "Artificial intelligence – MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
-      "source_title": "Rethinking governance for AI at scale",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

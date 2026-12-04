@@ -1257,10 +1257,10 @@
     "a3e3e8cc36f49fe933a5fa24a6082002a2eed54927d397cb2ea259180174cfe6",
     "ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
     "82971d375792fd98cf9b0e75fbd0d078727bcefa00cf730a043234eea3baa21b",
-    "d4357c09d48ec06bee906a9cb1f3e74d5ac17520d972973cb7568b97d67c6062"
+    "d4357c09d48ec06bee906a9cb1f3e74d5ac17520d972973cb7568b97d67c6062",
+    "a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1"
   ],
   "titles": [
-    "Spotify Wrapped 2026 ships you with your favorite artists",
     "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
     "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
     "Motional goes driverless in Las Vegas",
@@ -1559,7 +1559,8 @@
     "The biggest obstacle to runaway AI is paying for compute",
     "Designer Paul Smith pledges estate to foundation",
     "New Scientist recommends a modern take on Hamlet, with added Radiohead",
-    "OpenAI solved a huge problem in computer science and didn’t even notice"
+    "OpenAI solved a huge problem in computer science and didn’t even notice",
+    "US unexpectedly sheds 6,000 jobs in November"
   ],
   "daily": {
     "2026-12-04": {
@@ -1569,7 +1570,7 @@
       "music": 13,
       "science": 12,
       "nepal": 13,
-      "business": 8,
+      "business": 9,
       "ai": 3
     }
   },
