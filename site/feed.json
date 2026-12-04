@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T00:20:34.454396+00:00",
+  "updated": "2026-12-04T00:40:42.219834+00:00",
   "posts": [
+    {
+      "id": "458d16cbba8b2a9d7539fefa720db201b9a1e613049bbe3520707c91bbbc1ace",
+      "created_at": "2026-12-04T00:40:42.219834+00:00",
+      "category": "ai",
+      "headline": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=458d16cbba8b2a9d7539fefa720db201b9a1e613049bbe3520707c91bbbc1ace",
+      "source_title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e8cc8d69a1654c133c3bf1a50bcf8e7d5fc1dcf1a217a0e0848a6e7f582c0e52",
       "created_at": "2026-12-04T00:20:34.454396+00:00",
@@ -2396,22 +2410,6 @@
       "hot_since": "2026-12-03T01:27:32.983749+00:00",
       "headline_ne": "हलिउडमा सफल महिलाहरूप्रतिको शंकास्पद दृष्टिको बारेमा टेलर स्विफ्टको चर्चा",
       "summary_ne": "द हलिउड रिपोर्टरको वुमन इन इन्टरटेनमेन्ट गलामा शेरी लान्सिङ लिडरसिप अवार्ड ग्रहण गर्दै टेलर स्विफ्टले लामो समयसम्म सफलता हासिल गर्ने महिलाहरूलाई अझै पनि शंकाको दृष्टिले हेर्ने गरिएको बताएकी छिन्। उनले पुराना प्रणालीहरूलाई चुनौती दिने नेताहरूले ती प्रणालीहरूबाट जवाफको अपेक्षा गर्नुपर्ने पनि उल्लेख गरिन्।"
-    },
-    {
-      "id": "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
-      "created_at": "2026-12-03T00:20:30.719251+00:00",
-      "category": "ai",
-      "headline": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
-      "source_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "लिभ ए नेस्टका सीआईओले आफ्नो डटको सहायताले कसरी पुरानो स्लाइड फेला पारे",
-      "summary_ne": "सेमिनार हुनुभन्दा एक दिनअघि जर्ज योशिडाको डटले एउटा पुरानो स्लाइड पत्ता लगायो। लिभ ए नेस्टका सीआईओले स्ल्याकमा आईटी अनुरोधहरू व्यवस्थापन गर्न उनको डटले कसरी सहयोग गर्छ भन्ने बारेमा जानकारी साझा गरेका छन्।"
     }
   ]
 }
