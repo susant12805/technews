@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=5358c2f31ca44618a4858e9337cdfcb6174869eb892e6d9cbfa3144e25b6f798",
       "source_title": "Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "ग्वाइथ पाल्ट्रोले भनिन्, सह-निर्माता ब्रॅड फल्चुकसँग विवाह भए पनि ‘ग्ली’ मा फर्कन अहिलेसम्म कसैले सोधेको छैन",
+      "summary_ne": "ग्लीको पुनरागमनको तयारी भइरहेका बेला म्याककिन्ली हाईकी प्रिय शिक्षिकाले भने आफ्नो भूमिका पुनरावृत्ति गर्ने निम्तो अहिलेसम्म पाएकी छैनन्। फक्सको मौलिक सांगीतिक शृंखलामा हली हलिडेको रूपमा अतिथि कलाकारको रूपमा अभिनय गरेकी ग्वाइथ पाल्ट्रोले प्रशंसकहरू आफू फर्किएको हेर्न चाहन्छन् भन्ने ‘सुनेको’ बताउँदै भनिन्, ‘तर अहिलेसम्म मलाई कसैले सोधेको छैन...’"
     },
     {
       "id": "37269f5d97852e839af03985044c1410650286b85b62b0d436e253d8d75d43ea",
@@ -723,10 +725,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/ozzy-final-im-coming-home.jpg?crop=0px%2C69px%2C1800px%2C1014px&resize=1600%2C900",
       "post_url": "https://tech.susantgyawali.com.np/?slug=7831f720c391f1e50f04b09f74f66c560456401ad53da64b95b68b9f9be21cea",
       "source_title": "See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
-      "trend": 2,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "ओजी ओस्बर्नको भावुक र उत्कृष्ट अन्तिम ‘मामा, आइ एम कमिङ होम’ प्रस्तुति हेर्नुहोस्",
-      "summary_ne": "यो प्रस्तुति छिट्टै सार्वजनिक हुने 'ब्याक टु द बिगिनिङ' एल्बममा समेटिएको छ।"
+      "summary_ne": "यो प्रस्तुति छिट्टै सार्वजनिक हुने 'ब्याक टु द बिगिनिङ' एल्बममा समेटिएको छ।",
+      "hot_since": "2026-12-04T05:30:28.669781+00:00"
     },
     {
       "id": "bd93a48eb33667cf39eaaffb32a0c39ea95490d7d57f8139ed130e99ee764b82",
