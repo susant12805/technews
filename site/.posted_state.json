@@ -1235,7 +1235,8 @@
     "4c33008ca61c9b92841e03689992679d490ec83d542ffe8a81eebc8b24f1f0f5",
     "4210b44a8796ec11fbf1a5881feadf6ed08281396969bcfe74906f2c92562b19",
     "39548f5e2864cea6e938ec3909d6521ed3f5be63be556400f9c48f977fb41f7f",
-    "5af917cdf56419238307178a6c2114a07ab65bb0bda19088decdf3f769ed7a86"
+    "5af917cdf56419238307178a6c2114a07ab65bb0bda19088decdf3f769ed7a86",
+    "e18f41933b044b64842dc8ce68f426c5049a5ea93b2a39302674399e0ce925de"
   ],
   "titles": [
     "Code-driven AI illustrations are more useful than images from image models",
@@ -1553,6 +1554,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 116
+    "calls": 117
   }
 }
