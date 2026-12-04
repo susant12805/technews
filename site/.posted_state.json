@@ -1322,10 +1322,12 @@
     "82177ef5a4b731183645d3aa3a3db4bf8f8f222c03cbd4315cc5f51afd35e2c3",
     "857d78fd387b4d7be6014b1f48e60f3b8bffe970d8acf8d885c733043b9f99e6",
     "9dbb46a3e27a0e18e14893735d787b09a1e134db63276f011be5f08b38c215ed",
-    "d6940257c49d6a1ab215f9616506f560fae4bd19a05c3fe48a112d0fd63d325e"
+    "d6940257c49d6a1ab215f9616506f560fae4bd19a05c3fe48a112d0fd63d325e",
+    "50dab6e05e970671fbcde6396a473e8e6f2769da93314d1c8b462fa80b0da219",
+    "d62c8719f3858e8cd1519689e7113004fab838678b53f6b31ac6f2274b85c154",
+    "1810fbfb37b830e4fb35e6a1ff524cc8072625a6c3adea53f1f9e26cce22f9c1"
   ],
   "titles": [
-    "Why don’t dogs look up when a low-flying plane passes overhead? part 8",
     "‘Hunting Wives’ Season 3 Casts Felicity Huffman",
     "Foreign Secretary urges ambassadors to prioritise national interests",
     "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
@@ -1624,7 +1626,8 @@
     "7 New Albums You Should Listen to Now: Slayyyter, Rockie Rode, and More",
     "Nepal-Japan relations and development cooperation be strengthened",
     "Marvel’s Wolverine Officially Gets Huge Update That Overhauls Combat",
-    "Robot dogs and drones win DARPA's disaster triage challenge"
+    "Robot dogs and drones win DARPA's disaster triage challenge",
+    "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger"
   ],
   "daily": {
     "2026-12-04": {
@@ -1635,7 +1638,7 @@
       "science": 17,
       "nepal": 17,
       "business": 11,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {

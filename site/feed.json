@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T18:15:40.045657+00:00",
+  "updated": "2026-12-04T18:55:21.585862+00:00",
   "posts": [
+    {
+      "id": "d62c8719f3858e8cd1519689e7113004fab838678b53f6b31ac6f2274b85c154",
+      "created_at": "2026-12-04T18:55:21.585862+00:00",
+      "category": "ai",
+      "headline": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d62c8719f3858e8cd1519689e7113004fab838678b53f6b31ac6f2274b85c154",
+      "source_title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "82177ef5a4b731183645d3aa3a3db4bf8f8f222c03cbd4315cc5f51afd35e2c3",
       "created_at": "2026-12-04T18:15:40.045657+00:00",
@@ -289,10 +303,11 @@
       "image": "https://consequence.net/wp-content/uploads/2026/12/Damon-Albarn-New-Songs-Artificial.jpg?quality=80",
       "post_url": "https://tech.susantgyawali.com.np/?slug=9ac8214f59e831b744afcad9562124d6d0a09ae8aefe3ae4c75faf149fc019cd",
       "source_title": "Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream",
-      "trend": 0,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "डामन अल्बार्नले 'आर्टिफिसियल' साउन्डट्र्याकबाट 'द स्याडेस्ट सङ' र 'पानफालिक' सार्वजनिक गरे: स्ट्रिम गर्नुहोस्",
-      "summary_ne": "अल्बार्नले 'आर्टिफिसियल' को लागि मौलिक संगीत पनि तयार गरेका छन् र साउन्डट्र्याकमा ११ वटा मौलिक गीतहरू योगदान गरेका छन्। डामन अल्बार्नले 'आर्टिफिसियल' साउन्डट्र्याकबाट 'द स्याडेस्ट सङ' र 'पानफालिक' सार्वजनिक गरे: स्ट्रिम गर्नुहोस् - पाओलो रागुसा"
+      "summary_ne": "अल्बार्नले 'आर्टिफिसियल' को लागि मौलिक संगीत पनि तयार गरेका छन् र साउन्डट्र्याकमा ११ वटा मौलिक गीतहरू योगदान गरेका छन्। डामन अल्बार्नले 'आर्टिफिसियल' साउन्डट्र्याकबाट 'द स्याडेस्ट सङ' र 'पानफालिक' सार्वजनिक गरे: स्ट्रिम गर्नुहोस् - पाओलो रागुसा",
+      "hot_since": "2026-12-04T18:55:18.484685+00:00"
     },
     {
       "id": "5401552280549f89d859ae4e2254ad1325bbf42d8ec6d6b9be714b4c6ca69edd",
@@ -2435,23 +2450,6 @@
       "hot": false,
       "headline_ne": "एक्टिभिजनले फ्रेन्चाइजीको जिम्मा लिने नयाँ हिलो विकास स्टुडियोको आधिकारिक रूपमा घोषणा गर्‍यो",
       "summary_ne": "एक्टिभिजनले भर्खरै घोषणा गरेको छ कि मेथोडिकल गेम्सले अर्को हिलो खेलको विकासको नेतृत्व गर्नेछ।"
-    },
-    {
-      "id": "36ac869cdcf0d0fbef7e01e52d20f2adaf063da74ee10bcdb064f12560d08cdd",
-      "created_at": "2026-12-03T18:15:34.038356+00:00",
-      "category": "entertainment",
-      "headline": "‘NCIS: New York’ and ‘Cupertino’ Renewed at CBS for Season 2",
-      "summary": "CBS has given Season 2 orders to two of its freshman dramas, “NCIS: New York” and “Cupertino.” Both are now set to return for the 2027-2028 TV season. Early renewals come as both “NCIS: New York” and “Cupertino” have performed well for the Eye, as the No. 1 and No. 2 new…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/ncis-new-york-cupertino-renewed-season-2-cbs-1236964549/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/NCIS-New-York-Cupertino.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=36ac869cdcf0d0fbef7e01e52d20f2adaf063da74ee10bcdb064f12560d08cdd",
-      "source_title": "‘NCIS: New York’ and ‘Cupertino’ Renewed at CBS for Season 2",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-03T18:15:34.038356+00:00",
-      "headline_ne": "सिबीएसले ‘एनसीआईएस: न्युयोर्क’ र ‘कुपर्टिनो’ लाई दोस्रो सिजनका लागि नवीकरण गर्‍यो",
-      "summary_ne": "सिबीएसले आफ्ना दुई नयाँ नाटकहरू ‘एनसीआईएस: न्युयोर्क’ र ‘कुपर्टिनो’ लाई दोस्रो सिजनका लागि अनुमति दिएको छ। यी दुवै कार्यक्रम अब २०२७-२०२८ को टेलिभिजन सत्रका लागि फर्कने पक्का भएको छ। यी दुवै नयाँ शृङ्खलाहरू पहिलो र दोस्रो स्थानमा रहँदै उत्कृष्ट प्रदर्शन गरेका कारण सिबीएसले समय अगावै नवीकरण गरेको हो।"
     }
   ]
 }
