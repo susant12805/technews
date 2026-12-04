@@ -1223,10 +1223,11 @@
     "b1c159cd30ac6c99f73d5ffa2ef51249b806a6e6d0dea8cc9a860bc7ff81c58c",
     "6a41b7836c4fa1a9a2a537ad3faab543f5a5a4b11f93be6beced5e715cf230b7",
     "3ecbf79435d7d23e8ea706d67c39c901db5a2266cbbf4ab4e7d02d2f42db2466",
-    "e25ea806c60630d8ac4e2552134cd270cdd503a2a5f17c854d700528512960dd"
+    "e25ea806c60630d8ac4e2552134cd270cdd503a2a5f17c854d700528512960dd",
+    "1fb980348f339e898fd6fed2600b7179ed154c263b39f9afbb8517cce4c5c83e",
+    "ccbab6739956d5095855809dc6ae37806f80bc2da21f9bbc3c30a6392c938703"
   ],
   "titles": [
-    "NZ-India series drawn as rain washes out second Test",
     "Vital Economic Package",
     "Rising cybercrime highlights need for stronger online protection",
     "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -1525,7 +1526,8 @@
     "It’s Official! Dispatch Is Getting A Season 2",
     "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
     "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
-    "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges"
+    "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
+    "Hydrogen planes could avoid contrails as well as CO2 emissions"
   ],
   "daily": {
     "2026-12-04": {
@@ -1533,7 +1535,7 @@
       "entertainment": 11,
       "gaming": 11,
       "music": 11,
-      "science": 7,
+      "science": 8,
       "nepal": 11,
       "business": 7,
       "ai": 2
@@ -1541,6 +1543,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 108
+    "calls": 109
   }
 }

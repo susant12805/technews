@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T11:05:31.309434+00:00",
+  "updated": "2026-12-04T12:00:54.982991+00:00",
   "posts": [
+    {
+      "id": "ccbab6739956d5095855809dc6ae37806f80bc2da21f9bbc3c30a6392c938703",
+      "created_at": "2026-12-04T12:00:54.982991+00:00",
+      "category": "science",
+      "headline": "Hydrogen planes could reduce global warming impact from contrails",
+      "summary": "Models suggest that hydrogen-powered planes would reduce the warming impact from jet engine contrails by two-thirds. In addition to cutting carbon dioxide emissions, these aircraft could help avoid the warming effects caused by contrails.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322781210.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ccbab6739956d5095855809dc6ae37806f80bc2da21f9bbc3c30a6392c938703",
+      "headline_ne": "हाइड्रोजन विमानले कन्ट्रेल्सबाट हुने ग्लोबल वार्मिङको प्रभाव घटाउन सक्ने",
+      "summary_ne": "नमुना अध्ययनहरूले हाइड्रोजनबाट चल्ने विमानहरूले जेट इञ्ज्नको कन्ट्रेल्सबाट हुने तापको प्रभावलाई दुई-तिहाइले घटाउन सक्ने देखाएका छन्। कार्बनडाइअक्साइड उत्सर्जन घटाउनुका साथै यी विमानहरूले कन्ट्रेल्सका कारण हुने तापको असरबाट बच्न पनि मद्दत गर्न सक्छन्।",
+      "source_title": "Hydrogen planes could avoid contrails as well as CO2 emissions",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "654148e0a2017749072cccb787095c407eb2c1b319d68fff7640583f3e6ddbc9",
       "created_at": "2026-12-04T11:05:31.309434+00:00",
@@ -2424,22 +2440,6 @@
       "hot": false,
       "headline_ne": "जापानका केही प्रतिष्ठित डेभलपर्सले साझा गरे सन् २०२६ का आफ्ना मनपर्ने इन्डी गेमहरू",
       "summary_ne": "जापानको सबैभन्दा ठूलो इन्डी गेम अवार्ड्सले विश्वभरका दिग्गज डेभलपर्सका मनपर्ने इन्डी गेमहरू सार्वजनिक गरेको छ।"
-    },
-    {
-      "id": "e12cf51be3e8186eee1bb97efe1c5fe031cd837d6252546dccd2a0fb4ed8ff8a",
-      "created_at": "2026-12-03T11:05:24.259096+00:00",
-      "category": "entertainment",
-      "headline": "‘Ted Lasso’ Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company’s ‘Richard II’",
-      "summary": "Phil Dunster, the Jamie Tartt of Apple TV’s “Ted Lasso,” has been cast as Henry Bolingbroke in the Royal Shakespeare Company’s upcoming “Richard II,” starring opposite Emmy and Golden Globe winner Elizabeth Debicki in the title role. Daniel Raggett directs the production, which…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/theater/news/ted-lasso-phil-dunster-elizabeth-debicki-richard-ii-rsc-1236963750/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Phil-Dunster.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e12cf51be3e8186eee1bb97efe1c5fe031cd837d6252546dccd2a0fb4ed8ff8a",
-      "source_title": "‘Ted Lasso’ Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company’s ‘Richard II’",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "‘टेड लासो’ का स्टार फिल डन्स्टर रोयल शेक्सपियर कम्पनीको ‘रिचर्ड द्वितीय’ मा एलिजाबेथ डेबिक्कीको विपरीत बोलिङब्रुकको भूमिकामा देखिने",
-      "summary_ne": "एप्पल टिभीको ‘टेड लासो’ का जेमी टार्टको रूपमा परिचित फिल डन्स्टर रोयल शेक्सपियर कम्पनीको आगामी नाटक ‘रिचर्ड द्वितीय’ मा हेनरी बोलिङब्रुकको भूमिकामा अनुबन्धित भएका छन्। उनले शीर्षक भूमिकामा एमी र गोल्डेन ग्लोब विजेता एलिजाबेथ डेबिक्कीको विपरीत अभिनय गर्नेछन्। यस नाटकको निर्देशन ड्यानियल रगेटले गरिरहेका छन्।"
     }
   ]
 }
