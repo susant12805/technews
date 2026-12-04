@@ -1350,14 +1350,16 @@
     "020bd1a5ff75698a21631c11e8cb3da59d1ee966e80b47bbbd4f086d51389a47",
     "1da50690dc7563f9baedfb7ff9833dc36ae1f77b85a8a045c45ae520377f0bde",
     "905f19dbaf4a92bd248347914c00fa6b9d60c5d3a0e8607cf77c9fb8d4c3a645",
-    "3b8c56a4a15b7bfda34722d95b4086fd19fba2f830bd5e06448a1c2428f6410e"
+    "3b8c56a4a15b7bfda34722d95b4086fd19fba2f830bd5e06448a1c2428f6410e",
+    "406fe2069b9fb68493cfddb1829a89b81078d75c7f24a1c5b0241238e3b1ae0c",
+    "003d659a673a4192709f72d9d9d1ebe10806a9168f129a4352efbe20f57df8e6",
+    "3c45cd13fc61d7533c2bd4e40abb20752f6fe3fc06fc1f2d34f5d68e376315a1",
+    "46efd90ca2f164d11332bce763df5b2b969bc491186c40ccf9fc9b284cd5bb03",
+    "3b565d70879582059b7987b3f5ab5a8dfaaafa4b19dad309c11b387a05017e65",
+    "0ef0dcd2b67186fd9fb55bb7151872322761ed6203c3331bd4a2c0172056186d",
+    "2d687fe6148827bd6f267f57cdda4a65b8ab1c18ce7cf8b3737811c7c1046dc5"
   ],
   "titles": [
-    "Maceo Parker, Saxophonist Who Served as James Brown’s Longtime Foil and a Prince Sideman, Dies at 71",
-    "Slayyyter Announces North America & Europe Arena Dates for Wor$t Man in the World Tour",
-    "Prime Minister Shah inaugurates 10th National Games in Surkhet",
-    "Rockstar co-founder and former GTA lead writer Dan Houser announces another new triple-A open-world game, even though his first one still isn't out yet",
-    "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
     "Hotter summers may drive obesity by making it harder to exercise",
     "Perplexity caught an autonomous AI hacker trying to steal tokens",
     "The demand for frontier intelligence",
@@ -1652,22 +1654,27 @@
     "Elisabeth Moss Set for Lead Role in Peacock Limited Series ‘The Break-In’",
     "Happy 25th Birthday, Music Streaming: A Tribute to the Service That Started It All (Guest Column)",
     "Artemis III Crew Inspects Orion",
-    "Good governance key to meeting public expectations: Lamichhane"
+    "Good governance key to meeting public expectations: Lamichhane",
+    "EA’s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked",
+    "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "Brandi Carlile & I’m With Her Unveil ‘Coat of Many Colors’ Live EP Benefiting Dolly Parton’s Charity",
+    "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
+    "The political architecture of MRR"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 18,
-      "entertainment": 18,
-      "gaming": 18,
-      "music": 18,
+      "tech": 19,
+      "entertainment": 19,
+      "gaming": 19,
+      "music": 19,
       "science": 18,
-      "nepal": 18,
+      "nepal": 19,
       "business": 12,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 180
+    "calls": 181
   }
 }
