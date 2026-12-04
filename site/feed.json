@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=a5435f24a4aa70998b0bd036f1bdf7e786dafec7fe7397324843b3da3c187114",
       "source_title": "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "مرम्मत गरिएका PS5 पाउन यति गाह्रो छ कि सोनीले मानिसहरूलाई प्रि-अर्डर गर्न लगाइरहेको छ",
+      "summary_ne": "मलाई क्रिसमसको लागि केवल एउटा प्रयोग गरिएको PS5 (प्रि-अर्डर) चाहिएको छ।"
     },
     {
       "id": "c51a92da80a9efaa42191799bb7ef04e45a80c49fb222002b7acf3fcd17ac57e",
@@ -68,8 +70,9 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2025/08/Gold-ornaments-displayed-in-a-shop-in-Kathmandu-400x220.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a106f64997c8e8c09ffc7ae05a2d7c80ad17e0b336f5d2312a5e4dc018b4d360",
       "source_title": "Gold price rises by Rs 1,300 per tola in Nepali market",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-04T06:20:24.030410+00:00"
     },
     {
       "id": "e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7",
