@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-04T01:25:27.735358+00:00",
+  "updated": "2026-12-04T02:02:52.902116+00:00",
   "posts": [
+    {
+      "id": "07acc67ccdb246e9784624fc6dc3987e99a2e605db38885de69d7fc5bd1d5d29",
+      "created_at": "2026-12-04T02:02:52.902116+00:00",
+      "category": "business",
+      "headline": "Number of billionaires hits record high, report says",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=07acc67ccdb246e9784624fc6dc3987e99a2e605db38885de69d7fc5bd1d5d29",
+      "source_title": "Number of billionaires hits record high, report says",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-04T02:02:52.902116+00:00"
+    },
     {
       "id": "1c6f8ebd7a920be919ceb386257c0401294bb46f4c19c3169b3c40a80ce42b2f",
       "created_at": "2026-12-04T01:25:27.735358+00:00",
@@ -2406,22 +2421,6 @@
       "hot": false,
       "headline_ne": "अफ्रिकामाथिको दृष्टिकोण",
       "summary_ne": "सन् २०२६ नोभेम्बर २६ मा लिइएको यस तस्बिरमा, लगभग तीन टन खाना, इन्धन र आपूर्ति बोकेको प्रगति ९७ कार्गो अन्तरिक्षयान अल्जेरियाको साउरा उपत्यकाको बालुवाका ढिस्का, चट्टानी पठार र एकान्त चट्टानी पहाडहरूमाथि अन्तर्राष्ट्रिय अन्तरिक्ष स्टेसनतर्फ अगाडि बढिरहेको छ। अन्तरिक्षयानले डक गर्‍यो…"
-    },
-    {
-      "id": "32997bbb3c7e5448a514ceaef44c1602d64bcf0a58b5250c57f419ef9211290b",
-      "created_at": "2026-12-03T01:27:33.002063+00:00",
-      "category": "tech",
-      "headline": "The iPhone Duo might have more hinge issues",
-      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=32997bbb3c7e5448a514ceaef44c1602d64bcf0a58b5250c57f419ef9211290b",
-      "source_title": "The iPhone Duo might have more hinge issues",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "आइफोन डुओमा हिन्जसम्बन्धी थप समस्या देखिन सक्ने",
-      "summary_ne": "आइफोन डुओका केही प्रारम्भिक खरिदकर्ताले भित्री स्क्रिनमा धाँजा (क्र्याक) फाटेको गुनासो गरेका छन्, जुन सम्भवतः हिन्जको समस्याका कारण भएको हो। एप्पलले भित्री डिस्प्लेमा असर पार्ने \"समस्या\" रहेको स्वीकार गरेको छ र प्रभावित प्रयोगकर्ताहरूलाई न्यूनतम १,९९९ डलर पर्ने यो फोल्डेबल फोन साट्नका लागि एप्पललाई सम्पर्क गर्न सिफारिस गरेको छ।"
     }
   ]
 }
