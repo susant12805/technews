@@ -1362,7 +1362,8 @@
     "8cbd1f5d563e9047ab2dfe65daca7cddf5c12401971c671778f85ff5b595d236",
     "a087b95f20129626a561ac56249fae26b8388b2093a3505d46fce205a5149fea",
     "cf575a95683f140af00a0ff15c1974e5cfdd054c4562a4e790d76968b58829cc",
-    "01d91e532b58ddf318b4485a9fc275c887a13f935ec4c853a30774fe81af53c4"
+    "01d91e532b58ddf318b4485a9fc275c887a13f935ec4c853a30774fe81af53c4",
+    "81213d8af74c632f7b891e1984f0c8e9afdc4240a8d82f255ce912f27138b3f1"
   ],
   "titles": [
     "The demand for frontier intelligence",
@@ -1680,6 +1681,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 185
+    "calls": 186
   }
 }
