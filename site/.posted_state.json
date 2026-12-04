@@ -1182,10 +1182,10 @@
     "22a00b0e02effe197a5286def4318a895da0197f0917104a07b4b464e78f13fd",
     "89b2595c0567ff38f974a141a6705df7f9a8effcb8e9f9a467254bb5cb242f63",
     "f0addd1c7f4296c6d30d5d7ad757f936e66bfaf08bdccfd7bbfb875d97f7ae6d",
-    "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0"
+    "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0",
+    "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d"
   ],
   "titles": [
-    "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
     "elbow Announce Asleep in the Back 25th Anniversary North American Tour",
     "Lana Del Rey Announces New Christmas Song to Celebrate New Album Being Finished",
     "Special Court continues final hearings in corruption case against former PM Nepal",
@@ -1484,7 +1484,8 @@
     "Jensen Huang’s defiant approach during appearance before Senate committee",
     "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
     "BLACKPINK’s Lisa Has a New Blind Box Collection With Bratz That Includes an Ultra-Rare Variation: Shop Here",
-    "Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC"
+    "Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC",
+    "A former textile factory in Lithuania aims to become Europe’s largest tech campus"
   ],
   "daily": {
     "2026-12-04": {
@@ -1494,12 +1495,12 @@
       "music": 9,
       "science": 3,
       "nepal": 9,
-      "business": 5,
+      "business": 6,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 82
+    "calls": 83
   }
 }

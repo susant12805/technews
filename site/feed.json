@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T08:40:31.691325+00:00",
+  "updated": "2026-12-04T08:55:26.428013+00:00",
   "posts": [
+    {
+      "id": "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d",
+      "created_at": "2026-12-04T08:55:26.428013+00:00",
+      "category": "business",
+      "headline": "Former textile factory in Lithuania opens as tech campus",
+      "summary": "टेक जिटी भिल्सले युरोपको सबैभन्दा ठूलो टेक क्याम्पस बन्ने महत्त्वाकांक्षाका साथ आधिकारिक रूपमा ढोका खोलेको छ। यो उद्घाटनले लिथुआनियाको उदीयमान टेक क्षेत्रको विस्तारलाई प्रकाश पार्छ।",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d",
+      "source_title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0",
       "created_at": "2026-12-04T08:40:31.691325+00:00",
@@ -2414,22 +2428,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-03T08:40:30.705948+00:00"
-    },
-    {
-      "id": "af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
-      "created_at": "2026-12-03T08:25:25.306105+00:00",
-      "category": "business",
-      "headline": "Tech Giants Urge Stronger Encryption Standards Against AI Threats",
-      "summary": "OpenAI, Anthropic, Microsoft, and Google are among major technology companies calling for organizations to enhance their encryption standards. The urgent call is in response to potential threats posed by artificial intelligence.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/589f/live/b980d010-eeee-11f1-943d-5d73e9e65b0c.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
-      "headline_ne": "एआई खतरा विरुद्ध कडा इन्क्रिप्सन मापदण्ड अपनाउन प्रविधि कम्पनीहरूको आग्रह",
-      "summary_ne": "ओपनएआई, एन्थ्रोपिक, माइक्रोसफ्ट र गुगल लगायतका ठूला प्रविधि कम्पनीहरूले संस्थाहरूलाई आफ्ना इन्क्रिप्सन मापदण्डहरू बलियो बनाउन आह्वान गरेका छन्। कृत्रिम बौद्धिकताबाट उत्पन्न हुन सक्ने खतराहरूको जवाफमा यो आग्रह गरिएको हो।",
-      "source_title": "Tech companies issue urgent call for advanced security over AI threat",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
