@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d",
       "source_title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "लिथुआनियामा पूर्व कपडा कारखाना टेक क्याम्पसको रूपमा खुल्यो",
+      "summary_ne": "टेक जिटी भिल्सले युरोपको सबैभन्दा ठूलो टेक क्याम्पस बन्ने महत्त्वाकांक्षाका साथ आधिकारिक रूपमा ढोका खोलेको छ। यो उद्घाटनले लिथुआनियाको उदीयमान टेक क्षेत्रको विस्तारलाई प्रकाश पार्छ।"
     },
     {
       "id": "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0",
@@ -72,8 +74,9 @@
       "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2302359779-e1793702400683.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=921e191983c0c0df75394d3132aab064579f24d728655ba366275fbcd37fef25",
       "source_title": "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-04T09:15:24.020194+00:00"
     },
     {
       "id": "3c4256a50864bb4b9732aeda024965df98b70563ac9f407582781d0521358345",
