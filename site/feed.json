@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-04T10:00:45.716477+00:00",
+  "updated": "2026-12-04T10:05:42.127335+00:00",
   "posts": [
+    {
+      "id": "2e1841c81ab4820ce8c8cfe732801c680d713d989b0086d81eb0153a169e5a3c",
+      "created_at": "2026-12-04T10:05:42.127335+00:00",
+      "category": "science",
+      "headline": "Non-drug approaches to preventing dementia now demonstrably effective",
+      "summary": "We are still struggling to treat dementia with drugs, but this year brought promising news about strategies for delaying the onset and development of the condition",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2596579-non-drug-approaches-to-preventing-dementia-now-demonstrably-effective/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318625091_fa9065.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2e1841c81ab4820ce8c8cfe732801c680d713d989b0086d81eb0153a169e5a3c",
+      "source_title": "Non-drug approaches to preventing dementia now demonstrably effective",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "201b02b6042d536ed18647cc5aef55c4d05f491d4afa7160d661a50f025e8715",
+      "created_at": "2026-12-04T10:05:42.125933+00:00",
+      "category": "business",
+      "headline": "OECD Upgrades UK Economic Growth Forecast for Next Year",
+      "summary": "The OECD has upgraded its economic growth forecast for the UK for next year. However, the research organisation notes that higher energy costs and interest rates will continue to present challenges.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a075/live/5b080e90-efc0-11f1-a716-1bf9cf1a0445.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=201b02b6042d536ed18647cc5aef55c4d05f491d4afa7160d661a50f025e8715",
+      "headline_ne": "ओईसीडिद्वारा बेलायतको अर्को वर्षको आर्थिक वृद्धि अनुमानमा सुधार",
+      "summary_ne": "ओईसीडि (OECD) ले बेलायतको आगामी वर्षको आर्थिक वृद्धिको अनुमानमा सुधार गरेको छ। तर, अनुसन्धान संस्थाले उच्च ऊर्जा लागत र ब्याजदरका कारण आगामी दिनमा पनि चुनौतीहरू कायमै रहने जनाएको छ।",
+      "source_title": "UK growth forecast upgraded for next year by OECD",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a91f5bee7470be86fdf1d504364159f34b402aa39b8850bf287c8596bd00cada",
       "created_at": "2026-12-04T10:00:45.716477+00:00",
@@ -2391,38 +2421,6 @@
       "hot": false,
       "headline_ne": "सन् २०२६ मा मानवले पृथ्वीबाट हालसम्मकै टाढाको यात्रा गर्यो",
       "summary_ne": "नासाको आर्टेमिस कार्यक्रमले दशकौँतापछि पहिलो पटक चन्द्रमाको सतहमा अन्तरिक्ष यात्रीहरूलाई उतार्ने तयारीस्वरुप यस वर्ष आफ्ना विभिन्न अन्तरिक्षयानहरूको कडा परीक्षण गरेको छ।"
-    },
-    {
-      "id": "300d58697b33bf244ae2b10e0a17560a2818eaf9e16b358c890611eafae8aa53",
-      "created_at": "2026-12-03T10:00:44.827781+00:00",
-      "category": "science",
-      "headline": "The best science documentaries of the year featured by New Scientist",
-      "summary": "न्यु साइन्टिस्टले हन्ना फ्राई र डेभिड एटनबरोका प्रोजेक्टहरू लगायत वर्षका आफ्ना मनपर्ने विज्ञान डकुमेन्ट्रीहरू समेटेको छ। यी छनोटहरूले विभिन्न वैज्ञानिक विषयहरू समेटेका छन्, जसमध्ये वास्तविकतामाथिको एक अनौठो दृष्टिकोण प्रमुख रूपमा रहेको छ।",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601618-the-10-best-science-documentaries-of-the-year-including-a-mind-bending-take-on-reality/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI304357371-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=300d58697b33bf244ae2b10e0a17560a2818eaf9e16b358c890611eafae8aa53",
-      "source_title": "The 10 best science documentaries of the year – including a mind-bending take on reality",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "न्यु साइन्टिस्टले वर्षका उत्कृष्ट विज्ञान डकुमेन्ट्रीहरू सार्वजनिक गर्‍यो",
-      "summary_ne": "न्यु साइन्टिस्टले हन्ना फ्राई र डेभिड एटनबरोका प्रोजेक्टहरू लगायत वर्षका आफ्ना मनपर्ने विज्ञान डकुमेन्ट्रीहरू समेटेको छ। यी छनोटहरूले विभिन्न वैज्ञानिक विषयहरू समेटेका छन्, जसमध्ये वास्तविकतामाथिको एक अनौठो दृष्टिकोण प्रमुख रूपमा रहेको छ।"
-    },
-    {
-      "id": "bd43e0c450c938e98a9fe9b9629689abd5bb6cd901c2d2e3cbe2627629d9661d",
-      "created_at": "2026-12-03T09:50:30.822983+00:00",
-      "category": "gaming",
-      "headline": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-      "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there. Rockstar has revealed that when it started working on a sequel to GTA 5 - which featured three playable characters - the…",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
-      "image": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bd43e0c450c938e98a9fe9b9629689abd5bb6cd901c2d2e3cbe2627629d9661d",
-      "source_title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रकस्टारले सुरुमा जीटीए ५ जस्तै जीटीए ६ मा पनि तीनवटा मुख्य पात्र हुनुपर्छ भन्ने सोचेको थियो, पछि आयो खेलको मोड बदल्ने 'आहा' क्षण",
-      "summary_ne": "ग्र्यान्ड थेफ्ट अटो ६ (GTA 6) को मुटुमा रहेको जेसन र लुसियाबीचको प्रेम कहानी खेलको सबैभन्दा महत्वपूर्ण पक्षहरूमध्ये एक हो — तर यो सधैं त्यहाँ थिएन। रकस्टारले खुलासा गरेको छ कि जब यसले तीनवटा खेल्न मिल्ने पात्रहरू समावेश गरिएको 'जीटीए ५' को सिक्वेलमा काम सुरु गरेको थियो, तब..."
     }
   ]
 }

@@ -1208,11 +1208,11 @@
     "221161b1db4dc339e4b4ef39b5ce11152c21f40648d0f1bf11dc00d8834414be",
     "a91f5bee7470be86fdf1d504364159f34b402aa39b8850bf287c8596bd00cada",
     "08a44c11dfe29a7862e3eacb37e728fb25e2c76f53a01cabae577e748df87e1f",
-    "ae8d785f1801cff0745494b80830cca73cc1c7575c7d1568ce49f5b913894747"
+    "ae8d785f1801cff0745494b80830cca73cc1c7575c7d1568ce49f5b913894747",
+    "201b02b6042d536ed18647cc5aef55c4d05f491d4afa7160d661a50f025e8715",
+    "2e1841c81ab4820ce8c8cfe732801c680d713d989b0086d81eb0153a169e5a3c"
   ],
   "titles": [
-    "Partly cloudy conditions expected today",
-    "Design delay leaves Gulmi-Syangja bridge unfinished after 14 years",
     "Foreign currency exchange rates fixed for today",
     "Could hackers take control of your car?",
     "Non-resident Nepalis to get the same investment and property rights as Nepali citizens",
@@ -1510,7 +1510,9 @@
     "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
     "Listen to Two New Burial Songs",
     "Brain benefits of exercise could be transferred in a blood sample",
-    "Three of the best board games for science lovers"
+    "Three of the best board games for science lovers",
+    "UK growth forecast upgraded for next year by OECD",
+    "Non-drug approaches to preventing dementia now demonstrably effective"
   ],
   "daily": {
     "2026-12-04": {
@@ -1518,14 +1520,14 @@
       "entertainment": 10,
       "gaming": 10,
       "music": 10,
-      "science": 6,
+      "science": 7,
       "nepal": 10,
-      "business": 6,
+      "business": 7,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 92
+    "calls": 93
   }
 }
