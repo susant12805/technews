@@ -1129,10 +1129,10 @@
     "fb02c97367aad8f6dc5a16e0a5fb85b804b61f37d1f19eaaca6e86d632a8b826",
     "38c356f0b69116aea8b9a0f2b9356f6b8cc7c3ab227d4a4bb7367e876a85337f",
     "a3ebe881297c9dfc66ed7cf4dc08cf3c354d21bf385f502a26f7bd06829de144",
-    "2c371a013b3be16db7863d493c3a6ac616b5f3dd3b33265dc37c073025410064"
+    "2c371a013b3be16db7863d493c3a6ac616b5f3dd3b33265dc37c073025410064",
+    "832660188153288c1efe683e8bbdd6540923cf635bd5b84ace34adab3f0bccce"
   ],
   "titles": [
-    "Sound Designer Johnnie Burn On Cracking The Right Noise For ‘Tuner’",
     "Google will allow you to opt out of AI training without losing your search history",
     "Mark Lanegan Tribute Concert in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
     "Dawn Of War IV Has Finally Given Me The Figure Painter Mode I’ve Craved In A Warhammer Game",
@@ -1431,7 +1431,8 @@
     "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
     "Robert Pattinson Nearly Quit Acting to Become a Furniture Designer in the Early 2020s",
     "OpenAI slapped with a human rights complaint over its climate pollution",
-    "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?"
+    "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
+    "Bitcoin at two-year low over AI encryption fears"
   ],
   "daily": {
     "2026-12-04": {
@@ -1441,12 +1442,12 @@
       "music": 5,
       "science": 2,
       "nepal": 5,
-      "business": 3,
+      "business": 4,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 47
+    "calls": 48
   }
 }
