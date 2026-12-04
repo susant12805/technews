@@ -1247,10 +1247,11 @@
     "48f4bde22a126992ec901ddc0dd701863ab83d141bc276fd44fa6699cc194763",
     "5be1d72e7c0eb145ee075fc68fee1644fb48c3c801775a8f7072511d3f386d0d",
     "36f1fc3cbd8a45e960c6433c03de3cf5d1190dceac08d7b1c561e4a8b37f6aca",
-    "0ad8e6b5dcd9111c05917de3a7c18ed735c956a7050c81882aaac2de1b6752ed"
+    "0ad8e6b5dcd9111c05917de3a7c18ed735c956a7050c81882aaac2de1b6752ed",
+    "b92c22536f07b25e961be732078bdc616242f5d2309d3210c798a399d2882cc4",
+    "b92c22536f07b25e961be732078bdc616242f5d2309d3210c798a399d2882cc4"
   ],
   "titles": [
-    "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
     "Where will Warren Buffett's billions go?",
     "GPU chips could be vital for quantum computing as well as AI",
     "Spotify Wrapped 2026 ships you with your favorite artists",
@@ -1549,7 +1550,8 @@
     "Cold increases in Karnali, snowfall likely in five districts",
     "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
     "AI video can now reframe reality, making it harder than ever to tell what’s real",
-    "The biggest obstacle to runaway AI is paying for compute"
+    "The biggest obstacle to runaway AI is paying for compute",
+    "Designer Paul Smith pledges estate to foundation"
   ],
   "daily": {
     "2026-12-04": {
@@ -1559,12 +1561,12 @@
       "music": 13,
       "science": 10,
       "nepal": 13,
-      "business": 7,
+      "business": 8,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 123
+    "calls": 124
   }
 }

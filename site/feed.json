@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T13:30:46.292607+00:00",
+  "updated": "2026-12-04T13:50:30.894186+00:00",
   "posts": [
+    {
+      "id": "b92c22536f07b25e961be732078bdc616242f5d2309d3210c798a399d2882cc4",
+      "created_at": "2026-12-04T13:50:30.894186+00:00",
+      "category": "business",
+      "headline": "Designer Paul Smith Pledges Estate to Foundation",
+      "summary": "Designer Paul Smith has pledged his estate to a foundation. Smith launched his long career from a tiny shop in Nottingham and has a history of supporting new talent.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b92c22536f07b25e961be732078bdc616242f5d2309d3210c798a399d2882cc4",
+      "headline_ne": "डाइ डिजाइनर पल स्मिथले फाउन्डेसनलाई सम्पत्ति दिने घोषणा गरे",
+      "summary_ne": "डाइ डिजाइनर पल स्मिथले आफ्नो सम्पत्ति फाउन्डेसनलाई हस्तान्तरण गर्ने घोषणा गरेका छन्। नटिङ्घमको एउटा सानो पसलबाट लामो करियर सुरु गरेका स्मिथले लामो समयदेखि नयाँ प्रतिभाहरूलाई सहयोग गर्दै आएका छन्।",
+      "source_title": "Designer Paul Smith pledges estate to foundation",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5be1d72e7c0eb145ee075fc68fee1644fb48c3c801775a8f7072511d3f386d0d",
       "created_at": "2026-12-04T13:30:46.292607+00:00",
@@ -2419,22 +2435,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-03T14:00:45.660173+00:00"
-    },
-    {
-      "id": "80fae478e4c8d2700d0c0180bd8155d287e8d717b8da4b1a2d4c384d7d185c6b",
-      "created_at": "2026-12-03T13:50:42.462518+00:00",
-      "category": "science",
-      "headline": "NSA Urges Faster Transition to Post-Quantum Cryptography Due to AI Threat",
-      "summary": "The US National Security Agency has warned companies to immediately accelerate their transition to post-quantum cryptography following the discovery of a new threat from AI. However, the agency has not updated its official deadline for completing the shift.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602183-is-encryption-in-danger-and-do-we-need-to-move-fast-to-fix-it/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322908170.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=80fae478e4c8d2700d0c0180bd8155d287e8d717b8da4b1a2d4c384d7d185c6b",
-      "headline_ne": "एआईको खतराका कारण पोष्ट-क्वान्टम क्रिप्टोग्राफीमा छिटो जान NSA को आग्रह",
-      "summary_ne": "अमेरिकी राष्ट्रिय सुरक्षा एजेन्सी (NSA) ले कृत्रिम बौद्धिकता (AI) बाट नयाँ खतरा पत्ता लागेपछि कम्पनीहरूलाई पोष्ट-क्वान्टम क्रिप्टोग्राफीमा जाने प्रक्रिया तुरुन्तै तीव्र पार्न चेतावनी दिएको छ। यद्यपि, एजेन्सीले यसका लागि आफ्नो आधिकारिक समयसीमा भने अद्यावधिक गरेको छैन।",
-      "source_title": "Is encryption in danger and do we need to move fast to fix it?",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
