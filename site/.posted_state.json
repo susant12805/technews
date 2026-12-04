@@ -1268,10 +1268,11 @@
     "c2b076fcd4c63414c92aa96cb027bae798dea89ca84a9d05ec640ca56933b448",
     "6606671607f73797e9b9b8f8d50548b4ac6e0d73b876bd7f88d452b1018aee4c",
     "08d8e5f8e69a683d189abb827d5ab5edb30d11f20bee62bbe33990e5f2f2f3b3",
-    "e235ac8d7c431dcc26f534d5b693530e3cb201fe7b1f685eb851a3ff1ce714a3"
+    "e235ac8d7c431dcc26f534d5b693530e3cb201fe7b1f685eb851a3ff1ce714a3",
+    "8e6a5cdf262d096fa756cf5c063cb74875c9781cda18f337871521a5e8f0dd48",
+    "2f9e04fa91602b943617387683226425588990e9acd4c637e4d3fb0689344d3c"
   ],
   "titles": [
-    "OpenAI rolls out Dots agent to ChatGPT Plus",
     "The tech that defined 2026, according to Verge Staff",
     "Objections to \"AI\"",
     "Decision on Rosebank oil field likely to be pushed into next year, MPs believe",
@@ -1570,7 +1571,8 @@
     "Xtreme Free Fire Nepal",
     "Dressmaker review",
     "DoorDash systems were hacked using ‘automated AI tools’",
-    "Your gut microbiome may be unique enough to single you out in a crowd"
+    "Your gut microbiome may be unique enough to single you out in a crowd",
+    "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
   ],
   "daily": {
     "2026-12-04": {
@@ -1578,7 +1580,7 @@
       "entertainment": 14,
       "gaming": 14,
       "music": 14,
-      "science": 13,
+      "science": 14,
       "nepal": 14,
       "business": 9,
       "ai": 3
@@ -1586,6 +1588,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 136
+    "calls": 137
   }
 }
