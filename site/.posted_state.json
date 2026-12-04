@@ -1258,14 +1258,16 @@
     "ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
     "82971d375792fd98cf9b0e75fbd0d078727bcefa00cf730a043234eea3baa21b",
     "d4357c09d48ec06bee906a9cb1f3e74d5ac17520d972973cb7568b97d67c6062",
-    "a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1"
+    "a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1",
+    "4985018594a951c713e58c675b214e59b0a2d9c1a5f121740b6ac35da0787b2f",
+    "56f48e566aa2322ad344a150a3b17b023dfafb7c79b486463d56e90adf8b16b4",
+    "16ae9b32d3763539af3f088a1ad64c2277c34317501d871d40e68ff8cb69a81f",
+    "d12a42d21cdf6e1c7517676e7af90ee7915bf0de1f5ade59169106d180e7e453",
+    "a8455de1be30d6bc5fa4a17d3f87a348aff80dbe2269e3b3b39645c48e38a313",
+    "956687893775674eef0250d0b2fb5f908fea371603420cece9bc1d9e68121726",
+    "c2b076fcd4c63414c92aa96cb027bae798dea89ca84a9d05ec640ca56933b448"
   ],
   "titles": [
-    "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-    "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "Motional goes driverless in Las Vegas",
-    "‘We could goose it up to Mach 6’: The race to shoot cargo into space with cannons",
-    "AWS is making Anthropic Claude available on-premises for the first time",
     "OpenAI just dropped the cost of Dots by $80 a month",
     "OpenAI rolls out Dots agent to ChatGPT Plus",
     "The tech that defined 2026, according to Verge Staff",
@@ -1560,22 +1562,27 @@
     "Designer Paul Smith pledges estate to foundation",
     "New Scientist recommends a modern take on Hamlet, with added Radiohead",
     "OpenAI solved a huge problem in computer science and didn’t even notice",
-    "US unexpectedly sheds 6,000 jobs in November"
+    "US unexpectedly sheds 6,000 jobs in November",
+    "Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson",
+    "Tim Cunningham, ‘Cheers’ Bar Patron, Dies at 80",
+    "Xtreme Free Fire Nepal",
+    "Dressmaker review",
+    "DoorDash systems were hacked using ‘automated AI tools’"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 13,
-      "entertainment": 13,
-      "gaming": 13,
-      "music": 13,
+      "tech": 14,
+      "entertainment": 14,
+      "gaming": 14,
+      "music": 14,
       "science": 12,
-      "nepal": 13,
+      "nepal": 14,
       "business": 9,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 130
+    "calls": 131
   }
 }
