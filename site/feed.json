@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-04T00:15:45.765416+00:00",
+  "updated": "2026-12-04T00:20:34.454396+00:00",
   "posts": [
+    {
+      "id": "e8cc8d69a1654c133c3bf1a50bcf8e7d5fc1dcf1a217a0e0848a6e7f582c0e52",
+      "created_at": "2026-12-04T00:20:34.454396+00:00",
+      "category": "ai",
+      "headline": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e8cc8d69a1654c133c3bf1a50bcf8e7d5fc1dcf1a217a0e0848a6e7f582c0e52",
+      "source_title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "4c4c834d357c65f129e2d98e236170e9725ac77664f6409d7a08ad0afb7354b9",
+      "created_at": "2026-12-04T00:20:34.329061+00:00",
+      "category": "business",
+      "headline": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0d4/live/b9a386b0-eda3-11f1-99a1-253766e7ad8b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4c4c834d357c65f129e2d98e236170e9725ac77664f6409d7a08ad0afb7354b9",
+      "source_title": "Three pairs of scissors? How to win at Secret Santa gifting",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "0ee167329570a7e37c71678ea85b3c6c0d296a232b45baa2c92d19ab11f9b6dc",
+      "created_at": "2026-12-04T00:20:34.327538+00:00",
+      "category": "business",
+      "headline": "Why Facebook and Instagram show different comments to different users",
+      "summary": "फेसबुक र इन्स्टाग्राम जस्ता सामाजिक सञ्जाल प्लेटफर्महरूले विभिन्न व्यक्तिहरूलाई फरक-फरक कमेन्टहरू देखाउने गरेका छन्। कमेन्टहरूको दृश्यता कसरी व्यवस्थित गरिन्छ र यसले प्रयोगकर्ताको अनुभवलाई असर गर्छ कि गर्दैन भन्ने प्रश्न यो अभ्यासले खडा गरेको छ।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0ee167329570a7e37c71678ea85b3c6c0d296a232b45baa2c92d19ab11f9b6dc",
+      "source_title": "Why people see totally different social media comments",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "04ab2239f594daf1d530b0a8eca462e1f2080f5b447c05d41aa85deae069b56b",
       "created_at": "2026-12-04T00:15:45.765416+00:00",
@@ -2366,54 +2408,6 @@
       "hot": false,
       "headline_ne": "लिभ ए नेस्टका सीआईओले आफ्नो डटको सहायताले कसरी पुरानो स्लाइड फेला पारे",
       "summary_ne": "सेमिनार हुनुभन्दा एक दिनअघि जर्ज योशिडाको डटले एउटा पुरानो स्लाइड पत्ता लगायो। लिभ ए नेस्टका सीआईओले स्ल्याकमा आईटी अनुरोधहरू व्यवस्थापन गर्न उनको डटले कसरी सहयोग गर्छ भन्ने बारेमा जानकारी साझा गरेका छन्।"
-    },
-    {
-      "id": "0497ee4ffb01c38f0d90e290f01dbbd04fc87363bac67fd43eb15878f26f62e3",
-      "created_at": "2026-12-03T00:20:30.464724+00:00",
-      "category": "science",
-      "headline": "Wegovy to be available on NHS for severe liver disease",
-      "summary": "जिएलपी-१ औषधि Wegovy (semaglutide) सन् २०२७ मा बेलायतको नेशनल हेल्थ सर्भिसमा उपलब्ध हुनेछ। यो कलेजोको बोसोसम्बन्धी गम्भीर रोगका बिरामीहरूका लागि उपलब्ध गराइनेछ।",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602080-wegovy-will-be-available-on-the-nhs-for-severe-liver-disease-next-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322792059.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0497ee4ffb01c38f0d90e290f01dbbd04fc87363bac67fd43eb15878f26f62e3",
-      "source_title": "Wegovy will be available on the NHS for severe liver disease next year",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गम्भीर कलेजो रोगका लागि वेगोवी एनएचएसमा उपलब्ध हुने",
-      "summary_ne": "जिएलपी-१ औषधि Wegovy (semaglutide) सन् २०२७ मा बेलायतको नेशनल हेल्थ सर्भिसमा उपलब्ध हुनेछ। यो कलेजोको बोसोसम्बन्धी गम्भीर रोगका बिरामीहरूका लागि उपलब्ध गराइनेछ।"
-    },
-    {
-      "id": "e8e679ef89a883b32474445a38460a4aaf19f0beeba60d893d718d22d9aee42a",
-      "created_at": "2026-12-03T00:15:37.004795+00:00",
-      "category": "business",
-      "headline": "'It used to be against my morals': The young defence entrepreneurs",
-      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e8e679ef89a883b32474445a38460a4aaf19f0beeba60d893d718d22d9aee42a",
-      "source_title": "'It used to be against my morals': The young defence entrepreneurs",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "'यो मेरो नैतिकताको विरुद्ध थियो': युवा रक्षा उद्यमीहरू",
-      "summary_ne": "युक्रेनको युद्धले रक्षा क्षेत्रमा स्टार्टअपहरू गठन गर्ने युवाहरूको संख्यामा विश्वव्यापी वृद्धि ल्याएको छ।"
-    },
-    {
-      "id": "78a83ab7c37e593d6790f0b17e1dc486b152fabeb977b0c06b50cfab534b9805",
-      "created_at": "2026-12-03T00:15:37.003618+00:00",
-      "category": "nepal",
-      "headline": "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
-      "summary": "Kathmandu, December 2 Home Minister Sudan Gurung is set to marry his fiancée, Pencho Gurung, in Gorkha district on Thursday. Gurung has already arrived in Barpak for the wedding, which will take place at Pusudanda in Gupsi Pakhha, Laprak. The ceremony will follow Gurung…",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/home-minister-sudan-gurung-to-marry-in-gorkhas-laprak.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/sudhan-gurung-5-1024x500-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=78a83ab7c37e593d6790f0b17e1dc486b152fabeb977b0c06b50cfab534b9805",
-      "source_title": "Home Minister Sudan Gurung to marry in Gorkha’s Laprak",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "गृहमन्त्री सुदन गुरुङले गोर्खाको लाप्राकमा विवाह गर्ने",
-      "summary_ne": "काठमाडौँ, डिसेम्बर २ – गृहमन्त्री सुदन गुरुङले यही बिहीबार गोर्खा जिल्लामा आफ्नी जोडी पेन्चो गुरुङसँग विवाह गर्ने भएका छन्। लाप्राकको गुप्सी पाखास्थित पुसुडाँडामा हुने विवाहका लागि गुरुङ यसअघि नै बारपाक पुगिसकेका छन्। विवाह समारोह..."
     }
   ]
 }

@@ -1081,12 +1081,13 @@
     "46c64a752c9c2e97ac6f80318aab95419c392abd5cea3cfdc2faeeb3eafbfc0a",
     "be5ee62016a74534815a66c839a3b2b436f168070c873cab5d4fe5022b8b02a4",
     "900b465420b3d60a205fa693a5274d365872edcee7e2f0c7a7a47948b916ece5",
-    "04ab2239f594daf1d530b0a8eca462e1f2080f5b447c05d41aa85deae069b56b"
+    "04ab2239f594daf1d530b0a8eca462e1f2080f5b447c05d41aa85deae069b56b",
+    "0ee167329570a7e37c71678ea85b3c6c0d296a232b45baa2c92d19ab11f9b6dc",
+    "4c4c834d357c65f129e2d98e236170e9725ac77664f6409d7a08ad0afb7354b9",
+    "a16bf4927ed54666acb4af80e9d5722770d38e5690faa4951a6d83d9fcb92d00",
+    "e8cc8d69a1654c133c3bf1a50bcf8e7d5fc1dcf1a217a0e0848a6e7f582c0e52"
   ],
   "titles": [
-    "Dove Cameron Joins ‘The Hunting Wives’ Season 3",
-    "‘Power: Legacy’ Sets Return Of Carmela Zumbado As Series Regular Alongside Chloe Bailey, Alexander Hodge, Alice Hewkin & Anthony Lee Medina",
-    "Richard Drummie, Co-Founder of Eighties Duo Go West, Dead at 67",
     "Dolly Parton Looms Large Over Thanksgiving Weekend, Thanks to U2 Halftime & Soul Train Awards Duet",
     "How To See GTA 6′s Hottest Sex Scenes",
     "I Didn’t Know How Much I Wanted To Play Another Animal Well Until I Tried This Adorable Puzzle Adventure",
@@ -1383,7 +1384,10 @@
     "‘Star Wars’ Screen Tests A Go In Bay Area – The Dish",
     "What The Hell Is Going On With World Of Warcraft: Midnight’s Recent Patches?",
     "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-    "Authorities begin process to hand over 13 Bhotekoshi flood victims’ bodies to families"
+    "Authorities begin process to hand over 13 Bhotekoshi flood victims’ bodies to families",
+    "Why people see totally different social media comments",
+    "Three pairs of scissors? How to win at Secret Santa gifting",
+    "Jensen Huang lied to Congress and should be prosecuted, Warren says"
   ],
   "daily": {
     "2026-12-04": {
@@ -1392,11 +1396,13 @@
       "gaming": 2,
       "music": 2,
       "science": 2,
-      "nepal": 2
+      "nepal": 2,
+      "business": 2,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 11
+    "calls": 12
   }
 }
