@@ -1270,7 +1270,9 @@
     "08d8e5f8e69a683d189abb827d5ab5edb30d11f20bee62bbe33990e5f2f2f3b3",
     "e235ac8d7c431dcc26f534d5b693530e3cb201fe7b1f685eb851a3ff1ce714a3",
     "8e6a5cdf262d096fa756cf5c063cb74875c9781cda18f337871521a5e8f0dd48",
-    "2f9e04fa91602b943617387683226425588990e9acd4c637e4d3fb0689344d3c"
+    "2f9e04fa91602b943617387683226425588990e9acd4c637e4d3fb0689344d3c",
+    "510d3a4f21fbcdd63e5ec4f38d26819b020bf76cd0f444be63ba8ab2137e643d",
+    "31cfe1ab96475f60e872a679070d024a7cf23abc20e94ed9a9c835c00bbe0ee3"
   ],
   "titles": [
     "The tech that defined 2026, according to Verge Staff",
@@ -1588,6 +1590,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 139
+    "calls": 140
   }
 }
