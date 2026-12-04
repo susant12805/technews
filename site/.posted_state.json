@@ -1195,14 +1195,15 @@
     "88766cab8a0555b31b7bd1d02591563609f7d3c6880c3a3bc25263336e1ac7ae",
     "a644c4e08a673cd6018e24b0c60fdeec95e81b9fa56c571f33ef7acc5a18f664",
     "e255a257011638b51bdd722a5c6849669edfce47f004add5137057716d52ff29",
-    "43af0f420fb86a84c962f0523cd496d10139d9678d5cdb6931003545eca651bb"
+    "43af0f420fb86a84c962f0523cd496d10139d9678d5cdb6931003545eca651bb",
+    "e5f2440055eca3d203efbaeab701c9a4f1258609be3abbf19b4218b6b67773e5",
+    "d142ba46dbc32f011e603b403d960937cb815756f1dc88e24fd516a814f8b1c8",
+    "d2cae9670a2258aabd65e0cc8af1d4682ad55f02b472cd116a053cd690d44c39",
+    "8cff414047f5d96e48d6ea8b62aa39b72eea30085d71494f0f2c8f299ef3640a",
+    "f1e5213bd59436898e8317691e1ebbf13ead7bfb59069957c819db374acd5270",
+    "65bdcab9ac9040d8e3ed23a93a43bba0e4e8e9d58c9d86e0a5763be9c96e9916"
   ],
   "titles": [
-    "Lana Del Rey Announces New Christmas Song to Celebrate New Album Being Finished",
-    "Special Court continues final hearings in corruption case against former PM Nepal",
-    "Three years after contract, Narayani bridge is just 3 percent complete",
-    "PM Shah to inaugurate 10th National Sports Competition in Surkhet today",
-    "Oh No, My Kingdom Hearts Replay May Have Finally Made Me Into A KH1 Detractor",
     "Kathmandu administration moves to reclaim Tribhuvan University land",
     "The unfolding Jensen Huang scandal: a timeline",
     "Partly cloudy conditions expected today",
@@ -1497,22 +1498,27 @@
     "BLACKPINK’s Lisa Has a New Blind Box Collection With Bratz That Includes an Ultra-Rare Variation: Shop Here",
     "Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC",
     "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-    "China and the US are racing to put astronauts on the moon – who will win?"
+    "China and the US are racing to put astronauts on the moon – who will win?",
+    "Keeping HTTPS Connections Safe in Chrome",
+    "Nepal Meteorological Department White Paper, 2026 approved",
+    "Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.",
+    "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
+    "Listen to Two New Burial Songs"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 9,
-      "entertainment": 9,
-      "gaming": 9,
-      "music": 9,
+      "tech": 10,
+      "entertainment": 10,
+      "gaming": 10,
+      "music": 10,
       "science": 4,
-      "nepal": 9,
+      "nepal": 10,
       "business": 6,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 90
+    "calls": 91
   }
 }
