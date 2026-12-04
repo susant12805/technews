@@ -1147,14 +1147,17 @@
     "5893464f9dbb2b12791f579557a9ad2e509a5ef04c6a76c4c09c19cef94f62de",
     "09af5f2fe7dbc2daed9f8a048908b894075cdf850a0382f2c23190c11e9ef502",
     "ac2b9f3f2950b2e07ef5a385f48939e48b2a5f767ef5f67da781dfedcc095f9a",
-    "e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7"
+    "e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7",
+    "a106f64997c8e8c09ffc7ae05a2d7c80ad17e0b336f5d2312a5e4dc018b4d360",
+    "5ff9b05d30471d3300a37d6ffe20f4052b85f817f2254d553dc54a5fe644a6ce",
+    "3a6b7829834b780431f9225320042fcf9bd915d54bdeb7c1a9379f9eae9d9c91",
+    "ec92aae319f059b0edbe210514947a3e3e9b5f6d5bfc9e3a6eb8e2b906c99521",
+    "72d3f0c26e08ad5a5d202cfc6c2b6444cfd5a3e401430836ad9671247ceaab62",
+    "c15b9158773a2800a8a4044a6c7bf64d7e7f10f425d29487075911cc3fd0fe71",
+    "c51a92da80a9efaa42191799bb7ef04e45a80c49fb222002b7acf3fcd17ac57e",
+    "a5435f24a4aa70998b0bd036f1bdf7e786dafec7fe7397324843b3da3c187114"
   ],
   "titles": [
-    "Christina Hendricks Revisits the Albums That Shaped Her for KCRW’s Must Listen",
-    "Call of Duty’s DMZ Mode is Finally Giving Fans What They Want",
-    "'The Super Mario Galaxy Movie’ Soars to No. 1 on Netflix After Just One Day",
-    "‘Ocean’s 14’ Director David Leitch Says Long-Awaited Movie Will Take Four Months to Shoot: ‘We Plan on Delivering’",
-    "Nathan Lane and Forest Whitaker to Star in The Network’s Fantasy/Adventure Series ‘The Resurrection Club’ (EXCLUSIVE)",
     "14 Years Later, Michael Cain's Best Dark Knight Quote Is Still His Greatest of All Time",
     "Steam's Hit 'Breaking Bad-Meets-GTA' Crime Sim Officially Coming to Xbox Game Pass",
     "WINWIN Covers Billboard China ‘SPOTLIGHT’ with Debut Solo Mini Album",
@@ -1449,22 +1452,27 @@
     "Slayyyter Relases New Album wor$t man in america: Stream",
     "Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk",
     "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube",
-    "Major Storm Soaks Southern California"
+    "Major Storm Soaks Southern California",
+    "Gold price rises by Rs 1,300 per tola in Nepali market",
+    "Lana Del Rey Presents “Calico Christmas”",
+    "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
+    "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 6,
-      "entertainment": 6,
-      "gaming": 6,
-      "music": 6,
+      "tech": 7,
+      "entertainment": 7,
+      "gaming": 7,
+      "music": 7,
       "science": 3,
-      "nepal": 6,
+      "nepal": 7,
       "business": 4,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 60
+    "calls": 61
   }
 }
