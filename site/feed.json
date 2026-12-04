@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T21:51:10.259199+00:00",
+  "updated": "2026-12-04T22:00:48.454930+00:00",
   "posts": [
+    {
+      "id": "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155",
+      "created_at": "2026-12-04T22:00:48.454930+00:00",
+      "category": "business",
+      "headline": "Trump defends Nvidia CEO Jensen Huang following congressional grilling",
+      "summary": "The US president called chips the most powerful weapon in the world and stated that Nvidia CEO Jensen Huang must be protected. The comments came a day after Huang faced questioning in Congress.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155",
+      "headline_ne": "ट्रम्पद्वारा कांग्रेसको सामना गरेका एनभिडियाका सीईओ जेन्सेन हुआङको बचाउ",
+      "summary_ne": "अमेरिकी राष्ट्रपतिले चिप्सलाई संसारको सबैभन्दा शक्तिशाली हतियार भन्दै एनभिडियाका सीईओ हुआङको रक्षा गर्नुपर्ने बताएका छन्। हुआङले कांग्रेसमा प्रश्नहरूको सामना गरेको भोलिपल्ट यो टिप्पणी आएको हो।",
+      "source_title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-04T22:00:48.454930+00:00"
+    },
     {
       "id": "68ca7679d345039f4eaef49ac0fc8899496358fec03c3ceb8c2aca796f63ef67",
       "created_at": "2026-12-04T21:51:10.259199+00:00",
@@ -2425,22 +2442,6 @@
       "hot": false,
       "headline_ne": "ग्वाटेमालाको जङ्गलमा दुई वटा अखण्ड राजपरिवारका चिहान फेला",
       "summary_ne": "यो फेला परेको वस्तुले माया सभ्यताको इतिहासको एक महत्त्वपूर्ण कालखण्डबारे लामो समयदेखिको विवाद समाधान गर्न मद्दत गर्न सक्छ।"
-    },
-    {
-      "id": "1adfa5a2543ec9437229aa1ddce96061c08309f549966809883f56595892e957",
-      "created_at": "2026-12-03T20:40:49.091774+00:00",
-      "category": "nepal",
-      "headline": "State responsibility to ensure rights to PWD: Chair Oli",
-      "summary": "Kathmandu, Dec 3: Chairperson of the CPN (UML) and former Prime Minister KP Sharma Oli has said it is the responsibility...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/89338",
-      "image": "https://risingnepaldaily.com/storage/media/113108/KP-Oli.jfif",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1adfa5a2543ec9437229aa1ddce96061c08309f549966809883f56595892e957",
-      "source_title": "State responsibility to ensure rights to PWD: Chair Oli",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "अपाङ्गता भएका व्यक्तिको अधिकार सुनिश्चित गर्नु राज्यको दायित्व हो: अध्यक्ष ओली",
-      "summary_ne": "काठमाडौँ, मङ्सिर ३: नेपाल कम्युनिष्ट पार्टी (एमाले)का अध्यक्ष तथा पूर्वप्रधानमन्त्री केपी शर्मा ओलीले अपाङ्गता भएका व्यक्तिहरूको अधिकार सुनिश्चित गर्नु राज्यको दायित्व भएको बताएका छन्।"
     }
   ]
 }

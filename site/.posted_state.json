@@ -1377,10 +1377,10 @@
     "923804314be8d146b6001595176137b1950a44821cd4b31f81798238f0ccc0a4",
     "e35f1814a18350b38712598d70534d5ee8ec04f439eb364994ddf4c0aaa3cfe6",
     "68ca7679d345039f4eaef49ac0fc8899496358fec03c3ceb8c2aca796f63ef67",
-    "f8b353b16d5d526621539edbf43898e012e1237db29a8cb094ae2dd442a2354a"
+    "f8b353b16d5d526621539edbf43898e012e1237db29a8cb094ae2dd442a2354a",
+    "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155"
   ],
   "titles": [
-    "Google says its new Gemini 4 voice model is faster — and can speak before you do",
     "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
     "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
     "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
@@ -1679,7 +1679,8 @@
     "8 New TV Shows to Watch This Weekend on Netflix, Prime Video, and Starz (December 4-6)",
     "Robo-soldier startup imploding after co-founder firing, missed payrolls",
     "Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”",
-    "I am still Nepali Congress President, asserts Deuba"
+    "I am still Nepali Congress President, asserts Deuba",
+    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
   ],
   "daily": {
     "2026-12-04": {
@@ -1689,12 +1690,12 @@
       "music": 20,
       "science": 18,
       "nepal": 20,
-      "business": 14,
+      "business": 15,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 191
+    "calls": 192
   }
 }
