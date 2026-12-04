@@ -1378,7 +1378,8 @@
     "e35f1814a18350b38712598d70534d5ee8ec04f439eb364994ddf4c0aaa3cfe6",
     "68ca7679d345039f4eaef49ac0fc8899496358fec03c3ceb8c2aca796f63ef67",
     "f8b353b16d5d526621539edbf43898e012e1237db29a8cb094ae2dd442a2354a",
-    "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155"
+    "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155",
+    "05e38643b3f7afca332c983334cb532ef1a8f9bb544da50d9ef1971802e8447b"
   ],
   "titles": [
     "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
@@ -1696,6 +1697,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 192
+    "calls": 193
   }
 }
