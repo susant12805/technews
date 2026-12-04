@@ -1115,14 +1115,15 @@
     "06aa48a94f2e42b7dc2e268f572d327157d9aea6893a848fe6e8deaba1d48e51",
     "37c539dc8db15ba5bece518b7ec4ed701790c3a73e72bef279d802ddfc3748a2",
     "c4d8b12cd4dae2c527c92b0f96100bc2e0772c5a0da38b643985081b54e94557",
-    "ee51e06ffb8e4be05888609e460c0b93ff64042f83deb5441a7105e357a84650"
+    "ee51e06ffb8e4be05888609e460c0b93ff64042f83deb5441a7105e357a84650",
+    "99d0c77b3f5178f4a7de9da8edce7e653e45d7d3a785ce7407ac6c1a55be86c7",
+    "135613b77021a5dfa1ce0f89d47549efb4c8dbe4e8c99eba727de94076b36cef",
+    "ed827a474b900612100d4b1f4081400d8d16ae93c5a93bd1028dbabf88f54cfd",
+    "12c79f0999f421976237414aeb2203fdba591dd0fea84c5b7a73baf0bca528d3",
+    "94bcc8641b1b8f6ddf04f86bb3b3d3d627096b31e88755cba2eb1d700baaf8f8",
+    "d592c6776e6118f2e266468dc256183c9673b1a355d84f64c4338f089436fd6f"
   ],
   "titles": [
-    "TBS, CJ ENM Survival Show ‘Infinite Loop’ Gets Spanish Remake at TelevisaUnivision",
-    "Sienna Spiro Prepares for ‘The End of the World’ With New Cover for ‘Avengers: Doomsday’ Soundtrack",
-    "Star Wars: Starfighter Trailer Sparks Tons Of Questions And Fan Theories",
-    "Bon Jovi Add New Stadium Shows to 2027 “Forever Tour”",
-    "Imax Film ‘Wild Realms of the Sun,’ Kids Toon ‘Ranger Buddies’ Join Bomanbridge Media’s ATF Slate",
     "Sound Designer Johnnie Burn On Cracking The Right Noise For ‘Tuner’",
     "Google will allow you to opt out of AI training without losing your search history",
     "Mark Lanegan Tribute Concert in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
@@ -1417,22 +1418,27 @@
     "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
     "Tailor special interventions to reduce women’s health risks: KMC Acting Mayor",
     "Gracie Abrams Credits Taylor Swift With ‘Surprise Song’ Idea at ‘Look at My Life’ Tour Opener",
-    "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary"
+    "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
+    "Nepal to bat first against Italy in ODI qualifier playoff opener",
+    "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
+    "Robert Pattinson Nearly Quit Acting to Become a Furniture Designer in the Early 2020s",
+    "OpenAI slapped with a human rights complaint over its climate pollution",
+    "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 4,
-      "entertainment": 4,
-      "gaming": 4,
-      "music": 4,
+      "tech": 5,
+      "entertainment": 5,
+      "gaming": 5,
+      "music": 5,
       "science": 2,
-      "nepal": 4,
+      "nepal": 5,
       "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 40
+    "calls": 41
   }
 }
