@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04T16:00:47.348452+00:00",
+  "updated": "2026-12-04T16:25:24.448378+00:00",
   "posts": [
+    {
+      "id": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+      "created_at": "2026-12-04T16:25:24.448378+00:00",
+      "category": "ai",
+      "headline": "OpenAI Offers Discounted ChatGPT Enterprise to California Public Agencies",
+      "summary": "Eligible California state and local agencies can now access ChatGPT Enterprise with no monthly platform fee per user. Additionally, these public agencies will receive a 50 percent discount on usage.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
+      "headline_ne": "ओपनएआईले क्यालिफोर्नियाका सरकारी निकायहरूलाई छुटमा च्याटजीपीटी इन्टरप्राइज उपलब्ध गराउने",
+      "summary_ne": "योग्य क्यालिफोर्नियाली राज्य र स्थानीय निकायहरूले अब प्रति प्रयोगकर्ता कुनै मासिक प्लेटफर्म शुल्क नतिरी च्याटजीपीटी इन्टरप्राइज प्राप्त गर्न सक्नेछन्। थप रूपमा, यी सार्वजनिक निकायहरूले प्रयोगमा ५० प्रतिशत छुट पाउनेछन्।",
+      "source_title": "Expanding AI access for California’s public servants",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "270f2503c36147f274d78c293a3d2856d91d7b48bdca0b164560308a472768ce",
       "created_at": "2026-12-04T16:00:47.348452+00:00",
@@ -2430,22 +2446,6 @@
       "hot": false,
       "headline_ne": "कृत्रिम बौद्धिकता (एआई) का क्रिप्टोग्राफी जोखिमसम्बन्धी चेतावनीपछि बिटक्वाइनको मूल्यमा भारी गिरावट",
       "summary_ne": "अमेजन, एन्थ्रोपिक, एप्पल, गुगल, ओपनएआई, माइक्रोसफ्ट, क्लाउडफ्लेयर र ओरकलले खुलाइएका छैनन् एआई सुरक्षा जोखिमहरूका बीच पोस्ट-क्वान्टम क्रिप्टोग्राफी प्रणालीमा जान सरकारी मार्गदर्शनलाई समर्थन गर्ने घोषणा गरेपछि बिटक्वाइनको मूल्य दुई वर्षकै न्यून विन्दुमा झरेको छ। बिहीबार बिटक्वाइनको मूल्यमा गिरावट आएको हो।"
-    },
-    {
-      "id": "8f654bdc343f0f6db83d5b0b1e525f7621493329e6d570bd0a7631494e38dca0",
-      "created_at": "2026-12-03T15:50:58.358329+00:00",
-      "category": "gaming",
-      "headline": "Fallout 76 Is Now Completely Free to Play for a Limited Time",
-      "summary": "Fallout 76 is now completely free to play for a limited time and has an 80% discount.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/fallout-76-free-to-play-dec-9/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/assets_2024_10_1729690374_doublexp_lesser-devil_1920x870-1.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8f654bdc343f0f6db83d5b0b1e525f7621493329e6d570bd0a7631494e38dca0",
-      "source_title": "Fallout 76 Is Now Completely Free to Play for a Limited Time",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फॉलआउट ७६ सीमित समयका लागि पूर्ण रूपमा निःशुल्क खेल्न सकिने",
-      "summary_ne": "फॉलआउट ७६ सीमित समयका लागि पूर्ण रूपमा निःशुल्क खेल्न सकिने भएको छ र यसमा ८० प्रतिशत छुट पनि उपलब्ध छ।"
     }
   ]
 }
