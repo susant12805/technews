@@ -1237,14 +1237,16 @@
     "39548f5e2864cea6e938ec3909d6521ed3f5be63be556400f9c48f977fb41f7f",
     "5af917cdf56419238307178a6c2114a07ab65bb0bda19088decdf3f769ed7a86",
     "e18f41933b044b64842dc8ce68f426c5049a5ea93b2a39302674399e0ce925de",
-    "20f4d23bba745fc113e3750c2e3fb4798e1eb449241de7bfdb2c044be09f5196"
+    "20f4d23bba745fc113e3750c2e3fb4798e1eb449241de7bfdb2c044be09f5196",
+    "f5c6d256394ef29f03ff9db457ef37bc6545e32858d700da7c501774d8a41b51",
+    "13dabc083048e20e32adfbd6340cd634f0e5a9b3188868a208668a57b6e8210f",
+    "1fd8117119ec3b64dccc1b929dfef10a2ad4dbb91600879b8441f70c73cac8c1",
+    "ce7d463150ab2f6cc5f06b6f121a2f4ae05fec126ed6d7cb01e586ce9caaeda7",
+    "1d98dbb7d5a22316b51d1e183df3d20f9c4f87cd6e509ccc0edf7ceaefcdd9de",
+    "056e76e6e0699c522104054b7e04dd07bf4b8ca65935ba7e4dcdf295a0eca7ae",
+    "48f4bde22a126992ec901ddc0dd701863ab83d141bc276fd44fa6699cc194763"
   ],
   "titles": [
-    "Code-driven AI illustrations are more useful than images from image models",
-    "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "Britons advised to open second bank account in case of cyber attack",
-    "Will Congress hunt Jensen Huang for sport?",
-    "2026 was a bumper year for tech films. But which ones should you actually watch?",
     "CellGemma – Model built to help accelerate discovery of new cancer therapies",
     "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
     "Where will Warren Buffett's billions go?",
@@ -1539,22 +1541,27 @@
     "‘The Violinist’ & ‘Raahk’ Win At Asian Academy Creative Awards",
     "Chris Columbus Says J.K. Rowling’s Anti-Trans Activism Has “Slightly Tainted” His Harry Potter Memories",
     "Long-term stewardship: the overlooked key to nature recovery",
-    "Why saving nature takes more than conservation"
+    "Why saving nature takes more than conservation",
+    "Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park",
+    "Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event",
+    "Cold increases in Karnali, snowfall likely in five districts",
+    "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
+    "AI video can now reframe reality, making it harder than ever to tell what’s real"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 12,
-      "entertainment": 12,
-      "gaming": 12,
-      "music": 12,
+      "tech": 13,
+      "entertainment": 13,
+      "gaming": 13,
+      "music": 13,
       "science": 10,
-      "nepal": 12,
+      "nepal": 13,
       "business": 7,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 120
+    "calls": 121
   }
 }
