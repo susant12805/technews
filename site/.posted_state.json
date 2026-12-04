@@ -1174,14 +1174,17 @@
     "0c2d5c6dd43b9c2e9df5eddb93f8aedd41f523e964974010cc94436fde7283ab",
     "b3fa93fc024885bb592d40cf60d5582889d7a90eaff5d17ee1cf55bcbb8e687e",
     "e771b1b19915dad84f87c7a188b3e86529ec37641b30b05616f4bcd7616785b9",
-    "ac64ef0f9a4c2d3281e5de662746e719efcb3c78e4a1d18855d6c6f82d24f2cd"
+    "ac64ef0f9a4c2d3281e5de662746e719efcb3c78e4a1d18855d6c6f82d24f2cd",
+    "81df14ae90eab6727ec1ab8ecb259d19cd6fe1519e873fcb685ae5a4802ef8b8",
+    "3c4256a50864bb4b9732aeda024965df98b70563ac9f407582781d0521358345",
+    "ffe875a2c8bae068bea49c13ff44b6faec813494ec1d68db28a705acbdabe4ca",
+    "921e191983c0c0df75394d3132aab064579f24d728655ba366275fbcd37fef25",
+    "22a00b0e02effe197a5286def4318a895da0197f0917104a07b4b464e78f13fd",
+    "89b2595c0567ff38f974a141a6705df7f9a8effcb8e9f9a467254bb5cb242f63",
+    "f0addd1c7f4296c6d30d5d7ad757f936e66bfaf08bdccfd7bbfb875d97f7ae6d",
+    "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0"
   ],
   "titles": [
-    "GTA 6′s Game-Within-A-Game Tenebrae Lux Has A Hilarious, Piss-Themed Easter Egg In Its Final Puzzle",
-    "Dua Lipa Picks Patti Smith’s Bread of Angels for December Service95 Book Club",
-    "King Gizzard & The Lizard Wizard Unveil “Angel” from Upcoming Album Entropy: Stream",
-    "Congress demands home minister’s answers and parliamentary probe into Inam Sapkota case",
-    "10 Best Commanders from Magic: The Gathering’s New Mystery Booster Set",
     "Marathon’s Massive Symbiosis Update Is Only the Start, Bungie Teases",
     "elbow Announce Asleep in the Back 25th Anniversary North American Tour",
     "Lana Del Rey Announces New Christmas Song to Celebrate New Album Being Finished",
@@ -1476,22 +1479,27 @@
     "MS Now & WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail",
     "Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
     "Silicon Valley, is this your king?",
-    "How to rob ATMs in GTA 6"
+    "How to rob ATMs in GTA 6",
+    "Koshi Chief Minister Karki rules out resignation, says no change in government is imminent",
+    "Jensen Huang’s defiant approach during appearance before Senate committee",
+    "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
+    "BLACKPINK’s Lisa Has a New Blind Box Collection With Bratz That Includes an Ultra-Rare Variation: Shop Here",
+    "Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 8,
-      "entertainment": 8,
-      "gaming": 8,
-      "music": 8,
+      "tech": 9,
+      "entertainment": 9,
+      "gaming": 9,
+      "music": 9,
       "science": 3,
-      "nepal": 8,
+      "nepal": 9,
       "business": 5,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 80
+    "calls": 81
   }
 }
