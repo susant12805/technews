@@ -1105,14 +1105,15 @@
     "4a2c4a62b60fac1f66e9afd2f671f0c458f7614b341000c7c52719a4cc7296b4",
     "23975f90e8151bd7184b6985f8c11be3ed4dd5dab27a11b0891330e1fd439baf",
     "261021f9dc5d23f8c3da952abd71a15ec9c8f398bcdcc3c052dea8af3ca9f6c6",
-    "b33c662a81560b50246166123ef8557126e66fd4754efe8b86cc2f2ea87d7fa1"
+    "b33c662a81560b50246166123ef8557126e66fd4754efe8b86cc2f2ea87d7fa1",
+    "88211d8a93a1cda27f12f3b76b345128bba0514bcb760c74cbfa26200834526f",
+    "094d5cb14035e559752fce3655a8add2bc3fd8debe785ac189f6fcae183fa15b",
+    "233efdd7ee0c1d21b715c335f941af625858f61c4b7c8ff586b3054f3b26848e",
+    "abe60ff3a834caf0ae0f3516a20fa7390d10ff1e68ef45028adf8de929ec0b4d",
+    "4ac76bebe00713b0d0f08d0e1e284f8ce121360b3e994b79306232d392bc94a1",
+    "50afd1cb6f74bb1d00a35c7d98780f57119fb7b3c5f7c787f70c64a5928ca790"
   ],
   "titles": [
-    "Demi Lovato Says 2018 Overdose Made Her ‘So Humbled & So Appreciative’ of Every Opportunity Since",
-    "Jensen Huang’s congressional gauntlet is just getting started",
-    "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-    "22,275 land ownership certificates distributed in Dhanusha",
-    "‘Clashing Through the Snow’ Director on Modernizing the Holiday Rom-Com, Those Surprise Celeb Cameos and Why Casting ‘Multi-Generational’ Talent Was So Important",
     "TBS, CJ ENM Survival Show ‘Infinite Loop’ Gets Spanish Remake at TelevisaUnivision",
     "Sienna Spiro Prepares for ‘The End of the World’ With New Cover for ‘Avengers: Doomsday’ Soundtrack",
     "Star Wars: Starfighter Trailer Sparks Tons Of Questions And Fan Theories",
@@ -1407,22 +1408,27 @@
     "Afrika Bambaataa’s Alleged Sex Abuse Victim Wins $10 Million Judgment After DJ’s Death",
     "Crouching Tiger, Hidden Bankers: Southeast Asia’s Film Incentives Will Lure Lenders to the Region, Says Veteran Financier Bennett Pozil",
     "10 beginner's tips to help your planet flourish in Petit Planet",
-    "Number of billionaires hits record high, report says"
+    "Number of billionaires hits record high, report says",
+    "Al Jardine on Losing Fellow Beach Boys Founder Mike Love After 65 Years —  ‘I Kind of Broke Down; It Caught Me Unawares’ — and What the Future Holds for Fans",
+    "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+    "Tailor special interventions to reduce women’s health risks: KMC Acting Mayor",
+    "Gracie Abrams Credits Taylor Swift With ‘Surprise Song’ Idea at ‘Look at My Life’ Tour Opener",
+    "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 3,
-      "entertainment": 3,
-      "gaming": 3,
-      "music": 3,
+      "tech": 4,
+      "entertainment": 4,
+      "gaming": 4,
+      "music": 4,
       "science": 2,
-      "nepal": 3,
+      "nepal": 4,
       "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 30
+    "calls": 31
   }
 }
