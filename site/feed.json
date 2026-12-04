@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=4e61f0147b23a2a06fb86aba4022e808b3ce7325fcea68d7517befb05f0e98c2",
       "source_title": "Nvidia shares plummet and US markets slide on ongoing AI concerns",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "कृत्रिम बौद्धिकता (एआई) सम्बन्धी चिन्ताका कारण एनभिडियाको शेयरमा भारी गिरावट, अमेरिकी बजार पनि ओरालो",
+      "summary_ne": "प्रविधि र एआई क्षेत्रका केही मुख्य समस्याहरूले लगानीकर्ताहरूलाई चिन्तित बनाएको छ, जसले गर्दा प्रमुख एआई शेयरहरू र समग्र अमेरिकी बजार तल झरेको छ।"
     },
     {
       "id": "cb2315ea33200e39630ca0fd541625fa84bd666f4f9f75a00a11165d87a0c70e",
@@ -363,10 +365,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1",
       "source_title": "US unexpectedly sheds 6,000 jobs in November",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "नोभेम्बरमा अमेरिकामा अप्रत्याशित रूपमा ६ हजार रोजगारी घट्यो",
-      "summary_ne": "अर्थशास्त्रीहरूले सो महिनामा अर्थतन्त्रले ९० हजार रोजगारी थप्ने अपेक्षा गरेका थिए।"
+      "summary_ne": "अर्थशास्त्रीहरूले सो महिनामा अर्थतन्त्रले ९० हजार रोजगारी थप्ने अपेक्षा गरेका थिए।",
+      "hot_since": "2026-12-04T17:25:20.602637+00:00"
     },
     {
       "id": "ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
