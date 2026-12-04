@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-04T17:06:03.430071+00:00",
+  "updated": "2026-12-04T17:45:31.316071+00:00",
   "posts": [
+    {
+      "id": "b3200f13c26105df7a6794e16b9924c43e0849c2bb081bfccf8d7414634658cd",
+      "created_at": "2026-12-04T17:45:31.316071+00:00",
+      "category": "entertainment",
+      "headline": "Critics Choice Awards 2027 Nominations Announced",
+      "summary": "३२औँ वार्षिक क्रिटिक्स च्वाइस अवार्ड्सका मनोनयनहरू आज ईटी समयअनुसार दिउँसो १२ बजे घोषणा गरिँदैछन्। यो प्रस्तुति विभिन्न टेलिभिजन तथा डिजिटल प्लेटफर्महरूमा प्रत्यक्ष प्रसारण हुनेछ।",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
+      "image": "https://variety.com/wp-content/uploads/2026/08/The-Odyssey.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b3200f13c26105df7a6794e16b9924c43e0849c2bb081bfccf8d7414634658cd",
+      "headline_ne": "क्रिटिक्स च्वाइस अवार्ड्स २०२७ का मनोनयनहरू सार्वजनिक",
+      "summary_ne": "३२औँ वार्षिक क्रिटिक्स च्वाइस अवार्ड्सका मनोनयनहरू आज दिउँसो १२ बजे घोषणा हुँदैछन्। यो प्रस्तुति विभिन्न टेलिभिजन र डिजिटल माध्यमबाट प्रत्यक्ष प्रसारण हुनेछ।",
+      "source_title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-04T17:45:31.316071+00:00"
+    },
     {
       "id": "9f92aa32a3be1955ccd399a2fae8d606461db604d1703e0b8997cbe46ebe45a1",
       "created_at": "2026-12-04T17:06:03.430071+00:00",
@@ -2434,23 +2451,6 @@
       "hot": false,
       "headline_ne": "सन् २०२६ का १० ठूला एआई सङ्गीत समाचारहरू",
       "summary_ne": "मुद्दामामिलाहरू थपिँदै गए पनि, धेरै विषयहरू अनसुलझैँ रहेको अवस्थामा पनि सङ्गीत उद्योगले प्रविधिलाई नियन्त्रणमा लिन नयाँ कदमहरू चाल्यो।"
-    },
-    {
-      "id": "a1d082aab68d45e4e0ec54ed61e0308718d1ebae8b77501f59c49b03fcc3643d",
-      "created_at": "2026-12-03T17:05:35.946484+00:00",
-      "category": "gaming",
-      "headline": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-      "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did. R",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
-      "image": "https://assetsio.gnwcdn.com/rockstar-union-gta-6.webp?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a1d082aab68d45e4e0ec54ed61e0308718d1ebae8b77501f59c49b03fcc3643d",
-      "source_title": "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-03T17:05:35.946484+00:00",
-      "headline_ne": "रकस्टारका कर्मचारीहरू युनियनलाई मान्यता दिने पक्षमा मतदान गर्दा जीटीए ६ को बोनसमा असर पर्ने डरले त्रसित बनेको खुलासा",
-      "summary_ne": "रकस्टार गेम्समा युनियनलाई मान्यता दिन भएको असफल मतदानसम्बन्धी नयाँ अनुसन्धानबाट कर्मचारीहरूलाई युनियनको पक्षमा समर्थन गरेमा उनीहरूको 'ग्रान्ड थेफ्ट अटो ६' सँग सम्बन्धित बोनस खतरामा पर्न सक्ने चेतावनी दिएर त्रसित पारिएको खुलेको छ।"
     }
   ]
 }

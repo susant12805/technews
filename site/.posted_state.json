@@ -1309,10 +1309,12 @@
     "493b441875d45f212e306f7e832688d30e078845b8ed32d50ae940371c2e368b",
     "4cea88cd713f3fc361df7f5c7a0773ae80c34cee45efa09987c483902c599a0f",
     "1ac6e96edbaf817835666f8eea36454875f47539e34e99c32ddf8694c4524859",
-    "751b320ddd5180099d91fa650f435dfbf0c9ce53efd42b14482b426b53a4b782"
+    "751b320ddd5180099d91fa650f435dfbf0c9ce53efd42b14482b426b53a4b782",
+    "b3200f13c26105df7a6794e16b9924c43e0849c2bb081bfccf8d7414634658cd",
+    "aa097afb49df33f56ca98313dc14a4da85f4cd8ca2a5cdeab4b3b5fbb8ecbc4e",
+    "60370bce94a223ba5b2325e6e657c4e720c0bf38a498fc322d7fce8cbc3dda87"
   ],
   "titles": [
-    "Foo Fighters Plot 2027 Tour",
     "We’ve long sought a way to control genes. We may have finally found it",
     "Would the total eradication of mosquitoes cause any specific or irreparable destruction to the ecosystem?",
     "Tom Gauld on a winter migration",
@@ -1611,12 +1613,13 @@
     "Divinity’s Choices ‘Make Baldur’s Gate 3 Look Like It Was a Linear Game,’ Teases Larian",
     "President Lamichhane stresses party discipline",
     "Nvidia shares plummet and US markets slide on ongoing AI concerns",
-    "Nature recovery needs urban biodiversity management"
+    "Nature recovery needs urban biodiversity management",
+    "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV"
   ],
   "daily": {
     "2026-12-04": {
       "tech": 16,
-      "entertainment": 16,
+      "entertainment": 17,
       "gaming": 16,
       "music": 16,
       "science": 16,
@@ -1627,6 +1630,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 156
+    "calls": 157
   }
 }
