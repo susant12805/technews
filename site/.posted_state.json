@@ -1369,14 +1369,16 @@
     "4c22d08b0607c3d40ad4976e128f5b1f2bb0b47eaf9f52bdb3a2c048bf6fa2a5",
     "b0bcdf9d8c3045b26a8738658caf08812fde2ec7aafb6d6b13190287c3ce0a44",
     "06bf5a5086ed51dc5e30d5d6c40fba12071373e92596948e8a60a338681052db",
-    "36a4c779511d0a3acb63e836d90ca3f4048fec34f69d7bb94d267a6ef943ea14"
+    "36a4c779511d0a3acb63e836d90ca3f4048fec34f69d7bb94d267a6ef943ea14",
+    "afc0ba2cd75e9b0a32356241915ea982b1045c4c66105805e5ef1ded2c352de1",
+    "70a83a238fdfedcad6c349d73b568551256d9b385f09572e6c801e89649eeb4e",
+    "01e550a159e46146e50656cbe032fd80324043bdd87306e74a465216e91acfb3",
+    "7de95de3e09f202aba8ce3404e3339344f810170440b89b91e33c3f6380b717f",
+    "923804314be8d146b6001595176137b1950a44821cd4b31f81798238f0ccc0a4",
+    "e35f1814a18350b38712598d70534d5ee8ec04f439eb364994ddf4c0aaa3cfe6",
+    "68ca7679d345039f4eaef49ac0fc8899496358fec03c3ceb8c2aca796f63ef67"
   ],
   "titles": [
-    "Maceo Parker, Saxophone Giant Who Played With James Brown, Prince and George Clinton’s Parliament Dies at 83",
-    "Congress wants Prime Minister Shah summoned to parliamentary committee over Sapkota case",
-    "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
-    "Owen Wilson Confirms Return as Mobius in ‘Avengers: Doomsday’",
-    "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
     "Google says its new Gemini 4 voice model is faster — and can speak before you do",
     "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
     "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
@@ -1671,22 +1673,27 @@
     "The political architecture of MRR",
     "India gives global startup investors a clearer tax playbook after Tiger Global setback",
     "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "Chancellor confirms £1.2bn miners' pension cash move"
+    "Chancellor confirms £1.2bn miners' pension cash move",
+    "Forrest Frank Announces “The Jesus Generation World Tour 2027”",
+    "8 New TV Shows to Watch This Weekend on Netflix, Prime Video, and Starz (December 4-6)",
+    "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+    "Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”",
+    "I am still Nepali Congress President, asserts Deuba"
   ],
   "daily": {
     "2026-12-04": {
-      "tech": 19,
-      "entertainment": 19,
-      "gaming": 19,
-      "music": 19,
+      "tech": 20,
+      "entertainment": 20,
+      "gaming": 20,
+      "music": 20,
       "science": 18,
-      "nepal": 19,
+      "nepal": 20,
       "business": 14,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 190
+    "calls": 191
   }
 }
