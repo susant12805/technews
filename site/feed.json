@@ -246,10 +246,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=4e61f0147b23a2a06fb86aba4022e808b3ce7325fcea68d7517befb05f0e98c2",
       "source_title": "Nvidia shares plummet and US markets slide on ongoing AI concerns",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "कृत्रिम बौद्धिकता (एआई) सम्बन्धी चिन्ताका कारण एनभिडियाको शेयरमा भारी गिरावट, अमेरिकी बजार पनि ओरालो",
-      "summary_ne": "प्रविधि र एआई क्षेत्रका केही मुख्य समस्याहरूले लगानीकर्ताहरूलाई चिन्तित बनाएको छ, जसले गर्दा प्रमुख एआई शेयरहरू र समग्र अमेरिकी बजार तल झरेको छ।"
+      "summary_ne": "प्रविधि र एआई क्षेत्रका केही मुख्य समस्याहरूले लगानीकर्ताहरूलाई चिन्तित बनाएको छ, जसले गर्दा प्रमुख एआई शेयरहरू र समग्र अमेरिकी बजार तल झरेको छ।",
+      "hot_since": "2026-12-04T19:30:29.545661+00:00"
     },
     {
       "id": "cb2315ea33200e39630ca0fd541625fa84bd666f4f9f75a00a11165d87a0c70e",
