@@ -1183,10 +1183,12 @@
     "89b2595c0567ff38f974a141a6705df7f9a8effcb8e9f9a467254bb5cb242f63",
     "f0addd1c7f4296c6d30d5d7ad757f936e66bfaf08bdccfd7bbfb875d97f7ae6d",
     "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0",
-    "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d"
+    "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d",
+    "45191a691a8f4a9b1548d062a4aa22d300f50905f26f1b38094991b18ce3baa3",
+    "1cbb6eb01dce47c5c58db5c545b3ae151627f7dc10a333688d5d508ab74e9011",
+    "805590138d9288975504c92ae22eb3d597f18b4d2d12c731c3f15370adce3d9d"
   ],
   "titles": [
-    "elbow Announce Asleep in the Back 25th Anniversary North American Tour",
     "Lana Del Rey Announces New Christmas Song to Celebrate New Album Being Finished",
     "Special Court continues final hearings in corruption case against former PM Nepal",
     "Three years after contract, Narayani bridge is just 3 percent complete",
@@ -1485,7 +1487,8 @@
     "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
     "BLACKPINK’s Lisa Has a New Blind Box Collection With Bratz That Includes an Ultra-Rare Variation: Shop Here",
     "Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC",
-    "A former textile factory in Lithuania aims to become Europe’s largest tech campus"
+    "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "China and the US are racing to put astronauts on the moon – who will win?"
   ],
   "daily": {
     "2026-12-04": {
@@ -1493,7 +1496,7 @@
       "entertainment": 9,
       "gaming": 9,
       "music": 9,
-      "science": 3,
+      "science": 4,
       "nepal": 9,
       "business": 6,
       "ai": 2
@@ -1501,6 +1504,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 83
+    "calls": 84
   }
 }

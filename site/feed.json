@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T08:55:26.428013+00:00",
+  "updated": "2026-12-04T09:00:45.986806+00:00",
   "posts": [
+    {
+      "id": "805590138d9288975504c92ae22eb3d597f18b4d2d12c731c3f15370adce3d9d",
+      "created_at": "2026-12-04T09:00:45.986806+00:00",
+      "category": "science",
+      "headline": "China and US compete in modern space race to reach the moon",
+      "summary": "नयाँ अन्तरिक्ष दौड अन्तर्गत अमेरिका र चीन चन्द्रमामा अन्तरिक्ष यात्रीहरू उतार्न प्रतिस्पर्धा गरिरहेका छन्। स्तम्भकार रबिन जर्ज एन्ड्रयूजले अमेरिकाको सहकार्यमा आधारित रणनीति र चीनको गोप्य कार्यक्रमलाई प्रकाश पार्दै योजनाहरू प्रस्तुत गरेका छन्।",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322902409.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=805590138d9288975504c92ae22eb3d597f18b4d2d12c731c3f15370adce3d9d",
+      "source_title": "China and the US are racing to put astronauts on the moon – who will win?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d",
       "created_at": "2026-12-04T08:55:26.428013+00:00",
@@ -2411,23 +2425,6 @@
       "hot": false,
       "headline_ne": "चितवनको माडीमा बाघको आक्रमणबाट एक पुरुषको मृत्यु",
       "summary_ne": "बाघलाई नियन्त्रणमा लिन माग गर्दै स्थानीय बासिन्दाले मृतकको शवसहित मुख्य सडकमा नाराबाजी तथा अवरोध सिर्जना गरेका छन्।"
-    },
-    {
-      "id": "2000c7f7a2eb1d550bc3a5ca3ba776e8c64024fd85321fe2f82bec0531100274",
-      "created_at": "2026-12-03T08:40:30.705948+00:00",
-      "category": "music",
-      "headline": "Rapper Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
-      "summary": "Rapper Blueface was arrested in Beverly Hills following allegations of domestic violence. Police stated that an alleged victim was transported to the hospital.",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/blueface-arrested-domestic-violence-beverly-hills-1235668866/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/blueface-arrest.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2000c7f7a2eb1d550bc3a5ca3ba776e8c64024fd85321fe2f82bec0531100274",
-      "headline_ne": "बेभर्ली हिल्सबाट घरेलु हिंसाको आरोपमा र्यापर ब्लुफेस पक्राउ",
-      "summary_ne": "घरेलु हिंसाको आरोपमा र्यापर ब्लुफेसलाई बेभर्ली हिल्सबाट पक्राउ गरिएको छ। प्रहरीका अनुसार एक पीडित भनिएकी महिलालाई अस्पताल लगिएको थियो।",
-      "source_title": "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-03T08:40:30.705948+00:00"
     }
   ]
 }
