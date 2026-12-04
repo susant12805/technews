@@ -1204,11 +1204,13 @@
     "65bdcab9ac9040d8e3ed23a93a43bba0e4e8e9d58c9d86e0a5763be9c96e9916",
     "b38b67891f3a4326df600ebf1243cca18f949cea557dcbb40c1a14a4c1665a5e",
     "520e2b915697a476cded865479023da0f335097e143959b84eeacfa20524523a",
-    "b41055496f64efde93f852efe20291983dd972a21fcacbea16bf689270df0fcc"
+    "b41055496f64efde93f852efe20291983dd972a21fcacbea16bf689270df0fcc",
+    "221161b1db4dc339e4b4ef39b5ce11152c21f40648d0f1bf11dc00d8834414be",
+    "a91f5bee7470be86fdf1d504364159f34b402aa39b8850bf287c8596bd00cada",
+    "08a44c11dfe29a7862e3eacb37e728fb25e2c76f53a01cabae577e748df87e1f",
+    "ae8d785f1801cff0745494b80830cca73cc1c7575c7d1568ce49f5b913894747"
   ],
   "titles": [
-    "Kathmandu administration moves to reclaim Tribhuvan University land",
-    "The unfolding Jensen Huang scandal: a timeline",
     "Partly cloudy conditions expected today",
     "Design delay leaves Gulmi-Syangja bridge unfinished after 14 years",
     "Foreign currency exchange rates fixed for today",
@@ -1506,7 +1508,9 @@
     "Nepal Meteorological Department White Paper, 2026 approved",
     "Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.",
     "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
-    "Listen to Two New Burial Songs"
+    "Listen to Two New Burial Songs",
+    "Brain benefits of exercise could be transferred in a blood sample",
+    "Three of the best board games for science lovers"
   ],
   "daily": {
     "2026-12-04": {
@@ -1514,7 +1518,7 @@
       "entertainment": 10,
       "gaming": 10,
       "music": 10,
-      "science": 4,
+      "science": 6,
       "nepal": 10,
       "business": 6,
       "ai": 2
@@ -1522,6 +1526,6 @@
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 91
+    "calls": 92
   }
 }
