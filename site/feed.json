@@ -45,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=863f5fdeb6fc7c781012226839d5a1d138f81ec3e930fef5044ab80ee742134c",
       "source_title": "Happy 25th Birthday, Music Streaming: A Tribute to the Service That Started It All (Guest Column)",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "संगीत स्ट्रिमिङको २५औँ जन्मोत्सव: यो सेवाको आरम्भ गर्ने प्लटफर्ममाथि एक विशेष लेख",
+      "summary_ne": "सन् २००१ को डिसेम्बरमा सुरु गरिएको र्‍याप्सडी (Rhapsody) ले आजका आधुनिक अन-डिमांड संगीत स्ट्रिमिङ सेवाहरूको लागि आधार तय गरेको थियो।"
     },
     {
       "id": "f737ad1974f2826d011f8f6f25c1b59c89169d9724805c72676d5e421cc7da7a",
@@ -58,8 +60,9 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/Elisabeth-Moss-e1796406804390.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=f737ad1974f2826d011f8f6f25c1b59c89169d9724805c72676d5e421cc7da7a",
       "source_title": "Elisabeth Moss Set for Lead Role in Peacock Limited Series ‘The Break-In’",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-04T19:50:25.622087+00:00"
     },
     {
       "id": "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
