@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T21:05:25.764487+00:00",
+  "updated": "2026-12-04T21:40:36.424042+00:00",
   "posts": [
+    {
+      "id": "4c22d08b0607c3d40ad4976e128f5b1f2bb0b47eaf9f52bdb3a2c048bf6fa2a5",
+      "created_at": "2026-12-04T21:40:36.424042+00:00",
+      "category": "business",
+      "headline": "Chancellor confirms £1.2bn miners' pension cash move",
+      "summary": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8798/live/0937b250-f024-11f1-99a1-253766e7ad8b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4c22d08b0607c3d40ad4976e128f5b1f2bb0b47eaf9f52bdb3a2c048bf6fa2a5",
+      "source_title": "Chancellor confirms £1.2bn miners' pension cash move",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "01d91e532b58ddf318b4485a9fc275c887a13f935ec4c853a30774fe81af53c4",
       "created_at": "2026-12-04T21:05:25.764487+00:00",
@@ -2436,23 +2450,6 @@
       "hot": false,
       "headline_ne": "एआईको सबैभन्दा महत्त्वपूर्ण सूचक अहिलेसम्म रातो भएको छैन",
       "summary_ne": "एनभिडियाको अवस्थाको मूल्याङ्कन गरिरहँदा नजिकबाट निगरानी गरिएका जिपीयू भाडाका दरहरू स्थिर रहेका छन्।"
-    },
-    {
-      "id": "6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49",
-      "created_at": "2026-12-03T19:55:24.099134+00:00",
-      "category": "ai",
-      "headline": "Nvidia CEO Jensen Huang Blames Supply Chain Leaks for Chip Smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified during a Thursday Senate hearing that the company cannot reliably track its chips if customers decide to sell them. He attributed chip smuggling issues to supply chain leakages.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49",
-      "headline_ne": "एनभिडियाका सीईओ जेन्सेन हुआङले चिप तस्करीका लागि आपूर्ति शृङ्खलाको चुहावटलाई दोष दिए",
-      "summary_ne": "एनभिडियाका सीईओ जेन्सेन हुआङले बिहीबार भएको सिनेतको सुनुवाइमा आफ्ना ग्राहकहरूले बेचेमा कम्पनीले आफ्ना चिपहरू भरपर्दो रूपमा ट्र्याक गर्न नसक्ने बताएका छन्। उनले आपूर्ति शृङ्खलाको चुहावटका कारण चिप तस्करी भएको बताए।",
-      "source_title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T14:35:23.141793+00:00"
     }
   ]
 }
