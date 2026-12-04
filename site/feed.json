@@ -61,7 +61,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=e7711cec4483655f627696f13d612ee7ff46aaf779bded098f96fe688671bd07",
       "source_title": "Divinity’s Choices ‘Make Baldur’s Gate 3 Look Like It Was a Linear Game,’ Teases Larian",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "डिभिनिटीका छनौटहरूले ‘बाल्डर्स गेट ३ लाई रेखीय खेल जस्तो देखाउनेछन्,’ लारियनको दाबी",
+      "summary_ne": "लारियन स्टुडियोजका अनुसार आगामी आरपीजी डिभिनिटी ‘डिभिनिटी: ओरिजिनल सिन २ बाट बाल्डर्स गेट ३ मा देखkएको जस्तै ठूलो फड्को’ हुनेछ।"
     },
     {
       "id": "f303c6ece0a541bc7a4926f76a5723f3665217d08b6f25a30975a66fbc68bd6f",
@@ -141,8 +143,9 @@
       "headline_ne": "वाल स्ट्रिटले २४ घण्टै शेयर कारोबार सुरु गर्ने",
       "summary_ne": "टेक-हेभी नास्डाकसहित पाँचवटा अमेरिकी स्टक एक्सचेञ्जमा यो आइतबारदेखि २४ घण्टा नै शेयर कारोबार सुरु हुनेछ। यस कदमले बजारमा रातभर शेयर कारोबारको सुरुवात गर्नेछ।",
       "source_title": "Wall Street to launch all-night share trading",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-04T17:40:25.120877+00:00"
     },
     {
       "id": "529a746e77e65bbe0621ab59c3a4093da1ae00fd3b3096dbd248abedec356f2a",
