@@ -1379,10 +1379,11 @@
     "68ca7679d345039f4eaef49ac0fc8899496358fec03c3ceb8c2aca796f63ef67",
     "f8b353b16d5d526621539edbf43898e012e1237db29a8cb094ae2dd442a2354a",
     "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155",
-    "05e38643b3f7afca332c983334cb532ef1a8f9bb544da50d9ef1971802e8447b"
+    "05e38643b3f7afca332c983334cb532ef1a8f9bb544da50d9ef1971802e8447b",
+    "805c523ed4bf278e45997c6bf6fd6f255ec01a690a60d2455f6bb3fe62b25ad3",
+    "819672baa4b4ca785ef308e633b2b47dcfdd9c48b78540a728fa6270bc316a35"
   ],
   "titles": [
-    "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
     "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
     "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
     "Slayyyter Will Bring ‘Wor$t Man in the World’ Tour to Arenas in 2027",
@@ -1681,7 +1682,8 @@
     "Robo-soldier startup imploding after co-founder firing, missed payrolls",
     "Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”",
     "I am still Nepali Congress President, asserts Deuba",
-    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress"
+    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
   ],
   "daily": {
     "2026-12-04": {
@@ -1692,11 +1694,11 @@
       "science": 18,
       "nepal": 20,
       "business": 15,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {
     "date": "2026-12-04",
-    "calls": 193
+    "calls": 194
   }
 }
