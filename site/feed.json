@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=627447d8ac4f4ed86e2594cebbc763940e1b2f60f5a01a10725075591cd5c16f",
       "source_title": "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "टेलर स्विफ्टले साब्रिना कार्पेन्टरको प्रशंसा गर्दै भनिन्: ‘उनी एकदमै ऊर्जावान् छिन्’",
+      "summary_ne": "द हलिउड रिपोर्टर (THR) का लागि अभिनेत्री जुलिया रोबर्ट्ससँगको अन्तर्वार्तामा पप सुपरस्टारले आफूले सहकर्मीहरू कसरी छान्छिन् भन्ने बारेमा कुरा गरिन्।"
     },
     {
       "id": "d28a30f9cb5ffeaece0959f38e28f6a5bc09a4dcadb6036f9c619f2dd6c525e3",
@@ -44,8 +46,9 @@
       "headline_ne": "ओपनएआई र एन्थ्रोपिकले इन्टरनेट क्रिप्टोग्राफीमा कमजोरीहरू फेला पारे",
       "summary_ne": "ओपनएआई र एन्थ्रोपिकले संयुक्त विज्ञप्ति जारी गर्दै हालको इन्टरनेट क्रिप्टोग्राफीमा गणितीय त्रुटिहरू भेट्टाएको खुलासा गरेका छन्। कम्पनीहरूले यी कमजोरीहरू तुरुन्तै अमेरिकी सरकारलाई जानकारी गराएको बताएका छन्।",
       "source_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-05T20:05:20.305368+00:00"
     },
     {
       "id": "2c0b3e55720aa878d8d9d5d4715bc9ab758ad312283c37e1367eba044806f1ff",
