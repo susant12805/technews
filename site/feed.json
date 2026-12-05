@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-05T20:25:35.356969+00:00",
+  "updated": "2026-12-05T20:35:34.301910+00:00",
   "posts": [
+    {
+      "id": "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
+      "created_at": "2026-12-05T20:35:34.301910+00:00",
+      "category": "tech",
+      "headline": "Mistral Vibe: The coding agent for chonky codebases",
+      "summary": "https://mistral.ai/products/vibe/ https://news.ycombinator.com/item?id=50774578",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://mistral.ai/products/vibe/",
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
+      "source_title": "Mistral Vibe: The coding agent for chonky codebases",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-05T20:35:34.301910+00:00"
+    },
     {
       "id": "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
       "created_at": "2026-12-05T20:25:35.356969+00:00",
@@ -2429,22 +2444,6 @@
       "hot": false,
       "headline_ne": "गिल्टी गियर स्ट्राइभले स्ट्रिट फाइटर ६ को सिको गर्दै क्याप्कोमको विवादास्पद ‘मोडर्न कन्ट्रोल’ को आफ्नै संस्करण पुन: ल्यायो",
       "summary_ne": "आर्क सिस्टम वक्र्सले सन् २०२१ मा लञ्च भएको र त्यसयता निरन्तर अपडेट हुँदै आएको उत्कृष्ट फाइटिङ गेम 'गिल्टी गियर स्ट्राइभ' का लागि 'नेक्सस कन्ट्रोल्र्स' को घोषणा गरेको छ। यी नयाँ कन्ट्रोलहरू स्ट्रिट फाइटर ६ सँग मिल्दोजुल्दा छन्।"
-    },
-    {
-      "id": "1d98dbb7d5a22316b51d1e183df3d20f9c4f87cd6e509ccc0edf7ceaefcdd9de",
-      "created_at": "2026-12-04T13:25:28.222941+00:00",
-      "category": "nepal",
-      "headline": "Cold increases in Karnali, snowfall likely in five districts",
-      "summary": "Surkhet, December 4 The cold is intensifying in Karnali Province. Snowfall and rain are likely in the province’s mountain and high hill districts, while dense haze, fog and a cold wave have made the weather colder in the Surkhet valley. The change in weather could affect daily…",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/cold-increases-in-karnali.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/10/Humla-Snowfall-1024x755-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1d98dbb7d5a22316b51d1e183df3d20f9c4f87cd6e509ccc0edf7ceaefcdd9de",
-      "source_title": "Cold increases in Karnali, snowfall likely in five districts",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "कर्णालीमा चिसो बढ्यो, पाँच जिल्लामा हिमपातको सम्भावना",
-      "summary_ne": "सुर्खेत, मंसिर ४। कर्णाली प्रदेशमा चिसो बढ्दै गएको छ। प्रदेशका हिमाली तथा उच्च पहाडी जिल्लाहरूमा हिमपात र वर्षाको सम्भावना रहेको छ भने बाक्लो हुस्सु, कुहिरो र शीतलहरले सुर्खेत उपत्यकामा मौसम थप चिसो बनाएको छ। मौसममा आएको यस परिवर्तनले जनजीवन प्रभावित हुन सक्नेछ..."
     }
   ]
 }
