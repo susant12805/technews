@@ -1475,14 +1475,16 @@
     "215836d68b7127166b4706d2c7134ffc7a2a90fd50dbc26aa187eaaf470b46bd",
     "d097b86502e7b7c6b064ba8d72343626586607e6136133ce9a6ad3506660e1ff",
     "5af452ae14407cb565cb0fd8bfa126c458cd4fce6852add8f3577a631ea357a9",
-    "aff5abe26ecac97ff4b92766ac1d488c567b448e8d451282c430b911dd717c57"
+    "aff5abe26ecac97ff4b92766ac1d488c567b448e8d451282c430b911dd717c57",
+    "4566456f35561a43e7081c0104923fbaffd77dd62ed409f3e415c959dbf9d204",
+    "fe4534983f97b32f12763aa2393b7b9a93f8b873a9f460ffe34f3356f3d9b78d",
+    "632fec75c873fdaf29535c268584cf2ce34612d9d65d3ba7da3ad83d1d15237c",
+    "6976a3fb0ba2063c53e89f76ef1883207b20a0f1586bed8974aedc6390174728",
+    "39263b22f38ffea54589da8fe230d518aca8ced8497eb548adfac51255b078b7",
+    "633a73f73a90c09653c892534c4fb6404792219a2e5ca4a1773c283b133bf459",
+    "3c38a83ecdfd5b8ae08d53c85b2609af4d114f3e34cb98df9b2ce6c5d2ea9c56"
   ],
   "titles": [
-    "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-    "NASA Town Hall Schedule at AGU Fall Meeting",
-    "President Paudel calls for inclusive infrastructure and services to ensure rights of persons with disabilities",
-    "‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye",
-    "Nvidia’s head lawyer just made Jensen Huang look even worse",
     "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
     "Bath & Body Works’ 15th Annual Candle Day Is Back With New TikTok-Inspired Scents at the Year’s Lowest Prices",
     "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
@@ -1777,21 +1779,26 @@
     "'AI: Present and Future' released",
     "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
     "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "You Can Now Watch an Adrianne Lenker Concert Film on YouTube"
+    "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
+    "Donald Trump Names Mike Waltz As Next White House Press Secretary",
+    "Blacktopping of Chhaldi–Thadadhunga road begins after delays",
+    "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
+    "Chrome will stop trusting popular HTTPS certificates in March",
+    "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 7,
-      "entertainment": 7,
-      "tech": 7,
-      "music": 7,
-      "nepal": 7,
+      "gaming": 8,
+      "entertainment": 8,
+      "tech": 8,
+      "music": 8,
+      "nepal": 8,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 70
+    "calls": 71
   }
 }
