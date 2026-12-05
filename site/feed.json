@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-05T15:50:28.891844+00:00",
+  "updated": "2026-12-05T16:00:41.983523+00:00",
   "posts": [
+    {
+      "id": "500f01294e2558ec12f84326212c85435c7ac5b11a678c34dd3a724d907816fc",
+      "created_at": "2026-12-05T16:00:41.983523+00:00",
+      "category": "tech",
+      "headline": "Telepathic Instruments co-founder Charl Laubscher reflects on Google reliance",
+      "summary": "Charl Laubscher, co-founder and CEO of Telepathic Instruments, expressed discomfort regarding his heavy reliance on Google. Laubscher previously founded the design firm Love and Money before helping create the viral Orchid synth.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=500f01294e2558ec12f84326212c85435c7ac5b11a678c34dd3a724d907816fc",
+      "headline_ne": "टेलेप्याथिक इन्स्ट्रुमेन्ट्सका सह-संस्थापक चार्ल लाबस्चरले गुगलमाथिको निर्भरताप्रति असन्तुष्टि व्यक्त गरे",
+      "summary_ne": "टेलेप्याथिक इन्स्ट्रुमेन्ट्सका सह-संस्थापक तथा सीईओ चार्ल लाबस्चरले गुगलमाथि अत्यधिक निर्भर रहेकोमा असजिलो महसुस भएको बताएका छन्। उनले भाइरल ओर्चिड सिन्थ निर्माण गर्नुअघि लभ एन्ड मनी नामक डिजाइन फर्मको स्थापना गरेका थिए।",
+      "source_title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b9d7c53c65f3dfdc72cea598cb7b2860c79b834e00414bc0a680f9cfc520e9d4",
       "created_at": "2026-12-05T15:50:28.891844+00:00",
@@ -2422,22 +2438,6 @@
       "hot": false,
       "headline_ne": "रगतमार्फत मुसाहरूमा सारियो व्यायामको मष्तिस्कसम्बन्धी फाइदा",
       "summary_ne": "शोधकर्ताहरूले रगतको नमूना प्रयोग गरेर मुसाहरूबीच व्यायामका केही बौद्धिक फाइदाहरू सफलतापूर्वक सारेका छन्। यो पत्ता लगाइएको तथ्यले शारीरिक रूपमा सक्रिय हुन नसक्ने व्यक्तिहरूलाई भविष्यमा सहयोग पुर्याउन सक्ने सम्भावना सुझाउँछ।"
-    },
-    {
-      "id": "65bdcab9ac9040d8e3ed23a93a43bba0e4e8e9d58c9d86e0a5763be9c96e9916",
-      "created_at": "2026-12-04T09:50:45.111245+00:00",
-      "category": "music",
-      "headline": "Listen to Two New Burial Songs",
-      "summary": "His latest two-tracker “Shy Occult/Laters” is out now",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/listen-to-two-new-burial-songs/",
-      "image": "https://media.pitchfork.com/photos/6b1222fc00130d5aac2e619d/master/pass/aside_Burial.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=65bdcab9ac9040d8e3ed23a93a43bba0e4e8e9d58c9d86e0a5763be9c96e9916",
-      "source_title": "Listen to Two New Burial Songs",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "दुई नयाँ 'बुरियल' गीतहरू सुन्नुहोस्",
-      "summary_ne": "उनको पछिल्लो दुई ट्र्याकको एल्बम 'शाइ ओकल्‍ट/लेटर्स' अहिले सार्वजनिक भएको छ।"
     }
   ]
 }
