@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T20:40:26.759623+00:00",
+  "updated": "2026-12-05T21:35:22.378564+00:00",
   "posts": [
+    {
+      "id": "2378eb2b7d49143f944b7e02d7ee16863d65a655a435f33ea0f14ffaf56a2533",
+      "created_at": "2026-12-05T21:35:22.378564+00:00",
+      "category": "music",
+      "headline": "Drake Performs Hit-Filled Set at Fortnite Chapter 7 Finale",
+      "summary": "राप सुपरस्टार ड्रिकले फोर्टनाइट च्याप्टर ७ को फाइनलेमा 'गड्स प्लान' र 'हटलइन ब्लिङ' लगायतका आफ्ना क्लासिक हिट गीतहरूको प्रस्तुति दिएका छन्। यस कार्यक्रममा क्याप्टेन एक्सको खुलासा पनि गरिएको थियो।",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rb-hip-hop/drake-fortnite-concert-recap-highlights-1236396269/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2378eb2b7d49143f944b7e02d7ee16863d65a655a435f33ea0f14ffaf56a2533",
+      "source_title": "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cb44fb3440f7f4a49af089b50447b6dabe6a055bd289378e24e8072a4706d652",
       "created_at": "2026-12-05T20:40:26.759623+00:00",
@@ -2428,22 +2442,6 @@
       "hot": false,
       "headline_ne": "न्यु साइन्टिस्टको सुझाव: रेडियोहेडको सङ्गीतसहितको ह्याम्लेटको आधुनिक मञ्चन",
       "summary_ne": "रोवान हुपरका अनुसार 'ह्याम्लेट हेल टु द थिफ' नाटक, सङ्गीत र विज्ञानको एक उत्कृष्ट तथा ऊर्जावान मिश्रण हो। शेक्सपियरको यो नाटकले सधैँझैँ यस पटक पनि मानिस हुनुको अर्थ के हो भन्ने विषयमा खोजी गरेको छ।"
-    },
-    {
-      "id": "b92c22536f07b25e961be732078bdc616242f5d2309d3210c798a399d2882cc4",
-      "created_at": "2026-12-04T13:50:30.894186+00:00",
-      "category": "business",
-      "headline": "Designer Paul Smith Pledges Estate to Foundation",
-      "summary": "Designer Paul Smith has pledged his estate to a foundation. Smith launched his long career from a tiny shop in Nottingham and has a history of supporting new talent.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/4e610cb0-efdd-11f1-a14b-41252eb5a417.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b92c22536f07b25e961be732078bdc616242f5d2309d3210c798a399d2882cc4",
-      "headline_ne": "डाइ डिजाइनर पल स्मिथले फाउन्डेसनलाई सम्पत्ति दिने घोषणा गरे",
-      "summary_ne": "डाइ डिजाइनर पल स्मिथले आफ्नो सम्पत्ति फाउन्डेसनलाई हस्तान्तरण गर्ने घोषणा गरेका छन्। नटिङ्घमको एउटा सानो पसलबाट लामो करियर सुरु गरेका स्मिथले लामो समयदेखि नयाँ प्रतिभाहरूलाई सहयोग गर्दै आएका छन्।",
-      "source_title": "Designer Paul Smith pledges estate to foundation",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

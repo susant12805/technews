@@ -1599,10 +1599,10 @@
     "1c9ce374fac828a5ab0ad4a0ad954b3e10d870375f7428d2a077471006b149ff",
     "abdc918f1c29991b4f55b7fa8035aabfb9abdcdf77404a70c76320450b72fed7",
     "bbbb48b61a255773b3f5a73f6ce70e0a743e8d3387be6486abb140b3756834f0",
-    "ab3f025ef46ca420ce384b0e43766d5a05191869d40bf5ba7f49241f0c16a57e"
+    "ab3f025ef46ca420ce384b0e43766d5a05191869d40bf5ba7f49241f0c16a57e",
+    "2378eb2b7d49143f944b7e02d7ee16863d65a655a435f33ea0f14ffaf56a2533"
   ],
   "titles": [
-    "Is encryption in danger and do we need to move fast to fix it?",
     "Cloudflare will be fully post-quantum in 2027",
     "Can Ford democratize hands-free driving?",
     "Rethinking governance for AI at scale",
@@ -1901,14 +1901,15 @@
     "Mistral Vibe: The coding agent for chonky codebases",
     "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
     "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
-    "10th National Games: Sudurpaschim thrash Lumbini 4-0 in women’s football"
+    "10th National Games: Sudurpaschim thrash Lumbini 4-0 in women’s football",
+    "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More"
   ],
   "daily": {
     "2026-12-05": {
       "gaming": 19,
       "entertainment": 19,
       "tech": 15,
-      "music": 16,
+      "music": 17,
       "nepal": 19,
       "ai": 6,
       "science": 1
@@ -1916,6 +1917,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 188
+    "calls": 189
   }
 }
