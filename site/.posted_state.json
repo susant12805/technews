@@ -1435,14 +1435,14 @@
     "755456d50cbdef8419dd01c5baf34ab4f91aca5cb411237c4b3d680a94210b09",
     "f4996049dca117c18828264f175f0a8e680f19083c3bacd700ea6979f535dfc5",
     "d9daf0f205960bbadbfc9ab6c3fe9c4f78f6e8d8b22a365811d998a1e0f1bcfb",
-    "c1761035ad85f6cece28fb0c8dae47ce73cc22e836ea99a19d93999e21a9d80a"
+    "c1761035ad85f6cece28fb0c8dae47ce73cc22e836ea99a19d93999e21a9d80a",
+    "137fe34ddf292f65ac7d63f7cb17248c9d12710c05b321d9405131054947879a",
+    "445447988611795612f5444265aeeaf10cc5ae31a6e13fcc06f3b5637951752f",
+    "30787848010d06ce6cc6f6df7b9f96a3d6642fad10ba8ca783e1a82570fda45d",
+    "fc10e08388e55a4a86f0ca304904dca70cc3ff54a4b9ee407ae01098e113e687",
+    "fa8f76ee2b33fde83ffaf8a5cf558507a1a9b0ef4de5936dbd03fcf3d5ad7c74"
   ],
   "titles": [
-    "'It used to be against my morals': The young defence entrepreneurs",
-    "Wegovy will be available on the NHS for severe liver disease next year",
-    "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "Taylor Swift on Women in Hollywood Leadership: “A Woman Experiencing Extended Success Is Still Viewed as Quite Suspicious”",
-    "Meme Stock Vulture GameStop Auctions Off Priceless Game Informer Vault",
     "Angie Martinez to Release Full 2-Hour Interview With 2Pac From ‘The Tupac Tapes’ This Week",
     "Russian attacks across Ukraine kill 25, damage German embassy in Kyiv",
     "Petrol prices fall 16p in November in biggest monthly drop on record",
@@ -1737,21 +1737,26 @@
     "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
     "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
     "Ranimahal’s artistic design enchants festival visitors",
-    "Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’"
+    "Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’",
+    "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
+    "My OpenAI Dot made a discovery without me asking",
+    "Nepal Rastra Bank fixes foreign exchange rates for today",
+    "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
+    "Marvel's Digital App is Officially Shutting Down in 2026"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 4,
-      "entertainment": 4,
-      "tech": 4,
-      "music": 4,
-      "nepal": 4,
+      "gaming": 5,
+      "entertainment": 5,
+      "tech": 5,
+      "music": 5,
+      "nepal": 5,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 40
+    "calls": 41
   }
 }
