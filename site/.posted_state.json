@@ -1552,11 +1552,12 @@
     "a743871fa9bcb0fde812cd3c3db3f670dc3f818778e8004c7b0c830e4d1f4915",
     "b9d7c53c65f3dfdc72cea598cb7b2860c79b834e00414bc0a680f9cfc520e9d4",
     "500f01294e2558ec12f84326212c85435c7ac5b11a678c34dd3a724d907816fc",
-    "e1ab076926b18b779eca7b027a3bc6d88ad71e88ed1299014cf8930b7d69db4f"
+    "e1ab076926b18b779eca7b027a3bc6d88ad71e88ed1299014cf8930b7d69db4f",
+    "21bf824d5c4dd378496cf5864467269ce6d7d603552426afb9943290da790ba5",
+    "5c632b08e8dc8c90ce69fdb9b193b221b76348f866bfad6ed1fdfa340531ee73",
+    "72cc8ea21ea016b7b0ff7df0ab98794f9b4a21470763935e8868cfdae49270c3"
   ],
   "titles": [
-    "Home Minister Gurung’s wedding revives memories of Deuba’s marriage",
-    "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
     "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
     "The 10 best science documentaries of the year – including a mind-bending take on reality",
     "Humans ventured further than ever from Earth in 2026",
@@ -1854,14 +1855,16 @@
     "Two teenagers drown in pond in Nepalgunj",
     "Zombie Apocalypse Archie Show Casts More Iconic Characters",
     "Jazz Icon Billie Holiday Receives Trump Pardon For 1947 Drug Conviction",
-    "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google"
+    "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+    "FreeHand",
+    "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation"
   ],
   "daily": {
     "2026-12-05": {
       "gaming": 15,
       "entertainment": 15,
-      "tech": 12,
-      "music": 12,
+      "tech": 13,
+      "music": 13,
       "nepal": 15,
       "ai": 2,
       "science": 1
@@ -1869,6 +1872,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 146
+    "calls": 147
   }
 }

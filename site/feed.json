@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-05T16:00:41.983523+00:00",
+  "updated": "2026-12-05T16:35:27.854042+00:00",
   "posts": [
+    {
+      "id": "72cc8ea21ea016b7b0ff7df0ab98794f9b4a21470763935e8868cfdae49270c3",
+      "created_at": "2026-12-05T16:35:27.854042+00:00",
+      "category": "music",
+      "headline": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+      "summary": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2297492269.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=72cc8ea21ea016b7b0ff7df0ab98794f9b4a21470763935e8868cfdae49270c3",
+      "source_title": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "5c632b08e8dc8c90ce69fdb9b193b221b76348f866bfad6ed1fdfa340531ee73",
+      "created_at": "2026-12-05T16:35:27.733555+00:00",
+      "category": "tech",
+      "headline": "Microsoft Releases FreeHand Project",
+      "summary": "Microsoft has made FreeHand available on its GitHub pages. The project can be accessed directly through its official repository link.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://microsoft.github.io/FreeHand/",
+      "image": "https://microsoft.github.io/FreeHand/social-preview.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5c632b08e8dc8c90ce69fdb9b193b221b76348f866bfad6ed1fdfa340531ee73",
+      "headline_ne": "माइक्रोसफ्टले फ्रीह्यान्ड प्रोजेक्ट सार्वजनिक गर्यो",
+      "summary_ne": "माइक्रोसफ्टले आफ्नो जिथब पेजमार्फत फ्रीह्यान्ड उपलब्ध गराएको છે। यो प्रोजेक्टलाई यसको आधिकारिक रिपोजिटरी लिङ्कबाट सीधै पहुँच गर्न सकिन्छ।",
+      "source_title": "FreeHand",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-05T16:35:27.733555+00:00"
+    },
     {
       "id": "500f01294e2558ec12f84326212c85435c7ac5b11a678c34dd3a724d907816fc",
       "created_at": "2026-12-05T16:00:41.983523+00:00",
@@ -2412,38 +2443,6 @@
       "source_title": "UK growth forecast upgraded for next year by OECD",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "a91f5bee7470be86fdf1d504364159f34b402aa39b8850bf287c8596bd00cada",
-      "created_at": "2026-12-04T10:00:45.716477+00:00",
-      "category": "science",
-      "headline": "Three of the best board games for science lovers",
-      "summary": "Our top board game picks include a fiendish numerical puzzle, a delightful wildlife challenge and an old favourite reimagined as a climate change allegory",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602180-three-of-the-best-board-games-for-science-lovers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322649488.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a91f5bee7470be86fdf1d504364159f34b402aa39b8850bf287c8596bd00cada",
-      "source_title": "Three of the best board games for science lovers",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "विज्ञान प्रेमीहरूका लागि उत्कृष्ट तीन बोर्ड गेमहरू",
-      "summary_ne": "हाम्रा शीर्ष बोर्ड गेम छдोटहरूमा एउटा कठिन संख्यात्मक पजल, रमाइलो वन्यजन्तु चुनौती र जलवायु परिवर्तनको रूपकको रूपमा पुन: परिकल्पना गरिएको एउटा पुरानो मनपर्ने खेल समावेश छन्।"
-    },
-    {
-      "id": "221161b1db4dc339e4b4ef39b5ce11152c21f40648d0f1bf11dc00d8834414be",
-      "created_at": "2026-12-04T10:00:45.714685+00:00",
-      "category": "science",
-      "headline": "Brain benefits of exercise transferred between mice via blood",
-      "summary": "शोधकर्ताहरूले रगतको नमूना प्रयोग गरेर मुसाहरूबीच व्यायामका केही बौद्धिक फाइदाहरू सफलतापूर्वक सारेका छन्। यो पत्ता लगाइएको तथ्यले शारीरिक रूपमा सक्रिय हुन नसक्ने व्यक्तिहरूलाई भविष्यमा सहयोग पुर्याउन सक्ने सम्भावना सुझाउँछ।",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602321-brain-benefits-of-exercise-could-be-transferred-in-a-blood-sample/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322208689.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=221161b1db4dc339e4b4ef39b5ce11152c21f40648d0f1bf11dc00d8834414be",
-      "source_title": "Brain benefits of exercise could be transferred in a blood sample",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रगतमार्फत मुसाहरूमा सारियो व्यायामको मष्तिस्कसम्बन्धी फाइदा",
-      "summary_ne": "शोधकर्ताहरूले रगतको नमूना प्रयोग गरेर मुसाहरूबीच व्यायामका केही बौद्धिक फाइदाहरू सफलतापूर्वक सारेका छन्। यो पत्ता लगाइएको तथ्यले शारीरिक रूपमा सक्रिय हुन नसक्ने व्यक्तिहरूलाई भविष्यमा सहयोग पुर्याउन सक्ने सम्भावना सुझाउँछ।"
     }
   ]
 }
