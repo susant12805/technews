@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1",
       "source_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "युट्युबले पूर्ण रूपमा ‘एआई’ बाट बनेका ट्र्याकहरूलाई सब्स्क्रिप्सन भुक्तानी नदिने घोषणा गर्‍यो",
+      "summary_ne": "युट्युबले कृत्रिम बौद्धिकता (एआई) बाट उत्पादित संगीतलाई पूर्ण रूपमा हटाउने वा पूर्ण रूपमा मुद्रीकरण (आम्दानी) बन्द गर्ने निर्णय भने गरेको छैन।"
     },
     {
       "id": "c082ac52a36e5ad77c194c7e84d355a396f73897ba25cf22e87191cb79ace35c",
@@ -303,10 +305,11 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/Glenn-Close-John-Malkovich-Actors-on-Actors.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=30d22691f47610eba63ef180880ddd57264123ac0877e03b1b55c4cd520e3d07",
       "source_title": "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "‘मलाई घृणित हुनु मन पर्छ’: ग्लेन क्लोज र जोन मालकोभिच ‘डन्जरस लियासन्स’ का सुटिङका रोमाञ्चक किस्सा सुनाउन पुनर्संयोजन हुँदै",
-      "summary_ne": "यो अन्तर्वार्ता भेराइटी र सीएनएनको ‘एक्टर्स अन एक्टर्स’ शृङ्खलाको एक भाग हो। सीएनएन डटकम/वाच (वा सीएनएन एप) तथा भेराइटीको युट्युब च्यानलमा नेपाली समय अनुसार राति पौने २ बजेबाट भिडियो अन्तर्वार्ता पूरा हेर्नुहोस्। ग्लेन क्लोज र जोन मालकोभिचको अभिनय रहेको ‘डन्जरस लियासन्स’ फिल्म..."
+      "summary_ne": "यो अन्तर्वार्ता भेराइटी र सीएनएनको ‘एक्टर्स अन एक्टर्स’ शृङ्खलाको एक भाग हो। सीएनएन डटकम/वाच (वा सीएनएन एप) तथा भेराइटीको युट्युब च्यानलमा नेपाली समय अनुसार राति पौने २ बजेबाट भिडियो अन्तर्वार्ता पूरा हेर्नुहोस्। ग्लेन क्लोज र जोन मालकोभिचको अभिनय रहेको ‘डन्जरस लियासन्स’ फिल्म...",
+      "hot_since": "2026-12-05T19:00:36.108816+00:00"
     },
     {
       "id": "30c09675fae4f64556187a63249e74100473aeb827d5e8e582f3c49fe62348a6",
