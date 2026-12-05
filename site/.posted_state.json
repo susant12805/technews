@@ -1596,7 +1596,9 @@
     "548059238e4813e0e1d0fd1a43dad751ed201a785bc9d7f50c85cad6eb1bf03a",
     "3579eb256111758c6cbbbaeb7252b7f05fbf229adb3220b2845dcdf3275bb232",
     "f9245b6e2b42721264917098f1c4c9112c7792ef858763e0902b18f421d844ab",
-    "1c9ce374fac828a5ab0ad4a0ad954b3e10d870375f7428d2a077471006b149ff"
+    "1c9ce374fac828a5ab0ad4a0ad954b3e10d870375f7428d2a077471006b149ff",
+    "abdc918f1c29991b4f55b7fa8035aabfb9abdcdf77404a70c76320450b72fed7",
+    "bbbb48b61a255773b3f5a73f6ce70e0a743e8d3387be6486abb140b3756834f0"
   ],
   "titles": [
     "Is encryption in danger and do we need to move fast to fix it?",
@@ -1913,6 +1915,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 186
+    "calls": 187
   }
 }
