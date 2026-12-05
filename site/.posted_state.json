@@ -1556,10 +1556,11 @@
     "21bf824d5c4dd378496cf5864467269ce6d7d603552426afb9943290da790ba5",
     "5c632b08e8dc8c90ce69fdb9b193b221b76348f866bfad6ed1fdfa340531ee73",
     "72cc8ea21ea016b7b0ff7df0ab98794f9b4a21470763935e8868cfdae49270c3",
-    "cf5d51a15c5655a113c19034b636f5c7acdbf1e99c1e8b90d521f0a12164ebad"
+    "cf5d51a15c5655a113c19034b636f5c7acdbf1e99c1e8b90d521f0a12164ebad",
+    "d713d88d2fef15b8559f3becc1bd055d0ff6cfb6895c03abaa69fa2a8295d3a0",
+    "673653b7620c3e4e4fdd34b98662692a5b612ec983b765acd793238680d0df73"
   ],
   "titles": [
-    "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
     "The 10 best science documentaries of the year – including a mind-bending take on reality",
     "Humans ventured further than ever from Earth in 2026",
     "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
@@ -1858,7 +1859,8 @@
     "Jazz Icon Billie Holiday Receives Trump Pardon For 1947 Drug Conviction",
     "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
     "FreeHand",
-    "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation"
+    "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+    "Jensen Huang does not recall"
   ],
   "daily": {
     "2026-12-05": {
@@ -1867,12 +1869,12 @@
       "tech": 13,
       "music": 13,
       "nepal": 15,
-      "ai": 2,
+      "ai": 3,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 148
+    "calls": 149
   }
 }
