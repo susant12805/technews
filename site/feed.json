@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-05T20:00:52.745454+00:00",
+  "updated": "2026-12-05T20:25:35.356969+00:00",
   "posts": [
+    {
+      "id": "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
+      "created_at": "2026-12-05T20:25:35.356969+00:00",
+      "category": "ai",
+      "headline": "OpenAI and Anthropic say new cryptography flaws are not immediate threats",
+      "summary": "OpenAI and Anthropic have released a joint statement regarding recent research on cryptography vulnerabilities. The companies stated that these flaws do not pose an immediate threat, despite reportedly alarming federal security agencies.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
+      "headline_ne": "ओपनएआई र एन्थ्रोपिकले नयाँ क्रिप्टोग्राफी कमजोरीहरू तत्काल खतरा नभएको बताए",
+      "summary_ne": "ओपनएआई र एन्थ्रोपिकले क्रिप्टोग्राफीका नयाँ कमजोरीहरूसँग सम्बन्धित हालैको अनुसन्धानबारे संयुक्त वक्तव्य जारी गरेका छन्। संघीय सुरक्षा निकायहरूमा चिन्ता बढाएको भनिए तापनि यी कमजोरीहरूले तत्काल कुनै खतरा उत्पन्न नगर्ने कम्पनीहरूले बताएका छन्।",
+      "source_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "627447d8ac4f4ed86e2594cebbc763940e1b2f60f5a01a10725075591cd5c16f",
       "created_at": "2026-12-05T20:00:52.745454+00:00",
@@ -2429,23 +2445,6 @@
       "hot": false,
       "headline_ne": "कर्णालीमा चिसो बढ्यो, पाँच जिल्लामा हिमपातको सम्भावना",
       "summary_ne": "सुर्खेत, मंसिर ४। कर्णाली प्रदेशमा चिसो बढ्दै गएको छ। प्रदेशका हिमाली तथा उच्च पहाडी जिल्लाहरूमा हिमपात र वर्षाको सम्भावना रहेको छ भने बाक्लो हुस्सु, कुहिरो र शीतलहरले सुर्खेत उपत्यकामा मौसम थप चिसो बनाएको छ। मौसममा आएको यस परिवर्तनले जनजीवन प्रभावित हुन सक्नेछ..."
-    },
-    {
-      "id": "13dabc083048e20e32adfbd6340cd634f0e5a9b3188868a208668a57b6e8210f",
-      "created_at": "2026-12-04T13:25:26.674850+00:00",
-      "category": "entertainment",
-      "headline": "Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event",
-      "summary": "Chris Hemsworth calmly sidestepped a man who jumped a security fence and attempted to run towards him during a television interview at a red carpet event for Avengers: Doomsday in Australia. Hemsworth was speaking with Angela Bishop, Entertainment Editor at the Aussie outlet…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/",
-      "image": "https://deadline.com/wp-content/uploads/2026/02/P1015CYA-e1770351667795.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=13dabc083048e20e32adfbd6340cd634f0e5a9b3188868a208668a57b6e8210f",
-      "source_title": "Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T13:25:26.674850+00:00",
-      "headline_ne": "‘डूम्सडे’ को रेड कार्पेट कार्यक्रममा टेलिभिजन अन्तर्वार्ताका क्रममा क्रिस हेम्सवर्थतर्फ दौडिएका सुरक्षा उल्लङ्घनकर्तालाई अभिनेताले छले",
-      "summary_ne": "अष्ट्रेलियामा आयोजित 'एभेन्जर्स: डूम्सडे' को रेड कार्पेट कार्यक्रममा टेलिभिजन अन्तर्वार्ता दिइरहेका बेला क्रिस हेम्सवर्थले सुरक्षा बार नाघेर आफूतिर दौडिएका एक व्यक्तिलाई शान्तपूर्वक छलेका छन्। हेम्सवर्थ अष्ट्रेलियाली मिडिया आउटलेटकी मनोरञ्जन सम्पादक एञ्जेला विशपसँग कुराकानी गरिरहेका थिए।"
     }
   ]
 }

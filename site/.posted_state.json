@@ -1584,10 +1584,11 @@
     "627447d8ac4f4ed86e2594cebbc763940e1b2f60f5a01a10725075591cd5c16f",
     "30f89bdbff262a2c801739fa6d1c212390a4c9fb2b284a8163c78b7966ff7c27",
     "f97f0ee4dc640d04d79c3ac7e40b4bfdff57f202f83203ba5cf8c6f39786da0e",
-    "8aa6ad417d5d06bba412e58888a0acc039bf31442744f5605b3c248e0b30c998"
+    "8aa6ad417d5d06bba412e58888a0acc039bf31442744f5605b3c248e0b30c998",
+    "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
+    "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a"
   ],
   "titles": [
-    "Electricity grid operator boss resigns as government backs change in leadership",
     "NEPSE sheds 6.70 points as daily turnover reaches Rs 4.34 billion",
     "Alicia Keys and Swizz Beatz Talk First Joint Album, ‘Lovers Rose’: ‘An Invitation to Let Your Nervous System Breathe’",
     "‘12 12 12’ Producer, ‘The Night Manager’ Creator Launch Electric Showroom, Partner With BBC Studios",
@@ -1886,7 +1887,8 @@
     "Cabinet recommends ordinances on investment, infrastructure and governance",
     "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
-    "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’"
+    "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
+    "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
   ],
   "daily": {
     "2026-12-05": {
@@ -1895,12 +1897,12 @@
       "tech": 14,
       "music": 16,
       "nepal": 18,
-      "ai": 5,
+      "ai": 6,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 178
+    "calls": 179
   }
 }
