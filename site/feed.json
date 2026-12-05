@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T00:15:28.005802+00:00",
+  "updated": "2026-12-05T00:50:28.639497+00:00",
   "posts": [
+    {
+      "id": "4d4bc0fa74f229cefd1eb6215c26fa3a3828ef53f362b90d6333cd6f259f2f26",
+      "created_at": "2026-12-05T00:50:28.639497+00:00",
+      "category": "science",
+      "headline": "Curiosity's Mars Descent Imager Remembered Over 14 Years Later",
+      "summary": "क्यूरियोसिटी रोभर गेल क्रेटरमा अवतरण गरेको १४ वर्षभन्दा बढी समयपछि, एमएएचएलआई की उप-प्रमुख अन्वेषक मिसेल मिनिट्टीले मार्स डिसेन्ट इमेजर (MARDI) क्यामेराको बारेमा चर्चा गर्नुभएको छ। रोभरको तल्लो भागमा रहेको यस सानो क्यामेरालाई अवतरणको चलचित्र बनाउने जिम्मेवारी दिइएको थियो।",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&#038;h=1200&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4d4bc0fa74f229cefd1eb6215c26fa3a3828ef53f362b90d6333cd6f259f2f26",
+      "source_title": "Sols 5091-5096: The Little Camera That Could",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8070e13f8298167de8bf94c6f474e6f5994a27c660162d3ab2642b037717a816",
       "created_at": "2026-12-05T00:15:28.005802+00:00",
@@ -2440,22 +2454,6 @@
       "hot": false,
       "headline_ne": "ट्विचका नयाँ सीईओ स्टेफन जिलेटको च्याट हिस्ट्रीलाई लिएर गेमरहरूबीच विवाद",
       "summary_ne": "ट्विचका नयाँ सीईओ स्टेफन जिलेटको द बर्नटपिनट र अस्मगल्ड स्ट्रिमहरूको च्याट हिस्ट्री पत्ता लागेसँगै गेमरहरू सांस्कृतिक विवादमा फसेका छन्। यो घटनाले स्ट्रिमिङ प्लेटफर्मको नेतृत्व परिवर्तनमा तुरुन्तै देखिएको समुदायको चासोलाई उजागर गरेको छ।"
-    },
-    {
-      "id": "c10eee55d101886f6fccefe089bed9217640218a016e1c154799497b239f8702",
-      "created_at": "2026-12-04T00:00:53.712544+00:00",
-      "category": "entertainment",
-      "headline": "Troy Aikman to Depart ESPN Following NFL Season",
-      "summary": "Troy Aikman will leave ESPN at the conclusion of the current NFL season. The broadcaster and former Hall of Fame NFL player's departure was confirmed following initial reports by Bloomberg.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/troy-aikman-leaving-espn-after-nfl-season-1237240240/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Troy-Aikman.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c10eee55d101886f6fccefe089bed9217640218a016e1c154799497b239f8702",
-      "headline_ne": "ट्रोइ ऐकम्यानले चालु एनएफएल सिजनपछि इएसपिएन छोड्ने",
-      "summary_ne": "ट्रोइ ऐकम्यानले चालु एनएफएल सिजनको समाप्तिसँगै इएसपिएन छोड्ने भएका छन्। ब्लूमबर्गले पहिलो पटक यो समाचार सार्वजनिक गरेको थियो र एक स्रोतले डेडलाइनलाई यसको पुष्टि गरेको छ।",
-      "source_title": "Troy Aikman To Leave ESPN After End Of Current NFL Season",
-      "trend": 2,
-      "hot": false
     }
   ]
 }
