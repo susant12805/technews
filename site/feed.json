@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-05T19:25:24.156695+00:00",
+  "updated": "2026-12-05T19:50:26.936907+00:00",
   "posts": [
+    {
+      "id": "d28a30f9cb5ffeaece0959f38e28f6a5bc09a4dcadb6036f9c619f2dd6c525e3",
+      "created_at": "2026-12-05T19:50:26.936907+00:00",
+      "category": "music",
+      "headline": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
+      "summary": "The pop superstar earns her 12th No. 1 at the format.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d28a30f9cb5ffeaece0959f38e28f6a5bc09a4dcadb6036f9c619f2dd6c525e3",
+      "source_title": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "5eba77a44ffc04eb19c81b57a260fb8a815d2a082b058625abd573f195be43ef",
+      "created_at": "2026-12-05T19:50:26.935122+00:00",
+      "category": "tech",
+      "headline": "OpenAI and Anthropic Identify Weaknesses in Internet Cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement revealing they independently found mathematical flaws in current internet cryptography. The companies stated they immediately disclosed these weaknesses to the US government, confirming they are the frontier AI companies previously referenced.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5eba77a44ffc04eb19c81b57a260fb8a815d2a082b058625abd573f195be43ef",
+      "headline_ne": "ओपनएआई र एन्थ्रोपिकले इन्टरनेट क्रिप्टोग्राफीमा कमजोरीहरू फेला पारे",
+      "summary_ne": "ओपनएआई र एन्थ्रोपिकले संयुक्त विज्ञप्ति जारी गर्दै हालको इन्टरनेट क्रिप्टोग्राफीमा गणितीय त्रुटिहरू भेट्टाएको खुलासा गरेका छन्। कम्पनीहरूले यी कमजोरीहरू तुरुन्तै अमेरिकी सरकारलाई जानकारी गराएको बताएका छन्।",
+      "source_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2c0b3e55720aa878d8d9d5d4715bc9ab758ad312283c37e1367eba044806f1ff",
       "created_at": "2026-12-05T19:25:24.156695+00:00",
@@ -2414,38 +2444,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-04T13:25:26.673317+00:00"
-    },
-    {
-      "id": "5af917cdf56419238307178a6c2114a07ab65bb0bda19088decdf3f769ed7a86",
-      "created_at": "2026-12-04T12:55:23.072883+00:00",
-      "category": "science",
-      "headline": "Why saving nature takes more than conservation",
-      "summary": "Wildlife continues to decline, habitats remain fragmented, and the impacts of climate change are becoming increasingly visible. These shared challenges demand a shared response.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602597-why-saving-nature-takes-more-than-conservation/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/National-Forest-Albert-Village-Lake.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5af917cdf56419238307178a6c2114a07ab65bb0bda19088decdf3f769ed7a86",
-      "source_title": "Why saving nature takes more than conservation",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "प्रकृतिको संरक्षणका लागि किन संरक्षणमात्रै पर्याप्त छैन",
-      "summary_ne": "वन्यजन्तु घट्ने क्रम जारी छ, बाсस्थानहरू खण्डित छन् र जलवायु परिवर्तनका प्रभावहरू तीव्र रूपमा देखिन थालेका छन्। यी साझा चुनौतीहरूको सामना गर्न साझा प्रतिक्रिया आवश्यक छ।"
-    },
-    {
-      "id": "39548f5e2864cea6e938ec3909d6521ed3f5be63be556400f9c48f977fb41f7f",
-      "created_at": "2026-12-04T12:55:23.071146+00:00",
-      "category": "science",
-      "headline": "Long-term stewardship: the overlooked key to nature recovery",
-      "summary": "Most conservation funding lasts three to five years, but habitats take decades to mature. See how we are restoring 1,000 hectares for lasting nature recovery.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602590-long-term-stewardship-the-overlooked-key-to-nature-recovery/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/Kingfisher-in-the-park.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=39548f5e2864cea6e938ec3909d6521ed3f5be63be556400f9c48f977fb41f7f",
-      "source_title": "Long-term stewardship: the overlooked key to nature recovery",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "दीर्घकालीन संरक्षण: प्रकृतिको पुनरुत्थानको ओझेलमा परेको मुख्य कुρό",
-      "summary_ne": "अधिकांश संरक्षण कोष तीनदेखि पाँच वर्षसम्म मात्र रहने गर्छ, तर वासस्थानहरूलाई परिपक्व हुन दशकौं लाग्छ। दिगो रूपमा प्राकृतिक पुनरुत्थानका लागि हामी कसरी १,००० हेक्टर क्षेत्र पुनःस्थापना गर्दैछौं, हेर्नुहोस्।"
     }
   ]
 }
