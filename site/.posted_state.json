@@ -1403,15 +1403,15 @@
     "7486e8a33480630c808fd62fcd586aea2938d2f0ccf0f2aeda29e24742f5cc1c",
     "3798cffe2330d9f5f1d93155290a4c1d2cc98a683e9de2933bbf177cc4411ff3",
     "a91a8c293813daa58d897f69108b96a32e718de8e29af7e63031b52be858d1c5",
-    "04c542f0b927bfb85314869409ea7680abaeaca5096446d7e988104801dbd1b6"
+    "04c542f0b927bfb85314869409ea7680abaeaca5096446d7e988104801dbd1b6",
+    "bca73639a7705945eb852180c0b0953bd29ddc942f4f8f76d18fc10cb6da6249",
+    "662513d50a826ce6354d78cdeb50e3d94fb79e477934dd78ccd6d2c65ca40912",
+    "ab1b2519274ce229334c8a21a3ba0a3e2fea2c554a21c22cdcd97c0f61622b50",
+    "0f90a5eb4912b2688f7a59ccdfacd910d0f3ac98cdd44a28736dd655157fb625",
+    "fedc389bccefb8a73b928c3c45107b9128d2c0deba47993742b4cc576f32f381",
+    "8070e13f8298167de8bf94c6f474e6f5994a27c660162d3ab2642b037717a816"
   ],
   "titles": [
-    "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
-    "30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds",
-    "The end of freelance web development",
-    "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-    "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-    "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
     "Where to Stream 2026 Rockefeller Center Christmas Tree Lighting Live, Hosted by Cynthia Erivo",
     "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
     "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
@@ -1705,19 +1705,26 @@
     "Trump posthumously pardons jazz legend Billie Holiday",
     "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
     "Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
-    "Tribhuvan University raises daily pay for student interns"
+    "Tribhuvan University raises daily pay for student interns",
+    "eBay Will Pull GameStop’s $100 Million Game Informer Vault Auction Over Policy Violation",
+    "I just heard from a reliable source that ECC P-256 was broken",
+    "David Harbour Talks ‘Violent Night 2’ and the Day Real Thieves Robbed a Fake Jewelry Store on Set",
+    "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
+    "Police-customs dispute halts exports from Kathmandu airport",
+    "OpenAI’s annualized revenue reportedly hovers at $50B"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 1,
-      "entertainment": 1,
-      "tech": 1,
-      "music": 1,
-      "nepal": 1
+      "gaming": 2,
+      "entertainment": 2,
+      "tech": 2,
+      "music": 2,
+      "nepal": 2,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 10
+    "calls": 11
   }
 }
