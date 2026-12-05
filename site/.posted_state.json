@@ -1507,7 +1507,9 @@
     "80c90bfe78b1b2e7b076ac30dca3d5bbe07f61b34d91687875e4ef29629b8439",
     "1c3c04ba45fd8dd57030d085e1bcfb9f5d81da20a656a25377e7602e7810a2fa",
     "82338afa384baf11d31a7884c9efae278732d8d5d9a8576bff4cb22e009243fb",
-    "4d913db51ead9556d56ce6b4bba2d23a31f511230a068d3880a2421b5996e025"
+    "4d913db51ead9556d56ce6b4bba2d23a31f511230a068d3880a2421b5996e025",
+    "241035367b8b3030770c02fab7285ca50e18d7b8b6145a305c129b59f6e58ff2",
+    "738e9fe6ee15f5961db22777ea8785773f0ea2abfa1782fea1d46c46623e2c6a"
   ],
   "titles": [
     "Independent testing shows Army detonation didn’t spread lead through Iowa",
@@ -1824,6 +1826,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 103
+    "calls": 104
   }
 }
