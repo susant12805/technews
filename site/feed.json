@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-05T21:50:26.873749+00:00",
+  "updated": "2026-12-05T22:50:32.368956+00:00",
   "posts": [
+    {
+      "id": "ea1ea82aff364a7e6d64e56ef3f66ef3dc0e4efb14aa29eac354f112d363fad7",
+      "created_at": "2026-12-05T22:50:32.368956+00:00",
+      "category": "tech",
+      "headline": "Brooklyn Art Space Faces Backlash Over Palantir Holiday Party",
+      "summary": "Pioneer Works, a non-profit arts venue in Brooklyn, is facing intense backlash and issued an apology after hosting Palantir's holiday party. The event led dozens of artists to speak out, the cancellation of the Press Play literary arts festival, and the arrest of a security guard for assault.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ea1ea82aff364a7e6d64e56ef3f66ef3dc0e4efb14aa29eac354f112d363fad7",
+      "headline_ne": "पेलान्टिरको पार्टी आयोजना गरेपछि ब्रुकलिनको कला केन्द्र विवादमा",
+      "summary_ne": "ब्रुकलिनको रेड हुकस्थित गैरनाफामुखी कला केन्द्र पाइयोनीयर वर्क्सले पेलान्टिरको हलिवड पार्टी आयोजना गरेपछि व्यापक विरोधको सामना गर्दै माफी माग्न बाध्य भएको छ। यस घटनाको विरोधमा दर्जनौं कलाकारहरूले आवाज उठाएका छन् भने प्रेस प्ले साहित्यिक कला महोत्सव रद्द गरिएको छ र एक सुरक्षा गार्ड पक्राउ परेका छन्।",
+      "source_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7dc438ab9997888ea193705465b3f12a6871750d3475d6ac18249c4e0240e2a1",
       "created_at": "2026-12-05T21:50:26.873749+00:00",
@@ -2429,23 +2445,6 @@
       "hot_since": "2026-12-04T14:40:30.135208+00:00",
       "headline_ne": "‘सियर्स’का बार ग्राहक टिम कन्निंघमको ८० वर्षको उमेरमा निधन",
       "summary_ne": "‘सियर्स’ (Cheers) टेलिभिजन शृंखलामा बारका ग्राहकको रूपमा नियमित रूपमा देखिने र पछि लिटिल लिग बेसबल कोच बनेका टिम कन्निंघमको जुलाई ३ मा निधन भएको हो। उनको निधनको खबर SAG-AFTRA को शरद/हिउँदको पत्रिकाको श्रद्धाञ्जली (इन मेमोरियम) खण्डमा प्रकाशित भएपछि सार्वजनिक भएको हो। “मैले चिनेको सबैभन्दा हास्यप्रधान व्यक्ति बित्नुभयो…”"
-    },
-    {
-      "id": "4985018594a951c713e58c675b214e59b0a2d9c1a5f121740b6ac35da0787b2f",
-      "created_at": "2026-12-04T14:40:30.131939+00:00",
-      "category": "music",
-      "headline": "Taylor Swift Attends First Away Game for Travis Kelce's Team",
-      "summary": "Taylor Swift attended her first away game to support Travis Kelce's team on Thursday night. She was accompanied by MGK and Dakota Johnson for the victory.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/pop/taylor-swift-chiefs-away-game-mgk-dakota-johnson-1236395259/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4985018594a951c713e58c675b214e59b0a2d9c1a5f121740b6ac35da0787b2f",
-      "headline_ne": "टेेलर स्विफ्टले ट्राभिस केल्सीको टोलीको पहिलो अवे खेलमा सहभागिता जनाइन्",
-      "summary_ne": "बिहीबार राति टेेलर स्विफ्ट ट्राभिस केल्सीको टोलीलाई समर्थन गर्न पहिलो पटक अवे खेलमा पुगिन्। उनको साथमा एमजीके र डाकोटा जोन्सन पनि उपस्थित थिए।",
-      "source_title": "Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-04T14:40:30.131939+00:00"
     }
   ]
 }
