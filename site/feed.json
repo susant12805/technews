@@ -383,8 +383,9 @@
       "headline_ne": "टीएससीमले एरिजोना चिप कारखानामा थप १००० करोड डलर लगानी गर्ने",
       "summary_ne": "टीएसएमसीले आफ्नो नयाँ एरिजोना चिप कारखानामा थप १०० अर्ब डलर लगानी गर्ने भएको छ। चिप्सको माग उच्च रहेका कारण यो ठूलो लगानी थपिएको हो।",
       "source_title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-05T03:10:21.836584+00:00"
     },
     {
       "id": "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155",
