@@ -1546,12 +1546,13 @@
     "9f4c5b3a363371b36cb78affc39ed95328b989e0f35296873f7f6a47fe09023e",
     "9b1862ff9745367fb2eab47d4aa571ea2dd5b794df91b57b1b071b3307f0df3a",
     "82e48de6d5fb94d100076c206ca544e5765cabd380975d066778a42e115f402a",
-    "7345f793c28b7e9a05478ad09ee47f7ba46ae17d89862458cb0e67fcfd181ea4"
+    "7345f793c28b7e9a05478ad09ee47f7ba46ae17d89862458cb0e67fcfd181ea4",
+    "9ce35af8062c65cb9e79939f2b4fd647490fd3865b0dea66657e5d4f25d5a6e0",
+    "62642ebee36d1b4cce598b0842d7f14791588c538a66ee2b775e9c96a0094383",
+    "a743871fa9bcb0fde812cd3c3db3f670dc3f818778e8004c7b0c830e4d1f4915",
+    "b9d7c53c65f3dfdc72cea598cb7b2860c79b834e00414bc0a680f9cfc520e9d4"
   ],
   "titles": [
-    "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
-    "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime",
-    "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
     "Snoop Dogg Checks In For Christmas With All-Star Special",
     "Home Minister Gurung’s wedding revives memories of Deuba’s marriage",
     "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
@@ -1848,21 +1849,24 @@
     "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
     "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More",
     "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
-    "How to train your robot, with Odyssey CEO Oliver Cameron"
+    "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "Two teenagers drown in pond in Nepalgunj",
+    "Zombie Apocalypse Archie Show Casts More Iconic Characters",
+    "Jazz Icon Billie Holiday Receives Trump Pardon For 1947 Drug Conviction"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 14,
-      "entertainment": 14,
+      "gaming": 15,
+      "entertainment": 15,
       "tech": 11,
       "music": 12,
-      "nepal": 14,
+      "nepal": 15,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 140
+    "calls": 141
   }
 }
