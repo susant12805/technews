@@ -1571,7 +1571,8 @@
     "c0bd980fe6a88a5688d0d9420be9ab80668a9a8a1821ca022c28269b1bcb7a5b",
     "c082ac52a36e5ad77c194c7e84d355a396f73897ba25cf22e87191cb79ace35c",
     "138a5c7ad4d4907c35aca8b33d951a76d4eecc036382e6e9f8b5aff4d9cad4c1",
-    "c66beb2bda5054c531b5b991c08e0b8f2ebc5aec8fae602c21f62baaf450691d"
+    "c66beb2bda5054c531b5b991c08e0b8f2ebc5aec8fae602c21f62baaf450691d",
+    "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905"
   ],
   "titles": [
     "Anatomy of an AI Kill Chain",
@@ -1888,6 +1889,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 164
+    "calls": 165
   }
 }
