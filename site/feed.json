@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-05T21:35:22.378564+00:00",
+  "updated": "2026-12-05T21:50:26.873749+00:00",
   "posts": [
+    {
+      "id": "7dc438ab9997888ea193705465b3f12a6871750d3475d6ac18249c4e0240e2a1",
+      "created_at": "2026-12-05T21:50:26.873749+00:00",
+      "category": "nepal",
+      "headline": "How authentic is that pashmina you bought?",
+      "summary": "Tips for the uninitiated to tell the difference between genuine cashmere and cheaper alternatives",
+      "source_name": "Nepali Times",
+      "source_url": "https://nepalitimes.com/how-authentic-is-that-pashmina-you-bought",
+      "image": "https://media.nepalitimes.com/cover/Pashmina%203.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7dc438ab9997888ea193705465b3f12a6871750d3475d6ac18249c4e0240e2a1",
+      "source_title": "How authentic is that pashmina you bought?",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "e35053028cb223abf0120cb896dd81c231a6c9a245fd5d73ebf23be82111ad20",
+      "created_at": "2026-12-05T21:50:26.855541+00:00",
+      "category": "gaming",
+      "headline": "Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions",
+      "summary": "Sunrise on the Reaping is still in theaters, but it should hit digital by late December. Here's when to expect Blu-ray, Starz, and Prime Video.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/hunger-games-sunrise-on-reaping-streaming-release-vod/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/solstice_unit_250903_00331rc.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e35053028cb223abf0120cb896dd81c231a6c9a245fd5d73ebf23be82111ad20",
+      "source_title": "Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "02d8c32da8ee802abe2c6e940d5ca8ed9db95f0f9e6483b74493c56ec4265604",
+      "created_at": "2026-12-05T21:50:26.849563+00:00",
+      "category": "entertainment",
+      "headline": "Christopher Nolan's 'The Odyssey' Projected to Lead Golden Globe Nominations",
+      "summary": "Christopher Nolan's epic film \"The Odyssey\" is predicted to secure 10 nominations ahead of Monday's Golden Globe announcements. The Universal Pictures release is expected to land nods in categories including motion picture drama, director, screenplay, and lead actor for Matt Damon.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/awards/golden-globes-nominations-final-predictions-odyssey-pattinson-1236966623/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Robert-Pattinson.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=02d8c32da8ee802abe2c6e940d5ca8ed9db95f0f9e6483b74493c56ec4265604",
+      "headline_ne": "क्रिस्टोफर नोलनको फिल्म 'द ओडिसी' ले सर्वाधिक गोल्डेन ग्लोब मनोनयन पाउने अनुमान",
+      "summary_ne": "सोमबार हुने गोल्डेन ग्लोब मनोनयन घोषणाअघि क्रिस्टोफर नोलनको महाकाव्य चलचित्र 'द ओडिसी' ले १० वटा मनोनयन प्राप्त गर्ने अनुमान गरिएको छ। युनिभर्सल पिक्चर्सको यो चलचित्रले चलचित्र ड्रामा, निर्देशक, पटकथा र म्याट डेमनका लागि उत्कृष्ट अभिनेता लगायतका विधामा स्थान पाउने अपेक्षा गरिएको छ।",
+      "source_title": "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-05T21:50:26.849563+00:00"
+    },
     {
       "id": "2378eb2b7d49143f944b7e02d7ee16863d65a655a435f33ea0f14ffaf56a2533",
       "created_at": "2026-12-05T21:35:22.378564+00:00",
@@ -2395,55 +2440,6 @@
       "trend": 5,
       "hot": true,
       "hot_since": "2026-12-04T14:40:30.131939+00:00"
-    },
-    {
-      "id": "a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1",
-      "created_at": "2026-12-04T14:20:28.675401+00:00",
-      "category": "business",
-      "headline": "US unexpectedly sheds 6,000 jobs in November",
-      "summary": "Economists had expected the economy to add 90,000 in the month.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a96dc7cd6ecaeb80a60240cebf3ab392cd71b3cb5f9a58b522e4436e3616cbf1",
-      "source_title": "US unexpectedly sheds 6,000 jobs in November",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "नोभेम्बरमा अमेरिकामा अप्रत्याशित रूपमा ६ हजार रोजगारी घट्यो",
-      "summary_ne": "अर्थशास्त्रीहरूले सो महिनामा अर्थतन्त्रले ९० हजार रोजगारी थप्ने अपेक्षा गरेका थिए।",
-      "hot_since": "2026-12-04T17:25:20.602637+00:00"
-    },
-    {
-      "id": "ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
-      "created_at": "2026-12-04T14:00:40.498764+00:00",
-      "category": "science",
-      "headline": "OpenAI solved a huge problem in computer science and didn’t even notice",
-      "summary": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had achieved",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
-      "source_title": "OpenAI solved a huge problem in computer science and didn’t even notice",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ओपनएआईले कम्प्युटर साइन्सको ठूलो समस्या हल गर्‍यो तर चालै पाएन",
-      "summary_ne": "गत हप्ता ओपनएआईद्वारा प्रकाशित एआई-उत्पादित गणितीय शोधपत्रमा धेरै गाह्रो समस्याको समाधान समावेश रहेको खुल्न आएको छ। यो पत्ता लाग्नुले मोडलले के हासिल गर्‍यो भन्ने कुरा ओपनएआईभित्र कसैलाई पनि थाहा थिएन वा पत्ता लागेको थिएन भन्ने έν संकेत गर्छ।"
-    },
-    {
-      "id": "a3e3e8cc36f49fe933a5fa24a6082002a2eed54927d397cb2ea259180174cfe6",
-      "created_at": "2026-12-04T14:00:40.496915+00:00",
-      "category": "science",
-      "headline": "New Scientist recommends a modern take on Hamlet, with added Radiohead",
-      "summary": "Hamlet Hail to the Thief is a brilliant, vigorous mix of theatre, music and a dash of science – and as ever in this Shakespeare play, an investigation into what it means to be human, says Rowan Hooper",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602642-new-scientist-recommends-a-modern-take-on-hamlet-with-added-radiohead/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI323012042.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a3e3e8cc36f49fe933a5fa24a6082002a2eed54927d397cb2ea259180174cfe6",
-      "source_title": "New Scientist recommends a modern take on Hamlet, with added Radiohead",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "न्यु साइन्टिस्टको सुझाव: रेडियोहेडको सङ्गीतसहितको ह्याम्लेटको आधुनिक मञ्चन",
-      "summary_ne": "रोवान हुपरका अनुसार 'ह्याम्लेट हेल टु द थिफ' नाटक, सङ्गीत र विज्ञानको एक उत्कृष्ट तथा ऊर्जावान मिश्रण हो। शेक्सपियरको यो नाटकले सधैँझैँ यस पटक पनि मानिस हुनुको अर्थ के हो भन्ने विषयमा खोजी गरेको छ।"
     }
   ]
 }
