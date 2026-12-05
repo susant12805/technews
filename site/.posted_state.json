@@ -1576,11 +1576,11 @@
     "5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1",
     "804fb33cca9baf7d5de9465d13dec794d35da50312721abdb6de0fd5f0f3e7ec",
     "f5c0219da601cb3b6feda987851301951c5936956628413d0864f2b9c1f1fcb5",
-    "1fae524736cc11477ef3469ad1bdc911192878525afe8f39f50a1b1c9559fe19"
+    "1fae524736cc11477ef3469ad1bdc911192878525afe8f39f50a1b1c9559fe19",
+    "92725a6c344455c964e7cb49f4da53de8663cb46a01971a00b6af48322e2c5a9",
+    "2c0b3e55720aa878d8d9d5d4715bc9ab758ad312283c37e1367eba044806f1ff"
   ],
   "titles": [
-    "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
-    "President Paudel issues ordinance to amend tourism and civil aviation laws",
     "‘Night Manager’ Creator Launches Indie Backed By BBC Studios",
     "Backstreet Boys Give In to Fan Demand, Announce Two Mexico City Stadium Shows",
     "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
@@ -1878,21 +1878,23 @@
     "‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending",
     "14 arrested for harassing passengers in Kathmandu’s Koteshwor",
     "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "Viola Davis Exits Paramount+ Series ‘Ascent’"
+    "Viola Davis Exits Paramount+ Series ‘Ascent’",
+    "Prime Video's Spider-Noir Replacement Will Officially Adapt a Controversial Spider-Man Saga",
+    "Cabinet recommends ordinances on investment, infrastructure and governance"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 17,
+      "gaming": 18,
       "entertainment": 18,
       "tech": 13,
       "music": 14,
-      "nepal": 17,
+      "nepal": 18,
       "ai": 5,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 170
+    "calls": 171
   }
 }
