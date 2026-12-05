@@ -1541,10 +1541,10 @@
     "d31e374641aea9a228af657bceac0b462ad94017af8fa93276a678a4c71aee7a",
     "30c09675fae4f64556187a63249e74100473aeb827d5e8e582f3c49fe62348a6",
     "30d22691f47610eba63ef180880ddd57264123ac0877e03b1b55c4cd520e3d07",
-    "b780d08f9d2519b6be7a83fd2fe601163204618f5ce0098307649a70621b63ec"
+    "b780d08f9d2519b6be7a83fd2fe601163204618f5ce0098307649a70621b63ec",
+    "bd4c607b8a91967cfd328f176285bf17c032a846cce68f1c9d9061fd73906d65"
   ],
   "titles": [
-    "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
     "Man killed in tiger attack in Chitwan’s Madi",
     "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
     "The New One Piece Anime Has Cast Steven Universe As Luffy, Informing Me There’s A New One Piece Anime",
@@ -1843,14 +1843,15 @@
     "The 5 Best GTA 6 Story Missions, Ranked",
     "NA Chair Dahal emphasizes collaboration among 3-tiers of government",
     "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
-    "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More"
+    "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More",
+    "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music"
   ],
   "daily": {
     "2026-12-05": {
       "gaming": 14,
       "entertainment": 14,
       "tech": 10,
-      "music": 11,
+      "music": 12,
       "nepal": 14,
       "ai": 2,
       "science": 1
@@ -1858,6 +1859,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 133
+    "calls": 134
   }
 }
