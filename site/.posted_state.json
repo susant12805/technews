@@ -1573,10 +1573,12 @@
     "138a5c7ad4d4907c35aca8b33d951a76d4eecc036382e6e9f8b5aff4d9cad4c1",
     "c66beb2bda5054c531b5b991c08e0b8f2ebc5aec8fae602c21f62baaf450691d",
     "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
-    "5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1"
+    "5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1",
+    "804fb33cca9baf7d5de9465d13dec794d35da50312721abdb6de0fd5f0f3e7ec",
+    "f5c0219da601cb3b6feda987851301951c5936956628413d0864f2b9c1f1fcb5",
+    "1fae524736cc11477ef3469ad1bdc911192878525afe8f39f50a1b1c9559fe19"
   ],
   "titles": [
-    "2026 showed that Windows cannot be Xbox",
     "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
     "President Paudel issues ordinance to amend tourism and civil aviation laws",
     "‘Night Manager’ Creator Launches Indie Backed By BBC Studios",
@@ -1875,12 +1877,13 @@
     "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
     "‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending",
     "14 arrested for harassing passengers in Kathmandu’s Koteshwor",
-    "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+    "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "Viola Davis Exits Paramount+ Series ‘Ascent’"
   ],
   "daily": {
     "2026-12-05": {
       "gaming": 17,
-      "entertainment": 17,
+      "entertainment": 18,
       "tech": 13,
       "music": 14,
       "nepal": 17,
@@ -1890,6 +1893,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 167
+    "calls": 168
   }
 }
