@@ -1490,13 +1490,13 @@
     "3f11d46f27a6a82cb7ad7c12ae535e63b70ec55bf34cb694f9b04a2ebb40ddd2",
     "43f8faa28b6260e0e7620b296b8cc8585568c2a57213fbf4106ab7ce8f471535",
     "99fd8f8d84717efc68604fab37a2a9902c7d417ab7cbac2afba40b488f2c7b23",
-    "c898fbbaef292e48c432dac8c2d1bc75b7c42553fd1e10620508634859a18aca"
+    "c898fbbaef292e48c432dac8c2d1bc75b7c42553fd1e10620508634859a18aca",
+    "81219bd85425498559ba4e6dfe574de25258f45fa2489c68fd0528a2a37fe3a0",
+    "e3940913ec93fb44b13fbd844e836756a6cee18591b16cc37f8b612fc4c82dcb",
+    "898fe41df8e46bd6a227fc1d5585c14755a336c133737da1063bf778501ce16e",
+    "52060dc7f8f187d7f2739a55e1d1074c1a5b1b8cdabe7dab857bf1d88c3f1aa4"
   ],
   "titles": [
-    "‘Scrubs’ Hits 200 Episodes With a Touching Tribute to a Former Colleague",
-    "Our discarded batteries contain billions’ worth of critical materials",
-    "New Edition’s Johnny Gill Sues UMG Over Ownership of 1990 Solo Album",
-    "Oh, Nintendo",
     "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
     "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
     "Fire destroys property worth Rs 5 million in Jhapa",
@@ -1792,21 +1792,25 @@
     "International Volunteer Day today",
     "How Disney Became Vexed by ‘Hexed’",
     "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-    "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months"
+    "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
+    "‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
+    "Bagmati Province govt appoints 25 food inspectors to enforce meat inspection law",
+    "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
+    "Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 9,
-      "entertainment": 9,
+      "gaming": 10,
+      "entertainment": 10,
       "tech": 8,
-      "music": 9,
-      "nepal": 9,
+      "music": 10,
+      "nepal": 10,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 90
+    "calls": 91
   }
 }
