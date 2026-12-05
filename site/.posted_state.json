@@ -1588,12 +1588,13 @@
     "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
     "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
     "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
-    "46f61d842503b95b5745cb301e032064f0f890790bd8629ae6fd695b7b67b835"
+    "46f61d842503b95b5745cb301e032064f0f890790bd8629ae6fd695b7b67b835",
+    "46954211aa6dcd2f88c9a0b5e12417b27d8e4c892cdd0e69e86ece25e0a7b7b9",
+    "f9fb1e34fcffa9849c2ffd429a3475cfdde5375045fd2a667b4f7d3cb8b2e04b",
+    "8f293aaef454253aa27b5a82caf650ed2e13ccc629134c15cdba73650cce156e",
+    "cb44fb3440f7f4a49af089b50447b6dabe6a055bd289378e24e8072a4706d652"
   ],
   "titles": [
-    "Alicia Keys and Swizz Beatz Talk First Joint Album, ‘Lovers Rose’: ‘An Invitation to Let Your Nervous System Breathe’",
-    "‘12 12 12’ Producer, ‘The Night Manager’ Creator Launch Electric Showroom, Partner With BBC Studios",
-    "GTA 6 Does Right By The Queer Community, Except For When It Doesn’t",
     "Is encryption in danger and do we need to move fast to fix it?",
     "Cloudflare will be fully post-quantum in 2027",
     "Can Ford democratize hands-free driving?",
@@ -1890,21 +1891,24 @@
     "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
     "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
     "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "Mistral Vibe: The coding agent for chonky codebases"
+    "Mistral Vibe: The coding agent for chonky codebases",
+    "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
+    "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
+    "10th National Games: Sudurpaschim thrash Lumbini 4-0 in women’s football"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 18,
-      "entertainment": 18,
+      "gaming": 19,
+      "entertainment": 19,
       "tech": 15,
       "music": 16,
-      "nepal": 18,
+      "nepal": 19,
       "ai": 6,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 180
+    "calls": 181
   }
 }
