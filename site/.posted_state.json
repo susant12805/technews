@@ -1394,14 +1394,17 @@
     "f9afcd3b1b0290d6f03cb3e31adfc26487a5cf48330b8698632cdfa546ede505",
     "d5586bff1aad9fb6a4c5d0d16e50023b287288b574960f74080928f13381a3b8",
     "fc5b4e85c67f36123072771660d6b631203bd360e70e3db20d7d157fbade446e",
-    "e17ca7825cb993cd4856f175cc50cbd0d7f9bf18d9022e74826f6be3317e9d5a"
+    "e17ca7825cb993cd4856f175cc50cbd0d7f9bf18d9022e74826f6be3317e9d5a",
+    "eb222150425377db7bc8ae56b05c9edcbb6d583113d28972f85e679ba2f34444",
+    "7782e83701b975f92305792a997cd24ce0b62a61d7409a3fa177d1abd9bcf5a5",
+    "bc3d61e4ee0b109c7f75e66a81efa09c3562d4bef6ad947ea18cd395ca5d9e62",
+    "08ee84f62a3d0416c7b611c69024d748ebc878e7b22b73102ca259fd9314639d",
+    "9adcd2f30c823b7e4c2f38e692046b1db26f255702534001eb6a0f954f6b82a9",
+    "7486e8a33480630c808fd62fcd586aea2938d2f0ccf0f2aeda29e24742f5cc1c",
+    "3798cffe2330d9f5f1d93155290a4c1d2cc98a683e9de2933bbf177cc4411ff3",
+    "a91a8c293813daa58d897f69108b96a32e718de8e29af7e63031b52be858d1c5"
   ],
   "titles": [
-    "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-    "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-    "Slayyyter Will Bring ‘Wor$t Man in the World’ Tour to Arenas in 2027",
-    "Prime Minister Balen Shah, Rabi Lamichhane arrive in Gorkha for Home Minister’s wedding",
-    "Emma D’Arcy Joins Zendaya in Alex Garland’s Untitled Sci-Fi Film at A24 (EXCLUSIVE)",
     "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
     "30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds",
     "The end of freelance web development",
@@ -1696,22 +1699,24 @@
     "Tomi Adeyemi Praises ‘Children of Blood & Bone’ Adaptation, Apologizes For “Detracting From The Power Of This Moment”",
     "I am still Nepali Congress President, asserts Deuba",
     "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+    "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
+    "Trump posthumously pardons jazz legend Billie Holiday",
+    "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+    "Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
+    "Tribhuvan University raises daily pay for student interns"
   ],
   "daily": {
-    "2026-12-04": {
-      "tech": 20,
-      "entertainment": 20,
-      "gaming": 20,
-      "music": 20,
-      "science": 18,
-      "nepal": 20,
-      "business": 15,
-      "ai": 7
+    "2026-12-05": {
+      "gaming": 1,
+      "entertainment": 1,
+      "tech": 1,
+      "music": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-04",
-    "calls": 200
+    "date": "2026-12-05",
+    "calls": 8
   }
 }
