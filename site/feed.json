@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T01:25:29.680458+00:00",
+  "updated": "2026-12-05T01:30:31.888878+00:00",
   "posts": [
+    {
+      "id": "39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00",
+      "created_at": "2026-12-05T01:30:31.888878+00:00",
+      "category": "ai",
+      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00",
+      "source_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d931f7b15ebecca60ec194171c088f8460d89716f0c9de5f49282af938dff84e",
       "created_at": "2026-12-05T01:25:29.680458+00:00",
@@ -2433,22 +2447,6 @@
       "hot": false,
       "headline_ne": "बे एरियामा ‘स्टार वार्स’ का लागि स्क्रिन टेस्ट सुरु हुँदै",
       "summary_ne": "एक्सक्लुसिभ: टाढाको ग्यालेक्सीमा आफ्नो अर्को यात्राको तयारी गर्दै, लुकासफिल्मले यस सप्ताहन्त जोन वाट्सको निर्देशनमा बन्ने अर्को 'स्टार वार्स' फिल्मका लागि स्क्रिन टेस्ट सुरु गर्दैछ। यो नयाँ स्काइवाकर सागा ट्रिलोजीको पहिलो किस्ता हुनेछ, सूत्रहरूले डेडलाइनलाई बताएका छन्। अभिनेताहरू सान..."
-    },
-    {
-      "id": "8d27edeffc86c44a3a5c4168980601b6b79fd95da5c348fb66bac8eed0b85c98",
-      "created_at": "2026-12-04T00:15:44.810708+00:00",
-      "category": "music",
-      "headline": "Don Toliver Is Pumped for Amanda Seyfried’s Lemon Squares in New ‘SNL’ Promos",
-      "summary": "The rapper is making his Saturday Night Live debut this weekend alongside first-time host Seyfried.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/tv-film/don-toliver-amanda-seyfried-snl-promos-1236394654/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8d27edeffc86c44a3a5c4168980601b6b79fd95da5c348fb66bac8eed0b85c98",
-      "source_title": "Don Toliver Is Pumped for Amanda Seyfried’s Lemon Squares in New ‘SNL’ Promos",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नयाँ 'एसएनएल' प्रोमोमा डन टलिभरले अमाण्डा सेफ्रेडको लेमन स्क्वायरका लागि उत्साह व्यक्त गरे",
-      "summary_ne": "यो साताको अन्त्यमा पहिलो पटक आयोजकको रूपमा प्रस्तुत हुने सेफ्रेडसँगै यो र्यापरले 'सटरडे नाइट लाइभ'मा पदार्पण गर्दैछन्।"
     }
   ]
 }
