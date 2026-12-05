@@ -1463,14 +1463,14 @@
     "430c650960e82f9a27cab9c9c3b9991e72b895ed09195158a0a979bc86de4ea7",
     "dafe67c5561b4083c695c9d8a5d86d4c421dd67bcecb4f33a3e29e11c7c2e759",
     "fd19e7a352b5e85d3bf5bae234ad2349c2631916acb0c0171d66cd68b9fc56ac",
-    "ec95149fd860509d84326a68aa1db707928c25e4cac5635b13e4fc0448e7b59c"
+    "ec95149fd860509d84326a68aa1db707928c25e4cac5635b13e4fc0448e7b59c",
+    "0c5f198ad4818c60aca82aa8fdc85157b4eeede12c24a549e561a39e8c95ab17",
+    "733611dae6d6b402da27da535c1e2e06d42a7f51a8b73ee1bb18a254861eca47",
+    "c7108f24f7fb1e44e96037fc4b87f698768bbfaa5cbfb36afdacc0c96054727d",
+    "17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8",
+    "3c955dc39726756d3dbed05d7abe37877d94e0f62f0e00fa4d42d5a935a4b177"
   ],
   "titles": [
-    "Gaia maps billions of Milky Way stars",
-    "Elle Fanning and Gus Wenner Are Engaged",
-    "Anthropic and OpenAI should release their secret internal models",
-    "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
-    "Billboard’s Music Industry Events Calendar",
     "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
     "NASA Town Hall Schedule at AGU Fall Meeting",
     "President Paudel calls for inclusive infrastructure and services to ensure rights of persons with disabilities",
@@ -1765,21 +1765,26 @@
     "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
     "8 Fantasy Books With the Most Expansive Worldbuilding",
     "T20 Cricket Series: Nepal ‘A’ to face Thailand today",
-    "Billie Holiday and Anuel AA Pardoned by President Trump"
+    "Billie Holiday and Anuel AA Pardoned by President Trump",
+    "‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update",
+    "'AI: Present and Future' released",
+    "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
+    "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "You Can Now Watch an Adrianne Lenker Concert Film on YouTube"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 6,
-      "entertainment": 6,
-      "tech": 6,
-      "music": 6,
-      "nepal": 6,
+      "gaming": 7,
+      "entertainment": 7,
+      "tech": 7,
+      "music": 7,
+      "nepal": 7,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 60
+    "calls": 61
   }
 }
