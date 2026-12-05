@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T17:06:24.164453+00:00",
+  "updated": "2026-12-05T17:20:25.506502+00:00",
   "posts": [
+    {
+      "id": "e8d911e6f9d183dcc6d41ffc37dbba580d78c0c3cd1dce476b2bab9fbc54775b",
+      "created_at": "2026-12-05T17:20:25.506502+00:00",
+      "category": "music",
+      "headline": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
+      "summary": "Besides, the 84-year-old Beatle is going to live forever. Paul McCartney: “I Don’t See the Point of Worrying” About Death Alex Young",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Paul-McCartney.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e8d911e6f9d183dcc6d41ffc37dbba580d78c0c3cd1dce476b2bab9fbc54775b",
+      "source_title": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "764cbaa0e1b9813c5a8e9c202adb26dfef66f3f189073feae3dd5231bc71b21b",
       "created_at": "2026-12-05T17:06:24.164453+00:00",
@@ -2428,23 +2442,6 @@
       "hot": false,
       "headline_ne": "‘इटरनल रिटर्न’ समीक्षा: अत्यधिक जटिल भए पनि नियोमी स्कट र किट ह्यारिङटनको रसायनले रोमान्टिक-फ्यान्टेसी चलचित्रलाई उत्कृष्ट बनाएको छ",
       "summary_ne": "अत्यन्तै निराशाजनक बनेको वर्तमान समयमा आफ्नो मनको कुरा खुलेर राख्ने एक निष्कपट र प्रष्ट प्रेम कहानी बनाउनु भनेको निकै ठूलो आँट हो। यही आधारमा मात्र पनि, लेखक तथा निर्देशक यानिभ राजको न्यानो र धेरै हदसम्म पुरानो शैलीको रोमान्टिक फ्यान्टेसी चलचित्र “इटरनल रिटर्न” ले केही प्रशंसा..."
-    },
-    {
-      "id": "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
-      "created_at": "2026-12-04T11:05:31.270353+00:00",
-      "category": "tech",
-      "headline": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "summary": "https://futurism.com/artificial-intelligence/openai-financial-trouble https://news.ycombinator.com/item?id=50756365",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
-      "source_title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T11:05:31.270353+00:00",
-      "headline_ne": "ओपनएआईलाई पुँजी जुटाउन सङ्घर्ष: 'बबलको हावा निस्कियो'",
-      "summary_ne": "कृत्रिम बौद्धिकता (AI) कम्पनी ओपनएआईले वित्तीय कठिनाइहरूको सामना गरिरहेको छ र नयाँ पुँजी सङ्कलन गर्न सङ्घर्ष गर्नुपरिरहेको छ।"
     }
   ]
 }
