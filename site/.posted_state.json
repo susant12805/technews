@@ -1503,13 +1503,13 @@
     "486db49ef78b23aa905d0d193b29ceb1a3b808a6435fa55172877fe069636bac",
     "db4ff40ee9788d83f75218d6a5f119be07a134f291c4260bb77fed2178f1a4f9",
     "3b443485d171c2b9bdc30bd2a9e3b16ee17d69cba3a8195dc02c3a369c126489",
-    "68ed6f58b5c747e82bba50fec17649c4787f3b757701be03d2ef236bed95f16e"
+    "68ed6f58b5c747e82bba50fec17649c4787f3b757701be03d2ef236bed95f16e",
+    "80c90bfe78b1b2e7b076ac30dca3d5bbe07f61b34d91687875e4ef29629b8439",
+    "1c3c04ba45fd8dd57030d085e1bcfb9f5d81da20a656a25377e7602e7810a2fa",
+    "82338afa384baf11d31a7884c9efae278732d8d5d9a8576bff4cb22e009243fb",
+    "4d913db51ead9556d56ce6b4bba2d23a31f511230a068d3880a2421b5996e025"
   ],
   "titles": [
-    "Fire destroys property worth Rs 5 million in Jhapa",
-    "Mastodon Cover Black Sabbath’s “Supernaut”",
-    "‘Dune 3’ First Reactions: Denis Villeneuve Delivers ‘Show-Stopping Spectacle’; Timothée Chalamet and Zendaya are ‘Oscar-Worthy’ While Robert Pattinson ‘Steals the Show’",
-    "AEW Is Taking Its Biggest Shot Yet At The Saudi-Backed WWE",
     "Independent testing shows Army detonation didn’t spread lead through Iowa",
     "Super El Niño likely to continue until May 2027",
     "Hospitals, schools and power plants to be banned from paying hacker ransoms",
@@ -1805,21 +1805,25 @@
     "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
     "Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far",
     "Google Play Integrity locks out alternative operating systems",
-    "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
+    "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
+    "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+    "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
+    "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 10,
-      "entertainment": 10,
+      "gaming": 11,
+      "entertainment": 11,
       "tech": 10,
-      "music": 10,
-      "nepal": 10,
+      "music": 11,
+      "nepal": 11,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 100
+    "calls": 101
   }
 }
