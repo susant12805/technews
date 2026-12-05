@@ -1537,12 +1537,13 @@
     "1ddbd18c7b7e1fbc7549979dd42dcc94cdd32d7ee8a337e825923c730c889896",
     "ca808bba585aa0ffe0aa84ab249246a7f8c16c2f7353a5e05da1b616d063f135",
     "094af780ed817171a887418ccf4aa7f6d0a7379d4fb847700e14e598c3f4bca7",
-    "297db7f346b480ca7a85a1a1699459d5f30c71f1c6fa0dce8b48219c58781b5a"
+    "297db7f346b480ca7a85a1a1699459d5f30c71f1c6fa0dce8b48219c58781b5a",
+    "d31e374641aea9a228af657bceac0b462ad94017af8fa93276a678a4c71aee7a",
+    "30c09675fae4f64556187a63249e74100473aeb827d5e8e582f3c49fe62348a6",
+    "30d22691f47610eba63ef180880ddd57264123ac0877e03b1b55c4cd520e3d07",
+    "b780d08f9d2519b6be7a83fd2fe601163204618f5ce0098307649a70621b63ec"
   ],
   "titles": [
-    "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
-    "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-    "Tech companies issue urgent call for advanced security over AI threat",
     "Blueface Arrested for Alleged Domestic Violence in Beverly Hills",
     "Man killed in tiger attack in Chitwan’s Madi",
     "‘Pride and Prejudice’ Review: Netflix’s Jane Austen Adaptation Is a Delectable Holiday Treat",
@@ -1839,21 +1840,24 @@
     "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
     "Govt to accept 19.98 million Swiss francs in grant",
     "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
-    "The 5 Best GTA 6 Story Missions, Ranked"
+    "The 5 Best GTA 6 Story Missions, Ranked",
+    "NA Chair Dahal emphasizes collaboration among 3-tiers of government",
+    "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+    "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 13,
-      "entertainment": 13,
+      "gaming": 14,
+      "entertainment": 14,
       "tech": 10,
       "music": 11,
-      "nepal": 13,
+      "nepal": 14,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 130
+    "calls": 131
   }
 }
