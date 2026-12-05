@@ -1566,12 +1566,13 @@
     "e8d911e6f9d183dcc6d41ffc37dbba580d78c0c3cd1dce476b2bab9fbc54775b",
     "27baf961c81c7bb70f9f0833c972139224fa1e69dc4aada2948f67c9adcac9ec",
     "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
-    "3a203eff47cdb6ee50392ab45be36daafc4824d47dd651ba8b4812ed7590f771"
+    "3a203eff47cdb6ee50392ab45be36daafc4824d47dd651ba8b4812ed7590f771",
+    "b7ee367f3eb4031473c1f8e14033cb7ff597999ca7f0d028275b8eb3178b6ce6",
+    "c0bd980fe6a88a5688d0d9420be9ab80668a9a8a1821ca022c28269b1bcb7a5b",
+    "c082ac52a36e5ad77c194c7e84d355a396f73897ba25cf22e87191cb79ace35c",
+    "138a5c7ad4d4907c35aca8b33d951a76d4eecc036382e6e9f8b5aff4d9cad4c1"
   ],
   "titles": [
-    "Blueface Reportedly Arrested In Los Angeles Following Domestic Violence Incident",
-    "‘Ted Lasso’ Star Phil Dunster to Play Bolingbroke Opposite Elizabeth Debicki in Royal Shakespeare Company’s ‘Richard II’",
-    "Some Of Japan’s Most Respected Developers Share Their Favorite Indie Games Of 2026",
     "Anatomy of an AI Kill Chain",
     "2026 showed that Windows cannot be Xbox",
     "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
@@ -1868,21 +1869,24 @@
     "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
     "8 Side Activities Better Than the Main Game They Live In",
     "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
-    "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+    "‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending",
+    "14 arrested for harassing passengers in Kathmandu’s Koteshwor"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 16,
-      "entertainment": 16,
+      "gaming": 17,
+      "entertainment": 17,
       "tech": 13,
       "music": 14,
-      "nepal": 16,
+      "nepal": 17,
       "ai": 4,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 160
+    "calls": 161
   }
 }
