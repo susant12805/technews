@@ -1531,12 +1531,12 @@
     "5dea3d8994e163728204d8bc9acf53027a3030b65aa2e9813ac99d5676160cf7",
     "4db2c6bc7bf7fabc3e61f58615f74d59b3912e12cb2aab6f2f85f6327db75f13",
     "8c2726529f1d779ab5a45b9f21c370de11ba985507373a5d9b926c608a8a11ae",
-    "0d34d5a442aeaf027875722ca52c590b112d72497f3707d930dcb28ead7d0fa6"
+    "0d34d5a442aeaf027875722ca52c590b112d72497f3707d930dcb28ead7d0fa6",
+    "a56e2fec587e42e408ca4e0211c3dba8b692f54d43bfec088cb7d403d55788c4",
+    "d77fca3642a6c89c3435bc9ce6dae2872f1106915c1c8dfde045637638cf3460",
+    "1ddbd18c7b7e1fbc7549979dd42dcc94cdd32d7ee8a337e825923c730c889896"
   ],
   "titles": [
-    "International Day of Persons with Disabilities being observed today",
-    "Mary Beth Barone Pokes Fun at Taylor Swift’s Wedding, Says Her ‘Fans Scare the F–k Out of Me’ at THR Gala",
-    "‘The Violinist’ Director Ervin Han on Why a Multi-Country Co-Production Was ‘the Only Way’ to Make a Singapore Animated Feature",
     "Rockstar Employees Overwhelmingly Voted Down Union Due To Internal Discord, Anti-Union Sentiment, And Worries About GTA 6 Bonuses",
     "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
     "Tech companies issue urgent call for advanced security over AI threat",
@@ -1833,21 +1833,24 @@
     "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
     "Education Minister Pokharel pledges support for Karnali Health Institutions",
     "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
-    "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release"
+    "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
+    "Govt to accept 19.98 million Swiss francs in grant",
+    "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
+    "The 5 Best GTA 6 Story Missions, Ranked"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 12,
-      "entertainment": 12,
+      "gaming": 13,
+      "entertainment": 13,
       "tech": 10,
       "music": 11,
-      "nepal": 12,
+      "nepal": 13,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 120
+    "calls": 121
   }
 }

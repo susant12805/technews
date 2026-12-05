@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-05T12:15:43.857650+00:00",
+  "updated": "2026-12-05T13:25:24.540698+00:00",
   "posts": [
+    {
+      "id": "1ddbd18c7b7e1fbc7549979dd42dcc94cdd32d7ee8a337e825923c730c889896",
+      "created_at": "2026-12-05T13:25:24.540698+00:00",
+      "category": "gaming",
+      "headline": "The 5 Best GTA 6 Story Missions, Ranked",
+      "summary": "Grand Theft Auto 6 features 100 thrilling story missions. These are the best of the best.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/gta-6-best-missions-ranked/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1ddbd18c7b7e1fbc7549979dd42dcc94cdd32d7ee8a337e825923c730c889896",
+      "source_title": "The 5 Best GTA 6 Story Missions, Ranked",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "d77fca3642a6c89c3435bc9ce6dae2872f1106915c1c8dfde045637638cf3460",
+      "created_at": "2026-12-05T13:25:24.539463+00:00",
+      "category": "entertainment",
+      "headline": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
+      "summary": "France’s Lumière Festival, the classic cinema fest led by Cannes head Thiérry Frémaux which rates as one of the greatest heritage cinema events in the world, is set to stage a first Lumière Festival outside France in Buenos Aires over Feb. 17-21. Organized by the Lumière…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/unnamed-3.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d77fca3642a6c89c3435bc9ce6dae2872f1106915c1c8dfde045637638cf3460",
+      "source_title": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "a56e2fec587e42e408ca4e0211c3dba8b692f54d43bfec088cb7d403d55788c4",
+      "created_at": "2026-12-05T13:25:24.536782+00:00",
+      "category": "nepal",
+      "headline": "Government to accept 19.98 million Swiss francs in grant",
+      "summary": "The government of Nepal has decided to accept a grant of 19.98 million Swiss francs offered by Switzerland. Further details regarding the grant agreement were not provided in the announcement.",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/89412",
+      "image": "https://risingnepaldaily.com/storage/media/113184/Bikram-timalsina.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a56e2fec587e42e408ca4e0211c3dba8b692f54d43bfec088cb7d403d55788c4",
+      "headline_ne": "सरकारले १९९८ लाख स्विस फ्रान्क अनुदान स्वीकार गर्ने",
+      "summary_ne": "नेपाल सरकारले स्विस सरकारबाट प्राप्त हुने १ करोड ९९ लाख ८० हजार स्विस फ्रान्क (१९.९८ मिलियन) अनुदान स्वीकार गर्ने निर्णय गरेको छ। अनुदान सम्झौताका अन्य विस्तृत विवरणहरू भने खुलाइएको छैन।",
+      "source_title": "Govt to accept 19.98 million Swiss francs in grant",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "51397d6abef04ffcd8dede0da76fac7f92648b13f61c38c0690e4805c55579ba",
       "created_at": "2026-12-05T12:15:43.857650+00:00",
@@ -285,10 +329,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/paris-jackson-legal-fees-estate.jpg?w=1600&h=900&crop=1",
       "post_url": "https://tech.susantgyawali.com.np/?slug=3c38a83ecdfd5b8ae08d53c85b2609af4d114f3e34cb98df9b2ce6c5d2ea9c56",
       "source_title": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एस्टेटका वकिलहरूसँगको लडाइँका बीच पेरिस ज्याक्सनले जितिन् १० लाख डलर कानुनी शुल्क",
-      "summary_ne": "पेरिसले यसअघि एस्टेटमा कोषको चरम दुरूपयोग भएको आरोप लगाएकी थिइन्।"
+      "summary_ne": "पेरिसले यसअघि एस्टेटमा कोषको चरम दुरूपयोग भएको आरोप लगाएकी थिइन्।",
+      "hot_since": "2026-12-05T13:25:18.192668+00:00"
     },
     {
       "id": "633a73f73a90c09653c892534c4fb6404792219a2e5ca4a1773c283b133bf459",
@@ -2396,57 +2441,6 @@
       "hot": false,
       "headline_ne": "ब्ल्याकपिंककी लिसाको ब्रार्जसँग नयाँ ब्लाइन्ड बक्स कलेक्सन सार्वजनिक, अति दुर्लभ संस्करण पनि उपलब्ध",
       "summary_ne": "यी सङ्कलनयोग्य वस्तुहरू हजारौंको सङ्ख्यामा बिक्री भइरहेका बेला, अति दुर्लभ फ्लफी ह्वाइट संस्करण प्राप्त गर्ने मौका पाउनको लागि अहिले नै 'ब्रटिज एक्स लिसा सिरिज' खरिद गर्नुहोस्।"
-    },
-    {
-      "id": "921e191983c0c0df75394d3132aab064579f24d728655ba366275fbcd37fef25",
-      "created_at": "2026-12-04T08:40:31.638870+00:00",
-      "category": "entertainment",
-      "headline": "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
-      "summary": "Russell Brand is planning to appeal after he was jailed for more than 10 years for rape and sexual assault. The Despicable Me star is behind bars in a UK prison that specializes in housing sex offenders, but has now lodged notice of an appeal against his convictions. In a…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/russell-brand-appeal-rape-sexual-assault-convictions-1237240497/",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-2302359779-e1793702400683.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=921e191983c0c0df75394d3132aab064579f24d728655ba366275fbcd37fef25",
-      "source_title": "Russell Brand Lodges Appeal Against Rape & Sexual Assault Convictions",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-04T09:15:24.020194+00:00",
-      "headline_ne": "ब बलात्कार र यौन उत्पीडनको फैसलासविरुद्ध रसेल ब्रान्डद्वारा पुनरावेदन",
-      "summary_ne": "बलात्कार र यौन उत्पीडनको मुद्दामा १० वर्षभन्दा बढी जेल सजाय पाएपछि रसेल ब्रान्डले पुनरावेदन गर्ने तयारी गरेका छन्। 'डिसपिकेबल मी' का अभिनेता अहिले यौनअपराधीहरूलाई राख्ने बेलायतको एक कारागारमा छन्, तर उनले अब आफ्ना दोषी ठहरिएका फैसलाहरूविरुद्ध पुनरावेदनको सूचना दर्ता गराएका छन्।"
-    },
-    {
-      "id": "3c4256a50864bb4b9732aeda024965df98b70563ac9f407582781d0521358345",
-      "created_at": "2026-12-04T08:40:31.635815+00:00",
-      "category": "tech",
-      "headline": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp https://news.ycombinator.com/item?id=50753804<",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3c4256a50864bb4b9732aeda024965df98b70563ac9f407582781d0521358345",
-      "source_title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T08:40:31.635815+00:00",
-      "headline_ne": "सिनेट समितिसामुको उपस्थितिमा जेन्सेन हुआङको कडा र विद्रोही प्रस्तुति",
-      "summary_ne": "अमेरिकी सिनेट समितिसामु उपस्थित हुँदा एनभिडियाका प्रमुख कार्यकारी अधिकृत जेन्सेन हुआङले अपनाएको कडा र फरक दृष्टिकोण।"
-    },
-    {
-      "id": "81df14ae90eab6727ec1ab8ecb259d19cd6fe1519e873fcb685ae5a4802ef8b8",
-      "created_at": "2026-12-04T08:40:31.606306+00:00",
-      "category": "nepal",
-      "headline": "Koshi Chief Minister Karki Denies Resignation Rumours",
-      "summary": "Koshi Province Chief Minister Hikmat Kumar Karki has stated that there is no immediate possibility of a change in the provincial government. Speaking in Biratnagar, Karki dismissed reports and rumours that he was preparing to resign.",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/koshi-chief-minister-karki-rules-out-resignation-says-no-change-in-government-is-imminent.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Hikmat-karki-10-1024x684-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=81df14ae90eab6727ec1ab8ecb259d19cd6fe1519e873fcb685ae5a4802ef8b8",
-      "headline_ne": "कोशीका मुख्यमन्त्री कार्कीद्वारा राजीनामा दिने चर्चा खारेज",
-      "summary_ne": "कोशी प्रदेशका मुख्यमन्त्री हिक्मतकुमार कार्कीले प्रदेश सरकार फेरबदल हुने कुनै सम्भावना नरहेको बताएका छन्। विराटनगरमा सञ्चारकर्मीहरूसँग कुरा गर्दै कार्कीले आफूले राजीनामा दिने तयारी गरिरहेको भन्ने समाचार र अफवाहहरू खारेज गरेका छन्।",
-      "source_title": "Koshi Chief Minister Karki rules out resignation, says no change in government is imminent",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-04T08:40:31.606306+00:00"
     }
   ]
 }
