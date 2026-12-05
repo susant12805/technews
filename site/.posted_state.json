@@ -1516,12 +1516,15 @@
     "b1a3516456aa7f96b520742b45d4b2b50577076c9a7a9be913b6391e98086007",
     "5bfbafece49b3244ab9fb6aa196b14b60aa932877440990e651e490d57dba12e",
     "8382544179c58cc7dc331bbd6115238055e56d976dfd6f182168320cf4a65195",
-    "202fd79d315ecc8427582926a7e4cdf729ee42ed1453a03765f4c1883d47345e"
+    "202fd79d315ecc8427582926a7e4cdf729ee42ed1453a03765f4c1883d47345e",
+    "46089d677367d9b39e1f195da653390a7cbb164ae609ccc5fb32287be55a1586",
+    "09a8c37fcc3f820ab15fa3992f8e35cbd35ed3bab1bf6a9a71d8701a8565cdba",
+    "d7169cfebd8239ecef5609fb0d0ac78742cdf2161dcfe280585f361e30ed9ef2",
+    "53325f432cb876dfe8dcc908f7437b90dd246096387c941325d48ee65e167e5c",
+    "51397d6abef04ffcd8dede0da76fac7f92648b13f61c38c0690e4805c55579ba",
+    "5982385b4b780a124a1863ea208afb135805bbf9938a30ae41e32bc9cfe709f8"
   ],
   "titles": [
-    "Independent testing shows Army detonation didn’t spread lead through Iowa",
-    "Super El Niño likely to continue until May 2027",
-    "Hospitals, schools and power plants to be banned from paying hacker ransoms",
     "International Day of Persons with Disabilities being observed today",
     "Mary Beth Barone Pokes Fun at Taylor Swift’s Wedding, Says Her ‘Fans Scare the F–k Out of Me’ at THR Gala",
     "‘The Violinist’ Director Ervin Han on Why a Multi-Country Co-Production Was ‘the Only Way’ to Make a Singapore Animated Feature",
@@ -1818,21 +1821,24 @@
     "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
     "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
     "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
-    "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview"
+    "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
+    "Education Minister Pokharel pledges support for Karnali Health Institutions",
+    "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
+    "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 11,
-      "entertainment": 11,
+      "gaming": 12,
+      "entertainment": 12,
       "tech": 10,
       "music": 11,
-      "nepal": 11,
+      "nepal": 12,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 110
+    "calls": 111
   }
 }
