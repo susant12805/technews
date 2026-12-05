@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=72cc8ea21ea016b7b0ff7df0ab98794f9b4a21470763935e8868cfdae49270c3",
       "source_title": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "संघीय न्यायाधीशद्वारा केनेडी सेन्टरको दुईवर्षे पुनर्निर्माण कार्य सुरु गर्न अनुमति",
+      "summary_ne": "तथापि, ट्रम्पले आफूलाई प्रदर्शन कला केन्द्रमा 'सम्मान' नगरिएसम्म २५ करोड ७० लाख डलरको पुनर्निर्माणको काम सुरु नहुने संकेत गरेका छन्।"
     },
     {
       "id": "5c632b08e8dc8c90ce69fdb9b193b221b76348f866bfad6ed1fdfa340531ee73",
@@ -155,10 +157,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=30c09675fae4f64556187a63249e74100473aeb827d5e8e582f3c49fe62348a6",
       "source_title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "गेम अवार्ड्सबाट खेलको घोषणा कसरी बाहिरिन सक्छ भन्ने ‘आयरन म्यान’ ले देखाएको छ",
-      "summary_ne": "इलेक्ट्रोनिक आर्ट्स (EA) को ‘मार्वलस् आयरन म्यान’ बारेको नयाँ रिपोर्टअनुसार लिक (गोप्य सूचना चुहावट) का कारण ‘द गेम अवार्ड्स’ को समयमा ट्रेलर देखाउने सम्भावना गुम्न सक्छ।"
+      "summary_ne": "इलेक्ट्रोनिक आर्ट्स (EA) को ‘मार्वलस् आयरन म्यान’ बारेको नयाँ रिपोर्टअनुसार लिक (गोप्य सूचना चुहावट) का कारण ‘द गेम अवार्ड्स’ को समयमा ट्रेलर देखाउने सम्भावना गुम्न सक्छ।",
+      "hot_since": "2026-12-05T16:45:20.891294+00:00"
     },
     {
       "id": "d31e374641aea9a228af657bceac0b462ad94017af8fa93276a678a4c71aee7a",
