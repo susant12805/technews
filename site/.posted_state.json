@@ -1447,14 +1447,16 @@
     "6f267d8af9fbb6d8716dbd4168987ab18dd86577c3179f7f9e40f14ae467d93c",
     "f6d557f2d5703b44b19e96118009b7c9c81e4099119aaf27942f0f6f74b25002",
     "631aa9a180d4586637eedf404e5b5d676817cf7a6304da1fbe174c70970b1e87",
-    "2068e98f6f6928e0628b5ee529cda074353a1393dea80bbf0a177599cfa0edcb"
+    "2068e98f6f6928e0628b5ee529cda074353a1393dea80bbf0a177599cfa0edcb",
+    "b6dcc12dcd2e04ab3c668cd2ad3dbfd0d75f8f06d2c0031f0502a8146f6e67e1",
+    "c8b185903fcb431976686dfeb763a7b4484ad6b357dfcd37dba806437299ad96",
+    "322abc52098fd45f723412fbaa18ac62d1e7d3f0b852ef9bb8e6f736690e65a5",
+    "397d467e5750d612c28f8327d7833f3bde94303a9aa910a61b5e8d770404d4a0",
+    "a76b6a14e19be0c9f73fce7fe4e3ce8bdd46022a336b43c6a5d4b231341cc651",
+    "f8db8efbe37e8a5e4a31358b101278a5abb36e6e027a6431d8e6a8e5490f2fff",
+    "be2eacd6bbd9f483bac1433b06773ec36bb4d7ef3d1112a9f2afcc6cb008c51b"
   ],
   "titles": [
-    "Angie Martinez to Release Full 2-Hour Interview With 2Pac From ‘The Tupac Tapes’ This Week",
-    "Russian attacks across Ukraine kill 25, damage German embassy in Kyiv",
-    "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "The iPhone Duo might have more hinge issues",
-    "Approach Above Africa",
     "Gaia maps billions of Milky Way stars",
     "Elle Fanning and Gus Wenner Are Engaged",
     "Anthropic and OpenAI should release their secret internal models",
@@ -1749,21 +1751,26 @@
     "My OpenAI Dot made a discovery without me asking",
     "Nepal Rastra Bank fixes foreign exchange rates for today",
     "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
-    "Marvel's Digital App is Officially Shutting Down in 2026"
+    "Marvel's Digital App is Officially Shutting Down in 2026",
+    "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
+    "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "8 Fantasy Books With the Most Expansive Worldbuilding",
+    "T20 Cricket Series: Nepal ‘A’ to face Thailand today",
+    "Billie Holiday and Anuel AA Pardoned by President Trump"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 5,
-      "entertainment": 5,
-      "tech": 5,
-      "music": 5,
-      "nepal": 5,
+      "gaming": 6,
+      "entertainment": 6,
+      "tech": 6,
+      "music": 6,
+      "nepal": 6,
       "ai": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 50
+    "calls": 51
   }
 }
