@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T18:15:37.060516+00:00",
+  "updated": "2026-12-05T18:55:21.488549+00:00",
   "posts": [
+    {
+      "id": "5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1",
+      "created_at": "2026-12-05T18:55:21.488549+00:00",
+      "category": "ai",
+      "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1",
+      "source_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c082ac52a36e5ad77c194c7e84d355a396f73897ba25cf22e87191cb79ace35c",
       "created_at": "2026-12-05T18:15:37.060516+00:00",
@@ -2429,23 +2443,6 @@
       "hot": false,
       "headline_ne": "मन्त्री तिमिल्सिनाद्वारा RSS को समाचार सेवालाई थप प्रभावकारी बनाउन आग्रह",
       "summary_ne": "काठमाडौं, मंसिर ४: सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले राष्ट्रिय समाचार समितिलाई (RSS) यसको समाचार सेवाहरूलाई अझ बढी प्रभावकारी बनाउनेतर्फ ध्यान केन्द्रित गर्न सुझाव दिनुभएको छ।"
-    },
-    {
-      "id": "ba6e84b552ffe31772409d81656d3a0af1cccfe1b90030b5ea449cb4cff6b4ba",
-      "created_at": "2026-12-04T12:15:32.353919+00:00",
-      "category": "tech",
-      "headline": "Intellectual Debt After Generative AI",
-      "summary": "https://www.noemamag.com/intellectual-debt-after-generative-ai/ https://news.ycombinator.com/item?id=50757517",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ba6e84b552ffe31772409d81656d3a0af1cccfe1b90030b5ea449cb4cff6b4ba",
-      "source_title": "Intellectual Debt After Generative AI",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T12:15:32.353919+00:00",
-      "headline_ne": "जेनेरेटिभ एआईपछिको बौद्धिक ऋण",
-      "summary_ne": "जेनेरेटिभ एआईको प्रयोगपछि सिर्जना हुने बौद्धिक ऋण र यसले मानिसको सोच्ने क्षमता तथा ज्ञानमा पार्ने प्रभावसम्बन्धी लेख।"
     }
   ]
 }

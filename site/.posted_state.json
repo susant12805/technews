@@ -1572,10 +1572,10 @@
     "c082ac52a36e5ad77c194c7e84d355a396f73897ba25cf22e87191cb79ace35c",
     "138a5c7ad4d4907c35aca8b33d951a76d4eecc036382e6e9f8b5aff4d9cad4c1",
     "c66beb2bda5054c531b5b991c08e0b8f2ebc5aec8fae602c21f62baaf450691d",
-    "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905"
+    "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
+    "5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1"
   ],
   "titles": [
-    "Anatomy of an AI Kill Chain",
     "2026 showed that Windows cannot be Xbox",
     "Xbox cracks down on Achievement stacking, implementing changes to prevent duplicated shovelware games being used to boost Gamerscore",
     "President Paudel issues ordinance to amend tourism and civil aviation laws",
@@ -1874,7 +1874,8 @@
     "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
     "‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending",
-    "14 arrested for harassing passengers in Kathmandu’s Koteshwor"
+    "14 arrested for harassing passengers in Kathmandu’s Koteshwor",
+    "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
   ],
   "daily": {
     "2026-12-05": {
@@ -1883,7 +1884,7 @@
       "tech": 13,
       "music": 14,
       "nepal": 17,
-      "ai": 4,
+      "ai": 5,
       "science": 1
     }
   },
