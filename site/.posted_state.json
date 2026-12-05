@@ -1417,14 +1417,14 @@
     "a58c116e6a475bcdb665d37b182666c4479512f0f9133f34872318baf9c03389",
     "64114d025f2b288e692c5b43033d16dd6cf733e671f140d8d4c000240bb99758",
     "689fffa9a1ff9da8da029e5550d4893f62c981764e0874db0f8bf3fec19e6cfa",
-    "cb0cb86f37bf71115cbf1a465024885d4491b1bcb2a2b8f7ba1772746b44f604"
+    "cb0cb86f37bf71115cbf1a465024885d4491b1bcb2a2b8f7ba1772746b44f604",
+    "4af16170bf5a7a32d206012cfa2978acc0fa393edff154116d15ea2c859e92b2",
+    "0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339",
+    "73b1035a99e1706003cda030cad8d340bd6aae1c293812b27e967633bf7594d1",
+    "98ba533e78a5d905e6c19d2bc0e9e5638b69e886c85ff939fd9eb22931a3d056",
+    "d931f7b15ebecca60ec194171c088f8460d89716f0c9de5f49282af938dff84e"
   ],
   "titles": [
-    "Stop Playing Now And Change These GTA 6 Settings Before You Do Anything Else",
-    "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
-    "Taylor Swift Explains Why She’s Yet to Release Her Wedding Photos",
-    "Why women over the age of 40 should consider taking creatine",
-    "Today’s News in a Nushell",
     "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
     "Trump condemns decision to strip John Wayne's name from California airport",
     "Taylor Swift on Plans for Her Next Tour: “I Have No Ideas About That”",
@@ -1719,21 +1719,26 @@
     "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
     "Police-customs dispute halts exports from Kathmandu airport",
     "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "Sols 5091-5096: The Little Camera That Could"
+    "Sols 5091-5096: The Little Camera That Could",
+    "Paramount Hit With Class Action Lawsuit Over Alleged Hack That Exposed Staffers’ Private Data",
+    "Claude still falls for old jailbreak exploits",
+    "In Canada: Billboard Canada Women in Music & 40 Under 40 Celebrations Draw Major Industry Players",
+    "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
+    "Process underway to include Namobuddha on UNESCO World Heritage List"
   ],
   "daily": {
     "2026-12-05": {
-      "gaming": 2,
-      "entertainment": 2,
-      "tech": 2,
-      "music": 2,
-      "nepal": 2,
+      "gaming": 3,
+      "entertainment": 3,
+      "tech": 3,
+      "music": 3,
+      "nepal": 3,
       "ai": 1,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 20
+    "calls": 21
   }
 }
