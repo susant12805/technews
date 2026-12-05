@@ -1500,11 +1500,11 @@
     "5b38a36ce93899d3999748160a62b03ca95638f9d5d7bb8cf04f3e8d36fd6206",
     "e943211823148b79c3b8fc888cfb14712be21c769e921fa14b9e39450e0db697",
     "4511ddf7ad702aacde60a960fd07a031b9b51383ccb19cd9f621ce99885050ec",
-    "486db49ef78b23aa905d0d193b29ceb1a3b808a6435fa55172877fe069636bac"
+    "486db49ef78b23aa905d0d193b29ceb1a3b808a6435fa55172877fe069636bac",
+    "db4ff40ee9788d83f75218d6a5f119be07a134f291c4260bb77fed2178f1a4f9",
+    "3b443485d171c2b9bdc30bd2a9e3b16ee17d69cba3a8195dc02c3a369c126489"
   ],
   "titles": [
-    "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-    "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
     "Fire destroys property worth Rs 5 million in Jhapa",
     "Mastodon Cover Black Sabbath’s “Supernaut”",
     "‘Dune 3’ First Reactions: Denis Villeneuve Delivers ‘Show-Stopping Spectacle’; Timothée Chalamet and Zendaya are ‘Oscar-Worthy’ While Robert Pattinson ‘Steals the Show’",
@@ -1802,13 +1802,15 @@
     "‘Spider-Man: Beyond the Spider-Verse’ Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
     "Bagmati Province govt appoints 25 food inspectors to enforce meat inspection law",
     "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
-    "Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far"
+    "Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far",
+    "Google Play Integrity locks out alternative operating systems",
+    "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]"
   ],
   "daily": {
     "2026-12-05": {
       "gaming": 10,
       "entertainment": 10,
-      "tech": 8,
+      "tech": 10,
       "music": 10,
       "nepal": 10,
       "ai": 2,
@@ -1817,6 +1819,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 97
+    "calls": 98
   }
 }

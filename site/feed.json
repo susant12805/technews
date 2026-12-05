@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-05T09:50:29.326122+00:00",
+  "updated": "2026-12-05T10:40:32.245176+00:00",
   "posts": [
+    {
+      "id": "3b443485d171c2b9bdc30bd2a9e3b16ee17d69cba3a8195dc02c3a369c126489",
+      "created_at": "2026-12-05T10:40:32.245176+00:00",
+      "category": "tech",
+      "headline": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... https://news.ycombinator.com/item?id=50769342",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "image": "https://opengraph.githubassets.com/7a55e44bc9ca98087746ed1568cc6d8d6fe5903222df8475049e73393f18d6f1/openai/math",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3b443485d171c2b9bdc30bd2a9e3b16ee17d69cba3a8195dc02c3a369c126489",
+      "source_title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-05T10:40:32.245176+00:00"
+    },
+    {
+      "id": "db4ff40ee9788d83f75218d6a5f119be07a134f291c4260bb77fed2178f1a4f9",
+      "created_at": "2026-12-05T10:40:32.229399+00:00",
+      "category": "tech",
+      "headline": "Google Play Integrity restricts access on alternative operating systems",
+      "summary": "गुगलको प्ले इन्टिग्रेटी प्रणालीले वैकल्पिक अपरेटिङ सिस्टम प्रयोगकर्ताहरूलाई रोक लगाइरहेको बताइएको छ। यो प्रतिबन्धले उपकरणको अनुकूलता र निश्चित अनुप्रयोगहरूमा प्रयोगकर्ताको पहुँचलाई असर गर्छ।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=db4ff40ee9788d83f75218d6a5f119be07a134f291c4260bb77fed2178f1a4f9",
+      "source_title": "Google Play Integrity locks out alternative operating systems",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-05T10:40:32.229399+00:00"
+    },
     {
       "id": "52060dc7f8f187d7f2739a55e1d1074c1a5b1b8cdabe7dab857bf1d88c3f1aa4",
       "created_at": "2026-12-05T09:50:29.326122+00:00",
@@ -2420,39 +2450,6 @@
       "hot": false,
       "headline_ne": "مرम्मत गरिएका PS5 पाउन यति गाह्रो छ कि सोनीले मानिसहरूलाई प्रि-अर्डर गर्न लगाइरहेको छ",
       "summary_ne": "मलाई क्रिसमसको लागि केवल एउटा प्रयोग गरिएको PS5 (प्रि-अर्डर) चाहिएको छ।"
-    },
-    {
-      "id": "c51a92da80a9efaa42191799bb7ef04e45a80c49fb222002b7acf3fcd17ac57e",
-      "created_at": "2026-12-04T06:16:03.833887+00:00",
-      "category": "tech",
-      "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c51a92da80a9efaa42191799bb7ef04e45a80c49fb222002b7acf3fcd17ac57e",
-      "source_title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "टेस्लाका शेयरधनीहरूद्वारा इलन मस्क र उनका रोबोटहरूको उच्च प्रशंसा, स्पेसएक्ससँगको मर्जरको कुरा टारे",
-      "summary_ne": "बिहीबार अस्टिनमा भएको टेस्लाको वार्षिक साधारणसभामा शेयरधनीहरूले इलन मस्कको साइन्स-फिक्सन रोडम्याप (रोबोट्याक्सी, ह्युमनोइड सेना र समृद्ध भविष्य) को बारेमा ९० मिनेटसम्म तारिफ गरे, तर सबैको चासोको विषय बनेको ३.७ खर्ब डलर बराबरको स्पेसएक्ससँगको सम्भावित मर्जरको विषयलाई भने जानीजानी बेवास्ता गरे।",
-      "hot_since": "2026-12-04T15:05:18.321293+00:00"
-    },
-    {
-      "id": "3a6b7829834b780431f9225320042fcf9bd915d54bdeb7c1a9379f9eae9d9c91",
-      "created_at": "2026-12-04T06:16:03.787500+00:00",
-      "category": "entertainment",
-      "headline": "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
-      "summary": "Comedian, actor and digital content creator Druski is adding another title to his resume: recording artist. To accompany his new Netflix megachurch comedy series “Collect & Praise,” Druski has released an official soundtrack album featuring his co-star Mike Epps and major…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/music/news/druski-releases-album-collect-and-praise-1236964919/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Collect-Praise-Cover-Art-e1796334234552.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3a6b7829834b780431f9225320042fcf9bd915d54bdeb7c1a9379f9eae9d9c91",
-      "source_title": "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "डरुस्कीले आफ्नो नेटफिक्स शृङ्खला ‘कलेक्ट एन्ड प्रेज’ को साउन्डट्र्याक सहित पहिलो एल्बम सार्वजनिक गरे",
-      "summary_ne": "कमियन, अभिनेता र डिजिटल कन्टेन्ट क्रिएटर डरुस्कीले आफ्नो बायोडाटामा अर्को परिचय थप्दै रेकर्डिङ आर्टिस्ट बनेका छन्। उनको नयाँ नेटफिक्स मेगाचर्च कमेडी शृङ्खला “कलेक्ट एन्ड प्रेज” को साउन्डट्र्याकको रूपमा, डरुस्कीले आफ्ना सह-कलाकार माइक एप्स र प्रमुख… को सहभागिता रहेको आधिकारिक साउन्डट्र्याक एल्बम सार्वजनिक गरेका छन्।"
     }
   ]
 }
