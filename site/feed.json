@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-05T17:20:25.506502+00:00",
+  "updated": "2026-12-05T17:50:29.437565+00:00",
   "posts": [
+    {
+      "id": "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+      "created_at": "2026-12-05T17:50:29.437565+00:00",
+      "category": "ai",
+      "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
+      "source_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e8d911e6f9d183dcc6d41ffc37dbba580d78c0c3cd1dce476b2bab9fbc54775b",
       "created_at": "2026-12-05T17:20:25.506502+00:00",
@@ -2430,22 +2444,6 @@
       "hot": false,
       "headline_ne": "ह्युस्टनका र्यापर सस वाल्का संघीय मानव बेचबिखनको आरोपमा पक्राउ",
       "summary_ne": "एफबीआईले सामाजिक सञ्जालमार्फत उक्त आरोपहरूको घोषणा गरेको छ। यसका विस्तृत विवरणहरू भने हालसम्म खुलाइएको छैन।"
-    },
-    {
-      "id": "2e72783831507b8b9099615355ada209cc7fc986e00887c6929c76ffa33ca1a1",
-      "created_at": "2026-12-04T11:05:31.278654+00:00",
-      "category": "entertainment",
-      "headline": "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
-      "summary": "Making a sincere, unapologetic love story that wears its heart on its sleeve feels like a daring leap of faith in these exceedingly cynical times. On those terms alone, writer-director Yaniv Raz’s warm, audaciously old-fashioned romantic fantasy “Eternal Return” deserves some…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/reviews/eternal-return-review-1236965257/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/eternal.avif",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2e72783831507b8b9099615355ada209cc7fc986e00887c6929c76ffa33ca1a1",
-      "source_title": "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘इटरनल रिटर्न’ समीक्षा: अत्यधिक जटिल भए पनि नियोमी स्कट र किट ह्यारिङटनको रसायनले रोमान्टिक-फ्यान्टेसी चलचित्रलाई उत्कृष्ट बनाएको छ",
-      "summary_ne": "अत्यन्तै निराशाजनक बनेको वर्तमान समयमा आफ्नो मनको कुरा खुलेर राख्ने एक निष्कपट र प्रष्ट प्रेम कहानी बनाउनु भनेको निकै ठूलो आँट हो। यही आधारमा मात्र पनि, लेखक तथा निर्देशक यानिभ राजको न्यानो र धेरै हदसम्म पुरानो शैलीको रोमान्टिक फ्यान्टेसी चलचित्र “इटरनल रिटर्न” ले केही प्रशंसा..."
     }
   ]
 }
