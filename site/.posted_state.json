@@ -1469,7 +1469,9 @@
     "c7108f24f7fb1e44e96037fc4b87f698768bbfaa5cbfb36afdacc0c96054727d",
     "17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8",
     "3c955dc39726756d3dbed05d7abe37877d94e0f62f0e00fa4d42d5a935a4b177",
-    "692d35edbef79686612c1546eed482250fd499207f139309b7dea73335c6a3f7"
+    "692d35edbef79686612c1546eed482250fd499207f139309b7dea73335c6a3f7",
+    "da5ff70fd9c8cc104cc7c7a4f511ad31f5903cb5476da192c71ab9b42dfe014f",
+    "53deb19c2b88a3e97521dd60cfd8a38fa9b33e4756583aa2d7b00567274f243d"
   ],
   "titles": [
     "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
@@ -1786,6 +1788,6 @@
   },
   "llm": {
     "date": "2026-12-05",
-    "calls": 63
+    "calls": 64
   }
 }
