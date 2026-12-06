@@ -1651,12 +1651,13 @@
     "55484737c6df9a641b62ce8652dba4ef85552aa7299050e276e6fce688c8b83a",
     "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550",
     "3c519b2c11906b6132aee30400b1ce685a1a27b4d4ca6ebcf832debbf17135c4",
-    "5f8dbf4080f2301679d2a60646a9161d52cda080c808540608724b534ad112d6"
+    "5f8dbf4080f2301679d2a60646a9161d52cda080c808540608724b534ad112d6",
+    "1849e07970a78533165bda04a37fd27349b5cd762e2734a5c694dbdedbc45206",
+    "571735d43b42a8c1b8b9b2e29cade18ddd7792322fe63775500a694024b11291",
+    "cd7801d0c9dab451b3ccf09c11e88a7241e940cab905d963210c34dc5948d5e7",
+    "1858331e786a0805c3dfc5da75db0f29b113c06e3eac522df9c3f95784104edb"
   ],
   "titles": [
-    "Ella Langley Announces Her First Arena Headlining Tour, the ‘Dandelion Tour,’ for Spring and Summer 2027",
-    "Rockstar employees reportedly \"spooked\" by fears their GTA 6 bonuses could be impacted by voting to recognise union",
-    "10 Biggest AI Music Stories of 2026",
     "Amazon bans AI toys that taught kids about bondage and finding knives",
     "What is recursive self-improvement – and is AI already doing it?",
     "Indian Ambassador calls on Chief Justice Sharma",
@@ -1953,17 +1954,20 @@
     "7 Essential Marvel and DC Comics From Rocket Raccoon Co-Creator Bill Mantlo",
     "Jesse Eisenberg Says He Once Worked With an ‘Utter Blowhard’ Actor Who’s Famous for ‘All the Wrong Reasons’: ‘My Biggest Fear Is to Become That Person’",
     "National Assembly holding dialogue with Electoral College",
-    "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube"
+    "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
+    "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”",
+    "322 arrested in drug-related cases over seven and a half months",
+    "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 6,
-      "gaming": 6,
-      "nepal": 6
+      "entertainment": 7,
+      "gaming": 7,
+      "nepal": 7
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 60
+    "calls": 61
   }
 }

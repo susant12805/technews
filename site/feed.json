@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-06T05:05:23.231464+00:00",
+  "updated": "2026-12-06T06:15:27.620318+00:00",
   "posts": [
+    {
+      "id": "1858331e786a0805c3dfc5da75db0f29b113c06e3eac522df9c3f95784104edb",
+      "created_at": "2026-12-06T06:15:27.620318+00:00",
+      "category": "gaming",
+      "headline": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+      "summary": "Overwatch's Hudson is dripping with style, and his kit is a direct result of the noir-infused detective persona Blizzard envisioned for him",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/overwatch-hudson-preview/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1858331e786a0805c3dfc5da75db0f29b113c06e3eac522df9c3f95784104edb",
+      "source_title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "571735d43b42a8c1b8b9b2e29cade18ddd7792322fe63775500a694024b11291",
+      "created_at": "2026-12-06T06:15:27.595819+00:00",
+      "category": "nepal",
+      "headline": "322 arrested in drug-related cases over seven and a half months",
+      "summary": "MAHENDRANAGAR: Kanchanpur Police have arrested 322 people over the past seven and a half months on charges of involvement in the trafficking, sale, and distribution of illegal drugs. Police Inspector Birendra Singh Thapa of the District Police Office, Kanchanpur, said that 317…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/06/578162/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2025/09/pakrau-khabarhub-400x220.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=571735d43b42a8c1b8b9b2e29cade18ddd7792322fe63775500a694024b11291",
+      "source_title": "322 arrested in drug-related cases over seven and a half months",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "1849e07970a78533165bda04a37fd27349b5cd762e2734a5c694dbdedbc45206",
+      "created_at": "2026-12-06T06:15:27.592812+00:00",
+      "category": "entertainment",
+      "headline": "Meghan McCain Apologizes for Savannah Guthrie Parade Comments",
+      "summary": "मेगन मक्केनले सावाना गुथ्रीको मेसीको थ्यांक्सगिभिङ डे परेड कभरेजको बारेमा गरेको टिप्पणीलाई लिएर आलोचना भएपछि शनिबार माफी मागेकी छिन्। 'द भ्यु' की पूर्व सह-होस्ट मक्केनले आफ्नो टिप्पणी धेरै अनौपचारिक र क्रूर भएको स्वीकार गर्दै राम्रो गर्ने बा वाचा गरिन्।",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/meghan-mccain-apologizes-savannah-guthrie-thanksgiving-parade-1237241788/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Meghan-McCain-Savannah-Guthrie-2-shot.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1849e07970a78533165bda04a37fd27349b5cd762e2734a5c694dbdedbc45206",
+      "source_title": "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-06T06:15:27.592812+00:00"
+    },
     {
       "id": "55484737c6df9a641b62ce8652dba4ef85552aa7299050e276e6fce688c8b83a",
       "created_at": "2026-12-06T05:05:23.231464+00:00",
@@ -2397,56 +2440,6 @@
       "hot_since": "2026-12-04T18:15:38.727152+00:00",
       "headline_ne": "तपाईंले सुन्नै पर्ने ७ नयाँ एल्बमहरू: स्लेइटर, रोकी रोड र अन्य",
       "summary_ne": "स्लेइटर, रोकी रोड, डन टालिभर लगायतका कलाकारका नयाँ सांगीतिक प्रस्तुतिहरू सुन्नुहोस्।"
-    },
-    {
-      "id": "9bc78e826de42435b29bba444d32fdd519a7999d1837c95258d289e5e01fc2ed",
-      "created_at": "2026-12-04T18:15:38.725892+00:00",
-      "category": "tech",
-      "headline": "Northrop Grumman Continues Using SpaceX for ISS Cargo Launches",
-      "summary": "Northrop Grumman is continuing to rely on SpaceX to launch its Cygnus cargo ship to the International Space Station.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9bc78e826de42435b29bba444d32fdd519a7999d1837c95258d289e5e01fc2ed",
-      "headline_ne": "नर्थरोप ग्रुमनले आईएसएस कार्गो प्रक्षेपणका लागि स्पेसएक्सको प्रयोग जारी राखेको छ",
-      "summary_ne": "नर्थरोप ग्रुमनले आफ्नो सिग्नस कार्गो जहाज अन्तर्राष्ट्रिय अन्तरिक्ष स्टेशनमा प्रक्षेपण गर्न स्पेसएक्समा भर पर्न जारी राखेको छ।",
-      "source_title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T18:15:38.725892+00:00"
-    },
-    {
-      "id": "b3200f13c26105df7a6794e16b9924c43e0849c2bb081bfccf8d7414634658cd",
-      "created_at": "2026-12-04T17:45:31.316071+00:00",
-      "category": "entertainment",
-      "headline": "Critics Choice Awards 2027 Nominations Announced",
-      "summary": "३२औँ वार्षिक क्रिटिक्स च्वाइस अवार्ड्सका मनोनयनहरू आज ईटी समयअनुसार दिउँसो १२ बजे घोषणा गरिँदैछन्। यो प्रस्तुति विभिन्न टेलिभिजन तथा डिजिटल प्लेटफर्महरूमा प्रत्यक्ष प्रसारण हुनेछ।",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
-      "image": "https://variety.com/wp-content/uploads/2026/08/The-Odyssey.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b3200f13c26105df7a6794e16b9924c43e0849c2bb081bfccf8d7414634658cd",
-      "headline_ne": "क्रिटिक्स च्वाइस अवार्ड्स २०२७ का मनोनयनहरू सार्वजनिक",
-      "summary_ne": "३२औँ वार्षिक क्रिटिक्स च्वाइस अवार्ड्सका मनोनयनहरू आज दिउँसो १२ बजे घोषणा हुँदैछन्। यो प्रस्तुति विभिन्न टेलिभिजन र डिजिटल माध्यमबाट प्रत्यक्ष प्रसारण हुनेछ।",
-      "source_title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
-      "trend": 6,
-      "hot": true,
-      "hot_since": "2026-12-04T17:45:31.316071+00:00"
-    },
-    {
-      "id": "9f92aa32a3be1955ccd399a2fae8d606461db604d1703e0b8997cbe46ebe45a1",
-      "created_at": "2026-12-04T17:06:03.430071+00:00",
-      "category": "science",
-      "headline": "Nature recovery needs urban biodiversity management",
-      "summary": "Global biodiversity ambitions only become reality through action on the ground. Across London's beloved parks, it’s crucial to restore natural processes, build climate resilience and manage landscapes for future generations.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602733-nature-recovery-needs-urban-biodiversity-management/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/Royal-Parks.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9f92aa32a3be1955ccd399a2fae8d606461db604d1703e0b8997cbe46ebe45a1",
-      "source_title": "Nature recovery needs urban biodiversity management",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "प्रकृति पुनःप्राप्तिका लागि सहरी जैविक विविधता व्यवस्थापन आवश्यक",
-      "summary_ne": "विश्वव्यापी जैविक विविधताका लक्ष्यहरू धरातलीय कार्यमार्फत मात्र वास्तविकतामा परिणत हुन्छन्। लन्डनका लोकप्रिय पार्कहरूमा प्राकृतिक प्रक्रियाहरू पुनर्स्थाली गर्नु, जलवायु अनुकूलन क्षमता निर्माण गर्नु र भावी पुस्ताका लागि भू-दृश्यको व्यवस्थापन गर्नु अति आवश्यक छ।"
     }
   ]
 }
