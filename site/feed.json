@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-06T17:10:36.402700+00:00",
+  "updated": "2026-12-06T17:35:23.534388+00:00",
   "posts": [
+    {
+      "id": "cfd38aca4a92f2779f69353d6ca75837a8f99a88332e862c71af96e506ede058",
+      "created_at": "2026-12-06T17:35:23.534388+00:00",
+      "category": "music",
+      "headline": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
+      "summary": "The rap star headlined the game’s “Out of Time” event on Dec. 5.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/drake-fortnite-concert-digital-attendance-record-1236396368/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cfd38aca4a92f2779f69353d6ca75837a8f99a88332e862c71af96e506ede058",
+      "source_title": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
       "created_at": "2026-12-06T17:10:36.402700+00:00",
@@ -2435,23 +2449,6 @@
       "hot_since": "2026-12-05T02:40:32.971966+00:00",
       "headline_ne": "YouTube ले प्लेटफर्मभरि AI बाट बनेका संगीतहरूलाई मुनिटाइज नगर्ने, भोकल डिपफेक पत्ता लगाउने टूल ल्याउने",
       "summary_ne": "रेकर्ड लेबलहरू र प्लेटफर्महरूले 'स्लप' भनिने कमसल एआई ट्र्याकहरूबाट आम्दानी गुम्ने जोखिमलाई रोक्न खोजिरहेका बेला युट्युबले आफ्नो प्लेटफर्ममा एआईबाट बनेका संगीतहरूलाई मुनिटाइज नगर्ने योजना बनाएको छ। भेराइटी पत्रिकाले यो कुरा पत्ता लगाएको हो, जसले एआई-संचालित ट्र्याकहरूको लहरलाई ठूलो धक्का दिएको छ। पूर्ण रूपमा एआईद्वारा उत्पादित ट्र्याकहरू..."
-    },
-    {
-      "id": "7320cfde51c5eed43d5a7163732c7660d09c1b48b45649d2ec18052ea887ef27",
-      "created_at": "2026-12-05T02:40:32.970408+00:00",
-      "category": "gaming",
-      "headline": "Crusader Kings 3 Game Director Admits AI-Written DLC Content Failed",
-      "summary": "क्रुसेडर किंग्स ३ का गेम निर्देशकले 'सिल्क एन्ड सिल्भर' डाउनलोड गर्न मिल्ने सामग्री (डीएलसी) का लागि कृत्रिम बौद्धिकता प्रयोग गरी सामग्री लेखेका थिए। केही घटनाहरूको लेखन गुणस्तर मापदण्डभन्दा निकै कम रहेको अधिकारीहरूले बताएका छन्।",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-      "image": "https://kotaku.com/app/uploads/2021/08/2ffa4c8330047f4325d1c492631ba02d.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7320cfde51c5eed43d5a7163732c7660d09c1b48b45649d2ec18052ea887ef27",
-      "source_title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-05T02:40:32.970408+00:00",
-      "headline_ne": "क्रुसेडर किंग्स ३ का गेम निर्देशकले स्वीकार गरे– एआईद्वारा लिखित डीएलसी सामग्री असफल भयो",
-      "summary_ne": "क्रुसेडर किंग्स ३ का गेम निर्देशकले 'सिल्क एन्ड सिल्भर' डाउनलोड गर्न मिल्ने सामग्री (डीएलसी) का लागि कृत्रिम बौद्धिकता प्रयोग गरी सामग्री लेखेका थिए। केही घटनाहरूको लेखन गुणस्तर मापदण्डभन्दा निकै कम रहेको अधिकारीहरूले बताएका छन्।"
     }
   ]
 }
