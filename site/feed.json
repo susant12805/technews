@@ -62,7 +62,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=3ed9ffaa78e9582babab26c0322b8ffae4a0b6d85fd0ad01aef4825fbce0fdea",
       "source_title": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "२८ वर्षपछि, प्यारामाउन्टको उत्कृष्ट साइ-फाय क्लासिक फिल्म अब स्ट्रिमिंगमा आधिकारिक रूपमा निःशुल्क उपलब्ध",
+      "summary_ne": "स्टार ट्रेक: इन्सुरेक्सन अहिले प्लुटो टिभीमा निःशुल्क स्ट्रिम भइरहेको छ। द नेक्स्ट जेनेरेसन (TNG) को यो कम मूल्याङ्कन गरिएको चलचित्रलाई किन फेरि एकपटक हेर्नुपर्छ, यहाँ कारण दिइएको छ।"
     },
     {
       "id": "4ba33c2cfd6dfb7a69c3538b914bb756623794a6034d7cb6fb8b18ebd2fce840",
@@ -299,10 +301,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/crusader-kings-3-silk-and-silver.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=09ec89f426141b1759ea5b3db01132dd24608681de90e1f0069a6adeb839b926",
       "source_title": "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "क्रुसेडर किङ्स ३ गेमिङको हालसम्मकै सबैभन्दा लज्जास्पद एआई विवादको केन्द्रमा",
-      "summary_ne": "क्रुसेडर किङ्स ३ का गेम डाइरेक्टरले 'सिल्क एन्ड सिल्भर' डीएलसीका लागि घटनाहरू लेख्न जेनेरेटिभ एआईको प्रयोग गरे र त्यसपछि आफ्नो काम दोहोरो जाँच गराएनन्।"
+      "summary_ne": "क्रुसेडर किङ्स ३ का गेम डाइरेक्टरले 'सिल्क एन्ड सिल्भर' डीएलसीका लागि घटनाहरू लेख्न जेनेरेटिभ एआईको प्रयोग गरे र त्यसपछि आफ्नो काम दोहोरो जाँच गराएनन्।",
+      "hot_since": "2026-12-06T18:45:23.174866+00:00"
     },
     {
       "id": "5ab5e1bc59f7c52166f024cb841b5e365d50033f41ee6cd60ee313250cc8edad",
