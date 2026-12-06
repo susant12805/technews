@@ -1749,12 +1749,12 @@
     "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
     "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
     "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
-    "d8e757f7e51e2eaff9105315bc56359e01b49ff4ddd0c1e30534a7762cc00ce7"
+    "d8e757f7e51e2eaff9105315bc56359e01b49ff4ddd0c1e30534a7762cc00ce7",
+    "9d46fac88d2bd8bb43e0a11a7705deeffebc63c19f9cf61b75e34d8a870f82bf",
+    "2544d649a0e34f999fe32080d42959b30949793dcb72a3de282ad513af8bf5cf",
+    "ab7d0c8fededd9f63a5b9495fb83bfc6d37d9bd20c82e8f826341dd984d55641"
   ],
   "titles": [
-    "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-    "Two-thirds majority govt should avoid ordinances: Speaker",
-    "Redmond WA Police secretly implemented AI mass surveillance",
     "Don Toliver Is Pumped for Amanda Seyfried’s Lemon Squares in New ‘SNL’ Promos",
     "‘Star Wars’ Screen Tests A Go In Bay Area – The Dish",
     "What The Hell Is Going On With World Of Warcraft: Midnight’s Recent Patches?",
@@ -2051,13 +2051,16 @@
     "YouTube is demonetizing AI music",
     "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
     "LLM UI Smells and How to Avoid Them",
-    "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
+    "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "RSP President Lamichhane terms corruption as major issue",
+    "GTA 6 Proves More Games Need to Embrace Failure",
+    "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 15,
-      "gaming": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "nepal": 16,
       "music": 6,
       "business": 5,
       "tech": 5,
@@ -2066,6 +2069,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 150
+    "calls": 151
   }
 }
