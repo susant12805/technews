@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-06T20:40:30.732983+00:00",
+  "updated": "2026-12-06T21:05:36.118565+00:00",
   "posts": [
+    {
+      "id": "b6ed7718b1b909900c2b50892ac4dc47ad384598ea173f8e017205174600e4d5",
+      "created_at": "2026-12-06T21:05:36.118565+00:00",
+      "category": "ai",
+      "headline": "SNL Mocks Jensen Huang's Senate Hearing",
+      "summary": "सटरडे नाइट लाइभले एनभिडियाका सीईओ जेन्सेन ह्वाङ सहभागी भएको सेनेट सुनुवाइमाथि व्यङ्ग्य गरेको छ। द्विदलीय यो घटनाको कमेडी प्रस्तुति हालैको एक स्केचमा समेटिएको थियो।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b6ed7718b1b909900c2b50892ac4dc47ad384598ea173f8e017205174600e4d5",
+      "source_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c41564be65e0cacb9d0e805c4d911fc42ed6fcaabf82459959af82aefb7f41bf",
       "created_at": "2026-12-06T20:40:30.732983+00:00",
@@ -2438,23 +2452,6 @@
       "hot": false,
       "headline_ne": "अब तपाईंले युट्युबमा एड्रियन लेन्करको कन्सर्ट फिल्म हेर्न सक्नुहुन्छ",
       "summary_ne": "‘लाइभ एट रेभोलुसन हल’ लेन्करले आफ्नो २०२५ को लाइभ एल्बम रेकर्ड गरेकै पोर्टल्यान्डका कन्सर्टहरूमा खिचिएको थियो।"
-    },
-    {
-      "id": "17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8",
-      "created_at": "2026-12-05T06:17:51.323484+00:00",
-      "category": "tech",
-      "headline": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8",
-      "source_title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "टीएससीमीले एरिजोनामा पाँचौँ चिप निर्माण प्लान्टको शिलान्यास गर्‍यो",
-      "summary_ne": "सीएनबीसी र एसोसिएटेड प्रेसका अनुसार ताइवान सेमीकन्डक्टर म्यानुफ्याक्चरिङ कम्पनी (टीएसएमसी) ले शुक्रबार एरिजोनामा आफ्नो पाँचौँ चिप निर्माण सुविधाको शिलान्यास गरेको छ। राष्ट्रपति डोनाल्ड ट्रम्पले एप्पलका पूर्व सीईओ टिम कुक, एएमडीकी सीईओ लिसा सु, ब्रोडकमका सीईओ हक लगायत प्रमुख प्रविधि नेताहरूसँगै यस कार्यक्रममा सहभागिता जनाएका थिए।",
-      "hot_since": "2026-12-05T15:10:23.041364+00:00"
     }
   ]
 }

@@ -1791,10 +1791,11 @@
     "c41564be65e0cacb9d0e805c4d911fc42ed6fcaabf82459959af82aefb7f41bf",
     "0a5b7be6144a0e7e806f6c5e7b987fdff5186a7cf15be7f998a8ee6d457e508d",
     "0b24af74ad19b0b38aeba82cd299708126cd35088e07efb0e75d7d82b0b53d17",
-    "83edd70f0660ffc9186859eb38b17d7b2625c1ecb08c6a1eb51fcf86fbb2be80"
+    "83edd70f0660ffc9186859eb38b17d7b2625c1ecb08c6a1eb51fcf86fbb2be80",
+    "b6ed7718b1b909900c2b50892ac4dc47ad384598ea173f8e017205174600e4d5",
+    "84020f602e21a12d5ba65a78b15b51c89ee82f6db49b99e56e38534f00433d38"
   ],
   "titles": [
-    "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
     "Nepal to bat first against Italy in ODI qualifier playoff opener",
     "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
     "Robert Pattinson Nearly Quit Acting to Become a Furniture Designer in the Early 2020s",
@@ -2093,7 +2094,8 @@
     "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
     "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
     "Bhurtel’s 90 guides Nepal to 209 against Uganda",
-    "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery"
+    "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery",
+    "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
   ],
   "daily": {
     "2026-12-06": {
@@ -2103,11 +2105,11 @@
       "music": 12,
       "business": 5,
       "tech": 8,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 184
+    "calls": 185
   }
 }
