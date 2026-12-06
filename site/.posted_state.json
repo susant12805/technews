@@ -1807,10 +1807,13 @@
     "2ee00bf240b587b62290648eee2fa2e87dd7da930f41695b1b2b74ea88dc553e",
     "dceb735677c19b7b67dbf73615959310f2d96f39c38d554b0b895c419fdc4970",
     "e060ab303ff6c9f9a2261ea19f4fff671c23b8ff0d79c04be49ebb27db383e73",
-    "4a57826f512bddf04804566010a6597ecbd8d0a65becd6f2f9b2c2619ecae96d"
+    "4a57826f512bddf04804566010a6597ecbd8d0a65becd6f2f9b2c2619ecae96d",
+    "22227cefee1ae793b79477d0a1aa3601f058c825e56e305b26e3d75ed4778002",
+    "51f17c9e819cda79834515d0567529e2c016d691d247208eecd2518589a6e759",
+    "2b02c0a5b70fda38f0c177ea54cec1f6c2f8afdf3487520ef3232a0f3dec44ea",
+    "854ff28b59ce9c279318f17b23fc6e927dcf003ed3ccfd059f79f731e0aa56af"
   ],
   "titles": [
-    "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
     "Bitcoin at two-year low over AI encryption fears",
     "Nepal bat first against Italy in World Cup Qualifier Play-off",
     "I quit big tech to build with AI",
@@ -2109,7 +2112,8 @@
     "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Though It Handled Monica’s Death In “Really Beautiful Way”",
     "Apple TV’s Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
-    "Former Madhesh Chief Minister Singh joins Nepali Congress"
+    "Former Madhesh Chief Minister Singh joins Nepali Congress",
+    "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI"
   ],
   "daily": {
     "2026-12-06": {
@@ -2118,12 +2122,12 @@
       "nepal": 20,
       "music": 12,
       "business": 5,
-      "tech": 8,
+      "tech": 9,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 194
+    "calls": 195
   }
 }

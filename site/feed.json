@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06T21:50:29.371596+00:00",
+  "updated": "2026-12-06T22:21:01.935911+00:00",
   "posts": [
+    {
+      "id": "51f17c9e819cda79834515d0567529e2c016d691d247208eecd2518589a6e759",
+      "created_at": "2026-12-06T22:21:01.935911+00:00",
+      "category": "tech",
+      "headline": "Lutnick's Interference in Nvidia Probes Led Deputies to FBI",
+      "summary": "Deputies reportedly went to the FBI because Lutnick interfered significantly in Nvidia probes. The situation involved deep involvement in regulatory investigations.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&h=600&crop=faces&fit=crop&fm=jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=51f17c9e819cda79834515d0567529e2c016d691d247208eecd2518589a6e759",
+      "headline_ne": "लुट्निकले एनभिडिया अनुसन्धानमा हस्तक्षेप गरेपछि उपप्रमुखहरू एफबीआईमा गए",
+      "summary_ne": "एनभिडिया अनुसन्धानमा लुट्निकले अत्यधिक हस्तक्षेप गरेको भन्दै उनका उपप्रमुखहरू एफबीआईमा गएका छन्। यो घटना नियामक अनुसन्धानसँग सम्बन्धित छ।",
+      "source_title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-06T22:21:01.935911+00:00"
+    },
     {
       "id": "2ee00bf240b587b62290648eee2fa2e87dd7da930f41695b1b2b74ea88dc553e",
       "created_at": "2026-12-06T21:50:29.371596+00:00",
@@ -747,10 +764,11 @@
       "image": "https://assetsio.gnwcdn.com/rockstar-history-1.jpg?width=690&quality=85&format=jpg&auto=webp",
       "post_url": "https://tech.susantgyawali.com.np/?slug=67608b97f0e2229303460d18290a2ea0d203c035622d38148973cd095d2b6a6e",
       "source_title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "GTA ६ को वर्तमान बुझ्न रकस्टारको विगत कुञ्जी हो: अमेरिकाप्रतिको यसको सन्देश पहिलेभन्दा अझ स्पष्ट छ",
-      "summary_ne": "विगत १० वर्षदेखि अमेरिकाबारे रकस्टारले के भन्दै आएको छ भन्ने कुरा नियाल्नु मेरो काम भएको छ। ऐतिहासिक भिडियो गेमहरू र तिनीहरूको मार्केटिङबारे अनुसन्धान गर्ने व्यक्तिको नाताले म यसको ब्रान्ड र स्टुडियोले कुरा गर्ने तरिकाप्रति व्यावसायिक रूपमा आकर्षित छु (र हालसम्म पनि धेरै हदसम्म नबोल्ने पक्ष...)"
+      "summary_ne": "विगत १० वर्षदेखि अमेरिकाबारे रकस्टारले के भन्दै आएको छ भन्ने कुरा नियाल्नु मेरो काम भएको छ। ऐतिहासिक भिडियो गेमहरू र तिनीहरूको मार्केटिङबारे अनुसन्धान गर्ने व्यक्तिको नाताले म यसको ब्रान्ड र स्टुडियोले कुरा गर्ने तरिकाप्रति व्यावसायिक रूपमा आकर्षित छु (र हालसम्म पनि धेरै हदसम्म नबोल्ने पक्ष...)",
+      "hot_since": "2026-12-06T22:20:25.202134+00:00"
     },
     {
       "id": "97cc0c96835ab73e783aef478db2e9caf562b5e400bf3bc0dea94e223675461a",
@@ -2438,22 +2456,6 @@
       "headline_ne": "एस्टेटका वकिलहरूसँगको लडाइँका बीच पेरिस ज्याक्सनले जितिन् १० लाख डलर कानुनी शुल्क",
       "summary_ne": "पेरिसले यसअघि एस्टेटमा कोषको चरम दुरूपयोग भएको आरोप लगाएकी थिइन्।",
       "hot_since": "2026-12-05T13:25:18.192668+00:00"
-    },
-    {
-      "id": "633a73f73a90c09653c892534c4fb6404792219a2e5ca4a1773c283b133bf459",
-      "created_at": "2026-12-05T07:25:23.649671+00:00",
-      "category": "tech",
-      "headline": "Chrome will stop trusting popular HTTPS certificates in March",
-      "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=633a73f73a90c09653c892534c4fb6404792219a2e5ca4a1773c283b133bf459",
-      "source_title": "Chrome will stop trusting popular HTTPS certificates in March",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "क्रोमले मार्चमा लोकप्रिय एचटिपिइस (HTTPS) प्रमाणपत्रहरूमा विश्वास गर्न बन्द गर्ने",
-      "summary_ne": "गुगलले पोस्ट-क्वान्टम एचटिपिइसतर्फको प्रक्रियालाई अचानक तीब्र बनाउँदैछ।"
     }
   ]
 }
