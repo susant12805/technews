@@ -1610,12 +1610,14 @@
     "f75bdf5788987cd2e721b4aa9fa32165ced820c96eaa87ebed57b31f38411b98",
     "2e057679f49f6c78cd169fac9307789ab336824a49827e2d789feea961a38919",
     "01e9c334382c7c3178e8090a61498fe35b423d692ae9b454c4269f0dd6d455c4",
-    "cdd70ec4f51ab233c471e961cddadbd8e862c16c9b20623d3639a0345685a2b7"
+    "cdd70ec4f51ab233c471e961cddadbd8e862c16c9b20623d3639a0345685a2b7",
+    "a8971e6bfd62c1967af5a8f0f63a3f734985e340c8cbb194a904cce19785bfca",
+    "13f3bf6d3617675b4c374256c04e5919137f4116128549f263db9429e604bf15",
+    "dff348b641f8696b97417a1f49f4225df9b739f02abaf76fe259166ead95b84b",
+    "cf1a66abfec9a9831bb9f9414ff829f15baadf4b5dee7b177f7c1878d1db105c",
+    "8b28794d72e07a90046bc872edc8503f7f7c10ee53ee20dbe2770a576f969102"
   ],
   "titles": [
-    "Tribhuvan Army Club win men’s cricket gold at National Games",
-    "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
-    "Waxahatchee and Kevin Morby Head “South on 35” on New Song",
     "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’",
     "The head of Zocdoc is preparing for a world without websites",
     "UK security agency confirms there is a real threat to encryption",
@@ -1912,21 +1914,20 @@
     "How authentic is that pashmina you bought?",
     "Brooklyn art space faces backlash after hosting Palantir holiday party",
     "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
-    "Anthropic is not living up to its ideals"
+    "Anthropic is not living up to its ideals",
+    "McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix’s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’",
+    "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+    "Sisterly rendezvous: The annual Guheshwari Jatra"
   ],
   "daily": {
-    "2026-12-05": {
-      "gaming": 20,
-      "entertainment": 20,
-      "tech": 17,
-      "music": 18,
-      "nepal": 20,
-      "ai": 6,
-      "science": 1
+    "2026-12-06": {
+      "entertainment": 1,
+      "gaming": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-05",
-    "calls": 200
+    "date": "2026-12-06",
+    "calls": 8
   }
 }
