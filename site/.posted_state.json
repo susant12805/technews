@@ -1677,12 +1677,13 @@
     "f5adfa1807f939e1157098bdaf4c6f57e9b921e146fb2f596d05c1855fa6d6ea",
     "dbc3aa6a6d9f7ef5780cde8ce78cd098e1cd86e0439d6dd11ae816b64e4f56f0",
     "bf7e44cba3785cad0ec756ea4c90cf8bc8596f7c59b690e9ef45a26ebb1f4e3d",
-    "2c249a06fed2ff10bf16c8379b321c45f1eec368371351b4a3e32228b963006f"
+    "2c249a06fed2ff10bf16c8379b321c45f1eec368371351b4a3e32228b963006f",
+    "5dc4bdefcd2ce4eea918acd3223bc7745e320972ac39d91a8bc13527955eae2e",
+    "56b7a4055654633d685876d6f7a41e00f20453b1a92edbcc301fb29110ea43f6",
+    "61162305faca8af9865b9bd970a83a55de83b0a25af632d7bb20a3833e7eaea6",
+    "017291290b5f055bd3d2bc43203a192ad3befba684eccc3cad7a7a909fc2e55e"
   ],
   "titles": [
-    "Kathmandu Vision 2040",
-    "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-    "I Am Artemis: Patricia Ortiz",
     "How we measure alignment",
     "China seeks to regulate relationships between humans and robots",
     "Pillsbury is rethinking access to its collective legal knowledge",
@@ -1979,19 +1980,22 @@
     "All battle pass skins in Fortnite Infinite Season 1",
     "Do you need a back-up bank account? Why millions of people already have one",
     "Two British men freed after 18 years in Dubai prison",
-    "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’"
+    "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
+    "Rasuwa records 1,538 persons missing in Bhotekoshi flood",
+    "‘Saturday Night Live’ Skewers Jensen Huang’s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open",
+    "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 8,
-      "gaming": 8,
-      "nepal": 8,
+      "entertainment": 9,
+      "gaming": 9,
+      "nepal": 9,
       "music": 2,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 80
+    "calls": 81
   }
 }
