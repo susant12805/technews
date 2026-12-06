@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-06T16:25:24.540492+00:00",
+  "updated": "2026-12-06T16:28:52.733064+00:00",
   "posts": [
+    {
+      "id": "f9116866db293cdfb8b5ba8e2d7c2a7c2589acb4cd351091b91d6bd8a4ea10ca",
+      "created_at": "2026-12-06T16:28:52.733064+00:00",
+      "category": "music",
+      "headline": "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
+      "summary": "The U.S. star is No. 1 on the Official Singles Chart after dethroning Jamie Miller's \"Babydoll\" after six weeks.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/chart-beat/ashe-stop-the-wedding-number-one-uk-singles-chart-1236396331/",
+      "image": "https://i.imgur.com/2HpFicp.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f9116866db293cdfb8b5ba8e2d7c2a7c2589acb4cd351091b91d6bd8a4ea10ca",
+      "source_title": "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "37a15557d782a08091a41497666fe3b9dd1169f4090eb95d5dad80e435b63e1d",
       "created_at": "2026-12-06T16:25:24.540492+00:00",
@@ -2431,22 +2445,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-05T01:25:29.493602+00:00"
-    },
-    {
-      "id": "4d4bc0fa74f229cefd1eb6215c26fa3a3828ef53f362b90d6333cd6f259f2f26",
-      "created_at": "2026-12-05T00:50:28.639497+00:00",
-      "category": "science",
-      "headline": "Curiosity's Mars Descent Imager Remembered Over 14 Years Later",
-      "summary": "क्यूरियोसिटी रोभर गेल क्रेटरमा अवतरण गरेको १४ वर्षभन्दा बढी समयपछि, एमएएचएलआई की उप-प्रमुख अन्वेषक मिसेल मिनिट्टीले मार्स डिसेन्ट इमेजर (MARDI) क्यामेराको बारेमा चर्चा गर्नुभएको छ। रोभरको तल्लो भागमा रहेको यस सानो क्यामेरालाई अवतरणको चलचित्र बनाउने जिम्मेवारी दिइएको थियो।",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1648&#038;h=1200&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4d4bc0fa74f229cefd1eb6215c26fa3a3828ef53f362b90d6333cd6f259f2f26",
-      "source_title": "Sols 5091-5096: The Little Camera That Could",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "क्यूरियोसिटीको मंगल ग्रह अवतरण गराउने क्यामेरा १४ वर्षभन्दा बढी समयपछि पनि स्मरणमा",
-      "summary_ne": "क्यूरियोसिटी रोभर गेल क्रेटरमा अवतरण गरेको १४ वर्षभन्दा बढी समयपछि, एमएएचएलI की उप-प्रमुख अन्वेषक मिसेल मिनिट्टीले मार्स डिसेन्ट इमेजर (MARDI) क्यामेराको बारेमा चर्चा गर्नुभएको छ। रोभरको तल्लो भागमा रहेको यस सानो क्यामेरालाई अवतरणको चलचित्र बनाउने जिम्मेवारी दिइएको थियो।"
     }
   ]
 }
