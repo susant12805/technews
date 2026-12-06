@@ -1675,7 +1675,9 @@
     "e34e03f9591091d8dca6fb4ec0d7de9251be814427c3a91792354ae5c7917c56",
     "a18e9b2f9841394bcebb8c0e094ba186160741dc00e165f5d396518fbf20e158",
     "f5adfa1807f939e1157098bdaf4c6f57e9b921e146fb2f596d05c1855fa6d6ea",
-    "dbc3aa6a6d9f7ef5780cde8ce78cd098e1cd86e0439d6dd11ae816b64e4f56f0"
+    "dbc3aa6a6d9f7ef5780cde8ce78cd098e1cd86e0439d6dd11ae816b64e4f56f0",
+    "bf7e44cba3785cad0ec756ea4c90cf8bc8596f7c59b690e9ef45a26ebb1f4e3d",
+    "2c249a06fed2ff10bf16c8379b321c45f1eec368371351b4a3e32228b963006f"
   ],
   "titles": [
     "Kathmandu Vision 2040",
@@ -1990,6 +1992,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 76
+    "calls": 77
   }
 }
