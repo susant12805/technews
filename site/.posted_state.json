@@ -1734,13 +1734,14 @@
     "b35186d1306b7065bd0f257813794242c501d6717f045672fdb796368c024a7c",
     "210115b38136174738eef4cbf11186348222f34cf9f93313eb6e6f1d3976dd6b",
     "2b62da49872c716e41cca3c843456f4a8bfc212cb1b79254e3c30e8725b709af",
-    "1e4cb7ad02dcc61ea67b5846ffe13124e3e131de10a52dd2262af4f9bc8b832c"
+    "1e4cb7ad02dcc61ea67b5846ffe13124e3e131de10a52dd2262af4f9bc8b832c",
+    "5ab5e1bc59f7c52166f024cb841b5e365d50033f41ee6cd60ee313250cc8edad",
+    "c88fe02410062ae081cc18234e26fccf01203133b0869da9141b79de51e04a37",
+    "09ec89f426141b1759ea5b3db01132dd24608681de90e1f0069a6adeb839b926",
+    "68b14fd2d679f9f2d35209a4300976f45719f589ee81a8ad655276b30edbf4b1",
+    "5680f1f0dc361f9d268bc6af4fb23ab8e50fdee6dba8f2d8ced9f43fae07f8de"
   ],
   "titles": [
-    "GTA 6 Lead Says The Game’s Love Story Is ‘The Most Subversive Thing We Could Do’",
-    "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-    "100 days after Nepal’s deadly deluge",
-    "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "Inference startup Baseten raises $3B at $30B valuation",
     "Post-quantum key exchange in Tailscale v1.106",
     "Troy Aikman To Leave ESPN After End Of Current NFL Season",
@@ -2036,20 +2037,24 @@
     "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
     "Minister Khanal, Qatari Labour Minister discuss welfare of Nepali workers",
     "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
-    "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs"
+    "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
+    "Nepal secure first win in ICC World Cup Qualifier Playoffs, beat Uganda by 66 runs",
+    "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
+    "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+    "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 14,
-      "gaming": 14,
-      "nepal": 14,
-      "music": 3,
+      "entertainment": 15,
+      "gaming": 15,
+      "nepal": 15,
+      "music": 4,
       "business": 5,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 140
+    "calls": 141
   }
 }
