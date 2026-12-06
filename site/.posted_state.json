@@ -1626,7 +1626,9 @@
     "8eddceffee2a1ce5278d5d91dadef15696106cbf31a37d12a86064f845ddd891",
     "a78fde593cb273fd5cf534ed9e3d200236cc6cece978c2aeed4febe7f4fe17c7",
     "fa195add782f3a8cf2ca74cb9cab388d5dbf21ec0d23ccdcb57462afa6e48dcc",
-    "48c7efdc301910c1c6ca5ad1e3c5e28357fb6fa6458fe30b8810292b3227db05"
+    "48c7efdc301910c1c6ca5ad1e3c5e28357fb6fa6458fe30b8810292b3227db05",
+    "9f6ae4a55c585acec039914039a47d0b17d813561d6f71eac8f3739b681e4050",
+    "66dc23215b40b9960349683ee97b5a8cddf953845a049da383191aefb34925cb"
   ],
   "titles": [
     "Dew’s new web browser is an Arc alternative with AI agents",
@@ -1939,6 +1941,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 16
+    "calls": 17
   }
 }
