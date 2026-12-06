@@ -1688,7 +1688,8 @@
     "a8eb9367b2b8afb3a12e62c7e99208360e02a428747e33cd4164c5c4c3a6a648",
     "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
     "57adcd9864fa7abc2e835c96d200780a377cb34dcde37243bcc363fb56bf9086",
-    "6706288ddad515d334dce7fbcadbe2f798efb32f6ecc337f69fe30dc73418ae1"
+    "6706288ddad515d334dce7fbcadbe2f798efb32f6ecc337f69fe30dc73418ae1",
+    "c72a7de50df75c756a78f43a5cb1478d29eec6ff56a8203febe19ad597dc1765"
   ],
   "titles": [
     "Pillsbury is rethinking access to its collective legal knowledge",
@@ -2004,6 +2005,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 89
+    "calls": 90
   }
 }
