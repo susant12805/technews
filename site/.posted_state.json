@@ -1660,7 +1660,8 @@
     "a9b19dc87ce44de53960f75aced9379ef61edd7bfff95da79f616234a1ee9b09",
     "e78807b5697078d3659dd8940bfae917f59b3b0649540eddca20aa6b5dafa998",
     "e8f0a4315c6880edf1b47362a20334e4c19db18e7581865d6660f1eea38eb833",
-    "b4250f32c01018c42b58a889af3ac57c37d8e6ef2347d826f779f63d1a9755a6"
+    "b4250f32c01018c42b58a889af3ac57c37d8e6ef2347d826f779f63d1a9755a6",
+    "94d918b3b0bd9723ed16ac39aa5f42067ac67c01654c85f6b51936226ba26749"
   ],
   "titles": [
     "Amazon bans AI toys that taught kids about bondage and finding knives",
@@ -1973,6 +1974,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 65
+    "calls": 66
   }
 }
