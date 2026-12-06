@@ -1764,10 +1764,10 @@
     "3cdb1431ec31461b1802cf5a500786f9846821a63033dd1690ac8892f2d6fdbf",
     "4ba33c2cfd6dfb7a69c3538b914bb756623794a6034d7cb6fb8b18ebd2fce840",
     "3ed9ffaa78e9582babab26c0322b8ffae4a0b6d85fd0ad01aef4825fbce0fdea",
-    "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93"
+    "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93",
+    "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4"
   ],
   "titles": [
-    "Three pairs of scissors? How to win at Secret Santa gifting",
     "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "The NSA's six steps to prepare for post-quantum cryptography",
@@ -2066,14 +2066,15 @@
     "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
     "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
     "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
-    "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death"
+    "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
+    "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound"
   ],
   "daily": {
     "2026-12-06": {
       "entertainment": 17,
       "gaming": 17,
       "nepal": 17,
-      "music": 8,
+      "music": 9,
       "business": 5,
       "tech": 6,
       "ai": 1
@@ -2081,6 +2082,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 161
+    "calls": 162
   }
 }

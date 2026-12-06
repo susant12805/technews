@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T18:15:35.915958+00:00",
+  "updated": "2026-12-06T18:20:27.331835+00:00",
   "posts": [
+    {
+      "id": "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
+      "created_at": "2026-12-06T18:20:27.331835+00:00",
+      "category": "music",
+      "headline": "Godspeed You! Black Emperor and Merzbow to Headline New NYC Festival",
+      "summary": "Godspeed You! Black Emperor and Merzbow will headline the inaugural Maximum Sound festival in New York City this February. The event will also feature performances by Bill Orcutt, Sarah Davachi, Purelink, and Sunn O))))'s Stephen O'Malley.",
+      "source_name": "RSS: News",
+      "source_url": "https://pitchfork.com/story/godspeed-you-black-emperor-merzbow-nyc-festival-maximum-sound/",
+      "image": "https://media.pitchfork.com/photos/6b159d896788b1b6260ec2f8/master/pass/GettyImages-2175063883.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
+      "headline_ne": "नयाँ न्यूयोर्क महोत्सव म्याक्सिमम साउन्डमा गोडस्पिड यू! ब्ल्याक एम्पेरर र मेर्जबो हेडलाइनर रहने",
+      "summary_ne": "गोडस्पिड यू! ब्ल्याक एम्पेरर र मेर्जबो आगामी फेब्रुअरीमा न्यूयोर्क सहरमा हुने पहिलो म्याक्सिमम साउन्ड महोत्सवमा हेडलाइनर रहनेछन्। यस उद्घाटन कार्यक्रममा बिल ओर्कुट, सारा दावाची, प्युरेलिंक र सन ओ)))) का स्टेफन ओ'मालीले पनि प्रस्तुति दिनेछन्।",
+      "source_title": "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93",
       "created_at": "2026-12-06T18:15:35.915958+00:00",
@@ -2427,23 +2443,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-05T03:50:55.349663+00:00"
-    },
-    {
-      "id": "137fe34ddf292f65ac7d63f7cb17248c9d12710c05b321d9405131054947879a",
-      "created_at": "2026-12-05T03:50:55.001893+00:00",
-      "category": "entertainment",
-      "headline": "Filmmakers Preview 'Spider-Man: Beyond the Spider-Verse' at IMAX Event",
-      "summary": "चलचित्र निर्माता क्रिस मिलर र फिल लर्डले प्लाया भिस्टास्थित आईम्याक्स मुख्यालयमा 'स्पाइडर-म्यान: बियन्ड द स्पाइडर-भर्से' को नयाँ ट्रेलर देखाएका छन्। यो त्रयको अन्तिम चलचित्र 'अक्रस द स्पाइडर-भर्से' सकिएलगत्तैको घटनाबाट सुरु हुन्छ।",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/",
-      "image": "https://deadline.com/wp-content/uploads/2026/04/Spider-Man-Beyond-the-Spider-Verse-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=137fe34ddf292f65ac7d63f7cb17248c9d12710c05b321d9405131054947879a",
-      "headline_ne": "आईम्याक्स कार्यक्रममा 'स्पाइडर-म्यान: बियन्ड द स्पाइडर-भर्से' को पूर्वावलोकन देखाइयो",
-      "summary_ne": "चलचित्र निर्माता क्रिस मिलर र फिल लर्डले प्लाया भिस्टास्थित आईम्याक्स मुख्यालयमा 'स्पाइडर-म्यान: बियन्ड द स्पाइडर-भर्से' को नयाँ ट्रेलर प्रदर्शन गरेका छन्। त्रयको अन्तिम चलचित्र मानिएको यो श्रृंखला 'अक्रस द स्पाइडर-भर्से' को अन्त्य भएको ठाउँबाटै सुरु हुन्छ।",
-      "source_title": "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-05T03:50:55.001893+00:00"
     }
   ]
 }
