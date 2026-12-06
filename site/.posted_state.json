@@ -1615,7 +1615,8 @@
     "13f3bf6d3617675b4c374256c04e5919137f4116128549f263db9429e604bf15",
     "dff348b641f8696b97417a1f49f4225df9b739f02abaf76fe259166ead95b84b",
     "cf1a66abfec9a9831bb9f9414ff829f15baadf4b5dee7b177f7c1878d1db105c",
-    "8b28794d72e07a90046bc872edc8503f7f7c10ee53ee20dbe2770a576f969102"
+    "8b28794d72e07a90046bc872edc8503f7f7c10ee53ee20dbe2770a576f969102",
+    "3aad160973a58fa2bfae2be01eb714bdedc5f950d43bdfc91e29a99f13ee08ee"
   ],
   "titles": [
     "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’",
@@ -1928,6 +1929,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 8
+    "calls": 10
   }
 }
