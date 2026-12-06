@@ -1775,10 +1775,10 @@
     "8e3b476b03d733cba37f344a3fc1e7cc2dad13a703ee08b7b11b964c3fddfba8",
     "17b6e5cdcd88a11aa25f2d0776221284a07351f4fa89672b1492e2471748a36e",
     "079c2666e9e6f366066e96da6e90a3f3f87e04eb0a1c609c06b4ceff921a2074",
-    "92267da4747fb3170fd6bbd1c10ba3920fa18963e026725a122edb078adfccea"
+    "92267da4747fb3170fd6bbd1c10ba3920fa18963e026725a122edb078adfccea",
+    "83e99c9ceb5fb2df6880c3849528be8bafcc430089afcdcd794d3afadeddcacd"
   ],
   "titles": [
-    "10 beginner's tips to help your planet flourish in Petit Planet",
     "Number of billionaires hits record high, report says",
     "Al Jardine on Losing Fellow Beach Boys Founder Mike Love After 65 Years —  ‘I Kind of Broke Down; It Caught Me Unawares’ — and What the Future Holds for Fans",
     "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
@@ -2077,14 +2077,15 @@
     "Apple could build an App Store for AI agents",
     "Los Angeles Film Critics Association 2026 Awards — Winners List (Updating Live)",
     "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
-    "RSP Chair Lamichhane, Chinese Ambassador hold meeting"
+    "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
+    "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”"
   ],
   "daily": {
     "2026-12-06": {
       "entertainment": 18,
       "gaming": 18,
       "nepal": 18,
-      "music": 10,
+      "music": 11,
       "business": 5,
       "tech": 8,
       "ai": 1
@@ -2092,6 +2093,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 173
+    "calls": 174
   }
 }
