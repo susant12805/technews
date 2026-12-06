@@ -1800,12 +1800,13 @@
     "a77bafeba14f6b47ce63a874cba1d102741da245d917f3a93fec7c3b6fb40d41",
     "7e9ce858201a7d7fb9bde26dc137b718a31ee22d5ce7ff64b6791dad89fa6774",
     "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
-    "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c"
+    "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
+    "722b99092f7f47ee63816782767f882fd552eb24f07909f981329d9bc50b05c4",
+    "74a77679e10f9f926db9d068fe781a6f39f910da0f1c95881564cb59b28ce13e",
+    "e5fde5d7b5e217a3e5658747840ab1090d102acdb704f646e1e73035402c734a",
+    "2ee00bf240b587b62290648eee2fa2e87dd7da930f41695b1b2b74ea88dc553e"
   ],
   "titles": [
-    "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
-    "Robert Pattinson Nearly Quit Acting to Become a Furniture Designer in the Early 2020s",
-    "OpenAI slapped with a human rights complaint over its climate pollution",
     "Should you start in the Hexia or Taffeh Galaxy in Petit Planet?",
     "Bitcoin at two-year low over AI encryption fears",
     "Nepal bat first against Italy in World Cup Qualifier Play-off",
@@ -2102,13 +2103,16 @@
     "Bhurtel’s 90 guides Nepal to 209 against Uganda",
     "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery",
     "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-    "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
+    "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Though It Handled Monica’s Death In “Really Beautiful Way”",
+    "Apple TV’s Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
+    "Former Madhesh Chief Minister Singh joins Nepali Congress"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 19,
-      "gaming": 19,
-      "nepal": 19,
+      "entertainment": 20,
+      "gaming": 20,
+      "nepal": 20,
       "music": 12,
       "business": 5,
       "tech": 8,
@@ -2117,6 +2121,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 190
+    "calls": 191
   }
 }
