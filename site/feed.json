@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-06T07:35:27.258434+00:00",
+  "updated": "2026-12-06T08:00:55.216660+00:00",
   "posts": [
+    {
+      "id": "a18e9b2f9841394bcebb8c0e094ba186160741dc00e165f5d396518fbf20e158",
+      "created_at": "2026-12-06T08:00:55.216660+00:00",
+      "category": "business",
+      "headline": "Two British men freed after 18 years in Dubai prison",
+      "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b4/live/0d8910c0-f145-11f1-98c5-29cf540188c8.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a18e9b2f9841394bcebb8c0e094ba186160741dc00e165f5d396518fbf20e158",
+      "source_title": "Two British men freed after 18 years in Dubai prison",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "24b1467680a609e671e6049b793091fa112b0a606bb65f6910dc451687f8899c",
       "created_at": "2026-12-06T07:35:27.258434+00:00",
@@ -2429,22 +2443,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-04T19:25:27.059759+00:00"
-    },
-    {
-      "id": "a41b47309b24b5ddd2a1be89a5355750d6823fe0c3ae8a73726f906bbc441d4e",
-      "created_at": "2026-12-04T19:21:18.169402+00:00",
-      "category": "business",
-      "headline": "State pension and child maintenance sites restored following cyber-attack",
-      "summary": "State pension and child maintenance websites are back online after a cyber-attack forced services offline and affected millions of people. Officials are currently working to slowly restore the remaining systems.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a41b47309b24b5ddd2a1be89a5355750d6823fe0c3ae8a73726f906bbc441d4e",
-      "headline_ne": "साइबर आक्रमणपछि राज्यको पे पेन्सन र बाल हेरचाह साइटहरू सञ्चालनमा आए",
-      "summary_ne": "साइबर आक्रमणका कारण सेवा बन्द हुँदा लाखौं मानिसहरू प्रभावित भएपछि राज्यको पेन्सन र बाल हेरचाह वेबसाइटहरू पुनः सञ्चालनमा आएका छन्। अधिकारीहरूले प्रणालीलाई बिस्तारै पुनर्स्थापना गर्ने काम गरिरहेका छन्।",
-      "source_title": "State pension and child maintenance sites back online after cyber-attack",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
