@@ -1784,12 +1784,14 @@
     "d91d6f321e9102a0fef9fe861870f383e204a3cc976f9fada3b1fefb49df8d0c",
     "e0710bfc31a0d102522346e5c88dae2e7f55be6d4b5d32be00f6f4eb7d7466f1",
     "5a04c1dedaceb89b51d9b84621c5a1bb76537b25871d13bb3f025ff34ddc5336",
-    "de959133e4beed0370d67672dddd01ffe01f37453603800093e4d45f450a2474"
+    "de959133e4beed0370d67672dddd01ffe01f37453603800093e4d45f450a2474",
+    "8e80c36a7abefea53c922cb3057af87ef49e1de01f5d66cd9b3b81f73ae8f259",
+    "d52ef02cebf52a5aa362a72f046759c206b23e85ade74f9282bf084592dc44f6",
+    "818f8183605f181c22cfd8638e3ff4685586019d54d26fbb7f9e1a7605611d15",
+    "c41564be65e0cacb9d0e805c4d911fc42ed6fcaabf82459959af82aefb7f41bf",
+    "0a5b7be6144a0e7e806f6c5e7b987fdff5186a7cf15be7f998a8ee6d457e508d"
   ],
   "titles": [
-    "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-    "Tailor special interventions to reduce women’s health risks: KMC Acting Mayor",
-    "Gracie Abrams Credits Taylor Swift With ‘Surprise Song’ Idea at ‘Look at My Life’ Tour Opener",
     "Pokémon Emerald and Crystal Collection Officially Releasing for Series' 30th Anniversary",
     "Nepal to bat first against Italy in ODI qualifier playoff opener",
     "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
@@ -2086,13 +2088,16 @@
     "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
     "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
     "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
-    "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
+    "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
+    "Bhurtel’s 90 guides Nepal to 209 against Uganda",
+    "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "gaming": 19,
+      "nepal": 19,
       "music": 12,
       "business": 5,
       "tech": 8,
@@ -2101,6 +2106,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 180
+    "calls": 181
   }
 }
