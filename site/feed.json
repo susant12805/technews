@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-06T09:50:33.158287+00:00",
+  "updated": "2026-12-06T10:20:30.135407+00:00",
   "posts": [
+    {
+      "id": "dcdb472b1120b1088766874550373ee64e48382beb28403632f02ddd1ea93cf0",
+      "created_at": "2026-12-06T10:20:30.135407+00:00",
+      "category": "tech",
+      "headline": "A developer used the Claude AI to control a drone",
+      "summary": "एक प्रयोगमा क्लाउड कृत्रिम बौद्धिकता प्रणालीलाई १०० डलरको ड्रोन र केही निर्देशनहरू दिइएको थियो। यस परियोजनाको विवरण एक ब्लग पोस्टमा साझा गरिएको थियो र ह्याकर न्युजमा यसको चर्चा गरिएको थियो।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://oleksgorpynich.com/blog/claude-drone",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dcdb472b1120b1088766874550373ee64e48382beb28403632f02ddd1ea93cf0",
+      "source_title": "I gave Claude a $100 drone and some instructions",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-06T10:20:30.135407+00:00"
+    },
     {
       "id": "345f0c17fdc7a505a4b893435a600088df0b22e798ba36b310e7d3c40b8f496d",
       "created_at": "2026-12-06T09:50:33.158287+00:00",
@@ -2436,23 +2451,6 @@
       "hot": false,
       "headline_ne": "एमआरआरको राजनीतिक संरचना",
       "summary_ne": "पुरुषप्रधान जोकहरूको आदानप्रदान गर्ने डिजिटल साइड क्वेस्ट नेपालमा कसरी राजनीतिक अभियान बन्यो"
-    },
-    {
-      "id": "46efd90ca2f164d11332bce763df5b2b969bc491186c40ccf9fc9b284cd5bb03",
-      "created_at": "2026-12-04T20:40:40.680498+00:00",
-      "category": "entertainment",
-      "headline": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
-      "summary": "In a competitive situation, Netflix has won the rights to develop a series based on the upcoming Catriona Stewart novel “Smokeshow” with Meghann Fahy attached to star. The project was first reported to be going out to the market back in September when it landed at SK Global.…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1236965972/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/meghann-fahy.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=46efd90ca2f164d11332bce763df5b2b969bc491186c40ccf9fc9b284cd5bb03",
-      "source_title": "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "नेटफ्लिक्सको नयाँ सिरिज ‘स्मोकशो’ मा मेघान फेही मुख्य भूमिकामा देखिने, डेभिड ई. केली निर्माता",
-      "summary_ne": "कडा प्रतिस्पर्धाबीच नेटफ्लिक्सले क्याट्रिओना स्टुअर्टको आगामी उपन्यास ‘स्मोकशो’ मा आधारित सिरिज निर्माण गर्ने अधिकार प्राप्त गरेको छ, जसमा मेघान फेहीले मुख्य भूमिका निर्वाह गर्नेछिन्। यो प्रोजेक्ट गत सेप्टेम्बरमा बजारमा जाने र एसके ग्लोबलमा पुग्ने पहिलो पटक खबर बाहिर आएको थियो।",
-      "hot_since": "2026-12-05T06:45:33.818551+00:00"
     }
   ]
 }

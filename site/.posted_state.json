@@ -1693,10 +1693,10 @@
     "8a32f2394e4752d570b152793e94c70f31b095a20bd505c4efcc5ca266faec87",
     "8842f47a5ac5678204d0657acf458e9540ff5b2555a1455b55ec0708a32cdf8c",
     "345f0c17fdc7a505a4b893435a600088df0b22e798ba36b310e7d3c40b8f496d",
-    "884b337b6147e4ec844c8c850d611dd9ffe091fef10d6eb7113b9fa1f804c192"
+    "884b337b6147e4ec844c8c850d611dd9ffe091fef10d6eb7113b9fa1f804c192",
+    "dcdb472b1120b1088766874550373ee64e48382beb28403632f02ddd1ea93cf0"
   ],
   "titles": [
-    "Arc Raiders Gets Surprise Dropped on Xbox Game Pass",
     "Introducing MiniMax M4",
     "NEPSE falls 6.70 points as trading turnover declines; banking stocks gain",
     "Oldest evidence of humans relocating animals found on remote island",
@@ -1995,7 +1995,8 @@
     "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
     "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
     "Thami community deserves special opportunities at policy level: UML Chair Oli",
-    "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract"
+    "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
+    "I gave Claude a $100 drone and some instructions"
   ],
   "daily": {
     "2026-12-06": {
@@ -2004,11 +2005,11 @@
       "nepal": 10,
       "music": 2,
       "business": 3,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 94
+    "calls": 95
   }
 }
