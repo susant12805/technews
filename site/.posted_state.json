@@ -1765,10 +1765,11 @@
     "4ba33c2cfd6dfb7a69c3538b914bb756623794a6034d7cb6fb8b18ebd2fce840",
     "3ed9ffaa78e9582babab26c0322b8ffae4a0b6d85fd0ad01aef4825fbce0fdea",
     "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93",
-    "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4"
+    "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
+    "1340e8f9aae7659f6e0589a9193fd799fcf6deb3ca50e2427dae84bd473561dd",
+    "ead0e370247757cf9643c3a82de9ab1e18daa325cb7fe50a3c4982130990a32d"
   ],
   "titles": [
-    "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "The NSA's six steps to prepare for post-quantum cryptography",
     "Nepal set for World Cup Qualifier Playoff challenge",
@@ -2067,7 +2068,8 @@
     "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
     "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
     "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
-    "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound"
+    "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
+    "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
   ],
   "daily": {
     "2026-12-06": {
@@ -2076,12 +2078,12 @@
       "nepal": 17,
       "music": 9,
       "business": 5,
-      "tech": 6,
+      "tech": 7,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 162
+    "calls": 163
   }
 }
