@@ -1722,10 +1722,11 @@
     "65fc757def714f9ff012f7793d58eec526877dcd804af0b6c1b073a33abf1e40",
     "e1191c6b55f81d81a5430922bdb8fc05c23c78b840457fff2f2d66785a85c929",
     "83be41376f51e56ea09329db119605ffa21dd4ac71b72175dfeb4ae09a59862f",
-    "5ff00183fc1f5ef7151cd02022a283cdf38a941081af75fca1403747072a4bb3"
+    "5ff00183fc1f5ef7151cd02022a283cdf38a941081af75fca1403747072a4bb3",
+    "ffaa0bcc13aff0eb9bc640a11a8fa69c3372ab9f0f1ecb4d6d2f183c56bc8e20",
+    "b1e95c059f8c69ce709212102c2e4466695f7f0e4995a7427574ce12a5c124e0"
   ],
   "titles": [
-    "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
     "Cognition reaches $78B valuation just 3 months after hitting $48B",
     "Disney Names Former Walmart CEO Doug McMillon to Board as Bob Iger Exits",
     "See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
@@ -2024,7 +2025,8 @@
     "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best",
     "Deuba faction’s 15th Nepali Congress general convention begins tomorrow",
     "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
-    "Burnham's meetings with Man City to be published 'shortly', minister says"
+    "Burnham's meetings with Man City to be published 'shortly', minister says",
+    "Framework’s Laptop 12 is still flawed but it’s more fun with Linux"
   ],
   "daily": {
     "2026-12-06": {
@@ -2033,7 +2035,7 @@
       "nepal": 13,
       "music": 2,
       "business": 5,
-      "tech": 2
+      "tech": 3
     }
   },
   "llm": {
