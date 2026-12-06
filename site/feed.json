@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-06T16:28:52.733064+00:00",
+  "updated": "2026-12-06T16:35:26.010741+00:00",
   "posts": [
+    {
+      "id": "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
+      "created_at": "2026-12-06T16:35:26.010741+00:00",
+      "category": "ai",
+      "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
+      "source_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
+      "created_at": "2026-12-06T16:35:25.934343+00:00",
+      "category": "tech",
+      "headline": "A Guide to LLM UI Smells and Prevention Strategies",
+      "summary": "एक अनलाइन गाइडले ठूला भाषा मोडेलहरूसँग सम्बन्धित सामान्य प्रयोगकर्ता इन्टरफेस डिजाइन समस्याहरू, जसलाई एलएलएम यूआई स्मेल भनिन्छ, छलफल गर्छ र तिनीहरूबाट बच्ने रणनीतिहरू प्रदान गर्दछ। यो स्रोत सार्वजनिक कोड रिपोजिटरी लिङ्क मार्फत साझा गरिएको छ।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
+      "source_title": "LLM UI Smells and How to Avoid Them",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-06T16:35:25.934343+00:00"
+    },
     {
       "id": "f9116866db293cdfb8b5ba8e2d7c2a7c2589acb4cd351091b91d6bd8a4ea10ca",
       "created_at": "2026-12-06T16:28:52.733064+00:00",
@@ -2413,38 +2442,6 @@
       "hot": false,
       "headline_ne": "क्यानडामा: बिलबोर्ड क्यानडा वुमन इन म्युजिक र ४० अन्डर ४० समारोहमा प्रमुख उद्योग विज्ञहरूको सहभागिता",
       "summary_ne": "यस साता यो पनि: फिनियासको कभरले फिस्टको गीत 'माई मुन माई म्यान' को स्ट्रिमिङमा भारी बृद्धि ल्याएको छ।"
-    },
-    {
-      "id": "0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339",
-      "created_at": "2026-12-05T01:25:29.667039+00:00",
-      "category": "tech",
-      "headline": "Claude still falls for old jailbreak exploits",
-      "summary": "https://spectrum.ieee.org/anthropic-ipo-security https://news.ycombinator.com/item?id=50764475",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339",
-      "source_title": "Claude still falls for old jailbreak exploits",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-05T01:25:29.667039+00:00"
-    },
-    {
-      "id": "4af16170bf5a7a32d206012cfa2978acc0fa393edff154116d15ea2c859e92b2",
-      "created_at": "2026-12-05T01:25:29.493602+00:00",
-      "category": "entertainment",
-      "headline": "Paramount Faces Class Action Lawsuit Over Alleged Data Breach",
-      "summary": "Paramount is facing a class action lawsuit in New York over an alleged data breach that reportedly exposed private data of nearly 100,000 staffers. The stolen information allegedly includes birthdates, home addresses, and bank account details.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/paramount-hack-lawsuit-private-data-1237241283/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Paramount-tower-cybersecurity-graphic.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4af16170bf5a7a32d206012cfa2978acc0fa393edff154116d15ea2c859e92b2",
-      "headline_ne": "प्यारामाउन्टमाथि कथित डेटा ह्याकको विषयमा मुद्दा दायर",
-      "summary_ne": "हालैको डेटा उल्लङ्घनका कारण करिब १ लाख कर्मचारीहरूको निजी विवरण चुहिएको दाबी गर्दै प्यारामाउन्टविरुद्ध न्युयोर्कमा सामूहिक मुद्दा दायर गरिएको छ। चोरी भएको भनिएको डेटामा जन्ममिति, घरको ठेगाना र बैंक खाताको विवरणसमेत रहेको बताइएको छ।",
-      "source_title": "Paramount Hit With Class Action Lawsuit Over Alleged Hack That Exposed Staffers’ Private Data",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-05T01:25:29.493602+00:00"
     }
   ]
 }

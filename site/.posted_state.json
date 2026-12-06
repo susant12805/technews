@@ -1745,11 +1745,12 @@
     "4bdabb4d5be7ff0c40a16e55fe8f2b607b30cbcb7184a8507983622b85343bcb",
     "37a15557d782a08091a41497666fe3b9dd1169f4090eb95d5dad80e435b63e1d",
     "f9116866db293cdfb8b5ba8e2d7c2a7c2589acb4cd351091b91d6bd8a4ea10ca",
-    "1f8e0dffcd2aaafdddeb8b993060d21e2fb4a4f27f61f82f0c36991942015e5d"
+    "1f8e0dffcd2aaafdddeb8b993060d21e2fb4a4f27f61f82f0c36991942015e5d",
+    "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
+    "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
+    "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85"
   ],
   "titles": [
-    "Gamers Are Already Culture-Warring Over New Twitch CEO’s Chat History",
-    "Hans Zimmer Talks ‘Dune: Part Three,’ ‘Harry Potter’ & AI: ‘Music Is Such a Human Endeavor’",
     "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
     "Two-thirds majority govt should avoid ordinances: Speaker",
     "Redmond WA Police secretly implemented AI mass surveillance",
@@ -2047,7 +2048,9 @@
     "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
     "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
     "YouTube is demonetizing AI music",
-    "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’"
+    "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
+    "LLM UI Smells and How to Avoid Them",
+    "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’"
   ],
   "daily": {
     "2026-12-06": {
@@ -2056,11 +2059,12 @@
       "nepal": 15,
       "music": 6,
       "business": 5,
-      "tech": 4
+      "tech": 5,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 146
+    "calls": 147
   }
 }
