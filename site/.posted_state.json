@@ -1616,12 +1616,15 @@
     "dff348b641f8696b97417a1f49f4225df9b739f02abaf76fe259166ead95b84b",
     "cf1a66abfec9a9831bb9f9414ff829f15baadf4b5dee7b177f7c1878d1db105c",
     "8b28794d72e07a90046bc872edc8503f7f7c10ee53ee20dbe2770a576f969102",
-    "3aad160973a58fa2bfae2be01eb714bdedc5f950d43bdfc91e29a99f13ee08ee"
+    "3aad160973a58fa2bfae2be01eb714bdedc5f950d43bdfc91e29a99f13ee08ee",
+    "76217eeb76ffdc33a71072186800024679f17455b1efdd967938168b1d99d55f",
+    "4abf83c44b0638297fda544ec226c1cfdc128f110f6e57e332cfc13694f37474",
+    "2c059bae19a6627268a1b7788dbf3f6ca3a310d172fea3a198ac5fd7e0cfc64d",
+    "89c41d7e890d273aa15107c83269e68677f94b5614e244cc4df71a2c263dd53b",
+    "2a838740c22db78bdb57536b68a3c599adbc07e019758773cd54abb101a5351c",
+    "697f2632a6ebb29629662f3672c291c6bc30db07a0b4d3a729d7523014bf964d"
   ],
   "titles": [
-    "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’",
-    "The head of Zocdoc is preparing for a world without websites",
-    "UK security agency confirms there is a real threat to encryption",
     "Dew’s new web browser is an Arc alternative with AI agents",
     "Tunji Balogun Named President of Urban Music at Warner Records",
     "Government tightens rules on fuel use and foreign trips",
@@ -1918,17 +1921,20 @@
     "Anthropic is not living up to its ideals",
     "McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix’s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’",
     "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
-    "Sisterly rendezvous: The annual Guheshwari Jatra"
+    "Sisterly rendezvous: The annual Guheshwari Jatra",
+    "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
+    "GTA 6’s Soundtrack Falls Short in One Major Way",
+    "Nepse loses ground as trading activity weakens"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 1,
-      "gaming": 1,
-      "nepal": 1
+      "entertainment": 2,
+      "gaming": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 10
+    "calls": 11
   }
 }
