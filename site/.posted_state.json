@@ -1629,12 +1629,14 @@
     "48c7efdc301910c1c6ca5ad1e3c5e28357fb6fa6458fe30b8810292b3227db05",
     "9f6ae4a55c585acec039914039a47d0b17d813561d6f71eac8f3739b681e4050",
     "66dc23215b40b9960349683ee97b5a8cddf953845a049da383191aefb34925cb",
-    "a8aec6065c8a02ef12621131ac0925cc2026bf5b60d5aa8e9ccd02da72fbc5ce"
+    "a8aec6065c8a02ef12621131ac0925cc2026bf5b60d5aa8e9ccd02da72fbc5ce",
+    "5e59d640fe6a18fa79a852827e06b5a41eeaa3d458bcfd5f60a7e5c90e3a46e7",
+    "12df6f0558138f69fa3bde691b071f40218759286795d36237f6ae2eedf3813d",
+    "d94147f8a27d0d1a53b4abe2075909e6e351886ec5e0f4ea1cd5dfe871ae103b",
+    "784a2c972865fe4fffec4ec643cb9da2754a954ed4ad0f893339b869c35f0b9d",
+    "0db8059e7154a4d88b14c2a1d545fdae112a2a0824e4142b4419347945b4d554"
   ],
   "titles": [
-    "Dew’s new web browser is an Arc alternative with AI agents",
-    "Tunji Balogun Named President of Urban Music at Warner Records",
-    "Government tightens rules on fuel use and foreign trips",
     "What are the different ways that AI could break encryption?",
     "Connie Britton to Chair Canneseries Jury (EXCLUSIVE)",
     "Fallout 76 Is Now Completely Free to Play for a Limited Time",
@@ -1931,17 +1933,20 @@
     "Sisterly rendezvous: The annual Guheshwari Jatra",
     "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
     "GTA 6’s Soundtrack Falls Short in One Major Way",
-    "Nepse loses ground as trading activity weakens"
+    "Nepse loses ground as trading activity weakens",
+    "‘Road House 2’ Reveals Release Date",
+    "All new map and weapon loot pool changes in Fortnite Infinite Season 1",
+    "Western low-pressure system brings cloudy skies"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 2,
-      "gaming": 2,
-      "nepal": 2
+      "entertainment": 3,
+      "gaming": 3,
+      "nepal": 3
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 20
+    "calls": 21
   }
 }
