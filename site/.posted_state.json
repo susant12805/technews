@@ -1687,10 +1687,10 @@
     "1a983070dd1092b7e7b9ebec4ea2349337147d4e04f2425776450d865bff2afa",
     "a8eb9367b2b8afb3a12e62c7e99208360e02a428747e33cd4164c5c4c3a6a648",
     "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
-    "57adcd9864fa7abc2e835c96d200780a377cb34dcde37243bcc363fb56bf9086"
+    "57adcd9864fa7abc2e835c96d200780a377cb34dcde37243bcc363fb56bf9086",
+    "6706288ddad515d334dce7fbcadbe2f798efb32f6ecc337f69fe30dc73418ae1"
   ],
   "titles": [
-    "China seeks to regulate relationships between humans and robots",
     "Pillsbury is rethinking access to its collective legal knowledge",
     "Activision Acquires Methodical Games to Develop Next ‘Halo’",
     "Olivia Rodrigo Is Already Planning Her Next Album — But First, She Has Her Eyes on the ‘Glee’ Reboot",
@@ -1989,7 +1989,8 @@
     "Rasuwa records 1,538 persons missing in Bhotekoshi flood",
     "‘Saturday Night Live’ Skewers Jensen Huang’s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open",
     "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life",
-    "MAI Transcribe 2.5: The new frontier of speech recognition"
+    "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "Jensen Huang's Senate grilling may be just a preview for what big tech has coming"
   ],
   "daily": {
     "2026-12-06": {
@@ -1997,12 +1998,12 @@
       "gaming": 9,
       "nepal": 9,
       "music": 2,
-      "business": 2,
+      "business": 3,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 88
+    "calls": 89
   }
 }
