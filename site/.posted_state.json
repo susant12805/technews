@@ -1752,10 +1752,11 @@
     "d8e757f7e51e2eaff9105315bc56359e01b49ff4ddd0c1e30534a7762cc00ce7",
     "9d46fac88d2bd8bb43e0a11a7705deeffebc63c19f9cf61b75e34d8a870f82bf",
     "2544d649a0e34f999fe32080d42959b30949793dcb72a3de282ad513af8bf5cf",
-    "ab7d0c8fededd9f63a5b9495fb83bfc6d37d9bd20c82e8f826341dd984d55641"
+    "ab7d0c8fededd9f63a5b9495fb83bfc6d37d9bd20c82e8f826341dd984d55641",
+    "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+    "54f89c13f50842c64610f05d14ac5f2ff14efb49658102ae6612809cb7e44575"
   ],
   "titles": [
-    "Don Toliver Is Pumped for Amanda Seyfried’s Lemon Squares in New ‘SNL’ Promos",
     "‘Star Wars’ Screen Tests A Go In Bay Area – The Dish",
     "What The Hell Is Going On With World Of Warcraft: Midnight’s Recent Patches?",
     "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
@@ -2054,7 +2055,8 @@
     "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
     "RSP President Lamichhane terms corruption as major issue",
     "GTA 6 Proves More Games Need to Embrace Failure",
-    "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”"
+    "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
+    "Tencent solves 65 unsolved math problems with open-weight models and traces"
   ],
   "daily": {
     "2026-12-06": {
@@ -2063,12 +2065,12 @@
       "nepal": 16,
       "music": 6,
       "business": 5,
-      "tech": 5,
+      "tech": 6,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 151
+    "calls": 152
   }
 }

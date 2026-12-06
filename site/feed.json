@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-06T17:05:24.528115+00:00",
+  "updated": "2026-12-06T17:10:36.402700+00:00",
   "posts": [
+    {
+      "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+      "created_at": "2026-12-06T17:10:36.402700+00:00",
+      "category": "tech",
+      "headline": "Tencent solves 65 unsolved math problems using open-weight models",
+      "summary": "Tencent has successfully solved 65 previously unsolved math problems using open-weight models and traces. The research details and findings have been published on their research platform.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
+      "headline_ne": "टेन्सेन्टले खुला-तौल मोडेलहरू प्रयोग गरेर ६५ वटा गणितीय समस्याहरू समाधान गर्यो",
+      "summary_ne": "टेन्सेन्टले खुला-तौल मोडेल र ट्रेसहरूको प्रयोग गरेर यसअघि समाधान नभएका ६५ वटा गणितीय समस्याहरू सफलतापूर्वक समाधान गरेको छ। यससम्बन्धी अनुसन्धान र विवरणहरू उनीहरूको प्लेटफर्ममा प्रकाशित गरिएको छ।",
+      "source_title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-06T17:10:36.402700+00:00"
+    },
     {
       "id": "ab7d0c8fededd9f63a5b9495fb83bfc6d37d9bd20c82e8f826341dd984d55641",
       "created_at": "2026-12-06T17:05:24.528115+00:00",
@@ -2428,22 +2445,6 @@
       "hot_since": "2026-12-05T02:40:32.970408+00:00",
       "headline_ne": "क्रुसेडर किंग्स ३ का गेम निर्देशकले स्वीकार गरे– एआईद्वारा लिखित डीएलसी सामग्री असफल भयो",
       "summary_ne": "क्रुसेडर किंग्स ३ का गेम निर्देशकले 'सिल्क एन्ड सिल्भर' डाउनलोड गर्न मिल्ने सामग्री (डीएलसी) का लागि कृत्रिम बौद्धिकता प्रयोग गरी सामग्री लेखेका थिए। केही घटनाहरूको लेखन गुणस्तर मापदण्डभन्दा निकै कम रहेको अधिकारीहरूले बताएका छन्।"
-    },
-    {
-      "id": "39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00",
-      "created_at": "2026-12-05T01:30:31.888878+00:00",
-      "category": "ai",
-      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00",
-      "source_title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एसईसीको नयाँ विवरणमा, ह्वाङमाथिको अनुसन्धान चलिरहँदा एनभिडियाले आफ्नै हाकिमहरूको कमजोरी औंल्यायो",
-      "summary_ne": "त्रैमासिक प्रतिवेदन किन ढिलो भयो भन्ने स्पष्ट पार्दै कम्पनीले माथिल्लो तहको कार्यशैलीमा समस्या रहेको औंल्याएको छ।"
     }
   ]
 }
