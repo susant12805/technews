@@ -1719,10 +1719,11 @@
     "a39d6b530c5ac7e617eeca7727c81ae095dbf22d3bef56d383e1eb39a45db235",
     "0ff1c96122816c62c59fb35569965792fe2aad1f1e3c40edf3aacdfe39691421",
     "91abee12e434759f0b8ead939c17065a6b2604154dea3cb79e18bad83be50908",
-    "65fc757def714f9ff012f7793d58eec526877dcd804af0b6c1b073a33abf1e40"
+    "65fc757def714f9ff012f7793d58eec526877dcd804af0b6c1b073a33abf1e40",
+    "e1191c6b55f81d81a5430922bdb8fc05c23c78b840457fff2f2d66785a85c929",
+    "83be41376f51e56ea09329db119605ffa21dd4ac71b72175dfeb4ae09a59862f"
   ],
   "titles": [
-    "Two intact royal tombs discovered in Guatemalan jungle",
     "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
     "Cognition reaches $78B valuation just 3 months after hitting $48B",
     "Disney Names Former Walmart CEO Doug McMillon to Board as Bob Iger Exits",
@@ -2021,7 +2022,8 @@
     "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
     "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best",
     "Deuba faction’s 15th Nepali Congress general convention begins tomorrow",
-    "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)"
+    "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
+    "Burnham's meetings with Man City to be published 'shortly', minister says"
   ],
   "daily": {
     "2026-12-06": {
@@ -2029,12 +2031,12 @@
       "gaming": 13,
       "nepal": 13,
       "music": 2,
-      "business": 4,
+      "business": 5,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 122
+    "calls": 123
   }
 }
