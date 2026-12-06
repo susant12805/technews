@@ -1759,13 +1759,14 @@
     "cfd38aca4a92f2779f69353d6ca75837a8f99a88332e862c71af96e506ede058",
     "06f38186000dc5ea4d6809238413a91dfe597186709bf851242ddbfc2616acf7",
     "66eaaaf375e27a3028408b2ebf56461f16868fb29c7dcf767172b5e97ebf43c9",
-    "03802dbbb1e29f283add73658636da6de7b277e309498c9ebac85a82f21a131d"
+    "03802dbbb1e29f283add73658636da6de7b277e309498c9ebac85a82f21a131d",
+    "e8ff56753cbd75d9c33b8ce2769d249f9db0cfa0271ea84af387dd5d3c635e37",
+    "3cdb1431ec31461b1802cf5a500786f9846821a63033dd1690ac8892f2d6fdbf",
+    "4ba33c2cfd6dfb7a69c3538b914bb756623794a6034d7cb6fb8b18ebd2fce840",
+    "3ed9ffaa78e9582babab26c0322b8ffae4a0b6d85fd0ad01aef4825fbce0fdea",
+    "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93"
   ],
   "titles": [
-    "What The Hell Is Going On With World Of Warcraft: Midnight’s Recent Patches?",
-    "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-    "Authorities begin process to hand over 13 Bhotekoshi flood victims’ bodies to families",
-    "Why people see totally different social media comments",
     "Three pairs of scissors? How to win at Secret Santa gifting",
     "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -2061,14 +2062,18 @@
     "GTA 6 Proves More Games Need to Embrace Failure",
     "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
     "Tencent solves 65 unsolved math problems with open-weight models and traces",
-    "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout"
+    "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
+    "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
+    "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
+    "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
+    "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 16,
-      "gaming": 16,
-      "nepal": 16,
-      "music": 7,
+      "entertainment": 17,
+      "gaming": 17,
+      "nepal": 17,
+      "music": 8,
       "business": 5,
       "tech": 6,
       "ai": 1
@@ -2076,6 +2081,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 160
+    "calls": 161
   }
 }
