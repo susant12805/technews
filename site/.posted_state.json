@@ -1665,12 +1665,13 @@
     "5571c6fb053eda0986230323c6c0e427e5b732f256b198547ac7c5f6243caa2e",
     "436593147f033bf4659bbbf286cd0781f0239cb703c66c8b67415836ad61f9fe",
     "de0386dd91cafed8ea78e7a91ce232ca36d14a795d444af99c81d524e538dd83",
-    "4f26eddfa7a9a8be29b629867c363f5bf5f3c3222271012c9a75206845f54149"
+    "4f26eddfa7a9a8be29b629867c363f5bf5f3c3222271012c9a75206845f54149",
+    "4836e2ca5c9b0bb9878038083250a7559a4d8b4dd9bee6218eee99bdbe49b65a",
+    "16799ecf7626b5278b0d193e5c1a8196a4bb34cfafbdce5614409ef253e7182b",
+    "0e16313345d080811b01b12fdb7a2eaa3eeeaff9d0abad0ae4991ae2e8d3ef41",
+    "fd1eea7bd25132684b0407fcc4a525be4a56cbe66ad70fcf6813bc3adbb0e36d"
   ],
   "titles": [
-    "What is recursive self-improvement – and is AI already doing it?",
-    "Indian Ambassador calls on Chief Justice Sharma",
-    "‘The board did not ask me to leave,’ Jensen Huang says",
     "‘NCIS: New York’ and ‘Cupertino’ Renewed at CBS for Season 2",
     "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
     "Helado Negro Teams Up with Sō Percussion for Bilingual New Album and Tour",
@@ -1967,18 +1968,21 @@
     "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”",
     "322 arrested in drug-related cases over seven and a half months",
     "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
-    "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut"
+    "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut",
+    "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
+    "One killed, another injured in Dhankuta road accident",
+    "All battle pass skins in Fortnite Infinite Season 1"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 7,
-      "gaming": 7,
-      "nepal": 7,
+      "entertainment": 8,
+      "gaming": 8,
+      "nepal": 8,
       "music": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 70
+    "calls": 71
   }
 }
