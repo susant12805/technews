@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-06T01:25:22.994132+00:00",
+  "updated": "2026-12-06T02:40:47.264651+00:00",
   "posts": [
+    {
+      "id": "bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4",
+      "created_at": "2026-12-06T02:40:47.264651+00:00",
+      "category": "gaming",
+      "headline": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
+      "summary": "A flawed, yet intriguing look at a timeless tale about good and evil.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/jekyll-and-hyde-gothic-horror-streaming-hbo-max/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/127721.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4",
+      "source_title": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "68b23c2822094d47b01cf59167b42508cadd21e2ad554902e94842ebe3eabc8d",
+      "created_at": "2026-12-06T02:40:47.263506+00:00",
+      "category": "nepal",
+      "headline": "Economic Digest: A Snapshot of Nepal’s Business News",
+      "summary": "KATHMANDU: Economic Digest presents a brief yet comprehensive roundup of major business developments in Nepal, delivered in clear and accessible summaries. Recent developments in Nepal reflect a mixed picture of government reform efforts, cautious economic activity and emerging…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/06/578118/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Economic-Digest-640x360.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=68b23c2822094d47b01cf59167b42508cadd21e2ad554902e94842ebe3eabc8d",
+      "source_title": "Economic Digest: A Snapshot of Nepal’s Business News",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "bd92f31afd24dccedb35cd1a7e0fffcfc841f13b6c75f3d85524866f5963647e",
+      "created_at": "2026-12-06T02:40:47.261094+00:00",
+      "category": "entertainment",
+      "headline": "Amanda Seyfried to Make SNL Hosting Debut After Turning It Down",
+      "summary": "Amanda Seyfried is set to host \"Saturday Night Live\" for the first time. The actress previously turned down the show multiple times because live television is one of her biggest fears.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304078472.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bd92f31afd24dccedb35cd1a7e0fffcfc841f13b6c75f3d85524866f5963647e",
+      "headline_ne": "अमान्डा सेफ्रेडले अस्वीकार गर्दै आएको 'एसएनएल' कार्यक्रममा पहिलोपटक होस्ट गर्ने",
+      "summary_ne": "अमान्ड सेफ्रेडले पहिलो पटक 'सटरडे नाइट लाइभ' को होस्ट गर्ने भएकी छिन्। प्रत्यक्ष प्रसारण हुने टेलिभिजनसँगको डरका कारण उनले यसअघि धेरै पटक यो प्रस्ताव अस्वीकार गरेकी थिइन्।",
+      "source_title": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "0db8059e7154a4d88b14c2a1d545fdae112a2a0824e4142b4419347945b4d554",
       "created_at": "2026-12-06T01:25:22.994132+00:00",
@@ -2397,55 +2441,6 @@
       "trend": 7,
       "hot": true,
       "hot_since": "2026-12-04T16:40:35.543887+00:00"
-    },
-    {
-      "id": "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
-      "created_at": "2026-12-04T16:25:24.448378+00:00",
-      "category": "ai",
-      "headline": "OpenAI Offers Discounted ChatGPT Enterprise to California Public Agencies",
-      "summary": "Eligible California state and local agencies can now access ChatGPT Enterprise with no monthly platform fee per user. Additionally, these public agencies will receive a 50 percent discount on usage.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
-      "headline_ne": "ओपनएआईले क्यालिफोर्नियाका सरकारी निकायहरूलाई छुटमा च्याटजीपीटी इन्टरप्राइज उपलब्ध गराउने",
-      "summary_ne": "योग्य क्यालिफोर्नियाली राज्य र स्थानीय निकायहरूले अब प्रति प्रयोगकर्ता कुनै मासिक प्लेटफर्म शुल्क नतिरी च्याटजीपीटी इन्टरप्राइज प्राप्त गर्न सक्नेछन्। थप रूपमा, यी सार्वजनिक निकायहरूले प्रयोगमा ५० प्रतिशत छुट पाउनेछन्।",
-      "source_title": "Expanding AI access for California’s public servants",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "270f2503c36147f274d78c293a3d2856d91d7b48bdca0b164560308a472768ce",
-      "created_at": "2026-12-04T16:00:47.348452+00:00",
-      "category": "business",
-      "headline": "Wall Street to launch round-the-clock share trading",
-      "summary": "Five US stock exchanges, including the Nasdaq, will begin round-the-clock trading this Sunday. This move introduces all-night share trading to the markets.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=270f2503c36147f274d78c293a3d2856d91d7b48bdca0b164560308a472768ce",
-      "headline_ne": "वाल स्ट्रिटले २४ घण्टै शेयर कारोबार सुरु गर्ने",
-      "summary_ne": "टेक-हेभी नास्डाकसहित पाँचवटा अमेरिकी स्टक एक्सचेञ्जमा यो आइतबारदेखि २४ घण्टा नै शेयर कारोबार सुरु हुनेछ। यस कदमले बजारमा रातभर शेयर कारोबारको सुरुवात गर्नेछ।",
-      "source_title": "Wall Street to launch all-night share trading",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T17:40:25.120877+00:00"
-    },
-    {
-      "id": "529a746e77e65bbe0621ab59c3a4093da1ae00fd3b3096dbd248abedec356f2a",
-      "created_at": "2026-12-04T15:50:36.433586+00:00",
-      "category": "nepal",
-      "headline": "NEA decides to provide jobs to families of Gen Z movement martyrs",
-      "summary": "KATHMANDU: The Nepal Electricity Authority (NEA) Board of Directors has decided to provide employment to three family members of martyrs of the Gen Z movement. The decision was taken at a board meeting held on Monday evening under the chairmanship of Minister for Energy, Water…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/04/578027/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2019/02/NEA-khabarhub-Englsih-640x360.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=529a746e77e65bbe0621ab59c3a4093da1ae00fd3b3096dbd248abedec356f2a",
-      "source_title": "NEA decides to provide jobs to families of Gen Z movement martyrs",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जेन्जी आन्दोलनका सहिदका परिवारलाई रोजगारी दिने NEA को निर्णय",
-      "summary_ne": "काठमाडौँ: नेपाल विद्युत् प्राधिकरण (NEA) को सञ्चालक समितिले जेन्जी आन्दोलनका सहिदहरूका तीनजना परिवारका सदस्यलाई रोजगारी प्रदान गर्ने निर्णय गरेको छ। ऊर्जा, जलस्रोत तथा सिँचाइमन्त्रीको अध्यक्षतामा सोमबार साँझ बसेको बोर्ड बैठकले सो निर्णय गरेको हो।"
     }
   ]
 }

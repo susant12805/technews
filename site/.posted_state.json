@@ -1636,12 +1636,13 @@
     "784a2c972865fe4fffec4ec643cb9da2754a954ed4ad0f893339b869c35f0b9d",
     "0db8059e7154a4d88b14c2a1d545fdae112a2a0824e4142b4419347945b4d554",
     "309321f24667031aee456740b05d37b854e8dbb74005f68226619b1c4a38858a",
-    "3b7e52c6250a3ce28094f2559ec7b63fe7a6a25f21062a6ed85d2bd8b99b0fc3"
+    "3b7e52c6250a3ce28094f2559ec7b63fe7a6a25f21062a6ed85d2bd8b99b0fc3",
+    "bd92f31afd24dccedb35cd1a7e0fffcfc841f13b6c75f3d85524866f5963647e",
+    "9e326e8cf0f51f57674bb8f04000975a4cd92a580bb0b18b15853828e5e252c9",
+    "68b23c2822094d47b01cf59167b42508cadd21e2ad554902e94842ebe3eabc8d",
+    "bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4"
   ],
   "titles": [
-    "What are the different ways that AI could break encryption?",
-    "Connie Britton to Chair Canneseries Jury (EXCLUSIVE)",
-    "Fallout 76 Is Now Completely Free to Play for a Limited Time",
     "Bitcoin prices plunge after warnings of AI cryptography risks",
     "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
     "Plants can hear – and their music tastes are very different from yours",
@@ -1938,17 +1939,20 @@
     "Nepse loses ground as trading activity weakens",
     "‘Road House 2’ Reveals Release Date",
     "All new map and weapon loot pool changes in Fortnite Infinite Season 1",
-    "Western low-pressure system brings cloudy skies"
+    "Western low-pressure system brings cloudy skies",
+    "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
+    "Economic Digest: A Snapshot of Nepal’s Business News",
+    "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 3,
-      "gaming": 3,
-      "nepal": 3
+      "entertainment": 4,
+      "gaming": 4,
+      "nepal": 4
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 30
+    "calls": 31
   }
 }
