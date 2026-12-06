@@ -1782,10 +1782,10 @@
     "d1be76928011209c854790f3aee9bdf32f1d4c42b4e6189e26a725a0f7d9a0ef",
     "cd02aa9db4dcac984a5b21d8bd124304c0e59a1778dbca5363e59d064e9f53c2",
     "d91d6f321e9102a0fef9fe861870f383e204a3cc976f9fada3b1fefb49df8d0c",
-    "e0710bfc31a0d102522346e5c88dae2e7f55be6d4b5d32be00f6f4eb7d7466f1"
+    "e0710bfc31a0d102522346e5c88dae2e7f55be6d4b5d32be00f6f4eb7d7466f1",
+    "5a04c1dedaceb89b51d9b84621c5a1bb76537b25871d13bb3f025ff34ddc5336"
   ],
   "titles": [
-    "Al Jardine on Losing Fellow Beach Boys Founder Mike Love After 65 Years —  ‘I Kind of Broke Down; It Caught Me Unawares’ — and What the Future Holds for Fans",
     "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
     "Tailor special interventions to reduce women’s health risks: KMC Acting Mayor",
     "Gracie Abrams Credits Taylor Swift With ‘Surprise Song’ Idea at ‘Look at My Life’ Tour Opener",
@@ -2084,7 +2084,8 @@
     "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
     "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
     "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
-    "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart"
+    "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
+    "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes"
   ],
   "daily": {
     "2026-12-06": {
@@ -2094,11 +2095,11 @@
       "music": 12,
       "business": 5,
       "tech": 8,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 179
+    "calls": 180
   }
 }

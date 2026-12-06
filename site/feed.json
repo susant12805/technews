@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-06T20:00:35.366514+00:00",
+  "updated": "2026-12-06T20:30:41.485608+00:00",
   "posts": [
+    {
+      "id": "5a04c1dedaceb89b51d9b84621c5a1bb76537b25871d13bb3f025ff34ddc5336",
+      "created_at": "2026-12-06T20:30:41.485608+00:00",
+      "category": "ai",
+      "headline": "Attorney General Todd Blanche Defends Nvidia on Sunday Shows",
+      "summary": "अमेरिकी अटर्नी जनरल टोड ब्लान्च धेरै आइतबारका समाचार कार्यक्रमहरूमा उपस्थित भए। उनले आफ्नो उपस्थितिमा एनभिडियाले कुनै पनि अपराध गरेको छैन भन्ने विश्वास व्यक्त गरे।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a04c1dedaceb89b51d9b84621c5a1bb76537b25871d13bb3f025ff34ddc5336",
+      "source_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ed63e80b7f43899a20962d9095f4f71b0f24f4ab59a2b7e064f9ef2305716c09",
       "created_at": "2026-12-06T20:00:35.366514+00:00",
@@ -2439,22 +2453,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-05T06:17:43.346903+00:00"
-    },
-    {
-      "id": "be2eacd6bbd9f483bac1433b06773ec36bb4d7ef3d1112a9f2afcc6cb008c51b",
-      "created_at": "2026-12-05T05:05:26.205957+00:00",
-      "category": "music",
-      "headline": "Billie Holiday and Anuel AA Pardoned by President Trump",
-      "summary": "The two artists were included on a list of more than 60 clemency grants issued by the president this week.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/billie-holiday-anuel-aa-pardoned-president-donald-trump/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=be2eacd6bbd9f483bac1433b06773ec36bb4d7ef3d1112a9f2afcc6cb008c51b",
-      "source_title": "Billie Holiday and Anuel AA Pardoned by President Trump",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बिलि हलिडे र एनुएल एएलाई राष्ट्रपति ट्रम्पद्वारा माफी",
-      "summary_ne": "राष्ट्रपतिद्वारा यस हप्ता जारी गरिएको ६० भन्दा बढी माफीको सूचीमा यी दुई कलाकार पनि परेका छन्।"
     }
   ]
 }
