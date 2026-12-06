@@ -1724,10 +1724,11 @@
     "83be41376f51e56ea09329db119605ffa21dd4ac71b72175dfeb4ae09a59862f",
     "5ff00183fc1f5ef7151cd02022a283cdf38a941081af75fca1403747072a4bb3",
     "ffaa0bcc13aff0eb9bc640a11a8fa69c3372ab9f0f1ecb4d6d2f183c56bc8e20",
-    "b1e95c059f8c69ce709212102c2e4466695f7f0e4995a7427574ce12a5c124e0"
+    "b1e95c059f8c69ce709212102c2e4466695f7f0e4995a7427574ce12a5c124e0",
+    "92f8fa0a92da3775394600ca3e2bd0cc714d3125bbb8e7d6e27801e5bbe0ca0f",
+    "b1f176632c89e56462903cde24376247062a096b4081d612a599b69e11d9399b"
   ],
   "titles": [
-    "Cognition reaches $78B valuation just 3 months after hitting $48B",
     "Disney Names Former Walmart CEO Doug McMillon to Board as Bob Iger Exits",
     "See Ozzy Osbourne’s Teary-Eyed, Stunning Final ‘Mama, I’m Coming Home’",
     "Nine big moments from Jensen Huang’s hearing",
@@ -2026,20 +2027,21 @@
     "Deuba faction’s 15th Nepali Congress general convention begins tomorrow",
     "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
     "Burnham's meetings with Man City to be published 'shortly', minister says",
-    "Framework’s Laptop 12 is still flawed but it’s more fun with Linux"
+    "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+    "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91"
   ],
   "daily": {
     "2026-12-06": {
       "entertainment": 13,
       "gaming": 13,
       "nepal": 13,
-      "music": 2,
+      "music": 3,
       "business": 5,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 125
+    "calls": 126
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T14:00:37.552632+00:00",
+  "updated": "2026-12-06T14:05:24.188825+00:00",
   "posts": [
+    {
+      "id": "b1f176632c89e56462903cde24376247062a096b4081d612a599b69e11d9399b",
+      "created_at": "2026-12-06T14:05:24.188825+00:00",
+      "category": "music",
+      "headline": "Avant-Garde Pioneer La Monte Young Dead at 91",
+      "summary": "La Monte Young, an avant-garde pioneer of minimalism, has died at the age of 91. The musician's droning compositions profoundly shaped the sound of the latter half of the 20th century.",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/01/GettyImages-2152395237.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b1f176632c89e56462903cde24376247062a096b4081d612a599b69e11d9399b",
+      "headline_ne": "अवान्त-गार्ड अग्र, न्यूनतम्यवादका प्रवर्द्धक ला मोन्टे योङको ९१ वर्षको उमेरमा निधन",
+      "summary_ne": "न्यूनतम्यवादका अवान्त-गार्ड अग्रज ला मोन्टे योङको ९१ वर्षको उमेरमा निधन भएको छ। संगीतकारका ड्रनिङ रचनाहरूले २० औं शताब्दीको उत्तरार्धको ध्वनिलाई गहिरो रूपमा आकार दिएका थिए।",
+      "source_title": "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b1e95c059f8c69ce709212102c2e4466695f7f0e4995a7427574ce12a5c124e0",
       "created_at": "2026-12-06T14:00:37.552632+00:00",
@@ -2432,23 +2448,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-05T00:00:54.463425+00:00"
-    },
-    {
-      "id": "7782e83701b975f92305792a997cd24ce0b62a61d7409a3fa177d1abd9bcf5a5",
-      "created_at": "2026-12-05T00:00:50.265917+00:00",
-      "category": "entertainment",
-      "headline": "Trump posthumously pardons jazz legend Billie Holiday",
-      "summary": "President Trump has issued a posthumous pardon to jazz singer Billie Holiday. The pardon comes nearly 80 years after her conviction for narcotics possession.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7894/live/bc05e610-f027-11f1-baaf-215dc37ff506.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7782e83701b975f92305792a997cd24ce0b62a61d7409a3fa177d1abd9bcf5a5",
-      "headline_ne": "ट्रम्पद्वारा ज्याज सङ्गीतकी हस्ती बिली हलिडेलाई मरणोपरान्त माफी",
-      "summary_ne": "राष्ट्रपति ट्रम्पले ज्याज गायिका बिली हलिडेलाई मरणोपरान्त माफी दिनुभएको छ। लागूऔषध कारोबारको अभियोगमा दोषी ठहर भएको करिब ८० वर्षपछि यो माफी दिइएको हो।",
-      "source_title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-05T00:00:50.265917+00:00"
     }
   ]
 }
