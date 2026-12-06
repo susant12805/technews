@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
       "source_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "पानग्रामका सीईओ भन्छन्, एआई डिटेक्टर 'त्रुटिरहित' छ भनेर भ्रममा पर्नु हुँदैन",
+      "summary_ne": "पानग्रामका सीईओ म्याक्स स्पेरोले पनि यो स्टार्टअपको एआई पहिचान गर्ने उपकरणलाई 'त्रुटिरहित' ठान्नु भूल हुने बताएका छन्।"
     },
     {
       "id": "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
@@ -199,8 +201,9 @@
       "headline_ne": "अवान्त-गार्ड अग्र, न्यूनतम्यवादका प्रवर्द्धक ला मोन्टे योङको ९१ वर्षको उमेरमा निधन",
       "summary_ne": "न्यूनतम्यवादका अवान्त-गार्ड अग्रज ला मोन्टे योङको ९१ वर्षको उमेरमा निधन भएको छ। संगीतकारका ड्रनिङ रचनाहरूले २० औं शताब्दीको उत्तरार्धको ध्वनिलाई गहिरो रूपमा आकार दिएका थिए।",
       "source_title": "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
-      "trend": 0,
-      "hot": false
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-06T16:40:21.450284+00:00"
     },
     {
       "id": "b1e95c059f8c69ce709212102c2e4466695f7f0e4995a7427574ce12a5c124e0",
