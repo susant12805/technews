@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T21:05:36.118565+00:00",
+  "updated": "2026-12-06T21:45:35.943781+00:00",
   "posts": [
+    {
+      "id": "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
+      "created_at": "2026-12-06T21:45:35.943781+00:00",
+      "category": "ai",
+      "headline": "AI startup Anything shuts down its app builder",
+      "summary": "एआई एप बिल्डर एनिथिंग्सले १० करोड डलरको मूल्यांकनमा पुगेको एक वर्षपछि नै सेवा बन्द गरेको छ। स्टार्टअपले आफ्ना ग्राहकहरूलाई प्रतिद्वन्द्वी कम्पनी रिप्लिटमा माइग्रेट गर्न सिफारिस गरिरहेको छ।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
+      "headline_ne": "एआई स्टार्टअप एनिथिंग्सले आफ्नो एप बिल्डर बन्द गर्‍यो",
+      "summary_ne": "एआई एप बिल्डर एनिथिंग्सले १० करोड डलरको मूल्यांकनमा पुगेको एक वर्षपछि नै सेवा बन्द गरेको छ। स्टार्टअपले आफ्ना ग्राहकहरूलाई प्रतिद्वन्द्वी रिप्लिटमा माइग्रेट गर्न सिफारिस गरिरहेको छ।",
+      "source_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b6ed7718b1b909900c2b50892ac4dc47ad384598ea173f8e017205174600e4d5",
       "created_at": "2026-12-06T21:05:36.118565+00:00",
@@ -2439,22 +2455,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-05T07:25:23.613913+00:00"
-    },
-    {
-      "id": "3c955dc39726756d3dbed05d7abe37877d94e0f62f0e00fa4d42d5a935a4b177",
-      "created_at": "2026-12-05T06:17:51.330633+00:00",
-      "category": "music",
-      "headline": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
-      "summary": "Live at Revolution Hall was shot at the same Portland concerts where Lenker recorded her 2025 live album",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/you-can-now-watch-an-adrianne-lenker-concert-film-on-youtube/",
-      "image": "https://media.pitchfork.com/photos/6b13270d1a33eea92c5e977a/master/pass/Adrianne%20Lenker.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3c955dc39726756d3dbed05d7abe37877d94e0f62f0e00fa4d42d5a935a4b177",
-      "source_title": "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अब तपाईंले युट्युबमा एड्रियन लेन्करको कन्सर्ट फिल्म हेर्न सक्नुहुन्छ",
-      "summary_ne": "‘लाइभ एट रेभोलुसन हल’ लेन्करले आफ्नो २०२५ को लाइभ एल्बम रेकर्ड गरेकै पोर्टल्यान्डका कन्सर्टहरूमा खिचिएको थियो।"
     }
   ]
 }

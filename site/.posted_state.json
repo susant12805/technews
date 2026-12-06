@@ -1798,10 +1798,11 @@
     "4e5bea647866a343c1720db70e46736a239472b2785af4a2e8b75bf6565db220",
     "f2eb1a46e6513c0aec40fbc7a53029b1b73bb287c1fe56362a8cc172cf87f34d",
     "a77bafeba14f6b47ce63a874cba1d102741da245d917f3a93fec7c3b6fb40d41",
-    "7e9ce858201a7d7fb9bde26dc137b718a31ee22d5ce7ff64b6791dad89fa6774"
+    "7e9ce858201a7d7fb9bde26dc137b718a31ee22d5ce7ff64b6791dad89fa6774",
+    "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
+    "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c"
   ],
   "titles": [
-    "Nepal to bat first against Italy in ODI qualifier playoff opener",
     "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
     "Robert Pattinson Nearly Quit Acting to Become a Furniture Designer in the Early 2020s",
     "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -2100,7 +2101,8 @@
     "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
     "Bhurtel’s 90 guides Nepal to 209 against Uganda",
     "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery",
-    "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+    "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+    "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
   ],
   "daily": {
     "2026-12-06": {
@@ -2110,11 +2112,11 @@
       "music": 12,
       "business": 5,
       "tech": 8,
-      "ai": 3
+      "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 189
+    "calls": 190
   }
 }
