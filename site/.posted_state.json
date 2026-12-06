@@ -1768,10 +1768,10 @@
     "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
     "1340e8f9aae7659f6e0589a9193fd799fcf6deb3ca50e2427dae84bd473561dd",
     "ead0e370247757cf9643c3a82de9ab1e18daa325cb7fe50a3c4982130990a32d",
-    "cd870b4efbfe54feddaf086adc460f71509c12ba3a653cfcaa63cad484e7f5e8"
+    "cd870b4efbfe54feddaf086adc460f71509c12ba3a653cfcaa63cad484e7f5e8",
+    "6bfb0a420910498200860e8837bb306b14247f5bb95ec3059b21f22f8a2d8a39"
   ],
   "titles": [
-    "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
     "The NSA's six steps to prepare for post-quantum cryptography",
     "Nepal set for World Cup Qualifier Playoff challenge",
     "Afrika Bambaataa’s Alleged Sex Abuse Victim Wins $10 Million Judgment After DJ’s Death",
@@ -2070,14 +2070,15 @@
     "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
     "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
     "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
-    "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY"
+    "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year"
   ],
   "daily": {
     "2026-12-06": {
       "entertainment": 17,
       "gaming": 17,
       "nepal": 17,
-      "music": 9,
+      "music": 10,
       "business": 5,
       "tech": 7,
       "ai": 1
@@ -2085,6 +2086,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 168
+    "calls": 169
   }
 }
