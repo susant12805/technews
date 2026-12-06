@@ -1685,10 +1685,10 @@
     "247bd73747439f2cede582eb1184beb51dca2745d939a4c4ae3a075475e414bf",
     "a5b5eae432fc4f89ee7deec3a767d5195de9dd862b9d993c3e05bb6afe0b4494",
     "1a983070dd1092b7e7b9ebec4ea2349337147d4e04f2425776450d865bff2afa",
-    "a8eb9367b2b8afb3a12e62c7e99208360e02a428747e33cd4164c5c4c3a6a648"
+    "a8eb9367b2b8afb3a12e62c7e99208360e02a428747e33cd4164c5c4c3a6a648",
+    "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb"
   ],
   "titles": [
-    "How we measure alignment",
     "China seeks to regulate relationships between humans and robots",
     "Pillsbury is rethinking access to its collective legal knowledge",
     "Activision Acquires Methodical Games to Develop Next ‘Halo’",
@@ -1987,7 +1987,8 @@
     "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
     "Rasuwa records 1,538 persons missing in Bhotekoshi flood",
     "‘Saturday Night Live’ Skewers Jensen Huang’s Ripe-For-Satire Senate Hearing; Kate McKinnon And Bowen Yang Return For Cold Open",
-    "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life"
+    "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life",
+    "MAI Transcribe 2.5: The new frontier of speech recognition"
   ],
   "daily": {
     "2026-12-06": {
@@ -1995,11 +1996,12 @@
       "gaming": 9,
       "nepal": 9,
       "music": 2,
-      "business": 2
+      "business": 2,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 85
+    "calls": 86
   }
 }

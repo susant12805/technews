@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-06T08:40:35.442100+00:00",
+  "updated": "2026-12-06T09:15:25.737431+00:00",
   "posts": [
+    {
+      "id": "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
+      "created_at": "2026-12-06T09:15:25.737431+00:00",
+      "category": "tech",
+      "headline": "Microsoft AI Announces MAI Transcribe 2.5 Speech Recognition",
+      "summary": "माइक्रोसफ्ट एआईले वाक् पहिचान प्रविधिमा नयाँ विकासको रूपमा एमएआई ट्रान्सक्राइब २.५ सार्वजनिक गरेको छ। यस प्रणालीका क्षमताहरू र विशेषताहरूका बारेमा थप विवरणहरू माइक्रोसफ्ट एआईको आधिकारिक समाचार च्यानलमार्फत साझा गरिएको छ।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
+      "source_title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-06T09:15:25.737431+00:00"
+    },
     {
       "id": "017291290b5f055bd3d2bc43203a192ad3befba684eccc3cad7a7a909fc2e55e",
       "created_at": "2026-12-06T08:40:35.442100+00:00",
@@ -2435,22 +2450,6 @@
       "hot": false,
       "headline_ne": "जनताको अपेक्षा पूरा गर्न सुशासन मुख्य कुञ्जी हो: लामिछाने",
       "summary_ne": "सुनसरी: राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेले जनताको अपेक्षा पूरा गर्न पार्टीभित्र अनुशासन, सुशासन र जिम्मेवार राजनीतिक आचरणको आवश्यकतामा जोड दिएका छन्। धरानमा सुरु भएको दुईदिने कोशी प्रदेशस्तरीय प्रशिक्षण कार्यक्रमलाई सम्बोधन गर्दै उनले सो कुरा बताएका हुन्।"
-    },
-    {
-      "id": "2da4d431d11f709959d566c8082748a1b123eb891b55488d819350c100ecb0a8",
-      "created_at": "2026-12-04T19:25:27.197158+00:00",
-      "category": "science",
-      "headline": "Artemis III Crew Inspects Orion",
-      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2da4d431d11f709959d566c8082748a1b123eb891b55488d819350c100ecb0a8",
-      "source_title": "Artemis III Crew Inspects Orion",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "आर्टेमिस-३ का टोली सदस्यद्वारा ओरियनको निरीक्षण",
-      "summary_ne": "सन् २०२६ नोभेम्बर १७ मा खिचिएको यस तस्बिरमा, नासाका अन्तरिक्षयात्रीहरू ¥यान्डी ब्रेसनिक (बायाँ), फ्र्याङ्क रुबियो (बीचको बायाँ), ईएसए (युरोपेली अन्तरिक्ष एजेन्सी) का अन्तरिक्षयात्री लुका पार्मिटानो (बीचको दायाँ) र नासाका अन्तरिक्षयात्री आन्द्रे डगलस (दायाँ) ओरियन अन्तरिक्षยานको झ्यालको प्यानल निरीक्षण गर्दै मुस्कुराउँदै गरेका देखिन्छन्।"
     }
   ]
 }
