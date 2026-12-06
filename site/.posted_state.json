@@ -1748,7 +1748,8 @@
     "1f8e0dffcd2aaafdddeb8b993060d21e2fb4a4f27f61f82f0c36991942015e5d",
     "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
     "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
-    "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85"
+    "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
+    "d8e757f7e51e2eaff9105315bc56359e01b49ff4ddd0c1e30534a7762cc00ce7"
   ],
   "titles": [
     "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
@@ -2065,6 +2066,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 149
+    "calls": 150
   }
 }
