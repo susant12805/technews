@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4",
       "source_title": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "८५ वर्षपछि, इन्ग्रिड बर्गम्यानको गोथिक थ्रिलर उत्कृष्ट कृति स्ट्रिमिङमा हेर्नका लागि प्रतीक्षामा",
+      "summary_ne": "राम्रो र नराम्रोको कालजयी कथामाथिको एक त्रुटिपूर्ण तर चाखलाग्दो प्रस्तुति।"
     },
     {
       "id": "68b23c2822094d47b01cf59167b42508cadd21e2ad554902e94842ebe3eabc8d",
@@ -237,8 +239,9 @@
       "headline_ne": "पेलान्टिरको पार्टी आयोजना गरेपछि ब्रुकलिनको कला केन्द्र विवादमा",
       "summary_ne": "ब्रुकलिनको रेड हुकस्थित गैरनाफामुखी कला केन्द्र पाइयोनीयर वर्क्सले पेलान्टिरको हलिवड पार्टी आयोजना गरेपछि व्यापक विरोधको सामना गर्दै माफी माग्न बाध्य भएको छ। यस घटनाको विरोधमा दर्जनौं कलाकारहरूले आवाज उठाएका छन् भने प्रेस प्ले साहित्यिक कला महोत्सव रद्द गरिएको छ र एक सुरक्षा गार्ड पक्राउ परेका छन्।",
       "source_title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-06T02:45:25.965564+00:00"
     },
     {
       "id": "7dc438ab9997888ea193705465b3f12a6871750d3475d6ac18249c4e0240e2a1",
