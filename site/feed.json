@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-06T15:50:33.806999+00:00",
+  "updated": "2026-12-06T16:25:24.540492+00:00",
   "posts": [
+    {
+      "id": "37a15557d782a08091a41497666fe3b9dd1169f4090eb95d5dad80e435b63e1d",
+      "created_at": "2026-12-06T16:25:24.540492+00:00",
+      "category": "tech",
+      "headline": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=37a15557d782a08091a41497666fe3b9dd1169f4090eb95d5dad80e435b63e1d",
+      "source_title": "YouTube is demonetizing AI music",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "4bdabb4d5be7ff0c40a16e55fe8f2b607b30cbcb7184a8507983622b85343bcb",
+      "created_at": "2026-12-06T16:25:24.538487+00:00",
+      "category": "music",
+      "headline": "Cliff Richard Becomes Oldest Male Solo Act Atop U.K. LP Chart",
+      "summary": "At 86 years old, Cliff Richard has secured his eighth U.K. number-one album. This achievement makes him the oldest male solo act to top the U.K.'s LP chart.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/pop/cliff-richard-number-one-uk-album-chart-1236396328/",
+      "image": "https://i.imgur.com/2HpFicp.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4bdabb4d5be7ff0c40a16e55fe8f2b607b30cbcb7184a8507983622b85343bcb",
+      "headline_ne": "क्लिफ रिचर्ड बेलायती एलपी चार्टको शीर्ष स्थानमा पुग्ने सबैभन्दा वृद्ध एकल पुरुष कलाकार बने",
+      "summary_ne": "८६ वर्षीय क्लिफ रिचर्डले आफ्नो आठौँ बेलायती नम्बर-एक एल्बम हासिल गरेका छन्। यो उपलब्धिले उनलाई बेलायती एलपी चार्टको शीर्ष स्थानमा पुग्ने सबैभन्दा पाको उमेरका एकल पुरुष कलाकार बनाएको छ।",
+      "source_title": "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5680f1f0dc361f9d268bc6af4fb23ab8e50fdee6dba8f2d8ced9f43fae07f8de",
       "created_at": "2026-12-06T15:50:33.806999+00:00",
@@ -2417,38 +2447,6 @@
       "hot": false,
       "headline_ne": "क्यूरियोसिटीको मंगल ग्रह अवतरण गराउने क्यामेरा १४ वर्षभन्दा बढी समयपछि पनि स्मरणमा",
       "summary_ne": "क्यूरियोसिटी रोभर गेल क्रेटरमा अवतरण गरेको १४ वर्षभन्दा बढी समयपछि, एमएएचएलI की उप-प्रमुख अन्वेषक मिसेल मिनिट्टीले मार्स डिसेन्ट इमेजर (MARDI) क्यामेराको बारेमा चर्चा गर्नुभएको छ। रोभरको तल्लो भागमा रहेको यस सानो क्यामेरालाई अवतरणको चलचित्र बनाउने जिम्मेवारी दिइएको थियो।"
-    },
-    {
-      "id": "8070e13f8298167de8bf94c6f474e6f5994a27c660162d3ab2642b037717a816",
-      "created_at": "2026-12-05T00:15:28.005802+00:00",
-      "category": "ai",
-      "headline": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8070e13f8298167de8bf94c6f474e6f5994a27c660162d3ab2642b037717a816",
-      "source_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ओपनएआईको वार्षिक आम्दानी ५० अर्ब डलरको आसपास रहेको रिपोर्ट",
-      "summary_ne": "रिपोर्टहरूका अनुसार यो त्रैमासिकमा आम्दानी स्थिर रहेको देखिन्छ, तर कम्पनीका दुई नयाँ फ्रन्टियर मोडलहरूमा बिलिङसम्बन्धी समस्या देखिएको र विज्ञापनबाट हुने आम्दानीमा सुधार भइरहेको कम्पनीले जनाएको छ।"
-    },
-    {
-      "id": "fedc389bccefb8a73b928c3c45107b9128d2c0deba47993742b4cc576f32f381",
-      "created_at": "2026-12-05T00:15:27.939747+00:00",
-      "category": "nepal",
-      "headline": "Police-customs dispute halts exports from Kathmandu airport",
-      "summary": "A disagreement over cargo screening has stalled all outbound shipments since Thursday, leaving goods worth hundreds of millions of rupees stuck in warehouses.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/04/police-customs-dispute-halts-exports-from-kathmandu-airport",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/airportp1041220260956271000x0-1796377293.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fedc389bccefb8a73b928c3c45107b9128d2c0deba47993742b4cc576f32f381",
-      "source_title": "Police-customs dispute halts exports from Kathmandu airport",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "प्रहरी र भन्सारबीचको विवादले काठमाडौँ विमानस्थलबाट हुने निर्यात रोकियो",
-      "summary_ne": "कार्गो जाँचपासलाई लिएर भएको विवादका कारण बिहीबारदेखि सबै बहिर्गमन ढुवानी ठप्प भएको छ, जसले गर्दा करोडौँ रुपैयाँ मूल्यका सामानहरू गोदाममै थन्किएका छन्।"
     }
   ]
 }

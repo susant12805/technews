@@ -1740,11 +1740,12 @@
     "09ec89f426141b1759ea5b3db01132dd24608681de90e1f0069a6adeb839b926",
     "68b14fd2d679f9f2d35209a4300976f45719f589ee81a8ad655276b30edbf4b1",
     "5680f1f0dc361f9d268bc6af4fb23ab8e50fdee6dba8f2d8ced9f43fae07f8de",
-    "619778b05e1ce62fa7585a8cfbf90fa04810df83967d2aad010c8c47d9a7c807"
+    "619778b05e1ce62fa7585a8cfbf90fa04810df83967d2aad010c8c47d9a7c807",
+    "c46ea1a48c5497cbec7aab3fcb633407477a8da78af81304b10bf6c9a14cd87b",
+    "4bdabb4d5be7ff0c40a16e55fe8f2b607b30cbcb7184a8507983622b85343bcb",
+    "37a15557d782a08091a41497666fe3b9dd1169f4090eb95d5dad80e435b63e1d"
   ],
   "titles": [
-    "Inference startup Baseten raises $3B at $30B valuation",
-    "Post-quantum key exchange in Tailscale v1.106",
     "Troy Aikman To Leave ESPN After End Of Current NFL Season",
     "Gamers Are Already Culture-Warring Over New Twitch CEO’s Chat History",
     "Hans Zimmer Talks ‘Dune: Part Three,’ ‘Harry Potter’ & AI: ‘Music Is Such a Human Endeavor’",
@@ -2042,20 +2043,22 @@
     "Nepal secure first win in ICC World Cup Qualifier Playoffs, beat Uganda by 66 runs",
     "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
     "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-    "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013"
+    "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
+    "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
+    "YouTube is demonetizing AI music"
   ],
   "daily": {
     "2026-12-06": {
       "entertainment": 15,
       "gaming": 15,
       "nepal": 15,
-      "music": 4,
+      "music": 5,
       "business": 5,
-      "tech": 3
+      "tech": 4
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 145
+    "calls": 146
   }
 }
