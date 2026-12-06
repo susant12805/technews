@@ -1669,10 +1669,12 @@
     "4836e2ca5c9b0bb9878038083250a7559a4d8b4dd9bee6218eee99bdbe49b65a",
     "16799ecf7626b5278b0d193e5c1a8196a4bb34cfafbdce5614409ef253e7182b",
     "0e16313345d080811b01b12fdb7a2eaa3eeeaff9d0abad0ae4991ae2e8d3ef41",
-    "fd1eea7bd25132684b0407fcc4a525be4a56cbe66ad70fcf6813bc3adbb0e36d"
+    "fd1eea7bd25132684b0407fcc4a525be4a56cbe66ad70fcf6813bc3adbb0e36d",
+    "bfdb02c04794e9c2ead19a2c57d8571c43debe3ab59f0f0330d0899e04e11d82",
+    "24b1467680a609e671e6049b793091fa112b0a606bb65f6910dc451687f8899c",
+    "e34e03f9591091d8dca6fb4ec0d7de9251be814427c3a91792354ae5c7917c56"
   ],
   "titles": [
-    "‘NCIS: New York’ and ‘Cupertino’ Renewed at CBS for Season 2",
     "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
     "Helado Negro Teams Up with Sō Percussion for Bilingual New Album and Tour",
     "Kathmandu Vision 2040",
@@ -1971,18 +1973,20 @@
     "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut",
     "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
     "One killed, another injured in Dhankuta road accident",
-    "All battle pass skins in Fortnite Infinite Season 1"
+    "All battle pass skins in Fortnite Infinite Season 1",
+    "Do you need a back-up bank account? Why millions of people already have one"
   ],
   "daily": {
     "2026-12-06": {
       "entertainment": 8,
       "gaming": 8,
       "nepal": 8,
-      "music": 1
+      "music": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 71
+    "calls": 72
   }
 }
