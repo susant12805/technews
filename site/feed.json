@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T06:15:27.620318+00:00",
+  "updated": "2026-12-06T07:10:29.312964+00:00",
   "posts": [
+    {
+      "id": "436593147f033bf4659bbbf286cd0781f0239cb703c66c8b67415836ad61f9fe",
+      "created_at": "2026-12-06T07:10:29.312964+00:00",
+      "category": "music",
+      "headline": "Don Toliver Makes Saturday Night Live Debut With 'VOGUE' and 'E85'",
+      "summary": "Houston artist Don Toliver performed 'VOGUE' and 'E85' during his debut appearance on Saturday Night Live. The Studio 8H performance came one day after the release of his sixth album, NITROUS.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=436593147f033bf4659bbbf286cd0781f0239cb703c66c8b67415836ad61f9fe",
+      "headline_ne": "डन टोलिभरले 'सटरडे नाइट लाइभ'मा गरे पहिलो प्रस्तुति",
+      "summary_ne": "ह्युस्टनका कलाकार डन टोलिभरले 'सटरडे नाइट लाइभ'मा 'भोग' र 'इ ८५' गीतहरू प्रस्तुत गरेका छन्। उनको छैटौँ एल्बम 'नाइट्रस' सार्वजनिक भएको एक दिनपछि स्टुडियो ८ एचमा यो प्रस्तुति आएको हो।",
+      "source_title": "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1858331e786a0805c3dfc5da75db0f29b113c06e3eac522df9c3f95784104edb",
       "created_at": "2026-12-06T06:15:27.620318+00:00",
@@ -2430,23 +2446,6 @@
       "hot": false,
       "headline_ne": "नेपाल-जापान सम्बन्ध र विकास सहयोग सुदृढ बनाइने",
       "summary_ne": "काठमाडौँ, मङ्सिर ४: जापानका लागि नेपाली राजदूत भन्नुभन्दा पनि नेपालका लागि जापानी राजदूत तोरु माएदाले परराष्ट्रमन्त्री शिशिर... (नोट: अंग्रेजी मूलपाठ अनुसार) नेपालका लागि जापानी राजदूत तोरु माएदाले परराष्ट्रमन्त्री शिशिरसँग शिष्टाचार भेटवार्ता गर्नुभएको छ।"
-    },
-    {
-      "id": "79102cf230badf0ca85e3047b6998c83983da420105df5a3b627db4ba5028395",
-      "created_at": "2026-12-04T18:15:38.727152+00:00",
-      "category": "music",
-      "headline": "7 New Albums You Should Listen to Now: Slayyyter, Rockie Rode, and More",
-      "summary": "Stream new releases from Slayyyter, Rockie Rode, Don Toliver, and more",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/7-new-albums-you-should-listen-to-now-slayyyter-rockie-rode-and-more/",
-      "image": "https://media.pitchfork.com/photos/6b0dfbbd20c959d5caa7dfcf/master/pass/BNC-087.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=79102cf230badf0ca85e3047b6998c83983da420105df5a3b627db4ba5028395",
-      "source_title": "7 New Albums You Should Listen to Now: Slayyyter, Rockie Rode, and More",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T18:15:38.727152+00:00",
-      "headline_ne": "तपाईंले सुन्नै पर्ने ७ नयाँ एल्बमहरू: स्लेइटर, रोकी रोड र अन्य",
-      "summary_ne": "स्लेइटर, रोकी रोड, डन टालिभर लगायतका कलाकारका नयाँ सांगीतिक प्रस्तुतिहरू सुन्नुहोस्।"
     }
   ]
 }

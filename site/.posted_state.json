@@ -1661,10 +1661,11 @@
     "e78807b5697078d3659dd8940bfae917f59b3b0649540eddca20aa6b5dafa998",
     "e8f0a4315c6880edf1b47362a20334e4c19db18e7581865d6660f1eea38eb833",
     "b4250f32c01018c42b58a889af3ac57c37d8e6ef2347d826f779f63d1a9755a6",
-    "94d918b3b0bd9723ed16ac39aa5f42067ac67c01654c85f6b51936226ba26749"
+    "94d918b3b0bd9723ed16ac39aa5f42067ac67c01654c85f6b51936226ba26749",
+    "5571c6fb053eda0986230323c6c0e427e5b732f256b198547ac7c5f6243caa2e",
+    "436593147f033bf4659bbbf286cd0781f0239cb703c66c8b67415836ad61f9fe"
   ],
   "titles": [
-    "Amazon bans AI toys that taught kids about bondage and finding knives",
     "What is recursive self-improvement – and is AI already doing it?",
     "Indian Ambassador calls on Chief Justice Sharma",
     "‘The board did not ask me to leave,’ Jensen Huang says",
@@ -1963,17 +1964,19 @@
     "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
     "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”",
     "322 arrested in drug-related cases over seven and a half months",
-    "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet"
+    "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+    "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut"
   ],
   "daily": {
     "2026-12-06": {
       "entertainment": 7,
       "gaming": 7,
-      "nepal": 7
+      "nepal": 7,
+      "music": 1
     }
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 68
+    "calls": 69
   }
 }
