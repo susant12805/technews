@@ -1695,12 +1695,14 @@
     "345f0c17fdc7a505a4b893435a600088df0b22e798ba36b310e7d3c40b8f496d",
     "884b337b6147e4ec844c8c850d611dd9ffe091fef10d6eb7113b9fa1f804c192",
     "dcdb472b1120b1088766874550373ee64e48382beb28403632f02ddd1ea93cf0",
-    "a3e5e345b4edcecfb60d7bf38f217f3d10a30f5e47c1adfacbc3f6d24b7622e7"
+    "a3e5e345b4edcecfb60d7bf38f217f3d10a30f5e47c1adfacbc3f6d24b7622e7",
+    "9face5cd05012b1a67574e487bd6f462d1268dab4ea5df13b67d32516888577d",
+    "e113dc51eb2d2fb2cb381c5c1a51615005f6d57b51adb8ffb69b66487e7a3c4b",
+    "7b48b6b6b7a4d5b332e1ca981e50958f5dd4c8b489c023ef2656e4e5ea0090d0",
+    "a9514a99b385bbdbca966ede040b057979f8edc023c5884ea151ee397bf972c2",
+    "f3063c4b248d478b7c2d0b9f70cbf3ac3375654bba37ca7693f89bac9e58291f"
   ],
   "titles": [
-    "Introducing MiniMax M4",
-    "NEPSE falls 6.70 points as trading turnover declines; banking stocks gain",
-    "Oldest evidence of humans relocating animals found on remote island",
     "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
     "The most important indicator in AI hasn’t turned red yet",
     "One Of GTA 6′s Best (And Creepiest) Side Quests Is Easy To Miss",
@@ -1997,13 +1999,16 @@
     "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
     "Thami community deserves special opportunities at policy level: UML Chair Oli",
     "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
-    "I gave Claude a $100 drone and some instructions"
+    "I gave Claude a $100 drone and some instructions",
+    "Fire destroys cold storage facility, causes damage worth Rs 55.5 million",
+    "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
+    "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter"
   ],
   "daily": {
     "2026-12-06": {
-      "entertainment": 10,
-      "gaming": 10,
-      "nepal": 10,
+      "entertainment": 11,
+      "gaming": 11,
+      "nepal": 11,
       "music": 2,
       "business": 3,
       "tech": 2
@@ -2011,6 +2016,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 100
+    "calls": 101
   }
 }
