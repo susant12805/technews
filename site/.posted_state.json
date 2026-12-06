@@ -1767,7 +1767,8 @@
     "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93",
     "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
     "1340e8f9aae7659f6e0589a9193fd799fcf6deb3ca50e2427dae84bd473561dd",
-    "ead0e370247757cf9643c3a82de9ab1e18daa325cb7fe50a3c4982130990a32d"
+    "ead0e370247757cf9643c3a82de9ab1e18daa325cb7fe50a3c4982130990a32d",
+    "cd870b4efbfe54feddaf086adc460f71509c12ba3a653cfcaa63cad484e7f5e8"
   ],
   "titles": [
     "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -2084,6 +2085,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 165
+    "calls": 166
   }
 }
