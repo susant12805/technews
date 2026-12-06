@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T08:00:55.216660+00:00",
+  "updated": "2026-12-06T08:05:24.020519+00:00",
   "posts": [
+    {
+      "id": "dbc3aa6a6d9f7ef5780cde8ce78cd098e1cd86e0439d6dd11ae816b64e4f56f0",
+      "created_at": "2026-12-06T08:05:24.020519+00:00",
+      "category": "music",
+      "headline": "Don Toliver Makes SNL Debut With Performances of 'E85' and 'Nitrous' Medley",
+      "summary": "Rapper Don Toliver made his first appearance on Saturday Night Live. The performance came a day after the release of his new album, Nitrous.",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/snl-watch-don-toliver-perform-vogue-e85-nitrous-1235670460/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-06-at-2.52.53-AM.png?w=1360&h=765&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dbc3aa6a6d9f7ef5780cde8ce78cd098e1cd86e0439d6dd11ae816b64e4f56f0",
+      "headline_ne": "डन टोलिभरले 'इ८५' र 'निट्रस' मेड्लीसहित एसएनएलमा डेब्यु गरे",
+      "summary_ne": "र्यापर डन टोलिभरले स्याटरडे नाइट लाइभमा पहिलो पटक प्रस्तुति दिएका छन्। उनको नयाँ एल्बम 'निट्रस' सार्वजनिक भएको एक दिनपछि यो प्रस्तुति आएको हो।",
+      "source_title": "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a18e9b2f9841394bcebb8c0e094ba186160741dc00e165f5d396518fbf20e158",
       "created_at": "2026-12-06T08:00:55.216660+00:00",
@@ -2428,21 +2444,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-04T19:25:27.136344+00:00"
-    },
-    {
-      "id": "859dbe43041f1f0f6b1e9ca654f01b6c92531e6d5201ea5a2639c228822f9027",
-      "created_at": "2026-12-04T19:25:27.059759+00:00",
-      "category": "gaming",
-      "headline": "Marathon Fans Can’t Believe How Dramatically The Game Is About To Change",
-      "summary": "Symbiosis will completely rebalance the core extraction mode",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/marathon-fans-cant-believe-how-dramatically-the-game-is-about-to-change-2001002734",
-      "image": "https://kotaku.com/app/uploads/2026/12/Sentinel_Vignette_01_1920x1080-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=859dbe43041f1f0f6b1e9ca654f01b6c92531e6d5201ea5a2639c228822f9027",
-      "source_title": "Marathon Fans Can’t Believe How Dramatically The Game Is About To Change",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-04T19:25:27.059759+00:00"
     }
   ]
 }
