@@ -1681,7 +1681,9 @@
     "5dc4bdefcd2ce4eea918acd3223bc7745e320972ac39d91a8bc13527955eae2e",
     "56b7a4055654633d685876d6f7a41e00f20453b1a92edbcc301fb29110ea43f6",
     "61162305faca8af9865b9bd970a83a55de83b0a25af632d7bb20a3833e7eaea6",
-    "017291290b5f055bd3d2bc43203a192ad3befba684eccc3cad7a7a909fc2e55e"
+    "017291290b5f055bd3d2bc43203a192ad3befba684eccc3cad7a7a909fc2e55e",
+    "247bd73747439f2cede582eb1184beb51dca2745d939a4c4ae3a075475e414bf",
+    "a5b5eae432fc4f89ee7deec3a767d5195de9dd862b9d993c3e05bb6afe0b4494"
   ],
   "titles": [
     "How we measure alignment",
@@ -1996,6 +1998,6 @@
   },
   "llm": {
     "date": "2026-12-06",
-    "calls": 81
+    "calls": 82
   }
 }
