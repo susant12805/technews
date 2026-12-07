@@ -2030,13 +2030,15 @@
     "ccd3bcffa5f19053ec662e4037b23e4ba641bd9780c4c2308fbacea5fc6df7ff",
     "2290f1eaecf9339b5caf79a3700a18467ad3914e696fb318413e3086ca79cbec",
     "696b872dba7d8aa7039c8639f684dde0e20d741c60548724e2bff5e437511369",
-    "c92a36452ae6a37207ece559e9ba5daad28a07f5b5251b2efaba8c8800529ca2"
+    "c92a36452ae6a37207ece559e9ba5daad28a07f5b5251b2efaba8c8800529ca2",
+    "b2ec03ba9143fe3e3370f2231b41d512c34c3bf059f070420b56a18a38369979",
+    "88abb28e8ae52504a9f1afca245cf424de20d2ae7142ee97431ca52f3e1ab125",
+    "835bd0d340bbe533af0e097a8bcd448f7b9a27784dd93468bd79ccc386ef7157",
+    "137a515f575f9bfe1e878e4473749e666ecbbc9a0a90e19521ee2ab3cba71158",
+    "3625e9eafdbd3616bc9b95b02bcccbadcd496a9cf717c1f51f3462968482aed0",
+    "9df9e8c7b699d511fa4aed046479b01cd2a745ef65da53fc2f815175563fc707"
   ],
   "titles": [
-    "Tribhuvan University raises daily pay for student interns",
-    "eBay Will Pull GameStop’s $100 Million Game Informer Vault Auction Over Policy Violation",
-    "I just heard from a reliable source that ECC P-256 was broken",
-    "David Harbour Talks ‘Violent Night 2’ and the Day Real Thieves Robbed a Fake Jewelry Store on Set",
     "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
     "Police-customs dispute halts exports from Kathmandu airport",
     "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -2332,14 +2334,18 @@
     "Marvel Says There Was No AI Used In Avengers: Doomsday, But That Might Change For Future MCU Projects",
     "Law Minister Gautam, Indian Ambassador Dalela hold meeting",
     "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "AI’s cryptography scare exposed a communication problem that isn’t going away"
+    "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "Banksy tribute to Michael Caine appears in London",
+    "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
+    "Jack White Adds 2027 Tour Dates",
+    "Nepali scientist cited for flood research"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 17,
-      "nepal": 17,
-      "gaming": 17,
-      "music": 17,
+      "entertainment": 18,
+      "nepal": 18,
+      "gaming": 18,
+      "music": 18,
       "business": 8,
       "tech": 16,
       "science": 13,
@@ -2348,6 +2354,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 169
+    "calls": 172
   }
 }
