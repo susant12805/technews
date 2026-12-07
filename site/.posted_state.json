@@ -2014,13 +2014,15 @@
     "21fe763d5e38ab422aeb734709766c2e47c6ef990cfe71b4411ec86fad3f454b",
     "712812745e4797ab4b059a10bdef577796df69ef9ea7c4187cf6c05af8df0c24",
     "4baee72eb1003e71e5cec4b08666e250bb8384ec6322113384212242fc88cf9c",
-    "dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155"
+    "dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155",
+    "cd1de4fbb14dc992c891dc1c91fd1355e782734e2f6b0be6affcb2e3caa7ab35",
+    "7b76051704c53e6dcffbd453b48a7c416248395533260472cda8d9159b8e4d82",
+    "9603a7f583ecc0c2592049be77896facfe9d6432946ce831f480ff05bbd59b97",
+    "ecda394da810587f9b0b20dc6e6b875001923933e336728ee642024ea3e7b84b",
+    "8ee241f0f01b0f291d2d9a7aed7d461d3dad7318605ad712898db6f098d88b8c",
+    "bd91ac780a8851badc922a5233c28e51d52bd8ac03499ff6f83f7762458b860e"
   ],
   "titles": [
-    "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-    "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
-    "Trump posthumously pardons jazz legend Billie Holiday",
     "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
     "Drake’s Bid to Revive ‘Not Like Us’ Defamation Suit Faces Tough Questions From Appeals Judge",
     "Tribhuvan University raises daily pay for student interns",
@@ -2316,14 +2318,18 @@
     "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
     "When did humans first start collecting souvenirs and mementoes?",
     "Xbox now lets you sign-in with a Google or Apple account",
-    "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+    "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "‘The Sopranos’ Remastered: HBO Max Now Streaming Iconic Series in 4K Ultra HD",
+    "Katy Perry No Longer Under Investigation for Alleged Sexual Assault of Ruby Rose",
+    "Marvel Says There Was No AI Used In Avengers: Doomsday, But That Might Change For Future MCU Projects",
+    "Law Minister Gautam, Indian Ambassador Dalela hold meeting"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 16,
-      "nepal": 16,
-      "gaming": 16,
-      "music": 16,
+      "entertainment": 17,
+      "nepal": 17,
+      "gaming": 17,
+      "music": 17,
       "business": 8,
       "tech": 15,
       "science": 13,
@@ -2332,6 +2338,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 160
+    "calls": 161
   }
 }
