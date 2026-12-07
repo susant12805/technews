@@ -2070,14 +2070,16 @@
     "25e08989eeb469a03d4bc17afad3fc284aa76fad0ab1eea64a4bcd50728077b4",
     "f777f25da2e5b805235bb66284368bc593a02af6bdc11ebdf9329a71ed52dc6b",
     "7b320b685ca393fde6644e6873c9880e16021da22de46f1569a4f843b25747aa",
-    "c2166a13eabf6a420192eb4fed46c3dc4da1013325aa00c1fbd3030b127eca77"
+    "c2166a13eabf6a420192eb4fed46c3dc4da1013325aa00c1fbd3030b127eca77",
+    "23c24fb0e9b7bf4aec7fb8f8d0fb5b67823ac5505a586608d4d3cbc26112727f",
+    "722dea66c74203ce4cccc871b5aff000bfa2a0f35f0f5fdcc09829eb45cbec7d",
+    "82be7664827f6d3e151c8e65926bbe4c78299e345021f14de7b993a50864a859",
+    "e27c5ea618d7a2e06e536a3f9f1458b6f1008586a2fee5398d83c20f6af08b96",
+    "31297ad6511380f166d5d2a17debe954531373e790bbea34cc5bd355679edc74",
+    "7ec263973db34e5206ee710e1079dddc957d66f60efbde92eed1585139b43e31",
+    "4fc8bc68fbb0cb235609663af47ff6211a6f22d0cbb5f44a1e795d6cb329e1fb"
   ],
   "titles": [
-    "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-    "Ranimahal’s artistic design enchants festival visitors",
-    "Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’",
-    "‘Spider-Man: Beyond The Spider-Verse ‘First Look Amplifies The Stakes Of Family Bonds “If He Saves His Father, We Could Lose Everything,”; Phil Lord & Chris Miller Tease Set-Up",
-    "My OpenAI Dot made a discovery without me asking",
     "Nepal Rastra Bank fixes foreign exchange rates for today",
     "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
     "Marvel's Digital App is Officially Shutting Down in 2026",
@@ -2372,22 +2374,27 @@
     "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
     "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
     "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
-    "California orders wireless carriers to publish accurate signal strength maps"
+    "California orders wireless carriers to publish accurate signal strength maps",
+    "The Story Behind Bringing Overwatch’s New Detective Hero To Life",
+    "Cindy Crawford Honors Late Son Presley Gerber With Emotional Message About Grief: “I Am Searching For Hope. I Can’t Imagine Ever Feeling Joy Again”",
+    "Songwriters’ Future Compensation Is on the Line. They Can’t Afford to Sit This One Out (Guest Column)",
+    "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
+    "Deuba faction’s NC convention closed session scheduled for Tuesday"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 19,
-      "nepal": 19,
-      "gaming": 19,
-      "music": 19,
+      "entertainment": 20,
+      "nepal": 20,
+      "gaming": 20,
+      "music": 20,
       "business": 8,
       "tech": 17,
-      "science": 19,
+      "science": 20,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 190
+    "calls": 191
   }
 }
