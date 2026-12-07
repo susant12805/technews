@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T20:40:35.895642+00:00",
+  "updated": "2026-12-07T20:55:32.084929+00:00",
   "posts": [
+    {
+      "id": "7716370b0cf2af801ca9f03a9e3ef366973bf0c41337ee3b10b3fa18061adc63",
+      "created_at": "2026-12-07T20:55:32.084929+00:00",
+      "category": "science",
+      "headline": "Roman Space Telescope releases first astounding science images",
+      "summary": "The Nancy Grace Roman space telescope has released its first science images. The pictures reveal the nearby and distant universe in unprecedented detail.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445540.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7716370b0cf2af801ca9f03a9e3ef366973bf0c41337ee3b10b3fa18061adc63",
+      "headline_ne": "रोमन स्पेस टेलिस्कोपले जारी गर्यो पहिलो आश्चर्यजनक विज्ञान तस्बिरहरू",
+      "summary_ne": "न्यान्सी ग्रे्स रोमन स्पेस टेलिस्कोपले आफ्नो पहिलो विज्ञान तस्बिरहरू सार्वजनिक गरेको छ। यी तस्बिरहरूले नजिक र टाढाको ब्रह्माण्डलाई अभूतपूर्व विवरणमा देखाउँछन्।",
+      "source_title": "The Roman space telescope has released astounding first images",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-07T20:55:32.084929+00:00"
+    },
     {
       "id": "38602f1b570ec7a2748653fb637428842971e5d652d87a405d3fab770733c653",
       "created_at": "2026-12-07T20:40:35.895642+00:00",
@@ -2409,22 +2426,6 @@
       "hot": false,
       "headline_ne": "रास्वपा सभापति लामिछानेद्वारा भ्रष्टाचार मुख्य समस्या रहेको औँल्याइयो",
       "summary_ne": "राष्ट्रिय स्वतन्त्र पार्टीका सभापति रवि लामिछानेले भ्रष्टाचार मुख्य समस्या रहेकोमा जोड दिनुभएको छ। उहाँले काठमाडौंमा पार्टीका नेता तथा कार्यकर्ताहरूलाई सम्बोधन गर्ने क्रममा सो कुरा बताउनुभएको हो।"
-    },
-    {
-      "id": "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
-      "created_at": "2026-12-06T16:35:26.010741+00:00",
-      "category": "ai",
-      "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
-      "source_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पानग्रामका सीईओ भन्छन्, एआई डिटेक्टर 'त्रुटिरहित' छ भनेर भ्रममा पर्नु हुँदैन",
-      "summary_ne": "पानग्रामका सीईओ म्याक्स स्पेरोले पनि यो स्टार्टअपको एआई पहिचान गर्ने उपकरणलाई 'त्रुटिरहित' ठान्नु भूल हुने बताएका छन्।"
     }
   ]
 }
