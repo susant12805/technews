@@ -1839,10 +1839,10 @@
     "097ddc087cdfc3002ab2e246aeea8d8bebbaba745a29dc11a1acf9d7980c234a",
     "a677ba5900d56ab68f90352b7114ada377aef7e3c231e5b840c0696b6dd801dd",
     "1fece4edc46313773a7b52ded1418e7e7f039da732f072f422cd3289d9fb10b2",
-    "cf056e2b5516eedb92bca1fce36907c51894ce1f1c8d603c16346ff842ad46f2"
+    "cf056e2b5516eedb92bca1fce36907c51894ce1f1c8d603c16346ff842ad46f2",
+    "a86f56c284cf9c472af9cbf575eecc0159610e87b78b0b9f200b740ba5a03c1f"
   ],
   "titles": [
-    "Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
     "Silicon Valley, is this your king?",
     "How to rob ATMs in GTA 6",
     "Koshi Chief Minister Karki rules out resignation, says no change in government is imminent",
@@ -2141,19 +2141,20 @@
     "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
     "10th National Games: 11 sports events scheduled for today",
     "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-    "Power Rangers' 2019 Fighting Game Is Going Offline This Month"
+    "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+    "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91"
   ],
   "daily": {
     "2026-12-07": {
       "entertainment": 3,
       "nepal": 3,
       "gaming": 3,
-      "music": 1,
+      "music": 2,
       "business": 3
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 29
+    "calls": 30
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T01:25:22.010125+00:00",
+  "updated": "2026-12-07T02:30:37.464064+00:00",
   "posts": [
+    {
+      "id": "a86f56c284cf9c472af9cbf575eecc0159610e87b78b0b9f200b740ba5a03c1f",
+      "created_at": "2026-12-07T02:30:37.464064+00:00",
+      "category": "music",
+      "headline": "Country Singer and Grand Ole Opry Member Jeanne Pruett Dies at 91",
+      "summary": "Jeanne Pruett, known for her 1973 Billboard country chart-topper 'Satin Sheets', has died at the age of 91. She was a longtime member of the Grand Ole Opry.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a86f56c284cf9c472af9cbf575eecc0159610e87b78b0b9f200b740ba5a03c1f",
+      "headline_ne": "कीर्तिमानी देश गायिका तथा ग्र्यान्ड ओल ओप्रीकी सदस्य जिनी प्रुएटको ९१ वर्षको उमेरमा निधन",
+      "summary_ne": "सन् १९७३ को बिलबोर्ड देश साङ्गीतिक चार्टमा शीर्ष स्थान ओगटेको 'सॅटिन सिट्स' गीतमार्फत चिनिएकी देश गायिका जिनी प्रुएटको ९१ वर्षको उमेरमा निधन भएको छ। उनी ग्र्यान्ड ओल ओप्रीकी लामो समयदेखिकी सदस्य थिइन्।",
+      "source_title": "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1fece4edc46313773a7b52ded1418e7e7f039da732f072f422cd3289d9fb10b2",
       "created_at": "2026-12-07T01:25:22.010125+00:00",
@@ -2444,22 +2460,6 @@
       "hot": false,
       "headline_ne": "जोइ पेंट्सले किन सुरुमा 'भायोलेन्ट नाइट २' अस्वीकार गरेका थिए भन्ने खुलाए",
       "summary_ne": "अभिनेता जो पान्तोडियानोसँग 'भायोलेन्ट नाइट २' मा उनको भूमिकाका बारेमा गरिएको एक अन्तर्वार्ता, जसमा उनले सुरुमा किन यो चलचित्र अस्वीकार गरेका थिए भन्ने कुरा पनि समावेश छ।"
-    },
-    {
-      "id": "09a8c37fcc3f820ab15fa3992f8e35cbd35ed3bab1bf6a9a71d8701a8565cdba",
-      "created_at": "2026-12-05T12:15:43.842459+00:00",
-      "category": "nepal",
-      "headline": "Education Minister Pokharel Pledges Support for Karnali Institutions",
-      "summary": "Minister for Education and Sports Sasmit Pokharel has promised government support to strengthen educational and health infrastructure in Karnali. He made the pledge during his visits to the Karnali Academy of Health Sciences and Karnali Polytechnic Institute in Jumla.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/05/578079/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/07/Sasmit-Pokhrel-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=09a8c37fcc3f820ab15fa3992f8e35cbd35ed3bab1bf6a9a71d8701a8565cdba",
-      "headline_ne": "शिक्षा मन्त्री पोखरेलद्वारा कर्णालीका संस्थाहरूलाई सहयोग गर्ने प्रतिबद्धता",
-      "summary_ne": "शिक्षा तथा खेलकुद मन्त्री सस्मित पोखरेलले कर्णालीमा शैक्षिक र स्वास्थ्य पूर्वाधार सुदृढ गर्न सरकारको तर्फबाट सहयोग गर्ने प्रतिबद्धता जनाउनुभएको छ। जुम्लास्थित कर्णाली स्वास्थ्य विज्ञान प्रतिष्ठान र कर्णाली बहुप्राविधिक शिक्षालयको निरीक्षणका क्रममा उहाँले सो प्रतिबद्धता व्यक्त गर्नुभएको हो।",
-      "source_title": "Education Minister Pokharel pledges support for Karnali Health Institutions",
-      "trend": 2,
-      "hot": false
     }
   ]
 }
