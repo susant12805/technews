@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-07T15:50:33.639248+00:00",
+  "updated": "2026-12-07T16:01:43.817715+00:00",
   "posts": [
+    {
+      "id": "a8a1ce6881307e5b0ff1d783a2d256d991342b120b86570d0d7bcad40d5d8c1c",
+      "created_at": "2026-12-07T16:01:43.817715+00:00",
+      "category": "science",
+      "headline": "Why the health benefits of ‘sleep divorce’ are not what they seem",
+      "summary": "More people than ever are sleeping alone, but that may not be a good thing. Now, research is revealing what many have long known – the upsides of snoozing with our nearest and dearest",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2595233-why-the-health-benefits-of-sleep-divorce-are-not-what-they-seem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321282164.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a8a1ce6881307e5b0ff1d783a2d256d991342b120b86570d0d7bcad40d5d8c1c",
+      "source_title": "Why the health benefits of ‘sleep divorce’ are not what they seem",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "7560cc9be8f5e382171783bfcb544d67c789aa38dd565cb8b8ad8ca852ca5a82",
+      "created_at": "2026-12-07T16:01:43.816103+00:00",
+      "category": "science",
+      "headline": "Venus may have been habitable once, but not for long",
+      "summary": "Venus might have had the right temperature for life in its past, but the very conditions that made it habitable could have rapidly rendered it the sweltering hellscape it is today",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323053195.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7560cc9be8f5e382171783bfcb544d67c789aa38dd565cb8b8ad8ca852ca5a82",
+      "source_title": "Venus may have been habitable once, but not for long",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "659e4dfa9d3fb8ce6c261a065aa3326b1c909a9356ac1f101cfc9e8f78e1a2ba",
       "created_at": "2026-12-07T15:50:33.639248+00:00",
@@ -40,8 +68,9 @@
       "image": "https://risingnepaldaily.com/storage/media/113275/RSP-office.jfif",
       "post_url": "https://tech.susantgyawali.com.np/?slug=68e9519b571712d6ce2b3d86fb95ddea788e97ab5448bb0853fda63253007e24",
       "source_title": "RSP calls all-party meeting for Wednesday",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-07T16:00:38.728086+00:00"
     },
     {
       "id": "bb0fa53180715ba614b780a09b081bd852299b5e98f9bde090919973eb8277d8",
@@ -2391,40 +2420,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-06T09:50:33.155330+00:00"
-    },
-    {
-      "id": "6706288ddad515d334dce7fbcadbe2f798efb32f6ecc337f69fe30dc73418ae1",
-      "created_at": "2026-12-06T09:35:24.643617+00:00",
-      "category": "business",
-      "headline": "Jensen Huang's Senate grilling may preview big tech's future",
-      "summary": "बिग टेकले ट्रम्पका रिपब्लिकनहरूसँग गठबन्धन गरेको छ, तर डेमोक्र्याटहरूले चाँडै नै कांग्रेस नियन्त्रण गर्ने हुनाले कार्यकारीहरूले आफ्नो स्थितिमा पुनर्विचार गरिरहेका छन्। जेन्सेन हुआङको हालैको सेनेट भारि सोधपुछले प्रमुख प्रविधि कम्पनीहरूका लागि आगामी दिनहरू कठिन हुने संकेत गरेको हुन सक्छ।",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6706288ddad515d334dce7fbcadbe2f798efb32f6ecc337f69fe30dc73418ae1",
-      "source_title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "जेन्सेन हुआङमाथिको सेनेटको कडा सोधपुछले ठूला प्रविधि कम्पनीहरूको भविष्यको संकेत गर्न सक्छ",
-      "summary_ne": "बिग टेकले ट्रम्पका रिपब्लिकनहरूसँग गठबन्धन गरेको छ, तर डेमोक्र्याटहरूले चाँडै नै कांग्रेस नियन्त्रण गर्ने हुनाले कार्यकारीहरूले आफ्नो स्थितिमा पुनर्विचार गरिरहेका छन्। जेन्सेन हुआङको हालैको सेनेट भारि सोधपुछले प्रमुख प्रविधि कम्पनीहरूका लागि आगामी दिनहरू कठिन हुने संकेत गरेको हुन सक्छ।",
-      "hot_since": "2026-12-06T10:25:21.358296+00:00"
-    },
-    {
-      "id": "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
-      "created_at": "2026-12-06T09:15:25.737431+00:00",
-      "category": "tech",
-      "headline": "Microsoft AI Announces MAI Transcribe 2.5 Speech Recognition",
-      "summary": "माइक्रोसफ्ट एआईले वाक् पहिचान प्रविधिमा नयाँ विकासको रूपमा एमएआई ट्रान्सक्राइब २.५ सार्वजनिक गरेको छ। यस प्रणालीका क्षमताहरू र विशेषताहरूका बारेमा थप विवरणहरू माइक्रोसफ्ट एआईको आधिकारिक समाचार च्यानलमार्फत साझा गरिएको छ।",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
-      "source_title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T09:15:25.737431+00:00",
-      "headline_ne": "माइक्रोसफ्ट एआईद्वारा 'एमएआई ट्रान्सक्राइब २.५' स्पिच रिकग्निसन सार्वजनिक",
-      "summary_ne": "माइक्रोसफ्ट एआईले वाक् पहिचान प्रविधिमा नयाँ विकासको रूपमा एमएआई ट्रान्सक्राइब २.५ सार्वजनिक गरेको छ। यस प्रणालीका क्षमताहरू र विशेषताहरूका बारेमा थप विवरणहरू माइक्रोसफ्ट एआईको आधिकारिक समाचार च्यानलमार्फत साझा गरिएको छ।"
     }
   ]
 }
