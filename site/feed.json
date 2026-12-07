@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T15:16:27.297883+00:00",
+  "updated": "2026-12-07T15:25:24.677033+00:00",
   "posts": [
+    {
+      "id": "57b2de83509371fb1cce9138bc10433ecf6aa8987c36c87d66ce0e154d5332d4",
+      "created_at": "2026-12-07T15:25:24.677033+00:00",
+      "category": "tech",
+      "headline": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
+      "summary": "If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/airpodssony.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=57b2de83509371fb1cce9138bc10433ecf6aa8987c36c87d66ce0e154d5332d4",
+      "source_title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "33eba3a2e2ef5bf7d038dec359ff6de8c7dd6cf19749054de8f27e979fcae251",
       "created_at": "2026-12-07T15:16:27.297883+00:00",
@@ -223,10 +237,11 @@
       "image": "https://kotaku.com/app/uploads/2026/12/Games-Without-AI-official-logo-on-official-Steam-store-background-1280x720.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=3303854a7ca56bea77dfa5fbc46cb9ef7fc57c9a94f25331d575c840141a8c2b",
       "source_title": "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "स्टीम इभेन्ट ‘गेम्स विथआउट एआई’ को प्रचार सामग्रीमा कृत्रिम बौद्धिकता (एआई) प्रयोग गरेको आरोप",
-      "summary_ne": "मानव-निर्मित खेलहरूको उत्सव मनाउने तेस्रो-पक्षीय स्टीम इभेन्टले आफ्नो प्रचारप्रसारसम्बन्धी न्युजलेटरहरू बनाउन जेनेरेटिभ एआई प्रयोग गरेको रिपोर्ट आएपछि यसको इन्डी डेभलपर्सहरूले आलोचना गरेका छन्।"
+      "summary_ne": "मानव-निर्मित खेलहरूको उत्सव मनाउने तेस्रो-पक्षीय स्टीम इभेन्टले आफ्नो प्रचारप्रसारसम्बन्धी न्युजलेटरहरू बनाउन जेनेरेटिभ एआई प्रयोग गरेको रिपोर्ट आएपछि यसको इन्डी डेभलपर्सहरूले आलोचना गरेका छन्।",
+      "hot_since": "2026-12-07T15:25:20.837581+00:00"
     },
     {
       "id": "678ecfbded55851f8180882c24923a643c15cc7a6c1793548f13530e853b7452",
@@ -2421,23 +2436,6 @@
       "hot": false,
       "headline_ne": "धनकुटामा भएको सडक दुर्घटनामा एकजनाको मृत्यु, अर्को एक घाइते",
       "summary_ne": "धनकुटा: धनकुटाको साँगुरीगढी गाउँपालिका-१ स्थित भगुवा खोलामा पार्क गरिएको ट्रकमा मोटरसाइकल ठोक्किँदा एकजनाको मृत्यु भएको छ भने अर्का एक घाइते भएका छन्। प्रहरीका अनुसार लाबरबोटेबाट फलामेटरतर्फ जाँदै गरेको प्रदेश १-०२-०४० प ६४६० नम्बरको मोटरसाइकल दुर्घटनामा परेको हो।"
-    },
-    {
-      "id": "4836e2ca5c9b0bb9878038083250a7559a4d8b4dd9bee6218eee99bdbe49b65a",
-      "created_at": "2026-12-06T07:25:23.934532+00:00",
-      "category": "entertainment",
-      "headline": "Kate McKinnon Surprises 'SNL' Cold Open as Elizabeth Warren",
-      "summary": "एनभिडियाका सीईओ जेन्सेन हुआङको विवादास्पद कङ्गेसनल सुनुवाइमा आधारित 'सटरडे नाइट लाइभ' को ओपनिङमा केट मकिन्ननले एलिजाबेथ वारेनको रूपमा आश्चर्यजनक पुनरागमन गरिन्। बोवेन याङले उक्त कार्यक्रममा टेक अर्बपति जेन्सेन हुआङको भूमिका फेري दोहोर्याए।",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/VS-Peacock-SNLAmandaSeyfried-Peacock-10048.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4836e2ca5c9b0bb9878038083250a7559a4d8b4dd9bee6218eee99bdbe49b65a",
-      "source_title": "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T07:25:23.934532+00:00",
-      "headline_ne": "केट मकिन्नन एलिजाबेथ वारेнको रूपमा 'SNL' को कोल्ड ओपनमा अचानक उपस्थित",
-      "summary_ne": "एनभिडियाका सीईओ जेन्सेन हुआङको विवादास्पद कङ्गेसनल सुनुवाइमा आधारित 'सटरडे नाइट लाइभ' को ओपनिङमा केट मकिन्ननले एलिजाबेथ वारेनको रूपमा आश्चर्यजनक पुनरागमन गरिन्। बोवेन याङले उक्त कार्यक्रममा टेक अर्बपति जेन्सेन हुआङको भूमिका फेري दोहोर्याए।"
     }
   ]
 }
