@@ -1894,10 +1894,11 @@
     "1094402e09fb934b79fb87a180aef909633c278dad078837f2503c76ae5fb90f",
     "f7482e45ea30668ed519af5352d5b89325fc7c054c284724150f30f4e3201a40",
     "5268ae08365349fafb35ad3ed1e32b34a5e856bea3d2f0c5c7fb971c73fcdc2f",
-    "76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf"
+    "76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf",
+    "0869afbaee90b47b97adb72c77746e0f1ba29b1bd6fc1f2cc67fa439c745e596",
+    "2b0dfa0ba9a2a72b36eae44c537766a9009065a82d9a7d2e5a7d02ec253d5fc7"
   ],
   "titles": [
-    "Chris Columbus Says J.K. Rowling’s Anti-Trans Activism Has “Slightly Tainted” His Harry Potter Memories",
     "Long-term stewardship: the overlooked key to nature recovery",
     "Why saving nature takes more than conservation",
     "Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park",
@@ -2196,11 +2197,12 @@
     "Himalaya Airlines to launch direct flights between Kathmandu and Sharjah",
     "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
     "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-    "Tax rises force distilleries to change how they work"
+    "Tax rises force distilleries to change how they work",
+    "Golden Globes Nominations 2027 (Updating Live)"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 10,
+      "entertainment": 11,
       "nepal": 10,
       "gaming": 10,
       "music": 4,
@@ -2211,6 +2213,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 94
+    "calls": 95
   }
 }
