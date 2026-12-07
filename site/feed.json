@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T13:30:35.074443+00:00",
+  "updated": "2026-12-07T13:55:26.568242+00:00",
   "posts": [
+    {
+      "id": "0125536a0cb239cf32a0329e4094ae8b1d42c6a61d92ee174c8ef157d1fb0797",
+      "created_at": "2026-12-07T13:55:26.568242+00:00",
+      "category": "tech",
+      "headline": "TeamViewer Security Bulletin Details RCE Exploit",
+      "summary": "TeamViewer has published a security bulletin addressing a remote code execution exploit. Users can review the advisory on the official TeamViewer trust center website.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0125536a0cb239cf32a0329e4094ae8b1d42c6a61d92ee174c8ef157d1fb0797",
+      "headline_ne": "टिमभ्युअरमा आरसीई एक्स्प्लोइट पत्ता लाग्यो",
+      "summary_ne": "टिमभ्युअरले रिमोट कोड एक्स्प्लोइट सम्बन्धी समस्या समाधान गर्न एक सुरक्षा बुलेटिन जारी गरेको छ। प्रयोगकर्ताहरूले आधिकारिक टिमभ्युअर ट्रस्ट सेन्टर वेबसाइटमा गएर यससम्बन्धी जानकारी हेर्न सक्नेछन्।",
+      "source_title": "RCE Exploit in TeamViewer",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-07T13:55:26.568242+00:00"
+    },
     {
       "id": "f3ed2b6f37c9a489f2dbde78a778e898d454ab0929bd8cd16198bb51d182610d",
       "created_at": "2026-12-07T13:30:35.074443+00:00",
@@ -882,10 +899,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/power-rangers-battle-for-the-grid.webp",
       "post_url": "https://tech.susantgyawali.com.np/?slug=1fece4edc46313773a7b52ded1418e7e7f039da732f072f422cd3289d9fb10b2",
       "source_title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "पावर रेन्जरको सन् २०१९ को फाइटिंग गेम यसै महिना अफलाइन हुँदैछ",
-      "summary_ne": "पावर रेन्जरस्: ब्याटल फर द ग्रिड (Power Rangers: Battle for the Grid) लाई स्टोरबाट हटााइएको छ र यसका सर्भरहरू पनि छिट्टै अफलाइन हुनेछन्।"
+      "summary_ne": "पावर रेन्जरस्: ब्याटल फर द ग्रिड (Power Rangers: Battle for the Grid) लाई स्टोरबाट हटााइएको छ र यसका सर्भरहरू पनि छिट्टै अफलाइन हुनेछन्।",
+      "hot_since": "2026-12-07T13:55:19.640566+00:00"
     },
     {
       "id": "a677ba5900d56ab68f90352b7114ada377aef7e3c231e5b840c0696b6dd801dd",
@@ -2433,23 +2451,6 @@
       "hot": false,
       "headline_ne": "आर्थिक डाइजेस्ट: नेपालको व्यावसायिक समाचारको एक झलक",
       "summary_ne": "काठमाडौँ: इकोनोमिक डाइजेस्टले नेपालका प्रमुख व्यावसायिक गतिविधिहरूको संक्षिप्त तर विस्तृत सार स्पष्ट र सुलभ ढङ्गले प्रस्तुत गर्दछ। नेपालका हालका घटनाक्रमहरूले सरकारी सुधारका प्रयासहरू, सतर्क आर्थिक गतिविधि र उदीयमान..."
-    },
-    {
-      "id": "bd92f31afd24dccedb35cd1a7e0fffcfc841f13b6c75f3d85524866f5963647e",
-      "created_at": "2026-12-06T02:40:47.261094+00:00",
-      "category": "entertainment",
-      "headline": "Amanda Seyfried to Make SNL Hosting Debut After Turning It Down",
-      "summary": "Amanda Seyfried is set to host \"Saturday Night Live\" for the first time. The actress previously turned down the show multiple times because live television is one of her biggest fears.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304078472.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bd92f31afd24dccedb35cd1a7e0fffcfc841f13b6c75f3d85524866f5963647e",
-      "headline_ne": "अमान्डा सेफ्रेडले अस्वीकार गर्दै आएको 'एसएनएल' कार्यक्रममा पहिलोपटक होस्ट गर्ने",
-      "summary_ne": "अमान्ड सेफ्रेडले पहिलो पटक 'सटरडे नाइट लाइभ' को होस्ट गर्ने भएकी छिन्। प्रत्यक्ष प्रसारण हुने टेलिभिजनसँगको डरका कारण उनले यसअघि धेरै पटक यो प्रस्ताव अस्वीकार गरेकी थिइन्।",
-      "source_title": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-06T06:40:22.481274+00:00"
     }
   ]
 }

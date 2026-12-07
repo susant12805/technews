@@ -1,0 +1,17 @@
+{
+  "id": "0125536a0cb239cf32a0329e4094ae8b1d42c6a61d92ee174c8ef157d1fb0797",
+  "created_at": "2026-12-07T13:55:26.568242+00:00",
+  "category": "tech",
+  "headline": "TeamViewer Security Bulletin Details RCE Exploit",
+  "summary": "TeamViewer has published a security bulletin addressing a remote code execution exploit. Users can review the advisory on the official TeamViewer trust center website.",
+  "source_name": "Hacker News: Front Page",
+  "source_url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+  "image": null,
+  "post_url": "https://tech.susantgyawali.com.np/?slug=0125536a0cb239cf32a0329e4094ae8b1d42c6a61d92ee174c8ef157d1fb0797",
+  "headline_ne": "टिमभ्युअरमा आरसीई एक्स्प्लोइट पत्ता लाग्यो",
+  "summary_ne": "टिमभ्युअरले रिमोट कोड एक्स्प्लोइट सम्बन्धी समस्या समाधान गर्न एक सुरक्षा बुलेटिन जारी गरेको छ। प्रयोगकर्ताहरूले आधिकारिक टिमभ्युअर ट्रस्ट सेन्टर वेबसाइटमा गएर यससम्बन्धी जानकारी हेर्न सक्नेछन्।",
+  "source_title": "RCE Exploit in TeamViewer",
+  "trend": 3,
+  "hot": true,
+  "hot_since": "2026-12-07T13:55:26.568242+00:00"
+}

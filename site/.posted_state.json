@@ -1948,10 +1948,10 @@
     "b7962cd6f9156107d5c8122b92c267587eb964743e2cb5eab3e3dd447263b55b",
     "ba260f5e661c5c14249c30de30b2171e7443ef48952339da2b6c19e702324bf3",
     "16aceb3ebdbcc4e55d3f0435eee0e69eab122f2b4f2432f9331c3fa5044e88f7",
-    "57cf73deed123ccdba8323c0cd5a994fd682b3abdc05834f741a3bbf6a9656c7"
+    "57cf73deed123ccdba8323c0cd5a994fd682b3abdc05834f741a3bbf6a9656c7",
+    "0125536a0cb239cf32a0329e4094ae8b1d42c6a61d92ee174c8ef157d1fb0797"
   ],
   "titles": [
-    "NEA decides to provide jobs to families of Gen Z movement martyrs",
     "Wall Street to launch all-night share trading",
     "Expanding AI access for California’s public servants",
     "The Distillers Unveil First Album in 24 Years",
@@ -2250,7 +2250,8 @@
     "New York Times to Buy Letterboxd for $330 Million",
     "Taylor Swift Nominated for a Golden Globe: Will the 5th Time Be the Charm?",
     "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material",
-    "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth"
+    "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+    "RCE Exploit in TeamViewer"
   ],
   "daily": {
     "2026-12-07": {
@@ -2259,13 +2260,13 @@
       "gaming": 13,
       "music": 8,
       "business": 7,
-      "tech": 6,
+      "tech": 7,
       "science": 5,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 124
+    "calls": 125
   }
 }
