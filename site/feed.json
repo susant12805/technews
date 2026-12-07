@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=3625e9eafdbd3616bc9b95b02bcccbadcd496a9cf717c1f51f3462968482aed0",
       "source_title": "Nepali scientist cited for flood research",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "नेपाली वैज्ञानिक बाढीसम्बन्धी अनुसन्धानका लागि सम्मानित",
+      "summary_ne": "प्रतिष्ठित जर्नल नेचरले सन् २०२६ मा विज्ञानको क्षेत्रमा प्रभाव पार्ने १० जनाभित्र मोहनबहादुर चन्दलाई पनि सूचीकृत गरेको छ।"
     },
     {
       "id": "835bd0d340bbe533af0e097a8bcd448f7b9a27784dd93468bd79ccc386ef7157",
@@ -92,8 +94,9 @@
       "headline_ne": "एनभिडिया, माइक्रोसफ्ट र ओपनएआईद्वारा नयाँ एआई अन्तरसञ्चालन पहललाई समर्थन",
       "summary_ne": "ओपनएआई, एनभिडिया, माइक्रोसफ्ट र नोसनले विभिन्न प्लेटफर्महरूमा एआई एजेन्टहरूलाई जोड्ने नयाँ पहललाई समर्थन गरेका छन्। यी कम्पनीहरूले सोमबार एआई एजेन्टहरूबीच सीप, प्लगइन र निर्देशनहरू साझा गर्न अन्तरसञ्चालनयोग्य कन्टेक्स्ट मापदण्डहरू अपनाउने घोषणा गरेका छन्।",
       "source_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-07T19:40:24.642095+00:00"
     },
     {
       "id": "bd91ac780a8851badc922a5233c28e51d52bd8ac03499ff6f83f7762458b860e",
