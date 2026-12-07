@@ -2088,10 +2088,10 @@
     "89067e44c07bcab36ab9caaf4e542dce3d6f0bd57a90dd007f4b05ea7db42c46",
     "413914c438e9a3cee8e503fb12dda03a8bd00de93cf438faad1e832da9b16f72",
     "c0922a344408869ae367310d16b3fa6a9c5c0db1ba4b82aaee13293d59437a7a",
-    "9278eded6b287ae991591036be25c324e7fdb42799cf17044b274f45a738e55e"
+    "9278eded6b287ae991591036be25c324e7fdb42799cf17044b274f45a738e55e",
+    "4bd4e12af03766f1d3b46111ad2a099d418d297f877fccee33ededca71cbf4ed"
   ],
   "titles": [
-    "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
     "Marvel's Digital App is Officially Shutting Down in 2026",
     "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
     "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
@@ -2390,7 +2390,8 @@
     "Songwriters’ Future Compensation Is on the Line. They Can’t Afford to Sit This One Out (Guest Column)",
     "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
     "Deuba faction’s NC convention closed session scheduled for Tuesday",
-    "UK social media ban for under-16s to start on 26 May"
+    "UK social media ban for under-16s to start on 26 May",
+    "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
   ],
   "daily": {
     "2026-12-07": {
@@ -2399,13 +2400,13 @@
       "gaming": 20,
       "music": 20,
       "business": 9,
-      "tech": 17,
+      "tech": 18,
       "science": 20,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 199
+    "calls": 200
   }
 }

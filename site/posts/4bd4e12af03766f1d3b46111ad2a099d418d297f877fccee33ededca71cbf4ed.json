@@ -1,0 +1,15 @@
+{
+  "id": "4bd4e12af03766f1d3b46111ad2a099d418d297f877fccee33ededca71cbf4ed",
+  "created_at": "2026-12-07T22:55:26.143047+00:00",
+  "category": "tech",
+  "headline": "Linux kernels since version 4.11 vulnerable to TCP port hijacking",
+  "summary": "भर्जन ४.११ देखिका लिनक्स कर्नेलहरूमा अनाधिकृत प्रयोगकर्ताहरूले टीसीपी पोर्टहरू हाइज्याक गर्न सक्ने पत्ता लागेको छ। ओएस-सिक्युरिटी मेलिङ लिस्टमा जारी गरिएको विवरणमा यो सुरक्षा कमजोरीको खुलासा गरिएको हो।",
+  "source_name": "Hacker News: Front Page",
+  "source_url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+  "image": null,
+  "post_url": "https://tech.susantgyawali.com.np/?slug=4bd4e12af03766f1d3b46111ad2a099d418d297f877fccee33ededca71cbf4ed",
+  "source_title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+  "trend": 3,
+  "hot": true,
+  "hot_since": "2026-12-07T22:55:26.143047+00:00"
+}
