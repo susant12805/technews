@@ -2085,10 +2085,11 @@
     "e390ef3394949ae971f2334a95383021370b70e1f707d33bc0fd79181c9fb1ab",
     "896a64a0686bcd721020b5ef99fa5f28783ff667619879da6899673699bf7832",
     "4b8f78ffde3403ce74dca3b0cbf8ada02c7f223af27b383bebd71b7efd4ab9c6",
-    "89067e44c07bcab36ab9caaf4e542dce3d6f0bd57a90dd007f4b05ea7db42c46"
+    "89067e44c07bcab36ab9caaf4e542dce3d6f0bd57a90dd007f4b05ea7db42c46",
+    "413914c438e9a3cee8e503fb12dda03a8bd00de93cf438faad1e832da9b16f72",
+    "c0922a344408869ae367310d16b3fa6a9c5c0db1ba4b82aaee13293d59437a7a"
   ],
   "titles": [
-    "Nepal Rastra Bank fixes foreign exchange rates for today",
     "YouTube Demonetizes AI Music, Launches Detection System for AI Deepfakes of Voices",
     "Marvel's Digital App is Officially Shutting Down in 2026",
     "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
@@ -2387,7 +2388,8 @@
     "Cindy Crawford Honors Late Son Presley Gerber With Emotional Message About Grief: “I Am Searching For Hope. I Can’t Imagine Ever Feeling Joy Again”",
     "Songwriters’ Future Compensation Is on the Line. They Can’t Afford to Sit This One Out (Guest Column)",
     "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-    "Deuba faction’s NC convention closed session scheduled for Tuesday"
+    "Deuba faction’s NC convention closed session scheduled for Tuesday",
+    "UK social media ban for under-16s to start on 26 May"
   ],
   "daily": {
     "2026-12-07": {
@@ -2395,7 +2397,7 @@
       "nepal": 20,
       "gaming": 20,
       "music": 20,
-      "business": 8,
+      "business": 9,
       "tech": 17,
       "science": 20,
       "ai": 6
@@ -2403,6 +2405,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 196
+    "calls": 197
   }
 }

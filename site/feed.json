@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T21:50:29.002812+00:00",
+  "updated": "2026-12-07T22:35:28.084572+00:00",
   "posts": [
+    {
+      "id": "413914c438e9a3cee8e503fb12dda03a8bd00de93cf438faad1e832da9b16f72",
+      "created_at": "2026-12-07T22:35:28.084572+00:00",
+      "category": "business",
+      "headline": "UK social media ban for under-16s to start on 26 May",
+      "summary": "The UK government's social media ban for children under 16 is scheduled to begin on 26 May. Approximately 200 services, including YouTube, Facebook, Instagram, Snapchat, and TikTok, are estimated to meet the criteria for the ban.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dea3/live/25731200-f25b-11f1-96a0-edd3735fea89.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=413914c438e9a3cee8e503fb12dda03a8bd00de93cf438faad1e832da9b16f72",
+      "headline_ne": "बेलायतमा १६ वर्ष मुनिका बालबालिकाका लागि सामाजिक सञ्जाल प्रतिबन्ध मे २६ देखि सुरु हुने",
+      "summary_ne": "बेलायत सरकारले १६ वर्ष मुनिका बालबालिकाका लागि ल्याएको सामाजिक सञ्जाल प्रतिबन्ध आगामी मे २६ देखि लागू हुने भएको छ। युट्युब, फेसबुक, इन्स्टाग्राम, स्न्यापक्याट र टिकटकसहित करिब २०० सेवाहरू यस प्रतिबन्धको मापदण्डभित्र पर्ने अनुमान गरिएको छ।",
+      "source_title": "UK social media ban for under-16s to start on 26 May",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "7ec263973db34e5206ee710e1079dddc957d66f60efbde92eed1585139b43e31",
       "created_at": "2026-12-07T21:50:29.002812+00:00",
@@ -2406,22 +2422,6 @@
       "headline_ne": "एप्पलले एआई एजेन्टहरूका लागि एप स्टोर निर्माण गर्न सक्ने",
       "summary_ne": "हामीलाई थाहा छ कि एप्पलले सिरिलाई पूर्ण रूपमा एजेन्टेड एआई च्याटबटमा रूपान्तरण गर्न दौड गरिरहेको छ र यसलाई तेस्रो-पक्ष सेवाहरूसँग एकीकृत गर्न काम गरिरहेको छ। ती तेस्रो-पक्ष एक्सटेन्सनहरूले एप स्टोरको छुट्टै खण्ड प्राप्त गर्न सक्ने अनुमान गरिएको थियो। तर ब्लुमबर्गका मार्क गुर्मनको पछिल्लो समाचार...",
       "hot_since": "2026-12-06T22:35:18.335049+00:00"
-    },
-    {
-      "id": "6bfb0a420910498200860e8837bb306b14247f5bb95ec3059b21f22f8a2d8a39",
-      "created_at": "2026-12-06T19:10:29.269154+00:00",
-      "category": "music",
-      "headline": "Ella Langley Discusses Mental Health and Breakout Year",
-      "summary": "Country singer Ella Langley reflected on her mental health and record-breaking breakout year during a recent television interview. The 'Choosin' Texas' singer discussed her success during an appearance on CBS Sunday Morning.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/country/ella-langley-mental-health-record-breaking-year-interview-1236396390/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6bfb0a420910498200860e8837bb306b14247f5bb95ec3059b21f22f8a2d8a39",
-      "headline_ne": "ella langley ले मानसिक स्वास्थ्य र आफ्नो सफलताको वर्षबारे कुरा गरिन्",
-      "summary_ne": "गायिका ella langley ले हालैको एक टेलिभिजन अन्तर्वार्तामा आफ्नो मानसिक स्वास्थ्य र कीर्तिमानी वर्षबारे समीक्षा गरिन्। 'choosin' texas' की गायिकाले cbs sunday morning मा आफ्नो सफलताको बारेमा कुरा गरेकी हुन्।",
-      "source_title": "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
