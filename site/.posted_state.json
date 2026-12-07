@@ -1826,13 +1826,13 @@
     "e97f8907cb0cc94ed48bf8739d0dd1c1ed8c4a36106707f3264ee15dcf02603d",
     "e096870190951bbba6a5b3c979c1da77e799cfcb8e0cd82ef0823b33982296f5",
     "cee941a3f8c0cddeabc71840fdd587433ce03a003bcdbb982d5bd403db585830",
-    "e298c5fdaa780e126332705768d7d8cba3b7ef94c0a184ecda97168364ab6f1e"
+    "e298c5fdaa780e126332705768d7d8cba3b7ef94c0a184ecda97168364ab6f1e",
+    "e734eea94b9ac7f59a0afe07edf97cd3e06123858eaa8f15644c2d8a77c04063",
+    "7438a9f64738861025649339e67fbb00770d0c88870e7e09fc0f4c1ddd7c4611",
+    "4cc2c22786c853df2cb0f592da99c223c32cf261e3b745333aeb32cbe3ed563b",
+    "4af5601978060cd7a4b8ed8806a6f5c1752656d4c349c583d9a6997818a5c061"
   ],
   "titles": [
-    "Gold price rises by Rs 1,300 per tola in Nepali market",
-    "Lana Del Rey Presents “Calico Christmas”",
-    "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
-    "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
     "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them",
     "Who are the winners and losers from the Scottish Budget?",
     "Govt prepares to revise milk prices",
@@ -2128,19 +2128,23 @@
     "Thousands gather at Pashupatinath",
     "EA's Football Future Looks a Lot like GTA Sports",
     "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About",
-    "Will more budget airlines go bankrupt and ticket prices go up?"
+    "Will more budget airlines go bankrupt and ticket prices go up?",
+    "Dodging rounds and ditching impulse buys – three ways to save in December",
+    "Leaders of four leftist parties set for 10-day China visit",
+    "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
+    "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 1,
-      "nepal": 1,
-      "gaming": 1,
+      "entertainment": 2,
+      "nepal": 2,
+      "gaming": 2,
       "music": 1,
-      "business": 1
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 10
+    "calls": 11
   }
 }
