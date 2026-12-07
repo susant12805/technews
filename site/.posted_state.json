@@ -1922,10 +1922,11 @@
     "36eb103e08f0e90d9f779316b48d110a44a0f9b2dd77a49bf36a9f908bc7da37",
     "b6f8b9b4e3280625be69e8383c80bb632bb10834c4174344452be361e1149c80",
     "f497c16c83c252cb592432bf61cd5b1c3584de8eee009562b60a271475e8a275",
-    "98e905e8fa6332bc5d0359bfd126bf1a2a55cab1a38e9e686d5daafb6ec7753f"
+    "98e905e8fa6332bc5d0359bfd126bf1a2a55cab1a38e9e686d5daafb6ec7753f",
+    "4d39d643ef98448b9266becbf24a1e2641358840c907995b0ded7b9f00f1cfe8",
+    "1157ce15155ee67a2c9cd7f8530e854781b6204cc98b36d4e74c110235095d87"
   ],
   "titles": [
-    "Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson",
     "Tim Cunningham, ‘Cheers’ Bar Patron, Dies at 80",
     "Xtreme Free Fire Nepal",
     "Dressmaker review",
@@ -2224,7 +2225,8 @@
     "The British Independent Film Awards: Mike Leigh, Bill Nighy & Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard",
     "Democracy has been hijacked: UML Chairman Oli",
     "Tesla and SpaceX give up on their mega merger",
-    "Elon Musk's Tesla and SpaceX call off merger talks"
+    "Elon Musk's Tesla and SpaceX call off merger talks",
+    "Welcome to the age of AI paranoia"
   ],
   "daily": {
     "2026-12-07": {
@@ -2233,13 +2235,13 @@
       "gaming": 12,
       "music": 5,
       "business": 7,
-      "tech": 3,
+      "tech": 4,
       "science": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 112
+    "calls": 113
   }
 }
