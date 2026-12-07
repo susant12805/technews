@@ -1896,7 +1896,9 @@
     "5268ae08365349fafb35ad3ed1e32b34a5e856bea3d2f0c5c7fb971c73fcdc2f",
     "76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf",
     "0869afbaee90b47b97adb72c77746e0f1ba29b1bd6fc1f2cc67fa439c745e596",
-    "2b0dfa0ba9a2a72b36eae44c537766a9009065a82d9a7d2e5a7d02ec253d5fc7"
+    "2b0dfa0ba9a2a72b36eae44c537766a9009065a82d9a7d2e5a7d02ec253d5fc7",
+    "b48d8634b120968ebcf4ebc44132601535d6834b732bacb6e51ecf606689a754",
+    "3cff02fb32828ddff7a40aeae399e1042eca18b6e3e44ab77e2c4d86490bfec2"
   ],
   "titles": [
     "Long-term stewardship: the overlooked key to nature recovery",
@@ -2213,6 +2215,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 95
+    "calls": 96
   }
 }
