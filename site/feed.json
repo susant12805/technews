@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T15:25:24.677033+00:00",
+  "updated": "2026-12-07T15:30:40.813004+00:00",
   "posts": [
+    {
+      "id": "4067c98e35a6fd835db9346caa1ccbf095dd810442012bc92de8a721e8059d5d",
+      "created_at": "2026-12-07T15:30:40.813004+00:00",
+      "category": "music",
+      "headline": "Taylor Swift and Travis Scott Among 2027 Golden Globe Nominees",
+      "summary": "सन् २०२७ को गोल्डेन ग्लोब पुरस्कारका लागि टेलर स्विफ्ट र ट्राभिस स्कट मनोनीत भएका छन्। अन्य संगीतकर्मी मनोनीत हुनेहरूमा डेमोन अल्बर्न, जेम्स ब्लेक र द डिसेम्बरिस्ट्सका कोलिन मेलय रहेका छन्।",
+      "source_name": "RSS: News",
+      "source_url": "https://pitchfork.com/story/golden-globes-2027-taylor-swift-travis-scott-damon-albarn-nominated/",
+      "image": "https://media.pitchfork.com/photos/6b16ce9eb799cf3baad1ddec/master/pass/golden-globes-music-2027.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4067c98e35a6fd835db9346caa1ccbf095dd810442012bc92de8a721e8059d5d",
+      "source_title": "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "57b2de83509371fb1cce9138bc10433ecf6aa8987c36c87d66ce0e154d5332d4",
       "created_at": "2026-12-07T15:25:24.677033+00:00",
@@ -2420,22 +2434,6 @@
       "hot": false,
       "headline_ne": "फोर्टनाइट इन्फिनाइट सिजन १ का सबै ब्याटल पास स्किनहरू",
       "summary_ne": "यहाँ फोर्टनाइट इन्फिनाइट सिजन १ का सबै ब्याटल पास स्किनहरू र शैलीहरूको सूची तथा ग्यालरीका साथै तिनीहरूलाई कसरी अनलक गर्ने भन्ने बारेमा जानकारी दिइएको छ।"
-    },
-    {
-      "id": "16799ecf7626b5278b0d193e5c1a8196a4bb34cfafbdce5614409ef253e7182b",
-      "created_at": "2026-12-06T07:25:23.938298+00:00",
-      "category": "nepal",
-      "headline": "One killed, another injured in Dhankuta road accident",
-      "summary": "DHANKUTA: One person died and another was injured when a motorcycle collided with a parked truck at Bhaguwa Khola in Sangurigadhi Rural Municipality-1, Dhankuta. According to police, the motorcycle (Province 1-02-040 Pa 6460), travelling from Labarbote towards Falametar along…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/06/578156/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2021/05/Accident-_-Truck-_-Bike-640x360.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=16799ecf7626b5278b0d193e5c1a8196a4bb34cfafbdce5614409ef253e7182b",
-      "source_title": "One killed, another injured in Dhankuta road accident",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "धनकुटामा भएको सडक दुर्घटनामा एकजनाको मृत्यु, अर्को एक घाइते",
-      "summary_ne": "धनकुटा: धनकुटाको साँगुरीगढी गाउँपालिका-१ स्थित भगुवा खोलामा पार्क गरिएको ट्रकमा मोटरसाइकल ठोक्किँदा एकजनाको मृत्यु भएको छ भने अर्का एक घाइते भएका छन्। प्रहरीका अनुसार लाबरबोटेबाट फलामेटरतर्फ जाँदै गरेको प्रदेश १-०२-०४० प ६४६० नम्बरको मोटरसाइकल दुर्घटनामा परेको हो।"
     }
   ]
 }
