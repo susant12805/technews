@@ -1967,11 +1967,11 @@
     "17ab762aa846b0c7e0bcc6136f568a0d05b192fe472ae2bae06860a10e6b14b2",
     "323529b1006e6a78187d4a7cbf4ff2873f2a0178a545224615b16f16beba33fe",
     "9679d78fb57713debc0dd6909417fdb957333264c2c1178973cd6ed1ae04b944",
-    "f52a1798fb63f174ac9718ce6a41c55003a07b74d4e7f48a004d711884898a2c"
+    "f52a1798fb63f174ac9718ce6a41c55003a07b74d4e7f48a004d711884898a2c",
+    "c03abcad8b56a0ffb067a9458680a505467d17567c41cabf692227122d3e9f1c",
+    "7781478bb8e55a9e6f4bc91f380b5ec6451b18a54d3a9a449266cc0a6363985c"
   ],
   "titles": [
-    "Nvidia shares plummet and US markets slide on ongoing AI concerns",
-    "Nature recovery needs urban biodiversity management",
     "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
     "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
     "7 New Albums You Should Listen to Now: Slayyyter, Rockie Rode, and More",
@@ -2269,22 +2269,24 @@
     "As New Fortnite Skins Slammed With AI Accusations, Tim Sweeney Says Tough Sh*t",
     "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
     "Nepal human rights film festival to screen 42 films from 31 countries",
-    "Fall Out Boy Scores Its Second Alternative Airplay No. 1 With ‘Aces’"
+    "Fall Out Boy Scores Its Second Alternative Airplay No. 1 With ‘Aces’",
+    "Jewel Announces 2027 “An Evening With Jewel” Acoustic Tour",
+    "Quantum and classical physics may not be that different, after all"
   ],
   "daily": {
     "2026-12-07": {
       "entertainment": 14,
       "nepal": 14,
       "gaming": 14,
-      "music": 10,
+      "music": 11,
       "business": 7,
       "tech": 8,
-      "science": 5,
+      "science": 6,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 133
+    "calls": 134
   }
 }
