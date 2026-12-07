@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T14:25:27.460270+00:00",
+  "updated": "2026-12-07T14:30:36.362191+00:00",
   "posts": [
+    {
+      "id": "c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
+      "created_at": "2026-12-07T14:30:36.362191+00:00",
+      "category": "tech",
+      "headline": "Tidal is kicking AI music off its streaming service",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
+      "source_title": "Tidal is kicking AI music off its streaming service",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "14c17d34474d04e6b5d5feeb4cdd84ddd77de1e6136f9ceee9c7380b6085ade4",
       "created_at": "2026-12-07T14:25:27.460270+00:00",
@@ -2439,22 +2453,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-06T03:50:27.850416+00:00"
-    },
-    {
-      "id": "bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4",
-      "created_at": "2026-12-06T02:40:47.264651+00:00",
-      "category": "gaming",
-      "headline": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
-      "summary": "A flawed, yet intriguing look at a timeless tale about good and evil.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/jekyll-and-hyde-gothic-horror-streaming-hbo-max/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/127721.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4",
-      "source_title": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "८५ वर्षपछि, इन्ग्रिड बर्गम्यानको गोथिक थ्रिलर उत्कृष्ट कृति स्ट्रिमिङमा हेर्नका लागि प्रतीक्षामा",
-      "summary_ne": "राम्रो र नराम्रोको कालजयी कथामाथिको एक त्रुटिपूर्ण तर चाखलाग्दो प्रस्तुति।"
     }
   ]
 }
