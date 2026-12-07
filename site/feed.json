@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T18:15:30.823816+00:00",
+  "updated": "2026-12-07T18:30:35.320528+00:00",
   "posts": [
+    {
+      "id": "f3ce020785b14be694deb896754ce69ae51c430d7d00c974e8817f5310e83168",
+      "created_at": "2026-12-07T18:30:35.320528+00:00",
+      "category": "tech",
+      "headline": "Nvidia, Microsoft, and OpenAI Back New AI Interoperability Initiative",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative to connect AI agents across different platforms. The companies announced Monday that they will adopt Interoperable Context standards to share skills, plugins, and instructions between AI agents.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f3ce020785b14be694deb896754ce69ae51c430d7d00c974e8817f5310e83168",
+      "headline_ne": "एनभिडिया, माइक्रोसफ्ट र ओपनएआईद्वारा नयाँ एआई अन्तरसञ्चालन पहललाई समर्थन",
+      "summary_ne": "ओपनएआई, एनभिडिया, माइक्रोसफ्ट र नोसनले विभिन्न प्लेटफर्महरूमा एआई एजेन्टहरूलाई जोड्ने नयाँ पहललाई समर्थन गरेका छन्। यी कम्पनीहरूले सोमबार एआई एजेन्टहरूबीच सीप, प्लगइन र निर्देशनहरू साझा गर्न अन्तरसञ्चालनयोग्य कन्टेक्स्ट मापदण्डहरू अपनाउने घोषणा गरेका छन्।",
+      "source_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "bd91ac780a8851badc922a5233c28e51d52bd8ac03499ff6f83f7762458b860e",
       "created_at": "2026-12-07T18:15:30.823816+00:00",
@@ -2398,22 +2414,6 @@
       "headline_ne": "बेटेस्डाले मरणोपरान्त जीवन बाँचिरहेका एक प्रशंसकलाई ‘द Elder Scrolls ६’ सुरुवातमै खेल्ने अवसर दिएको छ",
       "summary_ne": "‘द Elder Scrolls VI: Sentinel’ पहिले नै खेल्न पाएका ती प्रशंसकले भनेका छन् कि बेटेस्डाले उनीहरूले बनाइरहेका सामग्रीहरूलाई वास्तवमै गर्व र माया गर्छन्",
       "hot_since": "2026-12-06T22:45:21.089918+00:00"
-    },
-    {
-      "id": "823c68f7516a66aa9233b204b94cb9383fdcc3a0670886d793d01b441ed5bccf",
-      "created_at": "2026-12-06T14:40:26.823561+00:00",
-      "category": "nepal",
-      "headline": "Nepali and Qatari Ministers Discuss Migrant Worker Welfare in Doha",
-      "summary": "Minister for Foreign Affairs Shisir Khanal met with Qatar's Minister of Labour, Dr. Ali bin Saeed bin Samikh Al Marri, in Doha on Sunday. The discussion centered on strengthening bilateral cooperation in the labour sector and protecting the rights of Nepali migrant workers.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/06/578248/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Shishir-Khanal-Ali-bin-Saeed-bin-Samikh-Al-Marri-e1796565741466-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=823c68f7516a66aa9233b204b94cb9383fdcc3a0670886d793d01b441ed5bccf",
-      "headline_ne": "नेपाली र कतारी मन्त्रीबीच दोहामा श्रमिकको कल्याणबारे छलफल",
-      "summary_ne": "परराष्ट्रमन्त्री शिशिर खनालले आइतबार दोहामा कतारका श्रममन्त्री डा. अली बिन सईद बिन समिख अल मर्रीसँग भेटवार्ता गर्नुभएको छ। भेटवार्ता श्रम क्षेत्रमा द्विपक्षीय सहयोग सुदृढ गर्ने र नेपाली श्रमिकहरूको अधिकार तथा कल्याणको रक्षा गर्ने विषयमा केन्द्रित थियो।",
-      "source_title": "Minister Khanal, Qatari Labour Minister discuss welfare of Nepali workers",
-      "trend": 2,
-      "hot": false
     }
   ]
 }
