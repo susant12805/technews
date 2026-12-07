@@ -1876,7 +1876,8 @@
     "e0281b6d69fd2cb9fa81b59e07ad17318106769b0a79a384e527e57ade8d3fea",
     "8d7f31f94f95664f5e873ba93ea9647059d948dba757e47d83c90b25441075e5",
     "2b86eb03adb3bd838062b4dcc79916dc26d3865ab6ae03ad1ee7a54c1735acb2",
-    "d13b91ca876e5f6c83fc8abfc44c89a8497c899235206f3dd771a029a99ca7d2"
+    "d13b91ca876e5f6c83fc8abfc44c89a8497c899235206f3dd771a029a99ca7d2",
+    "10459c1a0e32a6ab8241d1f700165da9da0398db4a9bfc1ff0136958e7ba0d08"
   ],
   "titles": [
     "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
@@ -2193,6 +2194,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 76
+    "calls": 77
   }
 }
