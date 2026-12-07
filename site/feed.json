@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-07T21:00:49.807621+00:00",
+  "updated": "2026-12-07T21:05:40.180700+00:00",
   "posts": [
+    {
+      "id": "77db0062e1d694d3b9506500aa6d61c7d616c23bf9fc73375a837081d6dca401",
+      "created_at": "2026-12-07T21:05:40.180700+00:00",
+      "category": "science",
+      "headline": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg?w=1536&#038;h=1080&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=77db0062e1d694d3b9506500aa6d61c7d616c23bf9fc73375a837081d6dca401",
+      "source_title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "5c7a7090ac158ae70928530584b04c317d13205346db3fc4698835dc7dc16d5a",
+      "created_at": "2026-12-07T21:05:40.179282+00:00",
+      "category": "science",
+      "headline": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1280&#038;h=867&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5c7a7090ac158ae70928530584b04c317d13205346db3fc4698835dc7dc16d5a",
+      "source_title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "eedea1ef6fbd60262bbc1589358fc5ea1d49847bf9b6ee9021d813cdab318e35",
       "created_at": "2026-12-07T21:00:49.807621+00:00",
@@ -2390,39 +2418,6 @@
       "headline_ne": "ड्रिकको ‘फोर्टनाइट’ कन्सर्टले रेकर्डब्रेक वैश्विक सहभागितासहित रच्यो इतिहास",
       "summary_ne": "र्याप स्टारले डिसेम्बर ५ मा खेलको 'आउट अफ टाइम' इभेन्टमा मुख्य प्रस्तुति दिएका थिए।",
       "hot_since": "2026-12-07T08:00:33.104758+00:00"
-    },
-    {
-      "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
-      "created_at": "2026-12-06T17:10:36.402700+00:00",
-      "category": "tech",
-      "headline": "Tencent solves 65 unsolved math problems using open-weight models",
-      "summary": "Tencent has successfully solved 65 previously unsolved math problems using open-weight models and traces. The research details and findings have been published on their research platform.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
-      "headline_ne": "टेन्सेन्टले खुला-तौल मोडेलहरू प्रयोग गरेर ६५ वटा गणितीय समस्याहरू समाधान गर्यो",
-      "summary_ne": "टेन्सेन्टले खुला-तौल मोडेल र ट्रेसहरूको प्रयोग गरेर यसअघि समाधान नभएका ६५ वटा गणितीय समस्याहरू सफलतापूर्वक समाधान गरेको छ। यससम्बन्धी अनुसन्धान र विवरणहरू उनीहरूको प्लेटफर्ममा प्रकाशित गरिएको छ।",
-      "source_title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T17:10:36.402700+00:00"
-    },
-    {
-      "id": "ab7d0c8fededd9f63a5b9495fb83bfc6d37d9bd20c82e8f826341dd984d55641",
-      "created_at": "2026-12-06T17:05:24.528115+00:00",
-      "category": "entertainment",
-      "headline": "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
-      "summary": "As he brings his greedy megachurch pastor character to Netflix in Collect & Praise, Druski is backing up his comedic portrayal with some receipts. The viral comedian, who stars as Pastor Dru in the semi-scripted comedy series, took to social media with a comparison showing that…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/0X5A9206_R.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ab7d0c8fededd9f63a5b9495fb83bfc6d37d9bd20c82e8f826341dd984d55641",
-      "source_title": "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ड्रुस्किले खुलासा गरे ‘कलेक्ट एण्ड प्रेज’ मा उनको भूमिकालाई प्रेरित गर्ने वास्तविक जीवनका निर्लज्ज पादरीहरू: “मैले जे देखें, त्यस्तै भनें”",
-      "summary_ne": "आफ्नो लोभी मेगाचर्च पादरीको पात्रलाई नेटफ्लिक्समा ‘कलेक्ट एण्ड प्रेज’ मार्फत ल्याउँदै गर्दा, कमेडियन ड्रुस्किले आफ्नो यो हाँस्यप्रधान प्रस्तुतिलाई वास्तविक प्रमाणसहित पुष्टि गरेका छन्। अर्ध-स्क्रिप्टेड हास्य सिरिजमा ‘पाष्टर ड्रु’ को भूमिका निर्वाह गर्ने भाइरल कमेडियनले सामाजिक सञ्जालमा तुलनात्मक भिडियो साझा गर्दै..."
     }
   ]
 }

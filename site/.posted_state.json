@@ -2058,11 +2058,12 @@
     "7716370b0cf2af801ca9f03a9e3ef366973bf0c41337ee3b10b3fa18061adc63",
     "72edb7483c9e07310a578b37c2eed3e5e7523670714c12d56674ba45b81857bf",
     "d0ebec0ee09cf0e8e052b077f14b625c00665a1ec996b6dbd71edfb164a2c75e",
-    "eedea1ef6fbd60262bbc1589358fc5ea1d49847bf9b6ee9021d813cdab318e35"
+    "eedea1ef6fbd60262bbc1589358fc5ea1d49847bf9b6ee9021d813cdab318e35",
+    "5c7a7090ac158ae70928530584b04c317d13205346db3fc4698835dc7dc16d5a",
+    "77db0062e1d694d3b9506500aa6d61c7d616c23bf9fc73375a837081d6dca401",
+    "3e179afb1d3e22f82cd64d1b7f3c8e9fc910f3811bf14c45250a9e04ebe0a7dd"
   ],
   "titles": [
-    "Process underway to include Namobuddha on UNESCO World Heritage List",
-    "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
     "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
     "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
@@ -2360,7 +2361,9 @@
     "Preparations for Infrastructure Investment Conference near final stage",
     "The Roman space telescope has released astounding first images",
     "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-    "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole"
+    "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+    "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+    "In Single New Image, NASA’s Roman Captures Galaxy in Flux"
   ],
   "daily": {
     "2026-12-07": {
@@ -2370,12 +2373,12 @@
       "music": 19,
       "business": 8,
       "tech": 16,
-      "science": 16,
+      "science": 18,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 184
+    "calls": 185
   }
 }
