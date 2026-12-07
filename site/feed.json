@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T18:30:35.320528+00:00",
+  "updated": "2026-12-07T18:50:31.721861+00:00",
   "posts": [
+    {
+      "id": "8357303e61c7e7711d5b6433b558376aa953f870e86af388b1b2afd6514b34e7",
+      "created_at": "2026-12-07T18:50:31.721861+00:00",
+      "category": "ai",
+      "headline": "AI’s Cryptography Scare Highlights Ongoing Communication Challenges",
+      "summary": "कृत्रिम बौद्धिकता र क्रिप्टोग्राफीका बारेमा हालै देखिएका चिन्ताहरूले कायम रहने सम्भावना रहेको एक महत्त्वपूर्ण सञ्चार समस्यालाई उजागर गरेका छन्। जब क्रिप्टोग्राफीले राम्ररी काम गर्छ, यसले बैंक विवरण र राज्यका गोप्य सूचनाजस्ता संवेदनशील डेटालाई जटिल गणितीय विधिमार्फत सुरक्षित रूपमा लुकाउँछ।",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8357303e61c7e7711d5b6433b558376aa953f870e86af388b1b2afd6514b34e7",
+      "source_title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f3ce020785b14be694deb896754ce69ae51c430d7d00c974e8817f5310e83168",
       "created_at": "2026-12-07T18:30:35.320528+00:00",
@@ -811,8 +825,9 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/FOLDABLE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=010fcc3a6476ac448c810d919f139a184971ac48e1413e03f11d63b489a3b7b2",
       "source_title": "2026 was the make-or-break year for foldable phones",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-07T18:50:23.713986+00:00"
     },
     {
       "id": "e4cc008f77f93d161f20a9e120a2d7fda3e313e5bad3b2e1abc864b201b26dbe",
@@ -2402,23 +2417,6 @@
       "headline_ne": "रोकीको भेट रोकी, सिल्भेस्टर स्टालोन र एन्थोनी इपोलिटोले गरे आजको समयमा किन यो फिल्म बन्न सक्दैन भन्ने विषयमा कुराकानी",
       "summary_ne": "यो अन्तर्वार्ता भेराइटी र सीएनएनको 'एक्टर्स अन एक्टर्स' शृङ्खलाको अंश हो। पूरा भिडियो अन्तर्वार्ता CNN.com/Watch (वा CNN एप) र भेराइटीको युट्युब च्यानलमा हेर्न सक्नुहुन्छ। पिटर फेरेलीद्वारा निर्देशित जीवनीमा आधारित नाटक 'आई प्ले रोकी' ले...",
       "hot_since": "2026-12-06T17:15:23.914725+00:00"
-    },
-    {
-      "id": "0a8de445b5f8139cc614be02b1f00ade3391a75f44d4e75953d1e8af3cbdb442",
-      "created_at": "2026-12-06T14:40:26.828473+00:00",
-      "category": "gaming",
-      "headline": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
-      "summary": "That fan who got to play The Elder Scrolls 6: Sentinel early says Bethesda 'really take pride in and love the stuff they’re making'",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/19958048/tes6.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0a8de445b5f8139cc614be02b1f00ade3391a75f44d4e75953d1e8af3cbdb442",
-      "source_title": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "बेटेस्डाले मरणोपरान्त जीवन बाँचिरहेका एक प्रशंसकलाई ‘द Elder Scrolls ६’ सुरुवातमै खेल्ने अवसर दिएको छ",
-      "summary_ne": "‘द Elder Scrolls VI: Sentinel’ पहिले नै खेल्न पाएका ती प्रशंसकले भनेका छन् कि बेटेस्डाले उनीहरूले बनाइरहेका सामग्रीहरूलाई वास्तवमै गर्व र माया गर्छन्",
-      "hot_since": "2026-12-06T22:45:21.089918+00:00"
     }
   ]
 }
