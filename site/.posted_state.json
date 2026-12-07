@@ -1830,7 +1830,8 @@
     "e734eea94b9ac7f59a0afe07edf97cd3e06123858eaa8f15644c2d8a77c04063",
     "7438a9f64738861025649339e67fbb00770d0c88870e7e09fc0f4c1ddd7c4611",
     "4cc2c22786c853df2cb0f592da99c223c32cf261e3b745333aeb32cbe3ed563b",
-    "4af5601978060cd7a4b8ed8806a6f5c1752656d4c349c583d9a6997818a5c061"
+    "4af5601978060cd7a4b8ed8806a6f5c1752656d4c349c583d9a6997818a5c061",
+    "046fe9be0f72c4d05a8688fb6c2b04f4a1efc2e46bb7df34ec1b5b172eba946b"
   ],
   "titles": [
     "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them",
@@ -2145,6 +2146,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 14
+    "calls": 15
   }
 }
