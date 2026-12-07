@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T09:50:34.362882+00:00",
+  "updated": "2026-12-07T09:55:31.285076+00:00",
   "posts": [
+    {
+      "id": "76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf",
+      "created_at": "2026-12-07T09:55:31.285076+00:00",
+      "category": "business",
+      "headline": "Tax rises force distilleries to change how they work",
+      "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9be9/live/640655f0-f223-11f1-a094-5fdc692f3e33.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf",
+      "source_title": "Tax rises force distilleries to change how they work",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f7482e45ea30668ed519af5352d5b89325fc7c054c284724150f30f4e3201a40",
       "created_at": "2026-12-07T09:50:34.362882+00:00",
@@ -2443,22 +2457,6 @@
       "hot": false,
       "headline_ne": "लगानी, पूर्वाधार र सुशासनसम्बन्धी अध्यादेश ल्याउन मन्त्रिपरिषदको सिफारिस",
       "summary_ne": "काठमाडौं: लगानी सहजीकरण, पूर्वाधार विकास र सुशासनसँग सम्बन्धित विभिन्न कानूनहरू संशोधन गर्न अध्यादेश जारी गर्नका लागि राष्ट्रपतिसमक्ष सिफारिस गर्ने निर्णय सरकारले गरेको छ। मन्त्रिपरिषद्को भर्चुअल बैठकले सो निर्णय गरेको हो..."
-    },
-    {
-      "id": "92725a6c344455c964e7cb49f4da53de8663cb46a01971a00b6af48322e2c5a9",
-      "created_at": "2026-12-05T19:25:24.122558+00:00",
-      "category": "gaming",
-      "headline": "Amazon MGM Adapting Controversial Spider-Man Clone Saga",
-      "summary": "Amazon MGM is bringing the controversial Ben Reilly Clone Saga from Spider-Man to streaming. The project serves as a replacement for Prime Video's Spider-Noir.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/spider-man-clone-saga-amazon-prime-video-tv-show/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/nore_still_4.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=92725a6c344455c964e7cb49f4da53de8663cb46a01971a00b6af48322e2c5a9",
-      "headline_ne": "अमेजन एमजीएमले विवादास्पद स्पाइडर-म्यान क्लोन सागा अनुकूलन गर्ने",
-      "summary_ne": "अमेजन एमजीएमले स्ट्रिमिङका लागि स्पाइडर-म्यानको विवादास्पद बेन रिले क्लोन सागा ल्याउँदैछ। यो परियोजना प्राइम भिडियोको स्पाइडर-नोयरको विकल्पको रूपमा आएको हो।",
-      "source_title": "Prime Video's Spider-Noir Replacement Will Officially Adapt a Controversial Spider-Man Saga",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
