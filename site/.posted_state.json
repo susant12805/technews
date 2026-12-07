@@ -2006,7 +2006,8 @@
     "fa9f19e0953736eef10237324ee8bcbc5a2ce8dd96b63e29208018e7621cbdba",
     "cdea6b24b4266b22a1c7419e66f249a49205c9cb6ee660f2bbdb841056a128e0",
     "00436a8cd3bc09cdeb9b7f867e8211e4e6d4db8c5522590fc48c0570d61a4e76",
-    "c4964e71ba51f6f5c6be3e4ef978d6c7dab71a214a3edca49d52bee33a52561e"
+    "c4964e71ba51f6f5c6be3e4ef978d6c7dab71a214a3edca49d52bee33a52561e",
+    "372e97b469ff151ced088fa6179e681f167336922461a39801ca74a7155a43ee"
   ],
   "titles": [
     "Chancellor confirms £1.2bn miners' pension cash move",
@@ -2324,6 +2325,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 155
+    "calls": 156
   }
 }
