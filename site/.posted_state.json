@@ -2079,7 +2079,9 @@
     "7ec263973db34e5206ee710e1079dddc957d66f60efbde92eed1585139b43e31",
     "4fc8bc68fbb0cb235609663af47ff6211a6f22d0cbb5f44a1e795d6cb329e1fb",
     "6d206a7f0ba700003d1004c441068c22ed3cfd2d12a259f402ae1ad1b9196ba1",
-    "1a1e49631cd08ccb849967d7e6928069cac44d58ab805514e69b9a4c3405625b"
+    "1a1e49631cd08ccb849967d7e6928069cac44d58ab805514e69b9a4c3405625b",
+    "10a6162957875bd32519b7278047da9aeafb978fb0aab4f0a00c6a3082b7db93",
+    "5cb7128d175a21cd3e0f26c2413a852924c83d439b9ba8375fb14047f97e4250"
   ],
   "titles": [
     "Nepal Rastra Bank fixes foreign exchange rates for today",
@@ -2397,6 +2399,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 192
+    "calls": 193
   }
 }
