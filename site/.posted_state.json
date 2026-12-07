@@ -1866,7 +1866,8 @@
     "9f0ba1d63151f55c3cb3bed5f629d8254eb864dd413cc1560ce009847a637d2b",
     "fbf6a7d31a9e0249b90212d5b49530fe2eacda0694e4dad917cbfbe9dea84cc8",
     "53080591980250c10462e277c40c669ef371e8f98528f7b9836c5b697742645e",
-    "1c26659fcbbe8ab8ebd1160d8691337f0fd3257d420b5c96ca34a2c34bd24784"
+    "1c26659fcbbe8ab8ebd1160d8691337f0fd3257d420b5c96ca34a2c34bd24784",
+    "c685da3eb72795534591f79e2bd4845a7ae8783e2f95d372f0f87d6a73a21bac"
   ],
   "titles": [
     "Non-drug approaches to preventing dementia now demonstrably effective",
@@ -2183,6 +2184,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 66
+    "calls": 67
   }
 }
