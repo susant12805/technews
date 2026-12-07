@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T15:40:26.342441+00:00",
+  "updated": "2026-12-07T15:45:33.955205+00:00",
   "posts": [
+    {
+      "id": "67dbecc46bd915864282305ae04c0c4d075be1ca1b0c189ec3ea6292068ec31f",
+      "created_at": "2026-12-07T15:45:33.955205+00:00",
+      "category": "tech",
+      "headline": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+      "summary": "The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. It was a strangely anticlimactic end…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1963530397.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=67dbecc46bd915864282305ae04c0c4d075be1ca1b0c189ec3ea6292068ec31f",
+      "source_title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5a1c2bad898b36d1422be0d820cee2bb950a348559f588fdfa067c999e579134",
       "created_at": "2026-12-07T15:40:26.342441+00:00",
@@ -2418,22 +2432,6 @@
       "hot": false,
       "headline_ne": "दुबईको जेलमा १८ वर्ष बिताएपछि दुई बेलायती नागरिक रिहा",
       "summary_ne": "라이언 कर्नेलियस (Ryan Cornelius) र चार्ल्स रिड्ली (Charles Ridley) ले सन् २०१८ मै आफ्नो १० वर्षको मुख्य जेल सजाय पूरा गरेका थिए, तर युएईका अधिकारीहरूले उनीहरूको थुनामाथि थप समय बढाएका थिए।"
-    },
-    {
-      "id": "24b1467680a609e671e6049b793091fa112b0a606bb65f6910dc451687f8899c",
-      "created_at": "2026-12-06T07:35:27.258434+00:00",
-      "category": "business",
-      "headline": "Why millions of people choose to have backup bank accounts",
-      "summary": "पैसा बचाउन र बजेट बनाउन सजिलो बनाउनेलगायत विभिन्न कारणले धेरै मानिसहरूसँग एकभन्दा बढी बैंक खाता हुने गरेका छन्। लाखौं व्यक्तिहरूले आफ्नो आर्थिक व्यवस्थापन गर्न पहिले नै धेरै खाताहरूको प्रयोग गर्दै आएका छन्।",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23c0/live/a4fd8d00-efe7-11f1-a094-5fdc692f3e33.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=24b1467680a609e671e6049b793091fa112b0a606bb65f6910dc451687f8899c",
-      "source_title": "Do you need a back-up bank account? Why millions of people already have one",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "लाखौं मानिसहरू किन अतिरिक्त बैंक खाता खोल्छन्?",
-      "summary_ne": "पैसा बचाउन र बजेट बनाउन सजिलो बनाउनेलगायत विभिन्न कारणले धेरै मानिसहरूसँग एकभन्दा बढी बैंक खाता हुने गरेका छन्। लाखौं व्यक्तिहरूले आफ्नो आर्थिक व्यवस्थापन गर्न पहिले नै धेरै खाताहरूको प्रयोग गर्दै आएका छन्।"
     }
   ]
 }

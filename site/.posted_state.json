@@ -1977,10 +1977,11 @@
     "57b2de83509371fb1cce9138bc10433ecf6aa8987c36c87d66ce0e154d5332d4",
     "84bb0216d5c4beecaa2658ef2369db65ccc740aee145387f79a5071ff4d8cbca",
     "4067c98e35a6fd835db9346caa1ccbf095dd810442012bc92de8a721e8059d5d",
-    "5a1c2bad898b36d1422be0d820cee2bb950a348559f588fdfa067c999e579134"
+    "5a1c2bad898b36d1422be0d820cee2bb950a348559f588fdfa067c999e579134",
+    "4bb4fdbaa2702b16090143a7c7ccb7328640be0bded392969126e4b0f1c46eef",
+    "67dbecc46bd915864282305ae04c0c4d075be1ca1b0c189ec3ea6292068ec31f"
   ],
   "titles": [
-    "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
     "State pension and child maintenance sites back online after cyber-attack",
     "Marathon Fans Can’t Believe How Dramatically The Game Is About To Change",
     "Did AI rediscover a cryptographic attack NSA had known since 2015?",
@@ -2279,7 +2280,8 @@
     "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour",
     "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
     "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated",
-    "NASA Heliophysics Prize"
+    "NASA Heliophysics Prize",
+    "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started"
   ],
   "daily": {
     "2026-12-07": {
@@ -2288,13 +2290,13 @@
       "gaming": 14,
       "music": 14,
       "business": 7,
-      "tech": 10,
+      "tech": 11,
       "science": 7,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 139
+    "calls": 140
   }
 }
