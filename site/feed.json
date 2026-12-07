@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T11:10:25.879783+00:00",
+  "updated": "2026-12-07T11:15:27.101604+00:00",
   "posts": [
+    {
+      "id": "1aa0712a85eb8ebd2722cb967a3e31a749011a14a27233786d14c86b0a3939c5",
+      "created_at": "2026-12-07T11:15:27.101604+00:00",
+      "category": "business",
+      "headline": "OpenAI CEO Says US Government Seeks Closer AI Security Ties",
+      "summary": "The head of OpenAI stated that the US government wants closer relationships with artificial intelligence companies due to security risks. This follows announcements from OpenAI and Anthropic regarding security system flaws discovered by their AI models.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1aa0712a85eb8ebd2722cb967a3e31a749011a14a27233786d14c86b0a3939c5",
+      "headline_ne": "सुरक्षा जोखिमका कारण अमेरिकी सरकार एआई कम्पनीहरूसँग नजिकिन चाहेको ओपनएआईका प्रमुखको भनाइ",
+      "summary_ne": "ओपएआईका प्रमुखले कृत्रिम बौद्धिकता (एआई) कम्पनीहरूसँग सुरक्षा जोखिमका कारण अमेरिकी सरकार नजिकको सम्बन्ध चाहिरहेको बताएका छन्। उनका अनुसार यो भनाइ ओपनएआई र एन्थ्रोपिकले उनीहरूका एआई मोडलहरूले सुरक्षा प्रणालीमा त्रुटिहरू फेला पारेको बताएलगत्तै आएको हो।",
+      "source_title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9322a191d0570c60b598abe16814f468aa2ac42f78e77a694980f406f26b1676",
       "created_at": "2026-12-07T11:10:25.879783+00:00",
@@ -2443,23 +2459,6 @@
       "hot": false,
       "headline_ne": "ग्लेम अफ थ्रोन्स २०२९ मा 'एगोन्स कन्क्वेस्ट' मार्फत आधिकारिक रूपमा फर्किँदै",
       "summary_ne": "जर्ज आर.आर. मार्टिनको 'गेम अफ थ्रोन्स' फ्रन्चाइजले आफ्नो पहिलो आधिकारिक चलचित्र रूपान्तरणको रूपमा 'एगोन्स कन्क्वेस्ट' २०२९ मा हलहरूमा ल्याउँदैछ।"
-    },
-    {
-      "id": "46954211aa6dcd2f88c9a0b5e12417b27d8e4c892cdd0e69e86ece25e0a7b7b9",
-      "created_at": "2026-12-05T20:40:26.717809+00:00",
-      "category": "entertainment",
-      "headline": "‘Chicago Med’ Actor Marlyne Barrett Dies at 48",
-      "summary": "Marlyne Barrett, known for playing Maggie Lockwood on NBC's \"Chicago Med,\" has died at the age of 48 following a brief illness. Her death occurred on Dec. 5.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/marlyne-barrett-dead-chicago-med-1236966636/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/chicago-med-901-maggie2.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=46954211aa6dcd2f88c9a0b5e12417b27d8e4c892cdd0e69e86ece25e0a7b7b9",
-      "headline_ne": "‘शिकागो मेड’ की अभिनेत्री मार्लिन ब्यारेडको ४८ वर्षको उमेरमा निधन",
-      "summary_ne": "एनबीसीको 'शिकागो मेड' मा म्यागी लकवुडको भूमिकाका लागि परिचित अभिनेत्री मार्लिन ब्यारेडको छोटो समयको बिरामीपछि डिसेम्बर ५ मा निधन भएको छ। उनी ४८ वर्षकी थिइन्।",
-      "source_title": "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-05T20:40:26.717809+00:00"
     }
   ]
 }
