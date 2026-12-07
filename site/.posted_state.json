@@ -1996,13 +1996,16 @@
     "f4f1a12d20746327ed598a5db053e89e774013d035f319c4e862a5fa88196a3c",
     "1d324a0af8af89e43ecd14f5210a99fee6dcf7ca69834b100ddb8f35ada06706",
     "493b00bdfd78656bd1563f7429b254b5b8891d6ac6c9351ded7bf74301ae92b1",
-    "1195a506fc24789fcaa3963e016c01508d4f9d4b27516b4eda0d8c60af725bda"
+    "1195a506fc24789fcaa3963e016c01508d4f9d4b27516b4eda0d8c60af725bda",
+    "b017ed3ac3057478b8df73525bae82011a81ca47d3cc47c03183da998ca04d48",
+    "8f1a04b4054d8282e9f94274e0cd0606b2286d42feff1fb6867f219315767a13",
+    "1dc69fbcfcb0ef757f3e90ed47ee0edc65f5b71e147956d77f1e6e0d302980bc",
+    "cc4323c8b45518ab861973a9daa55ecea1b06512a50004c9020b0b0b5ea40b1f",
+    "c0588f89b67b8afa62d3e42acbeea3177c9a87cebfe5dc94106a31380dee2ec1",
+    "b50e15e60523dd6c8058efcf4ca1835e38d5e6f858493939cf4110432fc2d124",
+    "fa9f19e0953736eef10237324ee8bcbc5a2ce8dd96b63e29208018e7621cbdba"
   ],
   "titles": [
-    "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
-    "The political architecture of MRR",
-    "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "Chancellor confirms £1.2bn miners' pension cash move",
     "Forrest Frank Announces “The Jesus Generation World Tour 2027”",
     "8 New TV Shows to Watch This Weekend on Netflix, Prime Video, and Starz (December 4-6)",
@@ -2298,14 +2301,18 @@
     "Why the health benefits of ‘sleep divorce’ are not what they seem",
     "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
     "Nvidia shares fall further as Huang's affair delays financial filing",
-    "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome"
+    "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
+    "‘The Odyssey’ Leads 2027 Golden Globe Nominations: Here’s the Full List of Nominees",
+    "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
+    "Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest",
+    "Minister Shrestha leaves for Abu Dhabi"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 15,
-      "nepal": 15,
-      "gaming": 15,
-      "music": 15,
+      "entertainment": 16,
+      "nepal": 16,
+      "gaming": 16,
+      "music": 16,
       "business": 8,
       "tech": 12,
       "science": 10,
@@ -2314,6 +2321,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 150
+    "calls": 151
   }
 }
