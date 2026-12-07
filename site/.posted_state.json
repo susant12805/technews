@@ -1855,12 +1855,12 @@
     "31b53a897dbe0ae55660198f0358720b016860f6e00a636093200651a01116a6",
     "80363782931fdc26cf2877cb58f65f9cd235845eea2c286491462f3cd2f6971b",
     "bd6a19018a745a53328e86ce5e2612f72f22b3eb0d157c55a994c82f7a216852",
-    "23a9faca5a7caea61fdc7605aec9d70f590660396b309d6c94024d51767610ae"
+    "23a9faca5a7caea61fdc7605aec9d70f590660396b309d6c94024d51767610ae",
+    "cb51df31d5569ad5ea87fabeefed67786d34482e00b1c36053232ac62db23668",
+    "79c728438dd9858ba5911ac3410b3c1e5c402739b7f414467eb0203d192b86f1",
+    "d8b3c0cf7c9a0ca85fa7cdab70f19e648eb5d1723737af7349a5fedbebfc3523"
   ],
   "titles": [
-    "Nepal Meteorological Department White Paper, 2026 approved",
-    "Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.",
-    "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
     "Listen to Two New Burial Songs",
     "Brain benefits of exercise could be transferred in a blood sample",
     "Three of the best board games for science lovers",
@@ -2157,13 +2157,16 @@
     "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
     "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
     "The GI Joe Movie Reboot Officially Casts Its Duke",
-    "NSA weighing restrictions on AI-powered cryptography work"
+    "NSA weighing restrictions on AI-powered cryptography work",
+    "British Independent Film Awards: Clio Barnard’s ‘I See Buildings Fall Like Lightning’ Takes Best Film — Full Winners List",
+    "Devotees observe Bala Chaturdashi with ritual seed scattering at Pashupatinath",
+    "Final Fantasy Officially Returns to Midgar in New 2027 Release"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 5,
-      "nepal": 5,
-      "gaming": 5,
+      "entertainment": 6,
+      "nepal": 6,
+      "gaming": 6,
       "music": 3,
       "business": 4,
       "tech": 2
@@ -2171,6 +2174,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 50
+    "calls": 51
   }
 }
