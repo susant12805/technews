@@ -1993,10 +1993,11 @@
     "d827c7fa1470b153b223237b808ff58a658bac94c2d8a6a511ab213e6de4747e",
     "0a1a413bcc151e23cc7f0d9160a236330b2232256c039730408955e9ed38dad3",
     "27d3bc1315282e1f002283ee7b1a9068f849e65bbd687af55921898fa5f11b03",
-    "f4f1a12d20746327ed598a5db053e89e774013d035f319c4e862a5fa88196a3c"
+    "f4f1a12d20746327ed598a5db053e89e774013d035f319c4e862a5fa88196a3c",
+    "1d324a0af8af89e43ecd14f5210a99fee6dcf7ca69834b100ddb8f35ada06706",
+    "493b00bdfd78656bd1563f7429b254b5b8891d6ac6c9351ded7bf74301ae92b1"
   ],
   "titles": [
-    "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
     "Brandi Carlile & I’m With Her Unveil ‘Coat of Many Colors’ Live EP Benefiting Dolly Parton’s Charity",
     "Meghann Fahy to Star in ‘Smokeshow’ Series Adaptation in the Works at Netflix, David E. Kelley to Produce",
     "The political architecture of MRR",
@@ -2295,7 +2296,8 @@
     "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
     "Venus may have been habitable once, but not for long",
     "Why the health benefits of ‘sleep divorce’ are not what they seem",
-    "Ask HN: Were you notified by DoorDash about its 274M-account data breach?"
+    "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+    "Nvidia shares fall further as Huang's affair delays financial filing"
   ],
   "daily": {
     "2026-12-07": {
@@ -2303,7 +2305,7 @@
       "nepal": 15,
       "gaming": 15,
       "music": 15,
-      "business": 7,
+      "business": 8,
       "tech": 12,
       "science": 9,
       "ai": 4
@@ -2311,6 +2313,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 148
+    "calls": 149
   }
 }
