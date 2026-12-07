@@ -1934,13 +1934,15 @@
     "3eca991d943b16ae53c3ada02277da6f1520795fb8de78003f1d075969cfdd15",
     "42799baf7de67689bbcb0e399c974edbc3dbdb90763ec73386419b268d323cb3",
     "58dcfc7a885a256418dd1e1e03b7ad63d4f7ef4f6c80a581bfb52efc7f576fa0",
-    "0848c223f1b11cbc2fec0351f42f48c505f97b32dc257867af3f4299cd7db044"
+    "0848c223f1b11cbc2fec0351f42f48c505f97b32dc257867af3f4299cd7db044",
+    "9dc982ec465c5c1b0fe55711797f4256d780c1d9f0389b300fc667a44a4d456b",
+    "8e80bdcbc3aa23ee1288cab64b5acc70ddf345a96333543b322bee0448cdb15f",
+    "3badb293d8c3362db480502b69085c043ca6b332d42f5f54894f5db42450c5cc",
+    "00af1e49dbde737f58bb9c6439042d4675cab3d4a37420ca279b7bc7a715d04e",
+    "678ecfbded55851f8180882c24923a643c15cc7a6c1793548f13530e853b7452",
+    "3303854a7ca56bea77dfa5fbc46cb9ef7fc57c9a94f25331d575c840141a8c2b"
   ],
   "titles": [
-    "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-    "BuzzFeed TV Is Coming: Here’s Byron Allen’s Plan to Reinvent Struggling Company as Free Streaming Platform",
-    "Damon Albarn Reveals “The Saddest Song” and “Panphallic” From Artificial Soundtrack: Stream",
     "NASA, Italy to Provide Update on Moon Base Plans",
     "NEA decides to provide jobs to families of Gen Z movement martyrs",
     "Wall Street to launch all-night share trading",
@@ -2236,14 +2238,18 @@
     "Super El Niño will reduce the rate at which the planet is warming",
     "We made startling discoveries about Stonehenge and ancient Britons in 2026",
     "Elton John to Headline Spotify’s Next ‘Billions Club’ Live Concert in London",
-    "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety"
+    "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+    "Shraddha Shrestha appointed Nepal Tourism Board CEO",
+    "New York Times to Buy Letterboxd for $330 Million",
+    "Taylor Swift Nominated for a Golden Globe: Will the 5th Time Be the Charm?",
+    "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 12,
-      "nepal": 12,
-      "gaming": 12,
-      "music": 7,
+      "entertainment": 13,
+      "nepal": 13,
+      "gaming": 13,
+      "music": 8,
       "business": 7,
       "tech": 5,
       "science": 5,
@@ -2252,6 +2258,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 120
+    "calls": 121
   }
 }
