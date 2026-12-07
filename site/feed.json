@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T02:40:43.833560+00:00",
+  "updated": "2026-12-07T02:55:22.042237+00:00",
   "posts": [
+    {
+      "id": "423c82f667c90a750c7378116e9e12fa258cc9dc8e6b751cbbc88747d420cdc7",
+      "created_at": "2026-12-07T02:55:22.042237+00:00",
+      "category": "business",
+      "headline": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+      "summary": "Wall Street has launched a new 23-hour-a-day trading schedule, making it easier for investors in key Asian financial hubs to trade US shares during their local working hours.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f6e/live/6cc57340-f1da-11f1-ba81-03201ef9990f.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=423c82f667c90a750c7378116e9e12fa258cc9dc8e6b751cbbc88747d420cdc7",
+      "headline_ne": "एसियामा सुरु भयो वाल स्ट्रिटको नयाँ २४ घण्टे करिब कारोबार",
+      "summary_ne": "वाल स्ट्रिटले नयाँ २३ घण्टे कारोबार समय सुरु गरेको छ, जसले प्रमुख एसियाली वित्तीय केन्द्रका लगानीकर्ताहरूलाई उनीहरूको आफ्नै कार्य समयमा अमेरिकी सेयर कारोबार गर्न सहज बनाएको छ।",
+      "source_title": "Wall Street's new 23-hour-a-day trading kicks off in Asia",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d9c6fe283fad46efdb8ee5d591abd2f82abb358846007cc3969efe4b99363fc5",
       "created_at": "2026-12-07T02:40:43.833560+00:00",
@@ -2442,22 +2458,6 @@
       "hot": false,
       "headline_ne": "जीटीए ६ का ५ उत्कृष्ट कथात्मक मिसनहरू, वरीयताक्रममा",
       "summary_ne": "ग्र्यान्ड थेफ्ट अटो ६ मा १०० रोमाञ्चक कथात्मक मिसनहरू छन्। यहाँ तिनैमध्येका सर्वश्रेष्ठ मिसनहरूको सूची प्रस्तुत गरिएको छ।"
-    },
-    {
-      "id": "d77fca3642a6c89c3435bc9ce6dae2872f1106915c1c8dfde045637638cf3460",
-      "created_at": "2026-12-05T13:25:24.539463+00:00",
-      "category": "entertainment",
-      "headline": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
-      "summary": "France’s Lumière Festival, the classic cinema fest led by Cannes head Thiérry Frémaux which rates as one of the greatest heritage cinema events in the world, is set to stage a first Lumière Festival outside France in Buenos Aires over Feb. 17-21. Organized by the Lumière…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/unnamed-3.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d77fca3642a6c89c3435bc9ce6dae2872f1106915c1c8dfde045637638cf3460",
-      "source_title": "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "थिएरी फ्रेमोको नेतृत्वमा फ्रान्सको लुमिएर महोत्सव २०२७ मा ब्युनस आयर्समा हुने",
-      "summary_ne": "कान्सका प्रमुख थिएरी फ्रेमोद्वारा सञ्चालित र विश्वको एक महान् हेरिटेज सिनेमा उत्सवका रूपमा रहेको फ्रान्सको लुमिएर महोत्सव पहिलो पटक फ्रान्स बाहिर ब्युनस आयर्समा फेब्रुअरी १७ देखि २१ सम्म आयोजना हुने भएको छ। लुमिएर..."
     }
   ]
 }
