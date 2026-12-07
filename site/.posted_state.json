@@ -1932,7 +1932,8 @@
     "3d3a18a4f0771d1a539ab0f2d6c95469a453188f3c334b00cd16c5c07b96c01d",
     "9213fd4ed3fac5989576b0f3d5908307b6f542de707356d8e4e1639ab2e126c9",
     "3eca991d943b16ae53c3ada02277da6f1520795fb8de78003f1d075969cfdd15",
-    "42799baf7de67689bbcb0e399c974edbc3dbdb90763ec73386419b268d323cb3"
+    "42799baf7de67689bbcb0e399c974edbc3dbdb90763ec73386419b268d323cb3",
+    "58dcfc7a885a256418dd1e1e03b7ad63d4f7ef4f6c80a581bfb52efc7f576fa0"
   ],
   "titles": [
     "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
@@ -2250,6 +2251,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 117
+    "calls": 118
   }
 }
