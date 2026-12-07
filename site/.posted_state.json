@@ -1834,13 +1834,13 @@
     "046fe9be0f72c4d05a8688fb6c2b04f4a1efc2e46bb7df34ec1b5b172eba946b",
     "fa7b59b44bf70c17775d1dbb85cf08bf7c540e4c0414ce4fad6f4439e4cb3bc5",
     "fe2eba532347ca22943da7da77105f4c02fa7a5a4544f8d8728bab7162aeddbc",
-    "62888268fe0e0c34bcbd299eaf4f97d547a99bdbfaf2247318a52c8980260fb1"
+    "62888268fe0e0c34bcbd299eaf4f97d547a99bdbfaf2247318a52c8980260fb1",
+    "d07ade29bcb5eb04718dbee8779e8346390e1a57b54eb3d1cf23d8edba0a56b8",
+    "097ddc087cdfc3002ab2e246aeea8d8bebbaba745a29dc11a1acf9d7980c234a",
+    "a677ba5900d56ab68f90352b7114ada377aef7e3c231e5b840c0696b6dd801dd",
+    "1fece4edc46313773a7b52ded1418e7e7f039da732f072f422cd3289d9fb10b2"
   ],
   "titles": [
-    "Refurbished PS5s Are So Hard To Get Sony Is Making People Pre-Order Them",
-    "Who are the winners and losers from the Scottish Budget?",
-    "Govt prepares to revise milk prices",
-    "MS Now & WGAE Contract Talks Down To Wire; Strike Could Start Friday If Negotiations Fail",
     "Don Toliver Continues Banner Year With New ‘NITROUS’ Album: Stream It Now",
     "Silicon Valley, is this your king?",
     "How to rob ATMs in GTA 6",
@@ -2136,19 +2136,23 @@
     "Dodging rounds and ditching impulse buys – three ways to save in December",
     "Leaders of four leftist parties set for 10-day China visit",
     "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
-    "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use"
+    "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
+    "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
+    "10th National Games: 11 sports events scheduled for today",
+    "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "Power Rangers' 2019 Fighting Game Is Going Offline This Month"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 2,
-      "nepal": 2,
-      "gaming": 2,
+      "entertainment": 3,
+      "nepal": 3,
+      "gaming": 3,
       "music": 1,
-      "business": 2
+      "business": 3
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 20
+    "calls": 21
   }
 }
