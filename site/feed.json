@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T12:30:55.216833+00:00",
+  "updated": "2026-12-07T12:55:22.355230+00:00",
   "posts": [
+    {
+      "id": "e4cc008f77f93d161f20a9e120a2d7fda3e313e5bad3b2e1abc864b201b26dbe",
+      "created_at": "2026-12-07T12:55:22.355230+00:00",
+      "category": "music",
+      "headline": "Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit",
+      "summary": "\"Good girls live longer,\" the singer counseled the then-13-year-old budding actress.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/culture/lifestyle/gwyneth-paltrow-letter-madonna-teen-habit-quit-smoking-1236396967/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e4cc008f77f93d161f20a9e120a2d7fda3e313e5bad3b2e1abc864b201b26dbe",
+      "source_title": "Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1157ce15155ee67a2c9cd7f8530e854781b6204cc98b36d4e74c110235095d87",
       "created_at": "2026-12-07T12:30:55.216833+00:00",
@@ -2446,23 +2460,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-05T23:25:24.770110+00:00"
-    },
-    {
-      "id": "f75bdf5788987cd2e721b4aa9fa32165ced820c96eaa87ebed57b31f38411b98",
-      "created_at": "2026-12-05T23:10:37.367065+00:00",
-      "category": "music",
-      "headline": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
-      "summary": "Pope Leo XIV said he was happy to welcome a fellow Chicagoan to the Vatican.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/jennifer-hudson-pope-leo-xiv-vatican-concert-1236396287/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f75bdf5788987cd2e721b4aa9fa32165ced820c96eaa87ebed57b31f38411b98",
-      "source_title": "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-05T23:10:37.367065+00:00",
-      "headline_ne": "जेनिफर हडसनले पोपलाई भेटिन्, अरेथा फ्रान्कलिनका प्रसिद्ध गीतहरूसँग भेटिकन कन्सर्टमा मुख्य प्रस्तुति दिइन्",
-      "summary_ne": "पोप लिओ चौधौंले भेटिकनमा आफ्नै सहर शिकागोका एक बासिन्दालाई स्वागत गर्न पाउँदा खुसी लागेको बताएका छन्।"
     }
   ]
 }
