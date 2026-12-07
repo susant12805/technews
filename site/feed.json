@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T14:40:29.992963+00:00",
+  "updated": "2026-12-07T14:55:22.635751+00:00",
   "posts": [
+    {
+      "id": "9679d78fb57713debc0dd6909417fdb957333264c2c1178973cd6ed1ae04b944",
+      "created_at": "2026-12-07T14:55:22.635751+00:00",
+      "category": "music",
+      "headline": "Fall Out Boy Earns Second Alternative Airplay No. 1 With ‘Aces’",
+      "summary": "फल आउट ब्वाईको नयाँ गीत अल्टरनेटिभ एयरप्ले चार्टको पहिलो नम्बरमा पुगेको छ। ब्वाईको यो नयाँ एकल गीतले मात्र चार हप्तामा शीर्ष स्थान हासिल गरेको हो।",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/chart-beat/fall-out-boy-aces-number-1-alternative-airplay-chart-1236396992/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9679d78fb57713debc0dd6909417fdb957333264c2c1178973cd6ed1ae04b944",
+      "source_title": "Fall Out Boy Scores Its Second Alternative Airplay No. 1 With ‘Aces’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ea7f859aaf7e6ccb73c682b041c540070e80eecf7ea6e3df2b131356f3db0b44",
       "created_at": "2026-12-07T14:40:29.992963+00:00",
@@ -2428,23 +2442,6 @@
       "hot": false,
       "headline_ne": "लियम नीसनको तनावपूर्ण एयरप्लेन थ्रिलर अब युट्युबमा निःशुल्क हेर्न सकिने",
       "summary_ne": "जुलियन मूरको पनि अभिनय रहेको तनावपूर्ण एक्शन थ्रिलर फिल्म 'नन्–स्टप' मा लियम नीसनले ट्रान्सएटलन्टिक उडानमा रहेका एक हत्यारालाई रोक्न दौडधूप गर्छन्, जुन अब युट्युबमा निःशुल्क उपलब्ध छ।"
-    },
-    {
-      "id": "0d3d33f1171caf2c2517d175c1295ab69f8ed09a41ab97f7446e94604270f67e",
-      "created_at": "2026-12-06T05:05:23.226207+00:00",
-      "category": "nepal",
-      "headline": "National Assembly holding dialogue with Electoral College",
-      "summary": "KATHMANDU: The Federal Parliament’s National Assembly is holding a two-day interaction programme with the Electoral College across all seven provinces. The programme, held under the theme “The National Assembly’s Responsibility in Strengthening Federalism: Coordination and…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/06/578158/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Federal-Parliament-Secretariat-640x360.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0d3d33f1171caf2c2517d175c1295ab69f8ed09a41ab97f7446e94604270f67e",
-      "source_title": "National Assembly holding dialogue with Electoral College",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "राष्ट्रिय सभाले निर्वाचनमण्डलसँग अन्तरक्रिया गर्दै",
-      "summary_ne": "काठमाडौँ: संघीय संसद्को राष्ट्रिय सभाले सात वटै प्रदेशमा निर्वाचनमण्डलसँग दुईदिने अन्तरक्रिया कार्यक्रम आयोजना गरिरहेको छ। ‘संघीयता सुदृढीकरणमा राष्ट्रिय सभाको जिम्मेवारी: समन्वय र…’ भन्ने विषयवस्तुमा यो कार्यक्रम आयोजित छ।",
-      "hot_since": "2026-12-06T08:45:23.387162+00:00"
     }
   ]
 }
