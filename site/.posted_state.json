@@ -1901,10 +1901,10 @@
     "3cff02fb32828ddff7a40aeae399e1042eca18b6e3e44ab77e2c4d86490bfec2",
     "bbc61a95c624c92844f8ff927637c7bd69dc25e1b8f68ab04772df1414e46dba",
     "5e8a504d9de117f5b8c24b34fd720e650b51ba7164eeed15b0ed42e7d1f1315e",
-    "bb2a7e3a5be0a6834c410ccb68b06e92d818d9dcbb2569fe7b524f6624fc4e70"
+    "bb2a7e3a5be0a6834c410ccb68b06e92d818d9dcbb2569fe7b524f6624fc4e70",
+    "cc745c24225b8cd54643073d77ddc4c1ebb6604e586343ef2b53edc3f8222ed1"
   ],
   "titles": [
-    "Why saving nature takes more than conservation",
     "Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park",
     "Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event",
     "Cold increases in Karnali, snowfall likely in five districts",
@@ -2203,7 +2203,8 @@
     "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
     "Tax rises force distilleries to change how they work",
     "Golden Globes Nominations 2027 (Updating Live)",
-    "We can now hack cells’ secret control panel to fight disease in a whole new way"
+    "We can now hack cells’ secret control panel to fight disease in a whole new way",
+    "Blade Runner 2099 is the best science-fiction show of the year"
   ],
   "daily": {
     "2026-12-07": {
@@ -2213,7 +2214,7 @@
       "music": 4,
       "business": 5,
       "tech": 2,
-      "science": 2
+      "science": 3
     }
   },
   "llm": {

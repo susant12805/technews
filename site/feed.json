@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T10:30:39.693879+00:00",
+  "updated": "2026-12-07T11:00:41.040844+00:00",
   "posts": [
+    {
+      "id": "cc745c24225b8cd54643073d77ddc4c1ebb6604e586343ef2b53edc3f8222ed1",
+      "created_at": "2026-12-07T11:00:41.040844+00:00",
+      "category": "science",
+      "headline": "Blade Runner 2099 is the best science-fiction show of the year",
+      "summary": "The new Amazon series, Blade Runner 2099, has a lot to live up to given the brilliance of its predecessors. But it more than takes on the challenge, says Bethan Ackerley",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602613-blade-runner-2099-is-the-best-science-fiction-show-of-the-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322667703.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cc745c24225b8cd54643073d77ddc4c1ebb6604e586343ef2b53edc3f8222ed1",
+      "source_title": "Blade Runner 2099 is the best science-fiction show of the year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "bbc61a95c624c92844f8ff927637c7bd69dc25e1b8f68ab04772df1414e46dba",
       "created_at": "2026-12-07T10:30:39.693879+00:00",
@@ -2448,22 +2462,6 @@
       "hot": false,
       "headline_ne": "टेलर स्विफ्टले साब्रिना कार्पेन्टरको प्रशंसा गर्दै भनिन्: ‘उनी एकदमै ऊर्जावान् छिन्’",
       "summary_ne": "द हलिउड रिपोर्टर (THR) का लागि अभिनेत्री जुलिया रोबर्ट्ससँगको अन्तर्वार्तामा पप सुपरस्टारले आफूले सहकर्मीहरू कसरी छान्छिन् भन्ने बारेमा कुरा गरिन्।"
-    },
-    {
-      "id": "d28a30f9cb5ffeaece0959f38e28f6a5bc09a4dcadb6036f9c619f2dd6c525e3",
-      "created_at": "2026-12-05T19:50:26.936907+00:00",
-      "category": "music",
-      "headline": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
-      "summary": "The pop superstar earns her 12th No. 1 at the format.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/chart-beat/ariana-grande-petal-number-one-pop-airplay-1236396256/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d28a30f9cb5ffeaece0959f38e28f6a5bc09a4dcadb6036f9c619f2dd6c525e3",
-      "source_title": "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "आरियाना ग्रान्डेको ‘पेटल’ पप एयरप्ले चार्टको शीर्ष स्थानमा",
-      "summary_ne": "पप सुपरस्टारले यस फर्म्याटमा आफ्नो १२औँ नम्बर १ सफलता हासिल गरेकी छिन्।"
     }
   ]
 }
