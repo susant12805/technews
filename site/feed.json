@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=1157ce15155ee67a2c9cd7f8530e854781b6204cc98b36d4e74c110235095d87",
       "source_title": "Welcome to the age of AI paranoia",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "कृत्रिम बौद्धिकता (एआई) को पारोएिया (सङ्काे/डर) को युगमा स्वागत छ",
+      "summary_ne": "हलिउडले एआईलाई बढ्दो रूपमा आत्मसात् गरेको छ, तर धेरै मानिसहरूले मेसिनले उत्पादन गरेका सामग्रीहरू जुनसुकै रूपमा प्रयोग गर्ने मनोरञ्जनलाई समर्थन नगर्ने स्पष्ट पारेका छन्। सायद यसै कारणले गर्दा धेरै स्टुडियोहरूले यो प्रविधि कहिले प्रयोग गर्छन् भन्ने कुरा खुलाएका छैनन्। तर त्यो अस्पष्टताले... निम्त्याउँदैछ।"
     },
     {
       "id": "36eb103e08f0e90d9f779316b48d110a44a0f9b2dd77a49bf36a9f908bc7da37",
@@ -26,10 +28,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=36eb103e08f0e90d9f779316b48d110a44a0f9b2dd77a49bf36a9f908bc7da37",
       "source_title": "Elon Musk's Tesla and SpaceX call off merger talks",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एलन मस्कको टेस्ला र स्पेसएक्सबीचको मर्जर वार्ता रद्द",
-      "summary_ne": "एलन मस्कद्वारा सञ्चालित दुवै कम्पनीले मूल्यांकन (भ्यालुएसन) मा सहमतिमा पुग्न नसकेको बताएका छन्।"
+      "summary_ne": "एलन मस्कद्वारा सञ्चालित दुवै कम्पनीले मूल्यांकन (भ्यालुएसन) मा सहमतिमा पुग्न नसकेको बताएका छन्।",
+      "hot_since": "2026-12-07T12:35:21.774462+00:00"
     },
     {
       "id": "36c88e35514eec2511c7f1a131d96545a6498f1432b095e00b2ef555ae11fbb5",
