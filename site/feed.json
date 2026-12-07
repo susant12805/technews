@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T15:30:40.813004+00:00",
+  "updated": "2026-12-07T15:40:26.342441+00:00",
   "posts": [
+    {
+      "id": "5a1c2bad898b36d1422be0d820cee2bb950a348559f588fdfa067c999e579134",
+      "created_at": "2026-12-07T15:40:26.342441+00:00",
+      "category": "science",
+      "headline": "NASA Heliophysics Prize",
+      "summary": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~large.jpg?w=1920&amp;h=1920&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a1c2bad898b36d1422be0d820cee2bb950a348559f588fdfa067c999e579134",
+      "source_title": "NASA Heliophysics Prize",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4067c98e35a6fd835db9346caa1ccbf095dd810442012bc92de8a721e8059d5d",
       "created_at": "2026-12-07T15:30:40.813004+00:00",
@@ -2420,22 +2434,6 @@
       "hot": false,
       "headline_ne": "लाखौं मानिसहरू किन अतिरिक्त बैंक खाता खोल्छन्?",
       "summary_ne": "पैसा बचाउन र बजेट बनाउन सजिलो बनाउनेलगायत विभिन्न कारणले धेरै मानिसहरूसँग एकभन्दा बढी बैंक खाता हुने गरेका छन्। लाखौं व्यक्तिहरूले आफ्नो आर्थिक व्यवस्थापन गर्न पहिले नै धेरै खाताहरूको प्रयोग गर्दै आएका छन्।"
-    },
-    {
-      "id": "fd1eea7bd25132684b0407fcc4a525be4a56cbe66ad70fcf6813bc3adbb0e36d",
-      "created_at": "2026-12-06T07:25:23.964203+00:00",
-      "category": "gaming",
-      "headline": "All battle pass skins in Fortnite Infinite Season 1",
-      "summary": "Here's a list and gallery of all the Fortnite Infinite Season 1 battle pass skins and styles, as well as how you unlock them.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzwtqpakaapxw_.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fd1eea7bd25132684b0407fcc4a525be4a56cbe66ad70fcf6813bc3adbb0e36d",
-      "source_title": "All battle pass skins in Fortnite Infinite Season 1",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फोर्टनाइट इन्फिनाइट सिजन १ का सबै ब्याटल पास स्किनहरू",
-      "summary_ne": "यहाँ फोर्टनाइट इन्फिनाइट सिजन १ का सबै ब्याटल पास स्किनहरू र शैलीहरूको सूची तथा ग्यालरीका साथै तिनीहरूलाई कसरी अनलक गर्ने भन्ने बारेमा जानकारी दिइएको छ।"
     }
   ]
 }
