@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-07T15:05:32.639165+00:00",
+  "updated": "2026-12-07T15:10:29.348982+00:00",
   "posts": [
+    {
+      "id": "3e2c794db80318d3db27640cbd96a26c70df73c87086a2190ef72e78a67ba4c4",
+      "created_at": "2026-12-07T15:10:29.348982+00:00",
+      "category": "tech",
+      "headline": "So all software is free as in money now?",
+      "summary": "https://matduggan.com/so-all-software-is-free-as-in-money-now/ https://news.ycombinator.com/item?id=50792816",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3e2c794db80318d3db27640cbd96a26c70df73c87086a2190ef72e78a67ba4c4",
+      "source_title": "So all software is free as in money now?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-07T15:10:29.348982+00:00"
+    },
     {
       "id": "9b1f6e2bd4a6b8f449a9561c71de4c14aa86f50b816514106febfc9e06d1e92d",
       "created_at": "2026-12-07T15:05:32.639165+00:00",
@@ -2423,22 +2438,6 @@
       "source_title": "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "1858331e786a0805c3dfc5da75db0f29b113c06e3eac522df9c3f95784104edb",
-      "created_at": "2026-12-06T06:15:27.620318+00:00",
-      "category": "gaming",
-      "headline": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
-      "summary": "Overwatch's Hudson is dripping with style, and his kit is a direct result of the noir-infused detective persona Blizzard envisioned for him",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/overwatch-hudson-preview/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1858331e786a0805c3dfc5da75db0f29b113c06e3eac522df9c3f95784104edb",
-      "source_title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ओभरवाचका 'ड्याडी डिटेक्टिभ' हडसन अहिलेसम्मकै सबैभन्दा फेसनल हिरो हुन सक्ने",
-      "summary_ne": "ओभरवाचका हडसन फेसनले भरिपूर्ण छन् र उनको किट ब्लिजार्डले उनीसम्बन्धी कल्पना गरेको नोइर-प्रेरित डिटेक्टिभ चरित्रको प्रत्यक्ष परिणाम हो।"
     }
   ]
 }
