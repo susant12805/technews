@@ -1955,10 +1955,11 @@
     "884318b5329fb208ae74064665569670b94192365d5da669ea58e05180051486",
     "1649b7dd8847e279a40322dfbe654150c80bfe8498fc240bea66d512b4acef81",
     "475cf8967802eb27c9317c1eab97bd6b7db5e39c09b37b4c50cfaa0105c44fa3",
-    "79a93ab73223863c1d37f70d1e5d471943ac7125ca23b61264dcc779753cffc0"
+    "79a93ab73223863c1d37f70d1e5d471943ac7125ca23b61264dcc779753cffc0",
+    "84f0988e2cb7d24033d678481488775901caf7994510ea97258a65c9279409a2",
+    "14c17d34474d04e6b5d5feeb4cdd84ddd77de1e6136f9ceee9c7380b6085ade4"
   ],
   "titles": [
-    "Wall Street to launch all-night share trading",
     "Expanding AI access for California’s public servants",
     "The Distillers Unveil First Album in 24 Years",
     "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’",
@@ -2257,14 +2258,15 @@
     "Taylor Swift Nominated for a Golden Globe: Will the 5th Time Be the Charm?",
     "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material",
     "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-    "RCE Exploit in TeamViewer"
+    "RCE Exploit in TeamViewer",
+    "Damon Albarn, Taylor Swift, Colin Meloy Earn 2027 Golden Globe Nominations"
   ],
   "daily": {
     "2026-12-07": {
       "entertainment": 13,
       "nepal": 13,
       "gaming": 13,
-      "music": 8,
+      "music": 9,
       "business": 7,
       "tech": 7,
       "science": 5,
@@ -2273,6 +2275,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 128
+    "calls": 129
   }
 }
