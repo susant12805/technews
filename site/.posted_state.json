@@ -1859,10 +1859,11 @@
     "cb51df31d5569ad5ea87fabeefed67786d34482e00b1c36053232ac62db23668",
     "79c728438dd9858ba5911ac3410b3c1e5c402739b7f414467eb0203d192b86f1",
     "d8b3c0cf7c9a0ca85fa7cdab70f19e648eb5d1723737af7349a5fedbebfc3523",
-    "72afbd376ed0833487c2e4d0466d4801443b9e8a685f7b3ccd2666835e42b3a5"
+    "72afbd376ed0833487c2e4d0466d4801443b9e8a685f7b3ccd2666835e42b3a5",
+    "61268f68d6631dfda838cb2a2d98585c3398ba1a8a5a760b85cc9c368a8cfcc6",
+    "4f9422a07ae9bc44077dfd9b3fed49b5b1f1e309e36feecdbce8f6f8e403b332"
   ],
   "titles": [
-    "Listen to Two New Burial Songs",
     "Brain benefits of exercise could be transferred in a blood sample",
     "Three of the best board games for science lovers",
     "UK growth forecast upgraded for next year by OECD",
@@ -2161,7 +2162,8 @@
     "NSA weighing restrictions on AI-powered cryptography work",
     "British Independent Film Awards: Clio Barnard’s ‘I See Buildings Fall Like Lightning’ Takes Best Film — Full Winners List",
     "Devotees observe Bala Chaturdashi with ritual seed scattering at Pashupatinath",
-    "Final Fantasy Officially Returns to Midgar in New 2027 Release"
+    "Final Fantasy Officially Returns to Midgar in New 2027 Release",
+    "A Greener Anatahan"
   ],
   "daily": {
     "2026-12-07": {
@@ -2170,11 +2172,12 @@
       "gaming": 6,
       "music": 3,
       "business": 4,
-      "tech": 2
+      "tech": 2,
+      "science": 1
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 57
+    "calls": 58
   }
 }

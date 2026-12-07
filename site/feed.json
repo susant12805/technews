@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T05:05:25.009476+00:00",
+  "updated": "2026-12-07T05:55:28.614798+00:00",
   "posts": [
+    {
+      "id": "4f9422a07ae9bc44077dfd9b3fed49b5b1f1e309e36feecdbce8f6f8e403b332",
+      "created_at": "2026-12-07T05:55:28.614798+00:00",
+      "category": "science",
+      "headline": "Anatahan Volcano Returns to Green Over 20 Years After Eruption",
+      "summary": "उत्तर मरियाना टापुको अनाताहान ज्वालामुखीमा पहिलो पटक रेकर्ड गरिएको विस्फोट भएको २० वर्षभन्दा बढी समयपछि यो फेरि हरियाली बनेको छ। नासाका उपग्रह तस्बिरहरूले ज्वालामुखी गतिविधिसندर्भमा यस क्षेत्रको भूदृश्यको पुनरुत्थान देखाएका छन्।",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg?w=2048&#038;h=1439&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4f9422a07ae9bc44077dfd9b3fed49b5b1f1e309e36feecdbce8f6f8e403b332",
+      "source_title": "A Greener Anatahan",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d8b3c0cf7c9a0ca85fa7cdab70f19e648eb5d1723737af7349a5fedbebfc3523",
       "created_at": "2026-12-07T05:05:25.009476+00:00",
@@ -2446,23 +2460,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-05T16:35:27.733555+00:00"
-    },
-    {
-      "id": "500f01294e2558ec12f84326212c85435c7ac5b11a678c34dd3a724d907816fc",
-      "created_at": "2026-12-05T16:00:41.983523+00:00",
-      "category": "tech",
-      "headline": "Telepathic Instruments co-founder Charl Laubscher reflects on Google reliance",
-      "summary": "Charl Laubscher, co-founder and CEO of Telepathic Instruments, expressed discomfort regarding his heavy reliance on Google. Laubscher previously founded the design firm Love and Money before helping create the viral Orchid synth.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=500f01294e2558ec12f84326212c85435c7ac5b11a678c34dd3a724d907816fc",
-      "headline_ne": "टेलेप्याथिक इन्स्ट्रुमेन्ट्सका सह-संस्थापक चार्ल लाबस्चरले गुगलमाथिको निर्भरताप्रति असन्तुष्टि व्यक्त गरे",
-      "summary_ne": "टेलेप्याथिक इन्स्ट्रुमेन्ट्सका सह-संस्थापक तथा सीईओ चार्ल लाबस्चरले गुगलमाथि अत्यधिक निर्भर रहेकोमा असजिलो महसुस भएको बताएका छन्। उनले भाइरल ओर्चिड सिन्थ निर्माण गर्नुअघि लभ एन्ड मनी नामक डिजाइन फर्मको स्थापना गरेका थिए।",
-      "source_title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-05T22:05:17.340061+00:00"
     }
   ]
 }
