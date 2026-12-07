@@ -2040,10 +2040,13 @@
     "72b0d53ea52438f4725dc1e15a246c04139693f6e3ee27e245e59a631c4503d4",
     "e988284a37f4124b4d99f2dd18a1f74d1ee640f2a7114db6bc1b88f0d150aa3e",
     "f9ce21c5a41fe17e7d8d37886fdebb1753cc8612b09f8f88c871d81a381cb2fe",
-    "8aef2984bd84bb54d077018c2f3a37d9a9383a740dace7fc3e1c44c1730ad1d0"
+    "8aef2984bd84bb54d077018c2f3a37d9a9383a740dace7fc3e1c44c1730ad1d0",
+    "9213fefecd4dc6eb39ba705bbc15854afe950d6eff4786579e3e4f3941f9958b",
+    "456833efd8f2fcea2fde5ea3b1dc713cd5a21c0f44ab248020f2cc4f16944f7c",
+    "2a2c5ca2e356f8b44c72a314d4a28394986d122daf71723615450df86dab4acf",
+    "99aa42efd920fcb460fd78d3298249913deac7b01a6a6150fadd2b8407097e03"
   ],
   "titles": [
-    "DistroKid Says UMG’s AI Slop Lawsuit Is Just a Play to ‘Hobble’ Its ‘Superior Value Proposition’",
     "Police-customs dispute halts exports from Kathmandu airport",
     "OpenAI’s annualized revenue reportedly hovers at $50B",
     "Sols 5091-5096: The Little Camera That Could",
@@ -2342,7 +2345,8 @@
     "Banksy tribute to Michael Caine appears in London",
     "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
     "Jack White Adds 2027 Tour Dates",
-    "Nepali scientist cited for flood research"
+    "Nepali scientist cited for flood research",
+    "Suno wants to redefine what counts as AI-generated music with new label"
   ],
   "daily": {
     "2026-12-07": {
@@ -2353,7 +2357,7 @@
       "business": 8,
       "tech": 16,
       "science": 13,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
