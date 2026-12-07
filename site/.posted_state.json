@@ -1905,10 +1905,10 @@
     "cc745c24225b8cd54643073d77ddc4c1ebb6604e586343ef2b53edc3f8222ed1",
     "f013b7f8908aef63bcde255f2ea0f19aa502ae1d37f898b94beb078bf608473d",
     "a88983ac7ee9a400e9813af9ceb317a594c4e03f7138853cbdb5fc0a6e10f4f5",
-    "b4ed00c0f4f9254098f165225884ca1d99bdaacd715d29e51047a24b9fcade9b"
+    "b4ed00c0f4f9254098f165225884ca1d99bdaacd715d29e51047a24b9fcade9b",
+    "9322a191d0570c60b598abe16814f468aa2ac42f78e77a694980f406f26b1676"
   ],
   "titles": [
-    "Cold increases in Karnali, snowfall likely in five districts",
     "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
     "AI video can now reframe reality, making it harder than ever to tell what’s real",
     "The biggest obstacle to runaway AI is paying for compute",
@@ -2207,14 +2207,15 @@
     "We can now hack cells’ secret control panel to fight disease in a whole new way",
     "Blade Runner 2099 is the best science-fiction show of the year",
     "Spider-Man Faces His Evil Twin in Beyond the Spider-Verse’s Official Trailer",
-    "16 Nepalis receive Australia Awards scholarships for postgraduate studies"
+    "16 Nepalis receive Australia Awards scholarships for postgraduate studies",
+    "Backstreet Boys Announce 17th Residency Show as Part of The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup"
   ],
   "daily": {
     "2026-12-07": {
       "entertainment": 11,
       "nepal": 11,
       "gaming": 11,
-      "music": 4,
+      "music": 5,
       "business": 5,
       "tech": 2,
       "science": 3
@@ -2222,6 +2223,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 101
+    "calls": 102
   }
 }
