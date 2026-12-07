@@ -1913,14 +1913,15 @@
     "b1882fc0b0876a92e41213bbbd22d41ad39fc3fd7b8ba365892800c45ee3e0f7",
     "75fc6738a2eedbc005eacfe1105fc59fc8a808a6e8ecd97f1ffcc2909b2d3afd",
     "dc005813ba03a4aac0512250f37f7328540e7f63a89b8bd52fa44cfdb10e0275",
-    "72a58f12adc40210ca84c9e6a8e2002c014040e2c77a0434843885270f6a1c65"
+    "72a58f12adc40210ca84c9e6a8e2002c014040e2c77a0434843885270f6a1c65",
+    "d1a9d804f30434be2e34eacc2d9f18224e9ef1ef624d1cc776a26db50bc56d65",
+    "e3b328f09419ea3c83fcd9bcb15d0892fab74a083422e2919004de2b849db3cd",
+    "d255e3d8147a148f77ec88c5035aa63fcdc90ca272f3b31f02bde9119a671884",
+    "e66f11fb39aa312636678a108397f75ff113a1cf67f090900638f48192f7397b",
+    "36c88e35514eec2511c7f1a131d96545a6498f1432b095e00b2ef555ae11fbb5",
+    "36eb103e08f0e90d9f779316b48d110a44a0f9b2dd77a49bf36a9f908bc7da37"
   ],
   "titles": [
-    "The biggest obstacle to runaway AI is paying for compute",
-    "Designer Paul Smith pledges estate to foundation",
-    "New Scientist recommends a modern take on Hamlet, with added Radiohead",
-    "OpenAI solved a huge problem in computer science and didn’t even notice",
-    "US unexpectedly sheds 6,000 jobs in November",
     "Taylor Swift Hit the Road and Took in a Chiefs Away Game With MGK and Dakota Johnson",
     "Tim Cunningham, ‘Cheers’ Bar Patron, Dies at 80",
     "Xtreme Free Fire Nepal",
@@ -2215,22 +2216,27 @@
     "16 Nepalis receive Australia Awards scholarships for postgraduate studies",
     "Backstreet Boys Announce 17th Residency Show as Part of The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
     "OpenAI boss says US government wants closer ties with AI firms over security risks",
-    "OpenAI’s chief scientist: “We must establish a stopping point”"
+    "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
+    "The British Independent Film Awards: Mike Leigh, Bill Nighy & Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard",
+    "Democracy has been hijacked: UML Chairman Oli",
+    "Tesla and SpaceX give up on their mega merger",
+    "Elon Musk's Tesla and SpaceX call off merger talks"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 11,
-      "nepal": 11,
-      "gaming": 11,
+      "entertainment": 12,
+      "nepal": 12,
+      "gaming": 12,
       "music": 5,
-      "business": 6,
-      "tech": 2,
+      "business": 7,
+      "tech": 3,
       "science": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 110
+    "calls": 111
   }
 }
