@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T02:55:22.042237+00:00",
+  "updated": "2026-12-07T03:31:38.927130+00:00",
   "posts": [
+    {
+      "id": "6cee44b523b9e70821afa50ea7e41c4e0c13b64d5f5296c7c57a96633959e3e7",
+      "created_at": "2026-12-07T03:31:38.927130+00:00",
+      "category": "music",
+      "headline": "Fans Vote Lana Del Rey’s ‘Calico Christmas’ Favorite New Music",
+      "summary": "Lana Del Rey's holiday single has been chosen as the favorite new music of the week by fans. The cozy track secured 80% of the total vote.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6cee44b523b9e70821afa50ea7e41c4e0c13b64d5f5296c7c57a96633959e3e7",
+      "headline_ne": "लाना डेल रेको ‘क्यालिको क्रिष्टमस’ दर्शकद्वारा मनपर्ने नयाँ संगीत घोषित",
+      "summary_ne": "लाना डेल रेको यो हलिडे सिंगललाई दर्शकहरूले यस साताको मनपर्ने नयाँ संगीतको रूपमा छानेका छन्। यो आरामदायी गीतले कुल भोटको ८० प्रतिशत प्राप्त गरेको छ।",
+      "source_title": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "423c82f667c90a750c7378116e9e12fa258cc9dc8e6b751cbbc88747d420cdc7",
       "created_at": "2026-12-07T02:55:22.042237+00:00",
@@ -2445,22 +2461,6 @@
       "source_title": "NA Chair Dahal emphasizes collaboration among 3-tiers of government",
       "trend": 2,
       "hot": false
-    },
-    {
-      "id": "1ddbd18c7b7e1fbc7549979dd42dcc94cdd32d7ee8a337e825923c730c889896",
-      "created_at": "2026-12-05T13:25:24.540698+00:00",
-      "category": "gaming",
-      "headline": "The 5 Best GTA 6 Story Missions, Ranked",
-      "summary": "Grand Theft Auto 6 features 100 thrilling story missions. These are the best of the best.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/gta-6-best-missions-ranked/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1ddbd18c7b7e1fbc7549979dd42dcc94cdd32d7ee8a337e825923c730c889896",
-      "source_title": "The 5 Best GTA 6 Story Missions, Ranked",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जीटीए ६ का ५ उत्कृष्ट कथात्मक मिसनहरू, वरीयताक्रममा",
-      "summary_ne": "ग्र्यान्ड थेफ्ट अटो ६ मा १०० रोमाञ्चक कथात्मक मिसनहरू छन्। यहाँ तिनैमध्येका सर्वश्रेष्ठ मिसनहरूको सूची प्रस्तुत गरिएको छ।"
     }
   ]
 }
