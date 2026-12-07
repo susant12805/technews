@@ -2046,13 +2046,14 @@
     "2a2c5ca2e356f8b44c72a314d4a28394986d122daf71723615450df86dab4acf",
     "99aa42efd920fcb460fd78d3298249913deac7b01a6a6150fadd2b8407097e03",
     "8bbc84f21065b35516527c321ed94c81cb216730a7f6af781f319a31273daf84",
-    "02c123e0617a3a08fe3ffd025aafa7171fb0340ba2999554b93cc4b838056ab8"
+    "02c123e0617a3a08fe3ffd025aafa7171fb0340ba2999554b93cc4b838056ab8",
+    "76daa5d703b9e7058cf5bf03ee055cc143b3e1ce03053e2ce05bd8223fd3ba22",
+    "9edc0a2f5d54121a35b57240148e35779672a4e1fa9ce38800f30d1ab812d2eb",
+    "7a8460ae504eb761d69e789bc80361af6a2e72b6f9f7eb1223af8fb28370613f",
+    "161397d76d768c25ad1be5abc74acd3ba7ebed0a068978234f64573e8002ce62",
+    "38602f1b570ec7a2748653fb637428842971e5d652d87a405d3fab770733c653"
   ],
   "titles": [
-    "Police-customs dispute halts exports from Kathmandu airport",
-    "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "Sols 5091-5096: The Little Camera That Could",
-    "Paramount Hit With Class Action Lawsuit Over Alleged Hack That Exposed Staffers’ Private Data",
     "Claude still falls for old jailbreak exploits",
     "In Canada: Billboard Canada Women in Music & 40 Under 40 Celebrations Draw Major Industry Players",
     "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
@@ -2348,14 +2349,18 @@
     "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
     "Jack White Adds 2027 Tour Dates",
     "Nepali scientist cited for flood research",
-    "Suno wants to redefine what counts as AI-generated music with new label"
+    "Suno wants to redefine what counts as AI-generated music with new label",
+    "CBS Orders ‘Sheriff Country’ Spinoff ‘Edgewater Medical’ Starring Noah Reid & ‘Strike Force’ Starring Jesse Lee Soffer For 2027-28 Season",
+    "underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates",
+    "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+    "Preparations for Infrastructure Investment Conference near final stage"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 18,
-      "nepal": 18,
-      "gaming": 18,
-      "music": 18,
+      "entertainment": 19,
+      "nepal": 19,
+      "gaming": 19,
+      "music": 19,
       "business": 8,
       "tech": 16,
       "science": 13,
@@ -2364,6 +2369,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 180
+    "calls": 181
   }
 }
