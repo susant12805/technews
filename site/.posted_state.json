@@ -1846,10 +1846,11 @@
     "9c01695d3ffa3fc8474c3c97439150ce83f1237ee5a070741075dd07b4043a73",
     "d9c6fe283fad46efdb8ee5d591abd2f82abb358846007cc3969efe4b99363fc5",
     "423c82f667c90a750c7378116e9e12fa258cc9dc8e6b751cbbc88747d420cdc7",
-    "6cee44b523b9e70821afa50ea7e41c4e0c13b64d5f5296c7c57a96633959e3e7"
+    "6cee44b523b9e70821afa50ea7e41c4e0c13b64d5f5296c7c57a96633959e3e7",
+    "0bd986effd759336240e9fd27cabddd3ec658e1b716840b864a2ebcaee632c88",
+    "b3449e0c5cb4c0397849c13b428507c35346f4b25c5547a5a91ec30b52923c5d"
   ],
   "titles": [
-    "BLACKPINK’s Lisa Has a New Blind Box Collection With Bratz That Includes an Ultra-Rare Variation: Shop Here",
     "Mouse: P.I. For Hire Officially Changes Setting in New Single-Player DLC",
     "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
     "China and the US are racing to put astronauts on the moon – who will win?",
@@ -2148,7 +2149,8 @@
     "They found their loved ones’ remains. Now families wonder where to perform the last rites",
     "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set",
     "Wall Street's new 23-hour-a-day trading kicks off in Asia",
-    "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music"
+    "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
+    "Claude now burns your own tokens preparing bug reports for Anthropic"
   ],
   "daily": {
     "2026-12-07": {
@@ -2156,11 +2158,12 @@
       "nepal": 4,
       "gaming": 4,
       "music": 3,
-      "business": 4
+      "business": 4,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 39
+    "calls": 40
   }
 }
