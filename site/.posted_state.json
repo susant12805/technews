@@ -1909,7 +1909,8 @@
     "9322a191d0570c60b598abe16814f468aa2ac42f78e77a694980f406f26b1676",
     "1aa0712a85eb8ebd2722cb967a3e31a749011a14a27233786d14c86b0a3939c5",
     "5647c3e1c8214a221c3f1e2a1fc195b5735186f2218e3dd402e30c4dbf5a2d76",
-    "0eef94f89e043963aeb6e997d7ac160eab8ca2de019344500073d45c36e80140"
+    "0eef94f89e043963aeb6e997d7ac160eab8ca2de019344500073d45c36e80140",
+    "b1882fc0b0876a92e41213bbbd22d41ad39fc3fd7b8ba365892800c45ee3e0f7"
   ],
   "titles": [
     "The biggest obstacle to runaway AI is paying for compute",
@@ -2227,6 +2228,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 106
+    "calls": 107
   }
 }
