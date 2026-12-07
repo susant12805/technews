@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-07T16:01:43.817715+00:00",
+  "updated": "2026-12-07T16:15:56.923228+00:00",
   "posts": [
+    {
+      "id": "27d3bc1315282e1f002283ee7b1a9068f849e65bbd687af55921898fa5f11b03",
+      "created_at": "2026-12-07T16:15:56.923228+00:00",
+      "category": "tech",
+      "headline": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "summary": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach. According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses. What caught my…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50795410",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=27d3bc1315282e1f002283ee7b1a9068f849e65bbd687af55921898fa5f11b03",
+      "source_title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-07T16:15:56.923228+00:00"
+    },
     {
       "id": "a8a1ce6881307e5b0ff1d783a2d256d991342b120b86570d0d7bcad40d5d8c1c",
       "created_at": "2026-12-07T16:01:43.817715+00:00",
@@ -2406,23 +2421,6 @@
       "hot": false,
       "headline_ne": "थारू समुदायलाई नीतिगत तहमा विशेष अवसर दिनुपर्छ: एमाले अध्यक्ष ओली",
       "summary_ne": "दोलखा: एमाले अध्यक्ष केपी शर्मा ओलीले नीतिनिर्माण तहमा सहभागी हुन थामी समुदायलाई विशेष अवसर दिनुपर्ने बताएका छन्। प्रेस चौतारी नेपालद्वारा आज यहाँ आयोजित कार्यक्रमलाई सम्बोधन गर्दै उनले... सकारात्मक विभेदका उपायहरू अवलम्बन गर्नुपर्ने आवश्यकतामा जोड दिए।"
-    },
-    {
-      "id": "8a32f2394e4752d570b152793e94c70f31b095a20bd505c4efcc5ca266faec87",
-      "created_at": "2026-12-06T09:50:33.155330+00:00",
-      "category": "gaming",
-      "headline": "When Will 'Godzilla Minus Zero' Release on Streaming and Blu-ray?",
-      "summary": "Fans are awaiting the home release details for 'Godzilla Minus Zero'. Information regarding its arrival on streaming platforms, Blu-ray, and DVD is expected soon.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdgomi_ec012.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8a32f2394e4752d570b152793e94c70f31b095a20bd505c4efcc5ca266faec87",
-      "headline_ne": "'गोडजिला माइनस जिरो' स्ट्रिमिङ र ब्लु-रेमा कहिले आउँदैछ?",
-      "summary_ne": "प्रशंसकहरू 'गोडजिला माइनस जिरो' को होम रिलिजको विवरणको प्रतीक्षा गरिरहेका छन्। स्ट्रिमिङ प्लेटफर्म, ब्लु-रे र डीभिडिमा यसको आउने मितिको बारेमा जानकारी छिट्टै आउने अपेक्षा गरिएको छ।",
-      "source_title": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T09:50:33.155330+00:00"
     }
   ]
 }
