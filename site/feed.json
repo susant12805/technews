@@ -80,7 +80,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=1195a506fc24789fcaa3963e016c01508d4f9d4b27516b4eda0d8c60af725bda",
       "source_title": "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "भ्यागस नर्भ स्टिम्युलेसनले पेटको माइक्रोबायोममार्फत छारेरोगको आक्रमण घटाउन सक्ने",
+      "summary_ne": "भ्यागस नर्भ स्टिम्युलेसनले छारेरोगबाट पीडित व्यक्तिहरूमा हुने आक्रमणलाई रोक्न सक्छ, र अब यो कसरी काम गर्छ भन्ने बारे हामीसँग अझ स्पष्ट धारणा हुन सक्छ।"
     },
     {
       "id": "493b00bdfd78656bd1563f7429b254b5b8891d6ac6c9351ded7bf74301ae92b1",
@@ -491,10 +493,11 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=f3ed2b6f37c9a489f2dbde78a778e898d454ab0929bd8cd16198bb51d182610d",
       "source_title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "स्पेसएक्स र टेस्लाबीचको विलयको प्रयास रद्द, टेस्लाको मूल्य कति भन्नेमा सहमति भएन",
-      "summary_ne": "मस्कले यो विलय 'राम्रो विचार हुने' बताएका छन्, तर टेस्लाका शेयरधनीहरूले यसलाई स्वीकार नगर्न सक्छन्।"
+      "summary_ne": "मस्कले यो विलय 'राम्रो विचार हुने' बताएका छन्, तर टेस्लाका शेयरधनीहरूले यसलाई स्वीकार नगर्न सक्छन्।",
+      "hot_since": "2026-12-07T17:30:30.960890+00:00"
     },
     {
       "id": "3303854a7ca56bea77dfa5fbc46cb9ef7fc57c9a94f25331d575c840141a8c2b",
