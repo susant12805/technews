@@ -1820,12 +1820,12 @@
     "00967ae62257cf3d496936ebd52862cd3551adf154cc1658aa818b4d6672242e",
     "d2d0f69e0f30222a23e9b10848dfcb8cfdf7f0130ecdc6ff5f0b370c14925ade",
     "12e17d24928498497ee09c3395fd2d0c71ecb14b0fc3351a68c92ca4716a617d",
-    "204c9deb418e2e039faa4d304983fd76dcee2f0e51d2b1a33cc20121070772a0"
+    "204c9deb418e2e039faa4d304983fd76dcee2f0e51d2b1a33cc20121070772a0",
+    "90f085c94c2c60b8e09236c54e614e1ea8ada718f61ba712b8207ee5fdeca02f",
+    "3aaf50128f5011d3821512336e63eccf62209ddc2d04d52d0bd99455c0b15569",
+    "e97f8907cb0cc94ed48bf8739d0dd1c1ed8c4a36106707f3264ee15dcf02603d"
   ],
   "titles": [
-    "I quit big tech to build with AI",
-    "Slayyyter Relases New Album wor$t man in america: Stream",
-    "Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk",
     "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube",
     "Major Storm Soaks Southern California",
     "Gold price rises by Rs 1,300 per tola in Nepali market",
@@ -2122,21 +2122,20 @@
     "Former Madhesh Chief Minister Singh joins Nepali Congress",
     "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
     "Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton",
-    "The powerful figures and detail behind Man City deception - over 958 pages"
+    "The powerful figures and detail behind Man City deception - over 958 pages",
+    "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
+    "Thousands gather at Pashupatinath",
+    "EA's Football Future Looks a Lot like GTA Sports"
   ],
   "daily": {
-    "2026-12-06": {
-      "entertainment": 20,
-      "gaming": 20,
-      "nepal": 20,
-      "music": 13,
-      "business": 6,
-      "tech": 9,
-      "ai": 4
+    "2026-12-07": {
+      "entertainment": 1,
+      "nepal": 1,
+      "gaming": 1
     }
   },
   "llm": {
-    "date": "2026-12-06",
-    "calls": 200
+    "date": "2026-12-07",
+    "calls": 7
   }
 }
