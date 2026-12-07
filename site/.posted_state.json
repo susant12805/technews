@@ -1861,12 +1861,12 @@
     "d8b3c0cf7c9a0ca85fa7cdab70f19e648eb5d1723737af7349a5fedbebfc3523",
     "72afbd376ed0833487c2e4d0466d4801443b9e8a685f7b3ccd2666835e42b3a5",
     "61268f68d6631dfda838cb2a2d98585c3398ba1a8a5a760b85cc9c368a8cfcc6",
-    "4f9422a07ae9bc44077dfd9b3fed49b5b1f1e309e36feecdbce8f6f8e403b332"
+    "4f9422a07ae9bc44077dfd9b3fed49b5b1f1e309e36feecdbce8f6f8e403b332",
+    "6c8801ef900956486a3aa717f59534966f1c314b38fc8654a8123111118b78b6",
+    "9f0ba1d63151f55c3cb3bed5f629d8254eb864dd413cc1560ce009847a637d2b",
+    "fbf6a7d31a9e0249b90212d5b49530fe2eacda0694e4dad917cbfbe9dea84cc8"
   ],
   "titles": [
-    "Brain benefits of exercise could be transferred in a blood sample",
-    "Three of the best board games for science lovers",
-    "UK growth forecast upgraded for next year by OECD",
     "Non-drug approaches to preventing dementia now demonstrably effective",
     "Nepal, Philippines discuss strengthening bilateral ties",
     "It’s Official! Dispatch Is Getting A Season 2",
@@ -2163,13 +2163,16 @@
     "British Independent Film Awards: Clio Barnard’s ‘I See Buildings Fall Like Lightning’ Takes Best Film — Full Winners List",
     "Devotees observe Bala Chaturdashi with ritual seed scattering at Pashupatinath",
     "Final Fantasy Officially Returns to Midgar in New 2027 Release",
-    "A Greener Anatahan"
+    "A Greener Anatahan",
+    "Roscoe’s House Of Chicken And Waffles Shuts Its Doors",
+    "Hetauda-Dhalkebar 400 kV transmission line comes into regular operation",
+    "5 Platformers with Virtually Perfect Movement Systems"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 6,
-      "nepal": 6,
-      "gaming": 6,
+      "entertainment": 7,
+      "nepal": 7,
+      "gaming": 7,
       "music": 3,
       "business": 4,
       "tech": 2,
@@ -2178,6 +2181,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 60
+    "calls": 61
   }
 }
