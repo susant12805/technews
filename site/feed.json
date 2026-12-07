@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T14:30:36.362191+00:00",
+  "updated": "2026-12-07T14:35:24.499133+00:00",
   "posts": [
+    {
+      "id": "93be3c001e0b5cd0efa6685f9f6e26ef4eee3599066ade620d52ebf3a41d79c8",
+      "created_at": "2026-12-07T14:35:24.499133+00:00",
+      "category": "ai",
+      "headline": "Cohere updates its open-source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=93be3c001e0b5cd0efa6685f9f6e26ef4eee3599066ade620d52ebf3a41d79c8",
+      "source_title": "Cohere updates its open-source transcription model, launches a nano version",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
       "created_at": "2026-12-07T14:30:36.362191+00:00",
@@ -2436,23 +2450,6 @@
       "headline_ne": "महिला स्वास्थ्य स्वयंसेविकाले सार्वजनिक स्वास्थ्य सुदृढ पार्न महत्वपूर्ण भूमिका खेलेका छन् : ललितपुर मेयर",
       "summary_ne": "ललितपुर: ललितपुर महानगरपालिकाका प्रमुख चिरिबाबु महर्जनले घरदैलो सेवामार्फत महिला सामुदायिक स्वास्थ्य स्वयंसेविका (एफ सीएचभी) हरू Wले सार्वजनिक स्वास्थ्य र सामाजिक चेतनाको क्षेत्रमा महत्वपूर्ण योगदान पुर्‍याएको बताएका छन्। एक कार्यक्रममा बोल्दै उनले सो कुरा बताएका हुन्।",
       "hot_since": "2026-12-06T07:20:22.659206+00:00"
-    },
-    {
-      "id": "05290616bcfba774ee49f470972b464a31d83ddcfb83b6c60b5f9099e3a79494",
-      "created_at": "2026-12-06T03:50:27.850416+00:00",
-      "category": "entertainment",
-      "headline": "Oscar-Nominated Composer Laurence Rosenthal Dies at 100",
-      "summary": "Oscar-nominated composer Laurence Rosenthal has passed away at the age of 100. His daughter stated he died of multiple complications from old age at a hospital in Geneva, Switzerland. He continued composing until the week before his death.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-57323927.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=05290616bcfba774ee49f470972b464a31d83ddcfb83b6c60b5f9099e3a79494",
-      "headline_ne": "अस्कर मनोनित संगीतकार लरेन्स रोजेन्थलको १०० वर्षको उमेरमा निधन",
-      "summary_ne": "अस्कर मनोनित संगीतकार लरेन्स रोजेन्थलको १०० वर्षको उमेरमा निधन भएको छ। उनकी छोरीका अनुसार स्विट्जरल्याण्डको जेनेभास्थित एक अस्पतालमा बुढ्यौलीका कारण आएका विभिन्न जटिलताका कारण उनको निधन भएको हो। उनले आफ्नो मृत्यु हुनुभन्दा एक साता अघिसम्म पनि संगीत सिर्जना जारी राखेका थिए।",
-      "source_title": "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T03:50:27.850416+00:00"
     }
   ]
 }
