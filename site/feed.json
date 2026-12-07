@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-07T03:50:27.062024+00:00",
+  "updated": "2026-12-07T04:00:40.286070+00:00",
   "posts": [
+    {
+      "id": "31b53a897dbe0ae55660198f0358720b016860f6e00a636093200651a01116a6",
+      "created_at": "2026-12-07T04:00:40.286070+00:00",
+      "category": "tech",
+      "headline": "NSA Weighs Restrictions on AI-Powered Cryptography Work",
+      "summary": "The U.S. National Security Agency is considering placing restrictions on cryptography work powered by artificial intelligence. The potential measures are currently being weighed by the agency.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=31b53a897dbe0ae55660198f0358720b016860f6e00a636093200651a01116a6",
+      "headline_ne": "NSA ले AI-संचालित क्रिप्टोग्राफी काममा प्रतिबन्ध लगाउने विचार गर्दै",
+      "summary_ne": "अमेरिकी राष्ट्रिय सुरक्षा एजेन्सी (NSA) ले कृत्रिम बौद्धिकता (AI) द्वारा संचालित क्रिप्टोग्राफी कार्यमा प्रतिबन्ध लगाउने विचार गरिरहेको छ। सम्भावित उपायहरूमाथि अहिले एजेन्सीले विचार गरिरहेको छ।",
+      "source_title": "NSA weighing restrictions on AI-powered cryptography work",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-07T04:00:40.286070+00:00"
+    },
     {
       "id": "2b9ad37542088474a5a111aa60a8d50a9ab61ab6b66e773f6fc94ff6084434be",
       "created_at": "2026-12-07T03:50:27.062024+00:00",
@@ -2441,22 +2458,6 @@
       "hot": false,
       "headline_ne": "नेपालगन्जमा पोखरीमा डुबेर दुई किशोरको मृत्यु",
       "summary_ne": "बाँकेको नेपालगन्ज उपमहानगरपालिका वडा नम्बर १९ स्थित छकुने नजिकैको पोखरीमा डुबेर दुई किशोरको मृत्यु भएको छ। प्रहरीका अनुसार एक किशोर सुरुमा पोखरीमा डुबेका थिए भने अर्का किशोर उनलाई बचाउने क्रममा ज्यान गुमाएका हुन्।"
-    },
-    {
-      "id": "9f4c5b3a363371b36cb78affc39ed95328b989e0f35296873f7f6a47fe09023e",
-      "created_at": "2026-12-05T15:05:25.456237+00:00",
-      "category": "tech",
-      "headline": "Odyssey CEO Oliver Cameron Discusses AI World Models on Decoder",
-      "summary": "Odyssey CEO Oliver Cameron appeared on a live episode of the Decoder podcast at the AWS re:Invent conference. He discussed his work building AI world models designed to control robots and mechanical devices in the physical world.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9f4c5b3a363371b36cb78affc39ed95328b989e0f35296873f7f6a47fe09023e",
-      "headline_ne": "डिकोडर पोडकास्टमा ओडिसीका सीईओ ओलिभर क्यामरुनसँग अन्तर्वार्ता",
-      "summary_ne": "एडब्ल्युएस रीइभेन्ट सम्मेलनमा ओडिसीका सीईओ ओलिभर क्यामरुन डिकोडर पोडकास्टको प्रत्यक्ष एपिसोडमा उपस्थित भएका थिए। उनले वास्तविक संसारमा रोबोट र मेकानिकल उपकरणहरू नियन्त्रण गर्न डिजाइन गरिएका एआई विश्व मोडलहरू निर्माण गर्ने आफ्नो कार्यबारे छलफल गरे।",
-      "source_title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

@@ -1851,10 +1851,10 @@
     "b3449e0c5cb4c0397849c13b428507c35346f4b25c5547a5a91ec30b52923c5d",
     "bbcf6a29ccfd9d44b27393b374a8e3f56f5826c0648a180a3b589ce27b581fcb",
     "64bc0ee339f761bc5aeea60509484ad64b421807531939e4cdc01f5c0c41d7e8",
-    "2b9ad37542088474a5a111aa60a8d50a9ab61ab6b66e773f6fc94ff6084434be"
+    "2b9ad37542088474a5a111aa60a8d50a9ab61ab6b66e773f6fc94ff6084434be",
+    "31b53a897dbe0ae55660198f0358720b016860f6e00a636093200651a01116a6"
   ],
   "titles": [
-    "Keeping HTTPS Connections Safe in Chrome",
     "Nepal Meteorological Department White Paper, 2026 approved",
     "Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.",
     "76 Years Ago, 'Peanuts' Officially Debuted with a Delightfully Cruel First Comic",
@@ -2153,7 +2153,8 @@
     "Claude now burns your own tokens preparing bug reports for Anthropic",
     "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
     "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
-    "The GI Joe Movie Reboot Officially Casts Its Duke"
+    "The GI Joe Movie Reboot Officially Casts Its Duke",
+    "NSA weighing restrictions on AI-powered cryptography work"
   ],
   "daily": {
     "2026-12-07": {
@@ -2162,11 +2163,11 @@
       "gaming": 5,
       "music": 3,
       "business": 4,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 41
+    "calls": 42
   }
 }
