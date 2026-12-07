@@ -1898,10 +1898,10 @@
     "0869afbaee90b47b97adb72c77746e0f1ba29b1bd6fc1f2cc67fa439c745e596",
     "2b0dfa0ba9a2a72b36eae44c537766a9009065a82d9a7d2e5a7d02ec253d5fc7",
     "b48d8634b120968ebcf4ebc44132601535d6834b732bacb6e51ecf606689a754",
-    "3cff02fb32828ddff7a40aeae399e1042eca18b6e3e44ab77e2c4d86490bfec2"
+    "3cff02fb32828ddff7a40aeae399e1042eca18b6e3e44ab77e2c4d86490bfec2",
+    "bbc61a95c624c92844f8ff927637c7bd69dc25e1b8f68ab04772df1414e46dba"
   ],
   "titles": [
-    "Long-term stewardship: the overlooked key to nature recovery",
     "Why saving nature takes more than conservation",
     "Celine Dion Set For First U.K. Shows in Eight Years at BST Hyde Park",
     "Chris Hemsworth Dodges Gatecrasher Who Attempts To Rush Him During Television Interview At ‘Doomsday’ Red Carpet Event",
@@ -2200,7 +2200,8 @@
     "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
     "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
     "Tax rises force distilleries to change how they work",
-    "Golden Globes Nominations 2027 (Updating Live)"
+    "Golden Globes Nominations 2027 (Updating Live)",
+    "We can now hack cells’ secret control panel to fight disease in a whole new way"
   ],
   "daily": {
     "2026-12-07": {
@@ -2210,7 +2211,7 @@
       "music": 4,
       "business": 5,
       "tech": 2,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {

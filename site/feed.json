@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T10:20:32.874444+00:00",
+  "updated": "2026-12-07T10:30:39.693879+00:00",
   "posts": [
+    {
+      "id": "bbc61a95c624c92844f8ff927637c7bd69dc25e1b8f68ab04772df1414e46dba",
+      "created_at": "2026-12-07T10:30:39.693879+00:00",
+      "category": "science",
+      "headline": "We can now hack cells’ secret control panel to fight disease in a whole new way",
+      "summary": "We've known that molecules on the surface of our cells reveal their inner states. Now we've finally cracked how to manipulate them in ways that could help treat cancer, Alzheimer's and more",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322779802.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bbc61a95c624c92844f8ff927637c7bd69dc25e1b8f68ab04772df1414e46dba",
+      "source_title": "We can now hack cells’ secret control panel to fight disease in a whole new way",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2b0dfa0ba9a2a72b36eae44c537766a9009065a82d9a7d2e5a7d02ec253d5fc7",
       "created_at": "2026-12-07T10:20:32.874444+00:00",
@@ -2448,23 +2462,6 @@
       "hot": false,
       "headline_ne": "आरियाना ग्रान्डेको ‘पेटल’ पप एयरप्ले चार्टको शीर्ष स्थानमा",
       "summary_ne": "पप सुपरस्टारले यस फर्म्याटमा आफ्नो १२औँ नम्बर १ सफलता हासिल गरेकी छिन्।"
-    },
-    {
-      "id": "5eba77a44ffc04eb19c81b57a260fb8a815d2a082b058625abd573f195be43ef",
-      "created_at": "2026-12-05T19:50:26.935122+00:00",
-      "category": "tech",
-      "headline": "OpenAI and Anthropic Identify Weaknesses in Internet Cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement revealing they independently found mathematical flaws in current internet cryptography. The companies stated they immediately disclosed these weaknesses to the US government, confirming they are the frontier AI companies previously referenced.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5eba77a44ffc04eb19c81b57a260fb8a815d2a082b058625abd573f195be43ef",
-      "headline_ne": "ओपनएआई र एन्थ्रोपिकले इन्टरनेट क्रिप्टोग्राफीमा कमजोरीहरू फेला पारे",
-      "summary_ne": "ओपनएआई र एन्थ्रोपिकले संयुक्त विज्ञप्ति जारी गर्दै हालको इन्टरनेट क्रिप्टोग्राफीमा गणितीय त्रुटिहरू भेट्टाएको खुलासा गरेका छन्। कम्पनीहरूले यी कमजोरीहरू तुरुन्तै अमेरिकी सरकारलाई जानकारी गराएको बताएका छन्।",
-      "source_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-05T20:05:20.305368+00:00"
     }
   ]
 }
