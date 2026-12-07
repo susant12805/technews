@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-07T17:05:28.565739+00:00",
+  "updated": "2026-12-07T17:45:42.085191+00:00",
   "posts": [
+    {
+      "id": "fcbdc202c642eb2e4e673b5376e16e2bf6a741709f73211f1b18c1da4d432dcf",
+      "created_at": "2026-12-07T17:45:42.085191+00:00",
+      "category": "science",
+      "headline": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+      "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections…",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
+      "image": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fcbdc202c642eb2e4e673b5376e16e2bf6a741709f73211f1b18c1da4d432dcf",
+      "source_title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "6bab7141d15ac904dbfa96f659d3d615ce817e8bf0eb8d7d4d689afcf795e02e",
+      "created_at": "2026-12-07T17:45:42.083595+00:00",
+      "category": "science",
+      "headline": "NASA Visualizes Solar Storms and Satellites in the Thermosphere",
+      "summary": "नासाले सन् २०२४ को मे ७ देखि ११ बीचमा पृथ्वीतर्फ आएका शक्तिशाली सौर्य ज्वाला र कोरोनल मास इजेक्टेसनको प्रभाव देखाउने भिजुअलहरू तयार गरेको छ। यी सौर्य घटनाहरू प्रतिघन्टा ३० लाख माइलसम्मको गतिमा पृथ्वीतर्फ आएका थिए।",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
+      "image": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6bab7141d15ac904dbfa96f659d3d615ce817e8bf0eb8d7d4d689afcf795e02e",
+      "source_title": "Satellites in the Thermosphere",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b50e15e60523dd6c8058efcf4ca1835e38d5e6f858493939cf4110432fc2d124",
       "created_at": "2026-12-07T17:05:28.565739+00:00",
@@ -2398,39 +2426,6 @@
       "hot": false,
       "headline_ne": "देउवा पक्षको भेलामा सहभागी हुने नेताहरूलाई नेपाली कांग्रेसको कारबाहीको चेतावनी",
       "summary_ne": "काठमाडौँ: नेपाली कांग्रेसले निवर्तमान सभापति शेरबहादुर देउवा पक्षले आयोजना गरेको १५औँ महाधिवेशनमा सहभागी हुने पार्टीका नेता तथा कार्यकर्ताहरूलाई अनुशासनको कारबाही गर्ने चेतावनी दिएको छ।..."
-    },
-    {
-      "id": "f6871675cf5667a7cbf63420b68b2bd9858b577d60e60d44518f8395eeed9fad",
-      "created_at": "2026-12-06T12:15:28.817858+00:00",
-      "category": "entertainment",
-      "headline": "Amanda Seyfried Makes SNL Hosting Debut With 'Mean Girls' References",
-      "summary": "सन् २०१४ को चलचित्र 'मीन गर्ल्स' मा पर्दामा डेबिट गरेको दुई दशकभन्दा बढी समयपछि अमान्डा सेफ्रिडले 'सटरडे नाइट लाइभ' (SNL) होस्ट गरेकी छिन्। आफ्नो ओपनिङ मोनोलगको क्रममा, ओस्करका लागि मनोनीत सेफ्रिडले सन् २००४ को किशोर चलचित्रमा सुरुमा रेजिना जर्जको भूमिकाका लागि अडिसन दिएको मजाक गरिन्।",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-8.44.53-PM-1.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f6871675cf5667a7cbf63420b68b2bd9858b577d60e60d44518f8395eeed9fad",
-      "source_title": "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T12:15:28.817858+00:00",
-      "headline_ne": "अमान्डा सेफ्रिडले 'मीन गर्ल्स' का सन्दर्भसहित पहिलो पटक 'SNL' होस्ट गरिन्",
-      "summary_ne": "सन् २०१४ को चलचित्र 'मीन गर्ल्स' मा पर्दामा डेबिट गरेको दुई दशकभन्दा बढी समयपछि अमान्डा सेफ्रिडले 'सटरडे नाइट लाइभ' (SNL) होस्ट गरेकी छिन्। आफ्नो ओपनिङ मोनोलगको क्रममा, ओस्करका लागि मनोनीत सेफ्रिडले सन् २००४ को किशोर चलचित्रमा सुरुमा रेजिना जर्जको भूमिकाका लागि अडिसन दिएको मजाक गरिन्।"
-    },
-    {
-      "id": "5a85df9b200eb19976654ce156486a3afc1fe5b97fa4097f2cfdce9904b6afe7",
-      "created_at": "2026-12-06T11:50:28.867435+00:00",
-      "category": "business",
-      "headline": "Business secretary warns against laws to slow AI development",
-      "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ade9/live/391968f0-f16a-11f1-99b6-a35a62fa4264.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5a85df9b200eb19976654ce156486a3afc1fe5b97fa4097f2cfdce9904b6afe7",
-      "source_title": "Business secretary warns against laws to slow AI development",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआई विकासलाई सुस्त बनाउने कानुनविरुद्ध व्यापार सचिवको चेतावनी",
-      "summary_ne": "जोनाथन रेयानल्ड्सले यस क्षेत्रमा प्रगति रोक्दा बेलायतले नयाँ मोडलहरूमा पहुँच गुमाउने बताएका छन्।"
     }
   ]
 }
