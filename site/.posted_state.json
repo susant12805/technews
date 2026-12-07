@@ -1868,12 +1868,14 @@
     "53080591980250c10462e277c40c669ef371e8f98528f7b9836c5b697742645e",
     "1c26659fcbbe8ab8ebd1160d8691337f0fd3257d420b5c96ca34a2c34bd24784",
     "c685da3eb72795534591f79e2bd4845a7ae8783e2f95d372f0f87d6a73a21bac",
-    "4ca488ec1b5ad036bc8d6a83a86f63c41b2b8eb81121422b42006df803dccc65"
+    "4ca488ec1b5ad036bc8d6a83a86f63c41b2b8eb81121422b42006df803dccc65",
+    "6d59b7f3be7a65d279076c3aae0785e08110249158a85fa5dee675538dc8487b",
+    "366f5f47913c3461f59182c3a7906869c884f45d796c4c62597bd48a21c1862e",
+    "786d4da361216e4ef741c8adf7033490b97c80a00dce7bcb8c69f8e870135e55",
+    "3d24ed33e51976c96cf93b3babf7b97e99d20e46d459a93a95137511df7d510b",
+    "e0281b6d69fd2cb9fa81b59e07ad17318106769b0a79a384e527e57ade8d3fea"
   ],
   "titles": [
-    "Non-drug approaches to preventing dementia now demonstrably effective",
-    "Nepal, Philippines discuss strengthening bilateral ties",
-    "It’s Official! Dispatch Is Getting A Season 2",
     "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
     "‘Eternal Return’ Review: Naomi Scott and Kit Harington’s Chemistry Elevates an Endearing if Over-Plotted Romantasy",
     "Houston Rapper Sauce Walka Arrested on Federal Human Trafficking Charges",
@@ -2170,13 +2172,16 @@
     "A Greener Anatahan",
     "Roscoe’s House Of Chicken And Waffles Shuts Its Doors",
     "Hetauda-Dhalkebar 400 kV transmission line comes into regular operation",
-    "5 Platformers with Virtually Perfect Movement Systems"
+    "5 Platformers with Virtually Perfect Movement Systems",
+    "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+    "Communist party leaders leave for 10-day visit to China",
+    "5 Most Unwatchable Episodes of 'The X-Files'"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 7,
-      "nepal": 7,
-      "gaming": 7,
+      "entertainment": 8,
+      "nepal": 8,
+      "gaming": 8,
       "music": 3,
       "business": 4,
       "tech": 2,
@@ -2185,6 +2190,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 70
+    "calls": 71
   }
 }
