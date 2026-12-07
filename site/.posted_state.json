@@ -2093,11 +2093,14 @@
     "1ff0662ead4e5fe2b50226df89dcf3e53903645da595e2619a832f736fc7a9d8",
     "7ba5dc4f07ffe9f6b7fc63c3a757b4795e0b355d314e60222c69b8caea258aa3",
     "e116e8d55213b5f74409301e680c8ab6fcdb5da0379a3c076811997b6a0ca161",
-    "881b34dbb26390037fc2514dc969a5eb2c0e940a1a0b4f8c40de70d683ec0697"
+    "881b34dbb26390037fc2514dc969a5eb2c0e940a1a0b4f8c40de70d683ec0697",
+    "ea4b68b923de9871bc99af1febc6b8d4cdf58bd7738983dad7f56fdf118c5f23",
+    "01cc0bebaf92ab2ecfe512dfe42f7ebdb8decf7e4ac2887e7533f7a4c27ddece",
+    "57b8024f4f70882649f76e8105d4e581325ce2c16be88560a599f2c36c8854de",
+    "c1ccb967eac2f08413493cb06c4a328fe6c821617c3e802cdf2cc6e396d02e55",
+    "f4bbeef1469b43ded7e2ab83a1d5dd7ae9c2e6f80c294b18a614efdb33071c13"
   ],
   "titles": [
-    "Trump Signs Order Renaming San Bernardino National Forest After John Wayne",
-    "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
     "8 Fantasy Books With the Most Expansive Worldbuilding",
     "T20 Cricket Series: Nepal ‘A’ to face Thailand today",
     "Billie Holiday and Anuel AA Pardoned by President Trump",
@@ -2395,7 +2398,9 @@
     "Deuba faction’s NC convention closed session scheduled for Tuesday",
     "UK social media ban for under-16s to start on 26 May",
     "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says"
+    "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+    "Ask HN: Is Learning a Waste of Time?",
+    "Instinct and DoorDash team up for agent-led deliveries"
   ],
   "daily": {
     "2026-12-07": {
@@ -2404,9 +2409,9 @@
       "gaming": 20,
       "music": 20,
       "business": 10,
-      "tech": 18,
+      "tech": 19,
       "science": 20,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {

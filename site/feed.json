@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-07T23:20:29.278581+00:00",
+  "updated": "2026-12-07T23:25:54.929136+00:00",
   "posts": [
+    {
+      "id": "f4bbeef1469b43ded7e2ab83a1d5dd7ae9c2e6f80c294b18a614efdb33071c13",
+      "created_at": "2026-12-07T23:25:54.929136+00:00",
+      "category": "ai",
+      "headline": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f4bbeef1469b43ded7e2ab83a1d5dd7ae9c2e6f80c294b18a614efdb33071c13",
+      "source_title": "Instinct and DoorDash team up for agent-led deliveries",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "01cc0bebaf92ab2ecfe512dfe42f7ebdb8decf7e4ac2887e7533f7a4c27ddece",
+      "created_at": "2026-12-07T23:25:54.801883+00:00",
+      "category": "tech",
+      "headline": "Ask HN: Is Learning a Waste of Time?",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50797973",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=01cc0bebaf92ab2ecfe512dfe42f7ebdb8decf7e4ac2887e7533f7a4c27ddece",
+      "source_title": "Ask HN: Is Learning a Waste of Time?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-07T23:25:54.801883+00:00"
+    },
     {
       "id": "881b34dbb26390037fc2514dc969a5eb2c0e940a1a0b4f8c40de70d683ec0697",
       "created_at": "2026-12-07T23:20:29.278581+00:00",
@@ -2389,39 +2418,6 @@
       "source_title": "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "079c2666e9e6f366066e96da6e90a3f3f87e04eb0a1c609c06b4ceff921a2074",
-      "created_at": "2026-12-06T19:25:23.994216+00:00",
-      "category": "nepal",
-      "headline": "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
-      "summary": "KATHMANDU: Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane held talks with Chinese Ambassador to Nepal Zhang Maoming today. The two held a courtesy meeting at Lamichhane’s residence in Budhanilkantha on Sunday evening. According to Lamichhane’s Secretariat, they held…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/06/578256/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Zhang-Maoming-Rabi-400x220.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=079c2666e9e6f366066e96da6e90a3f3f87e04eb0a1c609c06b4ceff921a2074",
-      "source_title": "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रास्वपा सभापति लामिछाने र चिनियाँ राजदूतबीच भेटवार्ता",
-      "summary_ne": "काठमाडौं: राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछाने र नेपालका लागि चिनियाँ राजदूत झाङ माओमिङबीच आज भेटवार्ता भएको छ। उनीहरूबीच आइतबार साँझ बुढानीलकण्ठस्थित लामिछानेको निवासमा शिष्टाचार भेटवार्ता भएको हो। लामिछानेको सचिवालयका अनुसार उनीहरूले..."
-    },
-    {
-      "id": "17b6e5cdcd88a11aa25f2d0776221284a07351f4fa89672b1492e2471748a36e",
-      "created_at": "2026-12-06T19:25:23.974040+00:00",
-      "category": "gaming",
-      "headline": "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
-      "summary": "Art Of The Brand hosts Camille Moore and Phillip Millar feel Rockstar is missing out on the 'innovation' of selling out like other popular games",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
-      "image": "https://kotaku.com/app/uploads/2026/12/gtacocacola.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=17b6e5cdcd88a11aa25f2d0776221284a07351f4fa89672b1492e2471748a36e",
-      "source_title": "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T19:25:23.974040+00:00",
-      "headline_ne": "जीटीए ६ मा वास्तविक ब्रान्डहरू नभएकोमा ब्रान्डिङ पोडकास्टरहरूको गुनासो: 'तिनीहरू फोर्टनाइटको अनुसरण गरिरहेका छैनन्'",
-      "summary_ne": "'आर्ट अफ द ब्रान्ड' का सञ्चालक क्यामिल मुर र फिलिप मिलरलाई लाग्छ कि रकस्टारले अन्य लोकप्रिय खेलहरूजस्तै विज्ञापन बेच्ने 'नवीनता' गुमाइरहेको छ।"
     }
   ]
 }
