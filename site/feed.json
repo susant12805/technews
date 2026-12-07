@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T11:15:27.101604+00:00",
+  "updated": "2026-12-07T11:35:34.354677+00:00",
   "posts": [
+    {
+      "id": "0eef94f89e043963aeb6e997d7ac160eab8ca2de019344500073d45c36e80140",
+      "created_at": "2026-12-07T11:35:34.354677+00:00",
+      "category": "ai",
+      "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0eef94f89e043963aeb6e997d7ac160eab8ca2de019344500073d45c36e80140",
+      "source_title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1aa0712a85eb8ebd2722cb967a3e31a749011a14a27233786d14c86b0a3939c5",
       "created_at": "2026-12-07T11:15:27.101604+00:00",
@@ -2447,22 +2461,6 @@
       "hot": false,
       "headline_ne": "दशौँ राष्ट्रिय खेलकुद: महिला फुटबलमा सुदूरपश्चिमको लुम्बिनीमाथि ४-० को सानदार जित",
       "summary_ne": "सुर्खेत: शनिबार भएको दशौँ राष्ट्रिय खेलकुद अन्तर्गतको महिला फुटबल प्रतियोगितामा सुदूरपश्चिम प्रदेशले लुम्बिनी प्रदेशलाई ४-० गोल अन्तरले पराजित गरेको छ। वीरेन्द्रनगरस्थित कर्णाली प्रदेश रङ्गशालामा भएको खेलमा सुदूरपश्चिमले खेलमा पूर्ण नियन्त्रण राख्दै प्रभावशाली जित हात पारेको हो। लीला चन्द..."
-    },
-    {
-      "id": "8f293aaef454253aa27b5a82caf650ed2e13ccc629134c15cdba73650cce156e",
-      "created_at": "2026-12-05T20:40:26.726476+00:00",
-      "category": "gaming",
-      "headline": "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
-      "summary": "George R.R. Martin's Game of Thrones franchise is getting its first official film adaptation with Aegon's Conquest coming to movie theaters in 2029.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/game-of-thrones-aegons-conquest-movie-release-date-2029/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16131305/Game_of_Thrones_S08E01_dragon.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8f293aaef454253aa27b5a82caf650ed2e13ccc629134c15cdba73650cce156e",
-      "source_title": "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ग्लेम अफ थ्रोन्स २०२९ मा 'एगोन्स कन्क्वेस्ट' मार्फत आधिकारिक रूपमा फर्किँदै",
-      "summary_ne": "जर्ज आर.आर. मार्टिनको 'गेम अफ थ्रोन्स' फ्रन्चाइजले आफ्नो पहिलो आधिकारिक चलचित्र रूपान्तरणको रूपमा 'एगोन्स कन्क्वेस्ट' २०२९ मा हलहरूमा ल्याउँदैछ।"
     }
   ]
 }
