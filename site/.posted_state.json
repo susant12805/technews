@@ -2068,10 +2068,11 @@
     "73d38005149398eba1ca62280e1acb11951f672860a5cfe21dda805e29d7e17d",
     "680d4f998fc88091b2bc131da7bcf8c9dd4cdbaa412f3a027a80ab98f9f83671",
     "25e08989eeb469a03d4bc17afad3fc284aa76fad0ab1eea64a4bcd50728077b4",
-    "f777f25da2e5b805235bb66284368bc593a02af6bdc11ebdf9329a71ed52dc6b"
+    "f777f25da2e5b805235bb66284368bc593a02af6bdc11ebdf9329a71ed52dc6b",
+    "7b320b685ca393fde6644e6873c9880e16021da22de46f1569a4f843b25747aa",
+    "c2166a13eabf6a420192eb4fed46c3dc4da1013325aa00c1fbd3030b127eca77"
   ],
   "titles": [
-    "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
     "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
     "Ranimahal’s artistic design enchants festival visitors",
     "Suge Knight Says ‘Hip-Hop Would’ve Been Better as a Whole’ If ‘Tupac Tapes’ Aired in 1996: ‘It Would’ve Forced Us to Sit Down as Men’",
@@ -2370,7 +2371,8 @@
     "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
     "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
     "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-    "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae"
+    "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+    "California orders wireless carriers to publish accurate signal strength maps"
   ],
   "daily": {
     "2026-12-07": {
@@ -2379,13 +2381,13 @@
       "gaming": 19,
       "music": 19,
       "business": 8,
-      "tech": 16,
+      "tech": 17,
       "science": 19,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 189
+    "calls": 190
   }
 }

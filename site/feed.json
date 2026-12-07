@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T21:10:29.136163+00:00",
+  "updated": "2026-12-07T21:45:28.254799+00:00",
   "posts": [
+    {
+      "id": "c2166a13eabf6a420192eb4fed46c3dc4da1013325aa00c1fbd3030b127eca77",
+      "created_at": "2026-12-07T21:45:28.254799+00:00",
+      "category": "tech",
+      "headline": "California orders carriers to publish accurate signal strength maps",
+      "summary": "California has ordered major wireless carriers, including AT&T, Verizon, and T-Mobile, to publish accurate signal strength maps. The carriers have previously sought to keep their internal coverage data secret.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cellular-tower-1152x648-1796672423.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c2166a13eabf6a420192eb4fed46c3dc4da1013325aa00c1fbd3030b127eca77",
+      "headline_ne": "क्यालिफोर्नियाद्वारा वायरलेस सेवा प्रदायकहरूलाई सही सिग्नल नक्सा प्रकाशित गर्न आदेश",
+      "summary_ne": "क्यालिफोर्नियाले एट एण्ड टी, भेरिजोन र टी-मोबाइल लगायतका प्रमुख वायरलेस सेवा प्रदायकहरूलाई सही सिग्नल शक्ति नक्सा प्रकाशित गर्न आदेश दिएको छ। यी सेवा प्रदायकहरूले यसअघि आफ्नो आन्तरिक कभरेज डाटा गोप्य राख्न चाहेका थिए।",
+      "source_title": "California orders wireless carriers to publish accurate signal strength maps",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9e977b053c7b1566c4b333e16d551abdc1c48c23e0f2bb725fa7483c785e6d41",
       "created_at": "2026-12-07T21:10:29.136163+00:00",
@@ -2406,23 +2422,6 @@
       "hot": false,
       "headline_ne": "भोटेकोशी बाढीका १३ पीडितको डीएनए परीक्षणबाट पहिचान, परिवारलाई बुझाइयो अवशेष",
       "summary_ne": "काठमाडौँ, डिसेम्बर ६: साउन ११ गते (अगस्ट २६) को भोटेकोशी बाढीपछि भेटिएका पीडितहरूको अवशेष डीएनए पहिचानपश्चात उनीहरूका परिवारलाई हस्तान्तरण गरिएको छ। देशका विभिन्न भागबाट भेटिएका शव र मानव अवशेषहरूबाट कुल १,४४५ वटा नमुना सङ्कलन गरिएको थियो।..."
-    },
-    {
-      "id": "e8ff56753cbd75d9c33b8ce2769d249f9db0cfa0271ea84af387dd5d3c635e37",
-      "created_at": "2026-12-06T18:15:34.122437+00:00",
-      "category": "entertainment",
-      "headline": "'Hunger Games' Crosses $500 Million Globally in Subdued Weekend",
-      "summary": "'हंगर गेम्स' फ्रान्चाइजीले सुस्त प्रि-हलिडे सप्ताहन्तमा विश्वव्यापी रूपमा ५० करोड डलर ग्रस कलेक्सन पार गरेको छ। यसैबीच, 'भ्वाइलेन्ट नाइट २' तेस्रो स्थानमा रह्यो भने पेड्रो पास्कल अभिनीत नाटक 'बेहेमोथ!' शीर्ष १० भित्र डेब्यु भयो र 'स्पाइडर-म्यान: ब्रान्ड न्यु डे' सिनेमाघरमा फर्कियो।",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-box-office-violent-night-2-spider-man-behemoth-1236770085/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e8ff56753cbd75d9c33b8ce2769d249f9db0cfa0271ea84af387dd5d3c635e37",
-      "source_title": "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-06T18:15:34.122437+00:00",
-      "headline_ne": "'हंगर गेम्स' ले सुस्त सप्ताहन्तमा विश्वव्यापी रूपमा ५० करोड डलर पार गर्‍यो",
-      "summary_ne": "'हंगर गेम्स' फ्रान्चाइजीले सुस्त प्रि-हलिडे सप्ताहन्तमा विश्वव्यापी रूपमा ५० करोड डलर ग्रस कलेक्सन पार गरेको छ। यसैबीच, 'भ्वाइलेन्ट नाइट २' तेस्रो स्थानमा रह्यो भने पेड्रो पास्कल अभिनीत नाटक 'बेहेमोथ!' शीर्ष १० भित्र डेब्यु भयो र 'स्पाइडर-म्यान: ब्रान्ड न्यु डे' सिनेमाघरमा फर्कियो।"
     }
   ]
 }
