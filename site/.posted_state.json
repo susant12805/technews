@@ -1824,11 +1824,11 @@
     "90f085c94c2c60b8e09236c54e614e1ea8ada718f61ba712b8207ee5fdeca02f",
     "3aaf50128f5011d3821512336e63eccf62209ddc2d04d52d0bd99455c0b15569",
     "e97f8907cb0cc94ed48bf8739d0dd1c1ed8c4a36106707f3264ee15dcf02603d",
-    "e096870190951bbba6a5b3c979c1da77e799cfcb8e0cd82ef0823b33982296f5"
+    "e096870190951bbba6a5b3c979c1da77e799cfcb8e0cd82ef0823b33982296f5",
+    "cee941a3f8c0cddeabc71840fdd587433ce03a003bcdbb982d5bd403db585830",
+    "e298c5fdaa780e126332705768d7d8cba3b7ef94c0a184ecda97168364ab6f1e"
   ],
   "titles": [
-    "36 Years Later, Kevin Bacon's Legendary Sci-Fi Thriller Is Free to Watch on YouTube",
-    "Major Storm Soaks Southern California",
     "Gold price rises by Rs 1,300 per tola in Nepali market",
     "Lana Del Rey Presents “Calico Christmas”",
     "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
@@ -2126,13 +2126,17 @@
     "The powerful figures and detail behind Man City deception - over 958 pages",
     "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
     "Thousands gather at Pashupatinath",
-    "EA's Football Future Looks a Lot like GTA Sports"
+    "EA's Football Future Looks a Lot like GTA Sports",
+    "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About",
+    "Will more budget airlines go bankrupt and ticket prices go up?"
   ],
   "daily": {
     "2026-12-07": {
       "entertainment": 1,
       "nepal": 1,
-      "gaming": 1
+      "gaming": 1,
+      "music": 1,
+      "business": 1
     }
   },
   "llm": {
