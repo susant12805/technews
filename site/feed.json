@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T07:25:22.309521+00:00",
+  "updated": "2026-12-07T08:00:39.867286+00:00",
   "posts": [
+    {
+      "id": "2b86eb03adb3bd838062b4dcc79916dc26d3865ab6ae03ad1ee7a54c1735acb2",
+      "created_at": "2026-12-07T08:00:39.867286+00:00",
+      "category": "music",
+      "headline": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
+      "summary": "The Academy previously accepted 90% human authorship for its awards.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/pro/the-ivors-academy-2027-awards-eligiblity-artificial-intelligence/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2b86eb03adb3bd838062b4dcc79916dc26d3865ab6ae03ad1ee7a54c1735acb2",
+      "source_title": "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e0281b6d69fd2cb9fa81b59e07ad17318106769b0a79a384e527e57ade8d3fea",
       "created_at": "2026-12-07T07:25:22.309521+00:00",
@@ -975,10 +989,11 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=cfd38aca4a92f2779f69353d6ca75837a8f99a88332e862c71af96e506ede058",
       "source_title": "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "ड्रिकको ‘फोर्टनाइट’ कन्सर्टले रेकर्डब्रेक वैश्विक सहभागितासहित रच्यो इतिहास",
-      "summary_ne": "र्याप स्टारले डिसेम्बर ५ मा खेलको 'आउट अफ टाइम' इभेन्टमा मुख्य प्रस्तुति दिएका थिए।"
+      "summary_ne": "र्याप स्टारले डिसेम्बर ५ मा खेलको 'आउट अफ टाइम' इभेन्टमा मुख्य प्रस्तुति दिएका थिए।",
+      "hot_since": "2026-12-07T08:00:33.104758+00:00"
     },
     {
       "id": "15836b6a47a7b08cdd3d6c4712fd2517153773a30b531ad3d74699ef467b708d",
@@ -2445,22 +2460,6 @@
       "headline_ne": "क्रिप्टोग्राफीका हालका प्रगतिहरूमा ओपनएआई र एन्थ्रोपिकको संयुक्त विज्ञप्ति",
       "summary_ne": "ओपनएआई र एन्थ्रोपिकले अनलाइन प्रयोग हुने केही क्रिप्टोग्राफीमा कमजोरीहरू रहेको बताएका छन् र NIST का पोस्ट-क्वांटम मानकहरू छिटो आत्मसात गर्न समर्थन जनाएका छन्, जसमा ती कमजोरीहरूको कुनै प्रभाव पर्दैन।्",
       "hot_since": "2026-12-06T00:05:20.328068+00:00"
-    },
-    {
-      "id": "e8d911e6f9d183dcc6d41ffc37dbba580d78c0c3cd1dce476b2bab9fbc54775b",
-      "created_at": "2026-12-05T17:20:25.506502+00:00",
-      "category": "music",
-      "headline": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
-      "summary": "Besides, the 84-year-old Beatle is going to live forever. Paul McCartney: “I Don’t See the Point of Worrying” About Death Alex Young",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/paul-mccartney-i-dont-see-the-point-of-worrying-about-death/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Paul-McCartney.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e8d911e6f9d183dcc6d41ffc37dbba580d78c0c3cd1dce476b2bab9fbc54775b",
-      "source_title": "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पोल म्याकार्टनी: मृत्युको बारेमा चिन्ता लिनुको कुनै औचित्य देख्दिनँ",
-      "summary_ne": "यसबाहेक, ८४ वर्षीय बिटल्स गायक सधैं अमर रहनेछन्। पोल म्याकार्टनी: मृत्युको बारेमा चिन्ता लिनुको कुनै औचित्य देख्दिनँ - एलेक्स योङ"
     }
   ]
 }
