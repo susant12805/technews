@@ -2063,7 +2063,9 @@
     "77db0062e1d694d3b9506500aa6d61c7d616c23bf9fc73375a837081d6dca401",
     "3e179afb1d3e22f82cd64d1b7f3c8e9fc910f3811bf14c45250a9e04ebe0a7dd",
     "f6205afd8806b9c25ce2384384dc9ebc1414b8247b0dac8a7e3f2e8595da4ec8",
-    "9e977b053c7b1566c4b333e16d551abdc1c48c23e0f2bb725fa7483c785e6d41"
+    "9e977b053c7b1566c4b333e16d551abdc1c48c23e0f2bb725fa7483c785e6d41",
+    "cc002c2bf9a00d55f4e7ac5e8a00f680115a552b2e3da2ed93b5f5d7431b3e90",
+    "73d38005149398eba1ca62280e1acb11951f672860a5cfe21dda805e29d7e17d"
   ],
   "titles": [
     "YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes",
@@ -2381,6 +2383,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 185
+    "calls": 186
   }
 }
