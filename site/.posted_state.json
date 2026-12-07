@@ -1959,12 +1959,13 @@
     "84f0988e2cb7d24033d678481488775901caf7994510ea97258a65c9279409a2",
     "14c17d34474d04e6b5d5feeb4cdd84ddd77de1e6136f9ceee9c7380b6085ade4",
     "c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
-    "93be3c001e0b5cd0efa6685f9f6e26ef4eee3599066ade620d52ebf3a41d79c8"
+    "93be3c001e0b5cd0efa6685f9f6e26ef4eee3599066ade620d52ebf3a41d79c8",
+    "a604895a6a321db4d3b367d10e7ed5c4a75fa061d882daea6673809edc28a3e7",
+    "0d454b8be7a2fbfddf69fae42ab1fc1528e0376596c5fbe9031ece34fb8d3c64",
+    "ea7f859aaf7e6ccb73c682b041c540070e80eecf7ea6e3df2b131356f3db0b44",
+    "4020c0287527fd75849636715e33d2270be52337e87946be10a02830abb2010a"
   ],
   "titles": [
-    "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’",
-    "US banks are sharing Social Security numbers with advertising giants Reddit, X",
-    "Divinity’s Choices ‘Make Baldur’s Gate 3 Look Like It Was a Linear Game,’ Teases Larian",
     "President Lamichhane stresses party discipline",
     "Nvidia shares plummet and US markets slide on ongoing AI concerns",
     "Nature recovery needs urban biodiversity management",
@@ -2261,13 +2262,16 @@
     "RCE Exploit in TeamViewer",
     "Damon Albarn, Taylor Swift, Colin Meloy Earn 2027 Golden Globe Nominations",
     "Tidal is kicking AI music off its streaming service",
-    "Cohere updates its open-source transcription model, launches a nano version"
+    "Cohere updates its open-source transcription model, launches a nano version",
+    "As New Fortnite Skins Slammed With AI Accusations, Tim Sweeney Says Tough Sh*t",
+    "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
+    "Nepal human rights film festival to screen 42 films from 31 countries"
   ],
   "daily": {
     "2026-12-07": {
-      "entertainment": 13,
-      "nepal": 13,
-      "gaming": 13,
+      "entertainment": 14,
+      "nepal": 14,
+      "gaming": 14,
       "music": 9,
       "business": 7,
       "tech": 8,
@@ -2277,6 +2281,6 @@
   },
   "llm": {
     "date": "2026-12-07",
-    "calls": 130
+    "calls": 131
   }
 }
