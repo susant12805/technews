@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T13:35:24.644553+00:00",
+  "updated": "2026-12-08T13:40:34.009037+00:00",
   "posts": [
+    {
+      "id": "f0753e44c943e84c378c2f39fa65a906d628af5b214653e43d29936d0ff9c2b9",
+      "created_at": "2026-12-08T13:40:34.009037+00:00",
+      "category": "tech",
+      "headline": "The Verge Launches Its 2026 Year-in-Review Series",
+      "summary": "Over the next month, The Verge will publish reporters' reflections on the past year of technology, political, and cultural trends. The series will cover developments including AI breakthroughs, security disasters, and CEO scandals.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f0753e44c943e84c378c2f39fa65a906d628af5b214653e43d29936d0ff9c2b9",
+      "headline_ne": "द भर्जले २०२६ को वर्ष-समीक्षा शृङ्खला सुरु गर्‍यो",
+      "summary_ne": "आगामी महिनामा, द भर्जले प्रविधि, राजनीति र सांस्कृतिक प्रवृत्तिहरूको पछिल्लो वर्षमाथिका रिपोर्टरहरूको विचारहरू प्रकाशन गर्नेछ। यस शृङ्खलामा एआईका सफलताहरू, सुरक्षा आपतकालहरू र सीईओ काण्डहरू लगायतका घटनाहरू समेटिनेछन्।",
+      "source_title": "The Verge’s 2026 in review",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
       "created_at": "2026-12-08T13:35:24.644553+00:00",
@@ -135,10 +151,11 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/avengers.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=4cdd4d42e07ba7152618187daaed442772ff354b58acdb81eac47c4fe11e22b1",
       "source_title": "Robert Downey Jr. Teases ‘History’ Between Doctor Doom, Sue Storm and Reed Richards in ‘Avengers: Doomsday,’ Tells Pedro Pascal: ‘Me and Your Mrs. Get Into It’",
-      "trend": 2,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "रोबर्ट डाउनी जुनियरले ‘एभेन्जर्स: डूम्सडे’ मा डाक्टर डूम, सु स्टर्म र रिड रिचर्ड्सबीचको ‘इतिहास’ बारे संकेत गरे, पेड्रो पास्केललाई भने: ‘म र...’",
-      "summary_ne": "रोबर्ट डाउनी जुनियरले “एभेन्जर्स: डूम्सडे” मा उनको पात्र डाक्टर डूम, भानिसा किर्बीको सु स्टर्म र पेड्रो पास्केलको रिड रिचर्ड्सबीचको तिक्तताप्रतिको संकेत गरेका छन्। मंगलबार लन्डनमा आयोजित एक पत्रकार सम्मेलनका दौरान, डाउनी जुनियर र पास्केलले यस विषयमा कुराकानी गर्दै एकअर्कालाई जिस्क्याएका थिए।"
+      "summary_ne": "रोबर्ट डाउनी जुनियरले “एभेन्जर्स: डूम्सडे” मा उनको पात्र डाक्टर डूम, भानिसा किर्बीको सु स्टर्म र पेड्रो पास्केलको रिड रिचर्ड्सबीचको तिक्तताप्रतिको संकेत गरेका छन्। मंगलबार लन्डनमा आयोजित एक पत्रकार सम्मेलनका दौरान, डाउनी जुनियर र पास्केलले यस विषयमा कुराकानी गर्दै एकअर्कालाई जिस्क्याएका थिए।",
+      "hot_since": "2026-12-08T13:40:24.563379+00:00"
     },
     {
       "id": "4da52e439d870e66e29435c6b8c49a1161b39f19d25d3a255974730aec0fad3b",
@@ -2408,21 +2425,6 @@
       "hot": false,
       "headline_ne": "सुपर एल निनोले पृथ्वी तात्ने दरलाई घटाउनेछ",
       "summary_ne": "सतहको तापक्रमले रेकर्ड कायम गरिरहेका बेला पृथ्वीमा ताप जम्मा हुने दर भने घटिरहेको छ र यो क्षणिक रूपमा उल्टिन पनि सक्छ।"
-    },
-    {
-      "id": "010fcc3a6476ac448c810d919f139a184971ac48e1413e03f11d63b489a3b7b2",
-      "created_at": "2026-12-07T13:01:44.947126+00:00",
-      "category": "tech",
-      "headline": "2026 was the make-or-break year for foldable phones",
-      "summary": "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/FOLDABLE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=010fcc3a6476ac448c810d919f139a184971ac48e1413e03f11d63b489a3b7b2",
-      "source_title": "2026 was the make-or-break year for foldable phones",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T18:50:23.713986+00:00"
     }
   ]
 }
