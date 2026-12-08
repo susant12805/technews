@@ -2131,13 +2131,17 @@
     "9c109fe61a9fb214b23108e4768f945b4da5510bc34c049935ce72cbe989b8ca",
     "dcfe68fe784010cba07699f6135866f73a258f7e10d40bf6596e766e002002e6",
     "12f911d7f39d02cff726c22ff7479eb6b0ccf9492708c4d044df422a6813c4f9",
-    "1f700d41f830aaca1d7f3dc7e8f43c85ec9fddbef3d408e9fcbd55e251db0095"
+    "1f700d41f830aaca1d7f3dc7e8f43c85ec9fddbef3d408e9fcbd55e251db0095",
+    "5abc0bb485108db65166355f781c17040689e5bce8f35d59e7415a5e24e3323d",
+    "c402d18c60e07e920fb3e3128e34bd48cd3cffd69e519d157516e6ebe5c35016",
+    "233bfb86e98e9793d2cfcb7dd4866339d5368648ad039999fa97725f8e072472",
+    "0566c949f3c971f2cd271fe939531f2db393b4b86cad8a90b1ef1bd651015e25",
+    "fa4241eca93cf919836eb4903469707d6608ffb083e5a4d0d6b0bee821c431cd",
+    "cf0a055455c45147daa1e48e9411c67198e4dd9c70196ac5e366239430d8fcfd",
+    "1ce71e1e440d4c0ad775db906edbe70eda2a5a8b113e094b45ce3ea4af261e86",
+    "3efd18d0af707ef34273182382d1914be3b44b5bedac557274348ea22796bc44"
   ],
   "titles": [
-    "Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far",
-    "Google Play Integrity locks out alternative operating systems",
-    "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "Govt declares 3,292 missing flood victims dead, clearing way for families to receive relief",
     "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
     "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
     "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
@@ -2433,21 +2437,25 @@
     "Telecom services to reach  Api Himal base camp soon",
     "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It",
     "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
-    "Ask HN: Is AI \"Skill\" Irrelevant?"
+    "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
+    "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+    "Govt committed to ending menstrual discrimination: PM Shah",
+    "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 4,
-      "music": 4,
-      "entertainment": 4,
+      "gaming": 5,
+      "music": 5,
+      "entertainment": 5,
       "science": 2,
-      "nepal": 4,
+      "nepal": 5,
       "business": 1,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 40
+    "calls": 41
   }
 }
