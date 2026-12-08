@@ -2250,10 +2250,10 @@
     "8b50689bb722978779309597fcf0e1e5d56683167b9be7057ced926aaaa39eca",
     "34120abdfb27990516f7d5974276ad068d4209c51819d06ea2b385fdab930286",
     "c4502f4d40ba05796d0bdbb80f2220d80d50e076fc76c124a94948877f148bb1",
-    "6f3a38749f0b6a9cce337a12d324d754184d5bdce889ed7648f7ce219723a3ac"
+    "6f3a38749f0b6a9cce337a12d324d754184d5bdce889ed7648f7ce219723a3ac",
+    "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c"
   ],
   "titles": [
-    "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
     "Anthropic is not living up to its ideals",
     "McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix’s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’",
     "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
@@ -2552,7 +2552,8 @@
     "President Paudel issues five ordinances",
     "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
     "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-    "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’"
+    "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’",
+    "Millennium expands access to OpenAI models and expertise"
   ],
   "daily": {
     "2026-12-08": {
@@ -2563,11 +2564,11 @@
       "nepal": 13,
       "business": 6,
       "tech": 5,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 121
+    "calls": 122
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T13:25:36.228057+00:00",
+  "updated": "2026-12-08T13:35:24.644553+00:00",
   "posts": [
+    {
+      "id": "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+      "created_at": "2026-12-08T13:35:24.644553+00:00",
+      "category": "ai",
+      "headline": "Millennium Expands Access to OpenAI Models Under Multiyear Deal",
+      "summary": "Investment firm Millennium is expanding its access to OpenAI models including ChatGPT and Codex through a multiyear agreement. Additionally, OpenAI engineers will continue collaborating with the firm's teams.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/millennium-expands-openai-access",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
+      "headline_ne": "मिलेनियमले बहुवर्षीय सम्झौता अन्तर्गत ओपनएआई मोडलहरूको पहुँच विस्तार गर्‍यो",
+      "summary_ne": "लगानी फर्म मिलेनियमले बहुवर्षीय सम्झौतामार्फत च्याटजीपीटी र कोडेक्सलगायत ओपनएआई मोडलहरूमा पहुँच विस्तार गरिरहेको छ। यसबाहेक, ओपनएआईका इन्जिनियरहरूले फर्मका टोलीहरूसँग सहकार्य जारी राख्नेछन्।",
+      "source_title": "Millennium expands access to OpenAI models and expertise",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c4502f4d40ba05796d0bdbb80f2220d80d50e076fc76c124a94948877f148bb1",
       "created_at": "2026-12-08T13:25:36.228057+00:00",
@@ -2407,20 +2423,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-07T18:50:23.713986+00:00"
-    },
-    {
-      "id": "e4cc008f77f93d161f20a9e120a2d7fda3e313e5bad3b2e1abc864b201b26dbe",
-      "created_at": "2026-12-07T12:55:22.355230+00:00",
-      "category": "music",
-      "headline": "Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit",
-      "summary": "\"Good girls live longer,\" the singer counseled the then-13-year-old budding actress.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/lifestyle/gwyneth-paltrow-letter-madonna-teen-habit-quit-smoking-1236396967/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e4cc008f77f93d161f20a9e120a2d7fda3e313e5bad3b2e1abc864b201b26dbe",
-      "source_title": "Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
