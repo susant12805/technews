@@ -2341,12 +2341,14 @@
     "c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
     "40e1d6990d806c6e1c1deab5f68f1dc77abba3fbd357d6098d41e9900b3456c2",
     "27ce1697ffd873f2adb6cc7c3bd086f3171f688cf69ae50dcfc931667e2fe736",
-    "5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4"
+    "5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4",
+    "e28e821cab19b29f6b86b06456f274b704d0ef582ecb594ba56341dde7edbd64",
+    "a02f194cbe2f46e3529d2f576a52e9cc6ff2d47379646d26d2c60107d6a2c345",
+    "fb421a2d6db4fb54df0bc1eeddc557b89c72feff3310cae68424d76f54738752",
+    "e8eed9cdaf275303c2f54db788f958d300d66a366141f041a104c2750ccf3d2e",
+    "95820852a0f863c60b775d7a875b10094aa4e7c86ef82d3c2bcbf0a921386aa4"
   ],
   "titles": [
-    "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
-    "Burnham's meetings with Man City to be published 'shortly', minister says",
-    "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
     "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
     "Minister Khanal, Qatari Labour Minister discuss welfare of Nepali workers",
     "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
@@ -2643,15 +2645,18 @@
     "Canva’s new AI agent can design across its entire platform",
     "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
     "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "Quiver debuts a newsreader that uses AI to organize articles by topic"
+    "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "Phoebe Bridgers Praises Cameron Winter: “He’s Like Jesus Christ on Earth to Save Us All from Bad Art”",
+    "Stage Tour Isn’t The Rock Band Replacement I Was Hoping For, But It Has Potential",
+    "All-party meeting ends without agreement on election schedule"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 16,
-      "music": 16,
+      "gaming": 17,
+      "music": 17,
       "entertainment": 17,
       "science": 15,
-      "nepal": 16,
+      "nepal": 17,
       "business": 10,
       "tech": 15,
       "ai": 13
@@ -2659,6 +2664,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 160
+    "calls": 161
   }
 }
