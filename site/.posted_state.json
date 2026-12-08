@@ -2157,7 +2157,9 @@
     "9bb416e505f244d21e693e93f242993996deed9e741e014613dc3bf3b078ae90",
     "b58eb6e01d90738326fd28fe30cf9c4086f6f073e4ad2b4b47fe8012e0f2c531",
     "51bc8eedb9b430fe4e73fcd0510b5b66344a6589f00caf69dabd9cd9e5adfbc1",
-    "98cffe2eef701f98eea6fe64862d1eec7c8469752e55da449e2a1704dd93f531"
+    "98cffe2eef701f98eea6fe64862d1eec7c8469752e55da449e2a1704dd93f531",
+    "383f2bb8c8ae5014fe3765d240cd018ef86f0dcd6204eb0368da38de19e87187",
+    "f2ef3f07fcd4f5fb5ad8a4aaf1c7e6806dce42f4653a72eefde1b66e936dfae4"
   ],
   "titles": [
     "Govt to accept 19.98 million Swiss francs in grant",
@@ -2474,6 +2476,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 59
+    "calls": 60
   }
 }
