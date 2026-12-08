@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T17:35:27.469558+00:00",
+  "updated": "2026-12-08T17:50:33.973712+00:00",
   "posts": [
+    {
+      "id": "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
+      "created_at": "2026-12-08T17:50:33.973712+00:00",
+      "category": "science",
+      "headline": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+      "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
+      "source_title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "80eab46ff6c765eecc91efc4341bf61a6e9e66d23c1fb6a1ddbd5ac3601a8d8d",
       "created_at": "2026-12-08T17:35:27.469558+00:00",
@@ -2396,20 +2410,6 @@
       "hot": false,
       "headline_ne": "मे २०२४ को सौर्य आँधीमा आयोनोस्फियर र थर्मोस्फियरको प्रतिक्रिया",
       "summary_ne": "एजे क्रिस्टेनसेनद्वारा भिजुअलाइजेशन, लेसी योङ र जोय एनजीद्वारा उत्पादित। स्लाभा मेर्किन, वेनबिन वाङ, निखिल राव, माइकल विल्टबर्जर र क्याथरिन गार्सिया-सेजको वैज्ञानिक परामर्श। मे ७ देखि ११, २०२४ सम्म, धेरै शक्तिशाली सौर्य ज्वालाहरू र कम्तीमा सातवटा कोरोनल मास इजेक्सन..."
-    },
-    {
-      "id": "6bab7141d15ac904dbfa96f659d3d615ce817e8bf0eb8d7d4d689afcf795e02e",
-      "created_at": "2026-12-07T17:45:42.083595+00:00",
-      "category": "science",
-      "headline": "NASA Visualizes Solar Storms and Satellites in the Thermosphere",
-      "summary": "नासाले सन् २०२४ को मे ७ देखि ११ बीचमा पृथ्वीतर्फ आएका शक्तिशाली सौर्य ज्वाला र कोरोनल मास इजेक्टेसनको प्रभाव देखाउने भिजुअलहरू तयार गरेको छ। यी सौर्य घटनाहरू प्रतिघन्टा ३० लाख माइलसम्मको गतिमा पृथ्वीतर्फ आएका थिए।",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/svs/satellites-in-the-thermosphere/",
-      "image": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6bab7141d15ac904dbfa96f659d3d615ce817e8bf0eb8d7d4d689afcf795e02e",
-      "source_title": "Satellites in the Thermosphere",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

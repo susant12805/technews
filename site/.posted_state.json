@@ -2329,10 +2329,13 @@
     "439133a7d6540fb9d7c515d664210a001312f74fa7b7a2edfef31809cbf160f9",
     "80eab46ff6c765eecc91efc4341bf61a6e9e66d23c1fb6a1ddbd5ac3601a8d8d",
     "3ffa500335a13a675c945d096944c4c4e6ee1faa39d5662220361b88ea820ae2",
-    "86410e7d6df698d4ef866a484052005e866f3830a34e040f6c5d13a0cf4b5948"
+    "86410e7d6df698d4ef866a484052005e866f3830a34e040f6c5d13a0cf4b5948",
+    "c22d51a465838e36a88c33e17d37f6676e59add6114d4ad829d3722ed034c2cb",
+    "3edb7346ec34dba79b76a76790fd9497c962625727fb440305a2e56ddf0cbe9e",
+    "2def20a12fb11689224dc9ffce791bd356ba4e4fb1b368075295040ee1705fa6",
+    "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512"
   ],
   "titles": [
-    "Business secretary warns against laws to slow AI development",
     "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
     "Nepali Congress warns of action against leaders attending Deuba faction’s convention",
     "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
@@ -2631,14 +2634,15 @@
     "Batman and Daredevil comic book creator Frank Miller dies at 69",
     "NASA’s Mars Rovers Close Out Year of Records, New Science",
     "The creator of Pokémon Go has built an AI model that mirrors the real world",
-    "Mathematician reports eight ‘career-defining’ AI-assisted solutions"
+    "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
+    "Webb’s Near-infrared View Highlights Heavyweight Stars"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 16,
       "music": 16,
       "entertainment": 17,
-      "science": 13,
+      "science": 14,
       "nepal": 16,
       "business": 10,
       "tech": 13,
