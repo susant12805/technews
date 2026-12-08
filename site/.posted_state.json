@@ -2253,11 +2253,14 @@
     "6f3a38749f0b6a9cce337a12d324d754184d5bdce889ed7648f7ce219723a3ac",
     "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
     "f0753e44c943e84c378c2f39fa65a906d628af5b214653e43d29936d0ff9c2b9",
-    "b52214ccbd59625347fc3748465e7cea764002bfb052966d2d930f1254793e8e"
+    "b52214ccbd59625347fc3748465e7cea764002bfb052966d2d930f1254793e8e",
+    "b24002f396cb721486ebd5526fe5eb39f7b6e11fcd17e33e7849363bb444c220",
+    "bee8d7c78d9811ae5bc85b11feb29d9f1993bf281083de07a4cfd7d42512e358",
+    "f5367c051d69b25596b7759a0a52c04800bd26260b9651178b45f2d8b7fe4a29",
+    "141006977377bbedd9b89f4aea3d590b56f9c3403e0f4271e93099d7b6d91e1d",
+    "50e3e07a74712d729cebb65e3cb2ed707aa55356b6925192dc9b1e70f7e70b72"
   ],
   "titles": [
-    "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
-    "Sisterly rendezvous: The annual Guheshwari Jatra",
     "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
     "GTA 6’s Soundtrack Falls Short in One Major Way",
     "Nepse loses ground as trading activity weakens",
@@ -2555,17 +2558,19 @@
     "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’",
     "Millennium expands access to OpenAI models and expertise",
     "The Verge’s 2026 in review",
-    "HashiCorp Has Been Breached"
+    "HashiCorp Has Been Breached",
+    "Roblox’s AI game-making tool is rolling out in the US",
+    "AI doomerism has gone mainstream but often overlooks the real risks"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 13,
       "music": 13,
       "entertainment": 13,
-      "science": 6,
+      "science": 7,
       "nepal": 13,
       "business": 6,
-      "tech": 7,
+      "tech": 8,
       "ai": 2
     }
   },
