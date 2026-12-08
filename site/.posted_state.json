@@ -2183,13 +2183,14 @@
     "434d63b8ba2c5df2111f0306b01442be8e63ccb8bcc0a125159024c6621480d0",
     "84102db2e515da534c0911e05c44afc24966853595e14b596ef28d7ef699ff9d",
     "152709a7adbf3240773a6ddb5bba8fe5e6a45ba5e427d32b1b508305fe9bac6e",
-    "83b63b5f71d9b2a1b8499b252fcba39f7244b7e6f6666107c80f46183bc7212d"
+    "83b63b5f71d9b2a1b8499b252fcba39f7244b7e6f6666107c80f46183bc7212d",
+    "5ef9594b02f1d6b333be55244ec20e902e59c3e4f894ee525d48b45bad7e5ab5",
+    "5ea54a6dea25d7cb0b24c49eb2507911ec4311212bee25e4dd76c919958d9ea7",
+    "abb7ec318fa1869cc5fba1b193ef9b224e1b2c6dfdb8c7c7dcfdb427353045a5",
+    "86345275e6125b87461539ba746c3af80c917729fd215e0a7875da7b6d0cabe0",
+    "3ed68b62e17dd821f844f240eadc79e69571bed7207e5f66c780fa6485338b55"
   ],
   "titles": [
-    "Jazz Icon Billie Holiday Receives Trump Pardon For 1947 Drug Conviction",
-    "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-    "FreeHand",
-    "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
     "Jensen Huang does not recall",
     "Indian Ambassador Dalela meets RSP Chair Lamichhane",
     "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
@@ -2485,21 +2486,25 @@
     "Who’s to Blame for Los Angeles’ Production Crisis?",
     "Gold price rises slightly in Nepali market",
     "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
-    "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’"
+    "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
+    "High-level political mechanism meets at Singha Durbar",
+    "Star Wars Jedi 3, Persona 6, And Maybe FF17: What To Expect From The Game Awards 2026",
+    "Dubai Unveils 40% Film Rebate As It Expands Cinema Ambitions",
+    "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 8,
-      "music": 8,
-      "entertainment": 8,
+      "gaming": 9,
+      "music": 9,
+      "entertainment": 9,
       "science": 2,
-      "nepal": 8,
+      "nepal": 9,
       "business": 3,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 80
+    "calls": 81
   }
 }
