@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T11:30:41.963120+00:00",
+  "updated": "2026-12-08T11:41:40.147987+00:00",
   "posts": [
+    {
+      "id": "55f95a1336324c25aa7b377f9b4d1d6223d83333f226f4fe505d6d8156d852bf",
+      "created_at": "2026-12-08T11:41:40.147987+00:00",
+      "category": "business",
+      "headline": "Parcel delivery firms face stricter rules from regulator Ofcom",
+      "summary": "Regulator Ofcom states that too many customers are experiencing difficulties with parcel deliveries. Consequently, parcel delivery companies are facing stricter rules.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5daa/live/1c5c9e90-f2f4-11f1-9540-23dedee026a3.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=55f95a1336324c25aa7b377f9b4d1d6223d83333f226f4fe505d6d8156d852bf",
+      "headline_ne": "पार्सल डेलिभरी कम्पनीहरूले कडा नियमहरूको सामना गर्दै",
+      "summary_ne": "नियामक अफकमले धेरै ग्राहकहरूले पार्सल डेलिभरीमा कठिनाइहरूको सामना गरिरहेको बताएको छ। तसर्थ, पार्सल डेलिभरी कम्पनीहरूले कडा नियमहरूको सामना गरिरहेका छन्।",
+      "source_title": "'Knock louder!' - Parcel delivery firms face stricter rules",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e197f2b6f671a6ab3dfd3cad45ea47314c6b51af0fa5a1d5ad1b5d909d7ed789",
       "created_at": "2026-12-08T11:30:41.963120+00:00",
@@ -2406,23 +2422,6 @@
       "hot": false,
       "headline_ne": "१६ जना नेपालीलाई स्नातकोत्तर अध्ययनका लागि अस्ट्रेलिया अवार्ड्स छात्रवृत्ति प्रदान",
       "summary_ne": "काठमाडौं: सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिना र नेपालका लागि अस्ट्रेलियाली राजदूत साइमन अर्नस्टले १६ जना नेपाली प्राप्तकर्ताहरूलाई अस्ट्रेलिया अवार्ड्स छात्रवृत्ति प्रदान गर्नुभएको छ। अस्ट्रेलियाली सरकारको यो प्रतिष्ठित छात्रवृत्ति कार्यक्रमका प्राप्तकर्ताहरू..."
-    },
-    {
-      "id": "f013b7f8908aef63bcde255f2ea0f19aa502ae1d37f898b94beb078bf608473d",
-      "created_at": "2026-12-07T11:05:45.929525+00:00",
-      "category": "gaming",
-      "headline": "Spider-Man Faces Evil Twin in Beyond the Spider-Verse Trailer",
-      "summary": "Miles Morales faces important choices in the upcoming Sony film, which is scheduled for release in June 2027. The official trailer shows the character confronting his evil twin.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-trailer-release-date/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/miles-morales-flees-from-many-other-version-of-spider-man-in-beyond-the-spider-verse.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f013b7f8908aef63bcde255f2ea0f19aa502ae1d37f898b94beb078bf608473d",
-      "headline_ne": "बायन्ड द स्पाइडर-भर्सको ट्रेलरमा स्पाइडर-म्यान आफ्नै जुम्ल्याहा भाइको सामना गर्दै",
-      "summary_ne": "सोनीको आगामी चलचित्रमा माइल्स मोरालेसले केही महत्वपूर्ण निर्णयहरू लिनुपर्नेछ, जुन सन् २०२७ को जुनमा रिलिज हुँदैछ। आधिकारिक ट्रेलरमा पात्रले आफ्नो दुष्ट जुम्ल्याहाको सामना गरेको देखाइएको छ।",
-      "source_title": "Spider-Man Faces His Evil Twin in Beyond the Spider-Verse’s Official Trailer",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T11:05:45.929525+00:00"
     }
   ]
 }

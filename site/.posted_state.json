@@ -2221,10 +2221,11 @@
     "46a3e596920cde11dc3ffc093ba403f05cd7f8768be47da6ab40e113f7db1c3d",
     "522e3eb3caeed5f9370d24c038c28674f145dfd9ac02ae1dc2b250d5fd6c8002",
     "fcfa2a02fa25c18480ae10e85075814921676dfe9b801d87622b5bdc64f1a321",
-    "e197f2b6f671a6ab3dfd3cad45ea47314c6b51af0fa5a1d5ad1b5d909d7ed789"
+    "e197f2b6f671a6ab3dfd3cad45ea47314c6b51af0fa5a1d5ad1b5d909d7ed789",
+    "55f95a1336324c25aa7b377f9b4d1d6223d83333f226f4fe505d6d8156d852bf",
+    "f3e578bf39f800868cdf5c3d7e4ba9ac11f08ea602b5b4a1e50da22062827f85"
   ],
   "titles": [
-    "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
     "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "Mistral Vibe: The coding agent for chonky codebases",
     "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
@@ -2523,7 +2524,8 @@
     "Disney+ UK Shows To Be Preserved By BFI",
     "Finn Wolfhard Announces Debut Australian Tour for 2027",
     "India releases bulk whisky held in trade tariff row",
-    "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
+    "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "'Knock louder!' - Parcel delivery firms face stricter rules"
   ],
   "daily": {
     "2026-12-08": {
@@ -2532,13 +2534,13 @@
       "entertainment": 11,
       "science": 6,
       "nepal": 11,
-      "business": 4,
+      "business": 5,
       "tech": 4,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 105
+    "calls": 106
   }
 }
