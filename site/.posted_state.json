@@ -2239,10 +2239,12 @@
     "77ef338e6e83e5365a184bfadb1d89a110bbd719a353409ad385afcf832c307f",
     "03e0bf8b48abbb84d0c334c76d443d246cb5cd84e9824ec9e8d56eb8779d9368",
     "c81b57113021f62286e20347caeee671ea1b7262b87c0efa43c4e2c52dd18b7c",
-    "ebbb0ab8d465268eeb2a73f4b5d8ca8174a88c8235543636392ceeade8e5e404"
+    "ebbb0ab8d465268eeb2a73f4b5d8ca8174a88c8235543636392ceeade8e5e404",
+    "9953666cc23a9b4bca2cbb655ad7a715f70ed2b5b0ea9efa1a7b572e2d132fff",
+    "ce7837f3b32f71410599a57ddf6340aa3dadf44f0598ceca33bd355cbb8c89c7",
+    "991f975840b8cc1fdeec21d3f0a534bb2dd4e1e639f5df1a115beb0c577e55b4"
   ],
   "titles": [
-    "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
     "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
     "Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions",
     "How authentic is that pashmina you bought?",
@@ -2541,7 +2543,8 @@
     "Dr. Shashank Koirala elected Nepali Congress President by Deuba faction",
     "Robert Downey Jr. Teases ‘History’ Between Doctor Doom, Sue Storm and Reed Richards in ‘Avengers: Doomsday,’ Tells Pedro Pascal: ‘Me and Your Mrs. Get Into It’",
     "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
-    "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s"
+    "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
+    "Tories pledge to scrap stamp duty on shares for most companies"
   ],
   "daily": {
     "2026-12-08": {
@@ -2550,13 +2553,13 @@
       "entertainment": 12,
       "science": 6,
       "nepal": 12,
-      "business": 5,
+      "business": 6,
       "tech": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 118
+    "calls": 119
   }
 }

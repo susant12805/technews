@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T12:15:30.034516+00:00",
+  "updated": "2026-12-08T13:10:28.048991+00:00",
   "posts": [
+    {
+      "id": "9953666cc23a9b4bca2cbb655ad7a715f70ed2b5b0ea9efa1a7b572e2d132fff",
+      "created_at": "2026-12-08T13:10:28.048991+00:00",
+      "category": "business",
+      "headline": "Tories pledge to scrap stamp duty on shares for most companies",
+      "summary": "The Conservative Party has pledged to remove stamp duty on shares for the majority of companies. The initiative has received support from the London Stock Exchange, though it will not initially apply to the largest firms.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6999/live/061c7b10-f302-11f1-b77b-4144a083dc41.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9953666cc23a9b4bca2cbb655ad7a715f70ed2b5b0ea9efa1a7b572e2d132fff",
+      "headline_ne": "अधिकांश कम्पनीहरूको शेयरमा लाग्ने स्ट्याम्प ड्युटी खारेज गर्ने टोरीहरूको वाचा",
+      "summary_ne": "कन्जर्भेटिभ पार्टीले अधिकांश कम्पनीहरूको शेयरमा लाग्ने स्ट्याम्प ड्युटी हटाउने वाचा गरेको छ। लण्डन स्टक एक्सचेन्जबाट यो योजनालाई समर्थन प्राप्त भएको छ, यद्यपि यो सुरुमा सबैभन्दा ठूला कम्पनीहरूमा भने लागू हुने छैन।",
+      "source_title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b8c188f0db160eacecdda5337e144b86ba54eef50dfdb4c6d0851ed43ed93564",
       "created_at": "2026-12-08T12:15:30.034516+00:00",
@@ -2411,21 +2427,6 @@
       "headline_ne": "लोकतन्त्र अपहरित भएको छ: एमाले अध्यक्ष ओली",
       "summary_ne": "काठमाडौं: नेपाल कम्युनिष्ट पार्टी (एमाले)का अध्यक्ष तथा पूर्वप्रधानमन्त्री केपी शर्मा ओलीले लोकतन्त्र अपहरित भएको र गम्भीर चुनौतीको सामना गरिरहेको बताएका छन्। नेपाली कांग्रेसको शेरबहादुर देउवा पक्षद्वारा आयोजित १५ औँ महाधिवेशनको उद्घाटन समारोहमा बोल्दै उनले सो कुरा बताएका हुन्।",
       "hot_since": "2026-12-07T16:10:26.546402+00:00"
-    },
-    {
-      "id": "e3b328f09419ea3c83fcd9bcb15d0892fab74a083422e2919004de2b849db3cd",
-      "created_at": "2026-12-07T12:15:28.826124+00:00",
-      "category": "entertainment",
-      "headline": "The British Independent Film Awards: Mike Leigh, Bill Nighy & Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard",
-      "summary": "In the last few years the British Independent Film Awards have become their own thing, much like the Independent Spirit Awards, which was once a cool, humane way to champion low-budget favorites on the day before the Oscars and tamp down everyone’s expectations for the night…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/british-independent-film-awards-mike-leigh-bill-nighy-olivia-wilde-1237242296/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2308579357.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e3b328f09419ea3c83fcd9bcb15d0892fab74a083422e2919004de2b849db3cd",
-      "source_title": "The British Independent Film Awards: Mike Leigh, Bill Nighy & Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T12:15:28.826124+00:00"
     }
   ]
 }
