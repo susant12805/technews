@@ -2213,13 +2213,13 @@
     "c2bf7f74a47f4bb7d027ff62e0f0fa4e12eb5ba1d4457e712e75d2140cca53bf",
     "09d56bd553ca5702e6e93c6bd61b2d83555d1a367414350f4a44fdd4d94d3133",
     "e5b1688425bf09c6595473f116c79ef6ace490695b7990e4a0b8d7212d37649d",
-    "c4c7e99cb9860cc3140bcb309e25922ab9f5050f5d16f0454a6571aa864061e3"
+    "c4c7e99cb9860cc3140bcb309e25922ab9f5050f5d16f0454a6571aa864061e3",
+    "52cf9298de347918eb064b56a63c57454b155d4e5e049652486e6d5b0d9d2c7e",
+    "0ffbb9d06c78e33769e7ee7085ebca9a94e05cc5d3c2065495d36c7bd7358ec7",
+    "7d224fcaca279bb95b86198d292563748e512959722c0ef2789603ecd3e55a74",
+    "b07e83d5ab6a5e3994f374ff9775e5c5e33673cfcaf648385921881816924c12"
   ],
   "titles": [
-    "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-    "Viola Davis Exits Paramount+ Series ‘Ascent’",
-    "Prime Video's Spider-Noir Replacement Will Officially Adapt a Controversial Spider-Man Saga",
-    "Cabinet recommends ordinances on investment, infrastructure and governance",
     "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
     "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
@@ -2515,21 +2515,25 @@
     "2026 was the year overshooting the 1.5°C climate target became Plan A",
     "Ten years ago I asked HN for help",
     "Is having red hair bad for your health? Our fiery-haired reporter finds out",
-    "This is the strangest first-contact story you will ever read. It’s brilliant"
+    "This is the strangest first-contact story you will ever read. It’s brilliant",
+    "Three arrested in India over alleged embezzlement of Rs 10.73 billion from Baraha Cooperative",
+    "End Of An Era: The War Thunder Forums Known For Leaking Military Secrets Are Shutting Down",
+    "Disney+ UK Shows To Be Preserved By BFI",
+    "Finn Wolfhard Announces Debut Australian Tour for 2027"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 10,
-      "music": 10,
-      "entertainment": 10,
+      "gaming": 11,
+      "music": 11,
+      "entertainment": 11,
       "science": 6,
-      "nepal": 10,
+      "nepal": 11,
       "business": 3,
       "tech": 4
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 100
+    "calls": 101
   }
 }
