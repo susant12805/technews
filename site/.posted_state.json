@@ -2219,10 +2219,11 @@
     "7d224fcaca279bb95b86198d292563748e512959722c0ef2789603ecd3e55a74",
     "b07e83d5ab6a5e3994f374ff9775e5c5e33673cfcaf648385921881816924c12",
     "46a3e596920cde11dc3ffc093ba403f05cd7f8768be47da6ab40e113f7db1c3d",
-    "522e3eb3caeed5f9370d24c038c28674f145dfd9ac02ae1dc2b250d5fd6c8002"
+    "522e3eb3caeed5f9370d24c038c28674f145dfd9ac02ae1dc2b250d5fd6c8002",
+    "fcfa2a02fa25c18480ae10e85075814921676dfe9b801d87622b5bdc64f1a321",
+    "e197f2b6f671a6ab3dfd3cad45ea47314c6b51af0fa5a1d5ad1b5d909d7ed789"
   ],
   "titles": [
-    "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
     "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
     "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "Mistral Vibe: The coding agent for chonky codebases",
@@ -2521,7 +2522,8 @@
     "End Of An Era: The War Thunder Forums Known For Leaking Military Secrets Are Shutting Down",
     "Disney+ UK Shows To Be Preserved By BFI",
     "Finn Wolfhard Announces Debut Australian Tour for 2027",
-    "India releases bulk whisky held in trade tariff row"
+    "India releases bulk whisky held in trade tariff row",
+    "Inco AI wants to speed up AI inference using, you guessed it, AI agents"
   ],
   "daily": {
     "2026-12-08": {
@@ -2531,11 +2533,12 @@
       "science": 6,
       "nepal": 11,
       "business": 4,
-      "tech": 4
+      "tech": 4,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 104
+    "calls": 105
   }
 }
