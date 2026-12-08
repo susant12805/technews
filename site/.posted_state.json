@@ -2346,10 +2346,10 @@
     "a02f194cbe2f46e3529d2f576a52e9cc6ff2d47379646d26d2c60107d6a2c345",
     "fb421a2d6db4fb54df0bc1eeddc557b89c72feff3310cae68424d76f54738752",
     "e8eed9cdaf275303c2f54db788f958d300d66a366141f041a104c2750ccf3d2e",
-    "95820852a0f863c60b775d7a875b10094aa4e7c86ef82d3c2bcbf0a921386aa4"
+    "95820852a0f863c60b775d7a875b10094aa4e7c86ef82d3c2bcbf0a921386aa4",
+    "7b4ba74783456a630572674f4264ca23a3e0ae65f56967e9f24822b6a8496556"
   ],
   "titles": [
-    "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
     "Minister Khanal, Qatari Labour Minister discuss welfare of Nepali workers",
     "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
     "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
@@ -2648,7 +2648,8 @@
     "Quiver debuts a newsreader that uses AI to organize articles by topic",
     "Phoebe Bridgers Praises Cameron Winter: “He’s Like Jesus Christ on Earth to Save Us All from Bad Art”",
     "Stage Tour Isn’t The Rock Band Replacement I Was Hoping For, But It Has Potential",
-    "All-party meeting ends without agreement on election schedule"
+    "All-party meeting ends without agreement on election schedule",
+    "Xbox brings GTA VI to Samsung’s smart TVs, no console required"
   ],
   "daily": {
     "2026-12-08": {
@@ -2658,12 +2659,12 @@
       "science": 15,
       "nepal": 17,
       "business": 10,
-      "tech": 15,
+      "tech": 16,
       "ai": 13
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 161
+    "calls": 162
   }
 }

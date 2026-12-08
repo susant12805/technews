@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T18:15:39.261070+00:00",
+  "updated": "2026-12-08T18:21:58.440085+00:00",
   "posts": [
+    {
+      "id": "7b4ba74783456a630572674f4264ca23a3e0ae65f56967e9f24822b6a8496556",
+      "created_at": "2026-12-08T18:21:58.440085+00:00",
+      "category": "tech",
+      "headline": "Xbox brings GTA VI streaming to Samsung smart TVs",
+      "summary": "Microsoft is expanding Xbox Cloud Gaming access to Samsung smart TVs today. Users can now stream Grand Theft Auto VI on millions of Samsung TVs without owning an Xbox console.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7b4ba74783456a630572674f4264ca23a3e0ae65f56967e9f24822b6a8496556",
+      "headline_ne": "एक्सबक्सले सामसुङ स्मार्ट टिभीमा जीटीए ६ स्ट्रिमिङ ल्यायो",
+      "summary_ne": "माइक्रोसफ्टले आज सामसुङ स्मार्ट टिभीहरूमा एक्सबक्स क्लाउड गेमिङको पहुँच विस्तार गरेको छ। प्रयोगकर्ताहरूले अब एक्सबक्स कन्सोलबिना नै लाखौं सामसुङ टिभीहरूमा ग्रान्ड थेफ्ट अटोटो VI स्ट्रिम गर्न सक्नेछन्।",
+      "source_title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "95820852a0f863c60b775d7a875b10094aa4e7c86ef82d3c2bcbf0a921386aa4",
       "created_at": "2026-12-08T18:15:39.261070+00:00",
@@ -2386,22 +2402,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-07T19:40:24.642095+00:00"
-    },
-    {
-      "id": "bd91ac780a8851badc922a5233c28e51d52bd8ac03499ff6f83f7762458b860e",
-      "created_at": "2026-12-07T18:15:30.823816+00:00",
-      "category": "nepal",
-      "headline": "Law Minister Gautam, Indian Ambassador Dalela hold meeting",
-      "summary": "KATHMANDU: Indian Ambassador to Nepal Sudhakar Dalela paid a courtesy call on Minister for Law, Justice and Parliamentary Affairs Sobita Gautam on Monday. According to the ministry, the meeting, held at the ministry, focused on expanding legal and parliamentary cooperation…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/07/578381/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Sudhakar-Dalela-Sobita-Gautam-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bd91ac780a8851badc922a5233c28e51d52bd8ac03499ff6f83f7762458b860e",
-      "source_title": "Law Minister Gautam, Indian Ambassador Dalela hold meeting",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "कानूनमन्त्री गौतम र भारतीय राजदूत दहालबीच भेटवार्ता",
-      "summary_ne": "काठमाडौँ: नेपालका लागि भारतीय राजदूत सुवाकर दहालले सोमबार कानून, न्याय तथा संसदीय मामिलामन्त्री सोबिता गौतमसँग शिष्टाचार भेटवार्ता गर्नुभएको छ। मन्त्रालयका अनुसार, मन्त्रालयमै भएको सो भेटवार्तामा कानुनी तथा संसदीय क्षेत्रको सहयोग विस्तार गर्ने विषयमा केन्द्रित रहेर छलफल भएको थियो।"
     }
   ]
 }
