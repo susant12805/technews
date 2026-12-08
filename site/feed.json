@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T17:50:33.973712+00:00",
+  "updated": "2026-12-08T17:55:41.765993+00:00",
   "posts": [
+    {
+      "id": "c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086",
+      "created_at": "2026-12-08T17:55:41.765993+00:00",
+      "category": "tech",
+      "headline": "AI Chip Shortage Will Increase New Car Prices by 2027",
+      "summary": "A memory chip shortage driven by artificial intelligence will add $300 to the price of new cars by 2027. Car buyers should prepare to pay the increased cost as the shortage impacts the automotive industry.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086",
+      "headline_ne": "AI चिप अभावले सन् २०२७ सम्ममा नयाँ कारको मूल्य बढाउने",
+      "summary_ne": "कृत्रिम बौद्धिकताका कारण उत्पन्न मेमोरी चिपको अभावले सन् २०२७ सम्ममा नयाँ कारको मूल्यमा ३०० डलर थपिनेछ। मोटर वाहन उद्योग प्रभावित हुने भएकाले कार खरिदकर्ताहरूले बढेको मूल्य तिर्न तयारी गर्नुपर्नेछ।",
+      "source_title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
       "created_at": "2026-12-08T17:50:33.973712+00:00",
@@ -2394,22 +2410,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-07T18:45:24.032433+00:00"
-    },
-    {
-      "id": "fcbdc202c642eb2e4e673b5376e16e2bf6a741709f73211f1b18c1da4d432dcf",
-      "created_at": "2026-12-07T17:45:42.085191+00:00",
-      "category": "science",
-      "headline": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-      "summary": "Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections…",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
-      "image": "https://www.nasa.gov/wp-content/plugins/nasa-blocks/assets/images/spacex-orbit.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fcbdc202c642eb2e4e673b5376e16e2bf6a741709f73211f1b18c1da4d432dcf",
-      "source_title": "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मे २०२४ को सौर्य आँधीमा आयोनोस्फियर र थर्मोस्फियरको प्रतिक्रिया",
-      "summary_ne": "एजे क्रिस्टेनसेनद्वारा भिजुअलाइजेशन, लेसी योङ र जोय एनजीद्वारा उत्पादित। स्लाभा मेर्किन, वेनबिन वाङ, निखिल राव, माइकल विल्टबर्जर र क्याथरिन गार्सिया-सेजको वैज्ञानिक परामर्श। मे ७ देखि ११, २०२४ सम्म, धेरै शक्तिशाली सौर्य ज्वालाहरू र कम्तीमा सातवटा कोरोनल मास इजेक्सन..."
     }
   ]
 }

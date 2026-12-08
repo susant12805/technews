@@ -2333,10 +2333,11 @@
     "c22d51a465838e36a88c33e17d37f6676e59add6114d4ad829d3722ed034c2cb",
     "3edb7346ec34dba79b76a76790fd9497c962625727fb440305a2e56ddf0cbe9e",
     "2def20a12fb11689224dc9ffce791bd356ba4e4fb1b368075295040ee1705fa6",
-    "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512"
+    "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
+    "ee40cbc90025c28fed1d09d87feaa965502939cf127aeadab22d7bfedf0c94ab",
+    "c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086"
   ],
   "titles": [
-    "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
     "Nepali Congress warns of action against leaders attending Deuba faction’s convention",
     "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
     "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best",
@@ -2635,7 +2636,8 @@
     "NASA’s Mars Rovers Close Out Year of Records, New Science",
     "The creator of Pokémon Go has built an AI model that mirrors the real world",
     "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
-    "Webb’s Near-infrared View Highlights Heavyweight Stars"
+    "Webb’s Near-infrared View Highlights Heavyweight Stars",
+    "AI-fueled chip shortage will add $300 to new car prices by 2027, report says"
   ],
   "daily": {
     "2026-12-08": {
@@ -2645,12 +2647,12 @@
       "science": 14,
       "nepal": 16,
       "business": 10,
-      "tech": 13,
+      "tech": 14,
       "ai": 11
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 157
+    "calls": 158
   }
 }
