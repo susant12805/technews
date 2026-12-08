@@ -2243,13 +2243,15 @@
     "9953666cc23a9b4bca2cbb655ad7a715f70ed2b5b0ea9efa1a7b572e2d132fff",
     "ce7837f3b32f71410599a57ddf6340aa3dadf44f0598ceca33bd355cbb8c89c7",
     "991f975840b8cc1fdeec21d3f0a534bb2dd4e1e639f5df1a115beb0c577e55b4",
-    "3ad67d224ef5a3da7798446043a1b06429b65f7990ae637d8d5d4faf56e0a806"
+    "3ad67d224ef5a3da7798446043a1b06429b65f7990ae637d8d5d4faf56e0a806",
+    "4d8217c8d1ec48a12b0f089cc14ebb86953cf5e13a5d3a5882d1a26a7a6144a3",
+    "6254a841bf038156259284c4fa68916b0cea40f93772d342470157dd3045fc13",
+    "24e70fc77556994eaef633fea12e87fc94ef9268e9529ba610d6998d9112ede7",
+    "8b50689bb722978779309597fcf0e1e5d56683167b9be7057ced926aaaa39eca",
+    "34120abdfb27990516f7d5974276ad068d4209c51819d06ea2b385fdab930286",
+    "c4502f4d40ba05796d0bdbb80f2220d80d50e076fc76c124a94948877f148bb1"
   ],
   "titles": [
-    "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
-    "Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions",
-    "How authentic is that pashmina you bought?",
-    "Brooklyn art space faces backlash after hosting Palantir holiday party",
     "Jennifer Hudson Meets the Pope, Headlines Vatican Concert With Aretha Franklin Classics",
     "Anthropic is not living up to its ideals",
     "McKenna Grace Was Told She Was ‘Too Old’ to Play Daphne in Netflix’s ‘Scooby-Doo’ Series: ‘I Auditioned a Million Times’ and Was ‘After the Job for Two Years’",
@@ -2545,15 +2547,19 @@
     "Robert Downey Jr. Teases ‘History’ Between Doctor Doom, Sue Storm and Reed Richards in ‘Avengers: Doomsday,’ Tells Pedro Pascal: ‘Me and Your Mrs. Get Into It’",
     "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
     "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
-    "Tories pledge to scrap stamp duty on shares for most companies"
+    "Tories pledge to scrap stamp duty on shares for most companies",
+    "President Paudel issues five ordinances",
+    "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+    "Saudi Box Office Hits 1B Riyals Milestone For First Time",
+    "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 12,
-      "music": 12,
-      "entertainment": 12,
+      "gaming": 13,
+      "music": 13,
+      "entertainment": 13,
       "science": 6,
-      "nepal": 12,
+      "nepal": 13,
       "business": 6,
       "tech": 5,
       "ai": 1
@@ -2561,6 +2567,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 120
+    "calls": 121
   }
 }
