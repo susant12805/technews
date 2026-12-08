@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T16:30:37.521282+00:00",
+  "updated": "2026-12-08T16:40:41.920189+00:00",
   "posts": [
+    {
+      "id": "dc1d9c0bcefe2312c56472d38a58ea158adda82e5d7607ae4e9593ab1c0275e5",
+      "created_at": "2026-12-08T16:40:41.920189+00:00",
+      "category": "business",
+      "headline": "Crypto Founder Raises $35M From a16z and Thrive for AI Security Startup",
+      "summary": "Formal, founded by Mokhtar Bacha, has secured $35 million in funding from investors including a16z and Thrive. The startup focuses on controlling AI agent permissions at the network layer and has quickly signed major customers.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dc1d9c0bcefe2312c56472d38a58ea158adda82e5d7607ae4e9593ab1c0275e5",
+      "headline_ne": "कृप्टो संस्थापक मोख्तर बाचाको एआई सुरक्षा स्टार्टअपले a16z र Thrive बाट ३ करोड ५० लाख डलर जुटायो",
+      "summary_ne": "मोख्तर बाचाद्वारा स्थापित फर्मलले a16z र Thrive लगायतका लगानीकर्ताहरूबाट ३ करोड ५० लाख डलर जुटाएको छ। यो स्टार्टअपले नेटवर्क तहमा एआई एजेन्टहरूको अनुमति नियन्त्रणमा केन्द्रित छ र छिट्टै ठूला ग्राहकहरू प्राप्त गरेको छ।",
+      "source_title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7f04608c5a80b9ebdb34f18c4f7c897433c5635694e503c3ff05d210f3cd430d",
       "created_at": "2026-12-08T16:30:37.521282+00:00",
@@ -2411,20 +2427,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1963530397.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=67dbecc46bd915864282305ae04c0c4d075be1ca1b0c189ec3ea6292068ec31f",
       "source_title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "5a1c2bad898b36d1422be0d820cee2bb950a348559f588fdfa067c999e579134",
-      "created_at": "2026-12-07T15:40:26.342441+00:00",
-      "category": "science",
-      "headline": "NASA Heliophysics Prize",
-      "summary": "The NASA Heliophysics Prize will recognize recent research breakthroughs in heliophysics and accelerate their continued development. The inaugural prize invites researchers to demonstrate significant advances across three tracks. Award: $1.5 million in planned cash prizes…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-heliophysics-prize/",
-      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~large.jpg?w=1920&amp;h=1920&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5a1c2bad898b36d1422be0d820cee2bb950a348559f588fdfa067c999e579134",
-      "source_title": "NASA Heliophysics Prize",
       "trend": 0,
       "hot": false
     }
