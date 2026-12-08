@@ -2109,14 +2109,15 @@
     "ca2cb98d7b2569230ace845ddde957af28ee39e0192f2b9e863a55f1bc6e038e",
     "f653a46da6a7e29dd04315c305f782e2ec4e412a02f5bf766a1f2db119549173",
     "99a5cb956657dc6d7067a056b6b9a7d6024331232fb4636e489d2d6cfb06cedf",
-    "b8db05c4a9f73def57db726257624c39de9d829a35dc25731724444c5dbb5c89"
+    "b8db05c4a9f73def57db726257624c39de9d829a35dc25731724444c5dbb5c89",
+    "8d3b6011fb6caf4805e44db13ff424963c1b9ce7217fdb8dadc113dc3f18c8a8",
+    "3ecf0c1eb76ba19d15921e3727d0810abd23c367c13a81936b0b61333a0c3506",
+    "d200a3700689ce79f657656179739bf7118bc7948649176f7f29902ce1d77601",
+    "63c93bbd1d063e3eeab5270211d979a15e29ef43d033709e82b6bc8f4cd1ffe5",
+    "cc3124cfc5c62571173925954c3cb3f15721d418a938daa3302e67a41b413709",
+    "66489a8d3dff68af42d21df79812f7c8bd14a730c08f6fc8db5fe636bb39d2f3"
   ],
   "titles": [
-    "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
-    "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
-    "Donald Trump Names Mike Waltz As Next White House Press Secretary",
-    "Blacktopping of Chhaldi–Thadadhunga road begins after delays",
     "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
     "Chrome will stop trusting popular HTTPS certificates in March",
     "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
@@ -2411,19 +2412,24 @@
     "The White Lotus’s Final Season Might Feature an “All-Stars” Cast",
     "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
     "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-    "NEPSE drops below 2,600 points as index loses 12.61 points"
+    "NEPSE drops below 2,600 points as index loses 12.61 points",
+    "‘The Ring’ Child Actor Became a Lawyer Who Questioned Jensen Huang During 12-Hour Nvidia Congressional Hearing",
+    "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
+    "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+    "Extend 14-day limit on embryo research to 30 days, says ethics body",
+    "They stood by their families and defended their land. Yet they remain without citizenship"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 1,
-      "music": 1,
-      "entertainment": 1,
-      "science": 1,
-      "nepal": 1
+      "gaming": 2,
+      "music": 2,
+      "entertainment": 2,
+      "science": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 10
+    "calls": 11
   }
 }
