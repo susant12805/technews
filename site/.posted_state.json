@@ -2398,15 +2398,16 @@
     "ae31bd9b52c3cd1ef27dc47f20ab91f795ef96d5ef3e88e448e9e576cb37543e",
     "bad0ce466bcbf0b2d3760f581005003df0e6aacb45a49da40bef49f1493c4905",
     "e5ae2d595b61bb75eb9f813ef4123e8e6b206f66392601db8e839ca70a4af73c",
-    "61a612824cf4a5bd4493619e8f028ed7e9afe12da1f347675b3c1f55ad0207c3"
+    "61a612824cf4a5bd4493619e8f028ed7e9afe12da1f347675b3c1f55ad0207c3",
+    "42178880909558a94c7f4619341556649e6d789cd64bfd48105947212ac45b82",
+    "04c951c12ee1011a591d5a01a9f8bb48046a49ba5abd93adc7d20bcf73f23a07",
+    "6f24d683dcb6e5580bfa99fe4b3b07199ea781967185b4f538ad6a139455ce67",
+    "40c4b2a1ac24a7f6650750271cea4be791d47deb2c442a70cec4d20ecce0b743",
+    "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
+    "a6b23be878cebe568d90a089d8f604283286f7e554d457bd63e703666a1c42cb",
+    "9c676ede6ae9dfc8f4c40a49cf70dcd5abc860fb5adebb812b5aa59a017737c2"
   ],
   "titles": [
-    "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
-    "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
-    "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-    "Ella Langley Opens Up About Mental Health and the One Word That Defines Her Record-Breaking Year",
-    "Apple could build an App Store for AI agents",
-    "Los Angeles Film Critics Association 2026 Awards — Winners List (Updating Live)",
     "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
     "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
     "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
@@ -2700,22 +2701,28 @@
     "Amazon rolls out delivery robots again for deliveries to Texas customers",
     "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
     "NEPSE gains 1.91 points to close at 2,598.08",
-    "Scaling a coordinated response to critical vulnerabilities"
+    "Scaling a coordinated response to critical vulnerabilities",
+    "Jordan Peele’s Next Film A Go At Universal; Eyeing Summer 2027 Shoot",
+    "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+    "Bad Bunny Blasts Trump’s White House: ‘They Turned the U.S. Government … Into a F–king Comedy Show’",
+    "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "NASA Selects First Vendors for Space Weather Constellation",
+    "Share splits proposed to make Nepal’s expensive stocks more accessible"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 19,
-      "music": 19,
-      "entertainment": 19,
-      "science": 19,
-      "nepal": 19,
+      "gaming": 20,
+      "music": 20,
+      "entertainment": 20,
+      "science": 20,
+      "nepal": 20,
       "business": 10,
-      "tech": 19,
+      "tech": 20,
       "ai": 18
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 190
+    "calls": 191
   }
 }
