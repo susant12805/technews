@@ -2424,10 +2424,11 @@
     "ced0e7343e500e25ef41bad58519a3e2888c9608296da93802722add50d2d4ec",
     "99505556984528b1466a8b79baa431e328ec695334fdd970502262cc96d02790",
     "06ed09fb3050c0a8d312be6d492ee8732a21986754c193415c589327016db4c6",
-    "0babd85df7d971f00f321feef7cb42f7f3f665e9315e6875aaf3574c722de273"
+    "0babd85df7d971f00f321feef7cb42f7f3f665e9315e6875aaf3574c722de273",
+    "9e9c68703fc85046073fbdd19028cc30f89603728bceab923649635f6c8de983",
+    "eefcbb09ee96e493053f5c63d1be83e50ad5865c63d007b64f9179c9345f5670"
   ],
   "titles": [
-    "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
     "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
     "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
     "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -2726,7 +2727,8 @@
     "Anthropic blocks Claude from cybersecurity research that could crack encryption",
     "NASA Selects First Vendors for Space Weather Constellation",
     "Share splits proposed to make Nepal’s expensive stocks more accessible",
-    "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round"
+    "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
   ],
   "daily": {
     "2026-12-08": {
@@ -2737,7 +2739,7 @@
       "nepal": 20,
       "business": 11,
       "tech": 20,
-      "ai": 18
+      "ai": 19
     }
   },
   "llm": {
