@@ -2168,10 +2168,10 @@
     "c1f27c51a5701ea6704bd54614a4a55a755c6de43cc2f5d3b4570e3ad806e4cb",
     "1c51e2ae33cf36ab57da7f55ad710e159ac724cd50adb43fc4c49a5fb40f2160",
     "7dcd93c6593b6490c1123a0f3aef8cc802ea2452baea3449e738ba3f24736ca9",
-    "2c87a6baf9ea1fc7caa30d477345bd293b606933d8a6f6f89b248a19412fb124"
+    "2c87a6baf9ea1fc7caa30d477345bd293b606933d8a6f6f89b248a19412fb124",
+    "c5a43e19f40913816c396300f0af5218d09143093f97987d90e3db5e96883384"
   ],
   "titles": [
-    "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More",
     "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
     "How to train your robot, with Odyssey CEO Oliver Cameron",
     "Two teenagers drown in pond in Nepalgunj",
@@ -2470,7 +2470,8 @@
     "Oscar Predictions via Feinberg Forecast: Scott’s First Picks Post-Golden Globe Noms, Critics’ Awards and More",
     "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
     "Four HoR committees scheduled to meet today",
-    "Retail giant Woolworths' websites down in Australia after new suspected cyberattack"
+    "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
+    "More than 10,000 homes built on flood-risk land this year"
   ],
   "daily": {
     "2026-12-08": {
@@ -2479,12 +2480,12 @@
       "entertainment": 7,
       "science": 2,
       "nepal": 7,
-      "business": 2,
+      "business": 3,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 65
+    "calls": 66
   }
 }

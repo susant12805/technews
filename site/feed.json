@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T06:15:39.424852+00:00",
+  "updated": "2026-12-08T06:50:30.919979+00:00",
   "posts": [
+    {
+      "id": "c5a43e19f40913816c396300f0af5218d09143093f97987d90e3db5e96883384",
+      "created_at": "2026-12-08T06:50:30.919979+00:00",
+      "category": "business",
+      "headline": "Over 10,000 Homes Built on Flood-Risk Land This Year",
+      "summary": "An analysis by Ordnance Survey reveals that thousands of new homes have been constructed in designated flood zones throughout the year. The findings highlight ongoing development in areas vulnerable to flooding.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b067/live/d2fd7650-f214-11f1-aa37-a9310bdd8731.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c5a43e19f40913816c396300f0af5218d09143093f97987d90e3db5e96883384",
+      "headline_ne": "यस वर्ष बाढीको जोखिमयुक्त क्षेत्रमा १० हजारभन्दा बढी घरहरू निर्माण",
+      "summary_ne": "अर्डनन्स सर्वेको एक विश्लेषण अनुसार यस वर्ष हजारौं नयाँ घरहरू बाढी प्रभावित क्षेत्रहरूमा निर्माण गरिएका छन्। यस तथ्यले बाढीको उच्च जोखिम भएका क्षेत्रहरूमा पनि निर्माण कार्य भइरहेको देखाएको छ।",
+      "source_title": "More than 10,000 homes built on flood-risk land this year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c23905bb232b34cc899748714c5da74d4851415752af3915c2dd4b9b62b3517a",
       "created_at": "2026-12-08T06:15:39.424852+00:00",
@@ -2414,22 +2430,6 @@
       "hot": false,
       "headline_ne": "जी आई जो चलचित्रको रिबुटमा ड्युकको भूमिकाका लागि ब्राडली कुपर अनुबन्धित",
       "summary_ne": "प्यारामाउन्ट पिक्चर्सका लागि डanny म्याकब्राइडद्वारा निर्देशित 'जी आई जो' को लाइभ-एक्सन चलचित्र रिबुटमा ड्युकको भूमिकामा ब्राडली कुपरलाई आधिकारिक रूपमा लिइएको छ।"
-    },
-    {
-      "id": "64bc0ee339f761bc5aeea60509484ad64b421807531939e4cdc01f5c0c41d7e8",
-      "created_at": "2026-12-07T03:50:27.060944+00:00",
-      "category": "entertainment",
-      "headline": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’…",
-      "summary": "It’s just three days before the Golden Globes nominations are to be announced on Dec. 7. “La Bola Negra” co-director Javier Calvo doesn’t know if he’ll be watching the announcement in real time. “Let me see where I am going to be,” he says as he grabs his phone. Calvo and his…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GQ-Men-Of-The-Year-Party-2026-Arrivals-SAG-AFTRA-Foundation-Conversations-La-Bola-Negra-1000.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=64bc0ee339f761bc5aeea60509484ad64b421807531939e4cdc01f5c0c41d7e8",
-      "source_title": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्पेनिश फिल्म निर्माताहरूको «नयाँ पुस्ता» लाई प्रेरित गर्ने विषयमा लोस हाभिस र «ला बोला नेग्रा» का स्टार गिटार्रिकडेलफुएन्टेसँग कुराकानी...",
-      "summary_ne": "डिसेम्बर ७ मा गोल्डेन ग्लोब्सको मनोनयन घोषणा हुन तीन दिन मात्र बाँकी छ। «ला बोला नेग्रा» का सह-निर्देशक हाभिएर काल्भोले सो घोषणा प्रत्यक्ष रूपमा हेर्ने वा नहेर्ने भन्ने निश्चित गरेका छैनन्। «म कहाँ हुनेछु हेर्न दिनुहोस्,» उनले आफ्नो फोन समात्दै भने। काल्भो र..."
     }
   ]
 }
