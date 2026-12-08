@@ -2102,14 +2102,16 @@
     "2a8b1ddb60ffb36847b1cae1cd02d3868889c165487baf745783c0e675c8e8e9",
     "429860fc2e752d7b1bd985bf9a9d98c0836e5cacb18c7f88b850144db277a46e",
     "ed05f5553a0cc84e03cd0c5ea3ba2fd895bf649604594c9d94e743daa40afc2c",
-    "4a0c3c20bddc99b16f1c1e7a190541c3ef0785ed446d635791d8666fa5a7cd5d"
+    "4a0c3c20bddc99b16f1c1e7a190541c3ef0785ed446d635791d8666fa5a7cd5d",
+    "e9e2d834a7e8337663fc2dce915c53b51c6c61a5ce6006bb495456e2368aebe3",
+    "a5fc7a5f2a3fbcc590b4c1e8b106b9114a4283826d7307ac0f563bdf12a0bf04",
+    "e0e03f2247270836d6e83ecdd1ffe8fd4262c6bc1d07c3291159b3e74de0eed0",
+    "ca2cb98d7b2569230ace845ddde957af28ee39e0192f2b9e863a55f1bc6e038e",
+    "f653a46da6a7e29dd04315c305f782e2ec4e412a02f5bf766a1f2db119549173",
+    "99a5cb956657dc6d7067a056b6b9a7d6024331232fb4636e489d2d6cfb06cedf",
+    "b8db05c4a9f73def57db726257624c39de9d829a35dc25731724444c5dbb5c89"
   ],
   "titles": [
-    "8 Fantasy Books With the Most Expansive Worldbuilding",
-    "T20 Cricket Series: Nepal ‘A’ to face Thailand today",
-    "Billie Holiday and Anuel AA Pardoned by President Trump",
-    "‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update",
-    "'AI: Present and Future' released",
     "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
     "TSMC breaks ground on fifth Arizona chipmaking plant",
     "You Can Now Watch an Adrianne Lenker Concert Film on YouTube",
@@ -2404,22 +2406,24 @@
     "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
     "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
     "Ask HN: Is Learning a Waste of Time?",
-    "Instinct and DoorDash team up for agent-led deliveries"
+    "Instinct and DoorDash team up for agent-led deliveries",
+    "Someone Hid An Anti-AI Speech In Ubisoft’s New Rayman Game: ‘Devs Are People And Without Devs There Are No Games’",
+    "The White Lotus’s Final Season Might Feature an “All-Stars” Cast",
+    "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
+    "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+    "NEPSE drops below 2,600 points as index loses 12.61 points"
   ],
   "daily": {
-    "2026-12-07": {
-      "entertainment": 20,
-      "nepal": 20,
-      "gaming": 20,
-      "music": 20,
-      "business": 10,
-      "tech": 19,
-      "science": 20,
-      "ai": 7
+    "2026-12-08": {
+      "gaming": 1,
+      "music": 1,
+      "entertainment": 1,
+      "science": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-07",
-    "calls": 200
+    "date": "2026-12-08",
+    "calls": 8
   }
 }
