@@ -2197,13 +2197,16 @@
     "05bca6c5c95655bc6cb6b421b9e02c4c71dcf7e265f65a9692fa046ab4ea95b5",
     "98eb6cf736b6ed5a8880fa20a23818f6bc6d7293f4127a50f2465a8bfead74a9",
     "13c83bb770755c02e598336e54ba9f62a229d82ce9737d08c3fdcaa5747d66cb",
-    "1e46eaa4bd9e40009fee81ab18b8d46c19b858e430fc5cfd0ec53db4da3f7f91"
+    "1e46eaa4bd9e40009fee81ab18b8d46c19b858e430fc5cfd0ec53db4da3f7f91",
+    "6d1550982cb28c954e417c16327ae1824ea040fcbb397085214afed50f725f1d",
+    "515b0a8a40157544678c4014f82b351c5a9e41eca4772be805de318440a87524",
+    "e3ea32c0cbb42bd4599cf226823c6fdbe862ad79041ab76f96fc14ab6022dd48",
+    "14ca2824dc8b6e34be25410e9f0432976c39b395215a7fcfc077188cd0de6000",
+    "0f8fcd4a42e56c20276002a8f053d1633b49a1d8770d113c9ba7433bfc2d1896",
+    "c8bf1a40ea16ca58e55403880633aaf4ef865da15d3a0568c784dd9422614f11",
+    "6b85857a60831a6271d1defb5b85128a90fd1070eb49acf78a825ec70cf97b22"
   ],
   "titles": [
-    "Indian Ambassador Dalela meets RSP Chair Lamichhane",
-    "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
-    "8 Side Activities Better Than the Main Game They Live In",
-    "Paul McCartney: “I Don’t See the Point of Worrying” About Death",
     "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
     "‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending",
@@ -2499,21 +2502,25 @@
     "Star Wars Jedi 3, Persona 6, And Maybe FF17: What To Expect From The Game Awards 2026",
     "Dubai Unveils 40% Film Rebate As It Expands Cinema Ambitions",
     "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
-    "A galaxy with no stars could tell us what dark matter is"
+    "A galaxy with no stars could tell us what dark matter is",
+    "Indonesian Ambassador, Minister Sah discuss trade and investment cooperation",
+    "George Miller Steps Down As Australian Film Institute Patron To Launch New Awards Body",
+    "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
+    "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 9,
-      "music": 9,
-      "entertainment": 9,
+      "gaming": 10,
+      "music": 10,
+      "entertainment": 10,
       "science": 3,
-      "nepal": 9,
+      "nepal": 10,
       "business": 3,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 90
+    "calls": 91
   }
 }
