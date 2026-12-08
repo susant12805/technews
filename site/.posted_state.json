@@ -2339,10 +2339,11 @@
     "0984068ac1884449b26887ff164d505d4d8dabe54ea0961fe7696f6582f70307",
     "5ba4485942eec35040466dc23c9e0761841bf9ec71df9e78738a0f02adc58d18",
     "c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
-    "40e1d6990d806c6e1c1deab5f68f1dc77abba3fbd357d6098d41e9900b3456c2"
+    "40e1d6990d806c6e1c1deab5f68f1dc77abba3fbd357d6098d41e9900b3456c2",
+    "27ce1697ffd873f2adb6cc7c3bd086f3171f688cf69ae50dcfc931667e2fe736",
+    "5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4"
   ],
   "titles": [
-    "Deuba faction’s 15th Nepali Congress general convention begins tomorrow",
     "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
     "Burnham's meetings with Man City to be published 'shortly', minister says",
     "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
@@ -2641,7 +2642,8 @@
     "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
     "Canva’s new AI agent can design across its entire platform",
     "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
-    "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
+    "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "Quiver debuts a newsreader that uses AI to organize articles by topic"
   ],
   "daily": {
     "2026-12-08": {
@@ -2652,11 +2654,11 @@
       "nepal": 16,
       "business": 10,
       "tech": 15,
-      "ai": 12
+      "ai": 13
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 159
+    "calls": 160
   }
 }

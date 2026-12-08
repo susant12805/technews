@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T18:00:52.841401+00:00",
+  "updated": "2026-12-08T18:05:33.436572+00:00",
   "posts": [
+    {
+      "id": "5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4",
+      "created_at": "2026-12-08T18:05:33.436572+00:00",
+      "category": "ai",
+      "headline": "Quiver Launches AI-Powered Newsreader App for Content Organization",
+      "summary": "Quiver has released a new app that combines news, podcasts, videos, and social media posts into a single timeline. The application utilizes on-device artificial intelligence to help users filter content by specific topics.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4",
+      "headline_ne": "क्विभरले कन्टेन्ट व्यवस्थित गर्न एआईमा आधारित न्युजरिडर एप सार्वजनिक गर्‍यो",
+      "summary_ne": "क्विभरले एउटा नयाँ एप सार्वजनिक गरेको छ जसले समाचार, पोडकास्ट, भिडियो र सामाजिक सञ्जालका पोस्टहरूलाई एउटै टाइमलाइनमा ल्याउँछ। यस अनुप्रयोगले प्रयोगकर्ताहरूलाई विषयअनुसार सामग्री फिल्टर गर्न मद्दत गर्न अन-डिभाइस आर्टिफिसियल इन्टेलिजेन्सको प्रयोग गर्छ।",
+      "source_title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
       "created_at": "2026-12-08T18:00:52.841401+00:00",
@@ -2393,21 +2409,6 @@
       "hot_since": "2026-12-07T18:15:30.813936+00:00",
       "headline_ne": "‘द सोप्रानोज’ रिमास्टर गरिएको: HBO Max ले अब यो प्रतिष्ठित शृङ्खला ४K अल्ट्रा एचडीमा स्ट्रिम गर्दै",
       "summary_ne": "‘द सोप्रानोज’ अब HBO Max मा ४K अल्ट्रा एचडीमा स्ट्रिम गर्न उपलब्ध छ। यस महत्त्वपूर्ण शृङ्खलाका सबै छ वटा सिजनहरू अब समर्थित यन्त्रहरूमा र छनौट गरिएका सदस्यता योजनाहरू अन्तर्गत विश्वका लगभग सबै बजारहरूमा यो डिस्प्ले रिजोल्युसनमा उपलब्ध छन्। ‘द सोप्रानोज’ का स्रष्टा डेभिड चेसले यसमा भाग लिएका थिए..."
-    },
-    {
-      "id": "dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155",
-      "created_at": "2026-12-07T18:10:32.652635+00:00",
-      "category": "tech",
-      "headline": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "summary": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html https://news.ycombinator.com/item?id=50792109",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=dd70f690ead13d2839a98513790558a1d10d63c47d0ab38447ea14303ef1e155",
-      "source_title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T18:10:32.652635+00:00"
     }
   ]
 }
