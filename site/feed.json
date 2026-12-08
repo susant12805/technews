@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T15:50:44.261810+00:00",
+  "updated": "2026-12-08T15:55:22.429896+00:00",
   "posts": [
+    {
+      "id": "407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f",
+      "created_at": "2026-12-08T15:55:22.429896+00:00",
+      "category": "science",
+      "headline": "Flooding Along the Saint Johns River",
+      "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/flooding-along-the-saint-johns-river/floridaflood_vir_20251122.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f",
+      "source_title": "Flooding Along the Saint Johns River",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "67b290abbf9bd3da9a46996b3884bf013e8829f41b2067a7222e23a9cb95e892",
       "created_at": "2026-12-08T15:50:44.261810+00:00",
@@ -168,10 +182,11 @@
       "image": "https://consequence.net/wp-content/uploads/2026/12/Ronnie-Wood.jpeg?quality=80",
       "post_url": "https://tech.susantgyawali.com.np/?slug=d14b5740aa343a40fd8c4e3fbd26127e986a4b7b665a2f30efae33503ad8bb51",
       "source_title": "Ronnie Wood Announces First-Ever North American Solo Tour",
-      "trend": 2,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "रोनी वुडद्वारा पहिलो पटक उत्तर अमेरिकी एकल सांगीतिक भ्रमणको घोषणा",
-      "summary_ne": "प्रसिद्ध रक ब्यान्ड द रोलिङ स्टोनका गिटारवादक रोनी वुडले सन् २०२७ को मार्च महिनामा शिकागो, डिट्रोइट, टोरन्टो, न्युयोर्कलगायतका सहरहरूमा सांगीतिक प्रस्तुति दिने भएका छन्। रोनी वुडद्वारा पहिलो पटक उत्तर अमेरिकी एकल सांगीतिक भ्रमणको घोषणा— एलेक्स योङ"
+      "summary_ne": "प्रसिद्ध रक ब्यान्ड द रोलिङ स्टोनका गिटारवादक रोनी वुडले सन् २०२७ को मार्च महिनामा शिकागो, डिट्रोइट, टोरन्टो, न्युयोर्कलगायतका सहरहरूमा सांगीतिक प्रस्तुति दिने भएका छन्। रोनी वुडद्वारा पहिलो पटक उत्तर अमेरिकी एकल सांगीतिक भ्रमणको घोषणा— एलेक्स योङ",
+      "hot_since": "2026-12-08T15:55:18.020273+00:00"
     },
     {
       "id": "9bc175bc20813a0f34987c558b2a501bc22460f751335b91262957e006345d79",
@@ -470,8 +485,9 @@
       "headline_ne": "द न्यु योर्क टाइम्सले ग्रोकलई पेटेन्ट उल्लङ्घनको मुद्दा हाल्यो",
       "summary_ne": "द न्यु योर्क टाइम्सले एलन मस्कको कम्पनी स्पेसएक्सविरुद्ध प्रतिलिपि अधिकार उल्लङ्घनको मुद्दा दायर गरेको छ। सान फ्रान्सिस्कोको संघीय अदालतमा दायर गरिएको मुद्दामा स्पेसएक्सले आफ्नो एआई च्याटबट ग्रोकलई तालिम दिन र सञ्चालन गर्न समाचार लेखहरूको गैरकानूनी प्रयोग गरेको आरोप लगाइएको छ।",
       "source_title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-08T15:55:18.020273+00:00"
     },
     {
       "id": "55f95a1336324c25aa7b377f9b4d1d6223d83333f226f4fe505d6d8156d852bf",
@@ -2410,20 +2426,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-07T16:50:34.494828+00:00"
-    },
-    {
-      "id": "7781478bb8e55a9e6f4bc91f380b5ec6451b18a54d3a9a449266cc0a6363985c",
-      "created_at": "2026-12-07T15:00:45.877146+00:00",
-      "category": "science",
-      "headline": "Quantum and classical physics may not be that different, after all",
-      "summary": "The bizarre properties of quantum physics seem radically different from the classical world, but if you translate them into the same mathematical language, they are actually surprisingly alike",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323052197.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7781478bb8e55a9e6f4bc91f380b5ec6451b18a54d3a9a449266cc0a6363985c",
-      "source_title": "Quantum and classical physics may not be that different, after all",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
