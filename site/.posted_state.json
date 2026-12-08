@@ -2223,10 +2223,11 @@
     "fcfa2a02fa25c18480ae10e85075814921676dfe9b801d87622b5bdc64f1a321",
     "e197f2b6f671a6ab3dfd3cad45ea47314c6b51af0fa5a1d5ad1b5d909d7ed789",
     "55f95a1336324c25aa7b377f9b4d1d6223d83333f226f4fe505d6d8156d852bf",
-    "f3e578bf39f800868cdf5c3d7e4ba9ac11f08ea602b5b4a1e50da22062827f85"
+    "f3e578bf39f800868cdf5c3d7e4ba9ac11f08ea602b5b4a1e50da22062827f85",
+    "e84d7ab23838314e1f5af2594b5c2600e279f354f4911637fd0ebe99e286f6fb",
+    "6a41e5e614554658bafc3bf8980b42c761f3b336398b150606ed4defc0b52045"
   ],
   "titles": [
-    "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "Mistral Vibe: The coding agent for chonky codebases",
     "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
     "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
@@ -2525,7 +2526,8 @@
     "Finn Wolfhard Announces Debut Australian Tour for 2027",
     "India releases bulk whisky held in trade tariff row",
     "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "'Knock louder!' - Parcel delivery firms face stricter rules"
+    "'Knock louder!' - Parcel delivery firms face stricter rules",
+    "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement"
   ],
   "daily": {
     "2026-12-08": {
@@ -2535,12 +2537,12 @@
       "science": 6,
       "nepal": 11,
       "business": 5,
-      "tech": 4,
+      "tech": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 106
+    "calls": 107
   }
 }
