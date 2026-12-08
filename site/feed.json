@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T14:00:42.335858+00:00",
+  "updated": "2026-12-08T14:05:39.741208+00:00",
   "posts": [
+    {
+      "id": "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77",
+      "created_at": "2026-12-08T14:05:39.741208+00:00",
+      "category": "tech",
+      "headline": "Life360 Launches Apple Watch App to Track Children Without Smartphones",
+      "summary": "Life360 is releasing a new Apple Watch application in the United States that lets parents track children who do not own smartphones. Users can view the location of the Apple Watch directly on the Life360 Map alongside other family members or pets.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/life360-apple-watch.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77",
+      "headline_ne": "स्मार्टफोन नभएका बालबालिका ट्र्याक गर्न लाइफ३६० द्वारा एप्पल वाच एप सार्वजनिक",
+      "summary_ne": "लाइफ३६० ले संयुक्त राज्य अमेरिकामा नयाँ एप्पल वाच एप ल्याएको छ, जसले अभिभावकहरूलाई स्मार्टफोन नभएका आफ्ना बालबालिकालाई ट्र्याक गर्न अनुमति दिन्छ। प्रयोगकर्ताहरूले अन्य सदस्य वा घरपालुवा जनावरहरूसँगै एप्पल वाचको स्थान लाइफ३६० नक्सामा हेर्न सक्नेछन्।",
+      "source_title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "bee8d7c78d9811ae5bc85b11feb29d9f1993bf281083de07a4cfd7d42512e358",
       "created_at": "2026-12-08T14:00:42.335858+00:00",
@@ -2408,22 +2424,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-07T13:25:33.498864+00:00"
-    },
-    {
-      "id": "42799baf7de67689bbcb0e399c974edbc3dbdb90763ec73386419b268d323cb3",
-      "created_at": "2026-12-07T13:01:45.050904+00:00",
-      "category": "ai",
-      "headline": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/QIZ-Founders-Image.jpeg?resize=1200,639",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=42799baf7de67689bbcb0e399c974edbc3dbdb90763ec73386419b268d323cb3",
-      "source_title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "साइबर चिन्ताको समयमा उत्कृष्ट इन्क्रिप्सनको प्रतिज्ञा गर्दै QIZ सेक्युरिटीले जुटायो १ करोड ९० लाख डलरको सिरिज ए फण्डिङ",
-      "summary_ne": "QIZ सेक्युरिटीले अनलाइन सुरक्षाको एक सर्वव्यापी तर प्रायः बेवास्ता गरिएको पक्ष—इन्क्रिप्सनमा ध्यान केन्द्रित गरिरहेको छ।"
     }
   ]
 }

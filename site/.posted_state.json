@@ -2258,10 +2258,11 @@
     "bee8d7c78d9811ae5bc85b11feb29d9f1993bf281083de07a4cfd7d42512e358",
     "f5367c051d69b25596b7759a0a52c04800bd26260b9651178b45f2d8b7fe4a29",
     "141006977377bbedd9b89f4aea3d590b56f9c3403e0f4271e93099d7b6d91e1d",
-    "50e3e07a74712d729cebb65e3cb2ed707aa55356b6925192dc9b1e70f7e70b72"
+    "50e3e07a74712d729cebb65e3cb2ed707aa55356b6925192dc9b1e70f7e70b72",
+    "acdf1b2eb01ff9300f872a787eb60cf3432d629c263c993fe5ab76271952cf3a",
+    "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77"
   ],
   "titles": [
-    "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
     "GTA 6’s Soundtrack Falls Short in One Major Way",
     "Nepse loses ground as trading activity weakens",
     "‘Road House 2’ Reveals Release Date",
@@ -2560,7 +2561,8 @@
     "The Verge’s 2026 in review",
     "HashiCorp Has Been Breached",
     "Roblox’s AI game-making tool is rolling out in the US",
-    "AI doomerism has gone mainstream but often overlooks the real risks"
+    "AI doomerism has gone mainstream but often overlooks the real risks",
+    "Life360’s new Apple Watch app tracks kids who don’t have a smartphone"
   ],
   "daily": {
     "2026-12-08": {
@@ -2570,12 +2572,12 @@
       "science": 7,
       "nepal": 13,
       "business": 6,
-      "tech": 8,
+      "tech": 9,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 125
+    "calls": 126
   }
 }
