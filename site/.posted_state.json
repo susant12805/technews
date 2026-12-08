@@ -2146,10 +2146,10 @@
     "4840fbfe40c88ffb99b45b93993d0c5a91f834852045bab2fac9f1e5dc5b5cd5",
     "972336b98b976099dac656b7683d1997aff6652a9e253942dd9fb997ff61316d",
     "62c0200e0582dd8d8a1580d1c80cd9b92cabd5327e3f48ecdb0ff4a4b2ea6729",
-    "95153a9f190ad9a10e17d03afd508ced209fcfda031b15bd98c8e3d7288b1703"
+    "95153a9f190ad9a10e17d03afd508ced209fcfda031b15bd98c8e3d7288b1703",
+    "462e27556203ee3e676b32c152ca5f773b6399c2e3c237c58a8cbdb3e7bd9b46"
   ],
   "titles": [
-    "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
     "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
     "Education Minister Pokharel pledges support for Karnali Health Institutions",
     "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
@@ -2448,7 +2448,8 @@
     "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
     "Govt committed to ending menstrual discrimination: PM Shah",
     "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour",
-    "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it"
+    "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets"
   ],
   "daily": {
     "2026-12-08": {
@@ -2458,7 +2459,7 @@
       "science": 2,
       "nepal": 5,
       "business": 1,
-      "tech": 2
+      "tech": 3
     }
   },
   "llm": {

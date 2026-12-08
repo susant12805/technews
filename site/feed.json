@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-08T04:25:29.461413+00:00",
+  "updated": "2026-12-08T04:46:32.485430+00:00",
   "posts": [
+    {
+      "id": "462e27556203ee3e676b32c152ca5f773b6399c2e3c237c58a8cbdb3e7bd9b46",
+      "created_at": "2026-12-08T04:46:32.485430+00:00",
+      "category": "tech",
+      "headline": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "summary": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ https://news.ycombinator.com/item?id=50800830",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "image": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=462e27556203ee3e676b32c152ca5f773b6399c2e3c237c58a8cbdb3e7bd9b46",
+      "source_title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-08T04:46:32.485430+00:00"
+    },
     {
       "id": "972336b98b976099dac656b7683d1997aff6652a9e253942dd9fb997ff61316d",
       "created_at": "2026-12-08T04:25:29.461413+00:00",
@@ -2416,22 +2431,6 @@
       "headline_ne": "पावर रेन्जरको सन् २०१९ को फाइटिंग गेम यसै महिना अफलाइन हुँदैछ",
       "summary_ne": "पावर रेन्जरस्: ब्याटल फर द ग्रिड (Power Rangers: Battle for the Grid) लाई स्टोरबाट हटााइएको छ र यसका सर्भरहरू पनि छिट्टै अफलाइन हुनेछन्।",
       "hot_since": "2026-12-07T13:55:19.640566+00:00"
-    },
-    {
-      "id": "a677ba5900d56ab68f90352b7114ada377aef7e3c231e5b840c0696b6dd801dd",
-      "created_at": "2026-12-07T01:25:21.990261+00:00",
-      "category": "business",
-      "headline": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a677ba5900d56ab68f90352b7114ada377aef7e3c231e5b840c0696b6dd801dd",
-      "source_title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "भारतको चिप निर्माणको महत्वकांक्षा उडान भरिरहेको छ, तर वास्तविक चुनौती अगाडि छ",
-      "summary_ne": "सरकारी प्रोत्साहनका बाबजुद ताइवान वा दक्षिण कोरियासँग बराबरी गर्न समय लाग्ने विज्ञहरूले बताएका छन्।"
     }
   ]
 }
