@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-08T16:40:41.920189+00:00",
+  "updated": "2026-12-08T16:45:28.855372+00:00",
   "posts": [
+    {
+      "id": "ecd4c4e782334d611b34e45c0102cfdf20754a1b1aa92a28b4ca27fe7acb6e2f",
+      "created_at": "2026-12-08T16:45:28.855372+00:00",
+      "category": "tech",
+      "headline": "The Apple Watch Series 12 has returned to its lowest price to date",
+      "summary": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ecd4c4e782334d611b34e45c0102cfdf20754a1b1aa92a28b4ca27fe7acb6e2f",
+      "source_title": "The Apple Watch Series 12 has returned to its lowest price to date",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "232f0ea6fc1184f74e33be3f223783986a2b1894e1a87b0e407cda776ac2a045",
+      "created_at": "2026-12-08T16:45:28.835132+00:00",
+      "category": "music",
+      "headline": "P!nk Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
+      "summary": "The singer and motocross racer share two children.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/pink-files-divorce-carey-hart-1236398690/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=232f0ea6fc1184f74e33be3f223783986a2b1894e1a87b0e407cda776ac2a045",
+      "source_title": "P!nk Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-08T16:45:28.835132+00:00"
+    },
     {
       "id": "dc1d9c0bcefe2312c56472d38a58ea158adda82e5d7607ae4e9593ab1c0275e5",
       "created_at": "2026-12-08T16:40:41.920189+00:00",
@@ -2398,37 +2427,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-07T15:50:32.149888+00:00"
-    },
-    {
-      "id": "ea9f1c3db24c8100593d6c8e2be445b4a55049da7dd15d17794e29bb2c1ede8a",
-      "created_at": "2026-12-07T15:50:32.147940+00:00",
-      "category": "entertainment",
-      "headline": "Golden Globes Nominations Feature Surprises and Snubs, Including 'Dune: Part Three'",
-      "summary": "The 2027 Golden Globes nominations have been announced, bringing several surprises and notable snubs. Among the developments, \"Dune: Part Three\" was shut out of the best picture category before its release.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/awards/news/golden-globes-snubs-surprises-tom-cruise-pitt-women-1236966551/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDDIGG-WB025-MCDMICH-LG039-MCDDUPA-WB117-INT.-TRAUMA-CORRIDOR-CENTRAL-WORK-AREA-SC.-39-1000.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ea9f1c3db24c8100593d6c8e2be445b4a55049da7dd15d17794e29bb2c1ede8a",
-      "headline_ne": "डन पार्ट थ्रिसहित गोल्डेन ग्लोभ्स मनोनयनमा केही आश्चर्य र छनोटमा नपरेका नामहरू सार्वजनिक",
-      "summary_ne": "सन् २०२७ को गोल्डेन ग्लोभ्स मनोनयनहरू सार्वजनिक भएका छन्, जसमा केही आश्चर्यजनक नतिजाहरू र प्रमुख नामहरू छुटेका छन्। यसक्रममा, रिलिज हुनुअघि नै \"डन: पार्ट थ्री\" उत्कृष्ट चलचित्रको विधामा पर्न सफल भएन।",
-      "source_title": "Golden Globes Snubs and Surprises: Tom Cruise Scores as ‘Digger,’ ‘Pitt’ Women Left Out, ‘Dune 3’ Deserted and Jaafar Jackson as ‘Michael’ Ignored",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T15:50:32.147940+00:00"
-    },
-    {
-      "id": "67dbecc46bd915864282305ae04c0c4d075be1ca1b0c189ec3ea6292068ec31f",
-      "created_at": "2026-12-07T15:45:33.955205+00:00",
-      "category": "tech",
-      "headline": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-      "summary": "The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. It was a strangely anticlimactic end…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1963530397.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=67dbecc46bd915864282305ae04c0c4d075be1ca1b0c189ec3ea6292068ec31f",
-      "source_title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
