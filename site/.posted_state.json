@@ -2143,10 +2143,11 @@
     "0af7753d116d10962079c7f6eed53698393777130c1e7194289fb3a8d55f7074",
     "9e467da3df0848bcfaf8c1bbf7d932d153c8456713103bb4afbba89760069e44",
     "d52eeb9758c6fdf1b33e9b98765d65ff6c67fd2840834bb7164284e4149a3cc4",
-    "4840fbfe40c88ffb99b45b93993d0c5a91f834852045bab2fac9f1e5dc5b5cd5"
+    "4840fbfe40c88ffb99b45b93993d0c5a91f834852045bab2fac9f1e5dc5b5cd5",
+    "972336b98b976099dac656b7683d1997aff6652a9e253942dd9fb997ff61316d",
+    "62c0200e0582dd8d8a1580d1c80cd9b92cabd5327e3f48ecdb0ff4a4b2ea6729"
   ],
   "titles": [
-    "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
     "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
     "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
     "Education Minister Pokharel pledges support for Karnali Health Institutions",
@@ -2445,7 +2446,8 @@
     "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
     "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
     "Govt committed to ending menstrual discrimination: PM Shah",
-    "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour"
+    "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour",
+    "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it"
   ],
   "daily": {
     "2026-12-08": {
@@ -2455,11 +2457,11 @@
       "science": 2,
       "nepal": 5,
       "business": 1,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 45
+    "calls": 46
   }
 }
