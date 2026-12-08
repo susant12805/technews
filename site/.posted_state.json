@@ -2204,10 +2204,10 @@
     "14ca2824dc8b6e34be25410e9f0432976c39b395215a7fcfc077188cd0de6000",
     "0f8fcd4a42e56c20276002a8f053d1633b49a1d8770d113c9ba7433bfc2d1896",
     "c8bf1a40ea16ca58e55403880633aaf4ef865da15d3a0568c784dd9422614f11",
-    "6b85857a60831a6271d1defb5b85128a90fd1070eb49acf78a825ec70cf97b22"
+    "6b85857a60831a6271d1defb5b85128a90fd1070eb49acf78a825ec70cf97b22",
+    "1adb20aa060692d7748e06abbb8aa755e6c1637cef7ee688def12e209b6b70e1"
   ],
   "titles": [
-    "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
     "‘Pride and Prejudice’ for a New Generation: Emma Corrin, Jack Lowden and Writer Dolly Alderton on Comparisons to Other Adaptations and That ‘Sweet and Sexy’ Ending",
     "14 arrested for harassing passengers in Kathmandu’s Koteshwor",
@@ -2506,14 +2506,15 @@
     "Indonesian Ambassador, Minister Sah discuss trade and investment cooperation",
     "George Miller Steps Down As Australian Film Institute Patron To Launch New Awards Body",
     "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
-    "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video"
+    "FKA twigs Is the Best Part of Don Toliver’s “Vogue” Video",
+    "2026 was the year overshooting the 1.5°C climate target became Plan A"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 10,
       "music": 10,
       "entertainment": 10,
-      "science": 3,
+      "science": 4,
       "nepal": 10,
       "business": 3,
       "tech": 3
@@ -2521,6 +2522,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 91
+    "calls": 92
   }
 }

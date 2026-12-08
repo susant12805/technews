@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T09:50:32.253251+00:00",
+  "updated": "2026-12-08T10:00:41.651625+00:00",
   "posts": [
+    {
+      "id": "1adb20aa060692d7748e06abbb8aa755e6c1637cef7ee688def12e209b6b70e1",
+      "created_at": "2026-12-08T10:00:41.651625+00:00",
+      "category": "science",
+      "headline": "Overshooting the 1.5°C climate target has become Plan A",
+      "summary": "The global strategy for emissions has shifted to an overshoot, peak, and decline mantra as the world struggles to maintain the 1.5°C climate target. This approach acknowledges that temporary temperature increases are now expected.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317593282.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1adb20aa060692d7748e06abbb8aa755e6c1637cef7ee688def12e209b6b70e1",
+      "headline_ne": "१.५ डिग्री सेल्सियसको जलवायु लक्ष्य नाघ्ने योजना मुख्य विकल्प बन्दै",
+      "summary_ne": "विश्वले १.५ डिग्री सेल्सियसको लक्ष्य कायम राख्न संघर्ष गरिरहेको बेला उत्सर्जनका लागि 'ओभरसुट, पिक र डिक्लाइन' नयाँ मन्त्र बनेको छ। यो दृष्टिकोणले अस्थायी रूपमा तापक्रम वृद्धि हुने अब अपेक्षा गरिएको स्वीकार गर्दछ।",
+      "source_title": "2026 was the year overshooting the 1.5°C climate target became Plan A",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6b85857a60831a6271d1defb5b85128a90fd1070eb49acf78a825ec70cf97b22",
       "created_at": "2026-12-08T09:50:32.253251+00:00",
@@ -2410,23 +2426,6 @@
       "hot_since": "2026-12-07T08:40:28.198471+00:00",
       "headline_ne": "‘स्पाइडर-म्यान: बियोन्ड द स्पाइडर-भर्स्’ को ट्रेलरमा माइल्स मोरालेस आफ्ना बुबालाई बचाउन गलत ब्रह्माण्डमा पुगेको देखाइयो",
       "summary_ne": "‘स्पाइडर-भर्स्’ ट्रिलोजीको अन्तिम किस्ता २०२७ जुन १८ मा हलहरूमा प्रदर्शन हुनेछ।"
-    },
-    {
-      "id": "47d7d32bc546b2a226c37933a8d5cc2e28cee019a59b825e00061d09ea9f6fde",
-      "created_at": "2026-12-07T08:40:27.746150+00:00",
-      "category": "nepal",
-      "headline": "Overloaded Jeep Plunges Off Road in Gorkha, Killing Two",
-      "summary": "गोरखामा पाँच जनाको मात्र क्षमता भएको जिपमा १८ जना सवार रहेको अवस्थामा दुर्घटना हुँदा दुई जनाको मृत्यु भएको छ र १६ जना घाइते भएका छन्। ट्राफिक प्रहरीका अनुसार सवारी साधन क्षमताभन्दा बढी बोकेर हिँडेको थियो।",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/07/two-killed-16-injured-as-overloaded-jeep-plunges-off-road-in-gorkha",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/jeepaccident-1796630394.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=47d7d32bc546b2a226c37933a8d5cc2e28cee019a59b825e00061d09ea9f6fde",
-      "source_title": "Two killed, 16 injured as overloaded jeep plunges off road in Gorkha",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-07T08:40:27.746150+00:00",
-      "headline_ne": "गोरखामा क्षमताभन्दा बढी यात्रु बोकेको जिप दुर्घटना हुँदा दुई जनाको मृत्यु",
-      "summary_ne": "गोरखामा पाँच जनाको मात्र क्षमता भएको जिपमा १८ जना सवार रहेको अवस्थामा दुर्घटना हुँदा दुई जनाको मृत्यु भएको छ र १६ जना घाइते भएका छन्। ट्राफिक प्रहरीका अनुसार सवारी साधन क्षमताभन्दा बढी बोकेर हिँडेको थियो।"
     }
   ]
 }
