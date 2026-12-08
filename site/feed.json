@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T17:10:40.114233+00:00",
+  "updated": "2026-12-08T17:25:32.317941+00:00",
   "posts": [
+    {
+      "id": "bf46f0cae61eb4cb5abd6f6f0da1b2ecde93da589d42ea64c7307c051249b3b4",
+      "created_at": "2026-12-08T17:25:32.317941+00:00",
+      "category": "ai",
+      "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bf46f0cae61eb4cb5abd6f6f0da1b2ecde93da589d42ea64c7307c051249b3b4",
+      "source_title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e6dd8e165336b4fef2e1c37d9a853e03ac3b65b84e3a0b8e0f5458dab6ffeb46",
       "created_at": "2026-12-08T17:10:40.114233+00:00",
@@ -2393,23 +2407,6 @@
       "hot": false,
       "headline_ne": "मन्त्री श्रेष्ठ आबुधाबीतर्फ प्रस्थान",
       "summary_ne": "काठमाडौँ, मङ्सिर ७: ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठ आज आबुधाबीतर्फ प्रस्थान गर्नुभएको छ।"
-    },
-    {
-      "id": "1dc69fbcfcb0ef757f3e90ed47ee0edc65f5b71e147956d77f1e6e0d302980bc",
-      "created_at": "2026-12-07T17:05:27.404864+00:00",
-      "category": "entertainment",
-      "headline": "Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest",
-      "summary": "Tom Cruise landed a Golden Globe nomination Monday morning for best actor in a motion picture comedy or musical for his performance as eccentric Texas oil billionaire Digger Rockwell in Digger. It’s notable because it was his first nomination since 2021, when he returned his…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/tom-cruise-golden-globes-digger-nomination-1237242661/",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/MCDDIGG_WB025.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1dc69fbcfcb0ef757f3e90ed47ee0edc65f5b71e147956d77f1e6e0d302980bc",
-      "source_title": "Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T17:05:27.404864+00:00",
-      "headline_ne": "तीनवटा अवार्ड फिर्ता गरेको विरोधपछि टम क्रूजले पाए पहिलो गोल्डेन ग्लोब मनोनयन",
-      "summary_ne": "टम क्रूजले सोमबार बिहान 'डिगर' चलचित्रमा सनकी टेक्ससका तेल अर्बपति डिगर रकवेलको भूमिकाका लागि मोसन पिक्चर कमेडी वा म्युजिकलतर्फको उत्कृष्ट अभिनेता विधामा गोल्डेन ग्लोब मनोनयन प्राप्त गरेका छन्। यो उल्लेखनीय छ किनकि सन् २०२१ मा उनले आफ्ना..."
     }
   ]
 }
