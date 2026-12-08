@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=16f3f13f8e757106a7c3f8d40c269f027f7bad01cd1c1c32a3125849162ddba8",
       "source_title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "नासाको पर्सिभेरन्सले 'सिङ्गिङ क्यान्यन' का थुप्रेका ढिस्काहरू देख्यो",
+      "summary_ne": "विवरण: नासाको पर्सिभेरन्स मार्च रोभरले 'सिङ्गिङ क्यान्यन' नाम दिइएको क्षेत्रका थुप्रेका ढिस्काहरूतर्फ फर्केको यो मोजेक तस्बिर खिचेको छ। हल्का रङका चट्टानी भागहरू र ठूला ढुङ्गाहरूले फराकिलो, उकालो लाग्दै गएको पाखोमा फैलिएका रेखाहरू बनाएका छन्, जुन गाढा र हावा चलेर छाल परेको तल्लो ढिस्काभन्दा माथि अवस्थित छ जहाँ..."
     },
     {
       "id": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
@@ -321,8 +323,9 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=2d309876da951494a3ac37f3123a79c1e73ba2938fbabd5cf5a681e6fc46d395",
       "source_title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "trend": 0,
-      "hot": false
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-08T19:05:19.399566+00:00"
     },
     {
       "id": "1f8a8f937599c533748512e8f9d4310517722260233ec32488dbb127555c59b6",
