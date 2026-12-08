@@ -2190,10 +2190,10 @@
     "86345275e6125b87461539ba746c3af80c917729fd215e0a7875da7b6d0cabe0",
     "3ed68b62e17dd821f844f240eadc79e69571bed7207e5f66c780fa6485338b55",
     "0aca231cc8399b8d6559b2ec85ead7a479898535c6d136b1e6dc1a8af912a9c6",
-    "88be992c21933b1675eed67e96c0172d7fbe4d5c5600a733e91828c854a0cc85"
+    "88be992c21933b1675eed67e96c0172d7fbe4d5c5600a733e91828c854a0cc85",
+    "f8e33e59d569b703208285d1d4b328f9a89f9a7acbc0e207249623ef791d0e5a"
   ],
   "titles": [
-    "Jensen Huang does not recall",
     "Indian Ambassador Dalela meets RSP Chair Lamichhane",
     "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
     "8 Side Activities Better Than the Main Game They Live In",
@@ -2492,14 +2492,15 @@
     "High-level political mechanism meets at Singha Durbar",
     "Star Wars Jedi 3, Persona 6, And Maybe FF17: What To Expect From The Game Awards 2026",
     "Dubai Unveils 40% Film Rebate As It Expands Cinema Ambitions",
-    "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’"
+    "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
+    "A galaxy with no stars could tell us what dark matter is"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 9,
       "music": 9,
       "entertainment": 9,
-      "science": 2,
+      "science": 3,
       "nepal": 9,
       "business": 3,
       "tech": 3
@@ -2507,6 +2508,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 83
+    "calls": 84
   }
 }
