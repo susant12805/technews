@@ -2172,13 +2172,13 @@
     "c5a43e19f40913816c396300f0af5218d09143093f97987d90e3db5e96883384",
     "ab94efdc8b9d8e60419a21bb1f4b704338d633c54a4337bb465e73dc450bde6f",
     "8d74d06f111fe83f6d56d6754d0fe2b8d9ca11b18482df0e3eccfa76881d4743",
-    "01c3a848fddfd1fea1917110f2441a182eb556b99e77136f33e61b4f546cdabf"
+    "01c3a848fddfd1fea1917110f2441a182eb556b99e77136f33e61b4f546cdabf",
+    "9b4c779cedadb321fc69c80fe641c6e63df01f3e89069d329db0c75b9d85d1fd",
+    "46e64e87adcdf1a913f7066ddbdf6b71cd2e3ff65b0d4447d8a9e2aebe495398",
+    "53ecac7003d7979bec3832818b41dc1f78f653c9d9da92d77acfe76df9aa30cc",
+    "cff0a5335628a94939f92382c6e50b94233d86a4196be64753760e3ea80111bc"
   ],
   "titles": [
-    "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
-    "How to train your robot, with Odyssey CEO Oliver Cameron",
-    "Two teenagers drown in pond in Nepalgunj",
-    "Zombie Apocalypse Archie Show Casts More Iconic Characters",
     "Jazz Icon Billie Holiday Receives Trump Pardon For 1947 Drug Conviction",
     "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
     "FreeHand",
@@ -2474,21 +2474,25 @@
     "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
     "Four HoR committees scheduled to meet today",
     "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-    "More than 10,000 homes built on flood-risk land this year"
+    "More than 10,000 homes built on flood-risk land this year",
+    "Who’s to Blame for Los Angeles’ Production Crisis?",
+    "Gold price rises slightly in Nepali market",
+    "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
+    "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 7,
-      "music": 7,
-      "entertainment": 7,
+      "gaming": 8,
+      "music": 8,
+      "entertainment": 8,
       "science": 2,
-      "nepal": 7,
+      "nepal": 8,
       "business": 3,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 70
+    "calls": 71
   }
 }
