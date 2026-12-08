@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T20:10:34.587004+00:00",
+  "updated": "2026-12-08T20:35:23.113484+00:00",
   "posts": [
+    {
+      "id": "0f00f103776920d10175e1c62fc0e18003f0f09e98104b78437d57b05fa2defa",
+      "created_at": "2026-12-08T20:35:23.113484+00:00",
+      "category": "ai",
+      "headline": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/concept-team.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0f00f103776920d10175e1c62fc0e18003f0f09e98104b78437d57b05fa2defa",
+      "source_title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "490535f77451f3f6e4a88bc3290ed29d6314ccaacf3629c4b4d69ac119ade153",
       "created_at": "2026-12-08T20:10:34.587004+00:00",
@@ -2394,22 +2408,6 @@
       "hot": false,
       "headline_ne": "नासाको रोमनले टाढाको ग्यालेक्सी क्लस्टरमा छरिएको ‘कोस्मिक कन्फेटी’ देखायो",
       "summary_ne": "एउटै तस्बिरमार्फत रोमनले करिब ८० करोड प्रकाश वर्ष टाढा रहेको ग्यालेक्सीहरूको समूह एबेल ३१२८ को अत्यन्तै समृद्ध र नयाँ दृश्य बाहिर ल्याएको छ।"
-    },
-    {
-      "id": "eedea1ef6fbd60262bbc1589358fc5ea1d49847bf9b6ee9021d813cdab318e35",
-      "created_at": "2026-12-07T21:00:49.807621+00:00",
-      "category": "science",
-      "headline": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of…",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&#038;h=1536&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=eedea1ef6fbd60262bbc1589358fc5ea1d49847bf9b6ee9021d813cdab318e35",
-      "source_title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नासाको रोमन टेलिस्कोपले देखायो आकाशगंगाको मुटु, जहाँ छ राक्षस ब्ल्याक होल",
-      "summary_ne": "नासाको न्यान्सी ग्रेस रोमन स्पेस टेलिस्कोपबाट लिइएको नयाँ तस्बिरले हाम्रो आफ्नै सर्पिले आकाशगंगा मिल्की वेको ठूलो हिस्सा देखाएको छ। सोमबार सार्वजनिक गरिएको यो मोजेक भविष्यमा रोमनले निर्माण गर्ने मिल्की वे सम्बन्धी भिडियोहरूको एउटा झलक हो, जुन विभिन्न प्रकारका..."
     }
   ]
 }
