@@ -2159,14 +2159,15 @@
     "51bc8eedb9b430fe4e73fcd0510b5b66344a6589f00caf69dabd9cd9e5adfbc1",
     "98cffe2eef701f98eea6fe64862d1eec7c8469752e55da449e2a1704dd93f531",
     "383f2bb8c8ae5014fe3765d240cd018ef86f0dcd6204eb0368da38de19e87187",
-    "f2ef3f07fcd4f5fb5ad8a4aaf1c7e6806dce42f4653a72eefde1b66e936dfae4"
+    "f2ef3f07fcd4f5fb5ad8a4aaf1c7e6806dce42f4653a72eefde1b66e936dfae4",
+    "08e5a7c14739d07589bdedd06c6b46b3c14643bf1f583169d172068bd75b47e4",
+    "7ff4ba27eaa69013867de7094833e7dd7f91a651437d9741c50fb9761b136c48",
+    "980a3fc2d71a2ca4e766b8d38fc0be7afd92b1a558d7aa3e24f932b9940dc37a",
+    "ab8782b8d45be766d9dcb6e407987d768780b4347a39ec34b453eb05e9771f2e",
+    "c23905bb232b34cc899748714c5da74d4851415752af3915c2dd4b9b62b3517a",
+    "c1f27c51a5701ea6704bd54614a4a55a755c6de43cc2f5d3b4570e3ad806e4cb"
   ],
   "titles": [
-    "Govt to accept 19.98 million Swiss francs in grant",
-    "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
-    "The 5 Best GTA 6 Story Missions, Ranked",
-    "NA Chair Dahal emphasizes collaboration among 3-tiers of government",
-    "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
     "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More",
     "Eladio Carrión Raises $196,000 for Puerto Rico With Golf Tournament & More Uplifting Moments in Latin Music",
     "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -2461,21 +2462,26 @@
     "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
     "Xtreme Energy Drink + NFL",
     "Thor’s ‘Avengers: Doomsday’ Speech Was Written the ‘Day Before’ Filming, Says Chris Hemsworth: ‘It Was Quite Pivotal’ for ‘My Arc in the Film’",
-    "All of Hollywood Apparently Passed on Jeffrey Epstein Miniseries"
+    "All of Hollywood Apparently Passed on Jeffrey Epstein Miniseries",
+    "GameStop Relists Game Informer Vault On eBay After Policy Violation, Immediately Hits $100 Million Again",
+    "Oscar Predictions via Feinberg Forecast: Scott’s First Picks Post-Golden Globe Noms, Critics’ Awards and More",
+    "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
+    "Four HoR committees scheduled to meet today",
+    "Retail giant Woolworths' websites down in Australia after new suspected cyberattack"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 6,
-      "music": 6,
-      "entertainment": 6,
+      "gaming": 7,
+      "music": 7,
+      "entertainment": 7,
       "science": 2,
-      "nepal": 6,
-      "business": 1,
+      "nepal": 7,
+      "business": 2,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 60
+    "calls": 61
   }
 }
