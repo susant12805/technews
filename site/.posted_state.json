@@ -2217,10 +2217,11 @@
     "52cf9298de347918eb064b56a63c57454b155d4e5e049652486e6d5b0d9d2c7e",
     "0ffbb9d06c78e33769e7ee7085ebca9a94e05cc5d3c2065495d36c7bd7358ec7",
     "7d224fcaca279bb95b86198d292563748e512959722c0ef2789603ecd3e55a74",
-    "b07e83d5ab6a5e3994f374ff9775e5c5e33673cfcaf648385921881816924c12"
+    "b07e83d5ab6a5e3994f374ff9775e5c5e33673cfcaf648385921881816924c12",
+    "46a3e596920cde11dc3ffc093ba403f05cd7f8768be47da6ab40e113f7db1c3d",
+    "522e3eb3caeed5f9370d24c038c28674f145dfd9ac02ae1dc2b250d5fd6c8002"
   ],
   "titles": [
-    "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
     "Ariana Grande’s ‘Petal’ Blooms Atop Pop Airplay Chart",
     "Taylor Swift Gushes Over Sabrina Carpenter as a Collaborator: ‘She’s Such a Spark’",
     "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -2519,7 +2520,8 @@
     "Three arrested in India over alleged embezzlement of Rs 10.73 billion from Baraha Cooperative",
     "End Of An Era: The War Thunder Forums Known For Leaking Military Secrets Are Shutting Down",
     "Disney+ UK Shows To Be Preserved By BFI",
-    "Finn Wolfhard Announces Debut Australian Tour for 2027"
+    "Finn Wolfhard Announces Debut Australian Tour for 2027",
+    "India releases bulk whisky held in trade tariff row"
   ],
   "daily": {
     "2026-12-08": {
@@ -2528,12 +2530,12 @@
       "entertainment": 11,
       "science": 6,
       "nepal": 11,
-      "business": 3,
+      "business": 4,
       "tech": 4
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 102
+    "calls": 103
   }
 }

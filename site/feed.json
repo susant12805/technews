@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T11:05:27.429524+00:00",
+  "updated": "2026-12-08T11:15:28.805150+00:00",
   "posts": [
+    {
+      "id": "46a3e596920cde11dc3ffc093ba403f05cd7f8768be47da6ab40e113f7db1c3d",
+      "created_at": "2026-12-08T11:15:28.805150+00:00",
+      "category": "business",
+      "headline": "India releases bulk whisky held in trade tariff row",
+      "summary": "बल्क ह्विस्की आयातमा बोतलमा बन्द ह्विस्कीभन्दा बढी कर लगाउने वा नलगाउने भन्ने व्यापार शुल्क विवादका कारण रोकिएको ह्विस्की भारतले फुकुवा गरेको छ। यो विवाद बल्क ह्विस्की आयातको कर दरलाई लिएर केन्द्रित थियो।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df72/live/a7cb7e00-f2f0-11f1-9540-23dedee026a3.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=46a3e596920cde11dc3ffc093ba403f05cd7f8768be47da6ab40e113f7db1c3d",
+      "source_title": "India releases bulk whisky held in trade tariff row",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b07e83d5ab6a5e3994f374ff9775e5c5e33673cfcaf648385921881816924c12",
       "created_at": "2026-12-08T11:05:27.429524+00:00",
@@ -2409,22 +2423,6 @@
       "hot": false,
       "headline_ne": "ब्लेड रनर २०९९ वर्षको उत्कृष्ट साइन्स-फिक्सन शो हो",
       "summary_ne": "अगाडि रहेका उत्कृष्ट शृङ्खलाहरूको विरासतलाई कायम राख्नु पर्ने ठूलो दबाबका बीच अमेजनको नयाँ शृङ्खला 'ब्लेड रनर २०९९' आएको छ। तर, यसले उक्त चुनौतीलाई सहज रूपमा सामना गरेको बेथान एकरली बताउँछिन्।"
-    },
-    {
-      "id": "bbc61a95c624c92844f8ff927637c7bd69dc25e1b8f68ab04772df1414e46dba",
-      "created_at": "2026-12-07T10:30:39.693879+00:00",
-      "category": "science",
-      "headline": "We can now hack cells’ secret control panel to fight disease in a whole new way",
-      "summary": "We've known that molecules on the surface of our cells reveal their inner states. Now we've finally cracked how to manipulate them in ways that could help treat cancer, Alzheimer's and more",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601219-we-can-now-hack-cells-secret-control-panel-to-fight-disease-in-a-whole-new-way/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322779802.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bbc61a95c624c92844f8ff927637c7bd69dc25e1b8f68ab04772df1414e46dba",
-      "source_title": "We can now hack cells’ secret control panel to fight disease in a whole new way",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "हामी अब रोगसँग लड्न नयाँ तरिकाले कोषिकाका गोप्य नियन्त्रण कक्ष ह्याक गर्न सक्छौँ",
-      "summary_ne": "हामीलाई थाहा थियो कि कोषिकाको सतहमा रहेका अणुहरूले तिनीहरूको भित्री अवस्था प्रकट गर्छन्। अब हामीले क्यान्सर, अल्zहाइमर र अन्य रोगहरूको उपचार गर्न मद्दत गर्ने तरिकाले ती अणुहरूलाई कसरी हेरफेर गर्ने भनेर पत्ता लगाएका छौँ।"
     }
   ]
 }
