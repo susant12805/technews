@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T20:40:38.469971+00:00",
+  "updated": "2026-12-08T21:10:25.534746+00:00",
   "posts": [
+    {
+      "id": "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+      "created_at": "2026-12-08T21:10:25.534746+00:00",
+      "category": "ai",
+      "headline": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a",
+      "source_title": "Scaling a coordinated response to critical vulnerabilities",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "acb99a7abf79ef7781b451db35e6554a4e110558133b4af313e5494c950bb170",
       "created_at": "2026-12-08T20:40:38.469971+00:00",
@@ -402,8 +416,9 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
       "post_url": "https://tech.susantgyawali.com.np/?slug=c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
       "source_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-08T21:10:22.579497+00:00"
     },
     {
       "id": "5ba4485942eec35040466dc23c9e0761841bf9ec71df9e78738a0f02adc58d18",
@@ -2391,23 +2406,6 @@
       "hot": false,
       "headline_ne": "गीतकारहरूको भविष्यको पारिश्रमिक दाउमा छ, उनीहरू यो अवसर गुमाउन सक्दैनन् (अतिथि स्तम्भ)",
       "summary_ne": "सीआरबीको फونوरेकर्ड्स ५ को कारबाही केवल अर्को दर वार्ता मात्र होइन—यो गीतलेखनको मूल्यको लडाइँ हो।"
-    },
-    {
-      "id": "722dea66c74203ce4cccc871b5aff000bfa2a0f35f0f5fdcc09829eb45cbec7d",
-      "created_at": "2026-12-07T21:50:28.919004+00:00",
-      "category": "entertainment",
-      "headline": "Cindy Crawford Honors Late Son Presley Gerber With Emotional Message About Grief: “I Am Searching For Hope. I Can’t Imagine Ever Feeling…",
-      "summary": "Cindy Crawford has shared an emotional tribute to her late son, Presley Gerber, who died at the age of 27 in September. Two months after losing her son, Crawford poured her heart out with a message about grief. “It’s been over 2 months since I lost my son, my beloved Presley,”…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/cindy-crawford-son-presley-gerber-emotional-message-1237243378/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/prsely-gerber-cindy-crawford.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=722dea66c74203ce4cccc871b5aff000bfa2a0f35f0f5fdcc09829eb45cbec7d",
-      "source_title": "Cindy Crawford Honors Late Son Presley Gerber With Emotional Message About Grief: “I Am Searching For Hope. I Can’t Imagine Ever Feeling Joy Again”",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "सिन्डी क्रफर्डले दिवंगत छोरा प्रेस्ली गेर्बरप्रति शोक व्यक्त गर्दै भनिन्: ‘म आशा खोजिरहेकी छु, म कहिल्यै महसुस गर्न सक्दिनँ…’",
-      "summary_ne": "सिन्डी क्रफर्डले भदौमा २७ वर्षको उमेरमा निधन भएका आफ्ना दिवंगत छोरा प्रेस्ली गेर्बरप्रति भावनात्मक श्रद्धाञ्जली अर्पण गरेकी छिन्। छोरा गुमाएको दुई महिनापछि क्रफर्डले शोकको बारेमा आफ्नो मनको कुरा पोखेकी छिन्। “मैले मेरो छोरा, मेरा प्यारा प्रेस्लीलाई गुमाएको २ महिनाभन्दा बढी भयो,”...",
-      "hot_since": "2026-12-07T23:55:18.333676+00:00"
     }
   ]
 }

@@ -2389,10 +2389,12 @@
     "961a12e78c928b67e3bc549eddcc801494da30a09dca0e6169628cfd7fe3f521",
     "66e506b220d6bfb9a4edf2a0600c0634e12db70ca818bdc35df9d84fc65a9fd6",
     "5528362d628fabaa1464fa55b0bef57cebcb6792c250951d2cdd58b8231cb29e",
-    "05a218cdf039c98e73f63c936fe7574caff0c37b1606674cd36680f43853cdd4"
+    "05a218cdf039c98e73f63c936fe7574caff0c37b1606674cd36680f43853cdd4",
+    "269aab2268cd9875f96711eb3a18ddcfac757e3df28378ab59a8a0f4dba1f335",
+    "cb56e3e1b099b267150bff81fe464f345c8c7bd3a6869fd8e934b4748f4e977d",
+    "ed1489c8631c87b39cf4db2212ec22c0b90e2f6ca25a83a8e9bc7de3c28bb50a"
   ],
   "titles": [
-    "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
     "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
     "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
     "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
@@ -2691,7 +2693,8 @@
     "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop",
     "Amazon rolls out delivery robots again for deliveries to Texas customers",
     "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
-    "NEPSE gains 1.91 points to close at 2,598.08"
+    "NEPSE gains 1.91 points to close at 2,598.08",
+    "Scaling a coordinated response to critical vulnerabilities"
   ],
   "daily": {
     "2026-12-08": {
@@ -2702,7 +2705,7 @@
       "nepal": 19,
       "business": 10,
       "tech": 19,
-      "ai": 17
+      "ai": 18
     }
   },
   "llm": {
