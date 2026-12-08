@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T10:30:32.937187+00:00",
+  "updated": "2026-12-08T11:00:52.544644+00:00",
   "posts": [
+    {
+      "id": "c4c7e99cb9860cc3140bcb309e25922ab9f5050f5d16f0454a6571aa864061e3",
+      "created_at": "2026-12-08T11:00:52.544644+00:00",
+      "category": "science",
+      "headline": "This is the strangest first-contact story you will ever read. It’s brilliant",
+      "summary": "The Strangers by Naomi Alderman is a bold and experimental piece of work: part-memoir, part science-fiction novel, and wholly itself, says Emily H. Wilson",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322793281.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c4c7e99cb9860cc3140bcb309e25922ab9f5050f5d16f0454a6571aa864061e3",
+      "source_title": "This is the strangest first-contact story you will ever read. It’s brilliant",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a00648cf3cc22c2e24b53bb73ec962aa46eaf54b284af3b705ef667f54e046d0",
       "created_at": "2026-12-08T10:30:32.937187+00:00",
@@ -2417,23 +2431,6 @@
       "hot_since": "2026-12-07T09:50:34.352470+00:00",
       "headline_ne": "एलाइजा वुडले दिए नयाँ ‘लर्ड अफ द रिङ्स’ फिल्मको कथाबारे संकेत: “गोलमको मानसिको गहिरੋ अध्ययन”",
       "summary_ne": "वार्नर ब्रदर्सले अर्को वर्ष रिलिज गर्न लागेको, फिल्म निर्माता एन्डी सेर्किजको ‘द हन्ट फर गोलम’ मा यसै अभिनेताले फ्रोडो ब्यागिन्सको आफ्नो भूमिकामा पुनरागमन गर्दैछन्।"
-    },
-    {
-      "id": "453a67b0ef0091fd3840314d2cf4169291b4e721c6c9cd7f0d5e3c7b7f4a3582",
-      "created_at": "2026-12-07T09:50:34.291477+00:00",
-      "category": "nepal",
-      "headline": "Himalaya Airlines to launch Kathmandu-Sharjah direct flights",
-      "summary": "Himalaya Airlines will begin operating two direct flights a week between Kathmandu and Sharjah starting December 23. This new route expands the airline's existing network within the United Arab Emirates.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/money/2026/12/07/himalaya-airlines-to-launch-direct-flights-between-kathmandu-and-sharjah",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/Aircraft01-1796630727.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=453a67b0ef0091fd3840314d2cf4169291b4e721c6c9cd7f0d5e3c7b7f4a3582",
-      "headline_ne": "हिमालय एयरलाइन्सले काठमाडौँ-शारजहाँ सिधा उडान सुरु गर्ने",
-      "summary_ne": "हिमालय एयरलाइन्सले डिसेम्बर २३ देखि काठमाडौँ र शारजहाँबीच साताको दुईवटा सिधा उडान सञ्चालन गर्ने भएको छ। यो नयाँ रुटले संयुक्त अरब इमिरेट्समा एयरलाइन्सको हालको सञ्जाललाई विस्तार गर्नेछ।",
-      "source_title": "Himalaya Airlines to launch direct flights between Kathmandu and Sharjah",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-07T09:50:34.291477+00:00"
     }
   ]
 }
