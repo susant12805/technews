@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-08T18:35:54.433384+00:00",
+  "updated": "2026-12-08T18:55:24.785501+00:00",
   "posts": [
+    {
+      "id": "fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
+      "created_at": "2026-12-08T18:55:24.785501+00:00",
+      "category": "science",
+      "headline": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from…",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1920&#038;h=1080&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
+      "source_title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "16f3f13f8e757106a7c3f8d40c269f027f7bad01cd1c1c32a3125849162ddba8",
+      "created_at": "2026-12-08T18:55:24.782225+00:00",
+      "category": "science",
+      "headline": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a…",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1536&#038;h=1536&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=16f3f13f8e757106a7c3f8d40c269f027f7bad01cd1c1c32a3125849162ddba8",
+      "source_title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
       "created_at": "2026-12-08T18:35:54.433384+00:00",
@@ -2372,40 +2400,6 @@
       "hot": false,
       "headline_ne": "ज्याक ह्वाइटले थपे २०२७ को टुर मितिहरू",
       "summary_ne": "संगीतकार ज्याक ह्वाइटले 'फ्रोजन शार्लोट' को समर्थनमा नयाँ उत्तर अमेरिकी टुर मितिहरू थपेका छन्। यो यात्रा उनको निरन्तर चलिरहेको टुरको निरन्तरता हो।"
-    },
-    {
-      "id": "88abb28e8ae52504a9f1afca245cf424de20d2ae7142ee97431ca52f3e1ab125",
-      "created_at": "2026-12-07T19:33:32.490688+00:00",
-      "category": "gaming",
-      "headline": "Valve Mysteriously Shuts Down Portal 2 Matchmaking",
-      "summary": "Valve has taken the 'Find a Partner' feature for Portal 2 offline. The shutdown may be related to a rumored remote code execution exploit.",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
-      "image": "https://kotaku.com/app/uploads/2022/04/18j1erop9hyhzjpg-e1788096089169-1280x726.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=88abb28e8ae52504a9f1afca245cf424de20d2ae7142ee97431ca52f3e1ab125",
-      "headline_ne": "भल्भले रहस्यमय रूपमा पोर्टल २ म्याचमेकिंग बन्द गर्‍यो",
-      "summary_ne": "भल्भले पोर्टल २ को 'फाइन्ड अ पार्टनर' फिचरलाई तत्कालका लागि अफलाइन गरेको छ। यो बन्द हुनुको कारण कथित रिमोट कोड एक्जिक्युसन कमजोरी हुन सक्ने सम्भावना छ।",
-      "source_title": "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T19:33:32.490688+00:00"
-    },
-    {
-      "id": "b2ec03ba9143fe3e3370f2231b41d512c34c3bf059f070420b56a18a38369979",
-      "created_at": "2026-12-07T19:33:31.635287+00:00",
-      "category": "entertainment",
-      "headline": "Banksy tribute to Michael Caine appears in London",
-      "summary": "A new piece of graffiti by Banksy paying tribute to Michael Caine has appeared on a brick wall in London. The artwork is located just off Whitehall and incorporates two security cameras to serve as eyes.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb14/live/b99f1020-f254-11f1-ab47-41c52e61b6df.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b2ec03ba9143fe3e3370f2231b41d512c34c3bf059f070420b56a18a38369979",
-      "headline_ne": "लन्डनमा माइकल केनप्रति समर्पित ब्याङ्क्सीको भित्तिचित्र देखियो",
-      "summary_ne": "लन्डनको ह्वाइटहल नजिकैको इँटाको पर्खालमा माइकल केनप्रति समर्पित ब्याङ्क्सीको नयाँ भित्तिचित्र देखिएको छ। उक्त कलाकृतिमा आँखाको रूपमा प्रयोग गर्न दुईवटा सुरक्षा क्यामेराहरू राखिएका छन्।",
-      "source_title": "Banksy tribute to Michael Caine appears in London",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T19:33:31.635287+00:00"
     }
   ]
 }
