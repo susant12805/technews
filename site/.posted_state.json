@@ -2335,12 +2335,13 @@
     "2def20a12fb11689224dc9ffce791bd356ba4e4fb1b368075295040ee1705fa6",
     "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
     "ee40cbc90025c28fed1d09d87feaa965502939cf127aeadab22d7bfedf0c94ab",
-    "c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086"
+    "c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086",
+    "0984068ac1884449b26887ff164d505d4d8dabe54ea0961fe7696f6582f70307",
+    "5ba4485942eec35040466dc23c9e0761841bf9ec71df9e78738a0f02adc58d18",
+    "c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
+    "40e1d6990d806c6e1c1deab5f68f1dc77abba3fbd357d6098d41e9900b3456c2"
   ],
   "titles": [
-    "Nepali Congress warns of action against leaders attending Deuba faction’s convention",
-    "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-    "Hitmakers Photo Gallery: Raye, Olivia Rodrigo, Rosalía, Cardi B, Sienna Spiro, Katseye, Justin Bieber, Hilary Duff and Other Stars Celebrate 2026’s Best",
     "Deuba faction’s 15th Nepali Congress general convention begins tomorrow",
     "All 8 Dungeon Crawler Carl Books Ranked (by Their Goodreads Score)",
     "Burnham's meetings with Man City to be published 'shortly', minister says",
@@ -2637,22 +2638,25 @@
     "The creator of Pokémon Go has built an AI model that mirrors the real world",
     "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
     "Webb’s Near-infrared View Highlights Heavyweight Stars",
-    "AI-fueled chip shortage will add $300 to new car prices by 2027, report says"
+    "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
+    "Canva’s new AI agent can design across its entire platform",
+    "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
+    "Canva launches Cora, a new AI assistant, after layoffs and slowing growth"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 16,
       "music": 16,
       "entertainment": 17,
-      "science": 14,
+      "science": 15,
       "nepal": 16,
       "business": 10,
-      "tech": 14,
-      "ai": 11
+      "tech": 15,
+      "ai": 12
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 158
+    "calls": 159
   }
 }
