@@ -2358,14 +2358,16 @@
     "22407ea86eed673aada4637a10b287b8e8abbaa18dcc8803373bdd14b71896c5",
     "33e1b4fbf890031520593ec4367ed6d34413b1f5c55ea31a473bc3cc7c30ed11",
     "a4497c7fff268de637724643289ffc36f3a4d82838ce5444e07046e90e84c085",
-    "42321c5346f5100b8ec91c3264505777dd655c1d1a176d8e2bf58d7f5a2e8578"
+    "42321c5346f5100b8ec91c3264505777dd655c1d1a176d8e2bf58d7f5a2e8578",
+    "c1a038d9e94ca3d540ed88e0498d4f110b24c09adb2919ab0d68c39352fc65be",
+    "42e0afe408953a7daae331b0fb06cea8fc84cec62724ad1aba0921d8d6bf8469",
+    "81709e107c3039ea25f2447e0524aa6286de39b26d74342f765f9e3200139254",
+    "3067e61a61e385ad399a0a8b8fc3150f595165b8f2e5951f9047ef4e3b45a506",
+    "a17b488fb753036f416c42cb515fad0e167d3257229794ca8f8a30afe93ab731",
+    "64f31b9b8074c2d8b4a9e8c5d3803074d8c893700bba8ce83fecfdf4dcc8360f",
+    "9acca1f2b83b71b6b0b20b76711b804939dd2e4feaf7f502bc06c1f1f06ce359"
   ],
   "titles": [
-    "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-    "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
-    "Cliff Richard Becomes Oldest Male Solo Act to Hit No. 1 on U.K.’s LP Chart",
-    "YouTube is demonetizing AI music",
-    "Ashe Celebrates First U.K. No. 1 Single With ‘Stop the Wedding!’",
     "LLM UI Smells and How to Avoid Them",
     "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
     "RSP President Lamichhane terms corruption as major issue",
@@ -2660,22 +2662,27 @@
     "Perplexity builds and secures AI search with Codex and Daybreak",
     "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
     "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-    "Vevo Music Video Service To Shut Down In Early 2027"
+    "Vevo Music Video Service To Shut Down In Early 2027",
+    "Beck Lines Up 2027 Tour",
+    "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
+    "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+    "Covid variants like perijove emerge in people with persistent infections",
+    "Pakistan seeks stronger trade ties with Nepal through NCC partnership"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 17,
-      "music": 17,
+      "gaming": 18,
+      "music": 18,
       "entertainment": 18,
-      "science": 17,
-      "nepal": 17,
+      "science": 18,
+      "nepal": 18,
       "business": 10,
-      "tech": 17,
+      "tech": 18,
       "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 170
+    "calls": 171
   }
 }
