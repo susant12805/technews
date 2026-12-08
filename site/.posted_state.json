@@ -2417,10 +2417,12 @@
     "91e16b5377a8d16918db0b48ce10524414608386f52a2d5768b91110c6df83d0",
     "c0a2cd7ef1ec2bad68abf41723192307d5e092a15a144e57a179a30d3acb4ffc",
     "370ac90cd47f520cd829bde10daccb6230c2e01b2533a9ca7753ae852b12d069",
-    "4f9b28b0b20d99532c0a452f8018ea03bb4adcd781a7b96800fdf778853da35c"
+    "4f9b28b0b20d99532c0a452f8018ea03bb4adcd781a7b96800fdf778853da35c",
+    "8be501fd8bca355b7228e97ddef8d65afe53266655d241da39cf8abd38b7c497",
+    "6174dbb245d94cbae9db4a31d592dd1f94c0937555ef5d7a265705f53cc28990",
+    "8780ded483e3fead60131f70997a69e92fcbd789f58036f76b7e2573a0b34a3b"
   ],
   "titles": [
-    "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
     "RSP Chair Lamichhane, Chinese Ambassador hold meeting",
     "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
     "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
@@ -2719,7 +2721,8 @@
     "Bad Bunny Blasts Trump’s White House: ‘They Turned the U.S. Government … Into a F–king Comedy Show’",
     "Anthropic blocks Claude from cybersecurity research that could crack encryption",
     "NASA Selects First Vendors for Space Weather Constellation",
-    "Share splits proposed to make Nepal’s expensive stocks more accessible"
+    "Share splits proposed to make Nepal’s expensive stocks more accessible",
+    "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round"
   ],
   "daily": {
     "2026-12-08": {
@@ -2728,13 +2731,13 @@
       "entertainment": 20,
       "science": 20,
       "nepal": 20,
-      "business": 10,
+      "business": 11,
       "tech": 20,
       "ai": 18
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 199
+    "calls": 200
   }
 }

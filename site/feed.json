@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T21:50:58.023186+00:00",
+  "updated": "2026-12-08T22:55:28.388430+00:00",
   "posts": [
+    {
+      "id": "6174dbb245d94cbae9db4a31d592dd1f94c0937555ef5d7a265705f53cc28990",
+      "created_at": "2026-12-08T22:55:28.388430+00:00",
+      "category": "business",
+      "headline": "Robotics Startup Mecka Raises $126M at $1.4B Valuation",
+      "summary": "रोबोटिक्स डेटा स्टार्टअप मेक्काले आफ्नो अघिल्लो लगानी राउन्डको दुई महिनापछि १.४ अर्ब डलरको मूल्याङ्कनमा १२ करोड ६० लाख डलर जुटाएको छ। कम्पनीले एआई ल्याबहरूलाई रोबोट सञ्चालन गर्ने मोडलहरू डिजाइन गर्न मद्दत गर्ने डेटा बिक्री गर्दछ।",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2294590819.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6174dbb245d94cbae9db4a31d592dd1f94c0937555ef5d7a265705f53cc28990",
+      "headline_ne": "रोबोटिक्स स्टार्टअप मेक्काले १.४ अर्ब डलर मूल्याङ्कनमा उठायो १२ करोड ६० लाख डलर",
+      "summary_ne": "रोबोटिक्स डेटा स्टार्टअप मेक्काले आफ्नो अघिल्लो लगानी राउन्डको दुई महिनापछि १.४ अर्ब डलरको मूल्याङ्कनमा १२ करोड ६० लाख डलर जुटाएको छ। कम्पनीले एआई ल्याबहरूलाई रोबोट सञ्चालन गर्ने मोडलहरू डिजाइन गर्न मद्दत गर्ने डेटा बिक्री गर्दछ।",
+      "source_title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9c676ede6ae9dfc8f4c40a49cf70dcd5abc860fb5adebb812b5aa59a017737c2",
       "created_at": "2026-12-08T21:50:58.023186+00:00",
@@ -2403,23 +2419,6 @@
       "hot": false,
       "headline_ne": "इन्स्टिंक्ट र डोरड्याश एजेन्ट-सञ्चालित डेलिभरीका लागि एकजुट",
       "summary_ne": "के तपाईँ कृत्रिम बौद्धिकता (AI) ले तपाईँका लागि बुरिटो अर्डर गराउन चाहनुहुन्छ? इन्स्टिंक्ट र डोरड्याशबीचको नयाँ साझेदारीले खाना डेलिभरीमा नयाँ स्तरको स्वचालन ल्याउने भएको छ।"
-    },
-    {
-      "id": "01cc0bebaf92ab2ecfe512dfe42f7ebdb8decf7e4ac2887e7533f7a4c27ddece",
-      "created_at": "2026-12-07T23:25:54.801883+00:00",
-      "category": "tech",
-      "headline": "Ask HN: Is Learning a Waste of Time?",
-      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design…",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://news.ycombinator.com/item?id=50797973",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=01cc0bebaf92ab2ecfe512dfe42f7ebdb8decf7e4ac2887e7533f7a4c27ddece",
-      "source_title": "Ask HN: Is Learning a Waste of Time?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T23:25:54.801883+00:00",
-      "headline_ne": "Ask HN: के सिकाइ समयको बर्बादी हो?",
-      "summary_ne": "मैले विगत ३ वर्षजति र करिब ३.१ हजार घण्टा खर्चिएर आफूले सधैँ चाहेको जस्तो समय ट्रयाकर (time tracker) तयार गरेँ। एपमा राखिएको टाइमरको सानो डिजाइनप्रति म गर्व महसुस गर्दै थिएँ, त्यसैले मैले यसलाई रेडिट (Reddit) मा साझा गरेँ। त्यसको लगत्तै, मैले मूल रूपमा टाइमरको डिजाइनमा मात्र प्रतिक्रिया मागेको भए पनि..."
     }
   ]
 }
