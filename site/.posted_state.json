@@ -2148,13 +2148,18 @@
     "62c0200e0582dd8d8a1580d1c80cd9b92cabd5327e3f48ecdb0ff4a4b2ea6729",
     "95153a9f190ad9a10e17d03afd508ced209fcfda031b15bd98c8e3d7288b1703",
     "462e27556203ee3e676b32c152ca5f773b6399c2e3c237c58a8cbdb3e7bd9b46",
-    "78997ff452482152ab593de30ab28b68d0cc2025417081495a14a0bf393f166b"
+    "78997ff452482152ab593de30ab28b68d0cc2025417081495a14a0bf393f166b",
+    "426831edae41e0f60c1705db5ac722756553e8357c8ce64334a5ae2166aea2f8",
+    "8d1415a48320a92068147528cc7456fdd169b8bbd73540f4c4f8f19b52ab8e74",
+    "7be7b127c0c2709076d0dfad1db18a7e9e35a8098114cf7d26451ba6737813c3",
+    "80c66aa749c93c2cd9c8e5a6317909a936664d5baa8748e7faf85ef8eb40d4c8",
+    "9c2e37daaf3d8ee93fccaa1aa88ce726ec548c3b465a48aef8c6d27318424561",
+    "9bb416e505f244d21e693e93f242993996deed9e741e014613dc3bf3b078ae90",
+    "b58eb6e01d90738326fd28fe30cf9c4086f6f073e4ad2b4b47fe8012e0f2c531",
+    "51bc8eedb9b430fe4e73fcd0510b5b66344a6589f00caf69dabd9cd9e5adfbc1",
+    "98cffe2eef701f98eea6fe64862d1eec7c8469752e55da449e2a1704dd93f531"
   ],
   "titles": [
-    "How Producer Alenoise Is Bridging J-Pop and Latin Music: Unbound Japan Interview",
-    "Education Minister Pokharel pledges support for Karnali Health Institutions",
-    "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
-    "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
     "Govt to accept 19.98 million Swiss francs in grant",
     "France’s Lumière Festival, Led by Thierry Frémaux, Announces 2027 Edition in Buenos Aires",
     "The 5 Best GTA 6 Story Missions, Ranked",
@@ -2450,21 +2455,25 @@
     "Govt committed to ending menstrual discrimination: PM Shah",
     "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour",
     "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-    "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets"
+    "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
+    "Xtreme Energy Drink + NFL",
+    "Thor’s ‘Avengers: Doomsday’ Speech Was Written the ‘Day Before’ Filming, Says Chris Hemsworth: ‘It Was Quite Pivotal’ for ‘My Arc in the Film’",
+    "All of Hollywood Apparently Passed on Jeffrey Epstein Miniseries"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 5,
-      "music": 5,
-      "entertainment": 5,
+      "gaming": 6,
+      "music": 6,
+      "entertainment": 6,
       "science": 2,
-      "nepal": 5,
+      "nepal": 6,
       "business": 1,
       "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 50
+    "calls": 51
   }
 }
