@@ -2288,11 +2288,12 @@
     "8958028784805037e32dd3133c59814a150fd16104f36acc76b78305d82a39ee",
     "67b290abbf9bd3da9a46996b3884bf013e8829f41b2067a7222e23a9cb95e892",
     "5bd9a0d7037763dbd1a85a51c676811083bdf7d4b6874be04040c1d2adf513e4",
-    "407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f"
+    "407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f",
+    "0b54ef26a739d21f838fd3ba109816fe6dcd4d351e19847ba48890c8a4eaac6f",
+    "da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
+    "59f96949e037133c7ed04d2bfdadea7c1de5c363880bf1cb560d0ea63c8a651f"
   ],
   "titles": [
-    "322 arrested in drug-related cases over seven and a half months",
-    "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
     "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut",
     "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
     "One killed, another injured in Dhankuta road accident",
@@ -2590,22 +2591,24 @@
     "Cyberpunk 2077’s Latest Patch Nerfs Its New Playstyle After It Was Already Struggling",
     "Pam Abdy and Mike De Luca’s First Project at Netflix: Sofia Franklyn’s ‘Daddy Issues’ Movie",
     "Nvidia keeps finding out about chip diversion from journalists",
-    "Flooding Along the Saint Johns River"
+    "Flooding Along the Saint Johns River",
+    "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+    "Five mysteries of the deep Earth – and how we’re digging up answers"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 15,
       "music": 15,
       "entertainment": 15,
-      "science": 8,
+      "science": 9,
       "nepal": 15,
       "business": 7,
-      "tech": 10,
+      "tech": 11,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 141
+    "calls": 142
   }
 }
