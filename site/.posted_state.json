@@ -2277,10 +2277,12 @@
     "6d3bda9f48ad37d67b3bf87bc107706296d2f043b9b15b6db913a5a3461c6f9a",
     "846bd283e62fe1d96591c7943c9e5104e89dc34684db6a8560c72b44cd177984",
     "3449382b8710123ee88ef51e2bb8ffeb3f47955d779a2be76b02902841e7b5a8",
-    "3c6b2d63eecf99d02844bb52de1a4037ede93845af57a20a772077be6fa20f7d"
+    "3c6b2d63eecf99d02844bb52de1a4037ede93845af57a20a772077be6fa20f7d",
+    "bcec90f457f62d44bc75a9386b36b3b08eeb98d582cde457fce35c266f846915",
+    "e057a1776da0b9e911bf01854bc04e09977e273c64f8046a0d29acc854d2110a",
+    "8a866b97ebd47b059b1327c47794ad177188017ece1aae70b8c75e3caa3a5e63"
   ],
   "titles": [
-    "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100",
     "FCHVs play vital role in strengthening public health, says Lalitpur Mayor",
     "7 Essential Marvel and DC Comics From Rocket Raccoon Co-Creator Bill Mantlo",
     "Jesse Eisenberg Says He Once Worked With an ‘Utter Blowhard’ Actor Who’s Famous for ‘All the Wrong Reasons’: ‘My Biggest Fear Is to Become That Person’",
@@ -2579,7 +2581,8 @@
     "‘Waltz With Bashir’ Director Ari Folman Sheds Light on Displacement of Palestinian Shepherds in the West Bank in New Documentary ‘Tabu’ (EXCLUSIVE)",
     "How to solve the 'Fresh Evidence' puzzle in GTA 6",
     "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "Call to speed up botched insulation repairs over fears it could take 10 years"
+    "Call to speed up botched insulation repairs over fears it could take 10 years",
+    "Roblox brings its AI game creation tool Build to the US"
   ],
   "daily": {
     "2026-12-08": {
@@ -2590,11 +2593,11 @@
       "nepal": 14,
       "business": 7,
       "tech": 10,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 139
+    "calls": 140
   }
 }
