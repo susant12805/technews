@@ -2272,10 +2272,12 @@
     "d14b5740aa343a40fd8c4e3fbd26127e986a4b7b665a2f30efae33503ad8bb51",
     "80512546c0ee04f76581799aff170776ba4e042d87b71e7f6e183322d76f7a72",
     "2995f177c9f4c0438254dc426d80f14f6340a343524d7b0f682d81a5b490764a",
-    "fb911180c6400727d4fb481c3caea699055305704e8a7c73f0c6e9079bdba9fd"
+    "fb911180c6400727d4fb481c3caea699055305704e8a7c73f0c6e9079bdba9fd",
+    "4695feff20a027f40b2e7010e14e704be84109fb4e762fa35253eb0dd225ef3f",
+    "6d3bda9f48ad37d67b3bf87bc107706296d2f043b9b15b6db913a5a3461c6f9a",
+    "846bd283e62fe1d96591c7943c9e5104e89dc34684db6a8560c72b44cd177984"
   ],
   "titles": [
-    "Economic Digest: A Snapshot of Nepal’s Business News",
     "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
     "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100",
     "FCHVs play vital role in strengthening public health, says Lalitpur Mayor",
@@ -2574,7 +2576,8 @@
     "Speaker Aryal calls for linking natural heritage with tourism to boost Sudurpaschim’s economy",
     "Ronnie Wood Announces First-Ever North American Solo Tour",
     "‘Waltz With Bashir’ Director Ari Folman Sheds Light on Displacement of Palestinian Shepherds in the West Bank in New Documentary ‘Tabu’ (EXCLUSIVE)",
-    "How to solve the 'Fresh Evidence' puzzle in GTA 6"
+    "How to solve the 'Fresh Evidence' puzzle in GTA 6",
+    "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
   ],
   "daily": {
     "2026-12-08": {
@@ -2585,11 +2588,11 @@
       "nepal": 14,
       "business": 6,
       "tech": 10,
-      "ai": 3
+      "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 134
+    "calls": 135
   }
 }

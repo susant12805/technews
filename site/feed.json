@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T14:41:00.003508+00:00",
+  "updated": "2026-12-08T15:05:29.913779+00:00",
   "posts": [
+    {
+      "id": "846bd283e62fe1d96591c7943c9e5104e89dc34684db6a8560c72b44cd177984",
+      "created_at": "2026-12-08T15:05:29.913779+00:00",
+      "category": "ai",
+      "headline": "The New York Times Sues SpaceXAI Over Copyright Infringement",
+      "summary": "द न्युयोर्क टाइम्सले स्पेसएक्सएआईविरुद्ध मुद्दा दायर गरेको छ, जसमा कम्पनीले आफ्ना प्रतिलिपि अधिकार प्राप्त सामग्रीहरू ग्रोड एआईलाई तालिम दिन प्रयोग गरेको आरोप लगाइएको छ। यसअघि यस प्रकाशनले ओपनएआई, माइक्रोसफ्ट र पर्प्लेक्सिटीविरुद्ध पनि यस्तै मुद्दाहरू दायर गरिसकेको छ।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2198481572.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=846bd283e62fe1d96591c7943c9e5104e89dc34684db6a8560c72b44cd177984",
+      "source_title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "fb911180c6400727d4fb481c3caea699055305704e8a7c73f0c6e9079bdba9fd",
       "created_at": "2026-12-08T14:41:00.003508+00:00",
@@ -2401,21 +2415,6 @@
       "source_title": "Tidal is kicking AI music off its streaming service",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "14c17d34474d04e6b5d5feeb4cdd84ddd77de1e6136f9ceee9c7380b6085ade4",
-      "created_at": "2026-12-07T14:25:27.460270+00:00",
-      "category": "music",
-      "headline": "Damon Albarn, Taylor Swift, Colin Meloy Earn 2027 Golden Globe Nominations",
-      "summary": "Travis Scott, James Blake, Hans Zimmer, and Ludwig Göransson are also eligible for trophies. Damon Albarn, Taylor Swift, Colin Meloy Earn 2027 Golden Globe Nominations Alex Young",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/damon-albarn-taylor-swift-golden-globe-2027-nominations/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Damon-Albarn-Taylor-Swift.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=14c17d34474d04e6b5d5feeb4cdd84ddd77de1e6136f9ceee9c7380b6085ade4",
-      "source_title": "Damon Albarn, Taylor Swift, Colin Meloy Earn 2027 Golden Globe Nominations",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-08T09:40:22.383131+00:00"
     }
   ]
 }
