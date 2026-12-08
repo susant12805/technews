@@ -2260,10 +2260,12 @@
     "141006977377bbedd9b89f4aea3d590b56f9c3403e0f4271e93099d7b6d91e1d",
     "50e3e07a74712d729cebb65e3cb2ed707aa55356b6925192dc9b1e70f7e70b72",
     "acdf1b2eb01ff9300f872a787eb60cf3432d629c263c993fe5ab76271952cf3a",
-    "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77"
+    "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77",
+    "0d2fa3ab58ee11863dfb3c37147492123148c6915a545613dc4cdf3e72f40daf",
+    "834e14103c6a556df8d4193ca169dd70077609b450722a10ce9f440127a1cbd6",
+    "50454235b460d28e9f32effdbed556fa85f722b4c68567d0bc294393a417b818"
   ],
   "titles": [
-    "GTA 6’s Soundtrack Falls Short in One Major Way",
     "Nepse loses ground as trading activity weakens",
     "‘Road House 2’ Reveals Release Date",
     "All new map and weapon loot pool changes in Fortnite Infinite Season 1",
@@ -2562,7 +2564,8 @@
     "HashiCorp Has Been Breached",
     "Roblox’s AI game-making tool is rolling out in the US",
     "AI doomerism has gone mainstream but often overlooks the real risks",
-    "Life360’s new Apple Watch app tracks kids who don’t have a smartphone"
+    "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+    "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million"
   ],
   "daily": {
     "2026-12-08": {
@@ -2573,11 +2576,11 @@
       "nepal": 13,
       "business": 6,
       "tech": 9,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 126
+    "calls": 127
   }
 }

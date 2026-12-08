@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T14:05:39.741208+00:00",
+  "updated": "2026-12-08T14:10:32.690193+00:00",
   "posts": [
+    {
+      "id": "50454235b460d28e9f32effdbed556fa85f722b4c68567d0bc294393a417b818",
+      "created_at": "2026-12-08T14:10:32.690193+00:00",
+      "category": "ai",
+      "headline": "Grubhub Co-Founder's AI Food Ordering Startup Bites Secures $6 Million",
+      "summary": "Bites has raised $6 million to disrupt the online food ordering market. The AI-native startup connects consumers directly with restaurants using its app and AI assistants like ChatGPT, bypassing third-party marketplaces.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ChatGPT-Flow-3.png?resize=1200,677",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=50454235b460d28e9f32effdbed556fa85f722b4c68567d0bc294393a417b818",
+      "headline_ne": "ग्रबहबका सह-संस्थापकको एआई फुड अर्डरि्ग स्टार्टअप बाइट्सले ६ मिलियन डलर उठायो",
+      "summary_ne": "बाइट्सले अनलाइन खाना अर्डरि्ग बजारमा परिवर्तन ल्याउन ६ मिलियन डलर उठाएको छ। यो एआई-मा आधारित स्टार्टअपले तेस्रो पक्षीय बजारहरूलाई छाडेर आफ्नै एप र ChatGPT जस्ता एआई सहायकहरू मार्फत उपभोक्ताहरूलाई सिधै रेस्टुरेन्टहरूसँग जोड्छ।",
+      "source_title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77",
       "created_at": "2026-12-08T14:05:39.741208+00:00",
@@ -2407,23 +2423,6 @@
       "hot_since": "2026-12-07T13:35:18.071661+00:00",
       "headline_ne": "न्यूयोर्क टाइम्सले ३३० मिलियन डलरमा लेटरबक्सड किन्ने",
       "summary_ne": "न्यूयोर्क टाइम्स कम्पनीले चलचित्रप्रेमीहरूको प्लेटफर्म लेटरबक्सडलाई ३३० मिलियन डलरमा अधिग्रहण गर्ने घोषणा गरेको छ। यससँगै परम्परागत मुद्रित विज्ञापनदाताहरू यस विधामा सक्रिय रहेको वर्तमान युगमा कम्पनीले आफ्नो समाचार बाहेकका बढ्दो व्यापारिक दायरालाई चलचित्र क्षेत्रतर्फ विस्तार गरेको छ।"
-    },
-    {
-      "id": "9dc982ec465c5c1b0fe55711797f4256d780c1d9f0389b300fc667a44a4d456b",
-      "created_at": "2026-12-07T13:25:33.498864+00:00",
-      "category": "nepal",
-      "headline": "Shraddha Shrestha Appointed Nepal Tourism Board CEO",
-      "summary": "Shraddha Shrestha, a former senior manager at the board, has been appointed as the new CEO. She was selected from a group of three candidates recommended by the selection committee.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/07/shraddha-shrestha-appointed-nepal-tourism-board-ceo",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/995f88fb4be34d9ba9b6c1a8930af4b1-1796644569.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9dc982ec465c5c1b0fe55711797f4256d780c1d9f0389b300fc667a44a4d456b",
-      "headline_ne": "श्रद्धा श्रेष्ठ नेपाल पर्यटन बोर्डको प्रमुख कार्यकारी अधिकृतमा नियुक्त",
-      "summary_ne": "बोर्डका पूर्व वरिष्ठ प्रबन्धक श्रद्धा श्रेष्ठ नयाँ प्रमुख कार्यकारी अधिकृतमा नियुक्त भएकी छन्। छनोट समितिले सिफारिस गरेका तीन जना उम्मेदवारमध्येबाट उनको नियुक्ति भएको हो।",
-      "source_title": "Shraddha Shrestha appointed Nepal Tourism Board CEO",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-07T13:25:33.498864+00:00"
     }
   ]
 }
