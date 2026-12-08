@@ -2119,13 +2119,13 @@
     "a60f7afca1ee139e5fd0b58564dabcf5f321a1a7d6cec9fc678a4cf969b8cf32",
     "9738bba12677b0f5678c2ba521501df5b7d13dccbabe6a15796eef26232e3bd7",
     "29279bc021f854b5ec4a76e9449ff63acc5e0eb0f645b57ae464222a27a589de",
-    "654c8ce9666112c2d2b7ce7a939d1c9cf988d474e3a3ffc57c634a4f44ae6f29"
+    "654c8ce9666112c2d2b7ce7a939d1c9cf988d474e3a3ffc57c634a4f44ae6f29",
+    "43ff20e9ad90b98b5c9a2bdd71da09a9f627f92508489749e0d3572f1d996f0c",
+    "f7abbb21f0a72845b62dffc9aa6012822933713a2ae548010d9b2a2d5fe620eb",
+    "0747152d122bb72fe7780aa24ccf15bb96f6c22085b4a9e4a3a91af0594202fb",
+    "c86e60e6afde420e9091aa80e73abca72bcf82f1dbf38bd2af364ca6407b117e"
   ],
   "titles": [
-    "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-    "Chrome will stop trusting popular HTTPS certificates in March",
-    "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
-    "International Volunteer Day today",
     "How Disney Became Vexed by ‘Hexed’",
     "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
     "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
@@ -2421,19 +2421,23 @@
     "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
     "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
     "Extend 14-day limit on embryo research to 30 days, says ethics body",
-    "They stood by their families and defended their land. Yet they remain without citizenship"
+    "They stood by their families and defended their land. Yet they remain without citizenship",
+    "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
+    "‘Beach Boys’ Mike Love Cause Of Death Revealed",
+    "NRB fixes foreign exchange rates for today",
+    "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 2,
-      "music": 2,
-      "entertainment": 2,
+      "gaming": 3,
+      "music": 3,
+      "entertainment": 3,
       "science": 2,
-      "nepal": 2
+      "nepal": 3
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 20
+    "calls": 21
   }
 }
