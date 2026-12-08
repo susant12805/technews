@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T15:05:29.913779+00:00",
+  "updated": "2026-12-08T15:20:30.914746+00:00",
   "posts": [
+    {
+      "id": "3449382b8710123ee88ef51e2bb8ffeb3f47955d779a2be76b02902841e7b5a8",
+      "created_at": "2026-12-08T15:20:30.914746+00:00",
+      "category": "business",
+      "headline": "Calls grow to accelerate botched insulation repairs after slow progress",
+      "summary": "सरकारले गत वर्ष सुधार कार्यक्रम सुरु गरेसहित जम्मा २,२२७ वटा सम्पत्तिहरूको मात्र मर्मत कार्य पूरा भएको छ। हालको गति हेर्दा मर्मत कार्य पूरा हुन १० वर्ष लाग्न सक्ने डरले चिन्ता बढाएको छ।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c48/live/e26e0880-f2f4-11f1-9563-dd8fe5256796.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3449382b8710123ee88ef51e2bb8ffeb3f47955d779a2be76b02902841e7b5a8",
+      "source_title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "846bd283e62fe1d96591c7943c9e5104e89dc34684db6a8560c72b44cd177984",
       "created_at": "2026-12-08T15:05:29.913779+00:00",
@@ -341,10 +355,11 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2025/12/Shashank-Koirala-400x220.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=4da52e439d870e66e29435c6b8c49a1161b39f19d25d3a255974730aec0fad3b",
       "source_title": "Dr. Shashank Koirala elected Nepali Congress President by Deuba faction",
-      "trend": 2,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "डा. शशांक कोइराला देउवा समूहद्वारा नेपाली कांग्रेसको सभापतिमा निर्वाचित",
-      "summary_ne": "काठमाडौं: शेरबहादुर देउवा पक्षद्वारा आयोजित महाधिवेशनबाट डा. शशांक कोइराला नेपाली कांग्रेसको सभापतिमा सर्वसम्मत निर्वाचित हुनुभएको छ। काठमाडौंको खुला मञ्चमा जारी यस समूहको महाधिवेशनको बन्द सत्रले उहाँलाई निर्वाचित गरेको हो…"
+      "summary_ne": "काठमाडौं: शेरबहादुर देउवा पक्षद्वारा आयोजित महाधिवेशनबाट डा. शशांक कोइराला नेपाली कांग्रेसको सभापतिमा सर्वसम्मत निर्वाचित हुनुभएको छ। काठमाडौंको खुला मञ्चमा जारी यस समूहको महाधिवेशनको बन्द सत्रले उहाँलाई निर्वाचित गरेको हो…",
+      "hot_since": "2026-12-08T15:20:25.229633+00:00"
     },
     {
       "id": "e84d7ab23838314e1f5af2594b5c2600e279f354f4911637fd0ebe99e286f6fb",
@@ -2401,20 +2416,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/gettyimages-2295204296-2048x2048-1.jpg?resize=1200,800",
       "post_url": "https://tech.susantgyawali.com.np/?slug=93be3c001e0b5cd0efa6685f9f6e26ef4eee3599066ade620d52ebf3a41d79c8",
       "source_title": "Cohere updates its open-source transcription model, launches a nano version",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
-      "created_at": "2026-12-07T14:30:36.362191+00:00",
-      "category": "tech",
-      "headline": "Tidal is kicking AI music off its streaming service",
-      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
-      "source_title": "Tidal is kicking AI music off its streaming service",
       "trend": 0,
       "hot": false
     }

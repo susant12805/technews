@@ -2275,10 +2275,10 @@
     "fb911180c6400727d4fb481c3caea699055305704e8a7c73f0c6e9079bdba9fd",
     "4695feff20a027f40b2e7010e14e704be84109fb4e762fa35253eb0dd225ef3f",
     "6d3bda9f48ad37d67b3bf87bc107706296d2f043b9b15b6db913a5a3461c6f9a",
-    "846bd283e62fe1d96591c7943c9e5104e89dc34684db6a8560c72b44cd177984"
+    "846bd283e62fe1d96591c7943c9e5104e89dc34684db6a8560c72b44cd177984",
+    "3449382b8710123ee88ef51e2bb8ffeb3f47955d779a2be76b02902841e7b5a8"
   ],
   "titles": [
-    "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
     "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100",
     "FCHVs play vital role in strengthening public health, says Lalitpur Mayor",
     "7 Essential Marvel and DC Comics From Rocket Raccoon Co-Creator Bill Mantlo",
@@ -2577,7 +2577,8 @@
     "Ronnie Wood Announces First-Ever North American Solo Tour",
     "‘Waltz With Bashir’ Director Ari Folman Sheds Light on Displacement of Palestinian Shepherds in the West Bank in New Documentary ‘Tabu’ (EXCLUSIVE)",
     "How to solve the 'Fresh Evidence' puzzle in GTA 6",
-    "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+    "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "Call to speed up botched insulation repairs over fears it could take 10 years"
   ],
   "daily": {
     "2026-12-08": {
@@ -2586,13 +2587,13 @@
       "entertainment": 14,
       "science": 7,
       "nepal": 14,
-      "business": 6,
+      "business": 7,
       "tech": 10,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 136
+    "calls": 137
   }
 }
