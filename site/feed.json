@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-08T19:55:26.548041+00:00",
+  "updated": "2026-12-08T20:10:34.587004+00:00",
   "posts": [
+    {
+      "id": "490535f77451f3f6e4a88bc3290ed29d6314ccaacf3629c4b4d69ac119ade153",
+      "created_at": "2026-12-08T20:10:34.587004+00:00",
+      "category": "ai",
+      "headline": "Nvidia Replaced Enron on the S&P 500 Index",
+      "summary": "Nvidia took the place of Enron on the S&P 500. This follows comparisons made between recent Nvidia controversies and the historical Enron scandal.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=490535f77451f3f6e4a88bc3290ed29d6314ccaacf3629c4b4d69ac119ade153",
+      "headline_ne": "एनभिडियाले एस एण्ड पि ५०० मा एनरोनको स्थान लियो",
+      "summary_ne": "एनभिडियाले एस एण्ड पि ५०० मा एनरोनको स्थान लिएको छ। पछिल्लो समय एनभिडियाका विवाद र पुरानो एनरोन काण्डबीच तुलना गर्न थालिएको छ।",
+      "source_title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "419a6c02c61d692e4111f39d15ecd858d271236c6cdbdc7ddf5168d48e25c22a",
       "created_at": "2026-12-08T19:55:26.548041+00:00",
@@ -2390,22 +2406,6 @@
       "hot": false,
       "headline_ne": "नासाको रोमन टेलिस्कोपले देखायो आकाशगंगाको मुटु, जहाँ छ राक्षस ब्ल्याक होल",
       "summary_ne": "नासाको न्यान्सी ग्रेस रोमन स्पेस टेलिस्कोपबाट लिइएको नयाँ तस्बिरले हाम्रो आफ्नै सर्पिले आकाशगंगा मिल्की वेको ठूलो हिस्सा देखाएको छ। सोमबार सार्वजनिक गरिएको यो मोजेक भविष्यमा रोमनले निर्माण गर्ने मिल्की वे सम्बन्धी भिडियोहरूको एउटा झलक हो, जुन विभिन्न प्रकारका..."
-    },
-    {
-      "id": "d0ebec0ee09cf0e8e052b077f14b625c00665a1ec996b6dbd71edfb164a2c75e",
-      "created_at": "2026-12-07T21:00:49.805726+00:00",
-      "category": "science",
-      "headline": "NASA's Roman Space Telescope Image Highlights Orion Nebula Star Birth",
-      "summary": "NASA has released an image of the Orion Nebula captured by the Roman observatory. The image extends previous high-resolution windows to reveal more of the star-forming region's cosmic ecosystem in detail.",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&#038;h=1280&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d0ebec0ee09cf0e8e052b077f14b625c00665a1ec996b6dbd71edfb164a2c75e",
-      "headline_ne": "नासाको रोमन स्पेस टेलिस्कोपले ओरियन नेबुलाको तस्बिर सार्वजनिक गर्‍यो",
-      "summary_ne": "नासाले रोमन वेधशालाद्वारा खिचिएको ओरियन नेबुलाको तस्बिर सार्वजनिक गरेको छ। यस तस्बिरले तारा बन्ने क्षेत्रको ब्रह्माण्ड प्रणालीलाई स्पष्ट रूपमा देखाएको छ।",
-      "source_title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
