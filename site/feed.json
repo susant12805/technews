@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-08T16:05:26.381953+00:00",
+  "updated": "2026-12-08T16:30:37.521282+00:00",
   "posts": [
+    {
+      "id": "7f04608c5a80b9ebdb34f18c4f7c897433c5635694e503c3ff05d210f3cd430d",
+      "created_at": "2026-12-08T16:30:37.521282+00:00",
+      "category": "entertainment",
+      "headline": "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
+      "summary": "Frank Miller, the comic book writer-artist who created “300” and “Sin City” and had legendary runs writing Batman and Daredevil, died on Dec. 6 at 69. The news was shared on his his official instagram. No casue of death was given. He was remembered in the statement by his older…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/P108AH6J.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7f04608c5a80b9ebdb34f18c4f7c897433c5635694e503c3ff05d210f3cd430d",
+      "source_title": "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-08T16:30:37.521282+00:00"
+    },
     {
       "id": "ce34a5ed73c71f665ada362bac342568dc735f413126f42004f9168dc328c68a",
       "created_at": "2026-12-08T16:05:26.381953+00:00",
@@ -2410,23 +2425,6 @@
       "source_title": "NASA Heliophysics Prize",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "4067c98e35a6fd835db9346caa1ccbf095dd810442012bc92de8a721e8059d5d",
-      "created_at": "2026-12-07T15:30:40.813004+00:00",
-      "category": "music",
-      "headline": "Taylor Swift and Travis Scott Among 2027 Golden Globe Nominees",
-      "summary": "सन् २०२७ को गोल्डेन ग्लोब पुरस्कारका लागि टेलर स्विफ्ट र ट्राभिस स्कट मनोनीत भएका छन्। अन्य संगीतकर्मी मनोनीत हुनेहरूमा डेमोन अल्बर्न, जेम्स ब्लेक र द डिसेम्बरिस्ट्सका कोलिन मेलय रहेका छन्।",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/golden-globes-2027-taylor-swift-travis-scott-damon-albarn-nominated/",
-      "image": "https://media.pitchfork.com/photos/6b16ce9eb799cf3baad1ddec/master/pass/golden-globes-music-2027.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4067c98e35a6fd835db9346caa1ccbf095dd810442012bc92de8a721e8059d5d",
-      "source_title": "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "टेलिफ स्विफ्ट र ट्राभिस स्कट सन् २०२७ को गोल्डेन ग्लोबका लागि मनोनीत",
-      "summary_ne": "सन् २०२७ को गोल्डेन ग्लोब पुरस्कारका लागि टेलर स्विफ्ट र ट्राभिस स्कट मनोनीत भएका छन्। अन्य संगीतकर्मी मनोनीत हुनेहरूमा डेमोन अल्बर्न, जेम्स ब्लेक र द डिसेम्बरिस्ट्सका कोलिन मेलय रहेका छन्।",
-      "hot_since": "2026-12-07T22:50:22.176102+00:00"
     }
   ]
 }
