@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-08T18:55:24.785501+00:00",
+  "updated": "2026-12-08T19:15:33.722286+00:00",
   "posts": [
+    {
+      "id": "33e1b4fbf890031520593ec4367ed6d34413b1f5c55ea31a473bc3cc7c30ed11",
+      "created_at": "2026-12-08T19:15:33.722286+00:00",
+      "category": "entertainment",
+      "headline": "Vevo Music Video Service To Shut Down In Early 2027",
+      "summary": "Digital music video company Vevo will be ceasing its operations in early 2027, its board of directors announced Tuesday in a press release. “Vevo will wind down operations, with a phased transition of sales and video operations taking place through the first quarter of 2027,”…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/vevo-music-video-service-shutting-down-1237244369/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-124227580.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=33e1b4fbf890031520593ec4367ed6d34413b1f5c55ea31a473bc3cc7c30ed11",
+      "source_title": "Vevo Music Video Service To Shut Down In Early 2027",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-08T19:15:33.722286+00:00"
+    },
     {
       "id": "fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
       "created_at": "2026-12-08T18:55:24.785501+00:00",
@@ -2392,22 +2407,6 @@
       "hot": false,
       "headline_ne": "नेपाली वैज्ञानिक बाढीसम्बन्धी अनुसन्धानका लागि सम्मानित",
       "summary_ne": "प्रतिष्ठित जर्नल नेचरले सन् २०२६ मा विज्ञानको क्षेत्रमा प्रभाव पार्ने १० जनाभित्र मोहनबहादुर चन्दलाई पनि सूचीकृत गरेको छ।"
-    },
-    {
-      "id": "835bd0d340bbe533af0e097a8bcd448f7b9a27784dd93468bd79ccc386ef7157",
-      "created_at": "2026-12-07T19:33:42.000010+00:00",
-      "category": "music",
-      "headline": "Jack White Adds 2027 Tour Dates",
-      "summary": "संगीतकार ज्याक ह्वाइटले 'फ्रोजन शार्लोट' को समर्थनमा नयाँ उत्तर अमेरिकी टुर मितिहरू थपेका छन्। यो यात्रा उनको निरन्तर चलिरहेको टुरको निरन्तरता हो।",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/jack-white-adds-2027-tour-dates/",
-      "image": "https://media.pitchfork.com/photos/6b16f51ded67dff79701d8fa/master/pass/jack-white-2027-tour.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=835bd0d340bbe533af0e097a8bcd448f7b9a27784dd93468bd79ccc386ef7157",
-      "source_title": "Jack White Adds 2027 Tour Dates",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "ज्याक ह्वाइटले थपे २०२७ को टुर मितिहरू",
-      "summary_ne": "संगीतकार ज्याक ह्वाइटले 'फ्रोजन शार्लोट' को समर्थनमा नयाँ उत्तर अमेरिकी टुर मितिहरू थपेका छन्। यो यात्रा उनको निरन्तर चलिरहेको टुरको निरन्तरता हो।"
     }
   ]
 }
