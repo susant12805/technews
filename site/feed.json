@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-08T17:06:25.941357+00:00",
+  "updated": "2026-12-08T17:10:40.114233+00:00",
   "posts": [
+    {
+      "id": "e6dd8e165336b4fef2e1c37d9a853e03ac3b65b84e3a0b8e0f5458dab6ffeb46",
+      "created_at": "2026-12-08T17:10:40.114233+00:00",
+      "category": "science",
+      "headline": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record before the new year.…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e6dd8e165336b4fef2e1c37d9a853e03ac3b65b84e3a0b8e0f5458dab6ffeb46",
+      "source_title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "e613078a766525c7f64641baf2e5f74f74516fa8a81e4ea2c3d420735a7c7f24",
+      "created_at": "2026-12-08T17:10:40.084531+00:00",
+      "category": "entertainment",
+      "headline": "Batman and Daredevil comic book creator Frank Miller dies at 69",
+      "summary": "Frank Miller, the acclaimed comic book creator known for Batman, Daredevil, Sin City, and 300, has died at the age of 69. His family stated that he died from atherosclerotic cardiovascular disease.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e613078a766525c7f64641baf2e5f74f74516fa8a81e4ea2c3d420735a7c7f24",
+      "headline_ne": "ब्याटम्यान र डेयरडेभिल कमिक पुस्तक सिर्जनाकर्ता फ्रान्क मिलरको ६९ वर्षको उमेरमा निधन",
+      "summary_ne": "ब्याटम्यान, डेयरडेभिल, सिन सिटी र ३०० जस्ता कृतिहरूका लागि चिनिने प्रख्यात कमिक पुस्तक सिर्जनाकर्ता फ्रान्क मिलरको ६९ वर्षको उमेरमा निधन भएको छ। उनको परिवारले एउटा विज्ञप्ति जारी गर्दै उनको एथरोस्क्लेरोटिक कार्डियोभास्कुलर रोगका कारण मृत्यु भएको जनाएको छ।",
+      "source_title": "Batman and Daredevil comic book creator Frank Miller dies at 69",
+      "trend": 9,
+      "hot": true,
+      "hot_since": "2026-12-08T17:10:40.084531+00:00"
+    },
     {
       "id": "8fefdde18e271abd6480897b9884fda4bd76c4d3e92e3469fd1cb6c06aec81f9",
       "created_at": "2026-12-08T17:06:25.941357+00:00",
@@ -2379,40 +2410,6 @@
       "hot_since": "2026-12-07T17:05:27.404864+00:00",
       "headline_ne": "तीनवटा अवार्ड फिर्ता गरेको विरोधपछि टम क्रूजले पाए पहिलो गोल्डेन ग्लोब मनोनयन",
       "summary_ne": "टम क्रूजले सोमबार बिहान 'डिगर' चलचित्रमा सनकी टेक्ससका तेल अर्बपति डिगर रकवेलको भूमिकाका लागि मोसन पिक्चर कमेडी वा म्युजिकलतर्फको उत्कृष्ट अभिनेता विधामा गोल्डेन ग्लोब मनोनयन प्राप्त गरेका छन्। यो उल्लेखनीय छ किनकि सन् २०२१ मा उनले आफ्ना..."
-    },
-    {
-      "id": "8f1a04b4054d8282e9f94274e0cd0606b2286d42feff1fb6867f219315767a13",
-      "created_at": "2026-12-07T17:05:27.402686+00:00",
-      "category": "gaming",
-      "headline": "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
-      "summary": "Plus today's update adds private lobbies and remappable controls",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552",
-      "image": "https://kotaku.com/app/uploads/2026/06/Star-Wars_-Galactic-Racer-Screenshot-13-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8f1a04b4054d8282e9f94274e0cd0606b2286d42feff1fb6867f219315767a13",
-      "source_title": "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T17:05:27.402686+00:00",
-      "headline_ne": "स्टार वार्स: ग्याल्याक्टिक रासरका लागि आएको निःशुल्क अपडेटमा थुप्रै नयाँ पोडरेसिङ सामग्री थपिए",
-      "summary_ne": "त्यस्तै आजको अपडेटले निजी लबी र कन्ट्रोल रिम्याप गर्न मिल्ने सुविधा पनि थपेको छ।"
-    },
-    {
-      "id": "b017ed3ac3057478b8df73525bae82011a81ca47d3cc47c03183da998ca04d48",
-      "created_at": "2026-12-07T17:05:27.400403+00:00",
-      "category": "music",
-      "headline": "Michael Jackson Biopic 'Michael' Receives Single Golden Globe Nomination",
-      "summary": "The Michael Jackson biopic 'Michael' earned a single nomination for box office and cinematic achievement. This came as 'The Odyssey' led the 2027 Golden Globe nominations.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/lists/2027-golden-globe-nominations-list/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b017ed3ac3057478b8df73525bae82011a81ca47d3cc47c03183da998ca04d48",
-      "headline_ne": "माइकल ज्याक्सनको बायोपिक 'माइकल' ले प्राप्त गर्यो एउटा मात्र गोल्डेन ग्लोब मनोनयन",
-      "summary_ne": "'द ओडिसी' ले २०२७ को गोल्डेन ग्लोब मनोनयहरूको नेतृत्व गर्दा, माइकल ज्याक्सनको बायोपिक 'माइकल' ले बक्स अफिस र सिनेमेटिक उपलब्धिको लागि एउटा मात्र मनोनयन प्राप्त गर्यो।",
-      "source_title": "‘The Odyssey’ Leads 2027 Golden Globe Nominations: Here’s the Full List of Nominees",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-07T17:05:27.400403+00:00"
     }
   ]
 }

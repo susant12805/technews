@@ -2318,11 +2318,12 @@
     "1f8a8f937599c533748512e8f9d4310517722260233ec32488dbb127555c59b6",
     "2d309876da951494a3ac37f3123a79c1e73ba2938fbabd5cf5a681e6fc46d395",
     "c4b8f21d7862f15d77182dccfedfc9db3c0ed0c1a83d5014f230e2a341f988c2",
-    "8fefdde18e271abd6480897b9884fda4bd76c4d3e92e3469fd1cb6c06aec81f9"
+    "8fefdde18e271abd6480897b9884fda4bd76c4d3e92e3469fd1cb6c06aec81f9",
+    "e613078a766525c7f64641baf2e5f74f74516fa8a81e4ea2c3d420735a7c7f24",
+    "9782c36209a703cb31b014a7fd96779141621df6a11f7c397b48442c3370879d",
+    "e6dd8e165336b4fef2e1c37d9a853e03ac3b65b84e3a0b8e0f5458dab6ffeb46"
   ],
   "titles": [
-    "I gave Claude a $100 drone and some instructions",
-    "Fire destroys cold storage facility, causes damage worth Rs 55.5 million",
     "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
     "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter",
     "Business secretary warns against laws to slow AI development",
@@ -2620,14 +2621,16 @@
     "High-level political mechanism meeting: Political parties fail to forge consensus",
     "Google’s Nano Banana 3 AI image generator can match your custom style",
     "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
-    "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers"
+    "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+    "Batman and Daredevil comic book creator Frank Miller dies at 69",
+    "NASA’s Mars Rovers Close Out Year of Records, New Science"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 16,
       "music": 16,
-      "entertainment": 16,
-      "science": 11,
+      "entertainment": 17,
+      "science": 12,
       "nepal": 16,
       "business": 10,
       "tech": 13,
@@ -2636,6 +2639,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 151
+    "calls": 152
   }
 }
