@@ -2130,10 +2130,10 @@
     "5b89e31f49daeea9a33ad67f5da08b5344a0e4b870ec192366a440d3d5fe0fb4",
     "9c109fe61a9fb214b23108e4768f945b4da5510bc34c049935ce72cbe989b8ca",
     "dcfe68fe784010cba07699f6135866f73a258f7e10d40bf6596e766e002002e6",
-    "12f911d7f39d02cff726c22ff7479eb6b0ccf9492708c4d044df422a6813c4f9"
+    "12f911d7f39d02cff726c22ff7479eb6b0ccf9492708c4d044df422a6813c4f9",
+    "1f700d41f830aaca1d7f3dc7e8f43c85ec9fddbef3d408e9fcbd55e251db0095"
   ],
   "titles": [
-    "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
     "Usher & Chris Brown’s R&B Tour: All of the Surprise Guests So Far",
     "Google Play Integrity locks out alternative operating systems",
     "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
@@ -2432,7 +2432,8 @@
     "Iron Man’s Steam Page Has Nuked Its Gen-AI Disclosure",
     "Telecom services to reach  Api Himal base camp soon",
     "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It",
-    "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million"
+    "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
+    "Ask HN: Is AI \"Skill\" Irrelevant?"
   ],
   "daily": {
     "2026-12-08": {
@@ -2441,11 +2442,12 @@
       "entertainment": 4,
       "science": 2,
       "nepal": 4,
-      "business": 1
+      "business": 1,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 36
+    "calls": 37
   }
 }
