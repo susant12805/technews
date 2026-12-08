@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-08T16:00:52.134724+00:00",
+  "updated": "2026-12-08T16:05:26.381953+00:00",
   "posts": [
+    {
+      "id": "ce34a5ed73c71f665ada362bac342568dc735f413126f42004f9168dc328c68a",
+      "created_at": "2026-12-08T16:05:26.381953+00:00",
+      "category": "ai",
+      "headline": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ce34a5ed73c71f665ada362bac342568dc735f413126f42004f9168dc328c68a",
+      "source_title": "Nori launches an AI agent to help families manage their everyday lives",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
+      "created_at": "2026-12-08T16:05:26.332590+00:00",
+      "category": "ai",
+      "headline": "Nothing Launches $199 AI-Powered Notetaking Earbuds",
+      "summary": "नथिङले १९९ डलर पर्ने नोटेटिङ इयरबड्स सार्वजनिक गरेको छ, जुन एआई उत्पादकत्वमा कम्पनीको पहिलो प्रयास हो। प्रयोगकर्ताहरू पहिले नै इयरबड्स बोक्न बानी परेका कारण कम्पनीले यो फर्म फ्याक्टर रोजेको हो।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
+      "source_title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
       "created_at": "2026-12-08T16:00:52.134724+00:00",
@@ -2393,37 +2421,6 @@
       "headline_ne": "टेलिफ स्विफ्ट र ट्राभिस स्कट सन् २०२७ को गोल्डेन ग्लोबका लागि मनोनीत",
       "summary_ne": "सन् २०२७ को गोल्डेन ग्लोब पुरस्कारका लागि टेलर स्विफ्ट र ट्राभिस स्कट मनोनीत भएका छन्। अन्य संगीतकर्मी मनोनीत हुनेहरूमा डेमोन अल्बर्न, जेम्स ब्लेक र द डिसेम्बरिस्ट्सका कोलिन मेलय रहेका छन्।",
       "hot_since": "2026-12-07T22:50:22.176102+00:00"
-    },
-    {
-      "id": "57b2de83509371fb1cce9138bc10433ecf6aa8987c36c87d66ce0e154d5332d4",
-      "created_at": "2026-12-07T15:25:24.677033+00:00",
-      "category": "tech",
-      "headline": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-      "summary": "If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/airpodssony.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=57b2de83509371fb1cce9138bc10433ecf6aa8987c36c87d66ce0e154d5332d4",
-      "source_title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "33eba3a2e2ef5bf7d038dec359ff6de8c7dd6cf19749054de8f27e979fcae251",
-      "created_at": "2026-12-07T15:16:27.297883+00:00",
-      "category": "music",
-      "headline": "311 and Third Eye Blind Announce Summer 2027 US Tour",
-      "summary": "Bands 311 and Third Eye Blind have announced a co-headlining US tour for summer 2027. Each band will perform its multiplatinum self-titled album in full during the tour.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/311-third-eye-blind-summer-2027-us-tour/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/311-and-Third-Eye-Blind.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=33eba3a2e2ef5bf7d038dec359ff6de8c7dd6cf19749054de8f27e979fcae251",
-      "headline_ne": "३११ र थर्ड आई ब्लाइन्डद्वारा सन् २०२७ को ग्रिष्मकालीन अमेरिकी भ्रमणको घोषणा",
-      "summary_ne": "ब्यान्ड ३११ र थर्ड आई ब्लाइन्डले सन् २०२७ को ग्रिष्मकालीन संयुक्त अमेरिकी भ्रमणको घोषणा गरेका छन्। भ्रमणका क्रममा प्रत्येक ब्यान्डले आफ्नो बहु-प्लाटिनम स्वयम्-शीर्षक एल्बम पूरै बजाउनेछन्।",
-      "source_title": "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T19:05:19.544718+00:00"
     }
   ]
 }

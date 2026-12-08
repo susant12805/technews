@@ -2291,11 +2291,13 @@
     "407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f",
     "0b54ef26a739d21f838fd3ba109816fe6dcd4d351e19847ba48890c8a4eaac6f",
     "da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
-    "59f96949e037133c7ed04d2bfdadea7c1de5c363880bf1cb560d0ea63c8a651f"
+    "59f96949e037133c7ed04d2bfdadea7c1de5c363880bf1cb560d0ea63c8a651f",
+    "893e9b8287b159221a4ee2ee05445667e97e7bed78b162e25aeb8021a97d69b1",
+    "be963e0dd52fd48f1a91e9eb615267a1497af2e97ae13cfc9dac3ef1077f44e6",
+    "3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
+    "ce34a5ed73c71f665ada362bac342568dc735f413126f42004f9168dc328c68a"
   ],
   "titles": [
-    "Don Toliver Performs ‘VOGUE’ and ‘E85’ in ‘Saturday Night Live’ Debut",
-    "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
     "One killed, another injured in Dhankuta road accident",
     "All battle pass skins in Fortnite Infinite Season 1",
     "Do you need a back-up bank account? Why millions of people already have one",
@@ -2593,7 +2595,9 @@
     "Nvidia keeps finding out about chip diversion from journalists",
     "Flooding Along the Saint Johns River",
     "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-    "Five mysteries of the deep Earth – and how we’re digging up answers"
+    "Five mysteries of the deep Earth – and how we’re digging up answers",
+    "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "Nori launches an AI agent to help families manage their everyday lives"
   ],
   "daily": {
     "2026-12-08": {
@@ -2604,11 +2608,11 @@
       "nepal": 15,
       "business": 7,
       "tech": 11,
-      "ai": 6
+      "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 142
+    "calls": 143
   }
 }
