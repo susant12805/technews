@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T14:10:32.690193+00:00",
+  "updated": "2026-12-08T14:35:26.952167+00:00",
   "posts": [
+    {
+      "id": "faf3009bdcfcdb7fccfc7282f96690061a26f519e0c4c48bb45abbbc5e3a6dc2",
+      "created_at": "2026-12-08T14:35:26.952167+00:00",
+      "category": "tech",
+      "headline": "Amazon’s testing delivery robots that will carry packages to your door",
+      "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front steps. The robots are designed to work alongside Amazon delivery drivers with…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/amazonbot1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=faf3009bdcfcdb7fccfc7282f96690061a26f519e0c4c48bb45abbbc5e3a6dc2",
+      "source_title": "Amazon’s testing delivery robots that will carry packages to your door",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "50454235b460d28e9f32effdbed556fa85f722b4c68567d0bc294393a417b818",
       "created_at": "2026-12-08T14:10:32.690193+00:00",
@@ -2408,23 +2422,6 @@
       "headline_ne": "टेलर स्विफ्ट गोल्डेन ग्लोब्समा मनोनीत: के पाचौँ प्रयासमा उनले सफलता पाउलिन्?",
       "summary_ne": "उनले अहिलेसम्म गोल्डेन ग्लोब अवार्ड जित्न सकेकी छैनन्, यद्यपि 'ट्वाइ स्टोरी ५' को उनको गीतका लागि उनले ग्लोब मात्र नभई ओस्कर पनि जित्ने बलियो अपेक्षा गरिएको छ।",
       "hot_since": "2026-12-08T00:00:35.494575+00:00"
-    },
-    {
-      "id": "3badb293d8c3362db480502b69085c043ca6b332d42f5f54894f5db42450c5cc",
-      "created_at": "2026-12-07T13:25:33.501107+00:00",
-      "category": "entertainment",
-      "headline": "New York Times to Buy Letterboxd for $330 Million",
-      "summary": "New York Times Co. said it would expand its growing portfolio of non-news operations with a $330 million acquisition of movie-aficionado platform Letterboxd, dipping its business into film fandom in an era when traditional print advertisers tied to the niche have found ways…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/new-york-times-letterboxd-buy-330-million-1236967542/",
-      "image": "https://variety.com/wp-content/uploads/2026/07/letterboxd-logo.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3badb293d8c3362db480502b69085c043ca6b332d42f5f54894f5db42450c5cc",
-      "source_title": "New York Times to Buy Letterboxd for $330 Million",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-07T13:35:18.071661+00:00",
-      "headline_ne": "न्यूयोर्क टाइम्सले ३३० मिलियन डलरमा लेटरबक्सड किन्ने",
-      "summary_ne": "न्यूयोर्क टाइम्स कम्पनीले चलचित्रप्रेमीहरूको प्लेटफर्म लेटरबक्सडलाई ३३० मिलियन डलरमा अधिग्रहण गर्ने घोषणा गरेको छ। यससँगै परम्परागत मुद्रित विज्ञापनदाताहरू यस विधामा सक्रिय रहेको वर्तमान युगमा कम्पनीले आफ्नो समाचार बाहेकका बढ्दो व्यापारिक दायरालाई चलचित्र क्षेत्रतर्फ विस्तार गरेको छ।"
     }
   ]
 }
