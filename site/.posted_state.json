@@ -2365,7 +2365,8 @@
     "3067e61a61e385ad399a0a8b8fc3150f595165b8f2e5951f9047ef4e3b45a506",
     "a17b488fb753036f416c42cb515fad0e167d3257229794ca8f8a30afe93ab731",
     "64f31b9b8074c2d8b4a9e8c5d3803074d8c893700bba8ce83fecfdf4dcc8360f",
-    "9acca1f2b83b71b6b0b20b76711b804939dd2e4feaf7f502bc06c1f1f06ce359"
+    "9acca1f2b83b71b6b0b20b76711b804939dd2e4feaf7f502bc06c1f1f06ce359",
+    "c39e6121e631eaf0722f1f704029828657d851c8aec8ef8b81ed774ca380e628"
   ],
   "titles": [
     "LLM UI Smells and How to Avoid Them",
@@ -2683,6 +2684,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 172
+    "calls": 173
   }
 }
