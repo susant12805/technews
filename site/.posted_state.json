@@ -2280,14 +2280,15 @@
     "3c6b2d63eecf99d02844bb52de1a4037ede93845af57a20a772077be6fa20f7d",
     "bcec90f457f62d44bc75a9386b36b3b08eeb98d582cde457fce35c266f846915",
     "e057a1776da0b9e911bf01854bc04e09977e273c64f8046a0d29acc854d2110a",
-    "8a866b97ebd47b059b1327c47794ad177188017ece1aae70b8c75e3caa3a5e63"
+    "8a866b97ebd47b059b1327c47794ad177188017ece1aae70b8c75e3caa3a5e63",
+    "5f588095f794d63424b75e329495a846d00a9168d97dff7977bb62f7f296e6e5",
+    "33aee1444e946f55baae5188a9bbecccf0f47ba733a8f7d8fcd42d3a17416b8e",
+    "6ef50480d1fa42e46833802c3ad3d28811bb19a8f99e58096e602a7d2567f998",
+    "2822014398ebce4a96e3a0ceca549a3cf4bf8f0a78feac987a5cb7fa3a8c5501",
+    "8958028784805037e32dd3133c59814a150fd16104f36acc76b78305d82a39ee",
+    "67b290abbf9bd3da9a46996b3884bf013e8829f41b2067a7222e23a9cb95e892"
   ],
   "titles": [
-    "FCHVs play vital role in strengthening public health, says Lalitpur Mayor",
-    "7 Essential Marvel and DC Comics From Rocket Raccoon Co-Creator Bill Mantlo",
-    "Jesse Eisenberg Says He Once Worked With an ‘Utter Blowhard’ Actor Who’s Famous for ‘All the Wrong Reasons’: ‘My Biggest Fear Is to Become That Person’",
-    "National Assembly holding dialogue with Electoral College",
-    "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
     "Meghan McCain Apologizes For Comments About Savannah Guthrie’s Thanksgiving Parade Coverage, Promises To “Do Better”",
     "322 arrested in drug-related cases over seven and a half months",
     "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
@@ -2582,22 +2583,27 @@
     "How to solve the 'Fresh Evidence' puzzle in GTA 6",
     "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
     "Call to speed up botched insulation repairs over fears it could take 10 years",
-    "Roblox brings its AI game creation tool Build to the US"
+    "Roblox brings its AI game creation tool Build to the US",
+    "James Taylor’s Berkshires Home Destroyed in Fire",
+    "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
+    "Cyberpunk 2077’s Latest Patch Nerfs Its New Playstyle After It Was Already Struggling",
+    "Pam Abdy and Mike De Luca’s First Project at Netflix: Sofia Franklyn’s ‘Daddy Issues’ Movie",
+    "Nvidia keeps finding out about chip diversion from journalists"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 14,
-      "music": 14,
-      "entertainment": 14,
+      "gaming": 15,
+      "music": 15,
+      "entertainment": 15,
       "science": 7,
-      "nepal": 14,
+      "nepal": 15,
       "business": 7,
       "tech": 10,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 140
+    "calls": 141
   }
 }
