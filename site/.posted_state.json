@@ -2376,14 +2376,17 @@
     "61ffe74f7aefa425c6143d4d7b1593b78b4b1b3c51be62a9135f36fea447d57f",
     "ac9b80c0b22817988a6bad9d7dbc03eef7308db52ccdd325529641b0033dc2d9",
     "7142d3f0558832daca14fd78e34c493b0dbb1288d44c882e5eed26ec2e47bf12",
-    "0f00f103776920d10175e1c62fc0e18003f0f09e98104b78437d57b05fa2defa"
+    "0f00f103776920d10175e1c62fc0e18003f0f09e98104b78437d57b05fa2defa",
+    "37f4ea42828131012f52029fb3adf35ec1a535b47ed9e93f8c31a2545a62a496",
+    "9e704363c9899aa4debf0ec70e6f48e46ae253b8ef408c6499d7c442b0cf6e2e",
+    "e5831af51f958962678c47f955114c41170143ff4e25f3f268ea890817645919",
+    "d46ccd141a93c5b75dc36eb71f01632fe9141ddd425f3eed9d08a95ca188c361",
+    "1f7486dbe225ff9258131ddf7d241f680629264bf0b0172eef72a364ad1d78ff",
+    "832e158576841374548c5683c45a7d4565c2bb56c670e8a590b7ef256f12d304",
+    "56bc36eb0cf1dad2303e0e1f3ba7cad6e07b5017811e550728493c6116b12cc9",
+    "acb99a7abf79ef7781b451db35e6554a4e110558133b4af313e5494c950bb170"
   ],
   "titles": [
-    "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
-    "Tencent solves 65 unsolved math problems with open-weight models and traces",
-    "Drake’s ‘Fortnite’ Concert Makes History With Record-Breaking Global Turnout",
-    "‘Hunger Games’ Hits $500M Globally as ‘Violent Night 2’ Unwraps Third Place in Subdued Weekend",
-    "DNA tests identify 13 victims of Bhotekoshi floods, remains handed over to families",
     "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
     "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
     "Godspeed You! Black Emperor, Merzbow to Headline New NYC Festival Maximum Sound",
@@ -2678,22 +2681,27 @@
     "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
     "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
     "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-    "Concept raises $18M to teach AI agents how to be good coworkers"
+    "Concept raises $18M to teach AI agents how to be good coworkers",
+    "The Yetee Addresses Rain World Merchandise Controversy With A Blunt ‘F*ck AI’",
+    "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop",
+    "Amazon rolls out delivery robots again for deliveries to Texas customers",
+    "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+    "NEPSE gains 1.91 points to close at 2,598.08"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 18,
-      "music": 18,
+      "gaming": 19,
+      "music": 19,
       "entertainment": 19,
-      "science": 18,
-      "nepal": 18,
+      "science": 19,
+      "nepal": 19,
       "business": 10,
-      "tech": 18,
+      "tech": 19,
       "ai": 17
     }
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 180
+    "calls": 181
   }
 }
