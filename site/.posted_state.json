@@ -2227,13 +2227,15 @@
     "e84d7ab23838314e1f5af2594b5c2600e279f354f4911637fd0ebe99e286f6fb",
     "6a41e5e614554658bafc3bf8980b42c761f3b336398b150606ed4defc0b52045",
     "501dfd26fefac0dfb61f4b952f204b49eedbf4983e888a416c50a021468e6a7b",
-    "99c88a3b687a587631a13968ff65fdb85898fa8590f5eeea168fc4611d8b2002"
+    "99c88a3b687a587631a13968ff65fdb85898fa8590f5eeea168fc4611d8b2002",
+    "4da52e439d870e66e29435c6b8c49a1161b39f19d25d3a255974730aec0fad3b",
+    "4cdd4d42e07ba7152618187daaed442772ff354b58acdb81eac47c4fe11e22b1",
+    "62f0a0e98aaddeabb6630e89380b81a3d8fab804f95ce2fb8bee73fb1aacfc28",
+    "87c6ca5859bd6cab0bce4de0d1e8383e5a3208b700408533463938cf7faeeed6",
+    "674e289498a0dbbd51694ed3e71dc12dc15c5aa7b19c35e0463acd09bf2065c1",
+    "b8c188f0db160eacecdda5337e144b86ba54eef50dfdb4c6d0851ed43ed93564"
   ],
   "titles": [
-    "Mistral Vibe: The coding agent for chonky codebases",
-    "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
-    "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
-    "10th National Games: Sudurpaschim thrash Lumbini 4-0 in women’s football",
     "Inside Drake’s Epic ‘Fortnite’ Concert: Captain X Reveal, Hit-Filled Setlist & More",
     "Final Golden Globes Nominations Predictions: ‘The Odyssey’ Chases History as Robert Pattinson Eyes a Rare Film Hat Trick",
     "Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions",
@@ -2529,15 +2531,19 @@
     "India releases bulk whisky held in trade tariff row",
     "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
     "'Knock louder!' - Parcel delivery firms face stricter rules",
-    "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement"
+    "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+    "Dr. Shashank Koirala elected Nepali Congress President by Deuba faction",
+    "Robert Downey Jr. Teases ‘History’ Between Doctor Doom, Sue Storm and Reed Richards in ‘Avengers: Doomsday,’ Tells Pedro Pascal: ‘Me and Your Mrs. Get Into It’",
+    "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
+    "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s"
   ],
   "daily": {
     "2026-12-08": {
-      "gaming": 11,
-      "music": 11,
-      "entertainment": 11,
+      "gaming": 12,
+      "music": 12,
+      "entertainment": 12,
       "science": 6,
-      "nepal": 11,
+      "nepal": 12,
       "business": 5,
       "tech": 5,
       "ai": 1
@@ -2545,6 +2551,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 110
+    "calls": 111
   }
 }
