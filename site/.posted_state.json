@@ -2353,7 +2353,8 @@
     "0b0d8243fec72405269fdf44f739fe5b5e3aa992940f90901e91273e13780b82",
     "0f5975d39379200347075ff0ce3dc6b72c8a7dba584a7ef998d4399ae55a0f19",
     "16f3f13f8e757106a7c3f8d40c269f027f7bad01cd1c1c32a3125849162ddba8",
-    "fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa"
+    "fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
+    "5f894bdb887a5fc263a618ad87dc28153d3e7feb9233641ea32d68ddf0795b65"
   ],
   "titles": [
     "Crusader Kings 3 Is At The Center Of One Of Gaming's Most Embarrassing AI Controversies Yet",
@@ -2671,6 +2672,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 166
+    "calls": 167
   }
 }
