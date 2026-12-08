@@ -2367,10 +2367,11 @@
     "64f31b9b8074c2d8b4a9e8c5d3803074d8c893700bba8ce83fecfdf4dcc8360f",
     "9acca1f2b83b71b6b0b20b76711b804939dd2e4feaf7f502bc06c1f1f06ce359",
     "c39e6121e631eaf0722f1f704029828657d851c8aec8ef8b81ed774ca380e628",
-    "7538cc8cd7e3f0a06a4eaa36403e778f299da73552842b24c68c9ee9d3b0574f"
+    "7538cc8cd7e3f0a06a4eaa36403e778f299da73552842b24c68c9ee9d3b0574f",
+    "419a6c02c61d692e4111f39d15ecd858d271236c6cdbdc7ddf5168d48e25c22a",
+    "10345a3f7bab8a9cb210b22c1204f0ebabffdbc4ca64ec8234feafb5c083954f"
   ],
   "titles": [
-    "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
     "RSP President Lamichhane terms corruption as major issue",
     "GTA 6 Proves More Games Need to Embrace Failure",
     "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
@@ -2669,13 +2670,14 @@
     "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
     "Covid variants like perijove emerge in people with persistent infections",
     "Pakistan seeks stronger trade ties with Nepal through NCC partnership",
-    "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+    "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years"
   ],
   "daily": {
     "2026-12-08": {
       "gaming": 18,
       "music": 18,
-      "entertainment": 18,
+      "entertainment": 19,
       "science": 18,
       "nepal": 18,
       "business": 10,
@@ -2685,6 +2687,6 @@
   },
   "llm": {
     "date": "2026-12-08",
-    "calls": 174
+    "calls": 175
   }
 }
