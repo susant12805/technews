@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=9acca1f2b83b71b6b0b20b76711b804939dd2e4feaf7f502bc06c1f1f06ce359",
       "source_title": "Pakistan seeks stronger trade ties with Nepal through NCC partnership",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "पाकिस्तानले एनसीसीको साझेदारीमार्फत नेपालसँग बलियो व्यापारिक सम्बन्ध चाहेको छ",
+      "summary_ne": "काठमाडौं: पाकिस्तानी दूतावासले पाकिस्तान र नेपालबीचको द्विपक्षीय व्यापारलाई सुदृढ गर्न, व्यापारिक साझेदारीलाई प्रवर्द्धन गर्न र आर्थिक सहयोग विस्तार गर्न नेपाल चेम्बर अफ कमर्स (एनसीसी)सँग नजिक, रहेर काम गर्ने प्रतिबद्धता व्यक्त गरेको छ। यो पनि उल्लेखनीय छ कि..."
     },
     {
       "id": "64f31b9b8074c2d8b4a9e8c5d3803074d8c893700bba8ce83fecfdf4dcc8360f",
@@ -601,10 +603,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
       "post_url": "https://tech.susantgyawali.com.np/?slug=3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
       "source_title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "नथिङले सार्वजनिक गर्‍यो १९९ डलर पर्ने एआई-संचालित नोटेटिङ इयरबड्स",
-      "summary_ne": "नथिङले १९९ डलर पर्ने नोटेटिङ इयरबड्स सार्वजनिक गरेको छ, जुन एआई उत्पादकत्वमा कम्पनीको पहिलो प्रयास हो। प्रयोगकर्ताहरू पहिले नै इयरबड्स बोक्न बानी परेका कारण कम्पनीले यो फर्म फ्याक्टर रोजेको हो।"
+      "summary_ne": "नथिङले १९९ डलर पर्ने नोटेटिङ इयरबड्स सार्वजनिक गरेको छ, जुन एआई उत्पादकत्वमा कम्पनीको पहिलो प्रयास हो। प्रयोगकर्ताहरू पहिले नै इयरबड्स बोक्न बानी परेका कारण कम्पनीले यो फर्म फ्याक्टर रोजेको हो।",
+      "hot_since": "2026-12-08T19:35:20.549019+00:00"
     },
     {
       "id": "da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
