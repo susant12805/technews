@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-08T18:21:58.440085+00:00",
+  "updated": "2026-12-08T18:25:23.288140+00:00",
   "posts": [
+    {
+      "id": "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
+      "created_at": "2026-12-08T18:25:23.288140+00:00",
+      "category": "tech",
+      "headline": "Ask HN: I'm Burned Out",
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50808749",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
+      "source_title": "Ask HN: I'm Burned Out",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-08T18:25:23.288140+00:00"
+    },
     {
       "id": "7b4ba74783456a630572674f4264ca23a3e0ae65f56967e9f24822b6a8496556",
       "created_at": "2026-12-08T18:21:58.440085+00:00",
@@ -2385,23 +2400,6 @@
       "hot": false,
       "headline_ne": "कृत्रिम बौद्धिकताको क्रिप्टोग्राफीसम्बन्धी त्रासले निरन्तरको सञ्चार चुनौतीलाई उजागर गरेको छ",
       "summary_ne": "कृत्रिम बौद्धिकता र क्रिप्टोग्राफीका बारेमा हालै देखिएका चिन्ताहरूले कायम रहने सम्भावना रहेको एक महत्त्वपूर्ण सञ्चार समस्यालाई उजागर गरेका छन्। जब क्रिप्टोग्राफीले राम्ररी काम गर्छ, यसले बैंक विवरण र राज्यका गोप्य सूचनाजस्ता संवेदनशील डेटालाई जटिल गणितीय विधिमार्फत सुरक्षित रूपमा लुकाउँछ।"
-    },
-    {
-      "id": "f3ce020785b14be694deb896754ce69ae51c430d7d00c974e8817f5310e83168",
-      "created_at": "2026-12-07T18:30:35.320528+00:00",
-      "category": "tech",
-      "headline": "Nvidia, Microsoft, and OpenAI Back New AI Interoperability Initiative",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative to connect AI agents across different platforms. The companies announced Monday that they will adopt Interoperable Context standards to share skills, plugins, and instructions between AI agents.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f3ce020785b14be694deb896754ce69ae51c430d7d00c974e8817f5310e83168",
-      "headline_ne": "एनभिडिया, माइक्रोसफ्ट र ओपनएआईद्वारा नयाँ एआई अन्तरसञ्चालन पहललाई समर्थन",
-      "summary_ne": "ओपनएआई, एनभिडिया, माइक्रोसफ्ट र नोसनले विभिन्न प्लेटफर्महरूमा एआई एजेन्टहरूलाई जोड्ने नयाँ पहललाई समर्थन गरेका छन्। यी कम्पनीहरूले सोमबार एआई एजेन्टहरूबीच सीप, प्लगइन र निर्देशनहरू साझा गर्न अन्तरसञ्चालनयोग्य कन्टेक्स्ट मापदण्डहरू अपनाउने घोषणा गरेका छन्।",
-      "source_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-07T19:40:24.642095+00:00"
     }
   ]
 }
