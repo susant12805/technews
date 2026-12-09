@@ -2708,10 +2708,10 @@
     "38e34383ead4318451abefc55fd3fa8928c146f150d67b861bfe1cc537453018",
     "5e1ed930f0a3dfba4d73ac685abc821e61c7786329703ac5e64fe94ab7e8688f",
     "46c5aa28c216c63bd6d05eb6b23f8789ca910fef90a7058d5d66a3208abf390a",
-    "cf6489942c8babbf67eb52388691145307bdefc9c0cdb3b45944d022b1745ee5"
+    "cf6489942c8babbf67eb52388691145307bdefc9c0cdb3b45944d022b1745ee5",
+    "0c95bfcf4aa2cadaf2df7753bf889e265356cb548b6c5f2189caea1d2c4b6eb0"
   ],
   "titles": [
-    "The Roman space telescope has released astounding first images",
     "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
     "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
     "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
@@ -3010,7 +3010,8 @@
     "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
     "A Colorful View from the International Space Station",
     "Pakistan media lives in foreign affairs bubble, sidelines domestic issues",
-    "Claude’s new explore page will let you find artifacts created by your colleagues"
+    "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "AI’s Jevons paradox may be losing steam"
   ],
   "daily": {
     "2026-12-09": {
@@ -3021,11 +3022,11 @@
       "music": 18,
       "science": 18,
       "business": 14,
-      "ai": 11
+      "ai": 12
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 175
+    "calls": 176
   }
 }

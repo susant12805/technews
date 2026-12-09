@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T19:28:01.876660+00:00",
+  "updated": "2026-12-09T20:05:28.643379+00:00",
   "posts": [
+    {
+      "id": "0c95bfcf4aa2cadaf2df7753bf889e265356cb548b6c5f2189caea1d2c4b6eb0",
+      "created_at": "2026-12-09T20:05:28.643379+00:00",
+      "category": "ai",
+      "headline": "Research suggests AI's Jevons paradox may be losing momentum",
+      "summary": "New research from Citadel Securities and Ramp indicates that the Jevons paradox, which has justified massive AI infrastructure spending, is starting to show cracks. The findings suggest a potential shift in how the AI boom's financial justification is viewed.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0c95bfcf4aa2cadaf2df7753bf889e265356cb548b6c5f2189caea1d2c4b6eb0",
+      "headline_ne": "एआईको जेभन्स विरोधाभास कमजोर हुन सक्ने नयाँ अनुसन्धानको सुझाव",
+      "summary_ne": "सिटाडेल सेक्युरिटीज र ¥याम्पको नयाँ अनुसन्धानले एआई पूर्वाधार खर्चलाई औचित्य सावित गर्दै आएको जेभन्स विरोधाभासमा कमजोरी देखिन थालेको सङ्केत गरेको छ। यसले एआई बूमको आर्थिक औचित्यलाई हेर्ने दृष्टिकोणमा सम्भावित परिवर्तन आउन सक्ने देखाउँछ।",
+      "source_title": "AI’s Jevons paradox may be losing steam",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0d72d815dfe4a531f249c57576f6ea9f4af6e6fd6391cc0c80593b46b1b93f9c",
       "created_at": "2026-12-09T19:28:01.876660+00:00",
@@ -2408,23 +2424,6 @@
       "source_title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "419a6c02c61d692e4111f39d15ecd858d271236c6cdbdc7ddf5168d48e25c22a",
-      "created_at": "2026-12-08T19:55:26.548041+00:00",
-      "category": "entertainment",
-      "headline": "Music Video Hosting Service Vevo to Cease Operations in 2027",
-      "summary": "भिभोले १७ वर्षको सञ्चालनपछि आफ्नो सेवा बन्द गर्ने घोषणा गरेको छ। डिसेम्बर ८ मा भिभोको सञ्चालक समितिद्वारा जारी प्रेस विज्ञप्ति अनुसार, यो म्युजिक भिडियो र लाइभ पर्फर्मेन्स होस्टिङ सेवा पहिलो त्रैमासिकसम्म चरणबद्ध रूपमा बन्द हुनेछ।",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Vevo-Shutting-Down.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=419a6c02c61d692e4111f39d15ecd858d271236c6cdbdc7ddf5168d48e25c22a",
-      "source_title": "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-08T19:55:26.548041+00:00",
-      "headline_ne": "म्युजिक भिडियो होस्टिङ सेवा भिभो २०२७ मा बन्द हुने",
-      "summary_ne": "भिभोले १७ वर्षको सञ्चालनपछि आफ्नो सेवा बन्द गर्ने घोषणा गरेको छ। डिसेम्बर ८ मा भिभोको सञ्चालक समितिद्वारा जारी प्रेस विज्ञप्ति अनुसार, यो म्युजिक भिडियो र लाइभ पर्फर्मेन्स होस्टिङ सेवा पहिलो त्रैमासिकसम्म चरणबद्ध रूपमा बन्द हुनेछ।"
     }
   ]
 }
