@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T15:50:39.163988+00:00",
+  "updated": "2026-12-09T15:55:26.259091+00:00",
   "posts": [
+    {
+      "id": "47f184e1bb16e4ece53c241ec3cf23c6557c03bb10392e6a4ed7a5875d147d0c",
+      "created_at": "2026-12-09T15:55:26.259091+00:00",
+      "category": "science",
+      "headline": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+      "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg?w=1280&#038;h=853&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=47f184e1bb16e4ece53c241ec3cf23c6557c03bb10392e6a4ed7a5875d147d0c",
+      "source_title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "bbd102e9143f8ab219f6b22995ecf4b045c02724b56d8d5eef31edfb21c62836",
       "created_at": "2026-12-09T15:50:39.163988+00:00",
@@ -2422,22 +2436,6 @@
       "hot_since": "2026-12-08T19:25:18.991675+00:00",
       "headline_ne": "टोबा सुपरभोल्कनोमा विष्फोटका लागि इन्धन बाँकी, तर अघिल्ला जति ठूला भने हुने छैनन्",
       "summary_ne": "एउटा सुपरभोल्कनोको प्लम्बिङ नक्साले विगतका विष्फोटका ताजा म्मा अवशेषहरू पत्ता लगाएको छ।"
-    },
-    {
-      "id": "0507f70e568ad73dd37a6b62abca228865e581d5392d66c302d818d1c764b378",
-      "created_at": "2026-12-08T17:00:43.575614+00:00",
-      "category": "science",
-      "headline": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
-      "summary": "Pacemakers are generally safe, but can cause clots and infections. A study in a rat's heart suggests that injecting thousands of particles that regulate how it beats is an even less risky approach",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603152-swarm-of-injectable-pacemakers-could-regulate-heartbeats-with-fewer-risks/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323511382.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0507f70e568ad73dd37a6b62abca228865e581d5392d66c302d818d1c764b378",
-      "source_title": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "इंजेक्सनबाट दिन सकिने पेसमेकरहरूको समूहले कम जोखिममा मुटुको चाल नियमन गर्न सक्ने",
-      "summary_ne": "पेसमेकरहरू सामान्यतया सुरक्षित हुन्छन्, तर यसले रगत जम्ने र संक्रमण गराउन सक्छ। मुटुको चाल नियमन गर्ने हजारौं कणहरूलाई इन्जेक्सनमार्फत शरीरमा पठाउने तरिका अझ कम जोखिमपूर्ण रहेको मुटुमा गरिएको एक अध्ययनले देखाएको छ।"
     }
   ]
 }
