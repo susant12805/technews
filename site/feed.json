@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T11:05:35.650824+00:00",
+  "updated": "2026-12-09T11:55:32.707388+00:00",
   "posts": [
+    {
+      "id": "4d072d73ae752ba415830a3912fad868b796d2d6fa4fda386582c4dd3b4bafd1",
+      "created_at": "2026-12-09T11:55:32.707388+00:00",
+      "category": "business",
+      "headline": "L&G Confirms Job Cuts Impacting More Than 300 Staff",
+      "summary": "Legal & General has confirmed it will lose more than 300 staff members. The announcement is part of the company's job cuts plan that was originally unveiled in September.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqly4prvdv36o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ed5/live/e6f62bd0-f3bc-11f1-aa6d-cfaee771ca81.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4d072d73ae752ba415830a3912fad868b796d2d6fa4fda386582c4dd3b4bafd1",
+      "headline_ne": "एल एन्ड जीमा ३०० भन्दा बढी कर्मचारी कटौती हुने पुष्टि",
+      "summary_ne": "लेगल एन्ड जनरलले ३०० भन्दा बढी कर्मचारी कटौती हुने पुष्टि गरेको छ। यो घोषणा सेप्टेम्बर महिनामा सार्वजनिक गरिएको कम्पनीको कर्मचारी कटौती योजनाकै एक हिस्सा हो।",
+      "source_title": "L&G confirms it will lose more than 300 staff",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "895243c052ecc083d39d2a9052396a62fba1617ed6abb82446588f1c3aa59fd4",
       "created_at": "2026-12-09T11:05:35.650824+00:00",
@@ -2428,20 +2444,6 @@
       "image": "https://deadline.com/wp-content/uploads/2025/12/MixCollage-04-Dec-2025-08-49-AM-7972.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=34120abdfb27990516f7d5974276ad068d4209c51819d06ea2b385fdab930286",
       "source_title": "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "8b50689bb722978779309597fcf0e1e5d56683167b9be7057ced926aaaa39eca",
-      "created_at": "2026-12-08T13:25:36.210654+00:00",
-      "category": "gaming",
-      "headline": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\"…",
-      "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-      "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8b50689bb722978779309597fcf0e1e5d56683167b9be7057ced926aaaa39eca",
-      "source_title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
       "trend": 0,
       "hot": false
     }
