@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-09T15:55:26.259091+00:00",
+  "updated": "2026-12-09T16:00:47.922420+00:00",
   "posts": [
+    {
+      "id": "794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e",
+      "created_at": "2026-12-09T16:00:47.922420+00:00",
+      "category": "science",
+      "headline": "Are the bizarre multiplying grains in kefir a new kind of life?",
+      "summary": "There's a biological mystery lurking in your kefir, and it could help us understand one of evolution's greatest innovations",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2591289-are-the-bizarre-multiplying-grains-in-kefir-a-new-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_321996757.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e",
+      "source_title": "Are the bizarre multiplying grains in kefir a new kind of life?",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "90cfeb8860bffdbd80ea397526535f0780923d09a6875de3a167b82d70c40cba",
+      "created_at": "2026-12-09T16:00:47.920805+00:00",
+      "category": "science",
+      "headline": "Early humans may have feasted on elephants 2.6 million years ago",
+      "summary": "Cut marks on an elephant skeleton and stone tools found nearby suggest early hominins butchered the carcass, a task that required complex planning and cooperation",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603075-ancient-hominins-may-have-been-feasting-on-elephants-2-6-million-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323527983.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=90cfeb8860bffdbd80ea397526535f0780923d09a6875de3a167b82d70c40cba",
+      "source_title": "Early humans may have feasted on elephants 2.6 million years ago",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "883a34156f94da0b2dbefb277acc0bdc932a5a57fa99a6ced4721592df144555",
+      "created_at": "2026-12-09T16:00:47.918833+00:00",
+      "category": "tech",
+      "headline": "Microsoft is gradually improving Windows to address PC gamer frustrations",
+      "summary": "Microsoft promised to fix Windows earlier this year in response to growing frustrations among PC gamers. The company has since been gradually improving various parts of the operating system.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK109_WINDOWS_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=883a34156f94da0b2dbefb277acc0bdc932a5a57fa99a6ced4721592df144555",
+      "headline_ne": "माइक्रोसफ्टले पीसी गेमरहरूको गुनासो सम्बोधन गर्न विन्डोजमा सुधार गर्दै",
+      "summary_ne": "माइक्रोसफ्टले यस वर्षको सुरुमा पीसी गेमरहरूबीच बढेको गुनासोको जवाफमा विन्डोजलाई ठीक गर्ने वाचा गरेको थियो। कम्पनीले त्यसयता अपरेटिङ सिस्टमका विभिन्न भागहरूमा क्रमिक रूपमा सुधार गर्दै आएको छ।",
+      "source_title": "Microsoft is on a mission to improve PC gaming with Windows",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "47f184e1bb16e4ece53c241ec3cf23c6557c03bb10392e6a4ed7a5875d147d0c",
       "created_at": "2026-12-09T15:55:26.259091+00:00",
@@ -303,10 +347,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
       "post_url": "https://tech.susantgyawali.com.np/?slug=2711fa10022c73a4d793794212d10cdb4d5ad6fc9c7496571a9850a8c38f5785",
       "source_title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "Amazon को यो सानो गुलाबी ग्याजेटले चार दिनसम्म मेरा र अरू सबैका कुराकानी सुन्यो",
-      "summary_ne": "Amazon को 'बी एक्लिप्स' (Bee Eclipse) एक सधैँ अन रहने एआई उपकरण हो, जसले गोपनीयतामा खतरा पैदा गर्ने ग्याजेटहरूको चिन्ताजनक लहरलाई निरन्तरता दिएको छ।"
+      "summary_ne": "Amazon को 'बी एक्लिप्स' (Bee Eclipse) एक सधैँ अन रहने एआई उपकरण हो, जसले गोपनीयतामा खतरा पैदा गर्ने ग्याजेटहरूको चिन्ताजनक लहरलाई निरन्तरता दिएको छ।",
+      "hot_since": "2026-12-09T16:00:41.823306+00:00"
     },
     {
       "id": "e3852cf6f4b851378806dff00a3769e19ddc0da5439469eb5eb80bb1145ac653",
@@ -2386,56 +2431,6 @@
       "hot_since": "2026-12-08T17:06:24.168541+00:00",
       "headline_ne": "कमिक्सका हस्ती फ््र्याङ्क मिलरको ६९ वर्षको उमेरमा निधन",
       "summary_ne": "‘द डार्क नाइट रिटर्न्स’, ‘डेयरडेभिल बोर्न अगेन’, ‘३००’ र ‘सिन सिटी’ जस्ता कमिक्स पुस्तकका लेखक तथा चित्रकार फ््र्याङ्क मिलरको निधन भएको छ।"
-    },
-    {
-      "id": "35bebc41092bb51484d92ca2cf15fc9e5d77f0c17b362dcbf95e10ef956bc9d9",
-      "created_at": "2026-12-08T17:00:43.587269+00:00",
-      "category": "business",
-      "headline": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ngoing scandal surrounding Nvidia.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/068c/live/e6682dd0-f326-11f1-9357-3d4f07238939.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=35bebc41092bb51484d92ca2cf15fc9e5d77f0c17b362dcbf95e10ef956bc9d9",
-      "source_title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-08T19:55:20.589434+00:00",
-      "headline_ne": "एनभिडियाका चिपहरू चीनतर्फ तस्करी गर्न सड्यन्त्र गरेको आरोपमा मेगास्पिडसँग जोडिएका कार्यकारीविरुद्ध मुद्दा",
-      "summary_ne": "मेगास्पिड एनभिडियालाई घेरिरहेको हालको σκανδालको केन्द्रमा रहेको एक सिंगापुरे कम्पनी हो।"
-    },
-    {
-      "id": "a108088d9a5d68a9019f79a2600226e2c122ca92128215fc7e109e37e84b422e",
-      "created_at": "2026-12-08T17:00:43.585791+00:00",
-      "category": "business",
-      "headline": "World on borrowed time with AI safety, Microsoft warns",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06a1/live/d9f7e470-f324-11f1-9357-3d4f07238939.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a108088d9a5d68a9019f79a2600226e2c122ca92128215fc7e109e37e84b422e",
-      "source_title": "World on borrowed time with AI safety, Microsoft warns",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआई सुरक्षाको मामिलामा समय घर्किसकेको छ, माइक्रोसफ्टको चेतावनी",
-      "summary_ne": "माइक्रोसफ्टका अध्यक्ष ब्राड स्मिथले कुनै ठूलै विपत्ति आउने पर्खेर बस्न नहुने बताएका छन्।"
-    },
-    {
-      "id": "6fdb28a257684eb5a4f7704718d232350a4038144bc048af8a500853bc22d25b",
-      "created_at": "2026-12-08T17:00:43.584250+00:00",
-      "category": "science",
-      "headline": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
-      "summary": "Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1149741066-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6fdb28a257684eb5a4f7704718d232350a4038144bc048af8a500853bc22d25b",
-      "source_title": "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-08T19:25:18.991675+00:00",
-      "headline_ne": "टोबा सुपरभोल्कनोमा विष्फोटका लागि इन्धन बाँकी, तर अघिल्ला जति ठूला भने हुने छैनन्",
-      "summary_ne": "एउटा सुपरभोल्कनोको प्लम्बिङ नक्साले विगतका विष्फोटका ताजा म्मा अवशेषहरू पत्ता लगाएको छ।"
     }
   ]
 }
