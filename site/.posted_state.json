@@ -2620,12 +2620,13 @@
     "417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292",
     "12451b772be60a4bc115919a49f94f0a27ec0761064f94aa9fd85eb950714140",
     "e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412",
-    "55f9b4d7a743d0db67f0232e3aa1f3b6d745b7c138e99132f64fec9cd9621dd0"
+    "55f9b4d7a743d0db67f0232e3aa1f3b6d745b7c138e99132f64fec9cd9621dd0",
+    "76030ed284be603d207eb26d34e9f94aabad0ceb5c4dfb958de33a3d04c9d21a",
+    "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
+    "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
+    "9d71440dbde09867a061665b8001abdf5bff502895cb109dfe802a7737c67bcd"
   ],
   "titles": [
-    "So all software is free as in money now?",
-    "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour",
-    "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
     "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated",
     "NASA Heliophysics Prize",
     "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
@@ -2922,7 +2923,10 @@
     "What we predict will happen in 2027",
     "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
     "Fed expected to raise rates as Trump demands a cut - here's what it means",
-    "Chiding EPA, scientists say it’s clear climate change impacts health"
+    "Chiding EPA, scientists say it’s clear climate change impacts health",
+    "Birds that sing before dawn tend to be more promiscuous",
+    "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "A landmark report forecast AI doom by 2030. We checked if it’s on track"
   ],
   "daily": {
     "2026-12-09": {
@@ -2931,13 +2935,13 @@
       "nepal": 14,
       "entertainment": 14,
       "music": 14,
-      "science": 11,
+      "science": 12,
       "business": 8,
-      "ai": 4
+      "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 137
+    "calls": 138
   }
 }

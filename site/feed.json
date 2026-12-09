@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-09T15:15:38.060902+00:00",
+  "updated": "2026-12-09T15:32:45.717666+00:00",
   "posts": [
+    {
+      "id": "9d71440dbde09867a061665b8001abdf5bff502895cb109dfe802a7737c67bcd",
+      "created_at": "2026-12-09T15:32:45.717666+00:00",
+      "category": "ai",
+      "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9d71440dbde09867a061665b8001abdf5bff502895cb109dfe802a7737c67bcd",
+      "source_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
+      "created_at": "2026-12-09T15:32:45.646472+00:00",
+      "category": "ai",
+      "headline": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
+      "source_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "76030ed284be603d207eb26d34e9f94aabad0ceb5c4dfb958de33a3d04c9d21a",
+      "created_at": "2026-12-09T15:32:45.516032+00:00",
+      "category": "science",
+      "headline": "Songbirds that sing before dawn are more promiscuous",
+      "summary": "Research shows that songbirds which begin their chorus an hour before daylight are more likely to be unfaithful to their partners compared to birds that sing later.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603502-birds-that-sing-before-dawn-tend-to-be-more-promiscuous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323617341.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=76030ed284be603d207eb26d34e9f94aabad0ceb5c4dfb958de33a3d04c9d21a",
+      "headline_ne": "बिहान उज्यालो हुनुअघि गाउने चराहरू बढी व्यभिचारी हुने अध्ययन",
+      "summary_ne": "अनुसन्धानका अनुसार उज्यालो हुनुभन्दा एक घण्टा अगाडि गाउन सुरु गर्ने गीत गाउने चराहरू ढिलो गाउने चराहरूको तुलनामा आफ्ना जोडीप्रति बेइमान हुने सम्भावना बढी हुन्छ।",
+      "source_title": "Birds that sing before dawn tend to be more promiscuous",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412",
       "created_at": "2026-12-09T15:15:38.060902+00:00",
@@ -1287,10 +1331,11 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1439&#038;h=1500&#038;fit=clip",
       "post_url": "https://tech.susantgyawali.com.np/?slug=c864ff376c756f7b2f3e0f33952c7e470ad53b2dd1319625cabfc07138302024",
       "source_title": "December 2026 Satellite Puzzler",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "डिसेम्बर २०२६ को उपग्रह पजल",
-      "summary_ne": "यो उपग्रह तस्बिरको स्थान कहाँ हो र यो किन रोचक छ भनेर हामीलाई बताउनु नै तपाईंको चुनौती हो।"
+      "summary_ne": "यो उपग्रह तस्बिरको स्थान कहाँ हो र यो किन रोचक छ भनेर हामीलाई बताउनु नै तपाईंको चुनौती हो।",
+      "hot_since": "2026-12-09T15:30:31.161529+00:00"
     },
     {
       "id": "39acc733f959d473ada253b37c089812bb6e30dffc44f076b6df427d3561bcdd",
@@ -2392,55 +2437,6 @@
       "hot_since": "2026-12-08T16:30:37.521282+00:00",
       "headline_ne": "फ्रेक मिलरको ६९ वर्षको उमेरमा निधन: 'डार्क नाइट रिटर्न्स', 'सिन सिटी' र '३००' का स्रष्टा",
       "summary_ne": "‘३००’ र ‘सिन सिटी’ जस्ता चर्चित कमिक सिर्जना गर्नुका साथै ब्याटम्यान र डेयरडेभिलमा ऐतिहासिक काम गरेका कमिक लेखक तथा कलाकार फ्रेक मिलरको डिसेम्बर ६ मा ६९ वर्षको उमेरमा निधन भएको छ। उनको आधिकारिक इन्स्टाग्राममार्फत यो खबर साझा गरिएको हो। उनको मृत्युको कारण भने खुलाइएको छैन।"
-    },
-    {
-      "id": "ce34a5ed73c71f665ada362bac342568dc735f413126f42004f9168dc328c68a",
-      "created_at": "2026-12-08T16:05:26.381953+00:00",
-      "category": "ai",
-      "headline": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ce34a5ed73c71f665ada362bac342568dc735f413126f42004f9168dc328c68a",
-      "source_title": "Nori launches an AI agent to help families manage their everyday lives",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "परिवारलाई दैनिक जीवन व्यवस्थापन गर्न सघाउन नोरीले ल्यायो एआई एजेन्ट",
-      "summary_ne": "सुपरनोरीले खानाको योजना बनाउन, किराना सामान अर्डर गर्न, फोन कल गर्न, पारिवारिक कागजातहरू व्यवस्थित गर्न र अन्य धेरै काम गर्न सक्छ। დაკავშირებული"
-    },
-    {
-      "id": "3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
-      "created_at": "2026-12-08T16:05:26.332590+00:00",
-      "category": "ai",
-      "headline": "Nothing Launches $199 AI-Powered Notetaking Earbuds",
-      "summary": "नथिङले १९९ डलर पर्ने नोटेटिङ इयरबड्स सार्वजनिक गरेको छ, जुन एआई उत्पादकत्वमा कम्पनीको पहिलो प्रयास हो। प्रयोगकर्ताहरू पहिले नै इयरबड्स बोक्न बानी परेका कारण कम्पनीले यो फर्म फ्याक्टर रोजेको हो।",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
-      "source_title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "नथिङले सार्वजनिक गर्‍यो १९९ डलर पर्ने एआई-संचालित नोटेटिङ इयरबड्स",
-      "summary_ne": "नथिङले १९९ डलर पर्ने नोटेटिङ इयरबड्स सार्वजनिक गरेको छ, जुन एआई उत्पादकत्वमा कम्पनीको पहिलो प्रयास हो। प्रयोगकर्ताहरू पहिले नै इयरबड्स बोक्न बानी परेका कारण कम्पनीले यो फर्म फ्याक्टर रोजेको हो।",
-      "hot_since": "2026-12-08T19:35:20.549019+00:00"
-    },
-    {
-      "id": "da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
-      "created_at": "2026-12-08T16:00:52.134724+00:00",
-      "category": "science",
-      "headline": "Five mysteries of the deep Earth – and how we’re digging up answers",
-      "summary": "There is a surprising amount we still don't know about the dark interior of our planet, from what lies beneath volcanoes to how far down life survives",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2599968-five-mysteries-of-the-deep-earth-and-how-were-digging-up-answers/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322103791.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
-      "source_title": "Five mysteries of the deep Earth – and how we’re digging up answers",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गहिरो पृथ्वीका पाँच रहस्य – र हामी जसरी उत्तरहरू खोज्दै छौं",
-      "summary_ne": "ज्वालामुखीमुनि के छ भन्नेदेखि जीवन कति तलसम्म टिक्छ, यहाँसम्म कि हाम्रो ग्रहको अन्धकारमय भित्री भागबारे अझै पनि यति धेरै कुराहरू अज्ञात छन्, जुन अचम्म लाग्दो छ।"
     }
   ]
 }
