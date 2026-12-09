@@ -2649,10 +2649,16 @@
     "be88a7a43802924de2621b61196bb4a28f7197e6cd11ef73280c6d02d9b83d58",
     "32194aa0a1ed5ec5e42d2770d48d5ef6ac3156e566ce2227f9d4f746c874322e",
     "76c33b41e2e95b622fdb4a9de7b11798578039b920318f7e165dbb123f7d9c6f",
-    "139660e2ec0a214cb857d5b204c11f56ea134dbcd6c44e8970453857fd80c127"
+    "139660e2ec0a214cb857d5b204c11f56ea134dbcd6c44e8970453857fd80c127",
+    "2a8c406b6397ff868a8956ebe4788e5d75f200917ca475f43794f32aa44ae9d9",
+    "d0dad0dab83a9a3c0888bb8bdabb14beccc5f0a9114331102c43893103cd7761",
+    "d87ad1244b6c1f570503f97129a2cd8e3228a735cf61255972bd6db8b73cfa0f",
+    "e244013d4b7f4bfb120d3094d33380387c74e74a57e70748b648934e9af9fc65",
+    "8ed528f350b4f3deabc74c2766be6d2031109dee4b327ffa04a6c269decdbf9d",
+    "8d67ed881bb959a2b21b1d89c35bb471b45db8dcfbba59e4f1b443f296daf3c9",
+    "8c2df18285f95a8dd742dc05a6e5a2a70ebb17f91b10a393a1e3b21cf42d58d9"
   ],
   "titles": [
-    "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
     "‘The Odyssey’ Leads 2027 Golden Globe Nominations: Here’s the Full List of Nominees",
     "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
     "Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest",
@@ -2951,7 +2957,8 @@
     "Why are we taking AI executives seriously?",
     "How Mazda and OpenAI are rethinking automotive design with Astra",
     "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "Karta raises $50M Series B to help rich foreigners use American credit cards"
+    "Karta raises $50M Series B to help rich foreigners use American credit cards",
+    "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses"
   ],
   "daily": {
     "2026-12-09": {
@@ -2961,7 +2968,7 @@
       "entertainment": 15,
       "music": 15,
       "science": 15,
-      "business": 9,
+      "business": 10,
       "ai": 8
     }
   },
