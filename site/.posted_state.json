@@ -2589,13 +2589,14 @@
     "fa89e5bffaae302c911ffa9a44743fcc0537b40721a56840a7ead6d75be0af20",
     "26edf30278d560a7202b1a1d4d2634496cce9106a9ae63ae5b415bb7f3946e67",
     "19d747ca3ede618cb541b3a56e6f367176a7c7f8ae45c11c8f8be4046cc8115a",
-    "5da8072910ec7275c7dcf92826c4e433c0270414367a66592a1e249ba04cd9d5"
+    "5da8072910ec7275c7dcf92826c4e433c0270414367a66592a1e249ba04cd9d5",
+    "f0d8ab215bbcb4ec3fa9d3db9fbef5427aa3095eae63d6fd401e6bafac892c33",
+    "bca5bf63b0e2abb5a0fdc4b83f572047b4127302576a709f33b6c5171d78106f",
+    "ca6f96ff8138755d3bead207cf92d271e9c8d968c9ba61b4287ad11b436e2b6e",
+    "681e4184c41f340c98be910c1e839d120f78aaca01add87453392d12df929c80",
+    "9c98632c49bc90633ef6c13dd4477fc72968844b10b3ece07a6770bdbae49964"
   ],
   "titles": [
-    "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-    "Shraddha Shrestha appointed Nepal Tourism Board CEO",
-    "New York Times to Buy Letterboxd for $330 Million",
-    "Taylor Swift Nominated for a Golden Globe: Will the 5th Time Be the Charm?",
     "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material",
     "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
     "RCE Exploit in TeamViewer",
@@ -2891,15 +2892,19 @@
     "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
     "Two arrested after ruckus at Shekhar Koirala’s contact office",
     "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
-    "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
+    "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+    "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
+    "Govt committed to curbing corruption: OPMCM",
+    "'You Already Have a Card Game': Star Wars Unlimited Players Push Back on Magic Crossover",
+    "Maluma, Omar Courtz, and Rawayana Lead Strong Latino Contingent on Barack Obama’s 2026 Playlist"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 12,
+      "gaming": 13,
       "tech": 10,
-      "nepal": 12,
-      "entertainment": 12,
-      "music": 12,
+      "nepal": 13,
+      "entertainment": 13,
+      "music": 13,
       "science": 10,
       "business": 6,
       "ai": 1
@@ -2907,6 +2912,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 120
+    "calls": 121
   }
 }
