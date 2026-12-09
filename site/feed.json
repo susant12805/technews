@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T07:25:43.385740+00:00",
+  "updated": "2026-12-09T07:40:28.860632+00:00",
   "posts": [
+    {
+      "id": "387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072",
+      "created_at": "2026-12-09T07:40:28.860632+00:00",
+      "category": "business",
+      "headline": "JCB Boss Called Before MPs Over Russia Digger Claims",
+      "summary": "The head of JCB has been called before MPs following claims that the company's diggers are being sold to Russia. JCB stated that it opposes the war in Ukraine and has acted within the letter and spirit of the law.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072",
+      "headline_ne": "जेसीबीका प्रमुख रूसलाई मेसिन बेचेको दाबीसहित सांसदसमक्ष उपस्थित हुन आह्वान",
+      "summary_ne": "जेसीबीका प्रमुखलाई कम्पनीका मेसिनहरू रूसमा बिक्री भइरहेको दाबीपछि सांसदहरूको समितिमा बोलाइएको छ। जेसीबीले रूसको युक्रेन युद्धको विरोध गर्ने र कानूनको अक्षर तथा भावनाभित्र रहेर काम गरेको जनाएको छ।",
+      "source_title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9db25d9eacba5a919288d12b6f5a6d29aabf14dddce75ae61e9639607994a078",
       "created_at": "2026-12-09T07:25:43.385740+00:00",
@@ -248,10 +264,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22179902/Back_4_Blood___Stinger.jpeg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=bce734dedded229eb78d7a75eab6ebff1fa806eb97abb51eafc561915fbdb00b",
       "source_title": "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
-      "trend": 2,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "द गेम अवार्ड्सअघि स्टीममा 'ब्याक ४ ब्लड २' लीक",
-      "summary_ne": "द गेम अवार्ड्स २०२६ मा यसको सम्भावित घोषणाको संकेत गर्दै 'ब्याक ४ ब्लड २' बन्द बेटा ९बेला० सूचीकरणसहित स्टीममा देखिएको छ।"
+      "summary_ne": "द गेम अवार्ड्स २०२६ मा यसको सम्भावित घोषणाको संकेत गर्दै 'ब्याक ४ ब्लड २' बन्द बेटा ९बेला० सूचीकरणसहित स्टीममा देखिएको छ।",
+      "hot_since": "2026-12-09T07:40:22.453452+00:00"
     },
     {
       "id": "dbabe6efdb957b461e38a1929fb472937b041760f41b541ec2bd88e1c3b60516",
@@ -2419,20 +2436,6 @@
       "summary_ne": "धरानस्थित बराह बचत तथा ऋण सहकारी संस्थाका अध्यक्ष मनबहादुर दियालीसहित तीनजना भारतमा पक्राउ परेका छन्। उनीहरूमाथि सहकारीको १० अर्बभन्दा बढी बचत रकम अपचलन गरेको आरोप छ।",
       "source_title": "Three arrested in India over alleged embezzlement of Rs 10.73 billion from Baraha Cooperative",
       "trend": 2,
-      "hot": false
-    },
-    {
-      "id": "c4c7e99cb9860cc3140bcb309e25922ab9f5050f5d16f0454a6571aa864061e3",
-      "created_at": "2026-12-08T11:00:52.544644+00:00",
-      "category": "science",
-      "headline": "This is the strangest first-contact story you will ever read. It’s brilliant",
-      "summary": "The Strangers by Naomi Alderman is a bold and experimental piece of work: part-memoir, part science-fiction novel, and wholly itself, says Emily H. Wilson",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603088-this-is-the-strangest-first-contact-story-you-will-ever-read-its-brilliant/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322793281.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c4c7e99cb9860cc3140bcb309e25922ab9f5050f5d16f0454a6571aa864061e3",
-      "source_title": "This is the strangest first-contact story you will ever read. It’s brilliant",
-      "trend": 0,
       "hot": false
     }
   ]

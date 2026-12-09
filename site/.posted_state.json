@@ -2531,10 +2531,11 @@
     "443f2bd3bd6a3df77ebac6286a39c9b0693bae4ce2a8e95ab08929c1c1b7dac0",
     "450e49d4f345556459d84d9db987f0a02d9ec105b65120a02b22fdc77efe0513",
     "9db25d9eacba5a919288d12b6f5a6d29aabf14dddce75ae61e9639607994a078",
-    "cc856daba22eb8b17a2b6842588cc1e329069226d62c590d97367f05d49f9aa9"
+    "cc856daba22eb8b17a2b6842588cc1e329069226d62c590d97367f05d49f9aa9",
+    "387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072",
+    "993efe3ff1a6cdc52762969c357b8fd45b4f77cd221a99e160e71636a9389f54"
   ],
   "titles": [
-    "Himalaya Airlines to launch direct flights between Kathmandu and Sharjah",
     "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
     "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
     "Tax rises force distilleries to change how they work",
@@ -2833,7 +2834,8 @@
     "UN chief urges countries to step up efforts to prevent genocide",
     "There is growing evidence that the AMOC is already weakening",
     "Is It Just Me Or Does The Fallout Shelter Reality Show Look Kinda Scripted?",
-    "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video"
+    "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video",
+    "JCB boss called before MPs over claims its diggers are being sold to Russia"
   ],
   "daily": {
     "2026-12-09": {
@@ -2843,11 +2845,11 @@
       "entertainment": 8,
       "music": 8,
       "science": 8,
-      "business": 4
+      "business": 5
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 72
+    "calls": 73
   }
 }
