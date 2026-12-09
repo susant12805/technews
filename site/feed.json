@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T15:07:45.975624+00:00",
+  "updated": "2026-12-09T15:15:38.060902+00:00",
   "posts": [
+    {
+      "id": "e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412",
+      "created_at": "2026-12-09T15:15:38.060902+00:00",
+      "category": "science",
+      "headline": "Scientists Criticize EPA and State Climate Change Impacts Health",
+      "summary": "A new review states that greenhouse gas emissions are an indisputable danger to human health. The finding directly chides the EPA regarding its stance.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412",
+      "headline_ne": "जलवायु परिवर्तनले स्वास्थ्यमा असर पार्ने वैज्ञानिकहरूको निष्कर्ष, EPA को आलोचना",
+      "summary_ne": "नयाँ समीक्षाले हरितगृह ग्यासको उत्सर्जन मानव स्वास्थ्यका लागि अकाट्य खतरा भएको बताएको छ। यो निष्कर्षले EPA को अडecलाई लिएर आलोचना गरेको छ।",
+      "source_title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292",
       "created_at": "2026-12-09T15:07:45.975624+00:00",
@@ -2423,22 +2439,6 @@
       "hot": false,
       "headline_ne": "गहिरो पृथ्वीका पाँच रहस्य – र हामी जसरी उत्तरहरू खोज्दै छौं",
       "summary_ne": "ज्वालामुखीमुनि के छ भन्नेदेखि जीवन कति तलसम्म टिक्छ, यहाँसम्म कि हाम्रो ग्रहको अन्धकारमय भित्री भागबारे अझै पनि यति धेरै कुराहरू अज्ञात छन्, जुन अचम्म लाग्दो छ।"
-    },
-    {
-      "id": "0b54ef26a739d21f838fd3ba109816fe6dcd4d351e19847ba48890c8a4eaac6f",
-      "created_at": "2026-12-08T16:00:52.133165+00:00",
-      "category": "tech",
-      "headline": "Nothing Prepares Ear Note AI Meeting Recorder Headphones",
-      "summary": "Nothing is developing the Ear Note, a pair of headphones that doubles as a meeting recorder and AI gadget. These devices are designed to record meetings and help users remember important details.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0b54ef26a739d21f838fd3ba109816fe6dcd4d351e19847ba48890c8a4eaac6f",
-      "headline_ne": "नथिङले इयर नोट एआई मिटिङ रेकर्डर हेडफोन ल्याउँदै",
-      "summary_ne": "नथिङले इयर नोट नामक हेडफोन विकास गरिरहेको छ, जसले मिटिङ रेकर्ड गर्न र एआई ग्याजेटको रूपमा काम गर्न सक्छ। यी उपकरणहरू मिटिङ रेकर्ड गर्न र प्रयोगकर्ताहरूलाई महत्त्वपूर्ण विवरणहरू सम्झन मद्दत गर्न डिजाइन गरिएका हुन्।",
-      "source_title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

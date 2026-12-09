@@ -2617,10 +2617,11 @@
     "6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d",
     "69015f34ab990681e148e00ef6d5c160a0cdcdb1b5065f53dd7804108d70a2c8",
     "5c280a03d140e54c096df655bf4fc136d723dfcd4e011aa71758d926fe2a2e98",
-    "417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292"
+    "417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292",
+    "12451b772be60a4bc115919a49f94f0a27ec0761064f94aa9fd85eb950714140",
+    "e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412"
   ],
   "titles": [
-    "Creed Announce 2027 North American Tour with Shinedown",
     "So all software is free as in money now?",
     "311 and Third Eye Blind Announce Co-Headlining Summer 2027 US Tour",
     "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
@@ -2919,7 +2920,8 @@
     "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
     "What we predict will happen in 2027",
     "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "Fed expected to raise rates as Trump demands a cut - here's what it means"
+    "Fed expected to raise rates as Trump demands a cut - here's what it means",
+    "Chiding EPA, scientists say it’s clear climate change impacts health"
   ],
   "daily": {
     "2026-12-09": {
@@ -2928,13 +2930,13 @@
       "nepal": 14,
       "entertainment": 14,
       "music": 14,
-      "science": 10,
+      "science": 11,
       "business": 8,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 135
+    "calls": 136
   }
 }
