@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T03:50:31.436329+00:00",
+  "updated": "2026-12-09T04:02:52.294501+00:00",
   "posts": [
+    {
+      "id": "f2a11b9a957d6668717ac16234eee1777b94d875ab240f2593728ca949db364a",
+      "created_at": "2026-12-09T04:02:52.294501+00:00",
+      "category": "business",
+      "headline": "Ferrari Boss Says Controversial EV Launched in Wrong Colour",
+      "summary": "Ferrari's luxury car brand faced a fierce fan backlash when the Luce electric vehicle was unveiled in May. The company boss stated that the vehicle was launched in the wrong colour.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da0/live/0eedc0c0-f37d-11f1-99b6-a35a62fa4264.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f2a11b9a957d6668717ac16234eee1777b94d875ab240f2593728ca949db364a",
+      "headline_ne": "फेरीारीका हाकिमले विवादास्पद ईभी गलत रङ्गमा सार्वजनिक भएको बताए",
+      "summary_ne": "मे महिनामा लुसे विद्युतीय गाडी सार्वजनिक गर्दा विलासी कार ब्रान्डले फ्यानहरूको कडा प्रतिक्रियाको सामना गर्नुपरेको थियो। कम्पनीका प्रमुखले सो गाडी गलत रङ्गमा सार्वजनिक भएको बताएका छन्।",
+      "source_title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "463fc78750ec283c219f85bc56df30892ca8b5e46f5cad74b20b2dbe1387acf4",
       "created_at": "2026-12-09T03:50:31.436329+00:00",
@@ -2400,22 +2416,6 @@
       "hot": false,
       "headline_ne": "नयाँ शंकास्पद साइबर आक्रमणपछि अष्ट्रेलियामा खुद्रा व्यापार दिगन्त वुल्भ्सका वेबसाइटहरू बन्द",
       "summary_ne": "१ करोड ४० लाख ग्राहकको विवरण भएको डाटाबेसमा breach (सुरक्षा उल्लङ्घन) भएको कम्पनीले बताएको केही दिनपछि यो घटना घटेको हो।"
-    },
-    {
-      "id": "ab8782b8d45be766d9dcb6e407987d768780b4347a39ec34b453eb05e9771f2e",
-      "created_at": "2026-12-08T06:15:39.422356+00:00",
-      "category": "nepal",
-      "headline": "Four HoR committees scheduled to meet today",
-      "summary": "KATHMANDU: Four House of Representatives (HoR) committees are scheduled to meet today, according to the Federal Parliament Secretariat. They are the Education, Health and Information Technology Committee, the Agriculture and Natural Resources Committee, the Finance Committee…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/08/578417/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2021/12/Federal-Parliament-Secretariat-640x360.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ab8782b8d45be766d9dcb6e407987d768780b4347a39ec34b453eb05e9771f2e",
-      "source_title": "Four HoR committees scheduled to meet today",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "आज प्रतिनिधिसभाका चारवटा समितिको बैठक बस्दै",
-      "summary_ne": "काठमाडौँ: संघीय संसद् सचिवालयका अनुसार आज प्रतिनिधिसभाका चारवटा संसदीय समितिको बैठक बस्दैछ। तीमा शिक्षा, स्वास्थ्य तथा सूचना प्रविधि समिति, कृषि तथा प्राकृतिक स्रोत समिति र अर्थ समिति रहेका छन्।"
     }
   ]
 }

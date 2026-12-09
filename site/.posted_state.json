@@ -2485,10 +2485,10 @@
     "7c2082bc065fb40f2efa4df2a0ba60b8daabdd6bca5265bda66a17daed292e3a",
     "19bf0f801a5c423e1fa2f635a462333fb479ad15e7e306a46185f1c121e3c334",
     "463fc78750ec283c219f85bc56df30892ca8b5e46f5cad74b20b2dbe1387acf4",
-    "86e8b9f199a20b15f2e8227fb088f43b0ef9e985b70ed5850361226bd82ba043"
+    "86e8b9f199a20b15f2e8227fb088f43b0ef9e985b70ed5850361226bd82ba043",
+    "f2a11b9a957d6668717ac16234eee1777b94d875ab240f2593728ca949db364a"
   ],
   "titles": [
-    "Claude now burns your own tokens preparing bug reports for Anthropic",
     "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
     "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
     "The GI Joe Movie Reboot Officially Casts Its Duke",
@@ -2787,7 +2787,8 @@
     "Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show”",
     "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
     "There’s Now A Way To Play GTA 6 Without A Game Console",
-    "Microsoft president says AI models converse using \"language\" humans don't understand"
+    "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "Ferrari boss says controversial EV was launched in wrong colour"
   ],
   "daily": {
     "2026-12-09": {
@@ -2797,11 +2798,11 @@
       "entertainment": 5,
       "music": 5,
       "science": 5,
-      "business": 3
+      "business": 4
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 41
+    "calls": 42
   }
 }
