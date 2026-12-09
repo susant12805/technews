@@ -2446,15 +2446,15 @@
     "3dc38548930ab9a4bc8acf735588f24f42cfee0a18e1ca403c1151ab7d3a2f47",
     "842ef9e7b689cf9916e06046369ebcf9de67150e599542886c2f6f55fc540bef",
     "518236bf41d4c8dce2b098d8786aa9d5330269f70e9cb07e8356970d8f0a0c05",
-    "5ce1959b2faf99549666d804bf9ea6108a0590395689c2f1ec269cd2ecfa10dd"
+    "5ce1959b2faf99549666d804bf9ea6108a0590395689c2f1ec269cd2ecfa10dd",
+    "c4edf539eef4135c7c6a5272b594fcffb88c91daa99bfc43d74c65dc6a24a496",
+    "0de2c98dca33153dacf9e9d4f1b6dde5964c533cddd42f061ee7abe444d042b5",
+    "7451f5f70b4950a54bcd9944711de41ad3f91a5b1caac4a3708190d3311b89d1",
+    "977a6aca51c18642386b655d518d8d847614798acd3f551fe578575812489992",
+    "39acc733f959d473ada253b37c089812bb6e30dffc44f076b6df427d3561bcdd",
+    "c864ff376c756f7b2f3e0f33952c7e470ad53b2dd1319625cabfc07138302024"
   ],
   "titles": [
-    "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Though It Handled Monica’s Death In “Really Beautiful Way”",
-    "Apple TV’s Masterclass Satire Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
-    "Former Madhesh Chief Minister Singh joins Nepali Congress",
-    "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-    "Teary-Eyed Miley Cyrus Recalls Final Phone Call With Dolly Parton",
     "The powerful figures and detail behind Man City deception - over 958 pages",
     "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
     "Thousands gather at Pashupatinath",
@@ -2748,21 +2748,27 @@
     "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
     "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
     "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-    "Millions of people will get a £10 Christmas bonus - who gets it and when?"
+    "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+    "State of AI, 2026",
+    "Can You Feel It in the Air Tonight? 11 Best Moments From 2026 Rock & Roll Hall of Fame Induction Ceremony",
+    "Four Years In, T-Mobile’s Las Vegas GP Presence Is More Unmissable — and Invisible — Than Ever",
+    "A resurgence for the soap that grows on trees",
+    "Jim Cramer Had A Wild Meltdown Over Jensen Huang And Nvidia: ‘They Are Not Trying To Give You The Congressional Medal Of GPUs!’",
+    "December 2026 Satellite Puzzler"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 1,
-      "tech": 1,
+      "gaming": 2,
+      "tech": 2,
       "nepal": 1,
-      "entertainment": 1,
-      "music": 1,
-      "science": 1,
-      "business": 1
+      "entertainment": 2,
+      "music": 2,
+      "science": 2,
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 10
+    "calls": 11
   }
 }
