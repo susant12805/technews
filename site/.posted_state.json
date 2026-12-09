@@ -2559,13 +2559,17 @@
     "34dd41960e68d2af062accf8ae42ccaff56816ec83de99b59421f14c542c21da",
     "84cddb4161993a0b7948b09abb588d5864922512b2838615dacf70ec783592d9",
     "463845d4fe6f97b4e350ccefbcfce180739b91bb4501e7a59402e760cc829f77",
-    "93337635d3af35ceacf1b032853d6855605d9610c659bdef22242ef305c3f276"
+    "93337635d3af35ceacf1b032853d6855605d9610c659bdef22242ef305c3f276",
+    "56c4e49493e20bab445a0b839e2665e73b2684a25a3649797a99f287f3080a80",
+    "f555793cf5252c06bbddb6d7126460966d8a2237af2a83991893902741c2eb22",
+    "d17c82eb344651eb82e285c5b0e195c62c03b09c24846f6b6756656c7b7f386c",
+    "0645d8b4f68057b5389ab2cadaeceb96134659c9b100997b15f8de50a644d747",
+    "1423f80b9c12b741225943c1b796c0aa9d53c3fe9a51558d52e1e41719d3eb74",
+    "c81bfeaeaca4b947ba021d3d95ee668243119713291cb0b94eeead05a05ad302",
+    "895243c052ecc083d39d2a9052396a62fba1617ed6abb82446588f1c3aa59fd4",
+    "8745a338b5580eec54746e6347f80a5662aed79619460223dd6532f09f8d894e"
   ],
   "titles": [
-    "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
-    "The British Independent Film Awards: Mike Leigh, Bill Nighy & Olivia Wilde Rub Shoulders On A Big Night For Clio Barnard",
-    "Democracy has been hijacked: UML Chairman Oli",
     "Tesla and SpaceX give up on their mega merger",
     "Elon Musk's Tesla and SpaceX call off merger talks",
     "Welcome to the age of AI paranoia",
@@ -2861,21 +2865,25 @@
     "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
     "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More",
     "We are closer than ever to building synthetic life",
-    "Don’t miss this bleak but inspiring documentary about the dangers of PFAS"
+    "Don’t miss this bleak but inspiring documentary about the dangers of PFAS",
+    "Japanese Ambassador Maeda pays courtesy call on Education Minister Pokharel",
+    "National Film Registry Adds ‘The Avengers’, ‘9 To 5’, ‘Stand By Me’, ‘Blair Witch Project’ & More",
+    "21 Years Later, Christian Bale’s Best Batman Line Is Still the Greatest Quote in Superhero History",
+    "BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 10,
+      "gaming": 11,
       "tech": 8,
-      "nepal": 10,
-      "entertainment": 10,
-      "music": 10,
+      "nepal": 11,
+      "entertainment": 11,
+      "music": 11,
       "science": 10,
       "business": 5
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 100
+    "calls": 101
   }
 }
