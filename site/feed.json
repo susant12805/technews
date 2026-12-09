@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T16:15:36.643356+00:00",
+  "updated": "2026-12-09T16:35:28.288072+00:00",
   "posts": [
+    {
+      "id": "32194aa0a1ed5ec5e42d2770d48d5ef6ac3156e566ce2227f9d4f746c874322e",
+      "created_at": "2026-12-09T16:35:28.288072+00:00",
+      "category": "ai",
+      "headline": "Chamath Palihapitiya Bets Arizona Will Become AI Data Center Hub",
+      "summary": "Investor Chamath Palihapitiya and Anita Verma-Lallian are investing hundreds of millions of dollars into Arizona for AI infrastructure development. The move comes as power limitations and local opposition impact data center projects across the United States.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=32194aa0a1ed5ec5e42d2770d48d5ef6ac3156e566ce2227f9d4f746c874322e",
+      "headline_ne": "चामथ पालिहापिटियाले एरिजोनालाई एआई डाटा सेन्टरको केन्द्र बनाउने बाजी थाले",
+      "summary_ne": "लगानीकर्ता चामथ पालिहापिटिया र अनिता वर्मा-लालियनले एआई पूर्वाधार विकासका लागि एरिजोनामा करोडौं डलर लगानी गरिरहेका छन्। देशैभरि ऊर्जाको कमी र स्थानीय विरोधका कारण डाटा सेन्टर विकासमा बाधा पुगिरहेको बेला यो कदम चालिएको हो।",
+      "source_title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
       "created_at": "2026-12-09T16:15:36.643356+00:00",
@@ -1170,10 +1186,11 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=463fc78750ec283c219f85bc56df30892ca8b5e46f5cad74b20b2dbe1387acf4",
       "source_title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "माइक्रोसफ्टका अध्यक्षले बताए: एआई मोडेलहरूले मानिसले नबुझ्ने 'भाषा' मा कुराकानी गर्छन्",
-      "summary_ne": "कार्यकारीले 'अत्यधिक खतरनाक ठानिएका' मोडेलहरूको प्रि-रिलिज परीक्षण गर्ने वा रोक्ने प्रस्ताव गरेका छन्।"
+      "summary_ne": "कार्यकारीले 'अत्यधिक खतरनाक ठानिएका' मोडेलहरूको प्रि-रिलिज परीक्षण गर्ने वा रोक्ने प्रस्ताव गरेका छन्।",
+      "hot_since": "2026-12-09T16:35:20.619167+00:00"
     },
     {
       "id": "19bf0f801a5c423e1fa2f635a462333fb479ad15e7e306a46185f1c121e3c334",
@@ -2423,23 +2440,6 @@
       "hot": false,
       "headline_ne": "मेगास्पिडलाई बिक्री गर्न एनभिडियाका जिपीयुहरू डाइभर्ट गरेको आरोपमा तीन अमेरिकीविरुद्ध मुद्दा दायर",
       "summary_ne": "निर्यात नियन्त्रण सुधार ऐन उल्लङ्घन गरेको, सामान तस्करी गर्ने षड्यन्त्र गरेको र संयुक्त राज्य अमेरिकालाई धोका दिने षड्यन्त्र गरेको आरोप उनीहरूमाथि लगाइएको छ।"
-    },
-    {
-      "id": "2d309876da951494a3ac37f3123a79c1e73ba2938fbabd5cf5a681e6fc46d395",
-      "created_at": "2026-12-08T17:06:25.716843+00:00",
-      "category": "tech",
-      "headline": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2d309876da951494a3ac37f3123a79c1e73ba2938fbabd5cf5a681e6fc46d395",
-      "source_title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-08T19:05:19.399566+00:00",
-      "headline_ne": "गुगलको नानो बनाना ३ एआई इमेज जेनेरेटरले तपाईंको कस्टम स्टाइलसँग मेल खान सक्ने",
-      "summary_ne": "गुगलले जेमिनी एपमा अपडेट गरिएको इमेज जेनेरेसन अनुभवसहित आज आफ्नो नयाँ नानो बनाना ३ इमेज मोडल सार्वजनिक गर्दैछ। परिवर्तनहरूको एक भागको रूपमा, तपाईंले अब छविहरूसँग प्रयोग गर्न र थप शक्तिशाली... गरिने सामान्य ट्विकहरू गर्न \"कस्टम स्टाइल\" बनाउन सक्नुहुन्छ।"
     }
   ]
 }

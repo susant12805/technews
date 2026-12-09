@@ -2646,10 +2646,10 @@
     "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
     "4047b5f0e3e7559ebf51cdfb44865ca096dc7bb5c929fe9bc110372721e4c959",
     "7f1ef560acab9b424af843857bc4f4111e8af5e7e3c22813b4ef17724ff2996c",
-    "be88a7a43802924de2621b61196bb4a28f7197e6cd11ef73280c6d02d9b83d58"
+    "be88a7a43802924de2621b61196bb4a28f7197e6cd11ef73280c6d02d9b83d58",
+    "32194aa0a1ed5ec5e42d2770d48d5ef6ac3156e566ce2227f9d4f746c874322e"
   ],
   "titles": [
-    "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
     "Nvidia shares fall further as Huang's affair delays financial filing",
     "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
     "‘The Odyssey’ Leads 2027 Golden Globe Nominations: Here’s the Full List of Nominees",
@@ -2948,7 +2948,8 @@
     "Early humans may have feasted on elephants 2.6 million years ago",
     "Are the bizarre multiplying grains in kefir a new kind of life?",
     "Why are we taking AI executives seriously?",
-    "How Mazda and OpenAI are rethinking automotive design with Astra"
+    "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot"
   ],
   "daily": {
     "2026-12-09": {
@@ -2959,11 +2960,11 @@
       "music": 15,
       "science": 15,
       "business": 8,
-      "ai": 7
+      "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 146
+    "calls": 147
   }
 }
