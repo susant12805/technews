@@ -2758,10 +2758,12 @@
     "e53d4842b47eccb17447ea6014eda2cac39ac790d26b57a9df9f8fc12d75c7cd",
     "c915c2b80f855f0796f6947d1c10d4e2d23005e23c2edadb0b53b0c5b90c3c5d",
     "29b07a9029c8bee2437857273f77a47ee40b41b05ba602462011690b719fc704",
-    "850204c7f1439894e47d9098a29f3aaf7547f80fbbf5d04f93861d8680644e81"
+    "850204c7f1439894e47d9098a29f3aaf7547f80fbbf5d04f93861d8680644e81",
+    "3c67c1b3069186be20c2d42be5ffff61b3a92f404655a34b97fccb77b8ee563d",
+    "8daffbfec861922eaf2de90b0263a1b3db84d991cb6b77a6ca77768010cfa977",
+    "94d795464459a2bf6dc6a73ddb567882f75c218456589f66716289b5f9a82e92"
   ],
   "titles": [
-    "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
     "NEPSE drops below 2,600 points as index loses 12.61 points",
     "‘The Ring’ Child Actor Became a Lawyer Who Questioned Jensen Huang During 12-Hour Nvidia Congressional Hearing",
     "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
@@ -3060,7 +3062,8 @@
     "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
     "Nvidia has reduced CEO Jensen Huang’s salary to $1",
     "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "Former product chief at X launches trust infrastructure startup called Foil"
+    "Former product chief at X launches trust infrastructure startup called Foil",
+    "Can $34,000 buy you a decent job in China? This family thought so"
   ],
   "daily": {
     "2026-12-09": {
@@ -3070,7 +3073,7 @@
       "entertainment": 20,
       "music": 20,
       "science": 20,
-      "business": 15,
+      "business": 16,
       "ai": 18
     }
   },
