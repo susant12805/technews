@@ -2754,7 +2754,9 @@
     "624b23a927cc9374a082fb33be75dcb3764f8a4ae81f510bf8aedc374d335209",
     "5bbdcb7ea144f6eb640910568f6ca7a1fe00249199bb5bf0ecf7ee47e84573cf",
     "9f86fc52524b41673c5b75f52c8b5b96fb557990ed95d7db9a8dece20401f34e",
-    "594a1337e5787c3511109631a66ac60e9255a821f83d318916dc0f87591c6664"
+    "594a1337e5787c3511109631a66ac60e9255a821f83d318916dc0f87591c6664",
+    "e53d4842b47eccb17447ea6014eda2cac39ac790d26b57a9df9f8fc12d75c7cd",
+    "c915c2b80f855f0796f6947d1c10d4e2d23005e23c2edadb0b53b0c5b90c3c5d"
   ],
   "titles": [
     "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
@@ -3072,6 +3074,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 199
+    "calls": 200
   }
 }
