@@ -225,8 +225,9 @@
       "headline_ne": "ह्याकिङको डरले एन्थ्रोपिकद्वारा नयाँ क्लाउड एआई मोडलहरूमा प्रतिबन्ध",
       "summary_ne": "ह्याकिङको चिन्ताका कारण एन्थ्रोपिकले आफ्ना नयाँ क्लाउड एआई मोडलहरूमा प्रतिबन्ध लगाएको छ। यसैबीच, माइक्रोसफ्टका अध्यक्ष ब्रड स्मिथले विश्व कृत्रिम बौद्धिकता (एआई) का जोखिमहरूसँग जुध्न वैश्विक कारबाहीको आह्वान गरेका छन्।",
       "source_title": "Anthropic restricts new Claude AI models over hacking fears",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-09T04:55:20.187361+00:00"
     },
     {
       "id": "ef5f689388072b62771d3abda5bcde09864bd93895b853647d17ddca256dac26",
@@ -1535,7 +1536,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f",
       "source_title": "Flooding Along the Saint Johns River",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "सेन्ट जोन्स नदीमा बाढी",
+      "summary_ne": "नोभेम्बर महिनामा परेको दुई चरणको अत्यधिक वर्षाका कारण ढिलो पानी निकास हुने फ्लोरिडाको उक्त नदीमा पानीको सतहले रेकर्ड कायम गरेको छ।"
     },
     {
       "id": "67b290abbf9bd3da9a46996b3884bf013e8829f41b2067a7222e23a9cb95e892",
