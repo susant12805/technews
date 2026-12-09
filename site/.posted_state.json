@@ -2493,15 +2493,16 @@
     "baebecd5c441ea59a061abc36f2bf6893d83e989a9d42f9bf906df64382ad0ef",
     "2fac603a6ff2a38cbb29de96d4d409e1c54fd5cb94d582832a37e26d72107dcf",
     "2ffd43e04c85d53e27b39e647ac305fcfb927df97b04e35d0934886a73dfa57f",
-    "42b10bcea54ce6607704800c08913bbe871aed149f80538a417b7815f5425540"
+    "42b10bcea54ce6607704800c08913bbe871aed149f80538a417b7815f5425540",
+    "56ebaac7962a6242f3cd6c65ae13f87b136cc6174342306c6cb747749fb06aa9",
+    "dbabe6efdb957b461e38a1929fb472937b041760f41b541ec2bd88e1c3b60516",
+    "bce734dedded229eb78d7a75eab6ebff1fa806eb97abb51eafc561915fbdb00b",
+    "316bc6c9f2f3f0befb266889958de9a0348d3ee60f745155d766a6bc02439428",
+    "7ab74cd0c9c428efee201418f67e041c731823c290c7d9f5e2739e214fcc9b5a",
+    "c1892ef1eaabffa514c45764bf0e39637f93307171d3a6541062ee8dfe622ec4",
+    "5269b1c74615afae99da71a9621fb0c17c6e8a89cc24354fc9fc37c034388f19"
   ],
   "titles": [
-    "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
-    "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
-    "The GI Joe Movie Reboot Officially Casts Its Duke",
-    "NSA weighing restrictions on AI-powered cryptography work",
-    "British Independent Film Awards: Clio Barnard’s ‘I See Buildings Fall Like Lightning’ Takes Best Film — Full Winners List",
-    "Devotees observe Bala Chaturdashi with ritual seed scattering at Pashupatinath",
     "Final Fantasy Officially Returns to Midgar in New 2027 Release",
     "A Greener Anatahan",
     "Roscoe’s House Of Chicken And Waffles Shuts Its Doors",
@@ -2795,21 +2796,27 @@
     "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
     "There’s Now A Way To Play GTA 6 Without A Game Console",
     "Microsoft president says AI models converse using \"language\" humans don't understand",
-    "Ferrari boss says controversial EV was launched in wrong colour"
+    "Ferrari boss says controversial EV was launched in wrong colour",
+    "‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom",
+    "Opposition parties to meet President today",
+    "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
+    "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
+    "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 5,
-      "tech": 5,
-      "nepal": 5,
-      "entertainment": 5,
-      "music": 5,
-      "science": 5,
+      "gaming": 6,
+      "tech": 6,
+      "nepal": 6,
+      "entertainment": 6,
+      "music": 6,
+      "science": 6,
       "business": 4
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 50
+    "calls": 51
   }
 }
