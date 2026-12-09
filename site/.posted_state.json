@@ -2465,10 +2465,10 @@
     "503f596734feabb9ba7fc6e588a7e0d06671ce006cffa09866562eed1504f880",
     "176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
     "b1958cec90ed775669acab4494141a4c45aeaa08c7fc2efb85f64cbe2b15897d",
-    "ef5f689388072b62771d3abda5bcde09864bd93895b853647d17ddca256dac26"
+    "ef5f689388072b62771d3abda5bcde09864bd93895b853647d17ddca256dac26",
+    "df6ebe13072f3d78a443a4451e0f766735b29c95fbe3ed244cb126d4c19db233"
   ],
   "titles": [
-    "Leaders of four leftist parties set for 10-day China visit",
     "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
     "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
     "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
@@ -2767,7 +2767,8 @@
     "Chris Brown Settles With Former Housekeeper After $9.5 Million Dog Attack Judgment",
     "Outlook classic users will dodge a 2027 forced migration bullet",
     "Stranger Than Heaven’s Musical Management Sim Is What I’m Most Excited About",
-    "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia"
+    "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+    "Anthropic restricts new Claude AI models over hacking fears"
   ],
   "daily": {
     "2026-12-09": {
@@ -2777,11 +2778,11 @@
       "entertainment": 3,
       "music": 3,
       "science": 3,
-      "business": 2
+      "business": 3
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 21
+    "calls": 22
   }
 }
