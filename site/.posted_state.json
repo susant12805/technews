@@ -2436,15 +2436,16 @@
     "4ca41c97891108902c353157d86a97c58e0cffaa1223453be0ae3888e6e4789c",
     "c951909a91d0af34e1ac4aff4d2dfadab8e95eef7d1cd99c87c840b2a574d8e2",
     "b7aa5b4a163e9daede6250c6ed4a85dfc51e3b4906ebac0b53b491c2d6a273bf",
-    "30316ddf8e1a26e7ec8e170af2523985830a738dc9b096301951a7bd80c23401"
+    "30316ddf8e1a26e7ec8e170af2523985830a738dc9b096301951a7bd80c23401",
+    "44242729c0c83f791ef24d26c29ccb356f0b3de00b26fe5867974eafd416ec68",
+    "12ada3f80b49ab02c4a5ac0adfc27653d78456aa744359352e5d095b62dc73b0",
+    "22a9ed812ca5a105a6c71c42b2b087b85a7800b6163d7b78f44f7362881ac3e8",
+    "d598bf13360b2bb5f94e8ada5108df3c70858d56f6b10b18aa7488c87dd3ecf1",
+    "a6569b71ca882854fef4be8bcbf3e28d681f7e49447b4be00d5424bd8f461927",
+    "1016f9a2b1097407588b4b3535b03fcb83ec4a703bcdfc723eae65ac70065364",
+    "3dc38548930ab9a4bc8acf735588f24f42cfee0a18e1ca403c1151ab7d3a2f47"
   ],
   "titles": [
-    "Ron Perlman Thinks Modern Male Lead Actors Are Too “Ephemeral”: “Now I’m Losing Parts to Timothée Chalamet”",
-    "‘Grand Theft Auto VI: The Album’ Spends Second Week Atop Billboard 200 Chart",
-    "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-    "David Corenswet Addresses His Future as Superman After James Gunn’s DC Exit: I’ll ‘Accept the Call’ If They Decide I’m ‘Who Should Be Doing It’",
-    "Bhurtel’s 90 guides Nepal to 209 against Uganda",
-    "Violent Night 3’s Potential Setting Could Finally Reveal the Franchise’s Biggest Mystery",
     "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
     "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "Luke Grimes Says ‘Marshals’ Was “Very Daunting” Without Kelsey Asbille, Though It Handled Monica’s Death In “Really Beautiful Way”",
@@ -2738,22 +2739,26 @@
     "NASA Selects First Vendors for Space Weather Constellation",
     "Share splits proposed to make Nepal’s expensive stocks more accessible",
     "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+    "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "Where to find bulletproof cars in GTA 6",
+    "Apple’s robot HomeView may launch next year",
+    "Parties differ on single-phase local, provincial elections",
+    "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
+    "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
+    "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat"
   ],
   "daily": {
-    "2026-12-08": {
-      "gaming": 20,
-      "music": 20,
-      "entertainment": 20,
-      "science": 20,
-      "nepal": 20,
-      "business": 11,
-      "tech": 20,
-      "ai": 19
+    "2026-12-09": {
+      "gaming": 1,
+      "tech": 1,
+      "nepal": 1,
+      "entertainment": 1,
+      "music": 1,
+      "science": 1
     }
   },
   "llm": {
-    "date": "2026-12-08",
-    "calls": 200
+    "date": "2026-12-09",
+    "calls": 8
   }
 }
