@@ -2730,10 +2730,12 @@
     "a4c5559d526e7bc4642fb342b27f2213d8f1a566784c0cd5bd409cfdc5f4f5e1",
     "dba091e26113d8868c2484f996acffb65f9e1337756db92c743d86ab43a015d1",
     "470bd3620ab8c57f9f3c63b8fac157408c2572eb8231f3b6a04ad787cd764d4e",
-    "85815928459a5c94ce39653ea5209cddd50d1b075aa467dda16ef21d66fc68b4"
+    "85815928459a5c94ce39653ea5209cddd50d1b075aa467dda16ef21d66fc68b4",
+    "b7ecfa58cc0a1184ce1921be02c0c61c34150b0fdc65bcd8f7e972a052033bb6",
+    "12f8a90463cd95187f489fde6667fd81889b7946a321d901f17a8ad1ce46e5f7",
+    "d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc"
   ],
   "titles": [
-    "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
     "Deuba faction’s NC convention closed session scheduled for Tuesday",
     "UK social media ban for under-16s to start on 26 May",
     "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
@@ -3032,7 +3034,8 @@
     "NASA Invites Media to Artemis III Short Stack Tanking Test",
     "In memoriam: Ragini Upadhyay 1959-2026",
     "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-    "Federal Reserve hikes US interest rate and signals further rise likely in 2027"
+    "Federal Reserve hikes US interest rate and signals further rise likely in 2027",
+    "World Mechanics launches with $30 million to peer inside the AI that powers robots"
   ],
   "daily": {
     "2026-12-09": {
@@ -3043,11 +3046,11 @@
       "music": 19,
       "science": 19,
       "business": 15,
-      "ai": 14
+      "ai": 15
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 186
+    "calls": 187
   }
 }

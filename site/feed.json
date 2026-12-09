@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T21:05:36.095595+00:00",
+  "updated": "2026-12-09T21:20:39.123487+00:00",
   "posts": [
+    {
+      "id": "12f8a90463cd95187f489fde6667fd81889b7946a321d901f17a8ad1ce46e5f7",
+      "created_at": "2026-12-09T21:20:39.123487+00:00",
+      "category": "ai",
+      "headline": "World Mechanics Launches With $30 Million to Study AI Neural Networks",
+      "summary": "A neolab named World Mechanics has launched with $30 million in funding. The company aims to explore neural networks to understand how generative AI comprehends the physical world.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=12f8a90463cd95187f489fde6667fd81889b7946a321d901f17a8ad1ce46e5f7",
+      "headline_ne": "रोबोटको एआई अध्ययन गर्न वल्ड मेकानिक्स ३ करोड डलरसहित सार्वजनिक",
+      "summary_ne": "वल्र्ड मेकानिक्स नामक नयाँ ल्याब ३ करोड डलरको लगानीसहित सार्वजनिक भएको छ। यस कम्पनीले जेनेरेटिभ एआईले भौतिक संसारलाई कसरी बुझ्छ भन्ने  बुझ्नका लागि न्यूरल नेटवर्कहरूको गहिरो अध्ययन गर्नेछ।",
+      "source_title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dba091e26113d8868c2484f996acffb65f9e1337756db92c743d86ab43a015d1",
       "created_at": "2026-12-09T21:05:36.095595+00:00",
@@ -2407,23 +2423,6 @@
       "headline_ne": "ब्याड बन्नीले ट्रम्पको ह्वाइट हाउसको आलोचना गरे: ‘उनीहरूले अमेरिकी सरकारलाई… एउटा फिंग कमेडी शो बनाएका छन्’",
       "summary_ne": "ह्वाइट हाउसले आप्रवासन तथा सीमा शुल्क प्रवर्तन (ICE) को पक्षमा बनाइएको टिकटक भिडियोमा आफ्नो गीत «ला मुदान्जा» प्रयोग गरेको विषयमा कुरा गर्दै उक्त हिटमेकरले सो टिप्पणी गरेका हुन्।",
       "hot_since": "2026-12-09T14:50:27.494344+00:00"
-    },
-    {
-      "id": "6f24d683dcb6e5580bfa99fe4b3b07199ea781967185b4f538ad6a139455ce67",
-      "created_at": "2026-12-08T21:50:56.949674+00:00",
-      "category": "gaming",
-      "headline": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
-      "summary": "A sequel to Back 4 Blood , neatly titled Back 4 Blood 2, appears to have leaked. A listing of an upcoming closed beta test for the game popped up on Steam, suggesting an impending release. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
-      "image": "https://assetsio.gnwcdn.com/back-4-blood-crossplay-how-to-invite-friends-create-matches-8035-1634177260300.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6f24d683dcb6e5580bfa99fe4b3b07199ea781967185b4f538ad6a139455ce67",
-      "source_title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-08T21:50:56.949674+00:00",
-      "headline_ne": "ब्याक फोर ब्लड २ वास्तविक देखिन्छ, स्टीममा बन्द बिटाको प्रमाण भेटियो",
-      "summary_ne": "ब्याक फोर ब्लडको सिक्वेल, जसलाई ब्याक फोर ब्लड २ नाम दिइएको छ, लिक भएको देखिन्छ। स्टीममा यस खेलको आगामी बन्द बिटा परीक्षणको सूची देखिएको छ, जसले छिट्टै रिलिज हुने संकेत गर्छ। थप पढ्नुहोस्"
     }
   ]
 }
