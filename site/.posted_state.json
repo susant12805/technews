@@ -2540,7 +2540,8 @@
     "24751e47dc43c5ed7cca6fabe34595919f91e71595ae0afb43d319fa626d35f1",
     "d5e73bf5b613f3d3c9b8b7dbff373ce30d2ed672e8a58601873a555f8317d8e3",
     "b9c4aababc44790b29b1ddba011c1a4ffee635c561c72fc37289c7c7971649ab",
-    "a6f51ff134fdec0d2748830d549520ab3f2e9e0709b31e05d2c7af7534be3b07"
+    "a6f51ff134fdec0d2748830d549520ab3f2e9e0709b31e05d2c7af7534be3b07",
+    "83e8dd027039c1f9347f75cc824e9b259a04bd06ceb31143ed852879b5bc2a9c"
   ],
   "titles": [
     "We can now hack cells’ secret control panel to fight disease in a whole new way",
@@ -2857,6 +2858,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 81
+    "calls": 82
   }
 }
