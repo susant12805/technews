@@ -2742,10 +2742,12 @@
     "9828fffcb5442a46093a3668873aff973a5b6e4fe8230a067d85f9f54b711703",
     "74bddc19c6250c6a6e0dbafeec96bf6be14d67dd9a263f47ef3fc1b15806da60",
     "4cb1fc83b963828271b801477d24ff092848eba9c18249cf0bb291a2b5bf9352",
-    "2284368f8298f059b0434afcdb0f223f91e4559d8815eb134e86d5a8e268cb80"
+    "2284368f8298f059b0434afcdb0f223f91e4559d8815eb134e86d5a8e268cb80",
+    "d9f63f834e6821935c5875f4c8771198be7c30a634d7a352bb8a99edd1fc8e1d",
+    "f077a696d1648fe989829e6ca4a6e972de93ad55ecdf4dc530059fb8721d2ee5",
+    "943c5e21e1fbae6d511cbc25ffaaa4ffcab988ef70a387e1587c0a28235aabd2"
   ],
   "titles": [
-    "Someone Hid An Anti-AI Speech In Ubisoft’s New Rayman Game: ‘Devs Are People And Without Devs There Are No Games’",
     "The White Lotus’s Final Season Might Feature an “All-Stars” Cast",
     "‘Culinary Class Wars’ Season 3 Swaps Solo Chefs for Restaurant Teams, Sets January Premiere on Netflix",
     "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
@@ -3044,7 +3046,8 @@
     "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
     "Twin Peaks Game Made in Partnership with David Lynch Estate in the Works",
     "Five questions Nepal should ask before data centres become a national pledge",
-    "NASA’s Chandra Confirms Record-Breaking Black Hole Pair"
+    "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+    "Nvidia has reduced CEO Jensen Huang’s salary to $1"
   ],
   "daily": {
     "2026-12-09": {
@@ -3055,7 +3058,7 @@
       "music": 20,
       "science": 20,
       "business": 15,
-      "ai": 15
+      "ai": 16
     }
   },
   "llm": {
