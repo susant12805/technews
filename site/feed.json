@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T17:20:39.108096+00:00",
+  "updated": "2026-12-09T17:25:28.173817+00:00",
   "posts": [
+    {
+      "id": "505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e",
+      "created_at": "2026-12-09T17:25:28.173817+00:00",
+      "category": "business",
+      "headline": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+      "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e",
+      "source_title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
       "created_at": "2026-12-09T17:20:39.108096+00:00",
@@ -2416,22 +2430,6 @@
       "headline_ne": "क्यान्भाले प्लेटफर्मभरि डिजाइन गर्न नयाँ एआई एजेन्ट कोरा सार्वजनिक गर्‍यो",
       "summary_ne": "क्यान्भाले आफ्नो सम्पूर्ण प्लेटफर्ममा काम गर्ने कोरा नामक नयाँ एआई एजेन्ट ल्याएको छ। यो उपकरणले प्रस्तुतीकरण, कागजात, वेबसाइट, भिडियो र सामाजिक सञ्जालका पोस्टहरू कुशलतापूर्वक सिर्जना गर्न क्यान्भाको क्रिएटिभ सुइट प्रयोग गर्दछ।",
       "source_title": "Canva’s new AI agent can design across its entire platform",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086",
-      "created_at": "2026-12-08T17:55:41.765993+00:00",
-      "category": "tech",
-      "headline": "AI Chip Shortage Will Increase New Car Prices by 2027",
-      "summary": "A memory chip shortage driven by artificial intelligence will add $300 to the price of new cars by 2027. Car buyers should prepare to pay the increased cost as the shortage impacts the automotive industry.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086",
-      "headline_ne": "AI चिप अभावले सन् २०२७ सम्ममा नयाँ कारको मूल्य बढाउने",
-      "summary_ne": "कृत्रिम बौद्धिकताका कारण उत्पन्न मेमोरी चिपको अभावले सन् २०२७ सम्ममा नयाँ कारको मूल्यमा ३०० डलर थपिनेछ। मोटर वाहन उद्योग प्रभावित हुने भएकाले कार खरिदकर्ताहरूले बढेको मूल्य तिर्न तयारी गर्नुपर्नेछ।",
-      "source_title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
       "trend": 0,
       "hot": false
     }

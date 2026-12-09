@@ -2663,10 +2663,10 @@
     "c7fa38a917f05d7152aced81b5ac00187d171076588b7cfec351f0b22140667b",
     "0d0819e99f43e28b1de7794d12ef3e8afd5fcb6f43aa7ec2ac27db5943cc35e7",
     "25520548b30f01aca935cd936306dad87717015a93ec615fd1586121702697a8",
-    "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d"
+    "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
+    "505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e"
   ],
   "titles": [
-    "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
     "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
     "When did humans first start collecting souvenirs and mementoes?",
     "Xbox now lets you sign-in with a Google or Apple account",
@@ -2965,7 +2965,8 @@
     "D4vd Lawsuit Dropped as Celeste Rivas Hernandez’s Parents Will ‘Focus Solely’ on Murder Case",
     "UML’s Koshi committee tells chief minister Hikmat Karki to step down",
     "Jimmy Kimmel Was ‘Going to Retire’ Seven Years Ago but Stayed Partly Due to Donald Trump: ‘I Love Sticking It Up His Ass Every Night’",
-    "Theta. The first foundation model of neural networks"
+    "Theta. The first foundation model of neural networks",
+    "NI numbers stolen in Hargreaves Lansdown cyber attack"
   ],
   "daily": {
     "2026-12-09": {
@@ -2975,12 +2976,12 @@
       "entertainment": 16,
       "music": 16,
       "science": 15,
-      "business": 10,
+      "business": 11,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 153
+    "calls": 154
   }
 }
