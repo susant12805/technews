@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T19:13:07.977771+00:00",
+  "updated": "2026-12-09T19:16:56.499091+00:00",
   "posts": [
+    {
+      "id": "8e7adc64f146910bf5dc03fd504926ee52502b4f852654bed7f70c263961c321",
+      "created_at": "2026-12-09T19:16:56.499091+00:00",
+      "category": "business",
+      "headline": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8e7adc64f146910bf5dc03fd504926ee52502b4f852654bed7f70c263961c321",
+      "source_title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cb47a0395a2aefc6a6f313d568d67c777a3948b8d608f0aa6053b66fa5dccaab",
       "created_at": "2026-12-09T19:13:07.977771+00:00",
@@ -2415,23 +2429,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-08T19:25:23.855444+00:00"
-    },
-    {
-      "id": "33e1b4fbf890031520593ec4367ed6d34413b1f5c55ea31a473bc3cc7c30ed11",
-      "created_at": "2026-12-08T19:15:33.722286+00:00",
-      "category": "entertainment",
-      "headline": "Vevo Music Video Service To Shut Down In Early 2027",
-      "summary": "Digital music video company Vevo will be ceasing its operations in early 2027, its board of directors announced Tuesday in a press release. “Vevo will wind down operations, with a phased transition of sales and video operations taking place through the first quarter of 2027,”…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/vevo-music-video-service-shutting-down-1237244369/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-124227580.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=33e1b4fbf890031520593ec4367ed6d34413b1f5c55ea31a473bc3cc7c30ed11",
-      "source_title": "Vevo Music Video Service To Shut Down In Early 2027",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-08T19:15:33.722286+00:00",
-      "headline_ne": "भिभो म्युजिक भिडियो सेवा सन् २०२७ को सुरुमा बन्द हुने",
-      "summary_ne": "डिजिटल म्युजिक भिडियो कम्पनी भिभोले सन् २०२७ को सुरुमा आफ्नो सञ्चालन बन्द गर्ने भएको छ। बोर्ड अफ डाइरेक्टर्सले मंगलबार एक प्रेस विज्ञप्ति जारी गर्दै यो जानकारी दिएको हो। \"भिभोले आफ्नो कारोबार बन्द गर्नेछ, जसमा सन् २०२७ को पहिलो त्रैमासिकसम्म बिक्री र भिडियो सञ्चालनको चरणबद्ध हस्तान्तरण हुनेछ,\" विज्ञप्तिमा भनिएको छ।"
     }
   ]
 }
