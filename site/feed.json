@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T17:46:00.544740+00:00",
+  "updated": "2026-12-09T17:50:27.341422+00:00",
   "posts": [
+    {
+      "id": "a57efec6a1e75b08204aaf59f03e3b0d2993d5f5504192ba6a6af2728eeabcef",
+      "created_at": "2026-12-09T17:50:27.341422+00:00",
+      "category": "ai",
+      "headline": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a57efec6a1e75b08204aaf59f03e3b0d2993d5f5504192ba6a6af2728eeabcef",
+      "source_title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd",
       "created_at": "2026-12-09T17:46:00.544740+00:00",
@@ -1261,10 +1275,11 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=7ab74cd0c9c428efee201418f67e041c731823c290c7d9f5e2739e214fcc9b5a",
       "source_title": "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "के 'ग्रैंड थेफ्ट अटो सिक्स' को यो मिसनले डिडीको मजाक उडाएको हो?",
-      "summary_ne": "यो लोकप्रिय भिडियो गेम फ्रेन्चाइजी वर्षौंदेखि वास्तविक जीवनका पप संस्कृतिसम्बन्धी घटनाहरूको व्यङ्ग्य गर्नका लागि चिनिंदै आएको छ।"
+      "summary_ne": "यो लोकप्रिय भिडियो गेम फ्रेन्चाइजी वर्षौंदेखि वास्तविक जीवनका पप संस्कृतिसम्बन्धी घटनाहरूको व्यङ्ग्य गर्नका लागि चिनिंदै आएको छ।",
+      "hot_since": "2026-12-09T17:50:24.387645+00:00"
     },
     {
       "id": "bce734dedded229eb78d7a75eab6ebff1fa806eb97abb51eafc561915fbdb00b",
@@ -2418,23 +2433,6 @@
       "source_title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
-      "created_at": "2026-12-08T18:00:52.841401+00:00",
-      "category": "ai",
-      "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
-      "source_title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-08T21:10:22.579497+00:00",
-      "headline_ne": "कर्मचारी कटौती र सुस्त वृद्धिको बीच क्यान्भाले ल्यायो नयाँ एआई सहायक 'कोरा'",
-      "summary_ne": "वृद्धिदर सुस्त भएपछि क्यान्भाले आफ्नो 'कोरा' सहायकमार्फत थप प्रयोगकर्ताहरू आकर्षित गर्ने अपेक्षा गरेको छ।"
     }
   ]
 }
