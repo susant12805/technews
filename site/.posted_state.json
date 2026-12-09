@@ -2693,15 +2693,17 @@
     "c10c86595addf0600ab764d6aea2c26e8f180d70dbda86d0579f959f241482dd",
     "cb47a0395a2aefc6a6f313d568d67c777a3948b8d608f0aa6053b66fa5dccaab",
     "87893f5bf88122dda442b1b43b018524d4b22effddfc8b0b7c4d31e7051c3b28",
-    "8e7adc64f146910bf5dc03fd504926ee52502b4f852654bed7f70c263961c321"
+    "8e7adc64f146910bf5dc03fd504926ee52502b4f852654bed7f70c263961c321",
+    "1882f5e28251b1c93ffef1602e4615522501b894aa858c7563025b57776b941d",
+    "617d0e3382b030b0cc8a5432807f1962aff31853534d0c348db7a465cdee16b1",
+    "ba095bb78bc58613b73491401b401deab677e1d177641f6dad1e6bbb34dd409e",
+    "5fce2f7a53b5dfea57f678bd03f396fc8febe25dae1c4fe7e0f994e4bac32383",
+    "efde95b85116903f0cb4b4b21c6c5ed15f44bc2d61c5716dc53c9d26ce64b693",
+    "8b9d9275a427f079bc4aa4a71ef268001d56b58eb8a157e2b521f93e82c5aa0d",
+    "3e42b52a226e78af6b1ad9a14856156baaf6bd5ab80a1b6e29dcad91d898a28c",
+    "0d72d815dfe4a531f249c57576f6ea9f4af6e6fd6391cc0c80593b46b1b93f9c"
   ],
   "titles": [
-    "Nepali scientist cited for flood research",
-    "Suno wants to redefine what counts as AI-generated music with new label",
-    "CBS Orders ‘Sheriff Country’ Spinoff ‘Edgewater Medical’ Starring Noah Reid & ‘Strike Force’ Starring Jesse Lee Soffer For 2027-28 Season",
-    "underscores Announces 2027 North American Tour, Including Rescheduled Charli xcx Dates",
-    "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-    "Preparations for Infrastructure Investment Conference near final stage",
     "The Roman space telescope has released astounding first images",
     "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
     "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
@@ -2995,22 +2997,28 @@
     "Fruit fly maggots may be a vital part of wine-making",
     "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
     "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-    "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months"
+    "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
+    "Here are our PS Plus Premium and Extra games for December",
+    "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
+    "A Colorful View from the International Space Station",
+    "Pakistan media lives in foreign affairs bubble, sidelines domestic issues",
+    "Claude’s new explore page will let you find artifacts created by your colleagues"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 17,
-      "tech": 17,
-      "nepal": 17,
+      "gaming": 18,
+      "tech": 18,
+      "nepal": 18,
       "entertainment": 18,
-      "music": 17,
-      "science": 17,
+      "music": 18,
+      "science": 18,
       "business": 14,
-      "ai": 10
+      "ai": 11
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 170
+    "calls": 171
   }
 }
