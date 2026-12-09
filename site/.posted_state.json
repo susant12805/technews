@@ -2467,15 +2467,15 @@
     "b1958cec90ed775669acab4494141a4c45aeaa08c7fc2efb85f64cbe2b15897d",
     "ef5f689388072b62771d3abda5bcde09864bd93895b853647d17ddca256dac26",
     "df6ebe13072f3d78a443a4451e0f766735b29c95fbe3ed244cb126d4c19db233",
-    "076e31594d4c44b1f4787e9faf54977ebf2ebbea95b00867154ee2ce201f7468"
+    "076e31594d4c44b1f4787e9faf54977ebf2ebbea95b00867154ee2ce201f7468",
+    "0816caa5523ce6c27611fb2bba4ba50216053275083ac88f1cc22b7106ed9ce0",
+    "1f658216e71d94ed4d23d09a29b6be5078eba6149ced2c2fbf5ffdcfa8c84e5c",
+    "c065b1239f22ca6f3462faa1fc452fb281bfdb9bc7d516589de849184e039cac",
+    "e078d379d3ae7307cdb6e676f374442b8bbb72ef712836c9bf376e6c5e84b56c",
+    "4acdb213f4a55837682f43ac6519a47654e9f83498b16ef4e9ec67a596e12529",
+    "308536433cc39c4a4c95bf1ef3ed4429ad760ebc3d5c6e53d61d766c9338a4da"
   ],
   "titles": [
-    "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
-    "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
-    "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026",
-    "10th National Games: 11 sports events scheduled for today",
-    "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-    "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
     "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
     "Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond Villain",
     "They found their loved ones’ remains. Now families wonder where to perform the last rites",
@@ -2769,21 +2769,27 @@
     "Outlook classic users will dodge a 2027 forced migration bullet",
     "Stranger Than Heaven’s Musical Management Sim Is What I’m Most Excited About",
     "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
-    "Anthropic restricts new Claude AI models over hacking fears"
+    "Anthropic restricts new Claude AI models over hacking fears",
+    "Maggie Gyllenhaal Speaks Out on ‘The Bride’ Flop and the Director Who Texted Her After It Became a ‘Spectacular Financial Failure’ to Say: ‘You’re a Motherf—ing Director’",
+    "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
+    "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
+    "A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’ With Drake, 2 Chainz & Kendrick Lamar",
+    "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 3,
-      "tech": 3,
-      "nepal": 3,
-      "entertainment": 3,
-      "music": 3,
-      "science": 3,
+      "gaming": 4,
+      "tech": 4,
+      "nepal": 4,
+      "entertainment": 4,
+      "music": 4,
+      "science": 4,
       "business": 3
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 30
+    "calls": 31
   }
 }
