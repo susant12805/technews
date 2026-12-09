@@ -2551,10 +2551,12 @@
     "041507331f8913f79650cf9950f47053816e06ed0e4d40e979792470668d6fc5",
     "1cbaa0020c84e0d0c98dd253e9605505f36eb8da075382e92f9bf15589120c32",
     "dbf4c12a0b2aeedfbd90cce94829a4c374c0bbe200b1a61a9f0758be14f5fbd0",
-    "c53f5672a9cfe44a7043a9bf946e72a943982179f498b4762ed4becf85a44ad5"
+    "c53f5672a9cfe44a7043a9bf946e72a943982179f498b4762ed4becf85a44ad5",
+    "c051341cba2b9369635c2c92821e82138b671c106339ce38a8a5d1a9d68ca911",
+    "e9c4246cdb0aca033c72f465adb0e51e998a9bf7378ccb8e5f5237431d3fc89e",
+    "b0257acb4698f709a92e9d30e07d4aba55bba7f126bfe47239a703c5e4026a79"
   ],
   "titles": [
-    "Backstreet Boys Announce 17th Residency Show as Part of The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
     "OpenAI boss says US government wants closer ties with AI firms over security risks",
     "OpenAI’s chief scientist: “We must establish a stopping point”",
     "Fire Emblem: Fortune's Weave gets its second bit of Expansion Pass content - and a free update which lets you play as a classic series character - next week",
@@ -2853,7 +2855,8 @@
     "Two killed, more than 44 injured in bus accident in Arghakhanchi",
     "‘Scream 8’: Isabel May Is Coming Back; Vanessa & Joseph Winter Directing With Guy Busick Writing",
     "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
-    "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More"
+    "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More",
+    "We are closer than ever to building synthetic life"
   ],
   "daily": {
     "2026-12-09": {
@@ -2862,12 +2865,12 @@
       "nepal": 10,
       "entertainment": 10,
       "music": 10,
-      "science": 8,
+      "science": 9,
       "business": 5
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 91
+    "calls": 92
   }
 }
