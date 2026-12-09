@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T17:25:28.173817+00:00",
+  "updated": "2026-12-09T17:40:47.098746+00:00",
   "posts": [
+    {
+      "id": "e929e47aa70bb7580f541c1fe94fd1ab157923adcab248a583258b23fa57c45e",
+      "created_at": "2026-12-09T17:40:47.098746+00:00",
+      "category": "science",
+      "headline": "NASA’s Europa Clipper Captures Earth Images During Gravity Assist",
+      "summary": "NASA's Europa Clipper spacecraft captured images of Earth during a December 3 flyby. The spacecraft used Earth's gravity to gain a speed boost on its journey toward Jupiter's icy moon, Europa, where it is scheduled to arrive in April 2030.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=1600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e929e47aa70bb7580f541c1fe94fd1ab157923adcab248a583258b23fa57c45e",
+      "headline_ne": "नासाको युरापा क्लिपरले गुरुत्वाकर्षण सहायताको क्रममा पृथ्वीको तस्बिर खिँचल",
+      "summary_ne": "नासाको युरापा क्लिपर अन्तरिक्षयानले डिसेम्बर ३ मा पृथ्वी नजिकैबाट उडान भर्ने क्रममा पृथ्वीको तस्बिरहरू कैद गरेको छ। यस अन्तरिक्षयानले सन् २०३० को अप्रिलमा बृहस्पति ग्रहमा पुग्नुअघि गति प्राप्त गर्न पृथ्वीको गुरुत्वाकर्षणको प्रयोग गरेको हो।",
+      "source_title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e",
       "created_at": "2026-12-09T17:25:28.173817+00:00",
@@ -2419,22 +2435,6 @@
       "hot": false,
       "headline_ne": "कृत्रिम हाइबरनेसनले छारेरोग रोक्न मस्तिष्कलाई ‘रिबुट’ गर्न सक्ने",
       "summary_ne": "मस्तिष्कको क्षतिले वयस्क अवस्थामा छारेरोग उत्पन्न गराउन सक्छ, तर मुसामा गरिएको एक अध्ययनले हाइबरनेसन (शीतनिद्रा) गराउँदा यो अवस्था रोक्न सकिने देखाएको छ। यसले भविष्यमा मानिसहरूमा पनि यो तरिकाले काम गर्न सक्ने आशा जगाएको छ।"
-    },
-    {
-      "id": "0984068ac1884449b26887ff164d505d4d8dabe54ea0961fe7696f6582f70307",
-      "created_at": "2026-12-08T18:00:52.685073+00:00",
-      "category": "tech",
-      "headline": "Canva launches Cora, a new AI agent for cross-platform design",
-      "summary": "Canva has introduced a new AI agent named Cora that operates across its entire platform. The tool is designed to utilize Canva's creative suite to efficiently generate presentations, documents, websites, videos, and social media posts.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0984068ac1884449b26887ff164d505d4d8dabe54ea0961fe7696f6582f70307",
-      "headline_ne": "क्यान्भाले प्लेटफर्मभरि डिजाइन गर्न नयाँ एआई एजेन्ट कोरा सार्वजनिक गर्‍यो",
-      "summary_ne": "क्यान्भाले आफ्नो सम्पूर्ण प्लेटफर्ममा काम गर्ने कोरा नामक नयाँ एआई एजेन्ट ल्याएको छ। यो उपकरणले प्रस्तुतीकरण, कागजात, वेबसाइट, भिडियो र सामाजिक सञ्जालका पोस्टहरू कुशलतापूर्वक सिर्जना गर्न क्यान्भाको क्रिएटिभ सुइट प्रयोग गर्दछ।",
-      "source_title": "Canva’s new AI agent can design across its entire platform",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
