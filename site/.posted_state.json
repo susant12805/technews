@@ -2676,15 +2676,16 @@
     "30f4ce2b7a6f18021d7aaca34996359d734c6f17676d57c8a8a0b9f0cba8a9df",
     "950040acbfd67d66cc3ebb4008af4097324a173a0439f54f144871b3d9482c24",
     "0c4f60e8a6166defb0a9b3237c049012c9d5d5bfb88435883bcf0743b5c45897",
-    "491c6f112b1b0b9fe1207e9d5f4083a204d32f9170a4255d1e3faa9499d28eb3"
+    "491c6f112b1b0b9fe1207e9d5f4083a204d32f9170a4255d1e3faa9499d28eb3",
+    "53007368dbebbf31e3d26b15fecea666b61e3be9e54a12e6294c791f0bf4b42a",
+    "5ee67c8e5d9ce69b3b822192e2194996ed44260a582e015f75fa1c1a13b469cd",
+    "b9e09f93b3e03c7e2c55884dee69c72401b44d46a889a09e4c646a2e56b5e656",
+    "d5a5f6463b41be277570186b986f531293f617f2d278c4abc6d3dd32f2fe9d03",
+    "cbeee56520199abfcdd35dd95ef5f255a8ddd7c780cb7aae3ae87b8d65786b6d",
+    "dfac57f3c55fdf798bdcdd1f9723a78eae4dacaa1e1e88659e38f834908dd4cc",
+    "a6fbbe58dcb323ad6a69e8e0bb4939d5f6e159cebac00c2a4bccd8b0cd57eac3"
   ],
   "titles": [
-    "‘The Sopranos’ Remastered: HBO Max Now Streaming Iconic Series in 4K Ultra HD",
-    "Katy Perry No Longer Under Investigation for Alleged Sexual Assault of Ruby Rose",
-    "Marvel Says There Was No AI Used In Avengers: Doomsday, But That Might Change For Future MCU Projects",
-    "Law Minister Gautam, Indian Ambassador Dalela hold meeting",
-    "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-    "AI’s cryptography scare exposed a communication problem that isn’t going away",
     "Banksy tribute to Michael Caine appears in London",
     "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
     "Jack White Adds 2027 Tour Dates",
@@ -2978,22 +2979,28 @@
     "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
     "Businesses told to patch systems over vulnerability in Microsoft software",
     "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
+    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "Role-Playing Game Platform Hidden Door Launches New Narrative World Model to Ease Entertainment Studios’ IP Integrations (EXCLUSIVE)",
+    "Big Walk Fans Are Getting a New Co-Op Horror Game That Turns Fishing Into a Nightmare",
+    "The transition to post-quantum cryptography is urgent but confusing",
+    "Sienna Spiro Is First Performer Confirmed for 2027 Brit Awards: ‘I’m Absolutely Thrilled!’",
+    "Opposition parties demand parliament session immediately after investment summit",
+    "Fruit fly maggots may be a vital part of wine-making"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 16,
-      "tech": 16,
-      "nepal": 16,
-      "entertainment": 16,
-      "music": 16,
-      "science": 16,
+      "gaming": 17,
+      "tech": 17,
+      "nepal": 17,
+      "entertainment": 17,
+      "music": 17,
+      "science": 17,
       "business": 12,
       "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 160
+    "calls": 161
   }
 }
