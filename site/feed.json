@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T17:40:47.098746+00:00",
+  "updated": "2026-12-09T17:46:00.544740+00:00",
   "posts": [
+    {
+      "id": "099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd",
+      "created_at": "2026-12-09T17:46:00.544740+00:00",
+      "category": "business",
+      "headline": "Businesses Urged to Patch Systems Over Microsoft Vulnerability",
+      "summary": "The NCSC is warning businesses to patch their systems due to a software vulnerability in Microsoft. According to the NCSC, the weakness could allow malicious actors to remotely execute code on a computer.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd",
+      "headline_ne": "माइक्रोसफ्ट सफ्टवेयरमा त्रुटि देखिएपछि व्यवसायहरूलाई प्रणाली प्याच गर्न आग्रह",
+      "summary_ne": "एनसीएससीले माइक्रोसफ्टको सफ्टवेयरमा रहेको कमजोरीका कारण व्यवसायहरूलाई आफ्नो प्रणाली प्याच गर्न चेतावनी दिएको छ। एनसीएससीका अनुसार यो कमजोरीले दुर्भावनापूर्ण व्यक्तिहरूलाई कम्प्युटरमा रिमोट मार्फत कोड कार्यान्वयन गर्न अनुमति दिन सक्छ।",
+      "source_title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e929e47aa70bb7580f541c1fe94fd1ab157923adcab248a583258b23fa57c45e",
       "created_at": "2026-12-09T17:40:47.098746+00:00",
@@ -2419,22 +2435,6 @@
       "hot_since": "2026-12-08T21:10:22.579497+00:00",
       "headline_ne": "कर्मचारी कटौती र सुस्त वृद्धिको बीच क्यान्भाले ल्यायो नयाँ एआई सहायक 'कोरा'",
       "summary_ne": "वृद्धिदर सुस्त भएपछि क्यान्भाले आफ्नो 'कोरा' सहायकमार्फत थप प्रयोगकर्ताहरू आकर्षित गर्ने अपेक्षा गरेको छ।"
-    },
-    {
-      "id": "5ba4485942eec35040466dc23c9e0761841bf9ec71df9e78738a0f02adc58d18",
-      "created_at": "2026-12-08T18:00:52.686942+00:00",
-      "category": "science",
-      "headline": "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
-      "summary": "Brain damage can cause epilepsy to emerge in adulthood, but a study in mice suggests that inducing hibernation can prevent the condition, raising hopes that this approach may one day work in people",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323524628_c4fb4a.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5ba4485942eec35040466dc23c9e0761841bf9ec71df9e78738a0f02adc58d18",
-      "source_title": "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कृत्रिम हाइबरनेसनले छारेरोग रोक्न मस्तिष्कलाई ‘रिबुट’ गर्न सक्ने",
-      "summary_ne": "मस्तिष्कको क्षतिले वयस्क अवस्थामा छारेरोग उत्पन्न गराउन सक्छ, तर मुसामा गरिएको एक अध्ययनले हाइबरनेसन (शीतनिद्रा) गराउँदा यो अवस्था रोक्न सकिने देखाएको छ। यसले भविष्यमा मानिसहरूमा पनि यो तरिकाले काम गर्न सक्ने आशा जगाएको छ।"
     }
   ]
 }

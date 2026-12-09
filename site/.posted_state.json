@@ -2667,10 +2667,12 @@
     "505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e",
     "b473c9a593dac8e43d1f0eecb7b86056f5dec13d64bc405372aaee7b484a1b1d",
     "86d6d1d514ab8916a72618113fe703015423c669a07dcc4060b56e39fd9ca684",
-    "e929e47aa70bb7580f541c1fe94fd1ab157923adcab248a583258b23fa57c45e"
+    "e929e47aa70bb7580f541c1fe94fd1ab157923adcab248a583258b23fa57c45e",
+    "7c45a61bb696dd5a0f61f7f4fbd29b356d56803357d794fa4c2ca35c10eee215",
+    "099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd",
+    "a72c64a8a4c4b4e74d673dc37ac49d53f7fc61e6cdd40de83eb4f6c6a09fe38e"
   ],
   "titles": [
-    "When did humans first start collecting souvenirs and mementoes?",
     "Xbox now lets you sign-in with a Google or Apple account",
     "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
     "‘The Sopranos’ Remastered: HBO Max Now Streaming Iconic Series in 4K Ultra HD",
@@ -2969,7 +2971,8 @@
     "Jimmy Kimmel Was ‘Going to Retire’ Seven Years Ago but Stayed Partly Due to Donald Trump: ‘I Love Sticking It Up His Ass Every Night’",
     "Theta. The first foundation model of neural networks",
     "NI numbers stolen in Hargreaves Lansdown cyber attack",
-    "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon"
+    "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+    "Businesses told to patch systems over vulnerability in Microsoft software"
   ],
   "daily": {
     "2026-12-09": {
@@ -2979,12 +2982,12 @@
       "entertainment": 16,
       "music": 16,
       "science": 16,
-      "business": 11,
+      "business": 12,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 156
+    "calls": 157
   }
 }
