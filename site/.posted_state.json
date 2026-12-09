@@ -2664,7 +2664,8 @@
     "0d0819e99f43e28b1de7794d12ef3e8afd5fcb6f43aa7ec2ac27db5943cc35e7",
     "25520548b30f01aca935cd936306dad87717015a93ec615fd1586121702697a8",
     "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
-    "505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e"
+    "505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e",
+    "b473c9a593dac8e43d1f0eecb7b86056f5dec13d64bc405372aaee7b484a1b1d"
   ],
   "titles": [
     "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
@@ -2982,6 +2983,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 154
+    "calls": 155
   }
 }
