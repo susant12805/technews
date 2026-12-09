@@ -2535,13 +2535,14 @@
     "387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072",
     "993efe3ff1a6cdc52762969c357b8fd45b4f77cd221a99e160e71636a9389f54",
     "d49bafe92f8deb213fae1067acd880783e370432186cea3381a2f15dcc862239",
-    "4bd011792c5f09e676d6a454a99d923454092dd718a259806e9bf8c2310a6300"
+    "4bd011792c5f09e676d6a454a99d923454092dd718a259806e9bf8c2310a6300",
+    "40a53ab7da01198daf111dcf7f2c4970224d00a99bb3a9cb7c907018a44c7a43",
+    "24751e47dc43c5ed7cca6fabe34595919f91e71595ae0afb43d319fa626d35f1",
+    "d5e73bf5b613f3d3c9b8b7dbff373ce30d2ed672e8a58601873a555f8317d8e3",
+    "b9c4aababc44790b29b1ddba011c1a4ffee635c561c72fc37289c7c7971649ab",
+    "a6f51ff134fdec0d2748830d549520ab3f2e9e0709b31e05d2c7af7534be3b07"
   ],
   "titles": [
-    "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
-    "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-    "Tax rises force distilleries to change how they work",
-    "Golden Globes Nominations 2027 (Updating Live)",
     "We can now hack cells’ secret control panel to fight disease in a whole new way",
     "Blade Runner 2099 is the best science-fiction show of the year",
     "Spider-Man Faces His Evil Twin in Beyond the Spider-Verse’s Official Trailer",
@@ -2837,21 +2838,25 @@
     "There is growing evidence that the AMOC is already weakening",
     "Is It Just Me Or Does The Fallout Shelter Reality Show Look Kinda Scripted?",
     "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video",
-    "JCB boss called before MPs over claims its diggers are being sold to Russia"
+    "JCB boss called before MPs over claims its diggers are being sold to Russia",
+    "Senator John Kennedy Thought ‘SNL’ Impersonation “Was Fine” But Would’ve Preferred Brad Pitt, Denzel Washington Or Jeff Bridges",
+    "Book on ‘Nepal’s US$100 Billion Economy’ launched",
+    "Netflix's New Military Thriller Officially Becomes Massive Streaming Hit Against All Odds",
+    "Michael Harrison Appointed President of Asia Touring For AEG Presents"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 8,
+      "gaming": 9,
       "tech": 8,
-      "nepal": 8,
-      "entertainment": 8,
-      "music": 8,
+      "nepal": 9,
+      "entertainment": 9,
+      "music": 9,
       "science": 8,
       "business": 5
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 80
+    "calls": 81
   }
 }
