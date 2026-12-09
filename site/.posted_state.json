@@ -2594,7 +2594,8 @@
     "bca5bf63b0e2abb5a0fdc4b83f572047b4127302576a709f33b6c5171d78106f",
     "ca6f96ff8138755d3bead207cf92d271e9c8d968c9ba61b4287ad11b436e2b6e",
     "681e4184c41f340c98be910c1e839d120f78aaca01add87453392d12df929c80",
-    "9c98632c49bc90633ef6c13dd4477fc72968844b10b3ece07a6770bdbae49964"
+    "9c98632c49bc90633ef6c13dd4477fc72968844b10b3ece07a6770bdbae49964",
+    "759dff0001cbc799ba9ffef4c1966b5262fc87d2a7f1ccb16597021bcf2d2352"
   ],
   "titles": [
     "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material",
@@ -2912,6 +2913,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 122
+    "calls": 123
   }
 }
