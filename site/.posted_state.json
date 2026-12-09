@@ -2604,13 +2604,15 @@
     "165959a5dc85f74906177edf8023bdb8e432ef41bf097d48a95953df0bcdfb9a",
     "0b75f7e27d6c3b96ac0be9e5f11e18d06afd0e53259c233e41151202effa24dd",
     "34ea868c5a2e5c0f871e070cade16cafc180b505c00a8a75f8174031710accd7",
-    "4016d3819469a581b07de05e8514a33045aebedf6b13283ce61dbb13e5392581"
+    "4016d3819469a581b07de05e8514a33045aebedf6b13283ce61dbb13e5392581",
+    "5a41736ac3bfbfa204b1a7e0476bc0d2dc2f56d6f319d31b5c391f80d41c37b3",
+    "37058d48d5121ee8dd211777b5245e132f8927f9c7694792045db1d03f339c15",
+    "483c86c4163ddabda1b6d0ee507463f1d8670532ab1a1a536ef1072c3ae932ef",
+    "1e252d9a481b682473439f0c4e7f754fa8ffa99e0713434cb36f06433a55dca7",
+    "23c5efde19a15efc0d64942b847ec9898302fc43455dd093f2ad7835eca1b97a",
+    "bf377310e32222ee1e9d162492d5636011b72f8a5bbc4558c3f608959e2783c1"
   ],
   "titles": [
-    "Tidal is kicking AI music off its streaming service",
-    "Cohere updates its open-source transcription model, launches a nano version",
-    "As New Fortnite Skins Slammed With AI Accusations, Tim Sweeney Says Tough Sh*t",
-    "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
     "Nepal human rights film festival to screen 42 films from 31 countries",
     "Fall Out Boy Scores Its Second Alternative Airplay No. 1 With ‘Aces’",
     "Jewel Announces 2027 “An Evening With Jewel” Acoustic Tour",
@@ -2906,15 +2908,19 @@
     "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
     "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
     "Fraud prevention as a catalyst for growth",
-    "Google is rolling out its Gemini AI agent for work"
+    "Google is rolling out its Gemini AI agent for work",
+    "‘The Westies’ Renewed for Season 2 at MGM+",
+    "Game Awards 2026: All Game of the Year Nominees and Predictions",
+    "President issues two more ordinances as infrastructure summit opens",
+    "Barack Obama: Not a Member of Digger Nation"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 13,
+      "gaming": 14,
       "tech": 12,
-      "nepal": 13,
-      "entertainment": 13,
-      "music": 13,
+      "nepal": 14,
+      "entertainment": 14,
+      "music": 14,
       "science": 10,
       "business": 6,
       "ai": 3
@@ -2922,6 +2928,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 130
+    "calls": 131
   }
 }
