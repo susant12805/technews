@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e",
       "source_title": "Are the bizarre multiplying grains in kefir a new kind of life?",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "के केफिర్‌లో पाइने अनौठो रूपमा बढ्ने दाणाहरू जीवनको नयाँ रूप हुन्?",
+      "summary_ne": "तपाईंको केफिర్‌లో जैविक रहस्य लुकेको छ, जसले हामीलाई विकासक्रमको एउटा महान् नवीनता बुझ्न मद्दत गर्न सक्छ।"
     },
     {
       "id": "90cfeb8860bffdbd80ea397526535f0780923d09a6875de3a167b82d70c40cba",
@@ -364,10 +366,11 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-at-4.23.47-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=e3852cf6f4b851378806dff00a3769e19ddc0da5439469eb5eb80bb1145ac653",
       "source_title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "रिभियनले उबरको नेटवर्कका लागि समर्पित रोबोट्याक्सी 'डी२' सार्वजनिक गर्‍यो",
-      "summary_ne": "पा्लो अल्टोमा आज आयोजित आफ्नो एआई एण्ड अटोonomy कार्यक्रममा रिभियनले आफ्नो मिड-साइजेबल R2 एसयूभीको समर्पित रोबोट्याक्सी संस्करण D2 सार्वजनिक गरेको छ। नयाँ नामले स्टार वार्स ड्रोइडप्रतिको सम्मान र उपभोक्ता-स्वामित्वका सवारी साधनबाट यसको स्वायत्त फ्लिटलाई छुट्याउने दुवै काम गर्छ। रिभियन..."
+      "summary_ne": "पा्लो अल्टोमा आज आयोजित आफ्नो एआई एण्ड अटोonomy कार्यक्रममा रिभियनले आफ्नो मिड-साइजेबल R2 एसयूभीको समर्पित रोबोट्याक्सी संस्करण D2 सार्वजनिक गरेको छ। नयाँ नामले स्टार वार्स ड्रोइडप्रतिको सम्मान र उपभोक्ता-स्वामित्वका सवारी साधनबाट यसको स्वायत्त फ्लिटलाई छुट्याउने दुवै काम गर्छ। रिभियन...",
+      "hot_since": "2026-12-09T16:05:20.804924+00:00"
     },
     {
       "id": "9c98632c49bc90633ef6c13dd4477fc72968844b10b3ece07a6770bdbae49964",
@@ -1146,10 +1149,11 @@
       "image": "https://kotaku.com/app/uploads/2026/11/gtajasoncal-1280x720.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=19bf0f801a5c423e1fa2f635a462333fb479ad15e7e306a46185f1c121e3c334",
       "source_title": "There’s Now A Way To Play GTA 6 Without A Game Console",
-      "trend": 0,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "अब गेम कन्सोल बिना नै GTA 6 खेल्न सकिने उपाय उपलब्ध",
-      "summary_ne": "एक्सबक्स क्लाउड गेमिङले २०२६ को सबैभन्दा ठूलो रिलिजलाई केही टेलिभिजनहरूमा ल्याएको छ।"
+      "summary_ne": "एक्सबक्स क्लाउड गेमिङले २०२६ को सबैभन्दा ठूलो रिलिजलाई केही टेलिभिजनहरूमा ल्याएको छ।",
+      "hot_since": "2026-12-09T16:05:20.804924+00:00"
     },
     {
       "id": "7c2082bc065fb40f2efa4df2a0ba60b8daabdd6bca5265bda66a17daed292e3a",
