@@ -60,10 +60,11 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
       "source_title": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "आउटलुक क्लासिकका प्रयोगकर्ताले २०२७ को अनिवार्य माइग्रेशनको झमेलाबाट राहत पाउने",
-      "summary_ne": "माइक्रोसफ्टले माइग्रेशनसम्बन्धी नियन्त्रण आईटी प्रशासकहरूको हातमा सुम्पिएको छ।"
+      "summary_ne": "माइक्रोसफ्टले माइग्रेशनसम्बन्धी नियन्त्रण आईटी प्रशासकहरूको हातमा सुम्पिएको छ।",
+      "hot_since": "2026-12-09T02:30:28.421835+00:00"
     },
     {
       "id": "503f596734feabb9ba7fc6e588a7e0d06671ce006cffa09866562eed1504f880",
@@ -287,8 +288,9 @@
       "headline_ne": "भनेसा र जोसेफ विन्टरको निर्देशनमा बन्ने 'स्क्रिम ८' मा इसाबेल मेले अभिनय गर्ने",
       "summary_ne": "स्क्रिम फ्रान्चाइजीको आगामी किस्ताको निर्माण अगाडि बढेको छ र यसको निर्देशन भनेसा र जोसेफ विन्टरले गर्नेछन्। इसाबेल मे सिड्नी प्रेस्कटकी छोरी ट्याटमको रूपमा फर्कनेछिन् र गोस्टफेसको सामना गर्ने उनको यात्रालाई निरन्तरता दिइनेछ।",
       "source_title": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-09T02:30:28.421835+00:00"
     },
     {
       "id": "22a9ed812ca5a105a6c71c42b2b087b85a7800b6163d7b78f44f7362881ac3e8",
@@ -1091,7 +1093,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=1f8a8f937599c533748512e8f9d4310517722260233ec32488dbb127555c59b6",
       "source_title": "High-level political mechanism meeting: Political parties fail to forge consensus",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "उच्चस्तरीय राजनीतिक संयन्त्रको बैठक: राजनीतिक दलहरूबीच सहमति जुट्न सकेन",
+      "summary_ne": "काठमाडौं, मंसिर २३: उच्चस्तरीय राजनीतिक संयन्त्रको बैठकमा राजनीतिक दलहरूबीच राप्रपा... का विषयमा सहमति जुट्न सकेन।"
     },
     {
       "id": "1ea961b02ff41eacc67ad39b23bbef16c53cd8fd8d6a449f643379faab6f4a22",
