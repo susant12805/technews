@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-09T17:05:28.516478+00:00",
+  "updated": "2026-12-09T17:20:39.108096+00:00",
   "posts": [
+    {
+      "id": "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
+      "created_at": "2026-12-09T17:20:39.108096+00:00",
+      "category": "tech",
+      "headline": "Theta. The first foundation model of neural networks",
+      "summary": "https://weightspacelabs.ai/theta/ https://news.ycombinator.com/item?id=50823377",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://weightspacelabs.ai/theta/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
+      "source_title": "Theta. The first foundation model of neural networks",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-09T17:20:39.108096+00:00"
+    },
     {
       "id": "25520548b30f01aca935cd936306dad87717015a93ec615fd1586121702697a8",
       "created_at": "2026-12-09T17:05:28.516478+00:00",
@@ -2419,22 +2434,6 @@
       "source_title": "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
-      "created_at": "2026-12-08T17:50:33.973712+00:00",
-      "category": "science",
-      "headline": "Webb’s Near-infrared View Highlights Heavyweight Stars",
-      "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the ultraviolet radiation…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
-      "source_title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "वेब टेलिस्कोपको नियर-इन्फ्रेराड तस्बिरमा शक्तिशाली ताराहरू झल्किए",
-      "summary_ne": "डिसेम्बर ३, २०२६ मा सार्वजनिक गरिएको वेबको नियर-इन्फ्रेराड प्यानोरामिया करिना नेबुलाको ४० प्रकाश वर्षभन्दा बढी क्षेत्र फैलिएको छ। त्यसभित्र, बाक्लो ग्यास र धुलोको एउटा विशाल स्तम्भ (तल्लो दायाँतर्फ सुन्तला रङ्गमा देखिएको) पराबैजनी विकिरणको संयुक्त बलद्वारा तितरबितर भइरहेको छ।"
     }
   ]
 }
