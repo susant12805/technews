@@ -2507,15 +2507,16 @@
     "53d2866ab7a47419b4a9d1975d7a4b79999c7621930e21f6be151ec24829d7bc",
     "8b37ea50e6ec35a1663537c60fede015bdf9432228bfb437ae92637a5bc48be2",
     "2ed31f850f57be98dd7706d1cd445f753442a53603e0b6ef1bfe6b1dd666cb5d",
-    "fe1ad808d53c66e651a05ddcf64e8924d9d951cd84b0acbe5e7f3a3130125ff8"
+    "fe1ad808d53c66e651a05ddcf64e8924d9d951cd84b0acbe5e7f3a3130125ff8",
+    "3a9e04bf37acf5e24af834e173f43d2135f58803cd2807771ca99d3da744af9a",
+    "bcbd354991f775382ddc7ae9b0bdb65c0297f31e3377699de5cbc9fc17e6cde1",
+    "2bda2c882f70c6b737d331038b083931b0e8c006f44af50ac105d6f7b36847d4",
+    "12825387c56c3c15623459c93f56e87fbd46b1539eb4e1343662615ef3452dc4",
+    "9f3266801b391c3c09c7562d1ec0f611f4e6f4fcb0161c145ccf0368710d2d3f",
+    "3f72ee70c71e728c41dbac78c6a33ada3cb07db63e6109c2f07ddc90fea24924",
+    "6a410b3ee2d5094823691144d93f92d72e90364eacde34d7a46b2b25c8dad0a1"
   ],
   "titles": [
-    "Final Fantasy Officially Returns to Midgar in New 2027 Release",
-    "A Greener Anatahan",
-    "Roscoe’s House Of Chicken And Waffles Shuts Its Doors",
-    "Hetauda-Dhalkebar 400 kV transmission line comes into regular operation",
-    "5 Platformers with Virtually Perfect Movement Systems",
-    "Kevin Godley: 10cc star and music video pioneer dies aged 81",
     "Communist party leaders leave for 10-day visit to China",
     "5 Most Unwatchable Episodes of 'The X-Files'",
     "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
@@ -2809,21 +2810,27 @@
     "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
     "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
     "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance"
+    "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+    "Bad Bunny Calls Donald Trump’s White House A “F***ing Comedy Show” After Using His Music To Promote ICE: “The World Laughs At Them”",
+    "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
+    "Hunting for Hidden Fires in the Amazon",
+    "PlayStation Officially Sets Final Deadline for Physical Game Discs",
+    "Live Nation Announces Lawn Pass for 2027 Concert Season",
+    "Vampire Survivors is joining Netflix’s TV games lineup"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 6,
-      "tech": 6,
-      "nepal": 6,
-      "entertainment": 6,
-      "music": 6,
-      "science": 6,
+      "gaming": 7,
+      "tech": 7,
+      "nepal": 7,
+      "entertainment": 7,
+      "music": 7,
+      "science": 7,
       "business": 4
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 60
+    "calls": 61
   }
 }
