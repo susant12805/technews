@@ -2727,10 +2727,11 @@
     "2e727026d62db4d4969481b7fbb1ed5380f8d0f961bc56cd746a1ec6cde2856f",
     "36fa5a9db3dd785dc2ffe775e804a93a24867cf1b4acb7bacdc0b6c66a3bb485",
     "cde300a8bdf19f38a6d89296c0f75b69a5690b8fdfb1a9dff4ae839461cb4c49",
-    "a4c5559d526e7bc4642fb342b27f2213d8f1a566784c0cd5bd409cfdc5f4f5e1"
+    "a4c5559d526e7bc4642fb342b27f2213d8f1a566784c0cd5bd409cfdc5f4f5e1",
+    "dba091e26113d8868c2484f996acffb65f9e1337756db92c743d86ab43a015d1",
+    "470bd3620ab8c57f9f3c63b8fac157408c2572eb8231f3b6a04ad787cd764d4e"
   ],
   "titles": [
-    "Songwriters’ Future Compensation Is on the Line. They Can’t Afford to Sit This One Out (Guest Column)",
     "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
     "Deuba faction’s NC convention closed session scheduled for Tuesday",
     "UK social media ban for under-16s to start on 26 May",
@@ -3029,7 +3030,8 @@
     "Drake ‘Not Like Us’ Case, Mariah ‘Christmas’ Win, Paris Jackson Ruling & More Music Law News",
     "NASA Invites Media to Artemis III Short Stack Tanking Test",
     "In memoriam: Ragini Upadhyay 1959-2026",
-    "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+    "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "Federal Reserve hikes US interest rate and signals further rise likely in 2027"
   ],
   "daily": {
     "2026-12-09": {
@@ -3039,12 +3041,12 @@
       "entertainment": 19,
       "music": 19,
       "science": 19,
-      "business": 14,
+      "business": 15,
       "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 184
+    "calls": 185
   }
 }
