@@ -2595,11 +2595,11 @@
     "ca6f96ff8138755d3bead207cf92d271e9c8d968c9ba61b4287ad11b436e2b6e",
     "681e4184c41f340c98be910c1e839d120f78aaca01add87453392d12df929c80",
     "9c98632c49bc90633ef6c13dd4477fc72968844b10b3ece07a6770bdbae49964",
-    "759dff0001cbc799ba9ffef4c1966b5262fc87d2a7f1ccb16597021bcf2d2352"
+    "759dff0001cbc799ba9ffef4c1966b5262fc87d2a7f1ccb16597021bcf2d2352",
+    "e3852cf6f4b851378806dff00a3769e19ddc0da5439469eb5eb80bb1145ac653",
+    "2711fa10022c73a4d793794212d10cdb4d5ad6fc9c7496571a9850a8c38f5785"
   ],
   "titles": [
-    "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material",
-    "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
     "RCE Exploit in TeamViewer",
     "Damon Albarn, Taylor Swift, Colin Meloy Earn 2027 Golden Globe Nominations",
     "Tidal is kicking AI music off its streaming service",
@@ -2897,18 +2897,20 @@
     "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
     "Govt committed to curbing corruption: OPMCM",
     "'You Already Have a Card Game': Star Wars Unlimited Players Push Back on Magic Crossover",
-    "Maluma, Omar Courtz, and Rawayana Lead Strong Latino Contingent on Barack Obama’s 2026 Playlist"
+    "Maluma, Omar Courtz, and Rawayana Lead Strong Latino Contingent on Barack Obama’s 2026 Playlist",
+    "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
+    "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too"
   ],
   "daily": {
     "2026-12-09": {
       "gaming": 13,
-      "tech": 10,
+      "tech": 11,
       "nepal": 13,
       "entertainment": 13,
       "music": 13,
       "science": 10,
       "business": 6,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
