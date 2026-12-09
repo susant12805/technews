@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-09T18:15:42.358493+00:00",
+  "updated": "2026-12-09T19:13:07.977771+00:00",
   "posts": [
+    {
+      "id": "cb47a0395a2aefc6a6f313d568d67c777a3948b8d608f0aa6053b66fa5dccaab",
+      "created_at": "2026-12-09T19:13:07.977771+00:00",
+      "category": "business",
+      "headline": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cb47a0395a2aefc6a6f313d568d67c777a3948b8d608f0aa6053b66fa5dccaab",
+      "source_title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "eeb41496c1f975ca2932381fdfa37d407c4e4888bc54c75b545369a6de238ae9",
+      "created_at": "2026-12-09T19:13:07.920152+00:00",
+      "category": "entertainment",
+      "headline": "Scott Clifton Returns to ‘General Hospital’ as Dillon Quartermaine",
+      "summary": "Scott Clifton is returning to “General Hospital” to reprise his breakout role as Dillon Quartermaine. He last played the character nearly two decades ago before moving on to other soap opera work.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/general-hospital-scott-clifton-returns-leaving-bold-and-beautiful-1236970289/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/TCDGEHO_EC164.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=eeb41496c1f975ca2932381fdfa37d407c4e4888bc54c75b545369a6de238ae9",
+      "headline_ne": "स्कट क्लिफ्टन डिल्लन क्वार्टरमेनको रूपमा ‘जेनेरल हस्पिटल’ मा फर्किँदै",
+      "summary_ne": "स्कट क्लिफ्टन आफ्नो प्रमुख भूमिका डिल्लन क्वार्टरमेनको रूपमा ‘जेनेरल हस्पिटल’ मा फर्किएका छन्। उनले करिब दुई दशकअघि यो चरित्र निर्वाह गरेका थिए र त्यसपछि अन्य धारावाहिकहरूमा काम गरेका थिए।",
+      "source_title": "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-09T19:13:07.920152+00:00"
+    },
     {
       "id": "a6fbbe58dcb323ad6a69e8e0bb4939d5f6e159cebac00c2a4bccd8b0cd57eac3",
       "created_at": "2026-12-09T18:15:42.358493+00:00",
@@ -2401,38 +2432,6 @@
       "hot_since": "2026-12-08T19:15:33.722286+00:00",
       "headline_ne": "भिभो म्युजिक भिडियो सेवा सन् २०२७ को सुरुमा बन्द हुने",
       "summary_ne": "डिजिटल म्युजिक भिडियो कम्पनी भिभोले सन् २०२७ को सुरुमा आफ्नो सञ्चालन बन्द गर्ने भएको छ। बोर्ड अफ डाइरेक्टर्सले मंगलबार एक प्रेस विज्ञप्ति जारी गर्दै यो जानकारी दिएको हो। \"भिभोले आफ्नो कारोबार बन्द गर्नेछ, जसमा सन् २०२७ को पहिलो त्रैमासिकसम्म बिक्री र भिडियो सञ्चालनको चरणबद्ध हस्तान्तरण हुनेछ,\" विज्ञप्तिमा भनिएको छ।"
-    },
-    {
-      "id": "fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
-      "created_at": "2026-12-08T18:55:24.785501+00:00",
-      "category": "science",
-      "headline": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from…",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1920&#038;h=1080&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
-      "source_title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नासाको आईएमएपीले सौर्यमण्डलको छेउमा नयाँ संरचनाहरू पत्ता लगायो",
-      "summary_ne": "नासाको आईएमएपी (इन्टरस्टेलर म्यापिङ एण्ड एक्सीलेरेशन प्रोब) मिसनको पहिलो छ महिनाको नतिजाले हेलिओस्फियरको आकार र नयाँ संरचनाहरूबारे थप विवरणहरू खुलाएको छ। हेलिओस्फियर सूर्यद्वारा सिर्जना गरिएको एउटा विशाल, वायुमण्डल जस्तो आकारको बुलबुला हो जसले हाम्रो सौर्यमण्डललाई रक्षा गर्दछ।"
-    },
-    {
-      "id": "16f3f13f8e757106a7c3f8d40c269f027f7bad01cd1c1c32a3125849162ddba8",
-      "created_at": "2026-12-08T18:55:24.782225+00:00",
-      "category": "science",
-      "headline": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a…",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1536&#038;h=1536&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=16f3f13f8e757106a7c3f8d40c269f027f7bad01cd1c1c32a3125849162ddba8",
-      "source_title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नासाको पर्सिभेरन्सले 'सिङ्गिङ क्यान्यन' का थुप्रेका ढिस्काहरू देख्यो",
-      "summary_ne": "विवरण: नासाको पर्सिभेरन्स मार्च रोभरले 'सिङ्गिङ क्यान्यन' नाम दिइएको क्षेत्रका थुप्रेका ढिस्काहरूतर्फ फर्केको यो मोजेक तस्बिर खिचेको छ। हल्का रङका चट्टानी भागहरू र ठूला ढुङ्गाहरूले फराकिलो, उकालो लाग्दै गएको पाखोमा फैलिएका रेखाहरू बनाएका छन्, जुन गाढा र हावा चलेर छाल परेको तल्लो ढिस्काभन्दा माथि अवस्थित छ जहाँ..."
     }
   ]
 }
