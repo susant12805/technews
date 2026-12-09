@@ -2478,15 +2478,15 @@
     "a54a96a6776ec45c34d2061620cdd607fb0cc59187e685c974d0dd186aa4b2a9",
     "cddfdaeac17afbc77a737db49c4e231588a6bb922d34c990cefe3b014fe51682",
     "1f94dc84d859233ffa05f73e9ee98e67437e0d1e8a36f362323be8400ac064aa",
-    "2fad0f74f37e7e737197a5780482016abc67630f7309502f311736629f038a88"
+    "2fad0f74f37e7e737197a5780482016abc67630f7309502f311736629f038a88",
+    "4615d6db2d4dae17a0f54e2d4fbef2b8a418c2da3d14a7e624d3c56ae9d08ebb",
+    "70457876501ee7811037500b1bd0e814cf68b1bb02e766dbdc649e5503a4b224",
+    "ffba6870fcac7ea8f26551e65aaf96a39638486f929ddf7639d250bb3f67d010",
+    "7c2082bc065fb40f2efa4df2a0ba60b8daabdd6bca5265bda66a17daed292e3a",
+    "19bf0f801a5c423e1fa2f635a462333fb479ad15e7e306a46185f1c121e3c334",
+    "463fc78750ec283c219f85bc56df30892ca8b5e46f5cad74b20b2dbe1387acf4"
   ],
   "titles": [
-    "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
-    "Denis Villeneuve Responds To Florence Pugh’s Pitch To Play A Bond Villain",
-    "They found their loved ones’ remains. Now families wonder where to perform the last rites",
-    "Pokémon TCG Explores Uncharted Territory with First Official Valentine's Day Set",
-    "Wall Street's new 23-hour-a-day trading kicks off in Asia",
-    "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
     "Claude now burns your own tokens preparing bug reports for Anthropic",
     "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
     "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
@@ -2780,21 +2780,27 @@
     "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
     "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
     "A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’ With Drake, 2 Chainz & Kendrick Lamar",
-    "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch"
+    "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+    "Nepal-India joint military  exercise concludes",
+    "Hollywood History In Motion: Technicolor Creditors Offering ‘Casablanca,’ ‘Apocalypse Now,’ Black Panther’ &  ‘Titanic’ Masters & More For Claimants",
+    "Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show”",
+    "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+    "There’s Now A Way To Play GTA 6 Without A Game Console",
+    "Microsoft president says AI models converse using \"language\" humans don't understand"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 4,
-      "tech": 4,
-      "nepal": 4,
-      "entertainment": 4,
-      "music": 4,
-      "science": 4,
+      "gaming": 5,
+      "tech": 5,
+      "nepal": 5,
+      "entertainment": 5,
+      "music": 5,
+      "science": 5,
       "business": 3
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 40
+    "calls": 41
   }
 }
