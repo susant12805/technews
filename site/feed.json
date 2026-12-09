@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-09T17:50:27.341422+00:00",
+  "updated": "2026-12-09T17:55:25.902720+00:00",
   "posts": [
+    {
+      "id": "e4763cf45753e0467eecda62da83ecd5aac6853cd70895d13ccd1f0ea980e19b",
+      "created_at": "2026-12-09T17:55:25.902720+00:00",
+      "category": "ai",
+      "headline": "Meta's Muse AI now available in Messenger",
+      "summary": "Meta's Muse is now accessible within the Messenger application as well as Messenger on Facebook. The rollout brings the AI feature directly to users across these platforms.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e4763cf45753e0467eecda62da83ecd5aac6853cd70895d13ccd1f0ea980e19b",
+      "headline_ne": "मेटाको म्युज एआई अब म्यासेन्जरमा उपलब्ध",
+      "summary_ne": "मेटाको म्युज अब म्यासेन्जर एप र फेसबुकमा रहेको म्यासेन्जरमा प्रयोग गर्न सकिने भएको छ। यो रोलआउटले यी प्लेटफर्महरूका प्रयोगकर्ताहरूका लागि एआई सुविधा सीधा उपलब्ध गराएको छ।",
+      "source_title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a57efec6a1e75b08204aaf59f03e3b0d2993d5f5504192ba6a6af2728eeabcef",
       "created_at": "2026-12-09T17:50:27.341422+00:00",
@@ -2417,22 +2433,6 @@
       "hot_since": "2026-12-08T18:15:39.189787+00:00",
       "headline_ne": "फोबी ब्रिजर्सले क्यामरून विन्टरको प्रशंसा गरिन्: 'उनी हामीलाई खराब कलाबाट बचाउन पृथ्वीमा आएका जिसस क्राइस्टजस्तै हुन्'",
       "summary_ne": "ब्रिजर्सले भनिन्, 'यदि तपाईं संगीत बनाउनुहुन्छ र क्यामरून वा गीजलाई इण्डस्ट्री प्लान्ट ठान्नुहुन्छ भने, तपाईंले बनाउने संगीत अति नै नराम्रो छ।' फोबी ब्रिजर्सले क्यामरून विन्टरको प्रशंसा गरिन्: 'उनी हामीलाई खराब कलाबाट बचाउन पृथ्वीमा आएका जिसस क्राइस्टजस्तै हुन्' पाओलो रागुसा"
-    },
-    {
-      "id": "5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4",
-      "created_at": "2026-12-08T18:05:33.436572+00:00",
-      "category": "ai",
-      "headline": "Quiver Launches AI-Powered Newsreader App for Content Organization",
-      "summary": "Quiver has released a new app that combines news, podcasts, videos, and social media posts into a single timeline. The application utilizes on-device artificial intelligence to help users filter content by specific topics.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4",
-      "headline_ne": "क्विभरले कन्टेन्ट व्यवस्थित गर्न एआईमा आधारित न्युजरिडर एप सार्वजनिक गर्‍यो",
-      "summary_ne": "क्विभरले एउटा नयाँ एप सार्वजनिक गरेको छ जसले समाचार, पोडकास्ट, भिडियो र सामाजिक सञ्जालका पोस्टहरूलाई एउटै टाइमलाइनमा ल्याउँछ। यस अनुप्रयोगले प्रयोगकर्ताहरूलाई विषयअनुसार सामग्री फिल्टर गर्न मद्दत गर्न अन-डिभाइस आर्टिफिसियल इन्टेलिजेन्सको प्रयोग गर्छ।",
-      "source_title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

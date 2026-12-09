@@ -2671,10 +2671,10 @@
     "7c45a61bb696dd5a0f61f7f4fbd29b356d56803357d794fa4c2ca35c10eee215",
     "099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd",
     "a72c64a8a4c4b4e74d673dc37ac49d53f7fc61e6cdd40de83eb4f6c6a09fe38e",
-    "a57efec6a1e75b08204aaf59f03e3b0d2993d5f5504192ba6a6af2728eeabcef"
+    "a57efec6a1e75b08204aaf59f03e3b0d2993d5f5504192ba6a6af2728eeabcef",
+    "e4763cf45753e0467eecda62da83ecd5aac6853cd70895d13ccd1f0ea980e19b"
   ],
   "titles": [
-    "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
     "‘The Sopranos’ Remastered: HBO Max Now Streaming Iconic Series in 4K Ultra HD",
     "Katy Perry No Longer Under Investigation for Alleged Sexual Assault of Ruby Rose",
     "Marvel Says There Was No AI Used In Avengers: Doomsday, But That Might Change For Future MCU Projects",
@@ -2973,7 +2973,8 @@
     "NI numbers stolen in Hargreaves Lansdown cyber attack",
     "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
     "Businesses told to patch systems over vulnerability in Microsoft software",
-    "ChatGPT is once again Apple’s most downloaded free iPhone app in the US"
+    "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger"
   ],
   "daily": {
     "2026-12-09": {
@@ -2984,11 +2985,11 @@
       "music": 16,
       "science": 16,
       "business": 12,
-      "ai": 9
+      "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 157
+    "calls": 158
   }
 }
