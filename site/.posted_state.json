@@ -2522,15 +2522,17 @@
     "bbdb10dba563173cea26fa7e8aacc2b0dd1b131e4cd3bb40f7110dc79b262ad7",
     "0b3757f8bfe718fa6bda0e33a9c4c53e70b1f4d6cb44630d6f959565c3e3e7e5",
     "5d84f65110d54d427dc2a5e0a81058e5cf64800783c788ab5a4703dfd08a2f12",
-    "bc2d1bd13fb394a172634dbd14713841128d5e1f37d308b76e4f1e7b3d731be2"
+    "bc2d1bd13fb394a172634dbd14713841128d5e1f37d308b76e4f1e7b3d731be2",
+    "f807f93d88a1aeae672e5a3c5063828a10e70e2b5980cd4e493f16c4e3d616d5",
+    "b8c78fa40310b20a55f0ce9bf3e3e7dceb71f97d5779acd8ca49483dac3b8549",
+    "a671af2f0c58adbb98921591a45c56f8a14ca3a3bdeaf40ff18b34ab0ead1caf",
+    "2423fc920cb246c7d3697772176ffc9fa002f902a4b0c9f1c56132264de159bf",
+    "da357ffc0982a1c13042e2aea04fb8bcf8c536e156af32a88a1f806ba246ddb9",
+    "443f2bd3bd6a3df77ebac6286a39c9b0693bae4ce2a8e95ab08929c1c1b7dac0",
+    "450e49d4f345556459d84d9db987f0a02d9ec105b65120a02b22fdc77efe0513",
+    "9db25d9eacba5a919288d12b6f5a6d29aabf14dddce75ae61e9639607994a078"
   ],
   "titles": [
-    "Communist party leaders leave for 10-day visit to China",
-    "5 Most Unwatchable Episodes of 'The X-Files'",
-    "The Ivors Academy Confirms AI-Generated Music Ineligible for 2027 Awards: See Full Rule Changes",
-    "Two killed, 16 injured as overloaded jeep plunges off road in Gorkha",
-    "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father",
-    "28 Years Later, Ocarina of Time’s Saddest Line Is Still the Best in Zelda History",
     "Himalaya Airlines to launch direct flights between Kathmandu and Sharjah",
     "Elijah Wood Teases New ‘Lord of the Rings’ Movie’s Story: “A Deeper Dive Into Gollum’s Psyche”",
     "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
@@ -2824,21 +2826,27 @@
     "Hunting for Hidden Fires in the Amazon",
     "PlayStation Officially Sets Final Deadline for Physical Game Discs",
     "Live Nation Announces Lawn Pass for 2027 Concert Season",
-    "Vampire Survivors is joining Netflix’s TV games lineup"
+    "Vampire Survivors is joining Netflix’s TV games lineup",
+    "‘NCIS: Origins’ Season 3 to Conclude with Cote De Pablo’s Return as Ziva David",
+    "Anneal – Formal verification for Rust programs in Lean 4",
+    "UN chief urges countries to step up efforts to prevent genocide",
+    "There is growing evidence that the AMOC is already weakening",
+    "Is It Just Me Or Does The Fallout Shelter Reality Show Look Kinda Scripted?",
+    "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 7,
-      "tech": 7,
-      "nepal": 7,
-      "entertainment": 7,
-      "music": 7,
-      "science": 7,
+      "gaming": 8,
+      "tech": 8,
+      "nepal": 8,
+      "entertainment": 8,
+      "music": 8,
+      "science": 8,
       "business": 4
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 70
+    "calls": 71
   }
 }
