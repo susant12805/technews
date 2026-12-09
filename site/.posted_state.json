@@ -2614,7 +2614,9 @@
     "8cb15b294d6cd3f16240633a259a61841afde2f03250292e35e61fe49d36e762",
     "4c12f39bd0c321eb04b4e4035c44ae26a063d5874e5e8acef662d6129e0c42ef",
     "372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386",
-    "6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d"
+    "6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d",
+    "69015f34ab990681e148e00ef6d5c160a0cdcdb1b5065f53dd7804108d70a2c8",
+    "5c280a03d140e54c096df655bf4fc136d723dfcd4e011aa71758d926fe2a2e98"
   ],
   "titles": [
     "Quantum and classical physics may not be that different, after all",
@@ -2932,6 +2934,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 134
+    "calls": 135
   }
 }
