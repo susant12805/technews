@@ -2588,7 +2588,8 @@
     "faa08e50f8a386e2c5450d3bba0c8731de2788814e73a8c791d84108637b3058",
     "fa89e5bffaae302c911ffa9a44743fcc0537b40721a56840a7ead6d75be0af20",
     "26edf30278d560a7202b1a1d4d2634496cce9106a9ae63ae5b415bb7f3946e67",
-    "19d747ca3ede618cb541b3a56e6f367176a7c7f8ae45c11c8f8be4046cc8115a"
+    "19d747ca3ede618cb541b3a56e6f367176a7c7f8ae45c11c8f8be4046cc8115a",
+    "5da8072910ec7275c7dcf92826c4e433c0270414367a66592a1e249ba04cd9d5"
   ],
   "titles": [
     "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
@@ -2906,6 +2907,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 119
+    "calls": 120
   }
 }
