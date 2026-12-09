@@ -2459,15 +2459,15 @@
     "cdafbbd58d4936cb25d2c9417285a7193967383c698b6daf450584d957e77c23",
     "b240daec5458a48cdba6813efd5344da0e4a72d65ff2cd5531b877fdb9116b67",
     "9cf62c45c5225f099522a9906e8fc8b6fdaf5f0a37fc1e96a0833f88d775b9d4",
-    "4678cd8e76beec7d11a48546e28029dbdd5b504f6eda4cea8805bf813e5eb60a"
+    "4678cd8e76beec7d11a48546e28029dbdd5b504f6eda4cea8805bf813e5eb60a",
+    "f78a458f42c6ab334959c0a907def1d8560d1bc11c3e947a4e3aa59cc72bb558",
+    "916db8ba9091528be70917546b3adf2484ad9348c7207a5fc44496936bab1051",
+    "503f596734feabb9ba7fc6e588a7e0d06671ce006cffa09866562eed1504f880",
+    "176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
+    "b1958cec90ed775669acab4494141a4c45aeaa08c7fc2efb85f64cbe2b15897d",
+    "ef5f689388072b62771d3abda5bcde09864bd93895b853647d17ddca256dac26"
   ],
   "titles": [
-    "Jesse Eisenberg Is “Disgusted” By Former Co-Star Who He Calls an “Utter Blowhard”",
-    "Thousands gather at Pashupatinath",
-    "EA's Football Future Looks a Lot like GTA Sports",
-    "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About",
-    "Will more budget airlines go bankrupt and ticket prices go up?",
-    "Dodging rounds and ditching impulse buys – three ways to save in December",
     "Leaders of four leftist parties set for 10-day China visit",
     "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
     "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
@@ -2761,21 +2761,27 @@
     "A resurgence for the soap that grows on trees",
     "Jim Cramer Had A Wild Meltdown Over Jensen Huang And Nvidia: ‘They Are Not Trying To Give You The Congressional Medal Of GPUs!’",
     "December 2026 Satellite Puzzler",
-    "RSP chair, ministers discuss ordinances with president"
+    "RSP chair, ministers discuss ordinances with president",
+    "Nepal eases investment rules targeting infrastructure summit",
+    "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles",
+    "Chris Brown Settles With Former Housekeeper After $9.5 Million Dog Attack Judgment",
+    "Outlook classic users will dodge a 2027 forced migration bullet",
+    "Stranger Than Heaven’s Musical Management Sim Is What I’m Most Excited About",
+    "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 2,
-      "tech": 2,
-      "nepal": 2,
-      "entertainment": 2,
-      "music": 2,
-      "science": 2,
+      "gaming": 3,
+      "tech": 3,
+      "nepal": 3,
+      "entertainment": 3,
+      "music": 3,
+      "science": 3,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 20
+    "calls": 21
   }
 }
