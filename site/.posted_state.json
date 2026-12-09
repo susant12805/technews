@@ -2713,10 +2713,13 @@
     "44af956e8ed6c64e94caee937fb0610db119a2817371a6f08501339311ab8434",
     "ee894cd9b8704be6e76f73aa917b985f8023e8308e81a68239db4be7e645f707",
     "f9754e779a275e3ca3d0e5f128b3719bb572442ff73f622bd5f4b2028e6fb852",
-    "67e604f6a0536142b801ef079e0d86170d776a3ff89726869be9e60f49015b8b"
+    "67e604f6a0536142b801ef079e0d86170d776a3ff89726869be9e60f49015b8b",
+    "b10497f6b258db3cee79c85664fbf650524e9c5c65751ffe88e2c869998774d9",
+    "508b4d65dc568ac7499f3b0c7b70418512b1d747a6653daac1a72f069e44b9f9",
+    "9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6",
+    "c2b995126112c90f9c86b05888a07ba6802ec8ed33b379805680dbd4a7168cc8"
   ],
   "titles": [
-    "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
     "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
     "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
     "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
@@ -3015,7 +3018,8 @@
     "A Colorful View from the International Space Station",
     "Pakistan media lives in foreign affairs bubble, sidelines domestic issues",
     "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "AI’s Jevons paradox may be losing steam"
+    "AI’s Jevons paradox may be losing steam",
+    "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
   ],
   "daily": {
     "2026-12-09": {
@@ -3026,7 +3030,7 @@
       "music": 18,
       "science": 18,
       "business": 14,
-      "ai": 12
+      "ai": 13
     }
   },
   "llm": {
