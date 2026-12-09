@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-09T11:55:32.707388+00:00",
+  "updated": "2026-12-09T12:01:10.047987+00:00",
   "posts": [
+    {
+      "id": "0258b8176010c1c1e2d318592bb4a40b1172aaa1c8715636180c5ffd88e65e40",
+      "created_at": "2026-12-09T12:01:10.047987+00:00",
+      "category": "tech",
+      "headline": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0258b8176010c1c1e2d318592bb4a40b1172aaa1c8715636180c5ffd88e65e40",
+      "source_title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "a46454878943f0ae05f5a77e3111a8172e4e0ac4f6a2fa5fb937d8862034a6c2",
+      "created_at": "2026-12-09T12:01:10.046054+00:00",
+      "category": "tech",
+      "headline": "Tech Prices Rise as Affordable Mac Mini Deals End",
+      "summary": "सन् २०२६ को प्रारम्भमा, ५९९ डलरको आधारभूत मोडेलको म्याक मिनी एआई उत्साहीहरूमाझ लोकप्रिय बनेको थियो। तर, र्यामगेडन भनिने बढ्दो मेमोरी लागतका कारण त्यो सस्तो अफर अब समाप्त भएको छ।",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PRICE-HIKES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a46454878943f0ae05f5a77e3111a8172e4e0ac4f6a2fa5fb937d8862034a6c2",
+      "source_title": "Oof, tech really got expensive this year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4d072d73ae752ba415830a3912fad868b796d2d6fa4fda386582c4dd3b4bafd1",
       "created_at": "2026-12-09T11:55:32.707388+00:00",
@@ -2414,36 +2442,6 @@
       "headline_ne": "मिलेनियमले बहुवर्षीय सम्झौता अन्तर्गत ओपनएआई मोडलहरूको पहुँच विस्तार गर्‍यो",
       "summary_ne": "लगानी फर्म मिलेनियमले बहुवर्षीय सम्झौतामार्फत च्याटजीपीटी र कोडेक्सलगायत ओपनएआई मोडलहरूमा पहुँच विस्तार गरिरहेको छ। यसबाहेक, ओपनएआईका इन्जिनियरहरूले फर्मका टोलीहरूसँग सहकार्य जारी राख्नेछन्।",
       "source_title": "Millennium expands access to OpenAI models and expertise",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "c4502f4d40ba05796d0bdbb80f2220d80d50e076fc76c124a94948877f148bb1",
-      "created_at": "2026-12-08T13:25:36.228057+00:00",
-      "category": "music",
-      "headline": "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’",
-      "summary": "Hyde worked with artists such as Michael Jackson, Bruce Springsteen and Harry Styles during her lengthy run with the company.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/jackie-hyde-mbe-sony-group-departure/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c4502f4d40ba05796d0bdbb80f2220d80d50e076fc76c124a94948877f148bb1",
-      "source_title": "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जैकी हाइड एमबिइले ४७ वर्षपछि सोनी म्युजिक छाड्दै: ‘एक असाधारण कार्यकारी’",
-      "summary_ne": "कम्पनीमा आफ्नो लामो कार्यकालका दौरान हाइडले माइकल ज्याक्सन, ब्रुस स्प्रिंगस्टिन र ह्यारी स्टाइल्सजस्ता कलाकारहरूसँग काम गरेकी थिइन्।"
-    },
-    {
-      "id": "34120abdfb27990516f7d5974276ad068d4209c51819d06ea2b385fdab930286",
-      "created_at": "2026-12-08T13:25:36.212389+00:00",
-      "category": "entertainment",
-      "headline": "Saudi Box Office Hits 1B Riyals Milestone For First Time",
-      "summary": "Saudi Arabia’s box office has surpassed 1 billion riyals (US$267 million) this year to give the best annual performance since the lifting of the country’s 35-year ban cinema ban, against 920 million and 845.6 million riyals respectively in 2025 and 2024. The Saudi Film…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/saudi-box-office-1b-riyals-2026-milestone-1237244097/",
-      "image": "https://deadline.com/wp-content/uploads/2025/12/MixCollage-04-Dec-2025-08-49-AM-7972.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=34120abdfb27990516f7d5974276ad068d4209c51819d06ea2b385fdab930286",
-      "source_title": "Saudi Box Office Hits 1B Riyals Milestone For First Time",
       "trend": 0,
       "hot": false
     }
