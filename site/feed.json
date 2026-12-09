@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=fadee8be4754478f124f6ba6b4e0350ff99be8d23d8b13fa6c57b4d250e61285",
       "source_title": "RSP chair, ministers discuss ordinances with president",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "रास्वपा सभापति र मन्त्रीहरूद्वारा राष्ट्रपतिसँग प्रस्तावित अध्यादेशबारे छलफल",
+      "summary_ne": "रवि लामिछाने र तीन मन्त्रीले लगानी बढाउन, उद्योग विस्तार गर्न र रोजगारी सिर्जना गर्ने प्रस्तावित कानुनी संशोधनबारे राष्ट्रपतिलाई जानकारी गराएका छन्।"
     },
     {
       "id": "c864ff376c756f7b2f3e0f33952c7e470ad53b2dd1319625cabfc07138302024",
@@ -227,8 +229,9 @@
       "image": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
       "post_url": "https://tech.susantgyawali.com.np/?slug=eefcbb09ee96e493053f5c63d1be83e50ad5865c63d007b64f9179c9345f5670",
       "source_title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-09T00:30:27.652097+00:00"
     },
     {
       "id": "6174dbb245d94cbae9db4a31d592dd1f94c0937555ef5d7a265705f53cc28990",
