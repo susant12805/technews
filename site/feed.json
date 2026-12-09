@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T21:55:26.819836+00:00",
+  "updated": "2026-12-09T22:20:32.173612+00:00",
   "posts": [
+    {
+      "id": "f2944333fc3d4fb90aaba1a22b581afca2c6f38c53f450ac794b6571dacb6003",
+      "created_at": "2026-12-09T22:20:32.173612+00:00",
+      "category": "ai",
+      "headline": "AI Drug Discovery Startup Valkai Reaches $1.5B Valuation",
+      "summary": "एआई औषधि खोज स्टार्टअप भल्काइले सिरिज बी लगानी राउण्डपछि १.५ अर्ब डलरको मूल्याङ्कन हासिल गरेको छ। लगभग दुई वर्ष पुरानो यस कम्पनीको नेतृत्व २९ वर्षीय विग्नेश राजेन्द्रनले गरेका छन् र यसमा सेक्वोइया, इन्डेक्स र ए१६जेड लगायतका लगानीकर्ताहरू रहेका छन्।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/12/GettyImages-1465825025-e1701944682468.jpg?resize=1200,676",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f2944333fc3d4fb90aaba1a22b581afca2c6f38c53f450ac794b6571dacb6003",
+      "source_title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f077a696d1648fe989829e6ca4a6e972de93ad55ecdf4dc530059fb8721d2ee5",
       "created_at": "2026-12-09T21:55:26.819836+00:00",
@@ -2407,23 +2421,6 @@
       "hot": false,
       "headline_ne": "प्रमुख नेपाली दलहरू स्थानीय र प्रदेश निर्वाचन एकै चरणमा गर्ने विषयमा विभाजित",
       "summary_ne": "सत्ता साझेदार दलको प्रस्तावमा स्थानीय र प्रदेश निर्वाचन एकै चरणमा गर्ने विषयमा नेपालका प्रमुख राजनीतिक दलहरूबीच अझै सहमति जुट्न सकेको छैन। निर्वाचन प्रक्रियालाई लिएर देखिएका मतभेदका विषयमा दलहरूबीच छलफल जारी छ।"
-    },
-    {
-      "id": "12ada3f80b49ab02c4a5ac0adfc27653d78456aa744359352e5d095b62dc73b0",
-      "created_at": "2026-12-09T00:00:41.537010+00:00",
-      "category": "tech",
-      "headline": "Apple Reportedly Plans to Launch Robotic HomeView Next Year",
-      "summary": "Apple is reportedly planning to release a robotic version of its HomeView smart display in 2027, according to Bloomberg. The rumored device is expected to feature a rectangular 9-inch screen on a moveable robot arm with a rotating base.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=12ada3f80b49ab02c4a5ac0adfc27653d78456aa744359352e5d095b62dc73b0",
-      "headline_ne": "एप्पलले अर्को वर्ष रोबोटिक होमभ्यु लन्च गर्ने योजना बनाउँदै",
-      "summary_ne": "ब्लुमबर्गका अनुसार एप्पलले आफ्नो होमभ्यु स्मार्ट डिस्प्लेको रोबोटिक संस्करण सन् २०२७ मा रिलिज गर्ने योजना बनाएको छ। सो कथित यन्त्रमा घुमाउन मिल्ने आधारसहितको रोबोटिक बाखूमा जोडिएको आयताकार ९ इन्चको स्क्रिन हुने अपेक्षा गरिएको छ।",
-      "source_title": "Apple’s robot HomeView may launch next year",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-09T00:00:41.537010+00:00"
     }
   ]
 }
