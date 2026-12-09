@@ -2545,13 +2545,15 @@
     "882ff16479fb1f159229ac6b84db6a34a99e8d3e76be00e9c1a82b306cd72d19",
     "2e65e6665450d658b76f0650ff2ce141b3f73671f77df26de9f4851f533d4054",
     "7c46197c88c04faeb692c90f795b2afbc4473dfef121a30447c037061cf087f6",
-    "0eaea3246ad368af182678027ed4bc788d3178b7b3e3e0218f0f3be261b26d8a"
+    "0eaea3246ad368af182678027ed4bc788d3178b7b3e3e0218f0f3be261b26d8a",
+    "49d8f98cedca9b9d80ddd3c61ccaa943cf75954b8fce828a5740b79a3f0f55ee",
+    "e9fd67e603f6fa0b5a16e2445bfd77dfbdb16e2aa7f702039490e4ba3adc4446",
+    "041507331f8913f79650cf9950f47053816e06ed0e4d40e979792470668d6fc5",
+    "1cbaa0020c84e0d0c98dd253e9605505f36eb8da075382e92f9bf15589120c32",
+    "dbf4c12a0b2aeedfbd90cce94829a4c374c0bbe200b1a61a9f0758be14f5fbd0",
+    "c53f5672a9cfe44a7043a9bf946e72a943982179f498b4762ed4becf85a44ad5"
   ],
   "titles": [
-    "We can now hack cells’ secret control panel to fight disease in a whole new way",
-    "Blade Runner 2099 is the best science-fiction show of the year",
-    "Spider-Man Faces His Evil Twin in Beyond the Spider-Verse’s Official Trailer",
-    "16 Nepalis receive Australia Awards scholarships for postgraduate studies",
     "Backstreet Boys Announce 17th Residency Show as Part of The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
     "OpenAI boss says US government wants closer ties with AI firms over security risks",
     "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -2847,21 +2849,25 @@
     "Senator John Kennedy Thought ‘SNL’ Impersonation “Was Fine” But Would’ve Preferred Brad Pitt, Denzel Washington Or Jeff Bridges",
     "Book on ‘Nepal’s US$100 Billion Economy’ launched",
     "Netflix's New Military Thriller Officially Becomes Massive Streaming Hit Against All Odds",
-    "Michael Harrison Appointed President of Asia Touring For AEG Presents"
+    "Michael Harrison Appointed President of Asia Touring For AEG Presents",
+    "Two killed, more than 44 injured in bus accident in Arghakhanchi",
+    "‘Scream 8’: Isabel May Is Coming Back; Vanessa & Joseph Winter Directing With Guy Busick Writing",
+    "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+    "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 9,
+      "gaming": 10,
       "tech": 8,
-      "nepal": 9,
-      "entertainment": 9,
-      "music": 9,
+      "nepal": 10,
+      "entertainment": 10,
+      "music": 10,
       "science": 8,
       "business": 5
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 90
+    "calls": 91
   }
 }
