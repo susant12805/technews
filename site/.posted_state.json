@@ -2641,11 +2641,11 @@
     "2b279cf57a8e614a8e24077893026539543103241255809334ffbb35ae2a4883",
     "883a34156f94da0b2dbefb277acc0bdc932a5a57fa99a6ced4721592df144555",
     "90cfeb8860bffdbd80ea397526535f0780923d09a6875de3a167b82d70c40cba",
-    "794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e"
+    "794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e",
+    "073e224170b6887666a474cbefbb08427b216fd8d5f8229220a013297337273b",
+    "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688"
   ],
   "titles": [
-    "Venus may have been habitable once, but not for long",
-    "Why the health benefits of ‘sleep divorce’ are not what they seem",
     "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
     "Nvidia shares fall further as Huang's affair delays financial filing",
     "Vagus nerve stimulation may reduce epilepsy seizures via the gut microbiome",
@@ -2943,18 +2943,20 @@
     "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
     "Microsoft is on a mission to improve PC gaming with Windows",
     "Early humans may have feasted on elephants 2.6 million years ago",
-    "Are the bizarre multiplying grains in kefir a new kind of life?"
+    "Are the bizarre multiplying grains in kefir a new kind of life?",
+    "Why are we taking AI executives seriously?",
+    "How Mazda and OpenAI are rethinking automotive design with Astra"
   ],
   "daily": {
     "2026-12-09": {
       "gaming": 15,
-      "tech": 14,
+      "tech": 15,
       "nepal": 15,
       "entertainment": 15,
       "music": 15,
       "science": 15,
       "business": 8,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {

@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-09T16:00:47.922420+00:00",
+  "updated": "2026-12-09T16:15:36.643356+00:00",
   "posts": [
+    {
+      "id": "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
+      "created_at": "2026-12-09T16:15:36.643356+00:00",
+      "category": "ai",
+      "headline": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
+      "source_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "073e224170b6887666a474cbefbb08427b216fd8d5f8229220a013297337273b",
+      "created_at": "2026-12-09T16:15:36.448540+00:00",
+      "category": "tech",
+      "headline": "Why are we taking AI executives seriously?",
+      "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something.…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50822944",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=073e224170b6887666a474cbefbb08427b216fd8d5f8229220a013297337273b",
+      "source_title": "Why are we taking AI executives seriously?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-09T16:15:36.448540+00:00"
+    },
     {
       "id": "794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e",
       "created_at": "2026-12-09T16:00:47.922420+00:00",
@@ -2405,39 +2434,6 @@
       "hot_since": "2026-12-08T19:05:19.399566+00:00",
       "headline_ne": "गुगलको नानो बनाना ३ एआई इमेज जेनेरेटरले तपाईंको कस्टम स्टाइलसँग मेल खान सक्ने",
       "summary_ne": "गुगलले जेमिनी एपमा अपडेट गरिएको इमेज जेनेरेसन अनुभवसहित आज आफ्नो नयाँ नानो बनाना ३ इमेज मोडल सार्वजनिक गर्दैछ। परिवर्तनहरूको एक भागको रूपमा, तपाईंले अब छविहरूसँग प्रयोग गर्न र थप शक्तिशाली... गरिने सामान्य ट्विकहरू गर्न \"कस्टम स्टाइल\" बनाउन सक्नुहुन्छ।"
-    },
-    {
-      "id": "1f8a8f937599c533748512e8f9d4310517722260233ec32488dbb127555c59b6",
-      "created_at": "2026-12-08T17:06:25.712482+00:00",
-      "category": "nepal",
-      "headline": "High-level political mechanism meeting: Political parties fail to forge consensus",
-      "summary": "Kathmandu, Dec 8: Political parties in meeting of the high-level political mechanism failed to forge consensus on Rastri...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/89532",
-      "image": "https://risingnepaldaily.com/storage/media/113320/All-party-met.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1f8a8f937599c533748512e8f9d4310517722260233ec32488dbb127555c59b6",
-      "source_title": "High-level political mechanism meeting: Political parties fail to forge consensus",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "उच्चस्तरीय राजनीतिक संयन्त्रको बैठक: राजनीतिक दलहरूबीच सहमति जुट्न सकेन",
-      "summary_ne": "काठमाडौं, मंसिर २३: उच्चस्तरीय राजनीतिक संयन्त्रको बैठकमा राजनीतिक दलहरूबीच राप्रपा... का विषयमा सहमति जुट्न सकेन।"
-    },
-    {
-      "id": "1ea961b02ff41eacc67ad39b23bbef16c53cd8fd8d6a449f643379faab6f4a22",
-      "created_at": "2026-12-08T17:06:24.168541+00:00",
-      "category": "gaming",
-      "headline": "Comics Legend Frank Miller Dies at 69",
-      "summary": "Frank Miller, the comic book writer and artist behind The Dark Knight Returns, Daredevil Born Again, 300, and Sin City, has died.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/frank-miller-dead-marvel-dc-300-sin-city-dark-knight-returns/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/6127809/GalleryGraphicNovels_1900x900_BatmanTDKR_52af9e0b71daa3.50638882-1748x984.0.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1ea961b02ff41eacc67ad39b23bbef16c53cd8fd8d6a449f643379faab6f4a22",
-      "source_title": "Comics Legend Frank Miller Dies at 69",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-08T17:06:24.168541+00:00",
-      "headline_ne": "कमिक्सका हस्ती फ््र्याङ्क मिलरको ६९ वर्षको उमेरमा निधन",
-      "summary_ne": "‘द डार्क नाइट रिटर्न्स’, ‘डेयरडेभिल बोर्न अगेन’, ‘३००’ र ‘सिन सिटी’ जस्ता कमिक्स पुस्तकका लेखक तथा चित्रकार फ््र्याङ्क मिलरको निधन भएको छ।"
     }
   ]
 }
