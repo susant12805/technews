@@ -2602,10 +2602,10 @@
     "b43a78d86dc23f991f41332be2d2ffd3d6dd28db1ea5ae14bb4c2285e03f89f8",
     "759f7d14a7f730d496919cd658c705b350b4a90aa6892ef03a298a8719c4e517",
     "165959a5dc85f74906177edf8023bdb8e432ef41bf097d48a95953df0bcdfb9a",
-    "0b75f7e27d6c3b96ac0be9e5f11e18d06afd0e53259c233e41151202effa24dd"
+    "0b75f7e27d6c3b96ac0be9e5f11e18d06afd0e53259c233e41151202effa24dd",
+    "34ea868c5a2e5c0f871e070cade16cafc180b505c00a8a75f8174031710accd7"
   ],
   "titles": [
-    "RCE Exploit in TeamViewer",
     "Damon Albarn, Taylor Swift, Colin Meloy Earn 2027 Golden Globe Nominations",
     "Tidal is kicking AI music off its streaming service",
     "Cohere updates its open-source transcription model, launches a nano version",
@@ -2904,7 +2904,8 @@
     "'You Already Have a Card Game': Star Wars Unlimited Players Push Back on Magic Crossover",
     "Maluma, Omar Courtz, and Rawayana Lead Strong Latino Contingent on Barack Obama’s 2026 Playlist",
     "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-    "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too"
+    "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "Fraud prevention as a catalyst for growth"
   ],
   "daily": {
     "2026-12-09": {
@@ -2915,11 +2916,11 @@
       "music": 13,
       "science": 10,
       "business": 6,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 128
+    "calls": 129
   }
 }
