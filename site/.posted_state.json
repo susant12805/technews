@@ -2625,13 +2625,18 @@
     "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
     "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
     "9d71440dbde09867a061665b8001abdf5bff502895cb109dfe802a7737c67bcd",
-    "f35330b392a322c750db83ca869d97427214adfce469fad1deea000c6c17c34f"
+    "f35330b392a322c750db83ca869d97427214adfce469fad1deea000c6c17c34f",
+    "e1c743b82270f4ec00cb941e87d141303f3f07cd24e9b7df8c2a97015495db29",
+    "074fea851931b1924d8b25cdd18993479667cc435cdf5bf70befa3bba564dd0f",
+    "66e1fcbd1bdebe078fcf803f439e42963cf7e821cf55a218565e2bad2779f837",
+    "ac03a276d813a498df9b73b869cc99e335be4bee104688cc9def267c0aa34500",
+    "e5b111eb12352958fe9308b86a6a9f1eb57248bce90bbf0007d81b6caaf85afc",
+    "91576e37fdbaf17b97a616b6de668e1267717cd2bf8a64ab114d3b16befd33f3",
+    "bbd102e9143f8ab219f6b22995ecf4b045c02724b56d8d5eef31edfb21c62836",
+    "dea0fdd6ae3896acbf852fcd1df06c1e65ffd2b06e2fd812e56ae3bf368d507a",
+    "17b8b87acee7bfb529f57f39085b0c1d9857d24a84e2c6f05ba7fc6d945b3b50"
   ],
   "titles": [
-    "Golden Globes 2027: Taylor Swift, Travis Scott, Damon Albarn Nominated",
-    "NASA Heliophysics Prize",
-    "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-    "Golden Globes Snubs and Surprises: Tom Cruise Scores as ‘Digger,’ ‘Pitt’ Women Left Out, ‘Dune 3’ Deserted and Jaafar Jackson as ‘Michael’ Ignored",
     "PlayStation 5 console stock is seemingly so low that Sony is currently taking pre-orders on refurbished consoles",
     "RSP calls all-party meeting for Wednesday",
     "Taylor Swift Receives Golden Globe Nomination for ‘Toy Story 5’ Original Song",
@@ -2927,15 +2932,19 @@
     "Chiding EPA, scientists say it’s clear climate change impacts health",
     "Birds that sing before dawn tend to be more promiscuous",
     "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "A landmark report forecast AI doom by 2030. We checked if it’s on track"
+    "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award",
+    "Here’s Every Billboard Hot 100 Year-End No. 1 Song",
+    "Nvidia Shareholders Turn On Jensen Huang As The Chipmaker’s Stock Price Plummets",
+    "Two men killed in wall collapse in Dolakha"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 14,
+      "gaming": 15,
       "tech": 13,
-      "nepal": 14,
-      "entertainment": 14,
-      "music": 14,
+      "nepal": 15,
+      "entertainment": 15,
+      "music": 15,
       "science": 12,
       "business": 8,
       "ai": 6
@@ -2943,6 +2952,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 140
+    "calls": 141
   }
 }
