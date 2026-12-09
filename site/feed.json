@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-09T14:50:39.946252+00:00",
+  "updated": "2026-12-09T15:01:45.997155+00:00",
   "posts": [
+    {
+      "id": "6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d",
+      "created_at": "2026-12-09T15:01:45.997155+00:00",
+      "category": "ai",
+      "headline": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d",
+      "source_title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386",
+      "created_at": "2026-12-09T15:01:45.940256+00:00",
+      "category": "tech",
+      "headline": "What we predict will happen in 2027",
+      "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year. From Apple creating its first foldable phone to the…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386",
+      "source_title": "What we predict will happen in 2027",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8cb15b294d6cd3f16240633a259a61841afde2f03250292e35e61fe49d36e762",
       "created_at": "2026-12-09T14:50:39.946252+00:00",
@@ -2411,39 +2439,6 @@
       "hot": false,
       "headline_ne": "सेन्ट जोन्स नदीमा बाढी",
       "summary_ne": "नोभेम्बर महिनामा परेको दुई चरणको अत्यधिक वर्षाका कारण ढिलो पानी निकास हुने फ्लोरिडाको उक्त नदीमा पानीको सतहले रेकर्ड कायम गरेको छ।"
-    },
-    {
-      "id": "67b290abbf9bd3da9a46996b3884bf013e8829f41b2067a7222e23a9cb95e892",
-      "created_at": "2026-12-08T15:50:44.261810+00:00",
-      "category": "ai",
-      "headline": "Nvidia keeps finding out about chip diversion from journalists",
-      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=67b290abbf9bd3da9a46996b3884bf013e8829f41b2067a7222e23a9cb95e892",
-      "source_title": "Nvidia keeps finding out about chip diversion from journalists",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पत्रकारहरूबाटै चिप डाइभर्सनबारे थाहा पाइरहन्छ एनभिडिया",
-      "summary_ne": "धेरैजसो उच्च अधिकारीहरूले अक्टोबर २०२५ मा न्युयोर्क टाइम्समा प्रकाशित एक लेखमार्फत मेगास्पिडका समस्याहरूबारे थाहा पाएका थिए।"
-    },
-    {
-      "id": "2822014398ebce4a96e3a0ceca549a3cf4bf8f0a78feac987a5cb7fa3a8c5501",
-      "created_at": "2026-12-08T15:50:44.124850+00:00",
-      "category": "entertainment",
-      "headline": "Pam Abdy and Mike De Luca’s First Project at Netflix: Sofia Franklyn’s ‘Daddy Issues’ Movie",
-      "summary": "The book deal marks the inaugural feature under the recently ousted Warner Bros. film chiefs' label at the streaming giant.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/netflix-sofia-franklyns-memoir-1236771857/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2822014398ebce4a96e3a0ceca549a3cf4bf8f0a78feac987a5cb7fa3a8c5501",
-      "source_title": "Pam Abdy and Mike De Luca’s First Project at Netflix: Sofia Franklyn’s ‘Daddy Issues’ Movie",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-08T15:50:44.124850+00:00",
-      "headline_ne": "पाम अब्डी र माइक डि लुकाको नेटफ्लिक्समा पहिलो प्रोजेक्ट: सोफिया फ्राङ्क्लिनको ‘ड्याडी इस्युज’ चलचित्र",
-      "summary_ne": "वार्नर ब्रदर्सका हालै पदच्युत भएका चलचित्र प्रमुखहरूको स्ट्रिमिङ巨क कम्पनीको ब्यानरमा यो पुस्तकको सम्झौता पहिलो फिचर चलचित्र बनेको छ।"
     }
   ]
 }

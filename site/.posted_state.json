@@ -2611,11 +2611,12 @@
     "1e252d9a481b682473439f0c4e7f754fa8ffa99e0713434cb36f06433a55dca7",
     "23c5efde19a15efc0d64942b847ec9898302fc43455dd093f2ad7835eca1b97a",
     "bf377310e32222ee1e9d162492d5636011b72f8a5bbc4558c3f608959e2783c1",
-    "8cb15b294d6cd3f16240633a259a61841afde2f03250292e35e61fe49d36e762"
+    "8cb15b294d6cd3f16240633a259a61841afde2f03250292e35e61fe49d36e762",
+    "4c12f39bd0c321eb04b4e4035c44ae26a063d5874e5e8acef662d6129e0c42ef",
+    "372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386",
+    "6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d"
   ],
   "titles": [
-    "Fall Out Boy Scores Its Second Alternative Airplay No. 1 With ‘Aces’",
-    "Jewel Announces 2027 “An Evening With Jewel” Acoustic Tour",
     "Quantum and classical physics may not be that different, after all",
     "Creed Announce 2027 North American Tour with Shinedown",
     "So all software is free as in money now?",
@@ -2913,22 +2914,24 @@
     "Game Awards 2026: All Game of the Year Nominees and Predictions",
     "President issues two more ordinances as infrastructure summit opens",
     "Barack Obama: Not a Member of Digger Nation",
-    "Why the Man City scandal's been met by a wall of silence in Abu Dhabi"
+    "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+    "What we predict will happen in 2027",
+    "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work"
   ],
   "daily": {
     "2026-12-09": {
       "gaming": 14,
-      "tech": 12,
+      "tech": 13,
       "nepal": 14,
       "entertainment": 14,
       "music": 14,
       "science": 10,
       "business": 7,
-      "ai": 3
+      "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 133
+    "calls": 134
   }
 }
