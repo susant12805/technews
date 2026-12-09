@@ -2578,14 +2578,14 @@
     "0258b8176010c1c1e2d318592bb4a40b1172aaa1c8715636180c5ffd88e65e40",
     "939a906a9d0526a9531cc552446e80917c90c8c91f1662a3b13f7933de934f73",
     "8f026125fcb2dac63952942a3258a320fb1443b63d836a7a90090acd4d07eb4a",
-    "4927036322840d9b83ecfe357bc710d725d7a64b45b13e674a85514e83fef1cc"
+    "4927036322840d9b83ecfe357bc710d725d7a64b45b13e674a85514e83fef1cc",
+    "d146614a7ee638b5162a63be0b962088012f164f8722be87689f26c6a1ab42de",
+    "d37366384cd223290143889cf3e66285605eeffe99e96a23a0bb53d9062b5775",
+    "3494c5222a97c901ab4080d1e024c93f51b66e1a277a912dc05f98754234c202",
+    "891deaacad8ea0f4e55aecd5cdbb0321f23e64548be2e8ebe52939f867e99125",
+    "3f211fa93f58155b8de838424ec45882d5edbe18f622fe315240baeb252f1772"
   ],
   "titles": [
-    "Gwyneth Paltrow Recalls Urgent Letter Madonna Wrote to Her When She Was a Teen Insisting She Give Up This Nasty Habit",
-    "2026 was the make-or-break year for foldable phones",
-    "Super El Niño will reduce the rate at which the planet is warming",
-    "We made startling discoveries about Stonehenge and ancient Britons in 2026",
-    "Elton John to Headline Spotify’s Next ‘Billions Club’ Live Concert in London",
     "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
     "Shraddha Shrestha appointed Nepal Tourism Board CEO",
     "New York Times to Buy Letterboxd for $330 Million",
@@ -2880,21 +2880,27 @@
     "BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online",
     "L&G confirms it will lose more than 300 staff",
     "Oof, tech really got expensive this year",
-    "New York governor says she made ‘over 500’ reforms with the help of AI"
+    "New York governor says she made ‘over 500’ reforms with the help of AI",
+    "Warner Bros Officially Locks In The Batman Director Matt Reeves for 3 More Years",
+    "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
+    "Two arrested after ruckus at Shekhar Koirala’s contact office",
+    "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+    "Reflection Robotics’ new model aims to one-shot electronics manufacturing"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 11,
+      "gaming": 12,
       "tech": 10,
-      "nepal": 11,
-      "entertainment": 11,
-      "music": 11,
+      "nepal": 12,
+      "entertainment": 12,
+      "music": 12,
       "science": 10,
-      "business": 6
+      "business": 6,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 110
+    "calls": 111
   }
 }
