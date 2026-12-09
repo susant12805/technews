@@ -2656,13 +2656,15 @@
     "e244013d4b7f4bfb120d3094d33380387c74e74a57e70748b648934e9af9fc65",
     "8ed528f350b4f3deabc74c2766be6d2031109dee4b327ffa04a6c269decdbf9d",
     "8d67ed881bb959a2b21b1d89c35bb471b45db8dcfbba59e4f1b443f296daf3c9",
-    "8c2df18285f95a8dd742dc05a6e5a2a70ebb17f91b10a393a1e3b21cf42d58d9"
+    "8c2df18285f95a8dd742dc05a6e5a2a70ebb17f91b10a393a1e3b21cf42d58d9",
+    "5577ea37bdbcba7999e0b2a159ef8f8a79db3af81bc66cd87727b1075a99822e",
+    "51ffce5ebad80416665cbc3e2fec820c5d7325b90b606ce245181b5340209534",
+    "f330dac9f8542fca92c9ddd33d811fb9135bbcd00c6186f1b1725e1f30ed319d",
+    "c7fa38a917f05d7152aced81b5ac00187d171076588b7cfec351f0b22140667b",
+    "0d0819e99f43e28b1de7794d12ef3e8afd5fcb6f43aa7ec2ac27db5943cc35e7",
+    "25520548b30f01aca935cd936306dad87717015a93ec615fd1586121702697a8"
   ],
   "titles": [
-    "‘The Odyssey’ Leads 2027 Golden Globe Nominations: Here’s the Full List of Nominees",
-    "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
-    "Tom Cruise Earns First Golden Globe Nomination Since Returning His Three Awards In Protest",
-    "Minister Shrestha leaves for Abu Dhabi",
     "Satellites in the Thermosphere",
     "The Ionosphere and Thermosphere Respond to May 2024 Solar Storm",
     "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
@@ -2958,15 +2960,19 @@
     "How Mazda and OpenAI are rethinking automotive design with Astra",
     "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
     "Karta raises $50M Series B to help rich foreigners use American credit cards",
-    "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses"
+    "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus",
+    "D4vd Lawsuit Dropped as Celeste Rivas Hernandez’s Parents Will ‘Focus Solely’ on Murder Case",
+    "UML’s Koshi committee tells chief minister Hikmat Karki to step down",
+    "Jimmy Kimmel Was ‘Going to Retire’ Seven Years Ago but Stayed Partly Due to Donald Trump: ‘I Love Sticking It Up His Ass Every Night’"
   ],
   "daily": {
     "2026-12-09": {
-      "gaming": 15,
+      "gaming": 16,
       "tech": 15,
-      "nepal": 15,
-      "entertainment": 15,
-      "music": 15,
+      "nepal": 16,
+      "entertainment": 16,
+      "music": 16,
       "science": 15,
       "business": 10,
       "ai": 8
@@ -2974,6 +2980,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 150
+    "calls": 151
   }
 }
