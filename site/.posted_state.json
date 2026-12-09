@@ -2643,7 +2643,9 @@
     "90cfeb8860bffdbd80ea397526535f0780923d09a6875de3a167b82d70c40cba",
     "794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e",
     "073e224170b6887666a474cbefbb08427b216fd8d5f8229220a013297337273b",
-    "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688"
+    "8e6b1c07d0ac437b58100fdee9843adc06ea50c106339b955acb3268c9d0f688",
+    "4047b5f0e3e7559ebf51cdfb44865ca096dc7bb5c929fe9bc110372721e4c959",
+    "7f1ef560acab9b424af843857bc4f4111e8af5e7e3c22813b4ef17724ff2996c"
   ],
   "titles": [
     "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
@@ -2961,6 +2963,6 @@
   },
   "llm": {
     "date": "2026-12-09",
-    "calls": 144
+    "calls": 145
   }
 }
