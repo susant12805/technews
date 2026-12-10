@@ -2998,15 +2998,17 @@
     "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564",
     "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564",
     "577bcfd6340fcccbaeff98ec93575fb6dbf2bff63224900f36c4f7559ce98d3c",
-    "65b8ad3eac5a9e922623cec45e7d78aec0e9e8cecf14156505e1a0c9e541000a"
+    "65b8ad3eac5a9e922623cec45e7d78aec0e9e8cecf14156505e1a0c9e541000a",
+    "e569172c8f55adc323de893ff5511eb58b11af863338b6aa83d61acd71d87b4d",
+    "782255a7723d0d3ece324ed752e83105b0c851626985664cf58b112607df9c36",
+    "503aedcd348c7c52d0ff7f4c2d30d6d1c8d503a1483ee2aeb7a6c46ffb9b85d5",
+    "311ce8e911aca7a63b1946ec40e0965e8d797efb5ecf8208199cd2c2d0f6dbbb",
+    "cb40b1ea955631b56429ecaf3d9f447aa07654459d1be17ab9d1f077a519248f",
+    "d2fc745860da9c876ec3d2863cb9cb2b0aaadda43489e6cd83b786d02bad5bfa",
+    "d2fc745860da9c876ec3d2863cb9cb2b0aaadda43489e6cd83b786d02bad5bfa",
+    "4442b4d62dc90334e6ec23ec0b89868eb2e19eb283e3b92a2b0ba8d7a0972a1e"
   ],
   "titles": [
-    "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
-    "Comics Legend Frank Miller Dies at 69",
-    "High-level political mechanism meeting: Political parties fail to forge consensus",
-    "Google’s Nano Banana 3 AI image generator can match your custom style",
-    "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
-    "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
     "Batman and Daredevil comic book creator Frank Miller dies at 69",
     "NASA’s Mars Rovers Close Out Year of Records, New Science",
     "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -3300,22 +3302,28 @@
     "BMI and waist size changing in opposite directions may be a red flag",
     "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
     "Investing in San Francisco",
-    "Sunflower’s AI email app is designed to make your inbox a calmer place"
+    "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "Anthropic Leader Dario Amodei Named Time Magazine’s 2026 Person Of The Year",
+    "Infrastructure Summit 2026: 105 EOIs received for 28 projects worth USD 22.6 billion",
+    "EC Comics announces massive 2027 comeback with new series and a 70-year-old mystery",
+    "Daft Punk’s Thomas Bangalter to Curate Japanese Festival Kyotophonie",
+    "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+    "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 14,
-      "tech": 14,
-      "entertainment": 14,
-      "gaming": 14,
-      "nepal": 14,
-      "science": 14,
+      "music": 15,
+      "tech": 15,
+      "entertainment": 15,
+      "gaming": 15,
+      "nepal": 15,
+      "science": 15,
       "business": 7,
       "ai": 7
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 140
+    "calls": 141
   }
 }
