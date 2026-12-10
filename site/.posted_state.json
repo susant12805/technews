@@ -2948,11 +2948,14 @@
     "edff8633395e5f286f65be9aeb7d5f58b8c084b798a7c318373904e96dc51673",
     "338c8529497e2006bb2c34006f3ec8c755cd8e905bcf342c3714b1a13c8d52f3",
     "555245c6a2db86532ff9639fc06a92dbf42f7b8f5b521005f25ef3404e0c4834",
-    "70da61836f2ccaecde42cb5526bb3562b1d30e377267e0e767464a67a1c99a11"
+    "70da61836f2ccaecde42cb5526bb3562b1d30e377267e0e767464a67a1c99a11",
+    "aa3adc68ffce41f04c6e5a8aa984ee0513efeb43f85d1401eecbe47247902303",
+    "1678ab8dde7627fcdfb95d4f8d80a8aa7bdd2318697d82c3abe33f1642c82365",
+    "af138dc56738005502692d5a8463e351b4489a136d34b959690a29a222f11266",
+    "af138dc56738005502692d5a8463e351b4489a136d34b959690a29a222f11266",
+    "81636c782624c19fbcde5ac22f5e62d1d18e23e8b26af24d69231e124023643f"
   ],
   "titles": [
-    "How to solve the 'Fresh Evidence' puzzle in GTA 6",
-    "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
     "Call to speed up botched insulation repairs over fears it could take 10 years",
     "Roblox brings its AI game creation tool Build to the US",
     "James Taylor’s Berkshires Home Destroyed in Fire",
@@ -3250,7 +3253,9 @@
     "How do you capture a data center?",
     "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
     "2027 will be the hottest year on record by a wide margin",
-    "Royal Mail six-day delivery duty may need to change, regulator says"
+    "Royal Mail six-day delivery duty may need to change, regulator says",
+    "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+    "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
   ],
   "daily": {
     "2026-12-10": {
@@ -3260,12 +3265,12 @@
       "gaming": 12,
       "nepal": 12,
       "science": 12,
-      "business": 3,
-      "ai": 2
+      "business": 4,
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 116
+    "calls": 117
   }
 }

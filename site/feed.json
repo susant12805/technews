@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-10T12:50:39.811526+00:00",
+  "updated": "2026-12-10T13:00:48.100711+00:00",
   "posts": [
+    {
+      "id": "af138dc56738005502692d5a8463e351b4489a136d34b959690a29a222f11266",
+      "created_at": "2026-12-10T13:00:48.100711+00:00",
+      "category": "ai",
+      "headline": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=af138dc56738005502692d5a8463e351b4489a136d34b959690a29a222f11266",
+      "source_title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "1678ab8dde7627fcdfb95d4f8d80a8aa7bdd2318697d82c3abe33f1642c82365",
+      "created_at": "2026-12-10T13:00:47.982034+00:00",
+      "category": "business",
+      "headline": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+      "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/151483d0-f490-11f1-8195-9b194497d3ab.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1678ab8dde7627fcdfb95d4f8d80a8aa7bdd2318697d82c3abe33f1642c82365",
+      "source_title": "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "555245c6a2db86532ff9639fc06a92dbf42f7b8f5b521005f25ef3404e0c4834",
       "created_at": "2026-12-10T12:50:39.811526+00:00",
@@ -2413,37 +2441,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-09T14:40:31.542205+00:00"
-    },
-    {
-      "id": "4016d3819469a581b07de05e8514a33045aebedf6b13283ce61dbb13e5392581",
-      "created_at": "2026-12-09T14:32:56.880866+00:00",
-      "category": "tech",
-      "headline": "Google Globally Rolls Out Gemini AI Agent for Work",
-      "summary": "Google is globally rolling out the Gemini agent, a work-focused AI agent designed to accomplish tasks inside Google Workspace and connected services like Slack. The company is also introducing specialized 'Minis' AI agents that can be created for individual or team use.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4016d3819469a581b07de05e8514a33045aebedf6b13283ce61dbb13e5392581",
-      "headline_ne": "गुगलले कार्यक्षेत्रका लागि जेमिनी एआई एजेन्ट विश्वव्यापी रूपमा सार्वजनिक गर्दै",
-      "summary_ne": "गुगलले गुगल वर्कस्पेस र स्ल्याकजस्ता जोडिएका सेवाहरूभित्र कार्यहरू गर्न सक्ने जेमिनी एजेन्ट विश्वव्यापी रूपमा सार्वजनिक गर्दैछ। कम्पनीले व्यक्तिगत वा टोलीको प्रयोगका लागि विशेष 'मिनिज' एआई एजेन्टहरू बनाउन सकिने घोषणा पनि गरेको छ।",
-      "source_title": "Google is rolling out its Gemini AI agent for work",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-09T16:30:43.759557+00:00"
-    },
-    {
-      "id": "34ea868c5a2e5c0f871e070cade16cafc180b505c00a8a75f8174031710accd7",
-      "created_at": "2026-12-09T14:25:24.650746+00:00",
-      "category": "ai",
-      "headline": "Financing Platform Fundwell Struggles to Scale Its Digital Tools",
-      "summary": "फाइनान्सिङ प्लेटफर्म फन्डवेलले व्यवसायहरूलाई पैसा व्यवस्थापन गर्न मद्दत गर्ने डिजिटल र वित्तीय उपकरणहरूको पूर्ण सुइट निर्माण गर्ने लक्ष्य राखेको थियो। तर, नयाँ आवेदकहरूले कागजातहरू अपलोड गर्ने झन्झटेड प्रक्रियाको सामना गर्नुपरेका कारण धेरै प्रयोगकर्ताहरूले साइन अप गर्न छोड्दा संगठनलाई विस्तार गर्न कठिनाई भयो।",
-      "source_name": "Artificial intelligence – MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=34ea868c5a2e5c0f871e070cade16cafc180b505c00a8a75f8174031710accd7",
-      "source_title": "Fraud prevention as a catalyst for growth",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
