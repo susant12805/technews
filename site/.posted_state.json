@@ -3034,15 +3034,17 @@
     "e4aa936c6f743ba45b8999ee9d1d88ac2f234af860820788a7eaa6470522e9a3",
     "9490a49c9d0c66f78bcefee861445a10e0ff9910ba9a02e49ab91d6553da3dc5",
     "2d30cc7578d235a2028c250cb5d4285adeb799029000f40e7a94fb46224b964c",
-    "0b13fcdeacb74b876a02d3a91328b03a5b9ef74aecace726dfd6069d6fce83e5"
+    "0b13fcdeacb74b876a02d3a91328b03a5b9ef74aecace726dfd6069d6fce83e5",
+    "e1427eef23f6387d1de5cb3c3419dc144e2729d2f491707bf5f6c8b41399cb49",
+    "4271e9b04344db46f16a22e4b75fd066e4c501ea60842f9a8435556ab4da7638",
+    "c433937da0a60b19e4a6610aa5eddbd4845c05821c2f977aeebd2213b3dc4786",
+    "041daa7fc85cb0d2bc86791185a725114dba7ac11a058e12fcb678a54a266fed",
+    "021d8d08959d25872f0710e5078687a18c888277b6fb41bf5256f73991c42bbf",
+    "69d86643a37b1497c2a6e05a5bbc9b3b42d9b5e4a7e2f722946ff67b1053e11f",
+    "9211d99416630bd906296e6c001b9b04706799843fda92a01c829875a7c40cc0",
+    "759543ebac984afcbe396abe37d6cc8ae727cc142642504bd6ad4aab62885415"
   ],
   "titles": [
-    "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "Quiver debuts a newsreader that uses AI to organize articles by topic",
-    "Phoebe Bridgers Praises Cameron Winter: “He’s Like Jesus Christ on Earth to Save Us All from Bad Art”",
-    "Stage Tour Isn’t The Rock Band Replacement I Was Hoping For, But It Has Potential",
-    "All-party meeting ends without agreement on election schedule",
-    "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
     "Ask HN: I'm Burned Out",
     "Perplexity builds and secures AI search with Codex and Daybreak",
     "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
@@ -3336,22 +3338,28 @@
     "A Knight of the Seven Kingdoms Season 2 Trailer Leaks and Confirms Official Release Date",
     "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
     "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-    "Could open AI models be made illegal due to the risks to cryptography?"
+    "Could open AI models be made illegal due to the risks to cryptography?",
+    "Speaker Aryal leaves for Qatar",
+    "Iman Vellani Confirms Return as Ms. Marvel in Avengers: Doomsday",
+    "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
+    "Apple tests locking iPhone apps over missed device payments",
+    "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
+    "The Milky Way might not collide with the Andromeda galaxy, after all"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 16,
-      "tech": 16,
-      "entertainment": 16,
-      "gaming": 16,
-      "nepal": 16,
-      "science": 16,
+      "music": 17,
+      "tech": 17,
+      "entertainment": 17,
+      "gaming": 17,
+      "nepal": 17,
+      "science": 17,
       "business": 7,
       "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 160
+    "calls": 161
   }
 }
