@@ -3071,7 +3071,8 @@
     "a4009982fc7aa6089f84a6e0aecf8c02d0e0132bc5b96db60a522c685a69dd15",
     "35ad90370b10a99618cc14551da149dd6acfcf14a1bde508eb6556b627ec122f",
     "781254ae8a583c24c1504dd9777d9d4393be25615d3bd26091be0f213236fa68",
-    "e1eff517ba0d3c9098d8b4cd5d9558ade8bedb04222a7120e9e8fac5114584f2"
+    "e1eff517ba0d3c9098d8b4cd5d9558ade8bedb04222a7120e9e8fac5114584f2",
+    "e853a649188ba25972fd5d27cfab8330397d33b30af43af9a6a626367283af19"
   ],
   "titles": [
     "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
@@ -3389,6 +3390,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 173
+    "calls": 174
   }
 }
