@@ -2986,10 +2986,11 @@
     "e0a0b512ee60dd1d4ca68f33bf90d87227d184a7ee7a7223d0399df98b51c2f9",
     "8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2",
     "cc535f30f7ef69696b4d77af3dd834b1840439e79843607d1cd1526302e8092d",
-    "6fcd670705490e5590ec9548e68a0fa0bbe994301f32453aa95e3a3a90ea2050"
+    "6fcd670705490e5590ec9548e68a0fa0bbe994301f32453aa95e3a3a90ea2050",
+    "6332600c9860cb7e6a28f265e95e7f877a550e2fa298173936acaf77d349e882",
+    "01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479"
   ],
   "titles": [
-    "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
     "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
     "World on borrowed time with AI safety, Microsoft warns",
     "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
@@ -3288,7 +3289,8 @@
     "2027 Sundance Film Festival to Spotlight Judd Apatow’s Billy Strings Doc, Movies About Julie Andrews, Bruce Springsteen",
     "Five groups show interest in Nijgadh airport, three in Upper Arun hydropower project",
     "You can now ask Gemini for Home to remember things you might forget",
-    "BMI and waist size changing in opposite directions may be a red flag"
+    "BMI and waist size changing in opposite directions may be a red flag",
+    "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites"
   ],
   "daily": {
     "2026-12-10": {
@@ -3299,11 +3301,11 @@
       "nepal": 14,
       "science": 14,
       "business": 7,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 133
+    "calls": 134
   }
 }

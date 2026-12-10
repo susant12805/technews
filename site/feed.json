@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T14:40:35.579443+00:00",
+  "updated": "2026-12-10T15:01:07.220694+00:00",
   "posts": [
+    {
+      "id": "01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479",
+      "created_at": "2026-12-10T15:01:07.220694+00:00",
+      "category": "ai",
+      "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479",
+      "source_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2",
       "created_at": "2026-12-10T14:40:35.579443+00:00",
@@ -2421,22 +2435,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-09T17:35:19.569947+00:00"
-    },
-    {
-      "id": "47f184e1bb16e4ece53c241ec3cf23c6557c03bb10392e6a4ed7a5875d147d0c",
-      "created_at": "2026-12-09T15:55:26.259091+00:00",
-      "category": "science",
-      "headline": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-      "summary": "NASA’s EXCITE scientific balloon mission has completed preparations for a multiday flight from Antarctica.",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/excite/2026/blog-posts/HRK01034.jpg?w=1280&#038;h=853&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=47f184e1bb16e4ece53c241ec3cf23c6557c03bb10392e6a4ed7a5875d147d0c",
-      "source_title": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नासाको एक्साइट बेलुन मिसन अन्टार्कटिक उडानका लागि तयार",
-      "summary_ne": "नासाको एक्साइट वैज्ञानिक बेलुन मिसनले अन्टार्कटिकाबाट बहुदिने उडानको तयारी पूरा गरेको छ।"
     }
   ]
 }
