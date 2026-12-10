@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T16:03:03.930463+00:00",
+  "updated": "2026-12-10T16:10:31.825580+00:00",
   "posts": [
+    {
+      "id": "7e33c64e4f3e8d6a0ab870f5e8ea755899373427be09e31e237b1f9a222d9e52",
+      "created_at": "2026-12-10T16:10:31.825580+00:00",
+      "category": "entertainment",
+      "headline": "Broadcaster and Former News Presenter Eamonn Holmes Dies at 67",
+      "summary": "British broadcaster and host Eamonn Holmes has died at the age of 67. His family confirmed his passing in a statement shared with major news outlets this afternoon.",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/eamonn-holmes-dead-aged-67-1237246631/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/National-Television-Awards-2021-Red-Carpet-Arrivals-1000.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7e33c64e4f3e8d6a0ab870f5e8ea755899373427be09e31e237b1f9a222d9e52",
+      "headline_ne": "सञ्चारकर्मी तथा पूर्व समाचार प्रस्तुतकर्ता इआमोन होल्म्सको ६७ वर्षको उमेरमा निधन",
+      "summary_ne": "बेलायती सञ्चारकर्मी तथा प्रस्तोता इआमोन होल्म्सको ६७ वर्षको उमेरमा निधन भएको छ। उनका परिवारले आज दिउँसो प्रमुख समाचार माध्यमहरूलाई दिएको एक विज्ञप्ति मार्फत उनको निधनको पुष्टि गरेका छन्।",
+      "source_title": "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-10T16:10:31.825580+00:00"
+    },
     {
       "id": "6ab5a7d659abe0f6bbf69eeda7ea2774f5935d289258055caa4d6c28569e25cb",
       "created_at": "2026-12-10T16:03:03.930463+00:00",
@@ -2418,22 +2435,6 @@
       "hot": false,
       "headline_ne": "एमालेको कोशी कमिटीद्वारा मुख्यमन्त्री हिक्मत कार्कीलाई राजीनामा दिन आग्रह",
       "summary_ne": "पार्टीको प्रदेश कमिटीले कार्कीलाई संसदीय दलको बैठक बोलाउन, पार्टी नेताको रूपमा आफ्नो ुपतियोगी तिलकुमार मेन्याङ्बोलाई नेतृत्व लिन बाटो खुला गरिदिन र मुख्यमन्त्रीबाट आफूलाई फेर्ने प्रक्रिया थाल्न आग्रह गरेको छ।"
-    },
-    {
-      "id": "51ffce5ebad80416665cbc3e2fec820c5d7325b90b606ce245181b5340209534",
-      "created_at": "2026-12-09T17:05:27.593185+00:00",
-      "category": "music",
-      "headline": "D4vd Lawsuit Dropped as Celeste Rivas Hernandez’s Parents Will ‘Focus Solely’ on Murder Case",
-      "summary": "The family of the 14 year old girl dismissed their wrongful death lawsuit in favor of the ongoing criminal charges as they seek “justice for Celeste.”",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/d4vd-celeste-rivas-hernadez-parents-end-civil-case/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=51ffce5ebad80416665cbc3e2fec820c5d7325b90b606ce245181b5340209534",
-      "source_title": "D4vd Lawsuit Dropped as Celeste Rivas Hernandez’s Parents Will ‘Focus Solely’ on Murder Case",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "सेलेस्टे रिभास हर्नान्डेजका अभिभावकले हत्याको मुद्दामा मात्रै 'ध्यान केन्द्रित गर्ने' भएपछि डिफोर्डविरुद्धको मुद्दा फिर्ता",
-      "summary_ne": "१४ वर्षीया बालिकाको परिवारले 'सेलेस्टेका लागि न्याय' खोज्ने क्रममा चलिरहेको फौजदारी अभियोगलाई प्राथमिकता दिँदै आफ्नो गैरकानूनी मृत्युको मुद्दा खारेज गरेका छन्।"
     }
   ]
 }
