@@ -2769,15 +2769,18 @@
     "28b6e60539671c33118886cbba21ba4db967a3f04ea91e037567344c24e16a30",
     "652fdc23267390700f314b2872de5bd581d9af464c246ddd45bc27abb19ec8cb",
     "6901bcaaaff1f00a9dec7be23b169330d96522561ed97cee790166192a24048e",
-    "7095ea031401b6b7a17996a21cd492f7465e76b2da82b25a7e492ec3f3f913e9"
+    "7095ea031401b6b7a17996a21cd492f7465e76b2da82b25a7e492ec3f3f913e9",
+    "678c3b05650357393335be4b11bb8d5293fb7ad95aac28bc94e5fa97bab72d04",
+    "7619d599d1206f6f34848c128ee4dd4d59a2a16e5d70331feae4f6ea957d6b8a",
+    "cb96362715e2b4dc9b9c788cf0e66aad51a5c9fd67da36b9e607492f9bf74adb",
+    "2df4114d1604beea736219d53425602bc4574b88153c4cc17cebe44d7375cacb",
+    "a17be22fd533460891a1496b085204dbebae1c8873204c7e62c7d2c9cde04047",
+    "b2df8cccf49b005048072b9826f16ce8524e7d7a2839748d8053d985944951eb",
+    "0abc849b27b9ba4001f4266ed27390e9f9bfe762b76d227f370c50de0ab17f83",
+    "bd269cf93776c93bbc9e46553c9b93fe49386b539bd14b78acbdd27d91d98f15",
+    "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76"
   ],
   "titles": [
-    "NEPSE drops below 2,600 points as index loses 12.61 points",
-    "‘The Ring’ Child Actor Became a Lawyer Who Questioned Jensen Huang During 12-Hour Nvidia Congressional Hearing",
-    "James T. Russell, Pioneer Behind Compact Disc Technology, Dead at 95",
-    "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
-    "Extend 14-day limit on embryo research to 30 days, says ethics body",
-    "They stood by their families and defended their land. Yet they remain without citizenship",
     "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
     "‘Beach Boys’ Mike Love Cause Of Death Revealed",
     "NRB fixes foreign exchange rates for today",
@@ -3071,22 +3074,26 @@
     "Nvidia has reduced CEO Jensen Huang’s salary to $1",
     "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
     "Former product chief at X launches trust infrastructure startup called Foil",
-    "Can $34,000 buy you a decent job in China? This family thought so"
+    "Can $34,000 buy you a decent job in China? This family thought so",
+    "A Twin Peaks Video Game is Coming",
+    "Anthropic tries to block Claude from being used to crack security systems",
+    "Ellie Goulding Discontinues Lawsuit Against Former Managers",
+    "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
+    "Deuba-led NC faction to begin voting for central leadership today",
+    "NASA Awards Moon Base Transportation Engineering Support Contract"
   ],
   "daily": {
-    "2026-12-09": {
-      "gaming": 20,
-      "tech": 20,
-      "nepal": 20,
-      "entertainment": 20,
-      "music": 20,
-      "science": 20,
-      "business": 16,
-      "ai": 18
+    "2026-12-10": {
+      "music": 1,
+      "tech": 1,
+      "entertainment": 1,
+      "gaming": 1,
+      "nepal": 1,
+      "science": 1
     }
   },
   "llm": {
-    "date": "2026-12-09",
-    "calls": 200
+    "date": "2026-12-10",
+    "calls": 8
   }
 }
