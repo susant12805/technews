@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T20:55:32.823428+00:00",
+  "updated": "2026-12-10T21:10:31.044724+00:00",
   "posts": [
+    {
+      "id": "dbf968afd9cc379e8481fde6292e07a65f7f619b5d55c60467a79479620a4a80",
+      "created_at": "2026-12-10T21:10:31.044724+00:00",
+      "category": "business",
+      "headline": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "summary": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dbf968afd9cc379e8481fde6292e07a65f7f619b5d55c60467a79479620a4a80",
+      "source_title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab",
       "created_at": "2026-12-10T20:55:32.823428+00:00",
@@ -2431,22 +2445,6 @@
       "hot": false,
       "headline_ne": "ड्रेकको 'नट लाइक अस' मुद्दा, मारियाको 'क्रिसमस' जित, पेरिस ज्याक्सनको फैसला र अन्य संगीत कानुनसम्बन्धी समाचार",
       "summary_ne": "पछिल्लो 'लिगल बिट' न्युजलेटरमा ड्रेकको मानहानीको लडाइँ, मारियाको क्रिसमस उपहार, माइकल ज्याक्सनको सम्पत्तिसम्बन्धी विवाद र अन्य धेरै विषय समेटिएका छन्।"
-    },
-    {
-      "id": "8929f90f1c57e8480fee84b3158f4a3fa599d7c979085b92e8cc77265779e8e3",
-      "created_at": "2026-12-09T20:40:52.018960+00:00",
-      "category": "tech",
-      "headline": "Google will spin up quantum computer at MIT in 2028",
-      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8929f90f1c57e8480fee84b3158f4a3fa599d7c979085b92e8cc77265779e8e3",
-      "source_title": "Google will spin up quantum computer at MIT in 2028",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गुगलले सन् २०२८ मा एमआईटीमा क्वान्टम कम्प्युटर सञ्चालन गर्ने",
-      "summary_ne": "एमआईटीका लागि उक्त कम्प्युटर निर्माण र सञ्चालन गरेबापत गुगलले नखुलाइएको रकम प्राप्त गर्दैछ।"
     }
   ]
 }
