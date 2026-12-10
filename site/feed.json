@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T20:40:51.349906+00:00",
+  "updated": "2026-12-10T20:45:37.953239+00:00",
   "posts": [
+    {
+      "id": "eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe",
+      "created_at": "2026-12-10T20:45:37.953239+00:00",
+      "category": "science",
+      "headline": "NASA and Italy Sign Agreement for Moon Base Module",
+      "summary": "NASA Administrator Jared Isaacman and Italian Space Agency Ambassador Mario Cospito signed an agreement for the Multi-Purpose Habitation module during Italian Space Day. The signing event took place at the Embassy of Italy in Washington, formalizing Italy's support for NASA's Moon Base.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe",
+      "headline_ne": "नासा र इटालीबीच चन्द्रमा आधार शिविरका लागि सम्झौतामा हस्ताक्षर",
+      "summary_ne": "इटालीको अन्तरिक्ष दिवसका अवसरमा नासाका प्रशासक जेरेड इसाकम्यान र इटालीको अन्तरिक्ष एजेन्सीका राजदूत मारियो कोस्पिटोले मल्टि-पर्पोज ह्याबिटेसन मोडलका लागि सम्झौतामा हस्ताक्षर गरेका छन्। वासिङ्टनस्थित इटालीको दूतावासमा भएको सो कार्यक्रमले नासाको चन्द्रमा आधार शिविरलाई सहयोग गर्ने इटालीको भूमिकालाई औपचारिकता दिएको छ।",
+      "source_title": "Replica Spacesuit at Embassy of Italy",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "53b1e2d87ee21bc4123fb32b0787e78e26cda57a16d7002ecb15873f96356749",
       "created_at": "2026-12-10T20:40:51.349906+00:00",
@@ -2427,23 +2443,6 @@
       "hot": false,
       "headline_ne": "पोकेमोन पोकोपिया डीஎல்सीका लागि ड्याजलिंग डेकोरेशन्स ह्याबिटेट डेक्स सूची",
       "summary_ne": "यस गाइडमा, तपाईंले ह्याबिटेट डेक्स पूरा गर्न र नयाँ पोकेमोन फेला पार्न पोकेमोन पोकोपिया ड्याजलिंग डेकोरेशन्स डीஎல்सीका सबै बासस्थानहरू पाउनुहुनेछ।"
-    },
-    {
-      "id": "2e5613330b69b392cc68e6594ed71e839f2442436bcba9b070216dfd8b3fd302",
-      "created_at": "2026-12-09T20:40:52.015225+00:00",
-      "category": "entertainment",
-      "headline": "Ebon Moss-Bachrach Cast in Netflix's 'The Corrections' Series",
-      "summary": "Ebon Moss-Bachrach has joined the cast of the upcoming Netflix series adaptation of Jonathan Franzen's novel \"The Corrections.\" He joins Meryl Streep, who was previously announced as a lead when the streamer ordered the show in April.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/ebon-moss-bachrach-the-corrections-series-netflix-1236970422/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/P1185CQW.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2e5613330b69b392cc68e6594ed71e839f2442436bcba9b070216dfd8b3fd302",
-      "headline_ne": "नेटफिक्सको शृंखला 'द कररेक्शन्स' मा इबन मोस-बाख्राच आबद्ध",
-      "summary_ne": "नाथन फ्रान्जेनको उपन्यासमा आधारित नेटफिक्सको आगामी शृंखला 'द कररेक्शन्स' मा इबन मोस-बाख्राच आबद्ध भएका छन्। गत अप्रिलमा स्ट्रिमरले शृंखला घोषणा गर्दा मेरिल स्ट्रिप मुख्य भूमिकामा रहने घोषणा गरिएको थियो।",
-      "source_title": "Ebon Moss-Bachrach Joins ‘The Corrections’ Series at Netflix",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-10T19:40:24.258494+00:00"
     }
   ]
 }

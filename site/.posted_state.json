@@ -3083,10 +3083,10 @@
     "1c25f1cc213e27956064ec0dcccb09466dc50718d308131cf7f347e2623c7a48",
     "446eb411de6aa7c5f2d99b24b0ac95a5294154c281157ac9f94e0bcbb535d083",
     "110c50a2957af24efc083d14f0f86abe2b6ca8ecc2a7c1c2ee274db75158c3e0",
-    "53b1e2d87ee21bc4123fb32b0787e78e26cda57a16d7002ecb15873f96356749"
+    "53b1e2d87ee21bc4123fb32b0787e78e26cda57a16d7002ecb15873f96356749",
+    "eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe"
   ],
   "titles": [
-    "Concept raises $18M to teach AI agents how to be good coworkers",
     "The Yetee Addresses Rain World Merchandise Controversy With A Blunt ‘F*ck AI’",
     "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop",
     "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -3385,7 +3385,8 @@
     "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
     "Gemini Notebook upgrade promises 93% fewer hallucinations",
     "Minister Yadav pledges to connect youth potential to energy transformation",
-    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns"
+    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "Replica Spacesuit at Embassy of Italy"
   ],
   "daily": {
     "2026-12-10": {
@@ -3394,13 +3395,13 @@
       "entertainment": 19,
       "gaming": 19,
       "nepal": 19,
-      "science": 18,
+      "science": 19,
       "business": 8,
       "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 181
+    "calls": 182
   }
 }
