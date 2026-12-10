@@ -3100,7 +3100,8 @@
     "89e1613e66853261bbd690d67e9d7f3501df8a3c8f82be6ce2bea20619fc5910",
     "a2a09232f232cfcfee8122e4f16040217e08051c8af573f71ed927dc705a4d94",
     "e4ba2c6fb4fe75c124e54dacae943afb2d80f9d42514d70462348dda92067edd",
-    "c7046932ea310732b2c4670cefefbe3ecaf38102edeca8db7bbd8a5217e33b67"
+    "c7046932ea310732b2c4670cefefbe3ecaf38102edeca8db7bbd8a5217e33b67",
+    "48bcd55778e85c64b2d97db21767ac7761ef712f045ad60279a6a517628b19dc"
   ],
   "titles": [
     "Scaling a coordinated response to critical vulnerabilities",
@@ -3418,6 +3419,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 189
+    "calls": 190
   }
 }
