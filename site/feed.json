@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T21:50:41.386668+00:00",
+  "updated": "2026-12-10T22:30:34.323948+00:00",
   "posts": [
+    {
+      "id": "759628e0666a2a3543ae3f88b1bce5ebd4a70a81a924951ae136aa91a5bce0a9",
+      "created_at": "2026-12-10T22:30:34.323948+00:00",
+      "category": "business",
+      "headline": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=759628e0666a2a3543ae3f88b1bce5ebd4a70a81a924951ae136aa91a5bce0a9",
+      "source_title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "eee363d187dd3fd90a700e46856dc418398890ca1d4a2a618009d9305ea1dd94",
       "created_at": "2026-12-10T21:50:41.386668+00:00",
@@ -2424,23 +2438,6 @@
       "hot_since": "2026-12-09T21:50:30.511986+00:00",
       "headline_ne": "डेभिड लिन्चको एस्टेटसँगको सहकार्यमा 'ट्विन पिक्स' भिडियो गेम बन्दै",
       "summary_ne": "यो गेममा खेलाडीहरूले काइल म्याकलाचलनले अभिनय गरेका एजेन्ट डेल कुपरको भूमिका निर्वाह गर्नेछन्। डेभिड लिन्चको एस्टेटसँगको सहकार्यमा 'ट्विन पिक्स' गेम निर्माण भइरहेको छ।"
-    },
-    {
-      "id": "9828fffcb5442a46093a3668873aff973a5b6e4fe8230a067d85f9f54b711703",
-      "created_at": "2026-12-09T21:50:30.510700+00:00",
-      "category": "tech",
-      "headline": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9828fffcb5442a46093a3668873aff973a5b6e4fe8230a067d85f9f54b711703",
-      "source_title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-09T21:50:30.510700+00:00",
-      "headline_ne": "स्पेसबल्स: द न्यु वनको टिजरले स्टार वार्स, ड्युन र अवतारको खिल्ली उडायो",
-      "summary_ne": "यो पनि: विलियम गिब्सनको प्रसिद्ध उपन्यासमा आधारित एप्पल टिभीको 'न्युरोम्यान्सर' को नयाँ टिजर सार्वजनिक।"
     }
   ]
 }
