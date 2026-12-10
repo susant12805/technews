@@ -2956,14 +2956,15 @@
     "81636c782624c19fbcde5ac22f5e62d1d18e23e8b26af24d69231e124023643f",
     "aff4ebb8d94566566a4d2d96c442ed4f7d5c9062d9e4b447e84a8c48e4ee488f",
     "776625dd49beac774aa197ed8c112a2bceea253fd94e041de4653edd361c066c",
-    "598dd1f16007e5176c37f887a53e5fb7c07a2eac426a9f433f33f43bc4113a8b"
+    "598dd1f16007e5176c37f887a53e5fb7c07a2eac426a9f433f33f43bc4113a8b",
+    "175d4a8196c64fd01927dd617e8e02be4f604825a43e7aa76ede3cf774b0f155",
+    "3f104f639aa64d645489abd5d874891b5d9665be4f02fa7c77e3cec487b21be9",
+    "498e9ced532af0e64b674bc760cc450e21b42bc1f7434356d14fdfed5a8c2140",
+    "1da3d1e09a188309d31143f39dbd08f325777e0e34a09dc4b92f32bae1749f18",
+    "86787385a7baabf16b52ca61ac28c18b9f02561fd6da223919b890ac82d4e5ed",
+    "4f581df63b6590c3aa99038c6f186a0ff2ca584b6916758abbc5a3584edc805b"
   ],
   "titles": [
-    "Call to speed up botched insulation repairs over fears it could take 10 years",
-    "Roblox brings its AI game creation tool Build to the US",
-    "James Taylor’s Berkshires Home Destroyed in Fire",
-    "India’s Nitin Gadkari arrives in Kathmandu for Nepal Infrastructure Summit 2026",
-    "Cyberpunk 2077’s Latest Patch Nerfs Its New Playstyle After It Was Already Struggling",
     "Pam Abdy and Mike De Luca’s First Project at Netflix: Sofia Franklyn’s ‘Daddy Issues’ Movie",
     "Nvidia keeps finding out about chip diversion from journalists",
     "Flooding Along the Saint Johns River",
@@ -3258,22 +3259,27 @@
     "2027 will be the hottest year on record by a wide margin",
     "Royal Mail six-day delivery duty may need to change, regulator says",
     "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
-    "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
+    "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
+    "Kelly Clarkson Gives Peek Into Her Dating Life and How it Matches Her Songwriting Preference: ‘Also Probably Why I’m Alone’",
+    "Sol Bondy and Fred Burle, Producers on ‘Holy Spider’ and ‘The Secret Agent,’ to Be Honored by Max Ophüls Film Festival (EXCLUSIVE)",
+    "10 Game Awards Announcement Predictions, Ranked from Least to Most Likely",
+    "Astronomers have found something weird at the edge of our solar system"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 12,
+      "music": 13,
       "tech": 12,
-      "entertainment": 12,
-      "gaming": 12,
-      "nepal": 12,
-      "science": 12,
+      "entertainment": 13,
+      "gaming": 13,
+      "nepal": 13,
+      "science": 13,
       "business": 4,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 120
+    "calls": 121
   }
 }
