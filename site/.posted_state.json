@@ -3018,14 +3018,16 @@
     "5019510f23fb386df06bb72bc8afe56cce3f1bb773493be61b2cf3b3c1e508df",
     "d2b86d200c492f9efa6fe0570c8bf1d1942b91047348a9bb4cf14b23d9774524",
     "19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329",
-    "19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329"
+    "19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329",
+    "ec219d9a0f532eed8a0e83ffacea5c2aa991f37f735b6e2ecf7f12a9c9f9cec9",
+    "fc51d7de7eca77c40a921644e7bca2d9466cfb2f5f3c81b58dbd0c7763de560a",
+    "d09ba5229e416129022c401953bc27854afff274e105df5f8a70f3fe9eafe311",
+    "d0a15ff3c6fad3b198eb485aacf6b47a448a4eacac17d77d7149cb9856e2578b",
+    "5132bb3fa0f65a308a1bb3ab8a1f81e203644d10d46152a68af9fca0e110848f",
+    "e07d90c23d4600db586059ec6a6aebd355096382d5dd5f2b3d6466077538ce2b",
+    "422dfe395ce837c11034e3a7a5310f884a7abe32ef3bb05c0a3cb1f17e7eea02"
   ],
   "titles": [
-    "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
-    "Webb’s Near-infrared View Highlights Heavyweight Stars",
-    "AI-fueled chip shortage will add $300 to new car prices by 2027, report says",
-    "Canva’s new AI agent can design across its entire platform",
-    "Artificial hibernation could ‘reboot’ the brain to prevent epilepsy",
     "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
     "Quiver debuts a newsreader that uses AI to organize articles by topic",
     "Phoebe Bridgers Praises Cameron Winter: “He’s Like Jesus Christ on Earth to Save Us All from Bad Art”",
@@ -3320,22 +3322,27 @@
     "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
     "Muse now integrates with Adobe, HubSpot, and more business platforms",
     "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
-    "Instinct brings its AI agent to Google Messages with RCS support"
+    "Instinct brings its AI agent to Google Messages with RCS support",
+    "Nepal Infrastructure Summit: Agreements signed to advance five infrastructure projects",
+    "A Knight of the Seven Kingdoms Season 2 Trailer Leaks and Confirms Official Release Date",
+    "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
+    "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+    "Could open AI models be made illegal due to the risks to cryptography?"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 15,
-      "tech": 15,
+      "music": 16,
+      "tech": 16,
       "entertainment": 16,
-      "gaming": 15,
-      "nepal": 15,
-      "science": 15,
+      "gaming": 16,
+      "nepal": 16,
+      "science": 16,
       "business": 7,
       "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 150
+    "calls": 151
   }
 }
