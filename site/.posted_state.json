@@ -2993,10 +2993,12 @@
     "ad65e2ff09e2b1e2387f966dd357afa21fd159e1d70b77fd9afbeda985b0bb87",
     "1478e8524322ca3eee359900cafd1f37690a556263a33a96c8e4dd40ba8b54c1",
     "1a0a7c942c5c180756af67709b0adf61129c94990bb37d4a5201b341f8b3ec1e",
-    "41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09"
+    "41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09",
+    "5085980f99ddc5d7ba29bceb56333fab217bb0e6d3da7a0c1def036ccb24f5a2",
+    "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564",
+    "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564"
   ],
   "titles": [
-    "World on borrowed time with AI safety, Microsoft warns",
     "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
     "Comics Legend Frank Miller Dies at 69",
     "High-level political mechanism meeting: Political parties fail to forge consensus",
@@ -3295,7 +3297,8 @@
     "You can now ask Gemini for Home to remember things you might forget",
     "BMI and waist size changing in opposite directions may be a red flag",
     "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "Investing in San Francisco"
+    "Investing in San Francisco",
+    "Sunflower’s AI email app is designed to make your inbox a calmer place"
   ],
   "daily": {
     "2026-12-10": {
@@ -3306,11 +3309,11 @@
       "nepal": 14,
       "science": 14,
       "business": 7,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 136
+    "calls": 137
   }
 }
