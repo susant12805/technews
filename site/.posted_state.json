@@ -2814,15 +2814,15 @@
     "aca9324069f97c062ae0daba0bb6042fe57731965a4ef152afc63422298478a9",
     "7f71da16968ec609e10d20dfbbcdebc5367613acbe27213a75b1e070fdf1b56a",
     "b875421639614678ec34e3efcb228a35c1a539c1449b312ce01e10217c8ded34",
-    "ac630c6d0abfb72bdb91365541e87b61532159be5c7ea3fcf958f6817a1348c7"
+    "ac630c6d0abfb72bdb91365541e87b61532159be5c7ea3fcf958f6817a1348c7",
+    "d07aeae4385936143b166a7d75278e8f72bf59ae9a4dda6670993b93bd93af60",
+    "af81c32a719d7f803e58b07e5cc5e2d655d80267b92499466bbe3816e8d56448",
+    "2bd0dd0e30b9f55b96b0830bd4eac2214dd70e54188e9f9f87b4ecd2f8007211",
+    "3dc35ed20ac61d9bceb574560f7feb4f139362b6fc9de2429121ef226216f566",
+    "326a71848ec31c6ae9991ff201839d2fabe769f920892715c18a8375a2ebb8c8",
+    "08b0d25372ef5790292a82b573c70296000e1754fd14b69398e4c4b1e5d4176c"
   ],
   "titles": [
-    "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-    "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
-    "Xtreme Energy Drink + NFL",
-    "Thor’s ‘Avengers: Doomsday’ Speech Was Written the ‘Day Before’ Filming, Says Chris Hemsworth: ‘It Was Quite Pivotal’ for ‘My Arc in the Film’",
-    "All of Hollywood Apparently Passed on Jeffrey Epstein Miniseries",
-    "GameStop Relists Game Informer Vault On eBay After Policy Violation, Immediately Hits $100 Million Again",
     "Oscar Predictions via Feinberg Forecast: Scott’s First Picks Post-Golden Globe Noms, Critics’ Awards and More",
     "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
     "Four HoR committees scheduled to meet today",
@@ -3116,22 +3116,28 @@
     "78th International Human Rights Day being observed today",
     "10 Most Iconic Green Cards in Magic: The Gathering History",
     "NASA Upgrades Weather Models for Weeks, Months Ahead",
-    "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
+    "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "Black Promoters Collective & City of New Orleans Partner to Produce New ONYX Festival",
+    "Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit",
+    "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "President calls for collective efforts to protect human rights",
+    "The moment Mandy went viral... - GTA 6",
+    "Texas A&M University Opens Space Institute Near NASA Johnson"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 3,
-      "tech": 3,
-      "entertainment": 3,
-      "gaming": 3,
-      "nepal": 3,
-      "science": 3,
+      "music": 4,
+      "tech": 4,
+      "entertainment": 4,
+      "gaming": 4,
+      "nepal": 4,
+      "science": 4,
       "business": 1,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 30
+    "calls": 31
   }
 }
