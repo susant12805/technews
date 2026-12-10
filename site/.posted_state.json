@@ -2878,15 +2878,16 @@
     "e5b7151e1ebd532bd8d527ec92f291162a07331e5f7268aab9baa35ab4000a9a",
     "1221c35482b8902bd32484e71be671a561d2668ff33a949151cbd809def51aab",
     "627cd109dae21bf73ab383f8ae5bc4478567775f0b070f1b0dc75d7ff05850d6",
-    "ae0439fdc4cf50648c174fea981b03a82c17360fe17002964b714d51266f3a29"
+    "ae0439fdc4cf50648c174fea981b03a82c17360fe17002964b714d51266f3a29",
+    "7135c0b46873f61fb46ec9ac8a3ca77e7688a1894af461416686d1e74358320b",
+    "dbc7803a362370d6a00cd4c7a7bc38e7b8a3c5cf8729a442cb82a54125f641cd",
+    "bbdc05adedc7448f176f8ce6ab46bdd7d30da6cce865d958f706b08926957d2c",
+    "b89ceed4b5875c5f52376242ab09e194535344deff064a771ef9b9305616938d",
+    "91d04e6f0b5e71e2ad34dc3a4b2be54d6f38fdc18efd9490a3e61d5c3b6b1d82",
+    "0b09f004d031e527f3fa4825e15f4f675ddec9a45ee5516bbae86f9f1d34e038",
+    "88873a51577608ab868eca47f4f15da1585dcfae66c3f15beb5097e0cae1ebd3"
   ],
   "titles": [
-    "2026 was the year overshooting the 1.5°C climate target became Plan A",
-    "Ten years ago I asked HN for help",
-    "Is having red hair bad for your health? Our fiery-haired reporter finds out",
-    "This is the strangest first-contact story you will ever read. It’s brilliant",
-    "Three arrested in India over alleged embezzlement of Rs 10.73 billion from Baraha Cooperative",
-    "End Of An Era: The War Thunder Forums Known For Leaking Military Secrets Are Shutting Down",
     "Disney+ UK Shows To Be Preserved By BFI",
     "Finn Wolfhard Announces Debut Australian Tour for 2027",
     "India releases bulk whisky held in trade tariff row",
@@ -3180,22 +3181,28 @@
     "How tracking tags are helping uncover threats to endangered hammerhead sharks",
     "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
     "MusiCares Expands Program to Support Touring Professionals’ Health & Wellbeing",
-    "GTA 6 Has Taken Over This Retirement Home"
+    "GTA 6 Has Taken Over This Retirement Home",
+    "‘Scrubs’ Zach Braff & Showrunner Aseem Batra Break Down Season 2 Finale & That J.D.-Elliott Moment, Share Season 3 Hopes & To-Do List",
+    "Just how shady is Trump’s Nvidia stock?",
+    "Teenager dies in tipper-motorcycle collision",
+    "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
+    "A Wet Turnaround for the Four Corners",
+    "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 7,
-      "tech": 7,
-      "entertainment": 7,
-      "gaming": 7,
-      "nepal": 7,
-      "science": 7,
+      "music": 8,
+      "tech": 8,
+      "entertainment": 8,
+      "gaming": 8,
+      "nepal": 8,
+      "science": 8,
       "business": 1,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 70
+    "calls": 71
   }
 }
