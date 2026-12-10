@@ -2837,15 +2837,16 @@
     "2710cc8e4a700f3788676ab955073ab49ed5d468bf212fc8c866f290b0de95d7",
     "093ee8ac2d5cda0da1f3a95428bcd2233038957687119e18cb22626aa7a33766",
     "f4999aeb84282faed76b4c79635ac6b8c8ce9a2df950218489d92ae9442dd9bc",
-    "51412954da14c3db9ef5e19c6aaf698adf180785a6e0a05cfb2237c7bda0c9cd"
+    "51412954da14c3db9ef5e19c6aaf698adf180785a6e0a05cfb2237c7bda0c9cd",
+    "8cb1b84a460e52f44bb6a0f6159a331e3710387703da8753df213dc13412d293",
+    "7d8b333cbf6ca39399268ae9c061dbe62df5ee0b34b61a5f25aeae56e4cf6b15",
+    "670ef1c5ca3b7914876e803a8f5fe0377b9fba5c785d281aa0801efe16da7ce5",
+    "f35ce9a49c7863ff29ad4d268decd99eabb6fa57416d20dd064cab0ec7c8a001",
+    "af043e1393f0cf3bcd6ebaebe3af030e6e71d6a47988eb45afa8221cf8ae7f8d",
+    "813eac98e08ae6136236a7ad0c9f167163f57011eb36207bbad14780c5f98d76",
+    "af577184073bfce8b899b0ce2265576adfff276de4f61cd0af32493735e2b69f"
   ],
   "titles": [
-    "Gold price rises slightly in Nepali market",
-    "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
-    "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
-    "High-level political mechanism meets at Singha Durbar",
-    "Star Wars Jedi 3, Persona 6, And Maybe FF17: What To Expect From The Game Awards 2026",
-    "Dubai Unveils 40% Film Rebate As It Expands Cinema Ambitions",
     "Cardi B’s Electric Tiny Desk Concert Is Coming to Streaming Services: ‘Y’all Waited Long Enough’",
     "A galaxy with no stars could tell us what dark matter is",
     "Indonesian Ambassador, Minister Sah discuss trade and investment cooperation",
@@ -3139,22 +3140,28 @@
     "Nepal to bat first after UAE elects to field",
     "‘Chicago Med’ Pays Tribute To Marlyne Barrett Following Death At 48",
     "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-    "NASA Missions Benefit US Economy with Jobs, New Technologies"
+    "NASA Missions Benefit US Economy with Jobs, New Technologies",
+    "Nepal takes on UAE in ICC World Cup Qualifier Playoff today",
+    "Robert Pattinson on His Busy Year and James Bond Casting: “What Am I Supposed to Do, Say No?”",
+    "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
+    "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
+    "Twisteddoodles on safety labels for gifts"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 5,
-      "tech": 5,
-      "entertainment": 5,
-      "gaming": 5,
-      "nepal": 5,
-      "science": 5,
+      "music": 6,
+      "tech": 6,
+      "entertainment": 6,
+      "gaming": 6,
+      "nepal": 6,
+      "science": 6,
       "business": 1,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 50
+    "calls": 51
   }
 }
