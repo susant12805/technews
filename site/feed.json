@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T21:10:31.044724+00:00",
+  "updated": "2026-12-10T21:15:39.431249+00:00",
   "posts": [
+    {
+      "id": "017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37",
+      "created_at": "2026-12-10T21:15:39.431249+00:00",
+      "category": "ai",
+      "headline": "Google Engineer Resigns Over AI Weapons and Development Pace",
+      "summary": "गुगलमा १४ वर्ष काम गरेका इन्जिनियर जेफ क्लिङ्गरले सार्वजनिक रूपमा राजीनामा दिएका छन्। उनले कम्पनीको एआई विकासको लापरवाह गति र एआई हतियार निर्माणसम्बन्धी आफ्नो पूर्ववत् अडानबाट पछि हटेको कारण देखाउँदै पद छाडेका हुन्।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37",
+      "source_title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dbf968afd9cc379e8481fde6292e07a65f7f619b5d55c60467a79479620a4a80",
       "created_at": "2026-12-10T21:10:31.044724+00:00",
@@ -2429,22 +2443,6 @@
       "headline_ne": "NASA द्वारा आर्टेमिस ३ सर्ट स्ट्याक ट्याङ्किङ परीक्षणका लागि सञ्चारमाध्यमलाई आह्वान",
       "summary_ne": "फ्लोरिडास्थित नासाको केनेडी स्पेस सेन्टरमा हुने आर्टेमिस ३ सर्ट स्ट्याक ट्याङ्किङ परीक्षणसम्बन्धी गतिविधिहरूको लागि मिडिया मान्यता खुला गरिएको छ। सफल आर्टेमिसपछि यो वर्ष नासाले लन्च प्याडमा पठाउन लागेको यो दोस्रो SLS (स्पेस लन्च सिस्टम) रकेट हो।",
       "hot_since": "2026-12-10T14:45:24.666532+00:00"
-    },
-    {
-      "id": "46c1e8159a198d8d3202e02fc9e25b19d7bdff308178bc1f2ce2024ac1fe733e",
-      "created_at": "2026-12-09T20:40:52.021124+00:00",
-      "category": "music",
-      "headline": "Drake ‘Not Like Us’ Case, Mariah ‘Christmas’ Win, Paris Jackson Ruling & More Music Law News",
-      "summary": "In the latest Legal Beat newsletter, Drake's defamation showdown, Mariah's Christmas gift, a Michael Jackson estate fight and much more.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/drake-not-like-us-lawsuit-mariah-carey-christmas-music-law/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=46c1e8159a198d8d3202e02fc9e25b19d7bdff308178bc1f2ce2024ac1fe733e",
-      "source_title": "Drake ‘Not Like Us’ Case, Mariah ‘Christmas’ Win, Paris Jackson Ruling & More Music Law News",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ड्रेकको 'नट लाइक अस' मुद्दा, मारियाको 'क्रिसमस' जित, पेरिस ज्याक्सनको फैसला र अन्य संगीत कानुनसम्बन्धी समाचार",
-      "summary_ne": "पछिल्लो 'लिगल बिट' न्युजलेटरमा ड्रेकको मानहानीको लडाइँ, मारियाको क्रिसमस उपहार, माइकल ज्याक्सनको सम्पत्तिसम्बन्धी विवाद र अन्य धेरै विषय समेटिएका छन्।"
     }
   ]
 }
