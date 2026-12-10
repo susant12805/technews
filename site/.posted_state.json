@@ -2910,14 +2910,15 @@
     "ef2f0eeb98dd3b199e832999a6b0260a2b25ff5ea2ac2dee5b4e2c6b6af67020",
     "1adf1bb5cb01b5606e459d37560e386e927548bbd735de37ab4e1cb57490ac5e",
     "870a275cc927dc8841dc5db514863f8bd43c59a0580fc1675b40fb8346d2994f",
-    "df4d3142799ca707dbb2016d766f84aa595ecd81b0b1dd63412e71e03d35991d"
+    "df4d3142799ca707dbb2016d766f84aa595ecd81b0b1dd63412e71e03d35991d",
+    "2e64f284ff60430b3c4404d172d396724329b0297bf8a8431a7c09b0ab25b512",
+    "8723e0815a91877e220d1e5feff919fa23cead472bf237f741fc94dd5fa0271a",
+    "394475ebb23c8637e4f02fd4e6fceb3a88f4e066f93eabff1029539d0aaf8934",
+    "01303ebd0b08a0e1bfde591631eb156f4e4b2050c3b9ae88b8b2575d1458b63c",
+    "68575ec7a07a97dc228dfcc1b752b9693ec091edf3d9f744501d86bd52608dd3",
+    "e3c35f16eef3ab1d4454b51ceb319f4998922b5d67114ce6215df6e4381f7a2b"
   ],
   "titles": [
-    "Dr. Shashank Koirala elected Nepali Congress President by Deuba faction",
-    "Robert Downey Jr. Teases ‘History’ Between Doctor Doom, Sue Storm and Reed Richards in ‘Avengers: Doomsday,’ Tells Pedro Pascal: ‘Me and Your Mrs. Get Into It’",
-    "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
-    "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
-    "Tories pledge to scrap stamp duty on shares for most companies",
     "President Paudel issues five ordinances",
     "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
     "Saudi Box Office Hits 1B Riyals Milestone For First Time",
@@ -3212,15 +3213,20 @@
     "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
     "US draft law that could restrict publication of open weights AI models [pdf]",
     "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-    "Which of This Year’s Additions to the National Film Registry Is Your Favorite? Vote!"
+    "Which of This Year’s Additions to the National Film Registry Is Your Favorite? Vote!",
+    "ICC Cricket World Cup Qualifier Play-off: Nepal thrash UAE by 64 runs",
+    "Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’",
+    "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "GTA 6 Online is reportedly still months away",
+    "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 9,
-      "tech": 9,
-      "entertainment": 9,
-      "gaming": 9,
-      "nepal": 9,
+      "music": 10,
+      "tech": 10,
+      "entertainment": 10,
+      "gaming": 10,
+      "nepal": 10,
       "science": 8,
       "business": 2,
       "ai": 2
@@ -3228,6 +3234,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 90
+    "calls": 91
   }
 }
