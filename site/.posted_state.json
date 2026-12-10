@@ -2791,10 +2791,11 @@
     "5aaaada36bc0887c722b7efec91505a67f93970842391b7a965cb189c1bab323",
     "5c1a4cbdcdaf40e5b76cafd7287bba41ac74461b4d7c455b93fbc470295504ae",
     "f8cc592c4cc2c1b48423d90bcf5f80c852be8485b60cc3454c3b38ce13e9797b",
-    "2c3e4a0c2dc1960c38bd9fc55066f37b30e733347c49e0f90fd0bd52c93c5f07"
+    "2c3e4a0c2dc1960c38bd9fc55066f37b30e733347c49e0f90fd0bd52c93c5f07",
+    "157522e8de9b10b3b1234a4ad77ed2a9415e4180dc14b0d3405514bcd1c5e861",
+    "d6e0cd05a079e4a96f8ba16d6b5ceed343a93f70dfd7948208dab715a8a236ca"
   ],
   "titles": [
-    "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It",
     "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
     "Ask HN: Is AI \"Skill\" Irrelevant?",
     "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
@@ -3093,7 +3094,8 @@
     "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
     "One Of The Best Cowboy Games Ever Made Is Free On Steam Right Now, Go Get It",
     "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-    "RSP will hold govt accountable on good governance: Rabi Lamichhane"
+    "RSP will hold govt accountable on good governance: Rabi Lamichhane",
+    "Nvidia just issued a slew of new warnings about problems with its business"
   ],
   "daily": {
     "2026-12-10": {
@@ -3103,7 +3105,8 @@
       "gaming": 2,
       "nepal": 2,
       "science": 2,
-      "business": 1
+      "business": 1,
+      "ai": 1
     }
   },
   "llm": {

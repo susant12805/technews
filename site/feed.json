@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T00:15:28.862447+00:00",
+  "updated": "2026-12-10T00:40:28.148570+00:00",
   "posts": [
+    {
+      "id": "157522e8de9b10b3b1234a4ad77ed2a9415e4180dc14b0d3405514bcd1c5e861",
+      "created_at": "2026-12-10T00:40:28.148570+00:00",
+      "category": "ai",
+      "headline": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=157522e8de9b10b3b1234a4ad77ed2a9415e4180dc14b0d3405514bcd1c5e861",
+      "source_title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f8cc592c4cc2c1b48423d90bcf5f80c852be8485b60cc3454c3b38ce13e9797b",
       "created_at": "2026-12-10T00:15:28.862447+00:00",
@@ -2409,23 +2423,6 @@
       "headline_ne": "Stranger Than Heaven को म्युजिकल म्यानेजमेन्ट सिमसँग म सबैभन्दा धेरै उत्साहित छु",
       "summary_ne": "पूरा समाचार Kotaku मा पढ्नुहोस्।",
       "hot_since": "2026-12-09T08:55:19.013621+00:00"
-    },
-    {
-      "id": "176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
-      "created_at": "2026-12-09T01:25:33.002024+00:00",
-      "category": "tech",
-      "headline": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "summary": "Microsoft hands migration control to IT administrators.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
-      "source_title": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "आउटलुक क्लासिकका प्रयोगकर्ताले २०२७ को अनिवार्य माइग्रेशनको झमेलाबाट राहत पाउने",
-      "summary_ne": "माइक्रोसफ्टले माइग्रेशनसम्बन्धी नियन्त्रण आईटी प्रशासकहरूको हातमा सुम्पिएको छ।",
-      "hot_since": "2026-12-09T02:30:28.421835+00:00"
     }
   ]
 }
