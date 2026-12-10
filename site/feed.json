@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T21:15:39.431249+00:00",
+  "updated": "2026-12-10T21:20:37.380100+00:00",
   "posts": [
+    {
+      "id": "f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82",
+      "created_at": "2026-12-10T21:20:37.380100+00:00",
+      "category": "ai",
+      "headline": "Nvidia CEO Jensen Huang testifies in Congress for third time",
+      "summary": "Nvidia CEO Jensen Huang testified before Congress for the third time this month. The testimony addressed the issue of stopping Nvidia chip diversion.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82",
+      "headline_ne": "एनभिडियाका सीईओ जेन्सेन हुआङले तेस्रो पटक गरे कंग्रेस समक्ष गवाही",
+      "summary_ne": "एनभिडियाका सीईओ जेन्सेन हुआङले यस महिना तेस्रो पटक कंग्रेस समक्ष गवाही दिनुभएको छ। यो गवाही एनभिडिया चिप्सको डाइभर्सन रोक्ने योजनासँग सम्बन्धित थियो।",
+      "source_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37",
       "created_at": "2026-12-10T21:15:39.431249+00:00",
@@ -2426,23 +2442,6 @@
       "hot": false,
       "headline_ne": "स्मृतिमा: रागिनी उपाध्याय १९५९–२०२६",
       "summary_ne": "कलाकारले भ्रष्टाचार, लोभ, अकार्यक्षमता र व्याप्त लैङ्गिक विभेदको कडा आलोचना गर्न आफ्नो कलाको प्रयोग गरेकी थिइन्।"
-    },
-    {
-      "id": "2e727026d62db4d4969481b7fbb1ed5380f8d0f961bc56cd746a1ec6cde2856f",
-      "created_at": "2026-12-09T20:40:52.033488+00:00",
-      "category": "science",
-      "headline": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2e727026d62db4d4969481b7fbb1ed5380f8d0f961bc56cd746a1ec6cde2856f",
-      "source_title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "NASA द्वारा आर्टेमिस ३ सर्ट स्ट्याक ट्याङ्किङ परीक्षणका लागि सञ्चारमाध्यमलाई आह्वान",
-      "summary_ne": "फ्लोरिडास्थित नासाको केनेडी स्पेस सेन्टरमा हुने आर्टेमिस ३ सर्ट स्ट्याक ट्याङ्किङ परीक्षणसम्बन्धी गतिविधिहरूको लागि मिडिया मान्यता खुला गरिएको छ। सफल आर्टेमिसपछि यो वर्ष नासाले लन्च प्याडमा पठाउन लागेको यो दोस्रो SLS (स्पेस लन्च सिस्टम) रकेट हो।",
-      "hot_since": "2026-12-10T14:45:24.666532+00:00"
     }
   ]
 }

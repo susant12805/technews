@@ -3092,10 +3092,10 @@
     "424e281eebf5f3277c1cd49973ceac5f1a272c0289190928632a3b389d6ba597",
     "298dab46f33e680a31dd626930a5e8d785e18ee6d8d09c64d1915d776fca09d4",
     "dbf968afd9cc379e8481fde6292e07a65f7f619b5d55c60467a79479620a4a80",
-    "017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37"
+    "017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37",
+    "f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82"
   ],
   "titles": [
-    "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
     "NEPSE gains 1.91 points to close at 2,598.08",
     "Scaling a coordinated response to critical vulnerabilities",
     "Jordan Peele’s Next Film A Go At Universal; Eyeing Summer 2027 Shoot",
@@ -3394,7 +3394,8 @@
     "Replica Spacesuit at Embassy of Italy",
     "Additional privacy information for Australian users",
     "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
-    "Google engineer resigns over ‘reckless pace of AI development’"
+    "Google engineer resigns over ‘reckless pace of AI development’",
+    "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
   ],
   "daily": {
     "2026-12-10": {
@@ -3405,11 +3406,11 @@
       "nepal": 19,
       "science": 19,
       "business": 9,
-      "ai": 12
+      "ai": 13
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 186
+    "calls": 187
   }
 }
