@@ -2823,15 +2823,16 @@
     "08b0d25372ef5790292a82b573c70296000e1754fd14b69398e4c4b1e5d4176c",
     "869fa455e7140053469a5a5777209b67dd4ef843229cfdcb2c38fe64f7e9809e",
     "a25a390014575121a274260694ae07b56dc20cd4ca69af0734753d7ddb19d156",
-    "982330989c09ddf43623c378a06492563f4bcc80862ffa17b1e36c55caca1256"
+    "982330989c09ddf43623c378a06492563f4bcc80862ffa17b1e36c55caca1256",
+    "1198a2c92ea8347548d66b31c9c8d3372fe297d9d44c7f70a1c2c891e23584e7",
+    "d851301e4ed37fa9740448995d5ab4d4f50353a37a087d05121cf4c817f9e15f",
+    "00a6a41e3362bc4220d3d3bd02b3edbefed6773ff85dd93b4b873d69a387f6a6",
+    "4cf2bc723fe0d01cebffdd9efabc7c3b2a09ac1a6932370cee6e52a0ec3bfd3d",
+    "5e5f434acdabfe9fb80461ed03d651162aed065bfa551b1bccc497aa69535183",
+    "1e84f4f1c1c1ee60e99365fee3aa54f9737529b397f22a85d2a3a53bb2248272",
+    "bf4922262590fe4fa3ee627051c61377f33e57759cc24a6a2ff1eca0bf0450d2"
   ],
   "titles": [
-    "Oscar Predictions via Feinberg Forecast: Scott’s First Picks Post-Golden Globe Noms, Critics’ Awards and More",
-    "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
-    "Four HoR committees scheduled to meet today",
-    "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-    "More than 10,000 homes built on flood-risk land this year",
-    "Who’s to Blame for Los Angeles’ Production Crisis?",
     "Gold price rises slightly in Nepali market",
     "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
     "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
@@ -3125,22 +3126,28 @@
     "LibreOffice downloads and donations surge as Europe grows wary of US tech",
     "President calls for collective efforts to protect human rights",
     "The moment Mandy went viral... - GTA 6",
-    "Texas A&M University Opens Space Institute Near NASA Johnson"
+    "Texas A&M University Opens Space Institute Near NASA Johnson",
+    "House House confirms it pulled Untitled Goose Game from Xbox",
+    "Aaron Carter’s Son to Receive $850,000 in Lawsuit Over Xanax Prescriptions",
+    "Nepal to bat first after UAE elects to field",
+    "‘Chicago Med’ Pays Tribute To Marlyne Barrett Following Death At 48",
+    "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+    "NASA Missions Benefit US Economy with Jobs, New Technologies"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 4,
-      "tech": 4,
-      "entertainment": 4,
-      "gaming": 4,
-      "nepal": 4,
-      "science": 4,
+      "music": 5,
+      "tech": 5,
+      "entertainment": 5,
+      "gaming": 5,
+      "nepal": 5,
+      "science": 5,
       "business": 1,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 40
+    "calls": 41
   }
 }
