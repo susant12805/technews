@@ -2907,7 +2907,9 @@
     "dc535e378e53a9fc781d6b81b99e5cd3d0b1987630d509758cf785aa5f9f0e46",
     "1ef23561dbaa911e09ecd213fa128c13274118f57a26abf662b5043645f71054",
     "d5e882c2e37f5f7bf0de1d78c49ce7bf4c85c0eea7fff0e12a13d69c481db0ec",
-    "ef2f0eeb98dd3b199e832999a6b0260a2b25ff5ea2ac2dee5b4e2c6b6af67020"
+    "ef2f0eeb98dd3b199e832999a6b0260a2b25ff5ea2ac2dee5b4e2c6b6af67020",
+    "1adf1bb5cb01b5606e459d37560e386e927548bbd735de37ab4e1cb57490ac5e",
+    "870a275cc927dc8841dc5db514863f8bd43c59a0580fc1675b40fb8346d2994f"
   ],
   "titles": [
     "Dr. Shashank Koirala elected Nepali Congress President by Deuba faction",
@@ -3225,6 +3227,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 85
+    "calls": 86
   }
 }
