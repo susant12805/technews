@@ -3123,10 +3123,10 @@
     "681c5148919b0e9eaf2c5fc118f26b72a6807a22eab132f9b88594af43b23c79",
     "5901a5808d69b0029002d876d67d1950d398da64a58619b88c9b923ca88a72df",
     "4722c22fe97da4fd335c730262318334f9af47b8b33cb616ce025f3b67617470",
-    "31e3acbf382070b979709b264f86a99664eb5c1c8a056896e18b8b214c4e2b7e"
+    "31e3acbf382070b979709b264f86a99664eb5c1c8a056896e18b8b214c4e2b7e",
+    "43cf5d5be32e1eb0a2a876199d3412f20778b502636c2e46e557bca2be2c9326"
   ],
   "titles": [
-    "Share splits proposed to make Nepal’s expensive stocks more accessible",
     "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
     "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
     "Where to find bulletproof cars in GTA 6",
@@ -3425,7 +3425,8 @@
     "AlphaFold Kinome: Mapping the internal wiring of the cell",
     "Infrastructure summit exposes growing rift between RSP and Balen Shah-led government",
     "The great xenon paradox that has puzzled scientists for decades",
-    "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman"
+    "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4"
   ],
   "daily": {
     "2026-12-10": {
@@ -3435,7 +3436,7 @@
       "gaming": 20,
       "nepal": 20,
       "science": 20,
-      "business": 10,
+      "business": 11,
       "ai": 13
     }
   },

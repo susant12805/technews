@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T22:30:34.323948+00:00",
+  "updated": "2026-12-10T23:00:43.140016+00:00",
   "posts": [
+    {
+      "id": "43cf5d5be32e1eb0a2a876199d3412f20778b502636c2e46e557bca2be2c9326",
+      "created_at": "2026-12-10T23:00:43.140016+00:00",
+      "category": "business",
+      "headline": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/svc-mv-logo.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=43cf5d5be32e1eb0a2a876199d3412f20778b502636c2e46e557bca2be2c9326",
+      "source_title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "759628e0666a2a3543ae3f88b1bce5ebd4a70a81a924951ae136aa91a5bce0a9",
       "created_at": "2026-12-10T22:30:34.323948+00:00",
@@ -2424,23 +2438,6 @@
       "hot": false,
       "headline_ne": "डेटा सेन्टरहरू राष्ट्रिय प्रतिबद्धता बन्नुअघि नेपालले सोध्नुपर्ने पाँच प्रश्नहरू",
       "summary_ne": "रोल्पा र मनाङमा एआई डेटा सेन्टर पूर्वाधार सम्मेलनमा प्रदर्शनमा राखिएका धेरै परियोजनाहरूमध्ये एक हो। तर यी प्राथमिकता बन्नुअघि सरकार र जनतासँग स्पष्ट उत्तरहरू हुनुपर्छ।"
-    },
-    {
-      "id": "74bddc19c6250c6a6e0dbafeec96bf6be14d67dd9a263f47ef3fc1b15806da60",
-      "created_at": "2026-12-09T21:50:30.511986+00:00",
-      "category": "music",
-      "headline": "Twin Peaks Game Made in Partnership with David Lynch Estate in the Works",
-      "summary": "Players will step into the shoes of Kyle MacLachlan’s Agent Dale Cooper. Twin Peaks Game Made in Partnership with David Lynch Estate in the Works Eddie Fu",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/twin-peaks-video-game-david-lynch-estate/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/twin-peaks-video-game.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=74bddc19c6250c6a6e0dbafeec96bf6be14d67dd9a263f47ef3fc1b15806da60",
-      "source_title": "Twin Peaks Game Made in Partnership with David Lynch Estate in the Works",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-09T21:50:30.511986+00:00",
-      "headline_ne": "डेभिड लिन्चको एस्टेटसँगको सहकार्यमा 'ट्विन पिक्स' भिडियो गेम बन्दै",
-      "summary_ne": "यो गेममा खेलाडीहरूले काइल म्याकलाचलनले अभिनय गरेका एजेन्ट डेल कुपरको भूमिका निर्वाह गर्नेछन्। डेभिड लिन्चको एस्टेटसँगको सहकार्यमा 'ट्विन पिक्स' गेम निर्माण भइरहेको छ।"
     }
   ]
 }
