@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T15:50:42.859031+00:00",
+  "updated": "2026-12-10T16:03:03.930463+00:00",
   "posts": [
+    {
+      "id": "6ab5a7d659abe0f6bbf69eeda7ea2774f5935d289258055caa4d6c28569e25cb",
+      "created_at": "2026-12-10T16:03:03.930463+00:00",
+      "category": "ai",
+      "headline": "Muse Expands Integrations with Adobe, HubSpot, and Other Platforms",
+      "summary": "Business app Muse is expanding its integrations to connect with Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk. The platform already supports dozens of popular business applications, including Slack and Shopify.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6ab5a7d659abe0f6bbf69eeda7ea2774f5935d289258055caa4d6c28569e25cb",
+      "headline_ne": "म्युजले एडोब, हबस्पट र अन्य प्लेटफर्महरूसँगको इन्टिग्रेसन विस्तार गर्यो",
+      "summary_ne": "बिजनेस एप म्युजले अब एडोब, एयरटेबल, गुस्टो, हुट्स्युट, हबस्पट, जिरो र जेन्डेस्कसँग जडान हुने गरी आफ्नो इन्टिग्रेसन विस्तार गर्दैछ। यो प्लेटफर्मले यसअघि नै स्ल्याक र सपिफीलगायतका दर्जनौं लोकप्रिय व्यापारिक एपहरूसँग काम गर्दै आएको छ।",
+      "source_title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4442b4d62dc90334e6ec23ec0b89868eb2e19eb283e3b92a2b0ba8d7a0972a1e",
       "created_at": "2026-12-10T15:50:42.859031+00:00",
@@ -2416,23 +2432,6 @@
       "hot": false,
       "headline_ne": "सेलेस्टे रिभास हर्नान्डेजका अभिभावकले हत्याको मुद्दामा मात्रै 'ध्यान केन्द्रित गर्ने' भएपछि डिफोर्डविरुद्धको मुद्दा फिर्ता",
       "summary_ne": "१४ वर्षीया बालिकाको परिवारले 'सेलेस्टेका लागि न्याय' खोज्ने क्रममा चलिरहेको फौजदारी अभियोगलाई प्राथमिकता दिँदै आफ्नो गैरकानूनी मृत्युको मुद्दा खारेज गरेका छन्।"
-    },
-    {
-      "id": "5577ea37bdbcba7999e0b2a159ef8f8a79db3af81bc66cd87727b1075a99822e",
-      "created_at": "2026-12-09T17:05:27.591907+00:00",
-      "category": "gaming",
-      "headline": "Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus",
-      "summary": "Coyote vs. ACME heads to streaming next week after a successful theatrical run. It's one of the year's highest-rated movies.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/coyote-vs-acme-streaming-release-date-paramount-plus/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/coyote-vs-acme-trailer-screenshot-16-9.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5577ea37bdbcba7999e0b2a159ef8f8a79db3af81bc66cd87727b1075a99822e",
-      "source_title": "Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-09T17:05:27.591907+00:00",
-      "headline_ne": "‘कोयोट भर्सेस एक्मी’ अब प्यारामउन्ट प्लसमा स्ट्रिम हुने पक्का",
-      "summary_ne": "सफल हल रिलिजपछि ‘कोयोट भर्सेस एक्मी’ अर्को साता स्ट्रिमिंगमा आउँदैछ। यो वर्षको उच्च रेटिङ प्राप्त चलचित्रहरूमध्ये एक हो।"
     }
   ]
 }
