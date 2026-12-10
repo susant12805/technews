@@ -2976,15 +2976,17 @@
     "6109e116e6bd814477bd286b1c8c02cf84ecb58775390b62f83333e3683beeff",
     "00268788e0ef916bef5e9e14f7b7c310ccf470c78b2b50e2ad1b3b37b203564b",
     "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
-    "12667a7f88fae0aa3de26271661376db0d050b87759dc8bf48ba55014ccb8139"
+    "12667a7f88fae0aa3de26271661376db0d050b87759dc8bf48ba55014ccb8139",
+    "56319aa00d46f599499f866614ea7d5c121a2cf7a4445aeea7efea82cd88b544",
+    "5338d3aa6772ba33cee1d8f5af560b14f6b16dbd45afb16605fa2eaced27460e",
+    "32a2d8ed61ac6193a1098bc26287813633b4cff2f70ddcf996146eba6fa60428",
+    "c34a3f7e8788a48184b29a78078f142d39dfa05e1cccbb5047eabb29c20b8f8b",
+    "e6c4c1f1d4828379ca327671b3c7aed5bb0afcf86d06a0cf825748efb30369ce",
+    "6b739b35c982b5369184496feb974adb72a3463e6f5a00d2c38e5089aa7eb787",
+    "e0a0b512ee60dd1d4ca68f33bf90d87227d184a7ee7a7223d0399df98b51c2f9",
+    "8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2"
   ],
   "titles": [
-    "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-    "Nori launches an AI agent to help families manage their everyday lives",
-    "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
-    "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-    "P!nk Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
-    "The Apple Watch Series 12 has returned to its lowest price to date",
     "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
     "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
     "World on borrowed time with AI safety, Microsoft warns",
@@ -3278,22 +3280,28 @@
     "I wore Google’s trendy new AI glasses for a week",
     "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
     "Honoring human rights defenders",
-    "Gatwick reveals £7bn investment despite opposition"
+    "Gatwick reveals £7bn investment despite opposition",
+    "Drunken Goddess Reflux Sells A Million Copies In A Day After Canceling Its Demo Over AI Concerns",
+    "Berlin Teasers: Anthony Hopkins, Nicholas Galitzine, Ella Purnell & Rachel Zegler Films Set To Debut At 2027 Edition",
+    "2027 Sundance Film Festival to Spotlight Judd Apatow’s Billy Strings Doc, Movies About Julie Andrews, Bruce Springsteen",
+    "Five groups show interest in Nijgadh airport, three in Upper Arun hydropower project",
+    "You can now ask Gemini for Home to remember things you might forget",
+    "BMI and waist size changing in opposite directions may be a red flag"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 13,
-      "tech": 13,
-      "entertainment": 13,
-      "gaming": 13,
-      "nepal": 13,
-      "science": 13,
+      "music": 14,
+      "tech": 14,
+      "entertainment": 14,
+      "gaming": 14,
+      "nepal": 14,
+      "science": 14,
       "business": 7,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 130
+    "calls": 131
   }
 }
