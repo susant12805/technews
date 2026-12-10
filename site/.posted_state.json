@@ -2962,7 +2962,8 @@
     "498e9ced532af0e64b674bc760cc450e21b42bc1f7434356d14fdfed5a8c2140",
     "1da3d1e09a188309d31143f39dbd08f325777e0e34a09dc4b92f32bae1749f18",
     "86787385a7baabf16b52ca61ac28c18b9f02561fd6da223919b890ac82d4e5ed",
-    "4f581df63b6590c3aa99038c6f186a0ff2ca584b6916758abbc5a3584edc805b"
+    "4f581df63b6590c3aa99038c6f186a0ff2ca584b6916758abbc5a3584edc805b",
+    "343380bd2a79bd1bdb8d2632df2eb9c56c45cee30e1591ea4eb46d7ba4b2e25b"
   ],
   "titles": [
     "Pam Abdy and Mike De Luca’s First Project at Netflix: Sofia Franklyn’s ‘Daddy Issues’ Movie",
@@ -3280,6 +3281,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 122
+    "calls": 123
   }
 }
