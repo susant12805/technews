@@ -2985,7 +2985,8 @@
     "6b739b35c982b5369184496feb974adb72a3463e6f5a00d2c38e5089aa7eb787",
     "e0a0b512ee60dd1d4ca68f33bf90d87227d184a7ee7a7223d0399df98b51c2f9",
     "8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2",
-    "cc535f30f7ef69696b4d77af3dd834b1840439e79843607d1cd1526302e8092d"
+    "cc535f30f7ef69696b4d77af3dd834b1840439e79843607d1cd1526302e8092d",
+    "6fcd670705490e5590ec9548e68a0fa0bbe994301f32453aa95e3a3a90ea2050"
   ],
   "titles": [
     "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
@@ -3303,6 +3304,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 132
+    "calls": 133
   }
 }
