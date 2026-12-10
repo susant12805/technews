@@ -109,7 +109,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=32a2d8ed61ac6193a1098bc26287813633b4cff2f70ddcf996146eba6fa60428",
       "source_title": "2027 Sundance Film Festival to Spotlight Judd Apatow’s Billy Strings Doc, Movies About Julie Andrews, Bruce Springsteen",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "सन् २०२७ को सान्दन्स फिल्म फेस्टिभलमा जड एपटाउको बिली स्ट्रिङ्स डकुमेन्ट्री तथा जुली एन्ड्र्युज र ब्रुस ब्रुगस्टिनसम्बन्धी चलचित्र प्रदर्शन हुने",
+      "summary_ne": "जनवरी २१-३१ सम्म हुने उक्त कार्यक्रममा आर.ई.एम. बाट प्रेरित तथा कभर ब्यान्डका नेता एवं अभिनेता माइकल स्याननको चलचित्र 'परफेक्ट सर्कल' को प्रिमियर पनि हुनेछ।"
     },
     {
       "id": "5338d3aa6772ba33cee1d8f5af560b14f6b16dbd45afb16605fa2eaced27460e",
@@ -394,10 +396,11 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DATA-CENTER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=4e1ddd9b82bf7840003bb6b25bf6e3b79dc840f75f94d56639266e15713b42ac",
       "source_title": "How do you capture a data center?",
-      "trend": 0,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "तपाईं डाटा सेन्टर कसरी क्याप्चर गर्नुहुन्छ?",
-      "summary_ne": "केही वर्ष अगाडि—डाटा सेन्टरहरू अहिलेको जस्तो तातो विषय बन्नुअघि—मैंने भर्जिनियाको लाउडन काउन्टीबाट आएका यी विशाल खैरो बाकसहरूको तस्बिरहरू देखेको थिएँ। ती तस्बिरहरू आकर्षक, सुन्दर र अनौठा थिए। ती स्टेफन भोस् नामक एक फोटोग्राफरद्वारा खिचेका थिए। यो क्षेत्र…"
+      "summary_ne": "केही वर्ष अगाडि—डाटा सेन्टरहरू अहिलेको जस्तो तातो विषय बन्नुअघि—मैंने भर्जिनियाको लाउडन काउन्टीबाट आएका यी विशाल खैरो बाकसहरूको तस्बिरहरू देखेको थिएँ। ती तस्बिरहरू आकर्षक, सुन्दर र अनौठा थिए। ती स्टेफन भोस् नामक एक फोटोग्राफरद्वारा खिचेका थिए। यो क्षेत्र…",
+      "hot_since": "2026-12-10T15:45:26.139588+00:00"
     },
     {
       "id": "982c52cdf63d408b1438655fed743ec2639764dc30fa867237a1fa68bfda0e41",

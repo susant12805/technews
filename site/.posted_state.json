@@ -2996,7 +2996,9 @@
     "41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09",
     "5085980f99ddc5d7ba29bceb56333fab217bb0e6d3da7a0c1def036ccb24f5a2",
     "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564",
-    "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564"
+    "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564",
+    "577bcfd6340fcccbaeff98ec93575fb6dbf2bff63224900f36c4f7559ce98d3c",
+    "65b8ad3eac5a9e922623cec45e7d78aec0e9e8cecf14156505e1a0c9e541000a"
   ],
   "titles": [
     "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
@@ -3314,6 +3316,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 139
+    "calls": 140
   }
 }
