@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T16:10:31.825580+00:00",
+  "updated": "2026-12-10T16:40:43.076262+00:00",
   "posts": [
+    {
+      "id": "19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329",
+      "created_at": "2026-12-10T16:40:43.076262+00:00",
+      "category": "ai",
+      "headline": "Instinct AI agent launches on Google Messages with RCS support",
+      "summary": "गुगलसँगको सहकार्यमार्फत इन्स्टिन्टले आफ्नो एआई सहायकको दायरा विस्तार गरेको छ, जसले प्रयोगकर्ताहरूलाई नयाँ एप डाउनलोड नगरी आरसीएसमार्फत कुराकानी गर्न अनुमति दिन्छ। यो एकीकरणले एआई एजेन्टलाई सिधै गुगल मसेजमा ल्याएको छ।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329",
+      "source_title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7e33c64e4f3e8d6a0ab870f5e8ea755899373427be09e31e237b1f9a222d9e52",
       "created_at": "2026-12-10T16:10:31.825580+00:00",
@@ -2423,22 +2437,6 @@
       "headline_ne": "जिमी किमेल ७ वर्षअघि नै 'सेवानिवृत्त हुनेवाला' थिए, तर डोनाल्ड ट्रम्पका कारण रोकिए: 'मलाई हरेक रात उनको सातो खान मज्जा आउँछ'",
       "summary_ne": "डोनाल्ड ट्रम्पले जिमी किमेललाई 'लुजर', 'तल्लो स्तरको', 'भयानक', 'भयङ्कर' र 'अहिलेसम्मकै सबैभन्दा मूर्ख मानव' भनी सम्बोधन गरेका छन्। तर सम्भवतः उनै ट्रम्पका कारण यो लेट-नाइट होस्ट शोमै टिकिरहेका छन्। 'माई नेक्स्ट गेस्ट निड्स नो इन्ट्रोडक्सन' को आगामी एपिसोडमा डेभिड लेटरम्यानसँग कुरा गर्दै किमेलले...",
       "hot_since": "2026-12-09T23:35:23.604370+00:00"
-    },
-    {
-      "id": "f330dac9f8542fca92c9ddd33d811fb9135bbcd00c6186f1b1725e1f30ed319d",
-      "created_at": "2026-12-09T17:05:28.510678+00:00",
-      "category": "nepal",
-      "headline": "UML’s Koshi committee tells chief minister Hikmat Karki to step down",
-      "summary": "The provincial party committee has asked Karki to convene a parliamentary party meeting, make way for his deputy Til Kumar Menyangbo, to take over as party leader and initiate the process of replacing him as chief minister.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/politics/2026/12/09/uml-s-koshi-committee-tells-chief-minister-hikmat-karki-to-step-down",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/thumb1-1796822050.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f330dac9f8542fca92c9ddd33d811fb9135bbcd00c6186f1b1725e1f30ed319d",
-      "source_title": "UML’s Koshi committee tells chief minister Hikmat Karki to step down",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "एमालेको कोशी कमिटीद्वारा मुख्यमन्त्री हिक्मत कार्कीलाई राजीनामा दिन आग्रह",
-      "summary_ne": "पार्टीको प्रदेश कमिटीले कार्कीलाई संसदीय दलको बैठक बोलाउन, पार्टी नेताको रूपमा आफ्नो ुपतियोगी तिलकुमार मेन्याङ्बोलाई नेतृत्व लिन बाटो खुला गरिदिन र मुख्यमन्त्रीबाट आफूलाई फेर्ने प्रक्रिया थाल्न आग्रह गरेको छ।"
     }
   ]
 }
