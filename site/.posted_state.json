@@ -2935,10 +2935,11 @@
     "14c8af52ee51891c6a9b39f17479a849eecdff0ca518055d6a59883b3e19ad35",
     "372ed3155ea723c852f18dec2d9ca3e322573bd3654b0479fcacc203a74cc725",
     "b53a605fcf82ca8b10e2e53cd67bc6ffbd940d4c92bb451dabf0031ecaa27f41",
-    "e12deed1463a1628ce44036094d6cb04e22567b28f31c9e9d234b090e8d632f9"
+    "e12deed1463a1628ce44036094d6cb04e22567b28f31c9e9d234b090e8d632f9",
+    "77ed39752305d0dfdf491c78bd3fc9f67252f53215651158887d502079bf2505",
+    "5a3b949686d7daca78758fed8eb2efd800682073e8ea47c7823ebe8f8efe63ba"
   ],
   "titles": [
-    "Roblox’s AI game-making tool is rolling out in the US",
     "AI doomerism has gone mainstream but often overlooks the real risks",
     "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
     "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
@@ -3237,7 +3238,8 @@
     "‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment",
     "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’",
     "Quantum stopwatch could be powered by chaos",
-    "Older people who socialise with children live longer – even if they’re not relatives"
+    "Older people who socialise with children live longer – even if they’re not relatives",
+    "The most amazing space photos of 2026"
   ],
   "daily": {
     "2026-12-10": {
@@ -3246,13 +3248,13 @@
       "entertainment": 11,
       "gaming": 11,
       "nepal": 11,
-      "science": 10,
+      "science": 11,
       "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 108
+    "calls": 109
   }
 }

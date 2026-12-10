@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T11:35:21.793374+00:00",
+  "updated": "2026-12-10T12:00:46.719406+00:00",
   "posts": [
+    {
+      "id": "5a3b949686d7daca78758fed8eb2efd800682073e8ea47c7823ebe8f8efe63ba",
+      "created_at": "2026-12-10T12:00:46.719406+00:00",
+      "category": "science",
+      "headline": "New Scientist Highlights Remarkable Astronomy and Space Photography of 2026",
+      "summary": "२०२६ का उत्कृष्ट खगोलीय तस्बिरहरूमा चन्द्रमा पछाडि पृथ्वी अस्ताएको दृश्य, चम्किलो सूर्य ग्रहण र सूर्यको नजिकबाट खिचिएको आकर्षक तस्बिर समावेश छन्। यी उत्कृष्ट तस्बिरहरू अन्तरिक्ष विज्ञानका वर्षका प्रमुख फोटोग्राफिक क्षणहरू हुन्।",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322655690.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a3b949686d7daca78758fed8eb2efd800682073e8ea47c7823ebe8f8efe63ba",
+      "source_title": "The most amazing space photos of 2026",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "14c8af52ee51891c6a9b39f17479a849eecdff0ca518055d6a59883b3e19ad35",
       "created_at": "2026-12-10T11:35:21.793374+00:00",
@@ -2433,23 +2447,6 @@
       "hot": false,
       "headline_ne": "रिफ्लेक्सन रोबोटिक्सको नयाँ मोडलले इलेक्ट्रोनिक्स निर्माणलाई एकैपटक सिक्न सक्ने बनाउने लक्ष्य राखेको छ",
       "summary_ne": "यो भौतिक एआईको लागि चर्चाको मौसम भएको छ, तर रिफ्लेक्सन रोबोटिक्सले चाहिँ अलि शान्त तरिका अपनाएको छ। टोलीले जुलाईमा १२ मिलियन डलरको सिड राउण्ड पूरा गर्‍यो, जसको सह-नेतृत्व कोटा क्यापिटल र फ्युजन फण्डले गरेका थिए। यसको उद्देश्य सटीक कामहरू कसरी गर्ने भनेर द्रुत रूपमा सिक्न सक्ने गहिरो सिकाइ (डिप लर्निङ) मोडललाई प्रशिक्षण दिने योजना रहेको छ।"
-    },
-    {
-      "id": "891deaacad8ea0f4e55aecd5cdbb0321f23e64548be2e8ebe52939f867e99125",
-      "created_at": "2026-12-09T12:15:30.883802+00:00",
-      "category": "music",
-      "headline": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
-      "summary": "D’Angelo, Rostam, and the Strokes also get the seal of approval",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
-      "image": "https://media.pitchfork.com/photos/6b193e895a20114930159b02/master/pass/obama-2026-playlist.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=891deaacad8ea0f4e55aecd5cdbb0321f23e64548be2e8ebe52939f867e99125",
-      "source_title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "बाराक ओबामाका २०२६ का मनपर्ने गीतहरू:टिनासे, र्याटबोइज, केलेला",
-      "summary_ne": "डिएन्जेलो, रोस्टम र द स्ट्रोक्सले पनि पाए पूर्वराष्ट्रपतिको अनुमोदन",
-      "hot_since": "2026-12-09T14:25:19.335870+00:00"
     }
   ]
 }
