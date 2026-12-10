@@ -2810,10 +2810,10 @@
     "f3f615421fe8c27e9062068abff6616964f9cd17f590bd15c40d29a651b8c8b3",
     "1b05c947b96f71e7321be8da079d94677c4d2f37701da908762f42547c441db0",
     "0383595eec0134739dd03615d019cff3e807492bc3c04d537206bb5926462b43",
-    "f53da362055f8cedb51798ad3ca9b2b07507f4e828e75c3e81809c60174427a8"
+    "f53da362055f8cedb51798ad3ca9b2b07507f4e828e75c3e81809c60174427a8",
+    "aca9324069f97c062ae0daba0bb6042fe57731965a4ef152afc63422298478a9"
   ],
   "titles": [
-    "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
     "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
     "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
     "Xtreme Energy Drink + NFL",
@@ -3112,7 +3112,8 @@
     "Randy Newman Premieres a New Song About Taylor Swift at His Secret L.A. Comeback Show — and She’s There to Hear It",
     "78th International Human Rights Day being observed today",
     "10 Most Iconic Green Cards in Magic: The Gathering History",
-    "NASA Upgrades Weather Models for Weeks, Months Ahead"
+    "NASA Upgrades Weather Models for Weeks, Months Ahead",
+    "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
   ],
   "daily": {
     "2026-12-10": {
@@ -3123,7 +3124,7 @@
       "nepal": 3,
       "science": 3,
       "business": 1,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
