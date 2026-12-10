@@ -3096,10 +3096,13 @@
     "f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82",
     "91d5170e7ab46327c0aeaeb7aebea4df992e2e55ed820a66c695728bf248d744",
     "ee6ad5a0daa5872872fcd8b7e16c773710d6b354ab705c2e7d46b8ff9c117428",
-    "e939e6e343ac415bcac2510df20f4759794452328cb109b6080614edb326bdc3"
+    "e939e6e343ac415bcac2510df20f4759794452328cb109b6080614edb326bdc3",
+    "89e1613e66853261bbd690d67e9d7f3501df8a3c8f82be6ce2bea20619fc5910",
+    "a2a09232f232cfcfee8122e4f16040217e08051c8af573f71ed927dc705a4d94",
+    "e4ba2c6fb4fe75c124e54dacae943afb2d80f9d42514d70462348dda92067edd",
+    "c7046932ea310732b2c4670cefefbe3ecaf38102edeca8db7bbd8a5217e33b67"
   ],
   "titles": [
-    "NEPSE gains 1.91 points to close at 2,598.08",
     "Scaling a coordinated response to critical vulnerabilities",
     "Jordan Peele’s Next Film A Go At Universal; Eyeing Summer 2027 Shoot",
     "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
@@ -3398,13 +3401,14 @@
     "Additional privacy information for Australian users",
     "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
     "Google engineer resigns over ‘reckless pace of AI development’",
-    "Here is Jensen Huang’s plan to stop Nvidia chip diversion"
+    "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "Don McLean, “American Pie” Singer-Songwriter, Dies at 81"
   ],
   "daily": {
     "2026-12-10": {
       "music": 19,
       "tech": 19,
-      "entertainment": 19,
+      "entertainment": 20,
       "gaming": 19,
       "nepal": 19,
       "science": 19,
@@ -3414,6 +3418,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 188
+    "calls": 189
   }
 }

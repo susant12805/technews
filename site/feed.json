@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-10T21:20:37.380100+00:00",
+  "updated": "2026-12-10T21:35:24.020438+00:00",
   "posts": [
+    {
+      "id": "89e1613e66853261bbd690d67e9d7f3501df8a3c8f82be6ce2bea20619fc5910",
+      "created_at": "2026-12-10T21:35:24.020438+00:00",
+      "category": "entertainment",
+      "headline": "“American Pie” Singer-Songwriter Don McLean Dies at 81",
+      "summary": "Singer-songwriter Don McLean, famous for his poignant song \"American Pie\" inspired by the death of Buddy Holly, has died at the age of 81. The track held the record as the longest song to reach No. 1 for 50 years.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=89e1613e66853261bbd690d67e9d7f3501df8a3c8f82be6ce2bea20619fc5910",
+      "headline_ne": "‘अमेरिकन पाई’ का गायक तथा गीतकार डोन मक्लिनको ८१ वर्षको उमेरमा निधन",
+      "summary_ne": "बडी होलीको निधनबाट प्रेरित भएर ‘अमेरिकन पाई’ गीत लेख्ने गायक तथा गीतकार डोन मक्लिनको ८१ वर्षको उमेरमा निधन भएको छ। यो गीत ५० वर्षसम्म नम्बर १ मा पुग्ने सबैभन्दा लामो गीतको रूपमा रहेको थियो।",
+      "source_title": "Don McLean, “American Pie” Singer-Songwriter, Dies at 81",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-10T21:35:24.020438+00:00"
+    },
     {
       "id": "f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82",
       "created_at": "2026-12-10T21:20:37.380100+00:00",
@@ -2428,22 +2445,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-10T08:50:27.188419+00:00"
-    },
-    {
-      "id": "36fa5a9db3dd785dc2ffe775e804a93a24867cf1b4acb7bacdc0b6c66a3bb485",
-      "created_at": "2026-12-09T20:40:52.096406+00:00",
-      "category": "nepal",
-      "headline": "In memoriam: Ragini Upadhyay 1959-2026",
-      "summary": "Artist used her work for scathing criticism of corruption, venality, inefficiency, and rampant sexism",
-      "source_name": "Nepali Times",
-      "source_url": "https://nepalitimes.com/in-memoriam-ragini-upadhyay-1959-2026",
-      "image": "https://media.nepalitimes.com/cover/Screenshot%202026-12-09%20at%2019.45.17.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=36fa5a9db3dd785dc2ffe775e804a93a24867cf1b4acb7bacdc0b6c66a3bb485",
-      "source_title": "In memoriam: Ragini Upadhyay 1959-2026",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्मृतिमा: रागिनी उपाध्याय १९५९–२०२६",
-      "summary_ne": "कलाकारले भ्रष्टाचार, लोभ, अकार्यक्षमता र व्याप्त लैङ्गिक विभेदको कडा आलोचना गर्न आफ्नो कलाको प्रयोग गरेकी थिइन्।"
     }
   ]
 }
