@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=759543ebac984afcbe396abe37d6cc8ae727cc142642504bd6ad4aab62885415",
       "source_title": "The Milky Way might not collide with the Andromeda galaxy, after all",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "मिल्की वे ग्यालेक्सी र एन्डोमेडा ग्यालेक्सीबीच टक्कर नहुन पनि सक्छ",
+      "summary_ne": "हाम्रो ग्यालेक्सी र एन्डोमेडाबीच १० अर्ब वर्षमा टक्कर हुने अनुमान गरिएको थियो, तर अब यो कुरा कम निश्चित बनेको छ।"
     },
     {
       "id": "69d86643a37b1497c2a6e05a5bbc9b3b42d9b5e4a7e2f722946ff67b1053e11f",
@@ -150,10 +152,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/peter-claffey-dexter-sol-ansell-1.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=d09ba5229e416129022c401953bc27854afff274e105df5f8a70f3fe9eafe311",
       "source_title": "A Knight of the Seven Kingdoms Season 2 Trailer Leaks and Confirms Official Release Date",
-      "trend": 2,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "‘ए नाइट अफ द सेभेन किङ्डम्स’ को दोस्रो सिजनको ट्रेलर चुहियो, आधिकारिक रिलिज मिति पनि सार्वजनिक",
-      "summary_ne": "एचबीओ म्याक्सले गल्तीवश ‘ए नाइट अफ द सेभेन किङ्डम्स’ को दोस्रो सिजनको पहिलो टिजर ट्रेलर सार्वजनिक गरेको छ।"
+      "summary_ne": "एचबीओ म्याक्सले गल्तीवश ‘ए नाइट अफ द सेभेन किङ्डम्स’ को दोस्रो सिजनको पहिलो टिजर ट्रेलर सार्वजनिक गरेको छ।",
+      "hot_since": "2026-12-10T18:20:26.187359+00:00"
     },
     {
       "id": "ec219d9a0f532eed8a0e83ffacea5c2aa991f37f735b6e2ecf7f12a9c9f9cec9",
