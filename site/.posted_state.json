@@ -3101,14 +3101,14 @@
     "a2a09232f232cfcfee8122e4f16040217e08051c8af573f71ed927dc705a4d94",
     "e4ba2c6fb4fe75c124e54dacae943afb2d80f9d42514d70462348dda92067edd",
     "c7046932ea310732b2c4670cefefbe3ecaf38102edeca8db7bbd8a5217e33b67",
-    "48bcd55778e85c64b2d97db21767ac7761ef712f045ad60279a6a517628b19dc"
+    "48bcd55778e85c64b2d97db21767ac7761ef712f045ad60279a6a517628b19dc",
+    "eb2b0aa833650f72feab692cb9e68f39bb0ce28c541207794c468030a111ede3",
+    "7e59e70a06ebf79619945231e319b7853fd8b8b6a91e1ef0e09b541ce2f8e346",
+    "454c1a6080b4d980ec7bd0eae85b0dc33ff1605f839f4891d57905f9c925a342",
+    "94cf12313f70d53c630516ada5e0d3c865e6d02f7166d246e0cb831c05d69d27",
+    "eee363d187dd3fd90a700e46856dc418398890ca1d4a2a618009d9305ea1dd94"
   ],
   "titles": [
-    "Scaling a coordinated response to critical vulnerabilities",
-    "Jordan Peele’s Next Film A Go At Universal; Eyeing Summer 2027 Shoot",
-    "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
-    "Bad Bunny Blasts Trump’s White House: ‘They Turned the U.S. Government … Into a F–king Comedy Show’",
-    "Anthropic blocks Claude from cybersecurity research that could crack encryption",
     "NASA Selects First Vendors for Space Weather Constellation",
     "Share splits proposed to make Nepal’s expensive stocks more accessible",
     "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
@@ -3403,22 +3403,27 @@
     "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
     "Google engineer resigns over ‘reckless pace of AI development’",
     "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-    "Don McLean, “American Pie” Singer-Songwriter, Dies at 81"
+    "Don McLean, “American Pie” Singer-Songwriter, Dies at 81",
+    "Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood Grand Theft Auto Ban",
+    "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
+    "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "Infrastructure summit exposes growing rift between RSP and Balen Shah-led government",
+    "The great xenon paradox that has puzzled scientists for decades"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 19,
-      "tech": 19,
+      "music": 20,
+      "tech": 20,
       "entertainment": 20,
-      "gaming": 19,
-      "nepal": 19,
-      "science": 19,
+      "gaming": 20,
+      "nepal": 20,
+      "science": 20,
       "business": 9,
       "ai": 13
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 190
+    "calls": 191
   }
 }
