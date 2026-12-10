@@ -3031,7 +3031,9 @@
     "65e1e3f366edc65d917bb810567922c62ad00924dcbeb32a95933589de65ae57",
     "78d488d7377376eaa8e0212405e1bbb49352b0128101aa115df5ebb48769d08a",
     "18522b0b43c71411d381d6024a58ebf2d0b82737ee30f58261c45d5fe849bf88",
-    "e4aa936c6f743ba45b8999ee9d1d88ac2f234af860820788a7eaa6470522e9a3"
+    "e4aa936c6f743ba45b8999ee9d1d88ac2f234af860820788a7eaa6470522e9a3",
+    "9490a49c9d0c66f78bcefee861445a10e0ff9910ba9a02e49ab91d6553da3dc5",
+    "2d30cc7578d235a2028c250cb5d4285adeb799029000f40e7a94fb46224b964c"
   ],
   "titles": [
     "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
@@ -3349,6 +3351,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 158
+    "calls": 159
   }
 }
