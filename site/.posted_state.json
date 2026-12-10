@@ -2869,7 +2869,8 @@
     "1369ab5ac6f24ad9ee3146256f3f1e37ed2e7918f22dded1bc3b9a547ac1cb1f",
     "d2719e52b43a74db94e370cbd390f0e2f94574b0e985c3554ae693564006f8b8",
     "95fd7e2c7ec12a68f6a79795e7436157cda2c00288c775129ded64a71eb6bf26",
-    "78eed3fce0acf058d5d9c13b4344d18263a0480bb4a94600b3f7dd1495883eb5"
+    "78eed3fce0acf058d5d9c13b4344d18263a0480bb4a94600b3f7dd1495883eb5",
+    "c40b3713bec146c6ad79389a26b71b164292d654905ae9230f4e24320a756349"
   ],
   "titles": [
     "2026 was the year overshooting the 1.5°C climate target became Plan A",
@@ -3187,6 +3188,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 62
+    "calls": 63
   }
 }
