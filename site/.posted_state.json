@@ -2820,7 +2820,8 @@
     "2bd0dd0e30b9f55b96b0830bd4eac2214dd70e54188e9f9f87b4ecd2f8007211",
     "3dc35ed20ac61d9bceb574560f7feb4f139362b6fc9de2429121ef226216f566",
     "326a71848ec31c6ae9991ff201839d2fabe769f920892715c18a8375a2ebb8c8",
-    "08b0d25372ef5790292a82b573c70296000e1754fd14b69398e4c4b1e5d4176c"
+    "08b0d25372ef5790292a82b573c70296000e1754fd14b69398e4c4b1e5d4176c",
+    "869fa455e7140053469a5a5777209b67dd4ef843229cfdcb2c38fe64f7e9809e"
   ],
   "titles": [
     "Oscar Predictions via Feinberg Forecast: Scott’s First Picks Post-Golden Globe Noms, Critics’ Awards and More",
@@ -3138,6 +3139,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 31
+    "calls": 32
   }
 }
