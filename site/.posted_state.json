@@ -2988,7 +2988,9 @@
     "cc535f30f7ef69696b4d77af3dd834b1840439e79843607d1cd1526302e8092d",
     "6fcd670705490e5590ec9548e68a0fa0bbe994301f32453aa95e3a3a90ea2050",
     "6332600c9860cb7e6a28f265e95e7f877a550e2fa298173936acaf77d349e882",
-    "01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479"
+    "01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479",
+    "2f8c999fa5c28ff53626d2a5a3dcea9dfafe2916e5b696df08ab11abdd262056",
+    "ad65e2ff09e2b1e2387f966dd357afa21fd159e1d70b77fd9afbeda985b0bb87"
   ],
   "titles": [
     "Toba supervolcano has fuel for eruptions, but not as big as its past ones",
@@ -3306,6 +3308,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 134
+    "calls": 135
   }
 }
