@@ -3085,10 +3085,11 @@
     "110c50a2957af24efc083d14f0f86abe2b6ca8ecc2a7c1c2ee274db75158c3e0",
     "53b1e2d87ee21bc4123fb32b0787e78e26cda57a16d7002ecb15873f96356749",
     "eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe",
-    "ba66ff6f9756cfb4eb0b128f397ffce8023f38cbd36e9901c22bb308c00b44e5"
+    "ba66ff6f9756cfb4eb0b128f397ffce8023f38cbd36e9901c22bb308c00b44e5",
+    "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab",
+    "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f"
   ],
   "titles": [
-    "The Yetee Addresses Rain World Merchandise Controversy With A Blunt ‘F*ck AI’",
     "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop",
     "Amazon rolls out delivery robots again for deliveries to Texas customers",
     "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
@@ -3387,7 +3388,8 @@
     "Gemini Notebook upgrade promises 93% fewer hallucinations",
     "Minister Yadav pledges to connect youth potential to energy transformation",
     "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    "Replica Spacesuit at Embassy of Italy"
+    "Replica Spacesuit at Embassy of Italy",
+    "Additional privacy information for Australian users"
   ],
   "daily": {
     "2026-12-10": {
@@ -3398,11 +3400,11 @@
       "nepal": 19,
       "science": 19,
       "business": 8,
-      "ai": 10
+      "ai": 11
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 182
+    "calls": 183
   }
 }
