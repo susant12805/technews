@@ -2812,7 +2812,8 @@
     "0383595eec0134739dd03615d019cff3e807492bc3c04d537206bb5926462b43",
     "f53da362055f8cedb51798ad3ca9b2b07507f4e828e75c3e81809c60174427a8",
     "aca9324069f97c062ae0daba0bb6042fe57731965a4ef152afc63422298478a9",
-    "7f71da16968ec609e10d20dfbbcdebc5367613acbe27213a75b1e070fdf1b56a"
+    "7f71da16968ec609e10d20dfbbcdebc5367613acbe27213a75b1e070fdf1b56a",
+    "b875421639614678ec34e3efcb228a35c1a539c1449b312ce01e10217c8ded34"
   ],
   "titles": [
     "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
@@ -3130,6 +3131,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 27
+    "calls": 28
   }
 }
