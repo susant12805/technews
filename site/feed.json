@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T00:00:51.458953+00:00",
+  "updated": "2026-12-10T00:05:27.197320+00:00",
   "posts": [
+    {
+      "id": "5f73c6b047d92b6d578288d3982e4f8685b7dc813d76f7dca56e4bb0c327bc62",
+      "created_at": "2026-12-10T00:05:27.197320+00:00",
+      "category": "business",
+      "headline": "California's Wine Industry Faces Declining Sales Amid New Challenges",
+      "summary": "Sales of wine from California are dropping due to factors including more teetotallers and trade wars. However, dynamic smaller producers continue to experience growth despite these industry-wide challenges.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f60/live/8a4c1b50-f2d7-11f1-99a1-253766e7ad8b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5f73c6b047d92b6d578288d3982e4f8685b7dc813d76f7dca56e4bb0c327bc62",
+      "headline_ne": "नयाँ चुनौतीका कारण क्यालिफोर्नियाको वाइन उद्योगमा बिक्री घट्यो",
+      "summary_ne": "मद्यपान नगर्नेहरूको संख्यामा वृद्धि र व्यापार युद्ध लगायतका कारणले क्यालिफोर्नियाको वाइनको बिक्री घट्दै गएको छ। यद्यपि, यी समग्र चुनौतीका बाबजुद पनि गतिशील साना उत्पादकहरूले भने अझै वृद्धि हासिल गरिरहेका छन्।",
+      "source_title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76",
       "created_at": "2026-12-10T00:00:51.458953+00:00",
@@ -80,7 +96,9 @@
       "source_title": "Anthropic tries to block Claude from being used to crack security systems",
       "trend": 5,
       "hot": true,
-      "hot_since": "2026-12-10T00:00:47.493617+00:00"
+      "hot_since": "2026-12-10T00:00:47.493617+00:00",
+      "headline_ne": "क्लाउडलाई सुरक्षा प्रणाली छल्नबाट रोक्न एन्थ्रोपिकद्वारा कदम",
+      "summary_ne": "एन्थ्रोपिकले आफ्नो एआई मोडल क्लाउडलाई सुरक्षा प्रणाली तोड्न प्रयोग हुनबाट रोक्ने प्रयास गरिरहेको छ। यो उपायको उद्देश्य प्रविधिलाई दुर्भावनायुक्त साइबर सुरक्षा गतिविधिहरूका लागि प्रयोग हुनबाट रोक्नु हो।"
     },
     {
       "id": "678c3b05650357393335be4b11bb8d5293fb7ad95aac28bc94e5fa97bab72d04",
@@ -2414,22 +2432,6 @@
       "headline_ne": "जिम क्रैमर जेसन हुआङ र एनभिडियामाथि जंगिए: ‘तिनीहरू तिमीलाई जिपियूको कङ्ग्रेसियल मेडल दिन खोजिरहेका छैनन्!’",
       "summary_ne": "‘यो मान्छेले कस्तो खालको भयानक सल्लाह पाइरहेको छ? वा उसले राम्रो सल्लाहलाई बेवास्ता गरिरहेको छ?’",
       "hot_since": "2026-12-09T21:30:31.153814+00:00"
-    },
-    {
-      "id": "977a6aca51c18642386b655d518d8d847614798acd3f551fe578575812489992",
-      "created_at": "2026-12-09T00:15:28.816442+00:00",
-      "category": "business",
-      "headline": "A resurgence for the soap that grows on trees",
-      "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=977a6aca51c18642386b655d518d8d847614798acd3f551fe578575812489992",
-      "source_title": "A resurgence for the soap that grows on trees",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रूखमा फल्ने साबुनको पुनरागमन",
-      "summary_ne": "सरसफाइको उत्पादनको रूपमा शताब्दीयौँको प्रयोगपछि, नयाँ स्टार्टअपहरूले साबुननट (रिठ्ठा) लाई व्यावसायिक स्तरमा प्रयोग गर्न चाहेका छन्।"
     }
   ]
 }

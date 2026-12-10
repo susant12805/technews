@@ -2778,10 +2778,15 @@
     "b2df8cccf49b005048072b9826f16ce8524e7d7a2839748d8053d985944951eb",
     "0abc849b27b9ba4001f4266ed27390e9f9bfe762b76d227f370c50de0ab17f83",
     "bd269cf93776c93bbc9e46553c9b93fe49386b539bd14b78acbdd27d91d98f15",
-    "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76"
+    "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76",
+    "abc67e14b995a5b1862ceb9d9346ed0358f7e12f03dea22a3ed6b237a2ace3c1",
+    "5f73c6b047d92b6d578288d3982e4f8685b7dc813d76f7dca56e4bb0c327bc62",
+    "9e47a25e60a4b78f430e7821766f77ce32a24c6eb78870307f90987e6cc5e0e4",
+    "1eec0934a4543becfba514d600428f614b223a0332b5a5b3a8374b549df3665a",
+    "425c63e9672768312690107f1cadcbe7af6206610eecde63fc5dc0524f01ebe3",
+    "3f5759f4b9850d56cb8421eea7e1f063bee62a456ea707659140ac334458d569"
   ],
   "titles": [
-    "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
     "‘Beach Boys’ Mike Love Cause Of Death Revealed",
     "NRB fixes foreign exchange rates for today",
     "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
@@ -3080,7 +3085,8 @@
     "Ellie Goulding Discontinues Lawsuit Against Former Managers",
     "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
     "Deuba-led NC faction to begin voting for central leadership today",
-    "NASA Awards Moon Base Transportation Engineering Support Contract"
+    "NASA Awards Moon Base Transportation Engineering Support Contract",
+    "More teetotallers, more trade wars - the woes facing California's wine industry"
   ],
   "daily": {
     "2026-12-10": {
@@ -3089,11 +3095,12 @@
       "entertainment": 1,
       "gaming": 1,
       "nepal": 1,
-      "science": 1
+      "science": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 8
+    "calls": 10
   }
 }
