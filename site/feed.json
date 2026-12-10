@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T13:25:26.493417+00:00",
+  "updated": "2026-12-10T14:00:39.947550+00:00",
   "posts": [
+    {
+      "id": "96faa508b0e30813b50f2c7436506d8fbc1cdd73d65af8588c8afd4f9b72ef60",
+      "created_at": "2026-12-10T14:00:39.947550+00:00",
+      "category": "business",
+      "headline": "US inflation steady at 3.7% - here's what is happening with prices",
+      "summary": "US inflation eased slightly in November due to lower petrol prices.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=96faa508b0e30813b50f2c7436506d8fbc1cdd73d65af8588c8afd4f9b72ef60",
+      "source_title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4f581df63b6590c3aa99038c6f186a0ff2ca584b6916758abbc5a3584edc805b",
       "created_at": "2026-12-10T13:25:26.493417+00:00",
@@ -2428,22 +2442,6 @@
       "headline_ne": "गुगलले ल्यायो जेमिनी मिनी, डट्स र म्युजजस्ता प्यारा सहायकहरू जसले काममा सघाउनेछन्",
       "summary_ne": "गुगलले आफ्नै किसिमका साना र प्यारा एआई सहयोगीहरू सार्वजनिक गरेको छ।",
       "hot_since": "2026-12-09T16:10:25.147598+00:00"
-    },
-    {
-      "id": "372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386",
-      "created_at": "2026-12-09T15:01:45.940256+00:00",
-      "category": "tech",
-      "headline": "What we predict will happen in 2027",
-      "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year. From Apple creating its first foldable phone to the…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386",
-      "source_title": "What we predict will happen in 2027",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२७ मा के हुनेछ भन्ने हाम्रो भविष्यवाणी",
-      "summary_ne": "हामी वर्षको त्यो समयमा आइपुगेका छौं जहाँ हामी समाचार कक्षका कर्मचारीहरूलाई सन् २०२७ का प्राविधिक प्रवृत्तिको बारेमा उनीहरूको उत्कृष्ट अनुमान सोध्छौं। सन् २०२६ को धेरैजसो समय अनुमान गर्न नसकिने रहे तापनि, हामीले गत वर्ष नै भविष्यमा आउने केही कुराहरूको पूर्वभास गर्न सक्षम भएका थियौं। एप्पलले आफ्नो पहिलो फोल्ड गर्न मिल्ने फोन बनाउनेदेखि लिएर..."
     }
   ]
 }
