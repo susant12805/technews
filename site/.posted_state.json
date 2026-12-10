@@ -3095,7 +3095,8 @@
     "017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37",
     "f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82",
     "91d5170e7ab46327c0aeaeb7aebea4df992e2e55ed820a66c695728bf248d744",
-    "ee6ad5a0daa5872872fcd8b7e16c773710d6b354ab705c2e7d46b8ff9c117428"
+    "ee6ad5a0daa5872872fcd8b7e16c773710d6b354ab705c2e7d46b8ff9c117428",
+    "e939e6e343ac415bcac2510df20f4759794452328cb109b6080614edb326bdc3"
   ],
   "titles": [
     "NEPSE gains 1.91 points to close at 2,598.08",
@@ -3413,6 +3414,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 187
+    "calls": 188
   }
 }
