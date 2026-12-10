@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-10T14:05:43.568227+00:00",
+  "updated": "2026-12-10T14:22:42.258185+00:00",
   "posts": [
+    {
+      "id": "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
+      "created_at": "2026-12-10T14:22:42.258185+00:00",
+      "category": "ai",
+      "headline": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/honoring-human-rights-defenders",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
+      "source_title": "Honoring human rights defenders",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "00268788e0ef916bef5e9e14f7b7c310ccf470c78b2b50e2ad1b3b37b203564b",
+      "created_at": "2026-12-10T14:22:42.074145+00:00",
+      "category": "business",
+      "headline": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=00268788e0ef916bef5e9e14f7b7c310ccf470c78b2b50e2ad1b3b37b203564b",
+      "source_title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "68e169364fed64d1d81bce0bf9b1936a74e8d13bc98cb3485193ff69821daec6",
       "created_at": "2026-12-10T14:05:43.568227+00:00",
@@ -2412,39 +2440,6 @@
       "source_title": "Birds that sing before dawn tend to be more promiscuous",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412",
-      "created_at": "2026-12-09T15:15:38.060902+00:00",
-      "category": "science",
-      "headline": "Scientists Criticize EPA and State Climate Change Impacts Health",
-      "summary": "A new review states that greenhouse gas emissions are an indisputable danger to human health. The finding directly chides the EPA regarding its stance.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e90aa0984f498748e45cde51f8fbd46b67904bea99b0f15411c9e180c8b9a412",
-      "headline_ne": "जलवायु परिवर्तनले स्वास्थ्यमा असर पार्ने वैज्ञानिकहरूको निष्कर्ष, EPA को आलोचना",
-      "summary_ne": "नयाँ समीक्षाले हरितगृह ग्यासको उत्सर्जन मानव स्वास्थ्यका लागि अकाट्य खतरा भएको बताएको छ। यो निष्कर्षले EPA को अडecलाई लिएर आलोचना गरेको छ।",
-      "source_title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292",
-      "created_at": "2026-12-09T15:07:45.975624+00:00",
-      "category": "business",
-      "headline": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d7/live/753fb120-d30d-11f1-ad4f-5d2bbacf0caf.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292",
-      "source_title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "ट्रम्पको ब्याजदर घटाउन मागका बाबजुद फेडले दर बढाउने अपेक्षा: यसको अर्थ के हो?",
-      "summary_ne": "फेडेरल रिजर्भको ब्याजदरसम्बन्धी निर्णयले धितो ऋणदेखि अटो ऋणसम्म सबै कुरालाई प्रभावित पार्छ।",
-      "hot_since": "2026-12-10T06:40:29.533951+00:00"
     }
   ]
 }

@@ -2973,11 +2973,11 @@
     "7d0663516f01ef11ea53f552441966f26d0abea3087cf5de56c5d690dd1d2e97",
     "e45331ebf5ba8cb9df68a3a0b200622f4bf3ce662e352db04943f14601b0158a",
     "24f9350fcfdcd5e4ddbcad4c33cc60d147ece34ab787ba5748172d7269a2eaa4",
-    "6109e116e6bd814477bd286b1c8c02cf84ecb58775390b62f83333e3683beeff"
+    "6109e116e6bd814477bd286b1c8c02cf84ecb58775390b62f83333e3683beeff",
+    "00268788e0ef916bef5e9e14f7b7c310ccf470c78b2b50e2ad1b3b37b203564b",
+    "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3"
   ],
   "titles": [
-    "Flooding Along the Saint Johns River",
-    "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
     "Five mysteries of the deep Earth – and how we’re digging up answers",
     "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
     "Nori launches an AI agent to help families manage their everyday lives",
@@ -3275,7 +3275,9 @@
     "10 Game Awards Announcement Predictions, Ranked from Least to Most Likely",
     "Astronomers have found something weird at the edge of our solar system",
     "US inflation steady at 3.7% - here's what is happening with prices",
-    "I wore Google’s trendy new AI glasses for a week"
+    "I wore Google’s trendy new AI glasses for a week",
+    "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    "Honoring human rights defenders"
   ],
   "daily": {
     "2026-12-10": {
@@ -3285,8 +3287,8 @@
       "gaming": 13,
       "nepal": 13,
       "science": 13,
-      "business": 5,
-      "ai": 3
+      "business": 6,
+      "ai": 4
     }
   },
   "llm": {
