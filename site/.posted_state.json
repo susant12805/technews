@@ -2930,10 +2930,10 @@
     "bfcb64670742bacd59f3e19fe187e5eaf310a6da559da79b9943a5a323d55deb",
     "d016ff3bebb6c4df104c43d1d29869b844581d1dd8952addce7c683ee9b67430",
     "71d154411178f820a6892381b7e20109a8924dcd7e9b32bdf03262bcf8b23192",
-    "55fc62274a1356a0525e3e3a1a252933384ff8741dbcaef62340fb4e801c4a0e"
+    "55fc62274a1356a0525e3e3a1a252933384ff8741dbcaef62340fb4e801c4a0e",
+    "72446c82d0dc4808901f5ea1cffefe41949eb8c6383c91491bce23df8824f8f3"
   ],
   "titles": [
-    "The Verge’s 2026 in review",
     "HashiCorp Has Been Breached",
     "Roblox’s AI game-making tool is rolling out in the US",
     "AI doomerism has gone mainstream but often overlooks the real risks",
@@ -3232,7 +3232,8 @@
     "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
     "RSP Chair Lamichhane to skip Nepal Infrastructure summit closing ceremony",
     "‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment",
-    "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’"
+    "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’",
+    "Quantum stopwatch could be powered by chaos"
   ],
   "daily": {
     "2026-12-10": {
@@ -3241,13 +3242,13 @@
       "entertainment": 11,
       "gaming": 11,
       "nepal": 11,
-      "science": 8,
+      "science": 9,
       "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 103
+    "calls": 104
   }
 }
