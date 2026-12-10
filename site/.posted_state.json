@@ -3049,15 +3049,17 @@
     "33560fc84faa383a9e3cee26c3edfd0a1d71547e3729cef5beeba787fe13aa74",
     "11ef95ff670bb277983f5c8f903f503f847904943477fce6db171da516deb44b",
     "c9c485f1fe4f486dff91ec3434cb8593f82538125eeb582cb92ce5199b4da734",
-    "1b6ca158b05a965b0c5a533b9e1dfe2378f1e76fcd828499358d9381da88d738"
+    "1b6ca158b05a965b0c5a533b9e1dfe2378f1e76fcd828499358d9381da88d738",
+    "f3897ee25abe007bff37aacb74bc2a1a143f4cabb8c371633bb06b8517e5bc78",
+    "04c8c8133a788d4203a327e07f7eeb024f71714e63dd5702637bdeda9048e4e6",
+    "630278ed1c5b202055d7bdf84ac287152750befa9a55a5744fce2a29b80f502f",
+    "a01e36501d484d35a3f8d292a127e1f77064d966e0c794895f4a1082d87220de",
+    "1db805ea4c4d5f9d7196eb755ad3902a66a6ded59f602766dfe7f3effcd28f93",
+    "4afe2b25691b344b74435f5f50179c017a58e3ef43e187515f7efa500d814e35",
+    "cb97825bf01ead3857b74187d5bb453b1adf977e821556b7f467cfbc934a732d",
+    "b2df2eb5edd0929ca91cfe185d571cabb96436d99dabe818b0e9e34185eb4f00"
   ],
   "titles": [
-    "Perplexity builds and secures AI search with Codex and Daybreak",
-    "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-    "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-    "Vevo Music Video Service To Shut Down In Early 2027",
-    "Beck Lines Up 2027 Tour",
-    "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
     "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
     "Covid variants like perijove emerge in people with persistent infections",
     "Pakistan seeks stronger trade ties with Nepal through NCC partnership",
@@ -3351,22 +3353,28 @@
     "Apple tests locking iPhone apps over missed device payments",
     "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
     "The Milky Way might not collide with the Andromeda galaxy, after all",
-    "Gemini in Chrome can now automatically apply saved AI skills"
+    "Gemini in Chrome can now automatically apply saved AI skills",
+    "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
+    "Infrastructure summit concludes with five MoUs",
+    "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
+    "How Did the Greatest Pop Stars Fare on Billboard’s 2026 Staff Year-End Albums and Songs Lists?",
+    "Gemini Transcribe 1",
+    "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 17,
-      "tech": 17,
-      "entertainment": 17,
-      "gaming": 17,
-      "nepal": 17,
-      "science": 17,
+      "music": 18,
+      "tech": 18,
+      "entertainment": 18,
+      "gaming": 18,
+      "nepal": 18,
+      "science": 18,
       "business": 7,
       "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 170
+    "calls": 171
   }
 }
