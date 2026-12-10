@@ -3075,15 +3075,17 @@
     "e853a649188ba25972fd5d27cfab8330397d33b30af43af9a6a626367283af19",
     "7d3e87263e4025f6988d74779b44c087f99ef7288fdeb235d06afdb223643f22",
     "dad492f0ae2f218f51777fb69709bfa3da28d97b369af43a52b01777d623c5ea",
-    "f89bb08cab69c1e8bb35757babef1e102cf0985e33594cefd3cb2f06b8a07fc4"
+    "f89bb08cab69c1e8bb35757babef1e102cf0985e33594cefd3cb2f06b8a07fc4",
+    "4c03467fcd7e9b951db2738d93572085e6d1aa0644be8f4747606daa6f662961",
+    "12544cecd119f0026239b19b3095647387b900ed408471f68442a6d0debc2337",
+    "5f930032ad1f6d45538c44f48e7e0ee3b620d2e3c048aa7e5a2974b582fcf607",
+    "489a031f507dd2fd1450ea7635d130d9cb4c9edb3aae161f06427785544783f9",
+    "1c25f1cc213e27956064ec0dcccb09466dc50718d308131cf7f347e2623c7a48",
+    "446eb411de6aa7c5f2d99b24b0ac95a5294154c281157ac9f94e0bcbb535d083",
+    "110c50a2957af24efc083d14f0f86abe2b6ca8ecc2a7c1c2ee274db75158c3e0",
+    "53b1e2d87ee21bc4123fb32b0787e78e26cda57a16d7002ecb15873f96356749"
   ],
   "titles": [
-    "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-    "Covid variants like perijove emerge in people with persistent infections",
-    "Pakistan seeks stronger trade ties with Nepal through NCC partnership",
-    "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
-    "Interesting fact: Nvidia took Enron’s place on the S&P 500",
     "Concept raises $18M to teach AI agents how to be good coworkers",
     "The Yetee Addresses Rain World Merchandise Controversy With A Blunt ‘F*ck AI’",
     "Carly Rae Jepsen’s “Run Away With Me” Makes Hot 100 Debut After GTA 6 Needle Drop",
@@ -3377,22 +3379,28 @@
     "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
     "How Did the Greatest Pop Stars Fare on Billboard’s 2026 Staff Year-End Albums and Songs Lists?",
     "Gemini Transcribe 1",
-    "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure"
+    "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+    "Lena Dunham Exits Broadway’s ‘10 Things I Hate About You’ Musical As Book Writer Citing Schedule Conflicts",
+    "Olivia Dean Brings Elegance & Bops to Her Soulful Tiny Desk Concert: ‘I’ve Been Waiting to Do This’",
+    "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
+    "Gemini Notebook upgrade promises 93% fewer hallucinations",
+    "Minister Yadav pledges to connect youth potential to energy transformation",
+    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 18,
-      "tech": 18,
-      "entertainment": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "music": 19,
+      "tech": 19,
+      "entertainment": 19,
+      "gaming": 19,
+      "nepal": 19,
       "science": 18,
-      "business": 7,
+      "business": 8,
       "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 180
+    "calls": 181
   }
 }
