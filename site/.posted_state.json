@@ -2894,15 +2894,16 @@
     "4111a90356545401452d0d7fdcda7b6f7c4cf28554b2da0ab6c32dadb11a4491",
     "5d174d44d374436f9067d0822d959b95af8537d3c1e0176b39dc6f9fafbf9e84",
     "3c193a73d6ef0d927824213dd13104e0b300d8a74845dd59e196271aefea9889",
-    "b72e56dcc1981d2c2290b1ca635ca513894550087a6cc80fb065a826ec8a9968"
+    "b72e56dcc1981d2c2290b1ca635ca513894550087a6cc80fb065a826ec8a9968",
+    "105e100e97ed87df89c3776ebadcfdcd1216eea5e3b3d149b168078d9574d8cb",
+    "e5e8a830582bcebf7ed3653db3328ad4d992903bee09854b0f29dc6db3fde933",
+    "ac80027f6e43a31e01e906de54e7f673b41bf7ae4fbb126171900d13237c5697",
+    "112b079c815ba6bede57bb8e4d864dd823bd751198a7165319c6b9421f5e8975",
+    "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
+    "cc280349f52849c2e21c2db60e9153c7e1eaf35f3c3430b13e15934f2c80543f",
+    "d6ac31546fcf7715c77d6aaf28b28959c4545c5ce9d08a045a234e38b49fdd4c"
   ],
   "titles": [
-    "Disney+ UK Shows To Be Preserved By BFI",
-    "Finn Wolfhard Announces Debut Australian Tour for 2027",
-    "India releases bulk whisky held in trade tariff row",
-    "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "'Knock louder!' - Parcel delivery firms face stricter rules",
-    "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
     "Dr. Shashank Koirala elected Nepali Congress President by Deuba faction",
     "Robert Downey Jr. Teases ‘History’ Between Doctor Doom, Sue Storm and Reed Richards in ‘Avengers: Doomsday,’ Tells Pedro Pascal: ‘Me and Your Mrs. Get Into It’",
     "Stuck In A Broken GTA 6 Mission? The Latest Patch Could Fix That",
@@ -3196,22 +3197,28 @@
     "Teenager dies in tipper-motorcycle collision",
     "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
     "A Wet Turnaround for the Four Corners",
-    "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived"
+    "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived",
+    "Nepal Infrastructure Summit: Investors express interest in 24 infrastructure projects",
+    "‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson",
+    "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
+    "US draft law that could restrict publication of open weights AI models [pdf]",
+    "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+    "Which of This Year’s Additions to the National Film Registry Is Your Favorite? Vote!"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 8,
-      "tech": 8,
-      "entertainment": 8,
-      "gaming": 8,
-      "nepal": 8,
+      "music": 9,
+      "tech": 9,
+      "entertainment": 9,
+      "gaming": 9,
+      "nepal": 9,
       "science": 8,
-      "business": 1,
+      "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 80
+    "calls": 81
   }
 }
