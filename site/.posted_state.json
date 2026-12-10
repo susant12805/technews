@@ -2975,10 +2975,10 @@
     "24f9350fcfdcd5e4ddbcad4c33cc60d147ece34ab787ba5748172d7269a2eaa4",
     "6109e116e6bd814477bd286b1c8c02cf84ecb58775390b62f83333e3683beeff",
     "00268788e0ef916bef5e9e14f7b7c310ccf470c78b2b50e2ad1b3b37b203564b",
-    "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3"
+    "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
+    "12667a7f88fae0aa3de26271661376db0d050b87759dc8bf48ba55014ccb8139"
   ],
   "titles": [
-    "Five mysteries of the deep Earth – and how we’re digging up answers",
     "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
     "Nori launches an AI agent to help families manage their everyday lives",
     "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
@@ -3277,7 +3277,8 @@
     "US inflation steady at 3.7% - here's what is happening with prices",
     "I wore Google’s trendy new AI glasses for a week",
     "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    "Honoring human rights defenders"
+    "Honoring human rights defenders",
+    "Gatwick reveals £7bn investment despite opposition"
   ],
   "daily": {
     "2026-12-10": {
@@ -3287,12 +3288,12 @@
       "gaming": 13,
       "nepal": 13,
       "science": 13,
-      "business": 6,
+      "business": 7,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 129
+    "calls": 130
   }
 }
