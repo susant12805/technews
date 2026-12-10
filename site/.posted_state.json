@@ -2784,15 +2784,15 @@
     "9e47a25e60a4b78f430e7821766f77ce32a24c6eb78870307f90987e6cc5e0e4",
     "1eec0934a4543becfba514d600428f614b223a0332b5a5b3a8374b549df3665a",
     "425c63e9672768312690107f1cadcbe7af6206610eecde63fc5dc0524f01ebe3",
-    "3f5759f4b9850d56cb8421eea7e1f063bee62a456ea707659140ac334458d569"
+    "3f5759f4b9850d56cb8421eea7e1f063bee62a456ea707659140ac334458d569",
+    "dc248464b454064943b812770c40ccd2aa412f60f9fb4ec6186fdf369f9db88a",
+    "a76e450c9406b6aca08e068e599e24af21c08177dbe69e52a44c179303302746",
+    "b870014b993269efd6e13ac379b35e01a9c98739acfa725a4f11485533092b60",
+    "5aaaada36bc0887c722b7efec91505a67f93970842391b7a965cb189c1bab323",
+    "5c1a4cbdcdaf40e5b76cafd7287bba41ac74461b4d7c455b93fbc470295504ae",
+    "f8cc592c4cc2c1b48423d90bcf5f80c852be8485b60cc3454c3b38ce13e9797b"
   ],
   "titles": [
-    "‘Beach Boys’ Mike Love Cause Of Death Revealed",
-    "NRB fixes foreign exchange rates for today",
-    "Mark Lanegan Tribute Concerts in Seattle to Feature Josh Homme, Dave Gahan, Greg Dulli & More",
-    "Moment French billionaire is slapped in the face as he arrives at court",
-    "Iron Man’s Steam Page Has Nuked Its Gen-AI Disclosure",
-    "Telecom services to reach  Api Himal base camp soon",
     "Donald Trump Insists Now Closed Kennedy Center Was “Dead,” But That His Administration Saved It",
     "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
     "Ask HN: Is AI \"Skill\" Irrelevant?",
@@ -3086,21 +3086,27 @@
     "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
     "Deuba-led NC faction to begin voting for central leadership today",
     "NASA Awards Moon Base Transportation Engineering Support Contract",
-    "More teetotallers, more trade wars - the woes facing California's wine industry"
+    "More teetotallers, more trade wars - the woes facing California's wine industry",
+    "Microsoft finally addresses years of complaints about Windows Search",
+    "Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement",
+    "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
+    "One Of The Best Cowboy Games Ever Made Is Free On Steam Right Now, Go Get It",
+    "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+    "RSP will hold govt accountable on good governance: Rabi Lamichhane"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 1,
-      "tech": 1,
-      "entertainment": 1,
-      "gaming": 1,
-      "nepal": 1,
-      "science": 1,
+      "music": 2,
+      "tech": 2,
+      "entertainment": 2,
+      "gaming": 2,
+      "nepal": 2,
+      "science": 2,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 10
+    "calls": 11
   }
 }
