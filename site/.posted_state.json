@@ -2944,10 +2944,10 @@
     "e26568f6c54564db46609ec81553be5a49599a81cd5ffea9d5c1964a2865ed8c",
     "982c52cdf63d408b1438655fed743ec2639764dc30fa867237a1fa68bfda0e41",
     "4e1ddd9b82bf7840003bb6b25bf6e3b79dc840f75f94d56639266e15713b42ac",
-    "4a63d3e070399944e82c00d25e3b3804eb6b89609beec7599a99c5f3dc9d5d74"
+    "4a63d3e070399944e82c00d25e3b3804eb6b89609beec7599a99c5f3dc9d5d74",
+    "edff8633395e5f286f65be9aeb7d5f58b8c084b798a7c318373904e96dc51673"
   ],
   "titles": [
-    "Ronnie Wood Announces First-Ever North American Solo Tour",
     "‘Waltz With Bashir’ Director Ari Folman Sheds Light on Displacement of Palestinian Shepherds in the West Bank in New Documentary ‘Tabu’ (EXCLUSIVE)",
     "How to solve the 'Fresh Evidence' puzzle in GTA 6",
     "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -3246,7 +3246,8 @@
     "Did Rahul Kohli give the best game performance of the year?",
     "Striking Locations From ‘Fjord’ & ‘Outer Banks’ Among EUFCN Awards Finalists",
     "How do you capture a data center?",
-    "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’"
+    "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
+    "2027 will be the hottest year on record by a wide margin"
   ],
   "daily": {
     "2026-12-10": {
@@ -3255,13 +3256,13 @@
       "entertainment": 12,
       "gaming": 12,
       "nepal": 12,
-      "science": 11,
+      "science": 12,
       "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 113
+    "calls": 114
   }
 }

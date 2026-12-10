@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T12:15:36.602481+00:00",
+  "updated": "2026-12-10T12:35:23.783125+00:00",
   "posts": [
+    {
+      "id": "edff8633395e5f286f65be9aeb7d5f58b8c084b798a7c318373904e96dc51673",
+      "created_at": "2026-12-10T12:35:23.783125+00:00",
+      "category": "science",
+      "headline": "2027 Projected to Be Hottest Year on Record",
+      "summary": "ग्लोबल वार्मिङको गतिमा भएको तीब्रता र शक्तिशाली एल निनोका कारण सन् २०२७ अहिलेसम्मकै सबैभन्दा गर्मी वर्ष हुने अपेक्षा गरिएको छ। यी कारकहरूको संयुक्त प्रभावले यसअघिका तापक्रमका सबै रेकर्डहरू तोडिने देखिएको छ।",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601595-2027-will-be-the-hottest-year-on-record-by-a-wide-margin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322653047.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=edff8633395e5f286f65be9aeb7d5f58b8c084b798a7c318373904e96dc51673",
+      "source_title": "2027 will be the hottest year on record by a wide margin",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4a63d3e070399944e82c00d25e3b3804eb6b89609beec7599a99c5f3dc9d5d74",
       "created_at": "2026-12-10T12:15:36.602481+00:00",
@@ -2428,23 +2442,6 @@
       "headline_ne": "Amazon को यो सानो गुलाबी ग्याजेटले चार दिनसम्म मेरा र अरू सबैका कुराकानी सुन्यो",
       "summary_ne": "Amazon को 'बी एक्लिप्स' (Bee Eclipse) एक सधैँ अन रहने एआई उपकरण हो, जसले गोपनीयतामा खतरा पैदा गर्ने ग्याजेटहरूको चिन्ताजनक लहरलाई निरन्तरता दिएको छ।",
       "hot_since": "2026-12-09T16:00:41.823306+00:00"
-    },
-    {
-      "id": "e3852cf6f4b851378806dff00a3769e19ddc0da5439469eb5eb80bb1145ac653",
-      "created_at": "2026-12-09T14:00:44.029578+00:00",
-      "category": "tech",
-      "headline": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-      "summary": "At its AI and Autonomy event in Palo Alto today, Rivian unveiled the D2 - a purpose-built robotaxi version of its mid-sized R2 SUV. The new badge serves as both a nod to the Star Wars droid and a way to distinguish its autonomous fleet from consumer-owned vehicles. Rivian…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-08-at-4.23.47-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e3852cf6f4b851378806dff00a3769e19ddc0da5439469eb5eb80bb1145ac653",
-      "source_title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "रिभियनले उबरको नेटवर्कका लागि समर्पित रोबोट्याक्सी 'डी२' सार्वजनिक गर्‍यो",
-      "summary_ne": "पा्लो अल्टोमा आज आयोजित आफ्नो एआई एण्ड अटोonomy कार्यक्रममा रिभियनले आफ्नो मिड-साइजेबल R2 एसयूभीको समर्पित रोबोट्याक्सी संस्करण D2 सार्वजनिक गरेको छ। नयाँ नामले स्टार वार्स ड्रोइडप्रतिको सम्मान र उपभोक्ता-स्वामित्वका सवारी साधनबाट यसको स्वायत्त फ्लिटलाई छुट्याउने दुवै काम गर्छ। रिभियन...",
-      "hot_since": "2026-12-09T16:05:20.804924+00:00"
     }
   ]
 }
