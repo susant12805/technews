@@ -2938,14 +2938,15 @@
     "e12deed1463a1628ce44036094d6cb04e22567b28f31c9e9d234b090e8d632f9",
     "77ed39752305d0dfdf491c78bd3fc9f67252f53215651158887d502079bf2505",
     "5a3b949686d7daca78758fed8eb2efd800682073e8ea47c7823ebe8f8efe63ba",
-    "73da16ac52ecb2e22d6c02365b3888daf63d4b99c23f5461d57654cd7cc66af0"
+    "73da16ac52ecb2e22d6c02365b3888daf63d4b99c23f5461d57654cd7cc66af0",
+    "c7fd705ee5c3d392634206743e7a7d0dfb1285bb4708c307c32b21c0c3eed7af",
+    "4ce10451941dff6798539fdc1632c3b98bcdd063b9eeb8261e2b6a6b3a83e0b3",
+    "e26568f6c54564db46609ec81553be5a49599a81cd5ffea9d5c1964a2865ed8c",
+    "982c52cdf63d408b1438655fed743ec2639764dc30fa867237a1fa68bfda0e41",
+    "4e1ddd9b82bf7840003bb6b25bf6e3b79dc840f75f94d56639266e15713b42ac",
+    "4a63d3e070399944e82c00d25e3b3804eb6b89609beec7599a99c5f3dc9d5d74"
   ],
   "titles": [
-    "AI doomerism has gone mainstream but often overlooks the real risks",
-    "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
-    "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-    "Amazon’s testing delivery robots that will carry packages to your door",
-    "Speaker Aryal calls for linking natural heritage with tourism to boost Sudurpaschim’s economy",
     "Ronnie Wood Announces First-Ever North American Solo Tour",
     "‘Waltz With Bashir’ Director Ari Folman Sheds Light on Displacement of Palestinian Shepherds in the West Bank in New Documentary ‘Tabu’ (EXCLUSIVE)",
     "How to solve the 'Fresh Evidence' puzzle in GTA 6",
@@ -3240,15 +3241,20 @@
     "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’",
     "Quantum stopwatch could be powered by chaos",
     "Older people who socialise with children live longer – even if they’re not relatives",
-    "The most amazing space photos of 2026"
+    "The most amazing space photos of 2026",
+    "Discipline, creativity and social responsibility should be promoted through education: President Paudel",
+    "Did Rahul Kohli give the best game performance of the year?",
+    "Striking Locations From ‘Fjord’ & ‘Outer Banks’ Among EUFCN Awards Finalists",
+    "How do you capture a data center?",
+    "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 11,
-      "tech": 11,
-      "entertainment": 11,
-      "gaming": 11,
-      "nepal": 11,
+      "music": 12,
+      "tech": 12,
+      "entertainment": 12,
+      "gaming": 12,
+      "nepal": 12,
       "science": 11,
       "business": 2,
       "ai": 2
@@ -3256,6 +3262,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 110
+    "calls": 111
   }
 }
