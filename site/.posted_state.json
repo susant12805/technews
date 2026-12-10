@@ -2809,7 +2809,8 @@
     "a3f49b5fe99b1a1474b38754d040fcf1f6b8b625197191d8f7e6db89b09f7bbd",
     "f3f615421fe8c27e9062068abff6616964f9cd17f590bd15c40d29a651b8c8b3",
     "1b05c947b96f71e7321be8da079d94677c4d2f37701da908762f42547c441db0",
-    "0383595eec0134739dd03615d019cff3e807492bc3c04d537206bb5926462b43"
+    "0383595eec0134739dd03615d019cff3e807492bc3c04d537206bb5926462b43",
+    "f53da362055f8cedb51798ad3ca9b2b07507f4e828e75c3e81809c60174427a8"
   ],
   "titles": [
     "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
@@ -3127,6 +3128,6 @@
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 24
+    "calls": 25
   }
 }
