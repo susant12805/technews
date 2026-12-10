@@ -2798,15 +2798,17 @@
     "4a2c5085ad7347baa55cb5ad1f73045ad3a6c268f9fae6b3eb01c034a03c5fb3",
     "a91b1faf41aaa59ae799ff6b74c93b6b43263dcd630689479b3f4382b7f95424",
     "d937d0e7afdc0445caf5fc6313656d8247c70106d0bf60ed93c55ecb070f6e59",
-    "b831f7779004bda7e823562550a3eba5a87c5bb6614f3548f7b2596554a1bf44"
+    "b831f7779004bda7e823562550a3eba5a87c5bb6614f3548f7b2596554a1bf44",
+    "a7d05603025a479dcfa4d438856d72bc2ab58d293cf4d8cf0fe12ccd2f75479e",
+    "602e2687e6bc14b6be18f172bd6d4e9ea8b1e9263029725e8f35ff7d1968ec65",
+    "61d199eb6298450050fb205ba4bf5e37a1b1fab09577a01599d9fa5360071946",
+    "6d7feb5915c512eccf0371d879ed8741d1675df472fbfc3d4e9a6b07e35c8bd2",
+    "2db0dfbe5e9f76682b04bdb4776ee72c4eb4daadbdeb2c6b9f0cf2443de54b81",
+    "db25ba9e5172f6729f9b53ca7da739a4615fa5dbf4d7f186e1819b9cd3f478c3",
+    "e1b605e334f048ba2f930e182c1a03c5a62707b932f71b637c3c70711e14a940",
+    "a3f49b5fe99b1a1474b38754d040fcf1f6b8b625197191d8f7e6db89b09f7bbd"
   ],
   "titles": [
-    "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
-    "Ask HN: Is AI \"Skill\" Irrelevant?",
-    "Super Bowl LXI: Mariah Carey To Perform National Anthem With Lainey Wilson & John Legend Also Joining Performance Lineup",
-    "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
-    "Govt committed to ending menstrual discrimination: PM Shah",
-    "Stewart Copeland Announces “Police Deranged” 2027 Orchestral Tour",
     "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
     "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
     "Halo co-creator and 'Father of Master Chief' Marcus Lehto is interested in talking to Activision's new studio",
@@ -3100,22 +3102,28 @@
     "One Of The Best Cowboy Games Ever Made Is Free On Steam Right Now, Go Get It",
     "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
     "RSP will hold govt accountable on good governance: Rabi Lamichhane",
-    "Nvidia just issued a slew of new warnings about problems with its business"
+    "Nvidia just issued a slew of new warnings about problems with its business",
+    "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+    "How Big a Streaming Bump Did the Most Critically Acclaimed Albums of 2026 Get From Their Big Year-End List Finishes?",
+    "Randy Newman Premieres a New Song About Taylor Swift at His Secret L.A. Comeback Show — and She’s There to Hear It",
+    "78th International Human Rights Day being observed today",
+    "10 Most Iconic Green Cards in Magic: The Gathering History",
+    "NASA Upgrades Weather Models for Weeks, Months Ahead"
   ],
   "daily": {
     "2026-12-10": {
-      "music": 2,
-      "tech": 2,
-      "entertainment": 2,
-      "gaming": 2,
-      "nepal": 2,
-      "science": 2,
+      "music": 3,
+      "tech": 3,
+      "entertainment": 3,
+      "gaming": 3,
+      "nepal": 3,
+      "science": 3,
       "business": 1,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 20
+    "calls": 21
   }
 }
