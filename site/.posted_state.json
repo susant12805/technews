@@ -2946,10 +2946,10 @@
     "4e1ddd9b82bf7840003bb6b25bf6e3b79dc840f75f94d56639266e15713b42ac",
     "4a63d3e070399944e82c00d25e3b3804eb6b89609beec7599a99c5f3dc9d5d74",
     "edff8633395e5f286f65be9aeb7d5f58b8c084b798a7c318373904e96dc51673",
-    "338c8529497e2006bb2c34006f3ec8c755cd8e905bcf342c3714b1a13c8d52f3"
+    "338c8529497e2006bb2c34006f3ec8c755cd8e905bcf342c3714b1a13c8d52f3",
+    "555245c6a2db86532ff9639fc06a92dbf42f7b8f5b521005f25ef3404e0c4834"
   ],
   "titles": [
-    "‘Waltz With Bashir’ Director Ari Folman Sheds Light on Displacement of Palestinian Shepherds in the West Bank in New Documentary ‘Tabu’ (EXCLUSIVE)",
     "How to solve the 'Fresh Evidence' puzzle in GTA 6",
     "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
     "Call to speed up botched insulation repairs over fears it could take 10 years",
@@ -3248,7 +3248,8 @@
     "Striking Locations From ‘Fjord’ & ‘Outer Banks’ Among EUFCN Awards Finalists",
     "How do you capture a data center?",
     "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
-    "2027 will be the hottest year on record by a wide margin"
+    "2027 will be the hottest year on record by a wide margin",
+    "Royal Mail six-day delivery duty may need to change, regulator says"
   ],
   "daily": {
     "2026-12-10": {
@@ -3258,12 +3259,12 @@
       "gaming": 12,
       "nepal": 12,
       "science": 12,
-      "business": 2,
+      "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 115
+    "calls": 116
   }
 }
