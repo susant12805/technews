@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-10T18:15:32.767178+00:00",
+  "updated": "2026-12-10T18:50:32.735457+00:00",
   "posts": [
+    {
+      "id": "11ef95ff670bb277983f5c8f903f503f847904943477fce6db171da516deb44b",
+      "created_at": "2026-12-10T18:50:32.735457+00:00",
+      "category": "ai",
+      "headline": "Gemini in Chrome Can Now Automatically Apply Saved AI Skills",
+      "summary": "Chrome users can now have the browser automatically apply saved AI skills. Users can also chat with Gemini to create a skill and add reference files alongside instructions.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=11ef95ff670bb277983f5c8f903f503f847904943477fce6db171da516deb44b",
+      "headline_ne": "क्रोममा जेमिनीले अब सेभ गरिएका एआई सीपहरू स्वचालित रूपमा लागू गर्न सक्ने",
+      "summary_ne": "क्रोम प्रयोगकर्ताहरूले अब ब्राउजरलाई सेभ गरिएका एआई सीपहरू स्वचालित रूपमा लागू गर्न लगाउन सक्नेछन्। प्रयोगकर्ताहरूले सीप सिर्जना गर्न जेमिनीसँग कुराकानी गर्न र निर्देशनहरूको साथमा सन्दर्भ फाइलहरू थप्न पनि सक्नेछन्।",
+      "source_title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "759543ebac984afcbe396abe37d6cc8ae727cc142642504bd6ad4aab62885415",
       "created_at": "2026-12-10T18:15:32.767178+00:00",
@@ -2434,22 +2450,6 @@
       "hot": false,
       "headline_ne": "फलफूलको कीरा (फ्रूट फ्लाई) का लार्भा वाइन बनाउने प्रक्रियामा महत्त्वपूर्ण हुन सक्ने",
       "summary_ne": "अंगूरको रसमा हुने चिनी खाँदै गर्दा फ्रूट फ्लाईका लार्भाले मदिरा उत्पादन गर्ने यीस्टको मात्रा बढाएर वाइन उत्पादनलाई तीव्रता दिन्छन्।"
-    },
-    {
-      "id": "dfac57f3c55fdf798bdcdd1f9723a78eae4dacaa1e1e88659e38f834908dd4cc",
-      "created_at": "2026-12-09T18:15:42.350266+00:00",
-      "category": "nepal",
-      "headline": "Opposition parties demand parliament session immediately after investment summit",
-      "summary": "Kathmandu, Dec 9: The main opposition party, Nepali Congress, and other opposition parties have demanded the federal par...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/89565",
-      "image": "https://risingnepaldaily.com/storage/media/113354/RSSImage2026-12-09at12.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=dfac57f3c55fdf798bdcdd1f9723a78eae4dacaa1e1e88659e38f834908dd4cc",
-      "source_title": "Opposition parties demand parliament session immediately after investment summit",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "लगानी सम्मेलनलगत्तै संसद् अधिवेशन बोल्न विपक्षी दलहरूको माग",
-      "summary_ne": "काठमाडौं, डिसेम्बर ९: प्रमुख विपक्षी दल नेपाली कांग्रेसलगायत अन्य विपक्षी दलहरूले संघीय संसद्को अधिवेशन तत्काल आह्वान गर्न माग गरेका छन्।"
     }
   ]
 }

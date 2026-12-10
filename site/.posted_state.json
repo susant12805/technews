@@ -3045,10 +3045,11 @@
     "759543ebac984afcbe396abe37d6cc8ae727cc142642504bd6ad4aab62885415",
     "7d838e607d1bc132ab58700fe6305b03ad964a94db3e6cfb275cc2670214b9b8",
     "fbb25add940a8968007cd45fb212c8ce3fb96009342f0e41454082cde123caa9",
-    "5880b524ced9c6f779b619ea05e7648a67fbf36f09ffc42ca62f39fb44401e08"
+    "5880b524ced9c6f779b619ea05e7648a67fbf36f09ffc42ca62f39fb44401e08",
+    "33560fc84faa383a9e3cee26c3edfd0a1d71547e3729cef5beeba787fe13aa74",
+    "11ef95ff670bb277983f5c8f903f503f847904943477fce6db171da516deb44b"
   ],
   "titles": [
-    "Ask HN: I'm Burned Out",
     "Perplexity builds and secures AI search with Codex and Daybreak",
     "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
     "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
@@ -3347,7 +3348,8 @@
     "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
     "Apple tests locking iPhone apps over missed device payments",
     "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
-    "The Milky Way might not collide with the Andromeda galaxy, after all"
+    "The Milky Way might not collide with the Andromeda galaxy, after all",
+    "Gemini in Chrome can now automatically apply saved AI skills"
   ],
   "daily": {
     "2026-12-10": {
@@ -3358,11 +3360,11 @@
       "nepal": 17,
       "science": 17,
       "business": 7,
-      "ai": 9
+      "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-10",
-    "calls": 165
+    "calls": 166
   }
 }
