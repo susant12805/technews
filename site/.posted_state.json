@@ -3371,15 +3371,17 @@
     "be6c64c0d8e45c26a0c6c1614276628a7db5d04cca2e5035b8e003b165434578",
     "c833829ce9caecca1eb1c63ceadb7d3a4680d10c01527888d02a3cf66056fef8",
     "d2135b30af8ae889badb660f3fb63aae37b16ea4996bdde716242dfaddbfccc3",
-    "83ab4eac165c3f2090334818096961544ca891e6180ab5c1515c1b1af52abf78"
+    "83ab4eac165c3f2090334818096961544ca891e6180ab5c1515c1b1af52abf78",
+    "9759ec3e047414fa09476951424365d0c776b963cbd5444f685b82f2e7d1f16c",
+    "03e06e0b7597e0445727c559937dcebe84f98e5911467940e3ec52af3ef873c2",
+    "d3d41c4eb4fcdb723ca4595d302418bbef341f537b4eb0320feb12ac7a664d3d",
+    "8d8b3ae840c8695cfdf1aa5ce2ff5a336a994c6c1c8ce671303e954ee7c465a2",
+    "becda0383ac04c582cc4282fc84411860a9aa24834f2cc3beb906791388fd36f",
+    "54991189bcbe34c3084ceed06b65158dd740143402e0b7c9273fddda16603ca4",
+    "332813687e0fc04d5a9ed5fddb0f00a1d063860cfc3ea5424bf2ef8c6e86f0cc",
+    "a9b7459154a6e3978d27783c312ab5ad093a1c9c2452f45bbebe66c4f7b5f483"
   ],
   "titles": [
-    "Early humans may have feasted on elephants 2.6 million years ago",
-    "Are the bizarre multiplying grains in kefir a new kind of life?",
-    "Why are we taking AI executives seriously?",
-    "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "Karta raises $50M Series B to help rich foreigners use American credit cards",
     "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
     "Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus",
     "D4vd Lawsuit Dropped as Celeste Rivas Hernandez’s Parents Will ‘Focus Solely’ on Murder Case",
@@ -3673,22 +3675,28 @@
     "MJ Lenderman Shares Holiday Song “J. Christmas”",
     "Jensen Huang had another bad day in Congress",
     "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "SpaceX-inspired heat pump startup raises $320M to cool data centers"
+    "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "How to start the Silksong Sea of Sorrow DLC",
+    "Android Auto’s big redesign is starting to roll out",
+    "J.K. Rowling Will Not Attend ‘Harry Potter’ Series World Premiere in London",
+    "Opeth Announce 10th Anniversary Reissue of Sorceress",
+    "Saudi Ambassador discusses health cooperation with Nepal’s Health Minister",
+    "Winglets"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 15,
-      "entertainment": 15,
-      "gaming": 15,
-      "science": 15,
-      "tech": 15,
-      "nepal": 15,
+      "music": 16,
+      "entertainment": 16,
+      "gaming": 16,
+      "science": 16,
+      "tech": 16,
+      "nepal": 16,
       "business": 8,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 150
+    "calls": 151
   }
 }
