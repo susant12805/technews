@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-11T09:50:49.278449+00:00",
+  "updated": "2026-12-11T09:55:39.691147+00:00",
   "posts": [
+    {
+      "id": "4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946",
+      "created_at": "2026-12-11T09:55:39.691147+00:00",
+      "category": "tech",
+      "headline": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... https://news.ycombinator.com/item?id=50847550",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946",
+      "source_title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-11T09:55:39.691147+00:00"
+    },
     {
       "id": "700cd202248a0ed7c9c98eae2bce2a817db5353280ca92651ad559f27e40283b",
       "created_at": "2026-12-11T09:50:49.278449+00:00",
@@ -2436,23 +2451,6 @@
       "hot_since": "2026-12-10T08:40:30.885879+00:00",
       "headline_ne": "ओपन वेट्स एआई मोडलहरूको प्रकाशनमा रोक लगाउन सक्ने अमेरिकी विधेयकको मस्यौदा",
       "summary_ne": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf र https://news.ycombinator.com/item?id=50833479"
-    },
-    {
-      "id": "112b079c815ba6bede57bb8e4d864dd823bd751198a7165319c6b9421f5e8975",
-      "created_at": "2026-12-10T08:40:30.606669+00:00",
-      "category": "gaming",
-      "headline": "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
-      "summary": "Steam is giving away Call of Juarez: Gunslinger for free, and you can keep it forever. Here’s how to claim it.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/call-of-juarez-gunslinger-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=112b079c815ba6bede57bb8e4d864dd823bd751198a7165319c6b9421f5e8975",
-      "source_title": "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-10T08:40:30.606669+00:00",
-      "headline_ne": "स्टिमले आधिकारिक रूपमा ९/१० मूल्याङ्कन पाएको वाइल्ड वेस्ट शूटर गेम सदाका लागि नि:शुल्क उपलब्ध गरायो",
-      "summary_ne": "स्टिमले 'कल अफ जुआरेज: गन्सलिङ्गर' (Call of Juarez: Gunslinger) गेम नि:शुल्क दिइरहेको छ र तपाईंले यसलाई सदाका लागि राख्न सक्नुहुन्छ। यसलाई कसरी प्राप्त गर्ने भन्ने यहाँ दिइएको छ।"
     }
   ]
 }
