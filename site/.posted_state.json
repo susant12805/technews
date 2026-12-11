@@ -3409,15 +3409,17 @@
     "eaf0444475a5f74f30d489cde409d4175ea1caaed9f297166246101a0029b8bf",
     "5ffd8b25d53aed38dec7ba141d4d855e0e238537426cc73576611bd40f7d2643",
     "f0026e261d542c885af2ea51213254be893755eae77615737e4164b5e3374079",
-    "7ec12726a2ebf7540da5425ee393ff4bbfc699d9fa492f68e339f6d37b0ccd26"
+    "7ec12726a2ebf7540da5425ee393ff4bbfc699d9fa492f68e339f6d37b0ccd26",
+    "c81598cfb837194af4f40326ae1e850de5937b3d85ec4dded21def23b3512523",
+    "f9de558c5610d080f657d70cb0424ffc310f7f3f522723ac213e81df66902f57",
+    "0558c236d80469cee9e8a4d08647ec0f00688a061aa4b89eb93a73840d7b7def",
+    "093ab3803c2eee35a9ea76b38e63df82b549f2a4d652d7a179085bc12c0b87cb",
+    "4150db75ed9dfc91c7e65e4b85570e7cd9b15cfe9fc16004b1ff982ed7f75c2a",
+    "a78a8220c55af4d35fa5873499edc3a2e9e66c742b46acf6a66b831d9f8d3c71",
+    "c09fbef6f6a62966a73e725061cc0c0035b696c2376df1ae2fe6936d3189bb7e",
+    "48dca8410a46db70857ee3c78c4b261c78324dbd89606663b1013adf2f39b81c"
   ],
   "titles": [
-    "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-    "Businesses told to patch systems over vulnerability in Microsoft software",
-    "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "Role-Playing Game Platform Hidden Door Launches New Narrative World Model to Ease Entertainment Studios’ IP Integrations (EXCLUSIVE)",
-    "Big Walk Fans Are Getting a New Co-Op Horror Game That Turns Fishing Into a Nightmare",
     "The transition to post-quantum cryptography is urgent but confusing",
     "Sienna Spiro Is First Performer Confirmed for 2027 Brit Awards: ‘I’m Absolutely Thrilled!’",
     "Opposition parties demand parliament session immediately after investment summit",
@@ -3711,22 +3713,28 @@
     "This is Microsoft’s new Windows 11 wallpaper",
     "GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore",
     "Over-exercising may accelerate ageing across multiple organs",
-    "Why dim software factories are the way forward"
+    "Why dim software factories are the way forward",
+    "A Statement from Cryptography Researchers",
+    "‘Sunrise On The Reaping’ & ‘Zero A.D.: The Birth Of Christ’ Battle For No. 1; Angel Studios Pic Has Near $10M In Presales",
+    "Netflix to Broadcast 2030 and 2034 FIFA World Cups",
+    "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
+    "Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year",
+    "Basic Object Motion"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 17,
-      "entertainment": 17,
-      "gaming": 17,
-      "science": 17,
-      "tech": 17,
-      "nepal": 17,
+      "music": 18,
+      "entertainment": 18,
+      "gaming": 18,
+      "science": 18,
+      "tech": 18,
+      "nepal": 18,
       "business": 8,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 170
+    "calls": 171
   }
 }
