@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T21:50:39.895598+00:00",
+  "updated": "2026-12-11T22:00:45.859266+00:00",
   "posts": [
+    {
+      "id": "d37307f71a2ad6b0dce7ca1eefcbe026fb22100c098f34a352faccf20e6894c9",
+      "created_at": "2026-12-11T22:00:45.859266+00:00",
+      "category": "business",
+      "headline": "Nvidia CEO Jensen Huang unsure of security clearance during testimony",
+      "summary": "Nvidia boss Jensen Huang testified to US lawmakers, admitting he was unsure if he held security clearance. The situation has raised questions regarding his approach to national security issues.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d37307f71a2ad6b0dce7ca1eefcbe026fb22100c098f34a352faccf20e6894c9",
+      "headline_ne": "एनभिडियाका सीईओ जेन्सेन हुआङले आफूसँग सुरक्षा अनुमति भए-नभएको अनिश्चितता व्यक्त गर्नुभयो",
+      "summary_ne": "एनभिडियाका प्रमुख जेन्सेन हुआङले अमेरिकी सांसदसमक्ष बयान दिँदा आफूसँग सुरक्षा अनुमति (सिक्युरिटी क्लियरेन्स) छ वा छैन भन्नेबारे अनिश्चित रहेको स्वीकार गर्नुभएको छ। यस घटनाले राष्ट्रिय सुरक्षाका मुद्दाहरूप्रति उहाँको दृष्टिकोणमाथि थप प्रश्नहरू उठाएको छ।",
+      "source_title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "147c1904bd16cb1b697225606ed4ce56e442a0fcc6d8098ae6255cfada722227",
       "created_at": "2026-12-11T21:50:39.895598+00:00",
@@ -2422,22 +2438,6 @@
       "headline_ne": "अष्ट्रेलियाका प्रयोगकर्ताहरूका लागि ओपनएआईद्वारा थप गोपनीयतासम्बन्धी जानकारी प्रकाशित",
       "summary_ne": "ओपनएआईले अष्ट्रेलियाका प्रयोगकर्ताहरूको खाता व्यवस्थापन गर्न र सेवाहरूलाई व्यक्तिगत बनाउन यसका कम्प्युटर कार्यक्रमहरूले व्यक्तिगत जानकारी कसरी प्रयोग गर्न सक्छन् भन्ने बारे नयाँ गोपनीयता विवरणहरू सार्वजनिक गरेको छ। यो अपडेटले अष्ट्रेलियाली खाताहरूमा लक्षित डाटा प्रयोग अभ्यासहरूलाई समेटेको छ।",
       "source_title": "Additional privacy information for Australian users",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe",
-      "created_at": "2026-12-10T20:45:37.953239+00:00",
-      "category": "science",
-      "headline": "NASA and Italy Sign Agreement for Moon Base Module",
-      "summary": "NASA Administrator Jared Isaacman and Italian Space Agency Ambassador Mario Cospito signed an agreement for the Multi-Purpose Habitation module during Italian Space Day. The signing event took place at the Embassy of Italy in Washington, formalizing Italy's support for NASA's Moon Base.",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe",
-      "headline_ne": "नासा र इटालीबीच चन्द्रमा आधार शिविरका लागि सम्झौतामा हस्ताक्षर",
-      "summary_ne": "इटालीको अन्तरिक्ष दिवसका अवसरमा नासाका प्रशासक जेरेड इसाकम्यान र इटालीको अन्तरिक्ष एजेन्सीका राजदूत मारियो कोस्पिटोले मल्टि-पर्पोज ह्याबिटेसन मोडलका लागि सम्झौतामा हस्ताक्षर गरेका छन्। वासिङ्टनस्थित इटालीको दूतावासमा भएको सो कार्यक्रमले नासाको चन्द्रमा आधार शिविरलाई सहयोग गर्ने इटालीको भूमिकालाई औपचारिकता दिएको छ।",
-      "source_title": "Replica Spacesuit at Embassy of Italy",
       "trend": 0,
       "hot": false
     }

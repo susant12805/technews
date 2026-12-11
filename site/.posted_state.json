@@ -3451,10 +3451,11 @@
     "7b4bc58727c13eef2a445efebf189d7d8a6454f8f05c389f565b80640ad3af45",
     "4efd965fccff6c9cabc4285b9aed694ecc2fc5b578e74df24e804c97cc715beb",
     "07785aad337902bcdd6459420bd88b7f02dd7c3008cb00134b74cf576489660f",
-    "147c1904bd16cb1b697225606ed4ce56e442a0fcc6d8098ae6255cfada722227"
+    "147c1904bd16cb1b697225606ed4ce56e442a0fcc6d8098ae6255cfada722227",
+    "d37307f71a2ad6b0dce7ca1eefcbe026fb22100c098f34a352faccf20e6894c9",
+    "ced538277f18ab0cb8a4728e00e6eadeb1be9062170024da087fe8f395d3108d"
   ],
   "titles": [
-    "Ebon Moss-Bachrach Joins ‘The Corrections’ Series at Netflix",
     "Dazzling Decorations Habitat Dex list for Pokémon Pokopia DLC",
     "Google will spin up quantum computer at MIT in 2028",
     "Drake ‘Not Like Us’ Case, Mariah ‘Christmas’ Win, Paris Jackson Ruling & More Music Law News",
@@ -3753,7 +3754,8 @@
     "Ars is looking to hire a senior AI reporter—apply if that's you!",
     "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
     "Free Fall without Air Resistance",
-    "NC President Gagan Thapa forms disciplinary committee amid parallel convention row"
+    "NC President Gagan Thapa forms disciplinary committee amid parallel convention row",
+    "Jensen Huang was unsure if he had security clearance. How is that possible?"
   ],
   "daily": {
     "2026-12-11": {
@@ -3763,12 +3765,12 @@
       "science": 20,
       "tech": 20,
       "nepal": 20,
-      "business": 9,
+      "business": 10,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 191
+    "calls": 192
   }
 }
