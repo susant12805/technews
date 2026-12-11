@@ -3308,14 +3308,16 @@
     "b6c161a7e49d25bb5db4d27be6563c99d6d8c238e7ce36aa1c7acacfec48c3b8",
     "30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04",
     "6fde2b2928d021a3107691e0d53784238900a3dbaec5fd24e19140e56f273e9c",
-    "dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e"
+    "dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e",
+    "7c07111475bfc4bec555e2a4e4c3db18de17b8454350a269c58437613dc0fdc2",
+    "3df8d938b39d748481cf3b42c03ea43e3bfaf9854630e719903ba7d5c23e9a14",
+    "8cf059131ded8004e668d4e56ea934500f72a253e3996c4ef48a0d5dd424d2b5",
+    "964aeea99a4008c2bccf11ac02a22078849811f7267d049404fb3bba82b0edfd",
+    "e30eb851c771d6c8463aeead8e88e1d312bce571776e5089068021770ed53827",
+    "f6b24df84cdde436db4f4bc563e968a744ba79bedd1a1f1d724a53ffe0580ad8",
+    "67cd78c81311c9676bbc4a93e7e49cf22b9cad68190e123a1cc617364fcfb8fc"
   ],
   "titles": [
-    "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-    "Fraud prevention as a catalyst for growth",
-    "Google is rolling out its Gemini AI agent for work",
-    "‘The Westies’ Renewed for Season 2 at MGM+",
-    "Game Awards 2026: All Game of the Year Nominees and Predictions",
     "President issues two more ordinances as infrastructure summit opens",
     "Barack Obama: Not a Member of Digger Nation",
     "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
@@ -3610,22 +3612,27 @@
     "Torque Equation (Kites)",
     "Inclination Effect (Kites)",
     "Kite Balance and Stability",
-    "Oil price falls to lowest since August on US-Iran war peace hopes"
+    "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "Nepal Bar insists on guarantee of human rights in AI use",
+    "MrBeast Sparks Backlash in Italy for Filming ‘Beast Games’ in Rome’s Colosseum",
+    "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
+    "Curve Ball Pitch Interactive",
+    "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 12,
-      "entertainment": 12,
-      "gaming": 12,
-      "science": 12,
+      "music": 13,
+      "entertainment": 13,
+      "gaming": 13,
+      "science": 13,
       "tech": 12,
-      "nepal": 12,
+      "nepal": 13,
       "business": 8,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 120
+    "calls": 121
   }
 }
