@@ -3361,10 +3361,12 @@
     "c24b20f00d1d08177d5b3a1699d62450a0cc0fbb6e70cfa9a9157fb3896257d4",
     "bf66ba873470eedbcbcc4434373a6cae309a3cfa34d75b8ffac5306eaa1d2a91",
     "e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577",
-    "3ba506ed22e3b9baecbc78064577e5d700f0d68d61a62ef5740d70534b4eb3d9"
+    "3ba506ed22e3b9baecbc78064577e5d700f0d68d61a62ef5740d70534b4eb3d9",
+    "b68feb48aa2a71ebfa1d77d68deb5d0be8585ca9eb4d19d7bdfd884af5608618",
+    "d3804e2b5adb739fce5d8a3a75d127c6ac04dd3552b1ca09aaeaf913a9620912",
+    "b827c50a7456b365e039a8d82ded704d85b8d25d3b4d5d35c2ceca9a6443e2dd"
   ],
   "titles": [
-    "Microsoft is on a mission to improve PC gaming with Windows",
     "Early humans may have feasted on elephants 2.6 million years ago",
     "Are the bizarre multiplying grains in kefir a new kind of life?",
     "Why are we taking AI executives seriously?",
@@ -3663,7 +3665,8 @@
     "‘Welcome to the Age of Feudal Media’ Traces the Decline of Monoculture",
     "MJ Lenderman Shares Holiday Song “J. Christmas”",
     "Jensen Huang had another bad day in Congress",
-    "Sex, drugs, and security clearances: The trouble with nationalizing AI"
+    "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "SpaceX-inspired heat pump startup raises $320M to cool data centers"
   ],
   "daily": {
     "2026-12-11": {
@@ -3674,7 +3677,7 @@
       "tech": 15,
       "nepal": 15,
       "business": 8,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
