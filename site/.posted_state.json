@@ -3183,7 +3183,8 @@
     "e02208c7105d66c77d59d390e370f9006ae7064c94a74bc06b94e68b0cdc864d",
     "d290bf403a690070e978d7ec053fa1d11af314d4a6b45897ce2fc0a30ac9bbb6",
     "d7bf83b8ec8fe955937db90ba57a06e1ad49a6cce9b111fb0e85ab09f95cdc20",
-    "06b3c0509192c322229ec7f0c8fbcaa41ae1f106c93de569fb5a67b1219925a0"
+    "06b3c0509192c322229ec7f0c8fbcaa41ae1f106c93de569fb5a67b1219925a0",
+    "3987e2ce32e269e07e02348e96eb723ce475e4b04c97891b80255449b7daec14"
   ],
   "titles": [
     "Anthropic restricts new Claude AI models over hacking fears",
@@ -3501,6 +3502,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 26
+    "calls": 27
   }
 }
