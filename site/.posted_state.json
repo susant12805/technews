@@ -3298,13 +3298,15 @@
     "88df4e14ba9fefb445e926f2d56fb64c8c73bb76282a8252d22e06db1f05966e",
     "2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd",
     "b63372badf6926ecfa93044c1325684ee389a89ef768ad379230b00c03b5aa39",
-    "a1a3354677f62343112c9f5389350a731308869396a33756467e1b79c415956f"
+    "a1a3354677f62343112c9f5389350a731308869396a33756467e1b79c415956f",
+    "6a56f766ef28d043fef375bb0673fd3228eab8011e43a0c7aa04f41296fa682b",
+    "afe76e65272a854f0524e4a4b05b73fd5ceb4c2fd2de8e8cb23caeb1ae5b68c1",
+    "7974e3ae81e63ad0ab60805908340a69852da9bd3714d8260adf6f14fdc1372e",
+    "8a9d6fc57b6b8799a66d9f1cf8aa2a9dba6a8939cb9b67bf08b92f273988fc5a",
+    "f35b93ac2d0a14e1702ed6074d5b58236446fe90e8ee2f2971efe4bdc3bc0f24",
+    "9e233421aec79271915fe26cd30b0c0f54bd18bb19454d44b6d63dfea3c0d256"
   ],
   "titles": [
-    "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
-    "Govt committed to curbing corruption: OPMCM",
-    "'You Already Have a Card Game': Star Wars Unlimited Players Push Back on Magic Crossover",
     "Maluma, Omar Courtz, and Rawayana Lead Strong Latino Contingent on Barack Obama’s 2026 Playlist",
     "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
     "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
@@ -3600,15 +3602,19 @@
     "Eamonn Holmes death like losing a member of my family, says Hunniford",
     "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
     "Pretraining data can play a large role in misalignment",
-    "NHS contract with Palantir to cost three times original estimate"
+    "NHS contract with Palantir to cost three times original estimate",
+    "Meta’s Muse Charm is a little too cute",
+    "Elizabeth Warren is sharpening her knives for AI industry",
+    "Torque Equation (Kites)",
+    "Inclination Effect (Kites)"
   ],
   "daily": {
     "2026-12-11": {
       "music": 12,
       "entertainment": 12,
       "gaming": 12,
-      "science": 9,
-      "tech": 10,
+      "science": 11,
+      "tech": 12,
       "nepal": 12,
       "business": 7,
       "ai": 2
@@ -3616,6 +3622,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 116
+    "calls": 117
   }
 }
