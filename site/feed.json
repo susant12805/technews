@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T06:30:44.339085+00:00",
+  "updated": "2026-12-11T07:01:47.958766+00:00",
   "posts": [
+    {
+      "id": "9d18fbd7bc8a187093f5472bcbf0edf51e5f75711a5a743d5fbddbd154a64434",
+      "created_at": "2026-12-11T07:01:47.958766+00:00",
+      "category": "science",
+      "headline": "Researchers at LUX-ZEPLIN detector may have detected dark matter",
+      "summary": "In 2026, researchers at the LUX-ZEPLIN detector may have finally found a particle of dark matter. This potential discovery could help solve one of the universe's most enduring mysteries.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_316577879.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9d18fbd7bc8a187093f5472bcbf0edf51e5f75711a5a743d5fbddbd154a64434",
+      "headline_ne": "LUX-ZEPLIN डिटेक्टरका अनुसन्धानकर्ताहरूले डार्क म्याटर फेला पारेको सम्भावना",
+      "summary_ne": "सन् २०२६ मा, LUX-ZEPLIN डिटेक्टरका अनुसन्धानकर्ताहरूले अन्त्यमा डार्क म्याटरको कण फेला पारेका हुन सक्छन्। यो सम्भावित पत्ता लगाउने कार्यले ब्रह्माण्डको सबैभन्दा ठूलो रहस्यहरूमध्ये एकलाई सुल्झाउन मद्दत गर्न सक्छ।",
+      "source_title": "Dark matter may have finally been detected this year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "21319fd9f28c925fb10e344ae22859fd0abd8265f7ed14ceb6030eed5e4f0294",
       "created_at": "2026-12-11T06:30:44.339085+00:00",
@@ -2430,23 +2446,6 @@
       "hot": false,
       "headline_ne": "गेमहरूमा संगीत पर्यवेक्षणका अग्रगामी स्टेभ श्नुरले २०२७ गिल्ड अफ म्युजिक सुपरभाइजर अवार्ड्समा लेगेसी अवार्ड पाउने",
       "summary_ne": "उक्त समारोह आगामी फेब्रुअरीमा लस एन्जलसस्थित द विल्टर्न थिएटरमा आयोजना हुनेछ।"
-    },
-    {
-      "id": "af043e1393f0cf3bcd6ebaebe3af030e6e71d6a47988eb45afa8221cf8ae7f8d",
-      "created_at": "2026-12-10T05:05:23.879018+00:00",
-      "category": "gaming",
-      "headline": "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
-      "summary": "Ninjas, Amazons, samurai and a guy named Marv",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/frank-miller-best-comics/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23336754/IMG_44A1ECBFD415_1.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=af043e1393f0cf3bcd6ebaebe3af030e6e71d6a47988eb45afa8221cf8ae7f8d",
-      "source_title": "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "ब्याटम्यान: द डार्क नाइट रिटर्न्स, सिन सिटी र अन्य ५ महत्त्वपूर्ण फ््र्याङ्क मिलर कमिक्स",
-      "summary_ne": "निन्जाहरू, अमेजनहरू, सामुराइहरू र मार्भ नाम गरेका एक व्यक्ति",
-      "hot_since": "2026-12-10T19:15:23.839762+00:00"
     }
   ]
 }
