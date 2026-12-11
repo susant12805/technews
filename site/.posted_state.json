@@ -3208,10 +3208,11 @@
     "2afe524385090565d114f55f0ed28fded4b8d802231300a1fd951185d62ad060",
     "a25cf005e887ebdb109b5a9f5c2bb9098df22d65bcf7a41d1387e8b15dd2a859",
     "0bfc8a15ae741d0d0e6b607626d3940cd2e289f3eb449a65dd512f7042b48a04",
-    "3026c97b0e6ba32bd654aaa56946a203076919f0f613b8b30fe854200018284b"
+    "3026c97b0e6ba32bd654aaa56946a203076919f0f613b8b30fe854200018284b",
+    "99495a53732bb454b745f5136b72692c7ce0aa04e443e2fad9077058579c5d8e",
+    "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836"
   ],
   "titles": [
-    "Hollywood History In Motion: Technicolor Creditors Offering ‘Casablanca,’ ‘Apocalypse Now,’ Black Panther’ &  ‘Titanic’ Masters & More For Claimants",
     "Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show”",
     "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
     "There’s Now A Way To Play GTA 6 Without A Game Console",
@@ -3510,7 +3511,8 @@
     "Big Walk Dev Says ‘Free Palestine’ And Tells People To Cancel Their Game Pass Sub",
     "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
     "10th National Games: Tribhuvan Army Club leads medal tally with 101 gold medals",
-    "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl"
+    "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
+    "US govt and frontier AI labs plotting to quickly kill off open-weight AI models"
   ],
   "daily": {
     "2026-12-11": {
@@ -3518,7 +3520,7 @@
       "entertainment": 5,
       "gaming": 5,
       "science": 2,
-      "tech": 4,
+      "tech": 5,
       "nepal": 5,
       "business": 3,
       "ai": 1
@@ -3526,6 +3528,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 49
+    "calls": 50
   }
 }
