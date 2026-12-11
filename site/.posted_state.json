@@ -3136,15 +3136,19 @@
     "152c3ce2f90cb282a726846886cde7f7dec99c1cff83329323289617d539e5bd",
     "a31709bc3e2586faf64ad82d4a5ce4f2df1075114d1d119b3ef3c4215e971fe6",
     "67f3b679384f157bd5641949e6a62ebe4bafdcae751801e1f88b41cc2cce3f47",
-    "43ec023b2a6ce9621024573f755fef33a3011c4fb1c2de85f206f7ce51e46166"
+    "43ec023b2a6ce9621024573f755fef33a3011c4fb1c2de85f206f7ce51e46166",
+    "7b9fe1c9cbcd04b5ab3534d887fe493b7f0128bd262ab2882d4b181272561bd2",
+    "370aed8573fa73de3f07b1ceec6f1633dd488aae02a9eedcdf257a459f10e995",
+    "99d716394adb40f2e293e3a4aecff9301271dba1574e9e8c6ce9325b98c40e11",
+    "2b92f94e910c5e1e83addbb8956ea6eee77a448c120659f08bcd06c8e4247030",
+    "adc6757a08da35e59e2dc63da666da6c358c80e9f974cee9a83aa9d5ad2cb253",
+    "40ae386e61efb6c7adb5e8c69d2e8d8a158bd8b782301990a1da273205613fbb",
+    "3e663f3b5f92ab50649576598e2153ddde63f45c557471015c9d848653552c50",
+    "afff6d00b7070fbc0c92df5f478a35fed49ef63dae31b529666b458e38c7152e",
+    "9d5126d864ba81b80001584eeaf7f9ead2e84220873bdf1302ca6f2d43edd7de",
+    "cefe780e6a2b2a4a3b5911afa95dd87407cfb21a7a6c9b2803aa5b3ecf97aa8a"
   ],
   "titles": [
-    "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-    "Where to find bulletproof cars in GTA 6",
-    "Apple’s robot HomeView may launch next year",
-    "Parties differ on single-phase local, provincial elections",
-    "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
     "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
     "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
     "Millions of people will get a £10 Christmas bonus - who gets it and when?",
@@ -3438,22 +3442,26 @@
     "Infrastructure summit exposes growing rift between RSP and Balen Shah-led government",
     "The great xenon paradox that has puzzled scientists for decades",
     "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-    "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4"
+    "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+    "Kelsey Grammer’s Advice to Struggling Americans: “Move” or “Get a Second Job”",
+    "TelevisaUnivision Ups CFO Juan Pablo Newman To CEO, Replacing Daniel Alegre After Two-Year Run",
+    "‘It’s Improviser Christmas’: Very Important People’s Vic Michaelis on How Ben Schwartz Took Over the Premiere",
+    "Humpback whales use their huge fins as radiators to avoid overheating",
+    "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "ADB urges faster project implementation to bridge Nepal’s infrastructure financing gap"
   ],
   "daily": {
-    "2026-12-10": {
-      "music": 20,
-      "tech": 20,
-      "entertainment": 20,
-      "gaming": 20,
-      "nepal": 20,
-      "science": 20,
-      "business": 11,
-      "ai": 13
+    "2026-12-11": {
+      "music": 1,
+      "entertainment": 1,
+      "gaming": 1,
+      "science": 1,
+      "tech": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-10",
-    "calls": 200
+    "date": "2026-12-11",
+    "calls": 8
   }
 }
