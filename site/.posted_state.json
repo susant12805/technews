@@ -3262,10 +3262,10 @@
     "45298932fe9702ac5501c3816e8d1c1cb52740f2d7911e0f67f231d693fb24ed",
     "db08036cc4c72488623bf70349d39f97dc79092c4396ff1fe17f2ca3c1e2a7bc",
     "a96ec7ee5bf9c6a4ca1065f01aa76f179ea9a59f6126932588744ab6734565c7",
-    "019c96289fbc2a809386fc86ef11cf8bab7635c674c694c7d31e113472edba8c"
+    "019c96289fbc2a809386fc86ef11cf8bab7635c674c694c7d31e113472edba8c",
+    "7aa5e2c1ca33e22cd31cce1532d926d2139b5f41aa9e96c01387d6a870153cd7"
   ],
   "titles": [
-    "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video",
     "JCB boss called before MPs over claims its diggers are being sold to Russia",
     "Senator John Kennedy Thought ‘SNL’ Impersonation “Was Fine” But Would’ve Preferred Brad Pitt, Denzel Washington Or Jeff Bridges",
     "Book on ‘Nepal’s US$100 Billion Economy’ launched",
@@ -3564,14 +3564,15 @@
     "Nepal and Australia discuss ways to strengthen bilateral cooperation",
     "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
     "25 Years Later, Tom Cruise’s Strangest Sci-Fi Thriller Still Feels Like a Fever Dream",
-    "2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade"
+    "2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade",
+    "Your favourite movies give away a lot about your personality"
   ],
   "daily": {
     "2026-12-11": {
       "music": 9,
       "entertainment": 9,
       "gaming": 9,
-      "science": 5,
+      "science": 6,
       "tech": 5,
       "nepal": 9,
       "business": 5,
@@ -3580,6 +3581,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 83
+    "calls": 84
   }
 }

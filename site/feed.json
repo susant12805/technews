@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T08:40:31.428237+00:00",
+  "updated": "2026-12-11T09:00:41.556162+00:00",
   "posts": [
+    {
+      "id": "7aa5e2c1ca33e22cd31cce1532d926d2139b5f41aa9e96c01387d6a870153cd7",
+      "created_at": "2026-12-11T09:00:41.556162+00:00",
+      "category": "science",
+      "headline": "Research shows favorite movies reveal Big 5 personality traits",
+      "summary": "Researchers have discovered that a person's film preferences align with the popular Big 5 personality traits model. A columnist explores how movie choices can reveal fundamental aspects of individual personality.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604028-your-favourite-movies-give-away-a-lot-about-your-personality/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323503616.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7aa5e2c1ca33e22cd31cce1532d926d2139b5f41aa9e96c01387d6a870153cd7",
+      "headline_ne": "मनपर्ने चलचित्रहरूले व्यक्तित्वका प्रमुख विशेषताहरू दर्शाउने अनुसन्धानको निष्कर्ष",
+      "summary_ne": "अनुसन्धानकर्ताहरूले व्यक्तिको चलचित्र रोजाइ लोकप्रिय 'बिग ५' व्यक्तित्व विशेषता मोडलसँग मेल खाने पत्ता लगाएका छन्। एक स्तम्भकारले चलचित्रका छनौटहरूले व्यक्तिको व्यक्तित्वको आधारभूत पक्षहरू कसरी प्रकट गर्न सक्छन् भन्ने बारेमा चर्चा गरेका छन्।",
+      "source_title": "Your favourite movies give away a lot about your personality",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "019c96289fbc2a809386fc86ef11cf8bab7635c674c694c7d31e113472edba8c",
       "created_at": "2026-12-11T08:40:31.428237+00:00",
@@ -388,10 +404,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Justin-Timberlake-Talks-04-Super-Bowl.jpg?crop=0px%2C18px%2C1800px%2C1014px&resize=1600%2C900",
       "post_url": "https://tech.susantgyawali.com.np/?slug=c3f152321e87530682b04841944675824ff96b9e42ab3a853b3982710a992bc6",
       "source_title": "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
-      "trend": 2,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "जेनेट ज्याक्सनले जस्टिन टिम्बरलेकको बचाउ गरिन्, सुपर बावलपछि आफूहरूमाथि ‘अन्याय भएको’ बताइन्",
-      "summary_ne": "ज्याक्सनले नयाँ एप्पल टिभी प्लस डकुमेन्ट्री सिरिज ‘टिम्बरलेक’मा उक्त विवादास्पद ‘वार्डरोब मन्डफंक्शन’ (पोसाक सम्बन्धी गडबडी) को बारेमा प्रत्यक्ष रूपमा कुरा गर्न अस्वीकार गरिन्।"
+      "summary_ne": "ज्याक्सनले नयाँ एप्पल टिभी प्लस डकुमेन्ट्री सिरिज ‘टिम्बरलेक’मा उक्त विवादास्पद ‘वार्डरोब मन्डफंक्शन’ (पोसाक सम्बन्धी गडबडी) को बारेमा प्रत्यक्ष रूपमा कुरा गर्न अस्वीकार गरिन्।",
+      "hot_since": "2026-12-11T09:00:34.602144+00:00"
     },
     {
       "id": "4c9466f415921dd0e655c78a6a2d4317bb121022526d144b3bb39daf45c0557c",
@@ -2436,22 +2453,6 @@
       "headline_ne": "पॉल म्याकार्टनीले केभिन गोड्लीलाई ‘मित्र मात्र नभई अत्यन्तै सिर्जनात्मक कलाकार’ भन्दै गरे भावुक श्रद्धाञ्जली",
       "summary_ne": "आफ्नो सांगीतिक करियरमा म्याकार्टनीले ‘टेनसीसी’ का सह-संस्थापक गोड्लीसँग सहकार्य गरेका थिए, जसले अन्य संगीतकारहरूका लागि म्युजिक भिडियोहरूको निर्देशन पनि गरेका थिए।",
       "hot_since": "2026-12-10T20:10:23.190380+00:00"
-    },
-    {
-      "id": "bbdc05adedc7448f176f8ce6ab46bdd7d30da6cce865d958f706b08926957d2c",
-      "created_at": "2026-12-10T07:25:23.760607+00:00",
-      "category": "nepal",
-      "headline": "Teenager dies in tipper-motorcycle collision",
-      "summary": "KAPILVASTU: A 16-year-old motorcyclist died in a head-on collision with a tipper at Chetaradehi in Ward No. 10 of Buddhabhumi Municipality, Kapilvastu, on Thursday morning. The deceased has been identified as Faizan Ali Musalman of Piprabaha in the same ward, according to the…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/10/578716/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2021/05/Accident-_-Truck-_-Bike-640x360.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bbdc05adedc7448f176f8ce6ab46bdd7d30da6cce865d958f706b08926957d2c",
-      "source_title": "Teenager dies in tipper-motorcycle collision",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "tipper र मोटरसाइकल ठोक्किँदा एक किशोरको मृत्यु",
-      "summary_ne": "कपिलवस्तु: कपिलवस्तुको बुद्धभूमि नगरपालिका वडा नं १० चेतारेडिमा बिहीबार बिहान tipper र मोटरसाइकल एकआपसमा ठोक्किँदा १६ वर्षीय मोटरसाइकल चालकको मृत्यु भएको छ। प्रहरीका अनुसार मृतकमध्ये सोही वडाका पिप्रहवा निवासी फैजान अली मुसलमान हुन्।"
     }
   ]
 }
