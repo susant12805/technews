@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T11:05:32.117444+00:00",
+  "updated": "2026-12-11T11:10:32.102483+00:00",
   "posts": [
+    {
+      "id": "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
+      "created_at": "2026-12-11T11:10:32.102483+00:00",
+      "category": "tech",
+      "headline": "Border system flaws expose passport data of world leaders and travelers",
+      "summary": "Flaws in border systems have exposed sensitive passport data belonging to millions of travelers. The compromised information includes details for government officials, top executives, and celebrities.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
+      "headline_ne": "सिमा प्रणालीको त्रुटिले विश्वका नेता तथा यात्रीहरूको राहदानी डेटा उजागर गर्‍यो",
+      "summary_ne": "सिमा प्रणालीमा देखिएका त्रुटिहरूका कारण लाखौं यात्रीहरूको संवेदनशील राहदानी डेटा उजागर भएको छ। प्रभावित हुनेहरूमा सरकारी अधिकारीहरू, उच्च पदस्थ कार्यकारीहरू र सेलिब्रेटीहरू पनि रहेका छन्।",
+      "source_title": "The passport data of world leaders was exposed by flaws in border systems",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8a7adf472a16028189963854fd36d5444306eb6e27f97c5a9cc0ca192398aba5",
       "created_at": "2026-12-11T11:05:32.117444+00:00",
@@ -2437,23 +2453,6 @@
       "hot_since": "2026-12-10T11:05:36.445212+00:00",
       "headline_ne": "स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेकको ट्रेलर चुहावट",
       "summary_ne": "माइक्रोसफ्टले गल्तीवश एक्सबक्स स्टोरमा नाइट्स अफ द ओल्ड रिपब्लिक रिमेकको सूची सार्वजनिक गरेको छ। यो गल्तीले खेलको नयाँ ट्रेलर र थप विवरणहरू खुलासा गरेको छ।"
-    },
-    {
-      "id": "e3c35f16eef3ab1d4454b51ceb319f4998922b5d67114ce6215df6e4381f7a2b",
-      "created_at": "2026-12-10T09:50:31.660270+00:00",
-      "category": "music",
-      "headline": "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
-      "summary": "Cardi's got her work cut out for her as Santa Claus this year.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e3c35f16eef3ab1d4454b51ceb319f4998922b5d67114ce6215df6e4381f7a2b",
-      "source_title": "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "कार्डी बीले छोरी कल्चरको क्रिसमसको सूची सार्वजनिक गरिन्, नयाँ बर्किन मागेपछि अफसेटलाई फोन गर्न भनिन्: ‘तिम्रो बाबासँग पनि पैसा छ’",
-      "summary_ne": "यस वर्ष सान्ता क्लज बन्न कार्डीलाई निकै मेहनत गर्नुपर्ने भएको छ।",
-      "hot_since": "2026-12-10T18:40:35.708132+00:00"
     }
   ]
 }
