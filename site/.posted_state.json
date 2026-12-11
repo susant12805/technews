@@ -3191,7 +3191,8 @@
     "26b4c08d9bca874f54790c5ce3d3ff60a9b1e0383ca5bbe280635885bb7a5ae3",
     "9ae3c4655869b60ce07a778cc1035054223bb74870d4f26517fd074f1d2fa4f5",
     "91b66e654533e65259eb28d8620075d5f8c110203ddee2f5cd283c3280f6cd48",
-    "a894a8967ae817681e2b1c2fe6da80ccc12ba8d695bc7e1ced4fe59126af22ce"
+    "a894a8967ae817681e2b1c2fe6da80ccc12ba8d695bc7e1ced4fe59126af22ce",
+    "09f11fd5dfe9b899f9b70508fd6c087a8f4066b13a935a74acef84e4d8f3dff7"
   ],
   "titles": [
     "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
@@ -3509,6 +3510,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 32
+    "calls": 33
   }
 }
