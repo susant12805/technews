@@ -3391,15 +3391,18 @@
     "7acc138d4f15516a6b3237e57fa2012752f7c73e1ca573bc1dd296a8fb0c7a18",
     "a5774a046638a59c32c9b675b74a966102ccf663bd9899d3d2434cdfed765052",
     "01f4da3ef29f8f2f557b9010cc859fdc500f3790378cf50f509a196ca5228399",
-    "595b5910217f4591634d59e5c21491e8bdaa15ce639c2968a5fef49e231be9a8"
+    "595b5910217f4591634d59e5c21491e8bdaa15ce639c2968a5fef49e231be9a8",
+    "6ae9d0b0d02b99a8cdbf515bf55a7346d6a44764834419f655e12f7f47b05924",
+    "f2760c3ae3ea853e2271b16e4cc4ad71e852527142ac7c6ae55ee24f6a3afaba",
+    "d752b78904303310ddc463a6a7685d1614a4b664b621728fdc4325ef195cec30",
+    "b03e4466f917c60ea30f33acebda606267d6f4ca3211b6c55b0fd1178c6cd1e6",
+    "2b32fd40513099d63a8f7320c7acc95cc8147079a4408ca3d6f438942c87ebb3",
+    "bf2483f5ab591e3f2b3614eaa335bcfe5068ca63009ad02e31958adc34a367f9",
+    "e81f10baca1fbc1fa0ddf15507c47f71226c025434e8b3dba7c0bc867041cf3c",
+    "cc301d4a3127a39a23c1f6f3e7552143989dd3b305cfbe70a16f23f1eabf6218",
+    "196bd4687cc7f8eb7b51f2685e243266fadb2c9c83b7edce3c3b28883758965e"
   ],
   "titles": [
-    "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus",
-    "D4vd Lawsuit Dropped as Celeste Rivas Hernandez’s Parents Will ‘Focus Solely’ on Murder Case",
-    "UML’s Koshi committee tells chief minister Hikmat Karki to step down",
-    "Jimmy Kimmel Was ‘Going to Retire’ Seven Years Ago but Stayed Partly Due to Donald Trump: ‘I Love Sticking It Up His Ass Every Night’",
-    "Theta. The first foundation model of neural networks",
     "NI numbers stolen in Hargreaves Lansdown cyber attack",
     "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
     "Businesses told to patch systems over vulnerability in Microsoft software",
@@ -3693,22 +3696,28 @@
     "J.K. Rowling Will Not Attend ‘Harry Potter’ Series World Premiere in London",
     "Opeth Announce 10th Anniversary Reissue of Sorceress",
     "Saudi Ambassador discusses health cooperation with Nepal’s Health Minister",
-    "Winglets"
+    "Winglets",
+    "Hear Dead Man’s Bones’ New Song “Blue Light”",
+    "‘From’ Wraps Filming For Fifth & Final Season",
+    "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
+    "This is Microsoft’s new Windows 11 wallpaper",
+    "GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore",
+    "Over-exercising may accelerate ageing across multiple organs"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 16,
-      "entertainment": 16,
-      "gaming": 16,
-      "science": 16,
-      "tech": 16,
-      "nepal": 16,
+      "music": 17,
+      "entertainment": 17,
+      "gaming": 17,
+      "science": 17,
+      "tech": 17,
+      "nepal": 17,
       "business": 8,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 160
+    "calls": 161
   }
 }
