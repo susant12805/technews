@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T15:50:35.344375+00:00",
+  "updated": "2026-12-11T16:02:54.106101+00:00",
   "posts": [
+    {
+      "id": "e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577",
+      "created_at": "2026-12-11T16:02:54.106101+00:00",
+      "category": "ai",
+      "headline": "Jensen Huang Faces Congressional Criticism",
+      "summary": "Rep. Pat Fallon criticized Jensen Huang following a congressional session, questioning whether the actions involved criminal activity or incredible negligence. Fallon described the situation as yielding nothing good.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577",
+      "headline_ne": "जेन्सेन हुआङले कङ्ग्रेसको आलोचनाको सामना गरे",
+      "summary_ne": "कङ्ग्रेसी सत्र पछि प्रतिनिधि प्याट फेलोनले जेन्सेन हुआङको आलोचना गर्दै यी गतिविधिहरू आपराधिक गतिविधि हुन् वा अविश्वसनीय लापरवाही भन्ने प्रश्न उठाए। फेलोनले यसबाट कुनै पनि राम्रो कुरा नभएको बताए।",
+      "source_title": "Jensen Huang had another bad day in Congress",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "802be6fef7615b856cf39f8512912f156c4ddf041dfbae0e1f8a835d73b2a771",
       "created_at": "2026-12-11T15:50:35.344375+00:00",
@@ -2427,22 +2443,6 @@
       "headline_ne": "एनभिडियाको मितव्ययिताका कारण एनस्केलको एन्थ्रोपिक डाटा सेन्टर निर्माण कार्य रोकियो",
       "summary_ne": "एनभिडियाको मितव्ययिताको प्रभाव एनस्केलमा पनि परेको देखिएको छ, जसअनुसार एन्थ्रोपिकका लागि निर्माण भइरहेको डाटा सेन्टरको निर्माण कार्य रोकिएको एनस्केलले जनाएको छ।",
       "hot_since": "2026-12-11T09:30:29.512391+00:00"
-    },
-    {
-      "id": "8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2",
-      "created_at": "2026-12-10T14:40:35.579443+00:00",
-      "category": "science",
-      "headline": "BMI and waist size changing in opposite directions may be a red flag",
-      "summary": "Decreases in BMI accompanied by increases in waist circumference, and vice versa, were associated with higher death rates in a long-term study of older people than either measurement changing on its own – for mysterious reasons",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603401-bmi-and-waist-size-changing-in-opposite-directions-may-be-a-red-flag/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323606153.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2",
-      "source_title": "BMI and waist size changing in opposite directions may be a red flag",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बीएमआई र कम्मरको आकार विपरीत दिशातर्फ परिवर्तन हुनु खतराको संकेत हुन सक्छ",
-      "summary_ne": "वृद्धवृद्धाहरूमा गरिएको एक दीर्घकालीन अध्ययनअनुसार, शरीरको तौल सूचक (BMI) घट्दा कम्मरको घेरा बढ्नु, वा यसको ठीक विपरीत हुनु, यी दुवै मापनमध्ये कुनै एउटा मात्र परिवर्तन हुनुभन्दा उच्च मृत्युदरसँग सम्बन्धित रहेको पाइएको छ, यद्यपि यसको कारण भने रहस्यमय नै छ।"
     }
   ]
 }

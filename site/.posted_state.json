@@ -3358,10 +3358,11 @@
     "06cb171ceec971ef2970429b2eb3daf96390ef0f58cde5f09a9d2ff4fb95e1b0",
     "529f5ddf5c0d8d714de4b0dce748b339dfddffdcaaacb5a32c34ec5cb0360f18",
     "802be6fef7615b856cf39f8512912f156c4ddf041dfbae0e1f8a835d73b2a771",
-    "c24b20f00d1d08177d5b3a1699d62450a0cc0fbb6e70cfa9a9157fb3896257d4"
+    "c24b20f00d1d08177d5b3a1699d62450a0cc0fbb6e70cfa9a9157fb3896257d4",
+    "bf66ba873470eedbcbcc4434373a6cae309a3cfa34d75b8ffac5306eaa1d2a91",
+    "e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577"
   ],
   "titles": [
-    "Two men killed in wall collapse in Dolakha",
     "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
     "Microsoft is on a mission to improve PC gaming with Windows",
     "Early humans may have feasted on elephants 2.6 million years ago",
@@ -3660,7 +3661,8 @@
     "Prime Minister’s Office announces 13 key achievements for the week",
     "Rocket Propulsion",
     "‘Welcome to the Age of Feudal Media’ Traces the Decline of Monoculture",
-    "MJ Lenderman Shares Holiday Song “J. Christmas”"
+    "MJ Lenderman Shares Holiday Song “J. Christmas”",
+    "Jensen Huang had another bad day in Congress"
   ],
   "daily": {
     "2026-12-11": {
@@ -3671,11 +3673,11 @@
       "tech": 15,
       "nepal": 15,
       "business": 8,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 141
+    "calls": 142
   }
 }
