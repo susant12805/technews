@@ -3276,13 +3276,17 @@
     "b16062a822e5e1f9d78f69ee39312bd4fe3b25eea400902893fa00eff26043ba",
     "656755a354f25f14133e5672d48f2d2fc6d3a66ac02bd1277fdb97f4c3b97990",
     "34d4d1daae05f636059058a0ed86585c664f412e0a6f2911e89bf9d495f294f3",
-    "3053631e233639721fcb6ef51ca8445c77fbcfd530c6f286bc166a4f908dab94"
+    "3053631e233639721fcb6ef51ca8445c77fbcfd530c6f286bc166a4f908dab94",
+    "054dc39152665e42c043aa152e621aaf74b87d4bf8a5a24f6120a9c84474bdbe",
+    "8354eb545c313679247d46b2a313e1970a035106bdf4ba38d14689a6a0408f45",
+    "8d530ae71e2ab59f0610e3b4b6b54924c9407eb35e195db6cf9602233b45527c",
+    "bd4809ba3d6467943a0d07f9851b1b50823b0d5e6bfd5680a6a065a6f893086f",
+    "2f9dcbc6b93530d73584d44e92ab7bae8e0fc947d4a8a652ef4e29f0e53352e1",
+    "6e10c3b1ad5126bc0f4148f086c18761c5fa6e5869770a076339cecd43d3c929",
+    "b696965665a8f7d547bac9cc1a8a095d5989ce0d638c70b80890cf43d3e878e7",
+    "8a7adf472a16028189963854fd36d5444306eb6e27f97c5a9cc0ca192398aba5"
   ],
   "titles": [
-    "We are closer than ever to building synthetic life",
-    "Don’t miss this bleak but inspiring documentary about the dangers of PFAS",
-    "Japanese Ambassador Maeda pays courtesy call on Education Minister Pokharel",
-    "National Film Registry Adds ‘The Avengers’, ‘9 To 5’, ‘Stand By Me’, ‘Blair Witch Project’ & More",
     "21 Years Later, Christian Bale’s Best Batman Line Is Still the Greatest Quote in Superhero History",
     "BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online",
     "L&G confirms it will lose more than 300 staff",
@@ -3578,22 +3582,26 @@
     "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
     "Royal Society winner Kit Chapman on what the alchemists did for science",
     "Negligence or cover up? Solving the mystery of Europe’s missing supernova",
-    "Could Dune’s thousand-year religious propaganda programme ever really work?"
+    "Could Dune’s thousand-year religious propaganda programme ever really work?",
+    "Paolo Sorrentino Back In Business At Netflix With Series Adaptation Of ‘Everybody’s Right’",
+    "Nepal improves Global Hunger Index standings",
+    "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
+    "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 10,
-      "entertainment": 10,
-      "gaming": 10,
+      "music": 11,
+      "entertainment": 11,
+      "gaming": 11,
       "science": 9,
       "tech": 7,
-      "nepal": 10,
+      "nepal": 11,
       "business": 5,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 100
+    "calls": 101
   }
 }
