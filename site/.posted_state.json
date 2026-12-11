@@ -3315,10 +3315,11 @@
     "964aeea99a4008c2bccf11ac02a22078849811f7267d049404fb3bba82b0edfd",
     "e30eb851c771d6c8463aeead8e88e1d312bce571776e5089068021770ed53827",
     "f6b24df84cdde436db4f4bc563e968a744ba79bedd1a1f1d724a53ffe0580ad8",
-    "67cd78c81311c9676bbc4a93e7e49cf22b9cad68190e123a1cc617364fcfb8fc"
+    "67cd78c81311c9676bbc4a93e7e49cf22b9cad68190e123a1cc617364fcfb8fc",
+    "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
+    "4d90c5641de0eab464753aa8f5edc3506bc01508d82bfe0f6177ba697b1a5ee9"
   ],
   "titles": [
-    "President issues two more ordinances as infrastructure summit opens",
     "Barack Obama: Not a Member of Digger Nation",
     "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
     "What we predict will happen in 2027",
@@ -3617,7 +3618,8 @@
     "MrBeast Sparks Backlash in Italy for Filming ‘Beast Games’ in Rome’s Colosseum",
     "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
     "Curve Ball Pitch Interactive",
-    "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster"
+    "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
+    "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act"
   ],
   "daily": {
     "2026-12-11": {
@@ -3625,7 +3627,7 @@
       "entertainment": 13,
       "gaming": 13,
       "science": 13,
-      "tech": 12,
+      "tech": 13,
       "nepal": 13,
       "business": 8,
       "ai": 2
@@ -3633,6 +3635,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 121
+    "calls": 122
   }
 }
