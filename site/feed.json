@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T09:00:41.556162+00:00",
+  "updated": "2026-12-11T09:10:29.935209+00:00",
   "posts": [
+    {
+      "id": "15192b221ddbcae2e87ee2414670616d562603425e10d29ada55f717d2c10705",
+      "created_at": "2026-12-11T09:10:29.935209+00:00",
+      "category": "tech",
+      "headline": "After outcry, Chamberlain decides it doesn’t own your data",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=15192b221ddbcae2e87ee2414670616d562603425e10d29ada55f717d2c10705",
+      "source_title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7aa5e2c1ca33e22cd31cce1532d926d2139b5f41aa9e96c01387d6a870153cd7",
       "created_at": "2026-12-11T09:00:41.556162+00:00",
@@ -2438,23 +2452,6 @@
       "hot": false,
       "headline_ne": "फोर कर्नर्स क्षेत्रमा वर्षासँगै खडेरीको अन्त्य",
       "summary_ne": "उपग्रहबाट लिइएका भूजलसम्बन्धी नक्साहरूले दक्षिणपश्चिम क्षेत्रको अधिकांश भागमा शरद ऋतुको वर्षाले कति छिटो खडेरीको अन्त्य गर्‍यो भन्ने देखाएका छन्।"
-    },
-    {
-      "id": "b89ceed4b5875c5f52376242ab09e194535344deff064a771ef9b9305616938d",
-      "created_at": "2026-12-10T07:25:23.905566+00:00",
-      "category": "music",
-      "headline": "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
-      "summary": "Throughout their careers, McCartney collaborated with the 10cc co-founder, who also directed music videos for other musicians",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/paul-mccartney-kevin-godley-tribute-1235673319/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/paul-mccartney-Kevin-Godley-tribute.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b89ceed4b5875c5f52376242ab09e194535344deff064a771ef9b9305616938d",
-      "source_title": "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "पॉल म्याकार्टनीले केभिन गोड्लीलाई ‘मित्र मात्र नभई अत्यन्तै सिर्जनात्मक कलाकार’ भन्दै गरे भावुक श्रद्धाञ्जली",
-      "summary_ne": "आफ्नो सांगीतिक करियरमा म्याकार्टनीले ‘टेनसीसी’ का सह-संस्थापक गोड्लीसँग सहकार्य गरेका थिए, जसले अन्य संगीतकारहरूका लागि म्युजिक भिडियोहरूको निर्देशन पनि गरेका थिए।",
-      "hot_since": "2026-12-10T20:10:23.190380+00:00"
     }
   ]
 }
