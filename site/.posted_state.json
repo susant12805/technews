@@ -3221,10 +3221,10 @@
     "57ddc1361a21d770ef055ec283dadab2eb815de295e7805d502bea26d6300af8",
     "834ffefe26e830f88d307c9245844ce86da6a972236de2dcd42bcef764d132bc",
     "984053df56f4e264a894f17245f145038779f88d6fd7db2d1bd21880d8fbcc8c",
-    "d509c6c2d72b4a5f9e75bff4856815040d99eeccd511cebde2216569ed4bc591"
+    "d509c6c2d72b4a5f9e75bff4856815040d99eeccd511cebde2216569ed4bc591",
+    "11981b8415852214dd9d7cbd0acf9b750d913280f4d7a7b156f0f6ee9d461659"
   ],
   "titles": [
-    "‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom",
     "Opposition parties to meet President today",
     "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
     "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
@@ -3523,14 +3523,15 @@
     "IMF approves $105 million emergency financing for Nepal after floods",
     "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
     "Janet Jackson Will Talk About the 2004 Super Bowl Performance in New Justin Timberlake Documentary",
-    "Twin Cyclones, Opposite Spin"
+    "Twin Cyclones, Opposite Spin",
+    "Spectacular Geminid meteor shower will peak in intensity this weekend"
   ],
   "daily": {
     "2026-12-11": {
       "music": 6,
       "entertainment": 6,
       "gaming": 6,
-      "science": 3,
+      "science": 4,
       "tech": 5,
       "nepal": 6,
       "business": 3,
@@ -3539,6 +3540,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 58
+    "calls": 59
   }
 }

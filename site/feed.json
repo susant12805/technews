@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-11T05:55:23.268501+00:00",
+  "updated": "2026-12-11T06:00:43.189419+00:00",
   "posts": [
+    {
+      "id": "11981b8415852214dd9d7cbd0acf9b750d913280f4d7a7b156f0f6ee9d461659",
+      "created_at": "2026-12-11T06:00:43.189419+00:00",
+      "category": "science",
+      "headline": "Geminid meteor shower to peak this weekend",
+      "summary": "The Geminid meteor shower will reach peak intensity this weekend. A waxing crescent moon will reduce light pollution, boosting visibility.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323735996.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=11981b8415852214dd9d7cbd0acf9b750d913280f4d7a7b156f0f6ee9d461659",
+      "headline_ne": "जेमिनिड उल्का वर्षा यस सप्ताहन्तमा चरम सीमामा पुग्ने",
+      "summary_ne": "जेमिनिड उल्का वर्षा यस सप्ताहन्तमा आफ्नो पूर्ण तीव्रतामा पुग्नेछ। बढ्दो crescent चन्द्रमाले प्रकाश प्रदूषण घटाउने र दृश्यता बढाउनेछ।",
+      "source_title": "Spectacular Geminid meteor shower will peak in intensity this weekend",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-11T06:00:43.189419+00:00"
+    },
     {
       "id": "d509c6c2d72b4a5f9e75bff4856815040d99eeccd511cebde2216569ed4bc591",
       "created_at": "2026-12-11T05:55:23.268501+00:00",
@@ -2424,23 +2441,6 @@
       "hot": false,
       "headline_ne": "'इन्सक्रिप्सन' का स्रष्टाले अप्रिल २०२७ मा स्टेममा आध्यात्मिक सिक्वेल आउने घोषणा गरे",
       "summary_ne": "इन्सक्रिप्सनका स्रष्टा ड्यानियल मुलिन्सले 'डे अफ द देव्स' मा आध्यात्मिक सिक्वेल 'पोनी आइल्यान्ड २: पण्डा सर्कस' बारे नयाँ विवरणहरू खुलासा गरेका छन्।"
-    },
-    {
-      "id": "4cf2bc723fe0d01cebffdd9efabc7c3b2a09ac1a6932370cee6e52a0ec3bfd3d",
-      "created_at": "2026-12-10T03:50:35.536020+00:00",
-      "category": "entertainment",
-      "headline": "‘Chicago Med’ Pays Tribute To Marlyne Barrett Following Death At 48",
-      "summary": "Marlyne Barrett was remembered by her Chicago Med family on Wednesday. A title card was revealed at the end of tonight’s episode: “Last Christmas I Gave You My Heart…” that read, “In memory of Marlyne Barrett.” Tonight’s fall finale is the first episode to air since Barrett’s…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/chicago-med-tribute-marlyne-barrett-fall-finale-1237246333/",
-      "image": "https://deadline.com/wp-content/uploads/2024/06/NUP_194729_3800.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4cf2bc723fe0d01cebffdd9efabc7c3b2a09ac1a6932370cee6e52a0ec3bfd3d",
-      "source_title": "‘Chicago Med’ Pays Tribute To Marlyne Barrett Following Death At 48",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "४८ वर्षको उमेरमा निधन भएपछि ‘शिकागो मेड’द्वारा मार्लिन ब्यारेटप्रति श्रद्धाञ्जली",
-      "summary_ne": "बुधवार ‘शिकागो मेड’ परिवारले मार्लिन ब्यारेट्सँगका पुराना स्मृतिहरूलाई स्मरण गरेको छ। आज रातिको एपिसोडको अन्त्यमा “गत वर्ष मैले तिमीलाई मेरो मुटु दिएँ…” भन्ने शीर्षक कार्डमार्फत “मार्लिन ब्यारेटको सम्झनामा” भनी उल्लेख गरिएको थियो। ब्यारेटको निधनपछि प्रसारित यो पहिलो एपिसोड हो।",
-      "hot_since": "2026-12-10T14:30:32.587648+00:00"
     }
   ]
 }
