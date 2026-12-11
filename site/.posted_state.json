@@ -3197,13 +3197,14 @@
     "85d62588ddcaca5b06a3dab71d8b8ee925abce3a45647a6e9d6e6b37300134a3",
     "e4579d18771bc31a32c3bffa3749e24fee3b650c27b816850a49631a7b27b3d7",
     "ac52405bc1e76fff2777a5eb403a7498ac4d2f67208e68da65ace942af016528",
-    "8131187468e709cedcd1dd5a6a30513722fac50e402367ac22c10679b4f5ae00"
+    "8131187468e709cedcd1dd5a6a30513722fac50e402367ac22c10679b4f5ae00",
+    "8bd79147b0af9eb61a125667865d0d9c60449fb869bea48ff417afcccca8e53a",
+    "d4d1274f880a12e5b0500079c676feac8cce0b7a2f98ab98a2f6d3e405dfa2c1",
+    "4c9466f415921dd0e655c78a6a2d4317bb121022526d144b3bb39daf45c0557c",
+    "c3f152321e87530682b04841944675824ff96b9e42ab3a853b3982710a992bc6",
+    "112359e9734d3741bcdafb9812aaa2f6487ebd8ed99911dadf117e6d46b9cebf"
   ],
   "titles": [
-    "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
-    "A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’ With Drake, 2 Chainz & Kendrick Lamar",
-    "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-    "Nepal-India joint military  exercise concludes",
     "Hollywood History In Motion: Technicolor Creditors Offering ‘Casablanca,’ ‘Apocalypse Now,’ Black Panther’ &  ‘Titanic’ Masters & More For Claimants",
     "Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show”",
     "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
@@ -3499,22 +3500,26 @@
     "‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
     "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
     "10th National Games: Nepal Police Club wins four table tennis gold medals",
-    "Google’s new Gemini transcription models are built right into the app"
+    "Google’s new Gemini transcription models are built right into the app",
+    "Big Walk Dev Says ‘Free Palestine’ And Tells People To Cancel Their Game Pass Sub",
+    "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
+    "10th National Games: Tribhuvan Army Club leads medal tally with 101 gold medals",
+    "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 4,
-      "entertainment": 4,
-      "gaming": 4,
+      "music": 5,
+      "entertainment": 5,
+      "gaming": 5,
       "science": 2,
       "tech": 4,
-      "nepal": 4,
+      "nepal": 5,
       "business": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 40
+    "calls": 41
   }
 }
