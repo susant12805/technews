@@ -3291,13 +3291,14 @@
     "cd2d380c62dc5876c003e13923aa211f8324bb77ec3ad53b16cebe1889566a93",
     "19715c9ca789dd73c05259df0c8331dc9b7f5c7815dd582d1361054608b2bffb",
     "03013f773b7f54aed2d463320432ed7b180dab9f7902c28ce80156f7ead59cca",
-    "6f0c6962b38f9d97eaf0a43b770ac76c4a88b554689933d3a2addcda7f678220"
+    "6f0c6962b38f9d97eaf0a43b770ac76c4a88b554689933d3a2addcda7f678220",
+    "6c7fe556d7fb1a1e6b828f082b87b382c5980548d122c3a825e9484a0ab94972",
+    "8db163875ef76b14efa34f6d4f82bbadf7ff98acc8357002a838d8f4ebc07f72",
+    "b54dc0fcbc9ac8d22d8341f55f5c02bfdec48d695dcbeefad516b56ce5546eeb",
+    "88df4e14ba9fefb445e926f2d56fb64c8c73bb76282a8252d22e06db1f05966e",
+    "2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd"
   ],
   "titles": [
-    "Oof, tech really got expensive this year",
-    "New York governor says she made ‘over 500’ reforms with the help of AI",
-    "Warner Bros Officially Locks In The Batman Director Matt Reeves for 3 More Years",
-    "Spotify Lays Off 400 Employees, Cutting 5% of Workforce",
     "Two arrested after ruckus at Shekhar Koirala’s contact office",
     "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
     "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -3593,22 +3594,26 @@
     "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
     "The passport data of world leaders was exposed by flaws in border systems",
     "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-    "2026 was a year for the film nerds"
+    "2026 was a year for the film nerds",
+    "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
+    "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+    "Eamonn Holmes death like losing a member of my family, says Hunniford",
+    "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 11,
-      "entertainment": 11,
-      "gaming": 11,
+      "music": 12,
+      "entertainment": 12,
+      "gaming": 12,
       "science": 9,
       "tech": 9,
-      "nepal": 11,
+      "nepal": 12,
       "business": 6,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 110
+    "calls": 111
   }
 }
