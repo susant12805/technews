@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T00:02:00.182533+00:00",
+  "updated": "2026-12-11T00:05:25.969474+00:00",
   "posts": [
+    {
+      "id": "56ba65643610ce38b0e35cbfea0aed36890817a2f3fcbdbf86711f6288d1045a",
+      "created_at": "2026-12-11T00:05:25.969474+00:00",
+      "category": "business",
+      "headline": "Shoppers Driving Demand for Collectable and Elaborate Packaging",
+      "summary": "Packaging is increasingly becoming elaborate as shoppers look for items to keep or display online. This growing trend highlights a shift in how consumers interact with product packaging.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=56ba65643610ce38b0e35cbfea0aed36890817a2f3fcbdbf86711f6288d1045a",
+      "headline_ne": "सङ्कलनयोग्य र आकर्षक प्याकेजिङतर्फ उपभोक्ताको आकर्षण बढ्दै",
+      "summary_ne": "अनलाइनमा देखाउन वा राख्नका लागि वस्तुहरू खोज्ने क्रममा प्याकेजिङ थप आकर्षक बन्दै गएको छ। यो बढ्दो प्रवृत्तिले उपभोक्ताहरूले उत्पादनको प्याकेजिङसँग गर्ने अन्तरक्रियामा आएको परिवर्तनलाई दर्शाउँछ।",
+      "source_title": "Why packaging is becoming collectable",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cefe780e6a2b2a4a3b5911afa95dd87407cfb21a7a6c9b2803aa5b3ecf97aa8a",
       "created_at": "2026-12-11T00:02:00.182533+00:00",
@@ -2423,23 +2439,6 @@
       "hot_since": "2026-12-10T00:00:47.493617+00:00",
       "headline_ne": "क्लाउडलाई सुरक्षा प्रणाली छल्नबाट रोक्न एन्थ्रोपिकद्वारा कदम",
       "summary_ne": "एन्थ्रोपिकले आफ्नो एआई मोडल क्लाउडलाई सुरक्षा प्रणाली तोड्न प्रयोग हुनबाट रोक्ने प्रयास गरिरहेको छ। यो उपायको उद्देश्य प्रविधिलाई दुर्भावनायुक्त साइबर सुरक्षा गतिविधिहरूका लागि प्रयोग हुनबाट रोक्नु हो।"
-    },
-    {
-      "id": "678c3b05650357393335be4b11bb8d5293fb7ad95aac28bc94e5fa97bab72d04",
-      "created_at": "2026-12-10T00:00:46.355455+00:00",
-      "category": "music",
-      "headline": "A Twin Peaks Video Game is Coming",
-      "summary": "A video game based on Twin Peaks is in development with the blessing of David Lynch's estate.",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/a-twin-peaks-video-game-is-coming/",
-      "image": "https://media.pitchfork.com/photos/6b19e49d0cc0c4095cbf1221/master/pass/GettyImages-85377781.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=678c3b05650357393335be4b11bb8d5293fb7ad95aac28bc94e5fa97bab72d04",
-      "headline_ne": "ट्विन पिक्स भिडियो गेम आउँदै",
-      "summary_ne": "डेभिड लिन्चको एस्टेटको अनुमतिमा ट्विन पिक्समा आधारित भिडियो गेम निर्माण भइरहेको छ।",
-      "source_title": "A Twin Peaks Video Game is Coming",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-10T00:00:46.355455+00:00"
     }
   ]
 }

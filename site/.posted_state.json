@@ -3146,10 +3146,11 @@
     "3e663f3b5f92ab50649576598e2153ddde63f45c557471015c9d848653552c50",
     "afff6d00b7070fbc0c92df5f478a35fed49ef63dae31b529666b458e38c7152e",
     "9d5126d864ba81b80001584eeaf7f9ead2e84220873bdf1302ca6f2d43edd7de",
-    "cefe780e6a2b2a4a3b5911afa95dd87407cfb21a7a6c9b2803aa5b3ecf97aa8a"
+    "cefe780e6a2b2a4a3b5911afa95dd87407cfb21a7a6c9b2803aa5b3ecf97aa8a",
+    "56ba65643610ce38b0e35cbfea0aed36890817a2f3fcbdbf86711f6288d1045a",
+    "ba9a2980a260c0c0a13466966c63a78405bfcd9f12eabdc5e987ba5a06d5d30b"
   ],
   "titles": [
-    "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
     "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
     "Millions of people will get a £10 Christmas bonus - who gets it and when?",
     "State of AI, 2026",
@@ -3448,7 +3449,8 @@
     "‘It’s Improviser Christmas’: Very Important People’s Vic Michaelis on How Ben Schwartz Took Over the Premiere",
     "Humpback whales use their huge fins as radiators to avoid overheating",
     "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "ADB urges faster project implementation to bridge Nepal’s infrastructure financing gap"
+    "ADB urges faster project implementation to bridge Nepal’s infrastructure financing gap",
+    "Why packaging is becoming collectable"
   ],
   "daily": {
     "2026-12-11": {
@@ -3457,11 +3459,12 @@
       "gaming": 1,
       "science": 1,
       "tech": 1,
-      "nepal": 1
+      "nepal": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 8
+    "calls": 10
   }
 }
