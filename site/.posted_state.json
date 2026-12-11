@@ -3404,10 +3404,11 @@
     "a15e849e01896130227d46c8070ef2e8db6af9d5868b2970b35e7e2a43109659",
     "4017e5d58f59d08b0a337ac1d51b9f0dddf909b4c98a8c270693b662fee22f98",
     "c27aaa17c1a94b62b9b6009f07edee744dfc2b4793b721983d4d6503c5e5820c",
-    "1d5c188ba5b7e8ad57e9db8985edeccb24e1c225b3599354dacbe8cde14eeca6"
+    "1d5c188ba5b7e8ad57e9db8985edeccb24e1c225b3599354dacbe8cde14eeca6",
+    "65d083320dca37de2f43772d6c15f189074cefe6287ad03bdb3c6ad091505aef",
+    "eaf0444475a5f74f30d489cde409d4175ea1caaed9f297166246101a0029b8bf"
   ],
   "titles": [
-    "NI numbers stolen in Hargreaves Lansdown cyber attack",
     "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
     "Businesses told to patch systems over vulnerability in Microsoft software",
     "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
@@ -3706,7 +3707,8 @@
     "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
     "This is Microsoft’s new Windows 11 wallpaper",
     "GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore",
-    "Over-exercising may accelerate ageing across multiple organs"
+    "Over-exercising may accelerate ageing across multiple organs",
+    "Why dim software factories are the way forward"
   ],
   "daily": {
     "2026-12-11": {
@@ -3717,7 +3719,7 @@
       "tech": 17,
       "nepal": 17,
       "business": 8,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
