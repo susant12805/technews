@@ -3306,10 +3306,11 @@
     "f35b93ac2d0a14e1702ed6074d5b58236446fe90e8ee2f2971efe4bdc3bc0f24",
     "9e233421aec79271915fe26cd30b0c0f54bd18bb19454d44b6d63dfea3c0d256",
     "b6c161a7e49d25bb5db4d27be6563c99d6d8c238e7ce36aa1c7acacfec48c3b8",
-    "30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04"
+    "30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04",
+    "6fde2b2928d021a3107691e0d53784238900a3dbaec5fd24e19140e56f273e9c",
+    "dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e"
   ],
   "titles": [
-    "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
     "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
     "Fraud prevention as a catalyst for growth",
     "Google is rolling out its Gemini AI agent for work",
@@ -3608,7 +3609,8 @@
     "Elizabeth Warren is sharpening her knives for AI industry",
     "Torque Equation (Kites)",
     "Inclination Effect (Kites)",
-    "Kite Balance and Stability"
+    "Kite Balance and Stability",
+    "Oil price falls to lowest since August on US-Iran war peace hopes"
   ],
   "daily": {
     "2026-12-11": {
@@ -3618,12 +3620,12 @@
       "science": 12,
       "tech": 12,
       "nepal": 12,
-      "business": 7,
+      "business": 8,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 119
+    "calls": 120
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T13:05:38.190954+00:00",
+  "updated": "2026-12-11T13:20:33.627208+00:00",
   "posts": [
+    {
+      "id": "dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e",
+      "created_at": "2026-12-11T13:20:33.627208+00:00",
+      "category": "business",
+      "headline": "Oil prices drop to lowest since August amid Middle East peace hopes",
+      "summary": "Benchmark oil prices fell following events in the US and Israel that sparked hopes for easing hostilities in the Middle East. This decline brought oil prices down to their lowest level since August.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e",
+      "headline_ne": "अमेरिका-इरान युद्धमा शान्तिको आशाले अगストयताकै कम भयो तेलको मूल्य",
+      "summary_ne": "मध्यपूर्वमा शत्रुता कम हुने आशाहरूलाई प्रेरित गर्ने अमेरिका र इजरायलका घटनाहरू पछि बेन्चमार्क तेलको मूल्य घटेको छ। यस गिरावटले तेलको मूल्य अगस्ट यताकै निचो स्तरमा पुर्‍याएको छ।",
+      "source_title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04",
       "created_at": "2026-12-11T13:05:38.190954+00:00",
@@ -2434,22 +2450,6 @@
       "source_title": "Royal Mail six-day delivery duty may need to change, regulator says",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "edff8633395e5f286f65be9aeb7d5f58b8c084b798a7c318373904e96dc51673",
-      "created_at": "2026-12-10T12:35:23.783125+00:00",
-      "category": "science",
-      "headline": "2027 Projected to Be Hottest Year on Record",
-      "summary": "ग्लोबल वार्मिङको गतिमा भएको तीब्रता र शक्तिशाली एल निनोका कारण सन् २०२७ अहिलेसम्मकै सबैभन्दा गर्मी वर्ष हुने अपेक्षा गरिएको छ। यी कारकहरूको संयुक्त प्रभावले यसअघिका तापक्रमका सबै रेकर्डहरू तोडिने देखिएको छ।",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601595-2027-will-be-the-hottest-year-on-record-by-a-wide-margin/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322653047.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=edff8633395e5f286f65be9aeb7d5f58b8c084b798a7c318373904e96dc51673",
-      "source_title": "2027 will be the hottest year on record by a wide margin",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२७ अहिलेसम्मकै सबैभन्दा गर्मी वर्ष हुने अनुमान",
-      "summary_ne": "ग्लोबल वार्मिङको गतिमा भएको तीब्रता र शक्तिशाली एल निनोका कारण सन् २०२७ अहिलेसम्मकै सबैभन्दा गर्मी वर्ष हुने अपेक्षा गरिएको छ। यी कारकहरूको संयुक्त प्रभावले यसअघिका तापक्रमका सबै रेकर्डहरू तोडिने देखिएको छ।"
     }
   ]
 }
