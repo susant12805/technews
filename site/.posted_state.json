@@ -3240,13 +3240,14 @@
     "0ce2ec645c041ea8e4bf9d7537d0a4168c26b3dae00b9b2c054eb1ce8f131daa",
     "e4f4112fd48b66fa8bf58c691ad02e27765bb3cca27da31e2c632923439936ed",
     "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
-    "fd0a271ff97ebfedbb33b4b30cda99616f6db7373e6414373943e34b0d19b8e1"
+    "fd0a271ff97ebfedbb33b4b30cda99616f6db7373e6414373943e34b0d19b8e1",
+    "08969ce5cd0e14cee717aef3d9ec1171aebba0842cccd9361d6eba78faf55481",
+    "a44414c3c31bca5e4ac7fcd58d8455bbbabb416f6a27be650786bc1629bf9fba",
+    "5a0c7473cbca506218c988b482934b5adcf1b19a137736ded1d2187a0991ed2b",
+    "29e3d816a63d379e926d54d06df379534dc265ee0b8fd22bfc99179fefcea92f",
+    "29605f7420fde5a25435e207541cb5f62d66460d6f191e5d952c5d265e0a6e57"
   ],
   "titles": [
-    "Hunting for Hidden Fires in the Amazon",
-    "PlayStation Officially Sets Final Deadline for Physical Game Discs",
-    "Live Nation Announces Lawn Pass for 2027 Concert Season",
-    "Vampire Survivors is joining Netflix’s TV games lineup",
     "‘NCIS: Origins’ Season 3 to Conclude with Cote De Pablo’s Return as Ziva David",
     "Anneal – Formal verification for Rust programs in Lean 4",
     "UN chief urges countries to step up efforts to prevent genocide",
@@ -3542,22 +3543,26 @@
     "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
     "What GWR renationalisation means for passengers",
     "Dark matter may have finally been detected this year",
-    "UK economy sees no growth in October"
+    "UK economy sees no growth in October",
+    "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
+    "Temporary housing construction begins for Budhi Gandaki flood-displaced families",
+    "FromSoftware Reveals ‘Largest’ Armored Core Ever With Co-Op In A Trailer That Goes So Hard",
+    "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 7,
-      "entertainment": 7,
-      "gaming": 7,
+      "music": 8,
+      "entertainment": 8,
+      "gaming": 8,
       "science": 5,
       "tech": 5,
-      "nepal": 7,
+      "nepal": 8,
       "business": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 70
+    "calls": 71
   }
 }
