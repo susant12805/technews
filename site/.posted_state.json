@@ -3287,7 +3287,8 @@
     "8a7adf472a16028189963854fd36d5444306eb6e27f97c5a9cc0ca192398aba5",
     "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
     "9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
-    "116b7ac17e9c3fdd5b814c54d6e57ce4e10dc67def013fef55ee2d3f9b7dfd86"
+    "116b7ac17e9c3fdd5b814c54d6e57ce4e10dc67def013fef55ee2d3f9b7dfd86",
+    "cd2d380c62dc5876c003e13923aa211f8324bb77ec3ad53b16cebe1889566a93"
   ],
   "titles": [
     "L&G confirms it will lose more than 300 staff",
@@ -3605,6 +3606,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 105
+    "calls": 106
   }
 }
