@@ -3225,13 +3225,16 @@
     "11981b8415852214dd9d7cbd0acf9b750d913280f4d7a7b156f0f6ee9d461659",
     "c98bea15ddf8155eca4576440e80a750927ff15a796e4f5efc67bf42f41fe137",
     "59b8cfc32984a4abda7487b8ea15fb730ea6fc5bb0c658e5a37f88e25a8deae1",
-    "a0781e43a11d9ee67d52046c0dd77a801ab6170bed475f8adc8c3ed87a257999"
+    "a0781e43a11d9ee67d52046c0dd77a801ab6170bed475f8adc8c3ed87a257999",
+    "d6a59f6c55578bb66b9ed3cd7601416a20b8e80e33b40b1075cf6e70a71aed5d",
+    "4afac764f5709605c1af4b2a7400787a6b987f67f649487026e8cef059a713f7",
+    "71b135d99987d40efc3b55e474e46727b02c3ad86c63e1f796c0edee077fc33f",
+    "af57031715d9905a022d0a8518183611b2827f12455a3b0fc5f2c11e95b2e859",
+    "76380e48551a18eb6726dbb3aeaad3afa38e5b404ee15fc35edd935a928d50d4",
+    "b878a246bba7e739f1b80ac0d272e3942d2bfea4d6535023fc38bb9ed0725cfc",
+    "a31ad5ae97cd0da2009087fce3aa8329de8971197122da265cec45e00b898645"
   ],
   "titles": [
-    "Opposition parties to meet President today",
-    "Back 4 Blood 2 Leaks on Steam Ahead of The Game Awards",
-    "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
-    "DOJ links Megaspeed to alleged Nvidia chip smuggling",
     "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
     "Bad Bunny Calls Donald Trump’s White House A “F***ing Comedy Show” After Using His Music To Promote ICE: “The World Laughs At Them”",
     "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
@@ -3527,22 +3530,26 @@
     "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
     "Janet Jackson Will Talk About the 2004 Super Bowl Performance in New Justin Timberlake Documentary",
     "Twin Cyclones, Opposite Spin",
-    "Spectacular Geminid meteor shower will peak in intensity this weekend"
+    "Spectacular Geminid meteor shower will peak in intensity this weekend",
+    "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+    "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
+    "PM Balen to meet Election Commission officials today",
+    "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 6,
-      "entertainment": 6,
-      "gaming": 6,
+      "music": 7,
+      "entertainment": 7,
+      "gaming": 7,
       "science": 4,
       "tech": 5,
-      "nepal": 6,
+      "nepal": 7,
       "business": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 60
+    "calls": 61
   }
 }
