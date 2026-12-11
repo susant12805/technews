@@ -3347,15 +3347,19 @@
     "f6bdd8b936ee76c568050105aa0c470046ee3490a79f3df3fbfcb268974dfa44",
     "c7e757b5203699bc23bd60257d3cc7d654c52a7ee30b114be90da9578ae322a0",
     "fa4d369b92b68943e67c7972d20ffccdc48d98b34abcfa21943be75c9639da85",
-    "a829c0756d1e8bb80d7c309d8c0b4efc5d675d4510b812cea72497076694292f"
+    "a829c0756d1e8bb80d7c309d8c0b4efc5d675d4510b812cea72497076694292f",
+    "3291ee15e11164e43a34be2e3375805897b34f86de245c84a73dd8ac2f1ae8a8",
+    "aadd54951392e42a09d751d79ff67719a70527c188664cabcb8e1f4977169f25",
+    "6401ce6dc21174103c210df90f9efbdec8758110d3fe29b1a689376be9fc5288",
+    "9f98ad6076cba962ab72fef057211f6f0918b7cd735bcfdb7c65f8c264ccce11",
+    "fd671826eb713a3a09b3cc895792868db5b53ed0c98ef12574f65e7381c8d06e",
+    "ba4e01a2d5855440a69f74b2ddc82ce723ca10225a7bf2ca6a3878338492df3c",
+    "046196fa0203564dbba5b6d76d8fed9f16eb7cda49ee4ac1888a63b24e7d8679",
+    "06cb171ceec971ef2970429b2eb3daf96390ef0f58cde5f09a9d2ff4fb95e1b0",
+    "529f5ddf5c0d8d714de4b0dce748b339dfddffdcaaacb5a32c34ec5cb0360f18",
+    "802be6fef7615b856cf39f8512912f156c4ddf041dfbae0e1f8a835d73b2a771"
   ],
   "titles": [
-    "Birds that sing before dawn tend to be more promiscuous",
-    "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-    "Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award",
-    "Here’s Every Billboard Hot 100 Year-End No. 1 Song",
-    "Nvidia Shareholders Turn On Jensen Huang As The Chipmaker’s Stock Price Plummets",
     "Two men killed in wall collapse in Dolakha",
     "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
     "Microsoft is on a mission to improve PC gaming with Windows",
@@ -3649,22 +3653,28 @@
     "Whoops We All Relied on Microsoft and Got Burned Again",
     "Finance Minister Wagle urges EPF to channel investments into productive sectors",
     "Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations",
-    "Static Pressure Measurement"
+    "Static Pressure Measurement",
+    "OpenFace – a permanent archive for open-source AI models",
+    "Capcom Finally Stopped Holding Out And Revealed The Next Ace Attorney Game",
+    "Prime Minister’s Office announces 13 key achievements for the week",
+    "Rocket Propulsion",
+    "‘Welcome to the Age of Feudal Media’ Traces the Decline of Monoculture",
+    "MJ Lenderman Shares Holiday Song “J. Christmas”"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 14,
-      "entertainment": 14,
-      "gaming": 14,
-      "science": 14,
-      "tech": 14,
-      "nepal": 14,
+      "music": 15,
+      "entertainment": 15,
+      "gaming": 15,
+      "science": 15,
+      "tech": 15,
+      "nepal": 15,
       "business": 8,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 140
+    "calls": 141
   }
 }
