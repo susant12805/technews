@@ -3442,10 +3442,11 @@
     "edb7b44da4dd14c7b270916a7224f4f950b6fa7035994a6fde666d1786257110",
     "ab402e77084387c424af300e75047ce8233fc9e31460a794eaace8661922fe2b",
     "2cdb024fd8d32e189a57b58ea73746a811b15fc817ae1023ad23b6e9facb9e10",
-    "dccad3bb41f635314d62ba6dfa41f199868db02dc85d190eaec0ed3a8fb45004"
+    "dccad3bb41f635314d62ba6dfa41f199868db02dc85d190eaec0ed3a8fb45004",
+    "27f4c2a978b7c78c933f3e0bd004e637d3c42f301cb0f12ec009883400358903",
+    "d3d12ce9908fa365c220fe84e8161aed6ac4088f18c047817c7251083f63fdc9"
   ],
   "titles": [
-    "Here are our PS Plus Premium and Extra games for December",
     "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
     "A Colorful View from the International Space Station",
     "Pakistan media lives in foreign affairs bubble, sidelines domestic issues",
@@ -3744,7 +3745,8 @@
     "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
     "Historical Wind Tunnel Gallery",
     "‘Himalayas should be at the centre of Nepal’s overall economic development’",
-    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "Ryanair reports data breach, affecting half a million passengers"
   ],
   "daily": {
     "2026-12-11": {
@@ -3754,12 +3756,12 @@
       "science": 19,
       "tech": 19,
       "nepal": 19,
-      "business": 8,
+      "business": 9,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 188
+    "calls": 189
   }
 }
