@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-11T19:25:41.548920+00:00",
+  "updated": "2026-12-11T20:00:40.797172+00:00",
   "posts": [
+    {
+      "id": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+      "created_at": "2026-12-11T20:00:40.797172+00:00",
+      "category": "ai",
+      "headline": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+      "source_title": "Introducing GPT‑6.3 Astra",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-11T20:00:40.797172+00:00"
+    },
     {
       "id": "48dca8410a46db70857ee3c78c4b261c78324dbd89606663b1013adf2f39b81c",
       "created_at": "2026-12-11T19:25:41.548920+00:00",
@@ -2434,22 +2449,6 @@
       "hot": false,
       "headline_ne": "मिल्की वे ग्यालेक्सी र एन्डोमेडा ग्यालेक्सीबीच टक्कर नहुन पनि सक्छ",
       "summary_ne": "हाम्रो ग्यालेक्सी र एन्डोमेडाबीच १० अर्ब वर्षमा टक्कर हुने अनुमान गरिएको थियो, तर अब यो कुरा कम निश्चित बनेको छ।"
-    },
-    {
-      "id": "69d86643a37b1497c2a6e05a5bbc9b3b42d9b5e4a7e2f722946ff67b1053e11f",
-      "created_at": "2026-12-10T18:15:32.749293+00:00",
-      "category": "entertainment",
-      "headline": "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
-      "summary": "CBS released the trailer for “Einstein,” an upcoming dramedy starring Matthew Gray Gubler as the equally genius but far less motivated great-grandson of Albert Einstein. When local police detective Teri London (Melissa Fumero) needs help solving some of her most puzzling cases…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/einstein-trailer-matthew-gray-gubler-melissa-fumero-1236971515/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/EINSTEIN3171843_EINS_S1_0552bc_RZ.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=69d86643a37b1497c2a6e05a5bbc9b3b42d9b5e4a7e2f722946ff67b1053e11f",
-      "source_title": "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "‘आइन्स्टाइन’ को ट्रेलर सार्वजनिक: म्याथ्यु ग्रे गुब्लर र मेलिसा फुमेरो सिबीएसको शृङ्खलामा सँगै देखिने",
-      "summary_ne": "अल्बर्ट आइन्स्टाइनका महान् नाति, जो उनीजत्तिकै प्रतिभाशाली तर कम उत्प्रेरित छन्, को भूमिकामा म्याथ्यु ग्रे गुब्लर अभिनित आगामी ड्रामेडी शृङ्खला 'आइन्स्टाइन' को ट्रेलर सिबीएसले सार्वजनिक गरेको छ। जब स्थानीय प्रहरी जासुस तेरी लन्डन (मेलिसा फुमेरो) लाई आफ्ना केही सबैभन्दा रहस्यमय मुद्दाहरू सुल्झाउन मद्दतको आवश्यकता पर्छ..."
     }
   ]
 }

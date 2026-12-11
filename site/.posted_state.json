@@ -3420,10 +3420,12 @@
     "48dca8410a46db70857ee3c78c4b261c78324dbd89606663b1013adf2f39b81c",
     "d9680d025abc3315eff40f1f03ca305b5938e5fd8dc8063d2c612adc56bd131f",
     "702295d202587eb357534e953e7014efcc7b36a6a9ace9f737e1d62b65d3645f",
-    "1261dbb67b6a458fcfe8b86e32e6f762a56e9777a6773c0fa28186cd1c7c7a3a"
+    "1261dbb67b6a458fcfe8b86e32e6f762a56e9777a6773c0fa28186cd1c7c7a3a",
+    "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+    "c06b206ec2b35c8bd3ecdb536d13d6fbbf1f0d1f1da2f8149e51eb9dd68b5bb7",
+    "0dc66abecc3acabce1a584e6a1599d77a1682a43fdbec0360718465819b4af2e"
   ],
   "titles": [
-    "The transition to post-quantum cryptography is urgent but confusing",
     "Sienna Spiro Is First Performer Confirmed for 2027 Brit Awards: ‘I’m Absolutely Thrilled!’",
     "Opposition parties demand parliament session immediately after investment summit",
     "Fruit fly maggots may be a vital part of wine-making",
@@ -3722,7 +3724,8 @@
     "Netflix to Broadcast 2030 and 2034 FIFA World Cups",
     "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
     "Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year",
-    "Basic Object Motion"
+    "Basic Object Motion",
+    "Introducing GPT‑6.3 Astra"
   ],
   "daily": {
     "2026-12-11": {
@@ -3733,7 +3736,7 @@
       "tech": 18,
       "nepal": 18,
       "business": 8,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {
