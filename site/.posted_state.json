@@ -3210,13 +3210,13 @@
     "0bfc8a15ae741d0d0e6b607626d3940cd2e289f3eb449a65dd512f7042b48a04",
     "3026c97b0e6ba32bd654aaa56946a203076919f0f613b8b30fe854200018284b",
     "99495a53732bb454b745f5136b72692c7ce0aa04e443e2fad9077058579c5d8e",
-    "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836"
+    "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836",
+    "bc5548a956c1c11d845bcd3caa68aedc96383e96afdbbacdde9f8c442c10403b",
+    "1a3643620c0c5f4dffb9dd51ed57526f645d2b1884fd1923ed040796cbb412b0",
+    "620ee95be81bea3a3ae7604091ab3ec8e6c7b0bd7fb93c0a358ad390f49229f0",
+    "dff4674b4927998c40bd164b6bdce2a9efe59f6172cac364c4977dd1595a5cff"
   ],
   "titles": [
-    "Bad Bunny Rips Trump Administration For Turning Government “Into a Fucking Comedy Show”",
-    "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-    "There’s Now A Way To Play GTA 6 Without A Game Console",
-    "Microsoft president says AI models converse using \"language\" humans don't understand",
     "Ferrari boss says controversial EV was launched in wrong colour",
     "‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom",
     "Opposition parties to meet President today",
@@ -3512,22 +3512,26 @@
     "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
     "10th National Games: Tribhuvan Army Club leads medal tally with 101 gold medals",
     "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
-    "US govt and frontier AI labs plotting to quickly kill off open-weight AI models"
+    "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+    "Justin Timberlake Details Britney Spears Breakup, Admits He “Should’ve Asked More Questions” About Janet Jackson Super Bowl Fallout in Docuseries",
+    "IMF approves $105 million emergency financing for Nepal after floods",
+    "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+    "Janet Jackson Will Talk About the 2004 Super Bowl Performance in New Justin Timberlake Documentary"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 5,
-      "entertainment": 5,
-      "gaming": 5,
+      "music": 6,
+      "entertainment": 6,
+      "gaming": 6,
       "science": 2,
       "tech": 5,
-      "nepal": 5,
+      "nepal": 6,
       "business": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 50
+    "calls": 51
   }
 }
