@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T16:02:54.106101+00:00",
+  "updated": "2026-12-11T16:05:34.485643+00:00",
   "posts": [
+    {
+      "id": "3ba506ed22e3b9baecbc78064577e5d700f0d68d61a62ef5740d70534b4eb3d9",
+      "created_at": "2026-12-11T16:05:34.485643+00:00",
+      "category": "ai",
+      "headline": "U.S. Officials Explore 'Soft Nationalization' of Artificial Intelligence",
+      "summary": "американी अधिकारीहरूले कृत्रिम बौद्धिकताको 'सफ्ट नेसनलाइजेसन' बारे अध्ययन गरिरहेका छन्। तर विदेशी नागरिकता, लागुऔषधको प्रयोग र अनौठो जीवनशैलीले सिलिकन भ्यालीका शीर्ष कृत्रिम बौद्धिकता अनुसन्धानकर्ताहरूको सुरक्षा क्लियरेन्समा जटिलता ल्याउन सक्छ।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3ba506ed22e3b9baecbc78064577e5d700f0d68d61a62ef5740d70534b4eb3d9",
+      "source_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577",
       "created_at": "2026-12-11T16:02:54.106101+00:00",
@@ -2426,23 +2440,6 @@
       "hot": false,
       "headline_ne": "ओपनएआईद्वारा सान फ्रान्सिसको आवास परियोजनाहरूका लागि १० करोड डलर सहयोगको घोषणा",
       "summary_ne": "ओपनएआईले हाउजिङ एक्सीलेरेटर फन्डलाई ऋणको रूपमा १० करोड डलरसम्म उपलब्ध गराउने भएको छ। यो पहलको उद्देश्य सान फ्रान्सिसको रोकिएका आवास परियोजनाहरूलाई निर्माण कार्य अगाडि बढाउन मद्दत गर्नु हो।"
-    },
-    {
-      "id": "01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479",
-      "created_at": "2026-12-10T15:01:07.220694+00:00",
-      "category": "ai",
-      "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479",
-      "source_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "एनभिडियाको मितव्ययिताका कारण एनस्केलको एन्थ्रोपिक डाटा सेन्टर निर्माण कार्य रोकियो",
-      "summary_ne": "एनभिडियाको मितव्ययिताको प्रभाव एनस्केलमा पनि परेको देखिएको छ, जसअनुसार एन्थ्रोपिकका लागि निर्माण भइरहेको डाटा सेन्टरको निर्माण कार्य रोकिएको एनस्केलले जनाएको छ।",
-      "hot_since": "2026-12-11T09:30:29.512391+00:00"
     }
   ]
 }

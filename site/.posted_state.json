@@ -3360,10 +3360,10 @@
     "802be6fef7615b856cf39f8512912f156c4ddf041dfbae0e1f8a835d73b2a771",
     "c24b20f00d1d08177d5b3a1699d62450a0cc0fbb6e70cfa9a9157fb3896257d4",
     "bf66ba873470eedbcbcc4434373a6cae309a3cfa34d75b8ffac5306eaa1d2a91",
-    "e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577"
+    "e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577",
+    "3ba506ed22e3b9baecbc78064577e5d700f0d68d61a62ef5740d70534b4eb3d9"
   ],
   "titles": [
-    "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight",
     "Microsoft is on a mission to improve PC gaming with Windows",
     "Early humans may have feasted on elephants 2.6 million years ago",
     "Are the bizarre multiplying grains in kefir a new kind of life?",
@@ -3662,7 +3662,8 @@
     "Rocket Propulsion",
     "‘Welcome to the Age of Feudal Media’ Traces the Decline of Monoculture",
     "MJ Lenderman Shares Holiday Song “J. Christmas”",
-    "Jensen Huang had another bad day in Congress"
+    "Jensen Huang had another bad day in Congress",
+    "Sex, drugs, and security clearances: The trouble with nationalizing AI"
   ],
   "daily": {
     "2026-12-11": {
@@ -3673,11 +3674,11 @@
       "tech": 15,
       "nepal": 15,
       "business": 8,
-      "ai": 3
+      "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 142
+    "calls": 143
   }
 }
