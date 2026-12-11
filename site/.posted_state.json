@@ -3304,10 +3304,11 @@
     "7974e3ae81e63ad0ab60805908340a69852da9bd3714d8260adf6f14fdc1372e",
     "8a9d6fc57b6b8799a66d9f1cf8aa2a9dba6a8939cb9b67bf08b92f273988fc5a",
     "f35b93ac2d0a14e1702ed6074d5b58236446fe90e8ee2f2971efe4bdc3bc0f24",
-    "9e233421aec79271915fe26cd30b0c0f54bd18bb19454d44b6d63dfea3c0d256"
+    "9e233421aec79271915fe26cd30b0c0f54bd18bb19454d44b6d63dfea3c0d256",
+    "b6c161a7e49d25bb5db4d27be6563c99d6d8c238e7ce36aa1c7acacfec48c3b8",
+    "30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04"
   ],
   "titles": [
-    "Maluma, Omar Courtz, and Rawayana Lead Strong Latino Contingent on Barack Obama’s 2026 Playlist",
     "Rivian unveils the D2, a purpose-built robotaxi bound for Uber’s network",
     "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
     "Fraud prevention as a catalyst for growth",
@@ -3606,14 +3607,15 @@
     "Meta’s Muse Charm is a little too cute",
     "Elizabeth Warren is sharpening her knives for AI industry",
     "Torque Equation (Kites)",
-    "Inclination Effect (Kites)"
+    "Inclination Effect (Kites)",
+    "Kite Balance and Stability"
   ],
   "daily": {
     "2026-12-11": {
       "music": 12,
       "entertainment": 12,
       "gaming": 12,
-      "science": 11,
+      "science": 12,
       "tech": 12,
       "nepal": 12,
       "business": 7,
@@ -3622,6 +3624,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 117
+    "calls": 118
   }
 }

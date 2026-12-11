@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T13:00:50.761381+00:00",
+  "updated": "2026-12-11T13:05:38.190954+00:00",
   "posts": [
+    {
+      "id": "30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04",
+      "created_at": "2026-12-11T13:05:38.190954+00:00",
+      "category": "science",
+      "headline": "NASA Explains Kite Balance and Stability Through Newton's Laws",
+      "summary": "NASA's beginner's guide to aeronautics details how Newton's laws of motion apply to kite balance and stability. According to the guide, external forces generally produce both translation and rotation in an object.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/kite-balance/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/07/screenshot-2024-07-11-100125.png?w=711",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04",
+      "headline_ne": "नासाले न्युटनका नियममार्फत चङ्गाको सन्तुलन र स्थिरताको व्याख्या गर्‍यो",
+      "summary_ne": "नासाको वायुनिकाससम्बन्धी शुरुआती गाइडले चङ्गाको सन्तुलन र स्थिरतामा न्युटनका गतिका नियमहरू कसरी लागू हुन्छन् भन्ने विवरण दिएको छ। गाइड अनुसार, बाह्य बलहरूले सामान्यतया कुनै वस्तुमा विस्थापन र घुमाइ दुवै उत्पन्न गराउँछन्।",
+      "source_title": "Kite Balance and Stability",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9e233421aec79271915fe26cd30b0c0f54bd18bb19454d44b6d63dfea3c0d256",
       "created_at": "2026-12-11T13:00:50.761381+00:00",
@@ -2432,22 +2448,6 @@
       "hot": false,
       "headline_ne": "सन् २०२७ अहिलेसम्मकै सबैभन्दा गर्मी वर्ष हुने अनुमान",
       "summary_ne": "ग्लोबल वार्मिङको गतिमा भएको तीब्रता र शक्तिशाली एल निनोका कारण सन् २०२७ अहिलेसम्मकै सबैभन्दा गर्मी वर्ष हुने अपेक्षा गरिएको छ। यी कारकहरूको संयुक्त प्रभावले यसअघिका तापक्रमका सबै रेकर्डहरू तोडिने देखिएको छ।"
-    },
-    {
-      "id": "4a63d3e070399944e82c00d25e3b3804eb6b89609beec7599a99c5f3dc9d5d74",
-      "created_at": "2026-12-10T12:15:36.602481+00:00",
-      "category": "music",
-      "headline": "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
-      "summary": "The evocative song comes off the singer's recent album, Lost Weekend",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-punch-brothers-kill-me-live-kimmel-1235673326/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/kimmel_04e869.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4a63d3e070399944e82c00d25e3b3804eb6b89609beec7599a99c5f3dc9d5d74",
-      "source_title": "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फोबी ब्रिजर्सले ‘किमल’ शोमा पञ्च ब्रदर्ससँग सहकार्य गर्दै ‘किल मी’ गीत प्रस्तुत गरिन्",
-      "summary_ne": "यो मर्मस्पर्शी गीत गायिकाको हालैको एल्बम ‘लस्ट विकेण्ड’ बाट लिइएको हो।"
     }
   ]
 }
