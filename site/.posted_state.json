@@ -3390,7 +3390,8 @@
     "82f44d52d93b20774b7738a6fde3f7021257f26c42be1771dfc3c38d601eadc3",
     "7acc138d4f15516a6b3237e57fa2012752f7c73e1ca573bc1dd296a8fb0c7a18",
     "a5774a046638a59c32c9b675b74a966102ccf663bd9899d3d2434cdfed765052",
-    "01f4da3ef29f8f2f557b9010cc859fdc500f3790378cf50f509a196ca5228399"
+    "01f4da3ef29f8f2f557b9010cc859fdc500f3790378cf50f509a196ca5228399",
+    "595b5910217f4591634d59e5c21491e8bdaa15ce639c2968a5fef49e231be9a8"
   ],
   "titles": [
     "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
@@ -3708,6 +3709,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 159
+    "calls": 160
   }
 }
