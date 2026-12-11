@@ -3321,15 +3321,16 @@
     "b62ff25ddf42694f7dd16a36caa89fc12b29e84f6f00a1e267c7462d73a31105",
     "4c624a55489f7cc9f5f03a9ba530fda7b52e8850c89af1da88b8aa98cb98a954",
     "b0c79f1dab57ca92ec4e991c8a3422b74df15151c8d1060b0a26f075764c1116",
-    "dbe205099109363569f4f7795368ba68fb69138714c17b3041ea14cfb9122d68"
+    "dbe205099109363569f4f7795368ba68fb69138714c17b3041ea14cfb9122d68",
+    "b71bb743845400dc77519de70e3b43c089e1eaa42b8ba640f1d623cf80a8a025",
+    "32a23887096e5f72665203694f16a363ebfb0b329484c09c61a8bcf42a66a5b5",
+    "0f096e9a0f2ca6b6a20ade2741d4634b6878a744eb203150f4a9901393da6446",
+    "62dfcf8615f5283e4f52de2bffac8a422c5a1f0fd094bac9c382e740bd0360ae",
+    "eba117ee6ff33d13938c785a3afb937f596c7bc73125e71b0c62a4942ef2f579",
+    "b6d4622d325ffb9671191adf52eba7dbe06b717aae570cc1da336f1b2ba51e1c",
+    "88712397769b3cc50cca7f0eb9e3fdce7b5ccf8a4c51171b3d29ca1bb7fe6ba1"
   ],
   "titles": [
-    "Barack Obama: Not a Member of Digger Nation",
-    "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-    "What we predict will happen in 2027",
-    "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "Fed expected to raise rates as Trump demands a cut - here's what it means",
-    "Chiding EPA, scientists say it’s clear climate change impacts health",
     "Birds that sing before dawn tend to be more promiscuous",
     "AgentPhone raises $4.5M to give AI agents their own phone numbers",
     "A landmark report forecast AI doom by 2030. We checked if it’s on track",
@@ -3623,22 +3624,28 @@
     "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
     "Curve Ball Pitch Interactive",
     "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
-    "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act"
+    "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+    "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
+    "JoJo Siwa Tells Internet to Can the ‘Timeline’ Talk While Discussing Chris Hughes Breakup For the First Time: ‘Go On About Your Day’",
+    "Whoops We All Relied on Microsoft and Got Burned Again",
+    "Finance Minister Wagle urges EPF to channel investments into productive sectors",
+    "Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations",
+    "Static Pressure Measurement"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 13,
-      "entertainment": 13,
-      "gaming": 13,
-      "science": 13,
-      "tech": 13,
-      "nepal": 13,
+      "music": 14,
+      "entertainment": 14,
+      "gaming": 14,
+      "science": 14,
+      "tech": 14,
+      "nepal": 14,
       "business": 8,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 130
+    "calls": 131
   }
 }
