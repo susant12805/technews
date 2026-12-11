@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T09:55:39.691147+00:00",
+  "updated": "2026-12-11T10:00:44.878300+00:00",
   "posts": [
+    {
+      "id": "b16062a822e5e1f9d78f69ee39312bd4fe3b25eea400902893fa00eff26043ba",
+      "created_at": "2026-12-11T10:00:44.878300+00:00",
+      "category": "science",
+      "headline": "Royal Society Winner Kit Chapman Discusses New Book on Alchemy",
+      "summary": "Kit Chapman spoke with Alison Flood about his book The Age of Alchemy, which is the New Scientist Book Club selection for December. He discussed how he wrote the history of chemistry.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604043-royal-society-winner-kit-chapman-on-what-the-alchemists-did-for-science/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI320161113.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b16062a822e5e1f9d78f69ee39312bd4fe3b25eea400902893fa00eff26043ba",
+      "headline_ne": "रोयल सोसाइटी विजेता किट च्यापम्यानले अल्केमीमाथि आफ्नो नयाँ पुस्तकको बारेमा कुरा गरे",
+      "summary_ne": "किट च्यापम्यानले एलिसन फ्लुडसँग आफ्नो पुस्तक 'द एज अफ अल्केमी' को बारेमा कुरा गरेका छन्, जुन डिसेम्बरका लागि न्यु साइन्टिस्ट बुक क्लबको छनोट हो। उनले रसायनशास्त्रको इतिहास कसरी लेखे भन्ने बारेमा चर्चा गरे।",
+      "source_title": "Royal Society winner Kit Chapman on what the alchemists did for science",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946",
       "created_at": "2026-12-11T09:55:39.691147+00:00",
@@ -2434,23 +2450,6 @@
       "hot": false,
       "headline_ne": "१६ वर्षमुनिका बालबालिकालाई सामाजिक सञ्जालमा प्रतिबन्ध लगाउने विषयमा टेक कम्पनीहरूसँग पछि हट्दैनौँ: अफकम",
       "summary_ne": "नियामक निकायले १६ वर्षमुनिका बालबालिकालाई वेबसाइटहरूमा पहुँच राख्नबाट रोक्नका लागि मे २६ देखि लागू हुने गरी मस्यौदा मार्गदर्शन प्रस्तुत गर्दैछ।"
-    },
-    {
-      "id": "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
-      "created_at": "2026-12-10T08:40:30.885879+00:00",
-      "category": "tech",
-      "headline": "US draft law that could restrict publication of open weights AI models [pdf]",
-      "summary": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf https://news.ycombinator.com/item?id=50833479",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
-      "source_title": "US draft law that could restrict publication of open weights AI models [pdf]",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-10T08:40:30.885879+00:00",
-      "headline_ne": "ओपन वेट्स एआई मोडलहरूको प्रकाशनमा रोक लगाउन सक्ने अमेरिकी विधेयकको मस्यौदा",
-      "summary_ne": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf र https://news.ycombinator.com/item?id=50833479"
     }
   ]
 }

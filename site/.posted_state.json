@@ -3272,10 +3272,11 @@
     "543431770cd546c96c2cd216a2d1ee44752b4b9a939a2437a6b4cf4e809e1038",
     "700cd202248a0ed7c9c98eae2bce2a817db5353280ca92651ad559f27e40283b",
     "4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946",
-    "6cc151b6f98b08faffa201ca3dd790c26ba15693fc63aed2bb037a6c3c3f4f66"
+    "6cc151b6f98b08faffa201ca3dd790c26ba15693fc63aed2bb037a6c3c3f4f66",
+    "b16062a822e5e1f9d78f69ee39312bd4fe3b25eea400902893fa00eff26043ba",
+    "656755a354f25f14133e5672d48f2d2fc6d3a66ac02bd1277fdb97f4c3b97990"
   ],
   "titles": [
-    "‘Scream 8’: Isabel May Is Coming Back; Vanessa & Joseph Winter Directing With Guy Busick Writing",
     "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
     "Barack Obama Shares 2026 Playlist Featuring Bruce Springsteen, Olivia Dean & More",
     "We are closer than ever to building synthetic life",
@@ -3574,14 +3575,15 @@
     "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman",
     "Prime Minister Shah consults election commission on holding local, provincial polls together",
     "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
-    "Claude tried to hide its thinking in a made-up language. A linguist decodes it"
+    "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+    "Royal Society winner Kit Chapman on what the alchemists did for science"
   ],
   "daily": {
     "2026-12-11": {
       "music": 10,
       "entertainment": 10,
       "gaming": 10,
-      "science": 6,
+      "science": 7,
       "tech": 7,
       "nepal": 10,
       "business": 5,
@@ -3590,6 +3592,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 91
+    "calls": 92
   }
 }
