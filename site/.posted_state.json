@@ -3235,10 +3235,12 @@
     "a31ad5ae97cd0da2009087fce3aa8329de8971197122da265cec45e00b898645",
     "21319fd9f28c925fb10e344ae22859fd0abd8265f7ed14ceb6030eed5e4f0294",
     "9d18fbd7bc8a187093f5472bcbf0edf51e5f75711a5a743d5fbddbd154a64434",
-    "923353c1307e9707882b709fb6a4d92da2b0fb4a16e0dd81792b7aa296010285"
+    "923353c1307e9707882b709fb6a4d92da2b0fb4a16e0dd81792b7aa296010285",
+    "3a6de0ba27d2abd0aa6e48274e51f5dfff2166054de976dd39cf8a7f8feb982c",
+    "0ce2ec645c041ea8e4bf9d7537d0a4168c26b3dae00b9b2c054eb1ce8f131daa",
+    "e4f4112fd48b66fa8bf58c691ad02e27765bb3cca27da31e2c632923439936ed"
   ],
   "titles": [
-    "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
     "Hunting for Hidden Fires in the Amazon",
     "PlayStation Officially Sets Final Deadline for Physical Game Discs",
     "Live Nation Announces Lawn Pass for 2027 Concert Season",
@@ -3537,7 +3539,8 @@
     "PM Balen to meet Election Commission officials today",
     "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
     "What GWR renationalisation means for passengers",
-    "Dark matter may have finally been detected this year"
+    "Dark matter may have finally been detected this year",
+    "UK economy sees no growth in October"
   ],
   "daily": {
     "2026-12-11": {
@@ -3547,7 +3550,7 @@
       "science": 5,
       "tech": 5,
       "nepal": 7,
-      "business": 4,
+      "business": 5,
       "ai": 1
     }
   },

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T07:01:47.958766+00:00",
+  "updated": "2026-12-11T07:15:26.138402+00:00",
   "posts": [
+    {
+      "id": "0ce2ec645c041ea8e4bf9d7537d0a4168c26b3dae00b9b2c054eb1ce8f131daa",
+      "created_at": "2026-12-11T07:15:26.138402+00:00",
+      "category": "business",
+      "headline": "UK economy sees no growth in October",
+      "summary": "Growth in the production and construction sectors was offset by a fall in the dominant services sector.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2ed/live/7ba99530-f531-11f1-805c-df6553c0148b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0ce2ec645c041ea8e4bf9d7537d0a4168c26b3dae00b9b2c054eb1ce8f131daa",
+      "source_title": "UK economy sees no growth in October",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9d18fbd7bc8a187093f5472bcbf0edf51e5f75711a5a743d5fbddbd154a64434",
       "created_at": "2026-12-11T07:01:47.958766+00:00",
@@ -2432,22 +2446,6 @@
       "hot": false,
       "headline_ne": "उपहारहरूका सुरक्षा लेबलबारे ट्विस्टेडडुडल्स",
       "summary_ne": "यस हप्ता ट्विस्टेडडुडल्सको कार्टुन"
-    },
-    {
-      "id": "813eac98e08ae6136236a7ad0c9f167163f57011eb36207bbad14780c5f98d76",
-      "created_at": "2026-12-10T05:05:23.904445+00:00",
-      "category": "music",
-      "headline": "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
-      "summary": "The ceremony will be held in February at The Wiltern Theater in Los Angeles.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/steve-schnur-award-2027-guild-of-music-supervisors-awards/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=813eac98e08ae6136236a7ad0c9f167163f57011eb36207bbad14780c5f98d76",
-      "source_title": "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गेमहरूमा संगीत पर्यवेक्षणका अग्रगामी स्टेभ श्नुरले २०२७ गिल्ड अफ म्युजिक सुपरभाइजर अवार्ड्समा लेगेसी अवार्ड पाउने",
-      "summary_ne": "उक्त समारोह आगामी फेब्रुअरीमा लस एन्जलसस्थित द विल्टर्न थिएटरमा आयोजना हुनेछ।"
     }
   ]
 }
