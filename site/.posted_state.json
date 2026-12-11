@@ -3232,10 +3232,10 @@
     "af57031715d9905a022d0a8518183611b2827f12455a3b0fc5f2c11e95b2e859",
     "76380e48551a18eb6726dbb3aeaad3afa38e5b404ee15fc35edd935a928d50d4",
     "b878a246bba7e739f1b80ac0d272e3942d2bfea4d6535023fc38bb9ed0725cfc",
-    "a31ad5ae97cd0da2009087fce3aa8329de8971197122da265cec45e00b898645"
+    "a31ad5ae97cd0da2009087fce3aa8329de8971197122da265cec45e00b898645",
+    "21319fd9f28c925fb10e344ae22859fd0abd8265f7ed14ceb6030eed5e4f0294"
   ],
   "titles": [
-    "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
     "Bad Bunny Calls Donald Trump’s White House A “F***ing Comedy Show” After Using His Music To Promote ICE: “The World Laughs At Them”",
     "Prime Minister Shah inaugurates Nepal Infrastructure Summit",
     "Hunting for Hidden Fires in the Amazon",
@@ -3534,7 +3534,8 @@
     "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
     "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
     "PM Balen to meet Election Commission officials today",
-    "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen"
+    "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
+    "What GWR renationalisation means for passengers"
   ],
   "daily": {
     "2026-12-11": {
@@ -3544,12 +3545,12 @@
       "science": 4,
       "tech": 5,
       "nepal": 7,
-      "business": 3,
+      "business": 4,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 62
+    "calls": 63
   }
 }
