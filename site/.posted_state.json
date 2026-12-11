@@ -3437,7 +3437,9 @@
     "d36e36cd8f4c946d0adf84b966aabffb847e95ed9cab7895b6132e412582c90a",
     "ce0d7a77068cd1b3e1960f02266fe8a3e51db0a59dc3b16f420fcc9a21f01da7",
     "a2eb26cd40fb67a781207ce2d7747d92afd7240a030ffa0761bdeb96f3d4b65c",
-    "6452f76d8882052b0caa15eb1238fc5009e9950fe55d5b3f49e13d7cf7220c07"
+    "6452f76d8882052b0caa15eb1238fc5009e9950fe55d5b3f49e13d7cf7220c07",
+    "dd16c86f2cc189eabd9d9f4cd5acbd121b0ade29f0eb478e222216a01510d990",
+    "edb7b44da4dd14c7b270916a7224f4f950b6fa7035994a6fde666d1786257110"
   ],
   "titles": [
     "Here are our PS Plus Premium and Extra games for December",
@@ -3755,6 +3757,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 184
+    "calls": 185
   }
 }
