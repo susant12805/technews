@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T11:30:35.196808+00:00",
+  "updated": "2026-12-11T12:05:58.838403+00:00",
   "posts": [
+    {
+      "id": "03013f773b7f54aed2d463320432ed7b180dab9f7902c28ce80156f7ead59cca",
+      "created_at": "2026-12-11T12:05:58.838403+00:00",
+      "category": "tech",
+      "headline": "Hollywood Faces Threats From Consolidation, New Formats, And AI",
+      "summary": "हलिउडले अहिले उद्योगको समेकन, दर्शकको ध्यान खिच्ने क्षमतालाई असर गर्ने नयाँ फर्म्याटहरू र कृत्रिम बुद्धिमत्ताको सम्भावित प्रभावलगायतका धेरै चुनौतीहरूको सामना गरिरहेको छ। यी कारकहरूले भविष्यमा दर्शकहरूले चलचित्रको अनुभव गर्ने तरिकालाई नै पूर्ण रूपमा परिवर्तन गर्ने खतरा सिर्जना गरेका छन्।",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/entertainment/1048359/film-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=03013f773b7f54aed2d463320432ed7b180dab9f7902c28ce80156f7ead59cca",
+      "headline_ne": "हलिउडलाई समेकन, नयाँ फर्म्याट र एआईको खतरा",
+      "summary_ne": "हलिउडले हाल उद्योगको समेकन, ध्यान अवधिमा असर पार्ने नयाँ फर्म्याट र कृत्रिम बुद्धिमत्ता (एआई) को प्रभावजस्ता धेरै चुनौतीहरूको सामना गरिरहेको छ। यी तत्वहरू र अज्ञात खतराहरूले भविष्यमा चलचित्र हेर्ने अनुभवलाई पूर्ण रूपमा बदल्न सक्नेछन्।",
+      "source_title": "2026 was a year for the film nerds",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
       "created_at": "2026-12-11T11:30:35.196808+00:00",
@@ -337,10 +353,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
       "post_url": "https://tech.susantgyawali.com.np/?slug=614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb",
       "source_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "हवाट्सएप हटाउनुअघि एआई एजेन्ट इन्स्टिंक्टले आफ्नै एप सार्वजनिक गर्‍यो",
-      "summary_ne": "हवाट्सएपबाट हटाइने इन्स्टिंक्ट मात्र एउटा एआई एजेन्ट होइन, ट्विन जस्ता स्टार्टअपहरू पनि हटाइएका छन्।"
+      "summary_ne": "हवाट्सएपबाट हटाइने इन्स्टिंक्ट मात्र एउटा एआई एजेन्ट होइन, ट्विन जस्ता स्टार्टअपहरू पनि हटाइएका छन्।",
+      "hot_since": "2026-12-11T12:05:30.045672+00:00"
     },
     {
       "id": "29e3d816a63d379e926d54d06df379534dc265ee0b8fd22bfc99179fefcea92f",
@@ -2444,23 +2461,6 @@
       "headline_ne": "रास्वपा सभापति लामिछाने नेपाल पूर्वाधार सम्मेलनको समापन समारोहमा नजाने",
       "summary_ne": "काठमाडौँ: सत्ता साझेदार राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछाने नेपाल पूर्वाधार सम्मेलन २०२६ को समापन समारोहमा प्रमुख अतिथिका रूपमा आमन्त्रित भए पनि कार्यक्रममा सहभागी नहुने भएका छन्। लामिछाने निकट एक नेताले उनले उक्त कार्यक्रममा सहभागिता नजनाउने कुराको पुष्टि गरेका छन्।",
       "hot_since": "2026-12-10T11:45:23.477795+00:00"
-    },
-    {
-      "id": "e74b54e79f59e68e079aa287514d3be5dbfb20f7498bf110ef1c8bf4a77c056d",
-      "created_at": "2026-12-10T11:05:36.447187+00:00",
-      "category": "tech",
-      "headline": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e74b54e79f59e68e079aa287514d3be5dbfb20f7498bf110ef1c8bf4a77c056d",
-      "source_title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-10T11:05:36.447187+00:00",
-      "headline_ne": "एनभिडियाले सबै जिफोर्स आरटीएक्स जीपीयूमा लेटेन्सी घटाउन अन्ततः रिफ्लेक्स २ सार्वजनिक गर्‍यो",
-      "summary_ne": "एनभिडियाले आफ्नो नयाँ लेटेन्सी घटाउने प्रविधि ‘रिफ्लेक्स २’ पहिलो पटक घोषणा गरेको करिब दुई वर्षपछि अन्ततः सार्वजनिक गर्दैछ। मल्टिप्लेयर र एकल-खेलाडी गेमहरूमा लेटेन्सी घटाउने मूल रिफ्लेक्स प्रविधिलाई २०० भन्दा बढी गेमहरूले पहिले नै समर्थन गरे पनि, रिफ्लेक्स २ भने..."
     }
   ]
 }

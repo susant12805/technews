@@ -3289,10 +3289,11 @@
     "9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
     "116b7ac17e9c3fdd5b814c54d6e57ce4e10dc67def013fef55ee2d3f9b7dfd86",
     "cd2d380c62dc5876c003e13923aa211f8324bb77ec3ad53b16cebe1889566a93",
-    "19715c9ca789dd73c05259df0c8331dc9b7f5c7815dd582d1361054608b2bffb"
+    "19715c9ca789dd73c05259df0c8331dc9b7f5c7815dd582d1361054608b2bffb",
+    "03013f773b7f54aed2d463320432ed7b180dab9f7902c28ce80156f7ead59cca",
+    "6f0c6962b38f9d97eaf0a43b770ac76c4a88b554689933d3a2addcda7f678220"
   ],
   "titles": [
-    "L&G confirms it will lose more than 300 staff",
     "Oof, tech really got expensive this year",
     "New York governor says she made ‘over 500’ reforms with the help of AI",
     "Warner Bros Officially Locks In The Batman Director Matt Reeves for 3 More Years",
@@ -3591,7 +3592,8 @@
     "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
     "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
     "The passport data of world leaders was exposed by flaws in border systems",
-    "More than £9bn lost to Covid fraud still to be recovered, MPs warn"
+    "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+    "2026 was a year for the film nerds"
   ],
   "daily": {
     "2026-12-11": {
@@ -3599,7 +3601,7 @@
       "entertainment": 11,
       "gaming": 11,
       "science": 9,
-      "tech": 8,
+      "tech": 9,
       "nepal": 11,
       "business": 6,
       "ai": 2
@@ -3607,6 +3609,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 109
+    "calls": 110
   }
 }
