@@ -3434,10 +3434,12 @@
     "1a6b30badb691c99ca779e380edb7063938e470d1f71b4ebc2caf892e8422df4",
     "01333b87986fd9e48fb98be3780e03f858721ed53b3871acffe78cddbc2748c1",
     "6e8372986f92f2281f7ca49f8faf318b107983b8d41fac08c13df9002fb66b4c",
-    "d36e36cd8f4c946d0adf84b966aabffb847e95ed9cab7895b6132e412582c90a"
+    "d36e36cd8f4c946d0adf84b966aabffb847e95ed9cab7895b6132e412582c90a",
+    "ce0d7a77068cd1b3e1960f02266fe8a3e51db0a59dc3b16f420fcc9a21f01da7",
+    "a2eb26cd40fb67a781207ce2d7747d92afd7240a030ffa0761bdeb96f3d4b65c",
+    "6452f76d8882052b0caa15eb1238fc5009e9950fe55d5b3f49e13d7cf7220c07"
   ],
   "titles": [
-    "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
     "Here are our PS Plus Premium and Extra games for December",
     "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
     "A Colorful View from the International Space Station",
@@ -3736,7 +3738,8 @@
     "GPT-6.3 Astra",
     "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
     "Historical Wind Tunnel Gallery",
-    "‘Himalayas should be at the centre of Nepal’s overall economic development’"
+    "‘Himalayas should be at the centre of Nepal’s overall economic development’",
+    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
   ],
   "daily": {
     "2026-12-11": {
@@ -3747,11 +3750,11 @@
       "tech": 19,
       "nepal": 19,
       "business": 8,
-      "ai": 7
+      "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 183
+    "calls": 184
   }
 }
