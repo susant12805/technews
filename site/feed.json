@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T05:05:43.044322+00:00",
+  "updated": "2026-12-11T05:55:23.268501+00:00",
   "posts": [
+    {
+      "id": "d509c6c2d72b4a5f9e75bff4856815040d99eeccd511cebde2216569ed4bc591",
+      "created_at": "2026-12-11T05:55:23.268501+00:00",
+      "category": "science",
+      "headline": "Twin Tropical Cyclones Spin in Opposite Directions Over Indian Ocean",
+      "summary": "Tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images. The storms were separated by the equator.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&#038;h=1600&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d509c6c2d72b4a5f9e75bff4856815040d99eeccd511cebde2216569ed4bc591",
+      "headline_ne": "हिन्द महासागरमा जुम्ल्याहा ट्रिपिकल चक्रवातहरू विपरीत दिशामा घुमे",
+      "summary_ne": "उष्णकटिबंधीय चक्रवातहरू कानी र बर्ट्रार्ड हिन्द महासागरमा लगभग एक अर्काको ऐना जस्तै प्रतिबिम्ब बनेर घुमेका थिए। यी दुई आँधीहरू भूमध्यरेखाद्वारा छुट्टिएका थिए।",
+      "source_title": "Twin Cyclones, Opposite Spin",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dff4674b4927998c40bd164b6bdce2a9efe59f6172cac364c4977dd1595a5cff",
       "created_at": "2026-12-11T05:05:43.044322+00:00",
@@ -2425,22 +2441,6 @@
       "headline_ne": "४८ वर्षको उमेरमा निधन भएपछि ‘शिकागो मेड’द्वारा मार्लिन ब्यारेटप्रति श्रद्धाञ्जली",
       "summary_ne": "बुधवार ‘शिकागो मेड’ परिवारले मार्लिन ब्यारेट्सँगका पुराना स्मृतिहरूलाई स्मरण गरेको छ। आज रातिको एपिसोडको अन्त्यमा “गत वर्ष मैले तिमीलाई मेरो मुटु दिएँ…” भन्ने शीर्षक कार्डमार्फत “मार्लिन ब्यारेटको सम्झनामा” भनी उल्लेख गरिएको थियो। ब्यारेटको निधनपछि प्रसारित यो पहिलो एपिसोड हो।",
       "hot_since": "2026-12-10T14:30:32.587648+00:00"
-    },
-    {
-      "id": "00a6a41e3362bc4220d3d3bd02b3edbefed6773ff85dd93b4b873d69a387f6a6",
-      "created_at": "2026-12-10T03:50:35.534401+00:00",
-      "category": "nepal",
-      "headline": "Nepal to bat first after UAE elects to field",
-      "summary": "KATHMANDU: Nepal will bat first against the United Arab Emirates (UAE) in the ICC Men’s Cricket World Cup Qualifier Playoff after losing the toss at the Tribhuvan University International Cricket Ground in Kirtipur on Wednesday. UAE captain Rahul Chopra won the toss and elected…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/10/578690/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket-Nepal-UAE-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=00a6a41e3362bc4220d3d3bd02b3edbefed6773ff85dd93b4b873d69a387f6a6",
-      "source_title": "Nepal to bat first after UAE elects to field",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "यूएईले फिल्डिङ रोजेपछि नेपालले पहिले ब्याटिङ गर्ने",
-      "summary_ne": "काठमाडौँ: कीर्तिपुरस्थित त्रिवि अन्तर्राष्ट्रिय क्रिकेट मैदानमा बुधबार भएको आईसीसी पुरुष क्रिकेट विश्वकप लिग २ वा ग्लोबल क्वालिफायर प्लेअफ अन्तर्गतको खेलमा टस हारेर नेपालले युनाइटेड अरब इमिरेट्स (यूएई) विरुद्ध पहिले ब्याटिङ गर्ने भएको छ। यूएईका कप्तान राहुल चोपडाले टस जितेर..."
     }
   ]
 }
