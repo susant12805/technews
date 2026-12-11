@@ -3155,10 +3155,12 @@
     "97eca2b4e87b990845f63f29ea5a1648fa5a691b98de15733c16dbad82eeb92d",
     "fa3ddd3ac4fdcf83982486d9757f03ea576c0f36386eac74d431a6ecc19ac2bc",
     "dc2375790e15020b6d67ace9516b3e8b72870956eb64892b988b4c6d92d25a6e",
-    "b9382a098cc3bf6a4ce4f2c8bd65db7b148d11674939101e4bfc472e184bd153"
+    "b9382a098cc3bf6a4ce4f2c8bd65db7b148d11674939101e4bfc472e184bd153",
+    "3694788a963a4193960b5027a1fcec4947e8219fc8d7e1b7f63a2b7f61074569",
+    "1330b8885a8523f516383827259db260e058e8e4e23f3889a5ebd0904e614ba9",
+    "6f559a1bdd37637bb4db538692a56278a2e99dee61706bcb7415581b0b073ace"
   ],
   "titles": [
-    "Jim Cramer Had A Wild Meltdown Over Jensen Huang And Nvidia: ‘They Are Not Trying To Give You The Congressional Medal Of GPUs!’",
     "December 2026 Satellite Puzzler",
     "RSP chair, ministers discuss ordinances with president",
     "Nepal eases investment rules targeting infrastructure summit",
@@ -3457,7 +3459,8 @@
     "Should you always go to work socials?",
     "BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’",
     "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-    "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling"
+    "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "Xtreme Energy Drink partners with NepHop Nepal for hip-hop reality show ‘Hustle’"
   ],
   "daily": {
     "2026-12-11": {
@@ -3466,12 +3469,12 @@
       "gaming": 2,
       "science": 2,
       "tech": 2,
-      "nepal": 1,
+      "nepal": 2,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 11
+    "calls": 12
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T00:15:27.958721+00:00",
+  "updated": "2026-12-11T00:20:26.225130+00:00",
   "posts": [
+    {
+      "id": "3694788a963a4193960b5027a1fcec4947e8219fc8d7e1b7f63a2b7f61074569",
+      "created_at": "2026-12-11T00:20:26.225130+00:00",
+      "category": "nepal",
+      "headline": "Xtreme Energy Drink Partners with NepHop Nepal for 'Hustle'",
+      "summary": "Xtreme Energy Drink has partnered with NepHop Nepal to support the new hip-hop reality show 'Hustle'. Inspired by MTV Hustle, the program aims to provide a platform for aspiring rappers to showcase their talent.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/10/578783/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Hustle-by-NepHop-Nepal-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3694788a963a4193960b5027a1fcec4947e8219fc8d7e1b7f63a2b7f61074569",
+      "headline_ne": "एक्सट्रिम इनर्जी ड्रिंकले हिप-हप रियालिटी शो ‘हस्टल’ का लागि नेपहप नेपालसँग साझेदारी गर्‍यो",
+      "summary_ne": "एक्सट्रिम इनर्जी ड्रिंकले उदयीमान हिप-हप प्रतिभालाई प्रवर्द्धन गर्न र नेपालको हिप-हप संगीत क्षेत्रको वृद्धिमा सहयोग गर्न ‘हस्टल’ नामक नयाँ रियालिटी शोका लागि नेपहप नेपालसँग साझेदारी गरेको छ। भारतको लोकप्रिय रियालिटी शो एमटीभी हस्टलबाट प्रेरित यस कार्यक्रमले उदीयमान रैपरहरूलाई आफ्नो प्रतिभा प्रदर्शन गर्ने मञ्च प्रदान गर्ने लक्ष्य राखेको छ।",
+      "source_title": "Xtreme Energy Drink partners with NepHop Nepal for hip-hop reality show ‘Hustle’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b9382a098cc3bf6a4ce4f2c8bd65db7b148d11674939101e4bfc472e184bd153",
       "created_at": "2026-12-11T00:15:27.958721+00:00",
@@ -2409,23 +2425,6 @@
       "hot_since": "2026-12-10T00:15:28.746199+00:00",
       "headline_ne": "बिली म्याकफरल्यान्ड बिना नै २०२७ मा फायर फेस्टिभल फर्किने",
       "summary_ne": "नेटफ्लिक्सको डकुमेन्ट्रीबाट भाइरल भएका एन्डी किङ निर्माताको रूपमा फेरि जोडिएका छन्। बिली म्याकफरल्यान्ड बिना नै २०२७ मा फायर फेस्टिभल फर्किनेछ — एर्डी फु।"
-    },
-    {
-      "id": "dc248464b454064943b812770c40ccd2aa412f60f9fb4ec6186fdf369f9db88a",
-      "created_at": "2026-12-10T00:15:28.742892+00:00",
-      "category": "tech",
-      "headline": "Microsoft Updates Windows 11 Taskbar Search",
-      "summary": "माइक्रोसफ्टले प्रयोगकर्ताका गुनासाहरूलाई सम्बोधन गर्दै विन्डोज ११ को टास्कबार सर्चबाट वेबभ्यूटु (WebView2) शेल र प्रिभ्यू पेन हटाएको छ। यो अपडेटले सर्च फिचरको इन्टरफेसलाई सरल बनाएको छ।",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Windows_11_Search_update_blank-914x648.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=dc248464b454064943b812770c40ccd2aa412f60f9fb4ec6186fdf369f9db88a",
-      "source_title": "Microsoft finally addresses years of complaints about Windows Search",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-10T00:15:28.742892+00:00",
-      "headline_ne": "माइक्रोसफ्टले विन्डोज ११ टास्कबार सर्चमा गर्‍यो अपडेट",
-      "summary_ne": "माइक्रोसफ्टले प्रयोगकर्ताका गुनासाहरूलाई सम्बोधन गर्दै विन्डोज ११ को टास्कबार सर्चबाट वेबभ्यूटु (WebView2) शेल र प्रिभ्यू पेन हटाएको छ। यो अपडेटले सर्च फिचरको इन्टरफेसलाई सरल बनाएको छ।"
     }
   ]
 }
