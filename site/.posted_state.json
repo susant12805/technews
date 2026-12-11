@@ -3165,10 +3165,12 @@
     "c9f54deffb6a4231516a3128ac0cf97221ba28f87597a49d6c157b43e6a2961a",
     "b5d4e8f8fad73591dd81ba7cb2624246677afda879cf8a2257ce170becf7a320",
     "00645ae8ebd4cfcea7458bc76a207a1ab7f129c28464a5f5c7742f211216580e",
-    "9d9c40700d616ae649273070a073f2e6155cb27ad5d9714e7e94026339bb8588"
+    "9d9c40700d616ae649273070a073f2e6155cb27ad5d9714e7e94026339bb8588",
+    "8e79a6861aa347371f69228a0915303166294ab05b509603497a24c162e4be6d",
+    "4976b872d0fd04853931b7998542c8982551ece62d5c9860528aa5c035b8bfe8",
+    "011107cbb7b9664c006e680e1f862b5f111ef3eaed5a9ee4362d0ca8e69f9174"
   ],
   "titles": [
-    "December 2026 Satellite Puzzler",
     "RSP chair, ministers discuss ordinances with president",
     "Nepal eases investment rules targeting infrastructure summit",
     "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles",
@@ -3467,7 +3469,8 @@
     "BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’",
     "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
     "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "Xtreme Energy Drink partners with NepHop Nepal for hip-hop reality show ‘Hustle’"
+    "Xtreme Energy Drink partners with NepHop Nepal for hip-hop reality show ‘Hustle’",
+    "Nvidia’s stock gives back its Huang bump entirely"
   ],
   "daily": {
     "2026-12-11": {
@@ -3477,11 +3480,12 @@
       "science": 2,
       "tech": 2,
       "nepal": 2,
-      "business": 2
+      "business": 2,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 16
+    "calls": 17
   }
 }

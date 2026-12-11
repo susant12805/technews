@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T00:20:26.225130+00:00",
+  "updated": "2026-12-11T01:00:40.976744+00:00",
   "posts": [
+    {
+      "id": "011107cbb7b9664c006e680e1f862b5f111ef3eaed5a9ee4362d0ca8e69f9174",
+      "created_at": "2026-12-11T01:00:40.976744+00:00",
+      "category": "ai",
+      "headline": "Nvidia stock loses all gains following Jensen Huang's November event",
+      "summary": "नोभेम्बर २३ मा जेन्सेन हुआङको उपस्थितिकाış प्राप्त एनभिडियाको सेयर मूल्यले आफ्ना सबै लाभहरू लगभग गुमाएको छ। तीन साताभन्दा कम समयमै यो गिरावट आएको हो।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=011107cbb7b9664c006e680e1f862b5f111ef3eaed5a9ee4362d0ca8e69f9174",
+      "headline_ne": "जेन्सेन हुआङको कार्यक्रमपछि एनभिडियाको सेयरले सबै लाभ गुमायो",
+      "summary_ne": "नोभेम्बर २३ मा जेन्सेन हुआङको उपस्थितिका कारण प्राप्त एनभिडियाको सेयर मूल्यले आफ्ना सबै लाभहरू लगभग गुमाएको छ। तीन साताभन्दा कम समयमै यो गिरावट आएको हो।",
+      "source_title": "Nvidia’s stock gives back its Huang bump entirely",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3694788a963a4193960b5027a1fcec4947e8219fc8d7e1b7f63a2b7f61074569",
       "created_at": "2026-12-11T00:20:26.225130+00:00",
@@ -2416,23 +2432,6 @@
       "hot_since": "2026-12-10T00:15:28.747866+00:00",
       "headline_ne": "डଭिडको कारमा मृत भेटिएकी १४ वर्षीया बालिकाको परिवारले गायकविरुद्धको मुद्दा फिर्ता लिए",
       "summary_ne": "सेलेस्टे रिभास हर्नान्डेजका आमाबाबुले गायकविरुद्धको फौजदारी मुद्दामा मात्रै 'पूर्ण रूपमा ध्यान केन्द्रित' गर्न चाहेको बताएका छन्।"
-    },
-    {
-      "id": "a76e450c9406b6aca08e068e599e24af21c08177dbe69e52a44c179303302746",
-      "created_at": "2026-12-10T00:15:28.746199+00:00",
-      "category": "music",
-      "headline": "Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement",
-      "summary": "Andy King, the viral blowjob guy from the Netflix doc, is back on board as a producer. Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement Eddie Fu",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/fyre-fest-2027-fiji-no-billy-mcfarland.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a76e450c9406b6aca08e068e599e24af21c08177dbe69e52a44c179303302746",
-      "source_title": "Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-10T00:15:28.746199+00:00",
-      "headline_ne": "बिली म्याकफरल्यान्ड बिना नै २०२७ मा फायर फेस्टिभल फर्किने",
-      "summary_ne": "नेटफ्लिक्सको डकुमेन्ट्रीबाट भाइरल भएका एन्डी किङ निर्माताको रूपमा फेरि जोडिएका छन्। बिली म्याकफरल्यान्ड बिना नै २०२७ मा फायर फेस्टिभल फर्किनेछ — एर्डी फु।"
     }
   ]
 }
