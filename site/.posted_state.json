@@ -3179,10 +3179,13 @@
     "2f2294c7a403b140e3aa81b8cb513acb844f6222cb67cab385439a0305349f30",
     "dd389cbd0a2fa1406bae5232e4a05dfdbb993d0f347ec040ff0d0af56ddd431e",
     "278e1343a3588f22798467ad4c8af986ddff8192cc3021cdd104098728e4ef23",
-    "72372b591262a454b8da31c704d9dd885d6e7a954149c8e68085f8efe1cbfbfe"
+    "72372b591262a454b8da31c704d9dd885d6e7a954149c8e68085f8efe1cbfbfe",
+    "e02208c7105d66c77d59d390e370f9006ae7064c94a74bc06b94e68b0cdc864d",
+    "d290bf403a690070e978d7ec053fa1d11af314d4a6b45897ce2fc0a30ac9bbb6",
+    "d7bf83b8ec8fe955937db90ba57a06e1ad49a6cce9b111fb0e85ab09f95cdc20",
+    "06b3c0509192c322229ec7f0c8fbcaa41ae1f106c93de569fb5a67b1219925a0"
   ],
   "titles": [
-    "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
     "Anthropic restricts new Claude AI models over hacking fears",
     "Maggie Gyllenhaal Speaks Out on ‘The Bride’ Flop and the Director Who Texted Her After It Became a ‘Spectacular Financial Failure’ to Say: ‘You’re a Motherf—ing Director’",
     "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
@@ -3481,11 +3484,12 @@
     "Gadi Eisenkot sworn in as Israel’s 15th Prime Minister",
     "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
     "Don McLean’s Girlfriend Paris Dylan Mourns Musician’s Death: ‘My Rock, My Safe Space, My Best Friend’",
-    "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+    "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+    "Lady Gaga Set to Star in The Witcher 4 (The Video Game)"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 3,
+      "music": 4,
       "entertainment": 3,
       "gaming": 3,
       "science": 2,
@@ -3497,6 +3501,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 25
+    "calls": 26
   }
 }
