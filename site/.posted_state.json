@@ -3428,15 +3428,15 @@
     "509a09f02ddfa8fe3f9fceced6a2033c71ad27d977a7ad57ed6bfc0b07d44559",
     "3d5e43fc476f8332d2a2f9ff25d0c934c987832d9d4cd74906cb70b5faa5a9bf",
     "a0b5e9705f5de4b8acf02cbfd8c57c6e4b7e0a080d7fc7128cee516e7f12a1d4",
-    "d713724454a98d3377fc2db001fc2a73505dce3c8a3a7ae6448a8bc2ad001da5"
+    "d713724454a98d3377fc2db001fc2a73505dce3c8a3a7ae6448a8bc2ad001da5",
+    "d1308db72480c143537941f7b33c709df84844efbf7eaf5f0b6795fbb61da1cc",
+    "36d2ce406f333860a032716210dfdb570066c20dafe2903101ee68db8848081e",
+    "1a6b30badb691c99ca779e380edb7063938e470d1f71b4ebc2caf892e8422df4",
+    "01333b87986fd9e48fb98be3780e03f858721ed53b3871acffe78cddbc2748c1",
+    "6e8372986f92f2281f7ca49f8faf318b107983b8d41fac08c13df9002fb66b4c",
+    "d36e36cd8f4c946d0adf84b966aabffb847e95ed9cab7895b6132e412582c90a"
   ],
   "titles": [
-    "Sienna Spiro Is First Performer Confirmed for 2027 Brit Awards: ‘I’m Absolutely Thrilled!’",
-    "Opposition parties demand parliament session immediately after investment summit",
-    "Fruit fly maggots may be a vital part of wine-making",
-    "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
-    "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-    "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
     "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
     "Here are our PS Plus Premium and Extra games for December",
     "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
@@ -3730,22 +3730,28 @@
     "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
     "Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year",
     "Basic Object Motion",
-    "Introducing GPT‑6.3 Astra"
+    "Introducing GPT‑6.3 Astra",
+    "‘Werwulf’ Artisans on Creating a Bleak and Emotional 13th-Century World and Music Score for Robert Eggers",
+    "Gotye Sues Doechii Over “Anxiety”",
+    "GPT-6.3 Astra",
+    "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
+    "Historical Wind Tunnel Gallery",
+    "‘Himalayas should be at the centre of Nepal’s overall economic development’"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 18,
-      "entertainment": 18,
-      "gaming": 18,
-      "science": 18,
-      "tech": 18,
-      "nepal": 18,
+      "music": 19,
+      "entertainment": 19,
+      "gaming": 19,
+      "science": 19,
+      "tech": 19,
+      "nepal": 19,
       "business": 8,
       "ai": 7
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 180
+    "calls": 181
   }
 }
