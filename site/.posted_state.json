@@ -3444,15 +3444,16 @@
     "2cdb024fd8d32e189a57b58ea73746a811b15fc817ae1023ad23b6e9facb9e10",
     "dccad3bb41f635314d62ba6dfa41f199868db02dc85d190eaec0ed3a8fb45004",
     "27f4c2a978b7c78c933f3e0bd004e637d3c42f301cb0f12ec009883400358903",
-    "d3d12ce9908fa365c220fe84e8161aed6ac4088f18c047817c7251083f63fdc9"
+    "d3d12ce9908fa365c220fe84e8161aed6ac4088f18c047817c7251083f63fdc9",
+    "8d064a9a9ba6330eb5f5908e08b0a9816f331a12e765412cf1d017b27cbd4079",
+    "88c712076aea5ae158db21124269b208b268c94332a7bb3e6d00f6a4d994e458",
+    "1ec835e90f0997764e0d6f0d83699fdd5f66ee9b8d42d72e51cf66139a2ae4f1",
+    "7b4bc58727c13eef2a445efebf189d7d8a6454f8f05c389f565b80640ad3af45",
+    "4efd965fccff6c9cabc4285b9aed694ecc2fc5b578e74df24e804c97cc715beb",
+    "07785aad337902bcdd6459420bd88b7f02dd7c3008cb00134b74cf576489660f",
+    "147c1904bd16cb1b697225606ed4ce56e442a0fcc6d8098ae6255cfada722227"
   ],
   "titles": [
-    "‘I’m Proudest of the Emotional Candor’: Morgan Neville Talks Going Deep With Paul McCartney for ‘Man on the Run’ Doc",
-    "A Colorful View from the International Space Station",
-    "Pakistan media lives in foreign affairs bubble, sidelines domestic issues",
-    "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "AI’s Jevons paradox may be losing steam",
-    "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "Ebon Moss-Bachrach Joins ‘The Corrections’ Series at Netflix",
     "Dazzling Decorations Habitat Dex list for Pokémon Pokopia DLC",
     "Google will spin up quantum computer at MIT in 2028",
@@ -3746,22 +3747,28 @@
     "Historical Wind Tunnel Gallery",
     "‘Himalayas should be at the centre of Nepal’s overall economic development’",
     "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "Ryanair reports data breach, affecting half a million passengers"
+    "Ryanair reports data breach, affecting half a million passengers",
+    "‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’",
+    "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
+    "Ars is looking to hire a senior AI reporter—apply if that's you!",
+    "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
+    "Free Fall without Air Resistance",
+    "NC President Gagan Thapa forms disciplinary committee amid parallel convention row"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 19,
-      "entertainment": 19,
-      "gaming": 19,
-      "science": 19,
-      "tech": 19,
-      "nepal": 19,
+      "music": 20,
+      "entertainment": 20,
+      "gaming": 20,
+      "science": 20,
+      "tech": 20,
+      "nepal": 20,
       "business": 9,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 190
+    "calls": 191
   }
 }
