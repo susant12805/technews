@@ -3185,13 +3185,15 @@
     "d7bf83b8ec8fe955937db90ba57a06e1ad49a6cce9b111fb0e85ab09f95cdc20",
     "06b3c0509192c322229ec7f0c8fbcaa41ae1f106c93de569fb5a67b1219925a0",
     "3987e2ce32e269e07e02348e96eb723ce475e4b04c97891b80255449b7daec14",
-    "031d4df4c0253964a8962ca17e44621b33968e409be6cd34e56775830fecc776"
+    "031d4df4c0253964a8962ca17e44621b33968e409be6cd34e56775830fecc776",
+    "f5de4ff8fac3324484188f3a9541574dec7e34bf3e38e2d1e145a081a53735a6",
+    "b8966fb961926374cef7a6a3cf022bbee3f4fd43e331c491f59e1b9cda514157",
+    "26b4c08d9bca874f54790c5ce3d3ff60a9b1e0383ca5bbe280635885bb7a5ae3",
+    "9ae3c4655869b60ce07a778cc1035054223bb74870d4f26517fd074f1d2fa4f5",
+    "91b66e654533e65259eb28d8620075d5f8c110203ddee2f5cd283c3280f6cd48",
+    "a894a8967ae817681e2b1c2fe6da80ccc12ba8d695bc7e1ced4fe59126af22ce"
   ],
   "titles": [
-    "Anthropic restricts new Claude AI models over hacking fears",
-    "Maggie Gyllenhaal Speaks Out on ‘The Bride’ Flop and the Director Who Texted Her After It Became a ‘Spectacular Financial Failure’ to Say: ‘You’re a Motherf—ing Director’",
-    "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
-    "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
     "10th National Games: Buddhi Bahadur Tamang, Usha Khanal claim ITT gold",
     "A$AP Rocky Earns First Diamond Single for ‘F**kin’ Problems’ With Drake, 2 Chainz & Kendrick Lamar",
     "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
@@ -3487,22 +3489,26 @@
     "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
     "Don McLean’s Girlfriend Paris Dylan Mourns Musician’s Death: ‘My Rock, My Safe Space, My Best Friend’",
     "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-    "Lady Gaga Set to Star in The Witcher 4 (The Video Game)"
+    "Lady Gaga Set to Star in The Witcher 4 (The Video Game)",
+    "‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
+    "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
+    "10th National Games: Nepal Police Club wins four table tennis gold medals",
+    "Google’s new Gemini transcription models are built right into the app"
   ],
   "daily": {
     "2026-12-11": {
       "music": 4,
-      "entertainment": 3,
-      "gaming": 3,
+      "entertainment": 4,
+      "gaming": 4,
       "science": 2,
-      "tech": 3,
-      "nepal": 3,
+      "tech": 4,
+      "nepal": 4,
       "business": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 30
+    "calls": 31
   }
 }
