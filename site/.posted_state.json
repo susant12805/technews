@@ -3296,11 +3296,11 @@
     "8db163875ef76b14efa34f6d4f82bbadf7ff98acc8357002a838d8f4ebc07f72",
     "b54dc0fcbc9ac8d22d8341f55f5c02bfdec48d695dcbeefad516b56ce5546eeb",
     "88df4e14ba9fefb445e926f2d56fb64c8c73bb76282a8252d22e06db1f05966e",
-    "2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd"
+    "2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd",
+    "b63372badf6926ecfa93044c1325684ee389a89ef768ad379230b00c03b5aa39",
+    "a1a3354677f62343112c9f5389350a731308869396a33756467e1b79c415956f"
   ],
   "titles": [
-    "Two arrested after ruckus at Shekhar Koirala’s contact office",
-    "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
     "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
     "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation",
     "Govt committed to curbing corruption: OPMCM",
@@ -3598,7 +3598,9 @@
     "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
     "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
     "Eamonn Holmes death like losing a member of my family, says Hunniford",
-    "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream"
+    "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
+    "Pretraining data can play a large role in misalignment",
+    "NHS contract with Palantir to cost three times original estimate"
   ],
   "daily": {
     "2026-12-11": {
@@ -3606,14 +3608,14 @@
       "entertainment": 12,
       "gaming": 12,
       "science": 9,
-      "tech": 9,
+      "tech": 10,
       "nepal": 12,
-      "business": 6,
+      "business": 7,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 114
+    "calls": 115
   }
 }

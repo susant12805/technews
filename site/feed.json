@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-11T12:15:26.363540+00:00",
+  "updated": "2026-12-11T12:45:40.946820+00:00",
   "posts": [
+    {
+      "id": "a1a3354677f62343112c9f5389350a731308869396a33756467e1b79c415956f",
+      "created_at": "2026-12-11T12:45:40.946820+00:00",
+      "category": "business",
+      "headline": "NHS contract with Palantir to cost three times original estimate",
+      "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6459/live/b936a460-f554-11f1-a3b0-edb0cfb0b68a.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a1a3354677f62343112c9f5389350a731308869396a33756467e1b79c415956f",
+      "source_title": "NHS contract with Palantir to cost three times original estimate",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "b63372badf6926ecfa93044c1325684ee389a89ef768ad379230b00c03b5aa39",
+      "created_at": "2026-12-11T12:45:40.926920+00:00",
+      "category": "tech",
+      "headline": "Pretraining data can play a large role in misalignment",
+      "summary": "https://alignment.anthropic.com/2026/pretraining-misalignment/ https://news.ycombinator.com/item?id=50847451",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "image": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b63372badf6926ecfa93044c1325684ee389a89ef768ad379230b00c03b5aa39",
+      "source_title": "Pretraining data can play a large role in misalignment",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-11T12:45:40.926920+00:00"
+    },
     {
       "id": "2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd",
       "created_at": "2026-12-11T12:15:26.363540+00:00",
@@ -2427,38 +2456,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-10T12:15:36.468276+00:00"
-    },
-    {
-      "id": "5a3b949686d7daca78758fed8eb2efd800682073e8ea47c7823ebe8f8efe63ba",
-      "created_at": "2026-12-10T12:00:46.719406+00:00",
-      "category": "science",
-      "headline": "New Scientist Highlights Remarkable Astronomy and Space Photography of 2026",
-      "summary": "२०२६ का उत्कृष्ट खगोलीय तस्बिरहरूमा चन्द्रमा पछाडि पृथ्वी अस्ताएको दृश्य, चम्किलो सूर्य ग्रहण र सूर्यको नजिकबाट खिचिएको आकर्षक तस्बिर समावेश छन्। यी उत्कृष्ट तस्बिरहरू अन्तरिक्ष विज्ञानका वर्षका प्रमुख फोटोग्राफिक क्षणहरू हुन्।",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322655690.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5a3b949686d7daca78758fed8eb2efd800682073e8ea47c7823ebe8f8efe63ba",
-      "source_title": "The most amazing space photos of 2026",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "न्यु साइन्टिस्टद्वारा २०२६ का उत्कृष्ट खगोलीय तथा अन्तरिक्ष तस्बिरहरूको सार्वजनिक",
-      "summary_ne": "२०२६ का उत्कृष्ट खगोलीय तस्बिरहरूमा चन्द्रमा पछाडि पृथ्वी अस्ताएको दृश्य, चम्किलो सूर्य ग्रहण र सूर्यको नजिकबाट खिचिएको आकर्षक तस्बिर समावेश छन्। यी उत्कृष्ट तस्बिरहरू अन्तरिक्ष विज्ञानका वर्षका प्रमुख फोटोग्राफिक क्षणहरू हुन्।"
-    },
-    {
-      "id": "14c8af52ee51891c6a9b39f17479a849eecdff0ca518055d6a59883b3e19ad35",
-      "created_at": "2026-12-10T11:35:21.793374+00:00",
-      "category": "science",
-      "headline": "Older people who socialise with children live longer – even if they’re not relatives",
-      "summary": "Interacting with children seems to improve our longevity, perhaps by encouraging physical activity or by being cognitively stimulating",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603706-older-people-who-socialise-with-children-live-longer-even-if-theyre-not-relatives/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323725785.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=14c8af52ee51891c6a9b39f17479a849eecdff0ca518055d6a59883b3e19ad35",
-      "source_title": "Older people who socialise with children live longer – even if they’re not relatives",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बालबालिकासँग घुलमिल हुने वृद्धवृद्धाको आयु लामो हुन्छ– चाहे तिनीहरू नातेदार नै नहून्",
-      "summary_ne": "बालबालिकासँगको अन्तरक्रियाले हाम्रो आयु बढाउन मद्दत गर्ने देखिन्छ, सम्भवतः यसले शारीरिक रूपमा सक्रिय रहन प्रेरित गरेर वा बौद्धिक रूपमा उत्तेजित गराएर।"
     }
   ]
 }
