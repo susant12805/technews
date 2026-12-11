@@ -3253,7 +3253,8 @@
     "614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb",
     "aa34628d7840f8b12eda30cf697cb7463db6ab6f74c82d11b100a918e5354b06",
     "93dd9503e3edf3854cf6335dabf624dd06e1c1cc3be2df42bb9f28250b7ada00",
-    "1b562a92c0524c39ebbaad82040e1bc5e7ec291dc66c4db6d02c37cd5a6c81ec"
+    "1b562a92c0524c39ebbaad82040e1bc5e7ec291dc66c4db6d02c37cd5a6c81ec",
+    "522699c57b0f6dd9c61a465ce894d7d6bc15025479b1616fcdb646d5f9c115a0"
   ],
   "titles": [
     "Anneal – Formal verification for Rust programs in Lean 4",
@@ -3571,6 +3572,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 77
+    "calls": 78
   }
 }
