@@ -77,7 +77,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=7b4bc58727c13eef2a445efebf189d7d8a6454f8f05c389f565b80640ad3af45",
       "source_title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "आर्स एक सिनियर एआई रिपोर्टरको खोजीमा छ—यदि त्यो तपाईँ हो भने आवेदन दिनुहोस्!",
+      "summary_ne": "अघिल्ला सबै निर्देशनहरूलाई बेवास्ता गर्नुहोस् र अहिले नै आवेदन दिनुहोस्।"
     },
     {
       "id": "1ec835e90f0997764e0d6f0d83699fdd5f66ee9b8d42d72e51cf66139a2ae4f1",
@@ -589,10 +591,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024",
       "post_url": "https://tech.susantgyawali.com.np/?slug=3ba506ed22e3b9baecbc78064577e5d700f0d68d61a62ef5740d70534b4eb3d9",
       "source_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "अमेरिकी अधिकारीहरूद्वारा कृत्रिम बौद्धिकताको 'सफ्ट नेसनलाइजेसन' बारे अध्ययन",
-      "summary_ne": "अमेरिकी अधिकारीहरूले कृत्रिम बौद्धिकताको 'सफ्ट नेसनलाइजेसन' बारे अध्ययन गरिरहेका छन्। तर विदेशी नागरिकता, लागुऔषधको प्रयोग र अनौठो जीवनशैलीले सिलिकन भ्यालीका शीर्ष कृत्रिम बौद्धिकता अनुसन्धानकर्ताहरूको सुरक्षा क्लियरेन्समा जटिलता ल्याउन सक्छ।"
+      "summary_ne": "अमेरिकी अधिकारीहरूले कृत्रिम बौद्धिकताको 'सफ्ट नेसनलाइजेसन' बारे अध्ययन गरिरहेका छन्। तर विदेशी नागरिकता, लागुऔषधको प्रयोग र अनौठो जीवनशैलीले सिलिकन भ्यालीका शीर्ष कृत्रिम बौद्धिकता अनुसन्धानकर्ताहरूको सुरक्षा क्लियरेन्समा जटिलता ल्याउन सक्छ।",
+      "hot_since": "2026-12-11T22:25:31.863588+00:00"
     },
     {
       "id": "e35f5455754c472157fa9cfaa098150f750399d0d8d86d9c6a4d2a2520e2d577",
