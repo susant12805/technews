@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-11T07:25:32.693014+00:00",
+  "updated": "2026-12-11T07:45:32.083396+00:00",
   "posts": [
+    {
+      "id": "614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb",
+      "created_at": "2026-12-11T07:45:32.083396+00:00",
+      "category": "ai",
+      "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb",
+      "source_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "29e3d816a63d379e926d54d06df379534dc265ee0b8fd22bfc99179fefcea92f",
       "created_at": "2026-12-11T07:25:32.693014+00:00",
@@ -2428,23 +2442,6 @@
       "hot": false,
       "headline_ne": "म्युजिकेयर्सले टुरिङ पेसाकर्मीहरूको स्वास्थ्य र कल्याणलाई सहयोग गर्न कार्यक्रम विस्तार गर्‍यो",
       "summary_ne": "इर्विङ एजोफ, मार्टी होम र कोरान क्यापशाको नेतृत्वमा रहेको सल्लाहकार समूहद्वारा \"रेजिलियन्स अन द रोड\" पहल निर्देशित छ।"
-    },
-    {
-      "id": "d2719e52b43a74db94e370cbd390f0e2f94574b0e985c3554ae693564006f8b8",
-      "created_at": "2026-12-10T06:15:36.038975+00:00",
-      "category": "tech",
-      "headline": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-      "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time. The new Baseus Security V2 Pro Dash Cam 4K the company announced today offers similar functionality using a…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/baseus1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d2719e52b43a74db94e370cbd390f0e2f94574b0e985c3554ae693564006f8b8",
-      "source_title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "बेसेसको सोलारबाट चल्ने ड्यास क्यामले पार्किङ गरेको गाडीको दुई सातासम्म भित्री र बाहिरी निगरानी गर्ने",
-      "summary_ne": "गत वर्ष बेसेसले गाडी पार्किङ गरेर लामो समयसम्म छाड्दा बाहिरी घटनाहरू रेकर्ड गर्न डिजाइन गरिएको ड्यास क्याम सार्वजनिक गरेको थियो। कम्पनीले आज घोषणा गरेको नयाँ बेसेस सेक्युरिटी भिटु प्रो ड्यास क्याम फोरकेले...",
-      "hot_since": "2026-12-10T09:50:27.800910+00:00"
     }
   ]
 }
