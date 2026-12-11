@@ -3214,7 +3214,8 @@
     "bc5548a956c1c11d845bcd3caa68aedc96383e96afdbbacdde9f8c442c10403b",
     "1a3643620c0c5f4dffb9dd51ed57526f645d2b1884fd1923ed040796cbb412b0",
     "620ee95be81bea3a3ae7604091ab3ec8e6c7b0bd7fb93c0a358ad390f49229f0",
-    "dff4674b4927998c40bd164b6bdce2a9efe59f6172cac364c4977dd1595a5cff"
+    "dff4674b4927998c40bd164b6bdce2a9efe59f6172cac364c4977dd1595a5cff",
+    "ff4a5221e469d500d0599bb79f542f576ad1895c01c76ed600b8cac20a3e6b25"
   ],
   "titles": [
     "Ferrari boss says controversial EV was launched in wrong colour",
@@ -3532,6 +3533,6 @@
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 51
+    "calls": 52
   }
 }
