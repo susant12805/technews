@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-11T11:10:32.102483+00:00",
+  "updated": "2026-12-11T11:30:35.196808+00:00",
   "posts": [
+    {
+      "id": "9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
+      "created_at": "2026-12-11T11:30:35.196808+00:00",
+      "category": "business",
+      "headline": "MPs Warn Over £9bn Unrecovered Covid Fraud",
+      "summary": "Members of Parliament have warned that more than £9 billion lost to Covid fraud is still waiting to be recovered. They are now calling for a full investigation into allegations of corruption and favouritism regarding procurement contracts.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
+      "headline_ne": "कोभिड धोखाधडीमा हराएको ९ अर्बभन्दा बढी रकम अझै उठ्न बाँकी: सांसदहरू",
+      "summary_ne": "सांसदहरूले कोभिड धोखाधडीका कारण गुमेको ९ अर्ब पाउन्डभन्दा बढी रकम अझै उठ्न बाँकी रहेको चेतावनी दिएका छन्। उनीहरूले खरिद ठेक्काहरूमा भ्रष्टाचार र पक्षपातको दाबीबारे पूर्ण छानबिन गर्न माग गरेका छन्।",
+      "source_title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
       "created_at": "2026-12-11T11:10:32.102483+00:00",
@@ -2440,23 +2456,6 @@
       "hot_since": "2026-12-10T11:05:36.447187+00:00",
       "headline_ne": "एनभिडियाले सबै जिफोर्स आरटीएक्स जीपीयूमा लेटेन्सी घटाउन अन्ततः रिफ्लेक्स २ सार्वजनिक गर्‍यो",
       "summary_ne": "एनभिडियाले आफ्नो नयाँ लेटेन्सी घटाउने प्रविधि ‘रिफ्लेक्स २’ पहिलो पटक घोषणा गरेको करिब दुई वर्षपछि अन्ततः सार्वजनिक गर्दैछ। मल्टिप्लेयर र एकल-खेलाडी गेमहरूमा लेटेन्सी घटाउने मूल रिफ्लेक्स प्रविधिलाई २०० भन्दा बढी गेमहरूले पहिले नै समर्थन गरे पनि, रिफ्लेक्स २ भने..."
-    },
-    {
-      "id": "dec7987b1f753e6ad7e89807bbdd9c082a05546dca0e0d740a2f17637283d79a",
-      "created_at": "2026-12-10T11:05:36.445212+00:00",
-      "category": "gaming",
-      "headline": "Star Wars: Knights of the Old Republic Remake Trailer Leaks",
-      "summary": "माइक्रोसफ्टले गल्तीवश एक्सबक्स स्टोरमा नाइट्स अफ द ओल्ड रिपब्लिक रिमेकको सूची सार्वजनिक गरेको छ। यो गल्तीले खेलको नयाँ ट्रेलर र थप विवरणहरू खुलासा गरेको छ।",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/kotor-star-wars-knights-of-the-old-republic-remake-trailer-leak/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16007894/malak_kotor.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=dec7987b1f753e6ad7e89807bbdd9c082a05546dca0e0d740a2f17637283d79a",
-      "source_title": "Star Wars: Knights of the Old Republic Remake Trailer Leaks, Revealing a Key Detail",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-10T11:05:36.445212+00:00",
-      "headline_ne": "स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेकको ट्रेलर चुहावट",
-      "summary_ne": "माइक्रोसफ्टले गल्तीवश एक्सबक्स स्टोरमा नाइट्स अफ द ओल्ड रिपब्लिक रिमेकको सूची सार्वजनिक गरेको छ। यो गल्तीले खेलको नयाँ ट्रेलर र थप विवरणहरू खुलासा गरेको छ।"
     }
   ]
 }

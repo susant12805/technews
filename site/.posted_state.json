@@ -3285,10 +3285,11 @@
     "6e10c3b1ad5126bc0f4148f086c18761c5fa6e5869770a076339cecd43d3c929",
     "b696965665a8f7d547bac9cc1a8a095d5989ce0d638c70b80890cf43d3e878e7",
     "8a7adf472a16028189963854fd36d5444306eb6e27f97c5a9cc0ca192398aba5",
-    "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f"
+    "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
+    "9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
+    "116b7ac17e9c3fdd5b814c54d6e57ce4e10dc67def013fef55ee2d3f9b7dfd86"
   ],
   "titles": [
-    "BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online",
     "L&G confirms it will lose more than 300 staff",
     "Oof, tech really got expensive this year",
     "New York governor says she made ‘over 500’ reforms with the help of AI",
@@ -3587,7 +3588,8 @@
     "Nepal improves Global Hunger Index standings",
     "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
     "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
-    "The passport data of world leaders was exposed by flaws in border systems"
+    "The passport data of world leaders was exposed by flaws in border systems",
+    "More than £9bn lost to Covid fraud still to be recovered, MPs warn"
   ],
   "daily": {
     "2026-12-11": {
@@ -3597,12 +3599,12 @@
       "science": 9,
       "tech": 8,
       "nepal": 11,
-      "business": 5,
+      "business": 6,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 104
+    "calls": 105
   }
 }
