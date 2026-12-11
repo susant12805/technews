@@ -3257,13 +3257,14 @@
     "522699c57b0f6dd9c61a465ce894d7d6bc15025479b1616fcdb646d5f9c115a0",
     "97bac3bfa563549ab81facc6da9e96f608bce258cf42f67ac798fc7f60682dfe",
     "ff99b9b35d81deadd2ba46e00e13d6fb8c4958c5a9a54e60f688fe5f90e6d580",
-    "939628dde2afaf5e90f193141fc8ee312a6efac9a0aa7e2e94386cac15495027"
+    "939628dde2afaf5e90f193141fc8ee312a6efac9a0aa7e2e94386cac15495027",
+    "f4e6bb080cea5f0b5a76861297778959dfa179baaa169f9dec2359e85d95c3aa",
+    "45298932fe9702ac5501c3816e8d1c1cb52740f2d7911e0f67f231d693fb24ed",
+    "db08036cc4c72488623bf70349d39f97dc79092c4396ff1fe17f2ca3c1e2a7bc",
+    "a96ec7ee5bf9c6a4ca1065f01aa76f179ea9a59f6126932588744ab6734565c7",
+    "019c96289fbc2a809386fc86ef11cf8bab7635c674c694c7d31e113472edba8c"
   ],
   "titles": [
-    "Anneal – Formal verification for Rust programs in Lean 4",
-    "UN chief urges countries to step up efforts to prevent genocide",
-    "There is growing evidence that the AMOC is already weakening",
-    "Is It Just Me Or Does The Fallout Shelter Reality Show Look Kinda Scripted?",
     "Tom Morello Responds to Ridicule Over “I Am Not Yours to Command” Video",
     "JCB boss called before MPs over claims its diggers are being sold to Russia",
     "Senator John Kennedy Thought ‘SNL’ Impersonation “Was Fine” But Would’ve Preferred Brad Pitt, Denzel Washington Or Jeff Bridges",
@@ -3559,22 +3560,26 @@
     "Temporary housing construction begins for Budhi Gandaki flood-displaced families",
     "FromSoftware Reveals ‘Largest’ Armored Core Ever With Co-Op In A Trailer That Goes So Hard",
     "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’",
-    "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+    "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "Nepal and Australia discuss ways to strengthen bilateral cooperation",
+    "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
+    "25 Years Later, Tom Cruise’s Strangest Sci-Fi Thriller Still Feels Like a Fever Dream",
+    "2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade"
   ],
   "daily": {
     "2026-12-11": {
-      "music": 8,
-      "entertainment": 8,
-      "gaming": 8,
+      "music": 9,
+      "entertainment": 9,
+      "gaming": 9,
       "science": 5,
       "tech": 5,
-      "nepal": 8,
+      "nepal": 9,
       "business": 5,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-11",
-    "calls": 80
+    "calls": 81
   }
 }
