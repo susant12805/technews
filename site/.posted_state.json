@@ -3533,7 +3533,9 @@
     "f4d134a368ded5719432043e490fc2d5107aed23fa23b6caccd1c5928f32608b",
     "b9607d8d5cb242be04a1c3ea470e8de9564fd681a2a9e2626a5c2b351e71c43a",
     "ddf42f6602af5c5f39a61593ef73d37852a019cbb7cef6b07aab8bb1e7af4a62",
-    "42167409d519f2dbb1edcee3d78bb48ca3c9562325d10d02c9a4dbd681fe0805"
+    "42167409d519f2dbb1edcee3d78bb48ca3c9562325d10d02c9a4dbd681fe0805",
+    "e03642c0e30006854bd791be00e8755d7dd83b11c02a62b094969c8131baaf1d",
+    "8b1840ca10ec03a5319e5ed4917014f2ab7dc6937873ed77734698f0d5572cd7"
   ],
   "titles": [
     "10 Most Iconic Green Cards in Magic: The Gathering History",
@@ -3850,6 +3852,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 56
+    "calls": 57
   }
 }
