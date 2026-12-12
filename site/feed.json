@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T16:40:29.040360+00:00",
+  "updated": "2026-12-12T16:50:26.116399+00:00",
   "posts": [
+    {
+      "id": "beef818b234b4d6ae321e922aaea8776decf848caf56094670101c18f5341921",
+      "created_at": "2026-12-12T16:50:26.116399+00:00",
+      "category": "music",
+      "headline": "Al Leong, Hollywood's Notable 1980s Villain Actor, Dies at 74",
+      "summary": "डाइ हार्ड, लिथल वेपन र बिल एन्ड टेड्स एक्सिलेन्ट एडभेन्चरजस्ता चलचित्रहरूमा खलनायकको भूमिकाका लागि परिचित अभिनेता एल लिओङको ७४ वर्षको उमेरमा निधन भएको छ।",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/al-leong-hollywood-bad-guy-dead/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Al-Leong.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=beef818b234b4d6ae321e922aaea8776decf848caf56094670101c18f5341921",
+      "source_title": "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "0346d22e01bced7c5bd093d08bef306c1729ad49cb5ca76bcc4a4eb68e232543",
       "created_at": "2026-12-12T16:40:29.040360+00:00",
@@ -2417,22 +2431,6 @@
       "hot": false,
       "headline_ne": "जस्टिसले द वीकएन्ड र डीजोसँग मिलेर 'ग्रान्ड थेफ्ट अटो VI' को ओरिजिनल स्कोर एल्बम सार्वजनिक गरे: सुन्नुहोस्",
       "summary_ne": "फ्रेन्च इलेक्ट्रोनिक जोडीको पहिलो भिडियो गेम स्कोरमा जम्मा ५० भन्दा बढी ट्र्याकहरू रहेका छन्। जस्टिसले द वीकएन्ड र डीजोसँग मिलेर 'ग्रान्ड थेफ्ट अटो VI' को ओरिजिनल स्कोर एल्बम सार्वजनिक गरे: सुन्नुहोस् - करण सिंह"
-    },
-    {
-      "id": "b696965665a8f7d547bac9cc1a8a095d5989ce0d638c70b80890cf43d3e878e7",
-      "created_at": "2026-12-11T11:05:32.085767+00:00",
-      "category": "gaming",
-      "headline": "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
-      "summary": "Osgood Perkins’ Longlegs is now streaming on Netflix. Maika Monroe plays an FBI agent hunting an elusive serial killer played by Nicolas Cage.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/longlegs-streaming-netflix-nicolas-cage/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/longlegs-nic-cage.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b696965665a8f7d547bac9cc1a8a095d5989ce0d638c70b80890cf43d3e878e7",
-      "source_title": "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "निक केजको डरलाग्दो 'साइलेन्स अफ द ल्याम्ब्स' शैलीको चलचित्र नेटफ्लिक्समा रिलिज",
-      "summary_ne": "ओसगुड पर्किन्सको 'लंगलेग्स' अहिले नेटफ्लिक्समा स्ट्रिम भइरहेको छ। माइका मोनरोले एक मायावी सिरियल किलरको खोजी गरिरहेकी एफबीआई ९FBI० एजेन्टको भूमिका निभाएकी छिन्, जसमा निकोलस केज सिरियल किलरको रूपमा देखिएका छन्।"
     }
   ]
 }
