@@ -3670,7 +3670,8 @@
     "94988bb7321cba16611884f067580ee6e3f81371ec6a9cfdf6388d0923ace522",
     "a934bae8d37b76c9166e3b1f64eaa43405a155b0fb55a896953302e2ce9e30ac",
     "077f870833f8a53df5caf6e0270cde54f47a6f873d2e77c8d4abc1c12ed80b15",
-    "6cdfccfe5e211bc722cc040208d1d0b8ca8a3adf5e20c8bfb66e8f99e64df017"
+    "6cdfccfe5e211bc722cc040208d1d0b8ca8a3adf5e20c8bfb66e8f99e64df017",
+    "af13dc328db620be7a00294c6172cc927b810a607809090be39e444427feda13"
   ],
   "titles": [
     "Striking Locations From ‘Fjord’ & ‘Outer Banks’ Among EUFCN Awards Finalists",
@@ -3988,6 +3989,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 169
+    "calls": 170
   }
 }
