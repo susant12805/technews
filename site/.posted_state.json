@@ -3498,15 +3498,16 @@
     "30b40f678208bf735e6fe9f60147b59ff5100e0ba0faf2095668cb6a76bc8831",
     "dbad8821f6b15b40ee3298fa75b8bc98c7e873097bf5f6f6f7bdb32e62fdfd7b",
     "7d4d97097b6d27aa39a023d335338e0a9d766e0a9ca0d9ed0300baaf02c5a3dd",
-    "2ae4826d00590771b7d6e73904213cb0f35906ece685b3353a2c33ccecf38973"
+    "2ae4826d00590771b7d6e73904213cb0f35906ece685b3353a2c33ccecf38973",
+    "e06d43cd7ff9f92df3e295f2053803848f1654cdbb4cebac71e20f4cfbe5e8bd",
+    "0377ef84a0e9eaf74531d45de1ef2c6596358dba8451da9f3334f4da12d2606c",
+    "09df813692247c5c40e32515cd930f0ac400b1a5bed2c601b92b9d10c77d23c7",
+    "ae4572147281bbf55568b4ce1fed6bd2aba4e196034f2f6f82ad934e797b5d38",
+    "3f02e4285d62e687bdc91741b88c1061707961b27ea49d59959ce19f1e055524",
+    "e9094e566eafe581db03b8a8b218286af59c8d883bfcb4d6e679231ab1ad9cc9",
+    "44b467047ef621f4b5d13ef681ce63ae56ae950469f848c2e659c2b2b3ca5e49"
   ],
   "titles": [
-    "Anthropic tries to block Claude from being used to crack security systems",
-    "Ellie Goulding Discontinues Lawsuit Against Former Managers",
-    "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
-    "Deuba-led NC faction to begin voting for central leadership today",
-    "NASA Awards Moon Base Transportation Engineering Support Contract",
-    "More teetotallers, more trade wars - the woes facing California's wine industry",
     "Microsoft finally addresses years of complaints about Windows Search",
     "Fyre Fest Returning in 2027 Without Billy McFarland’s Involvement",
     "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
@@ -3800,21 +3801,27 @@
     "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season",
     "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
     "Clair Obscur: Expedition 33 Fan Just Discovered Something Wild Hidden In A New Teaser",
-    "Aircraft Translations"
+    "Aircraft Translations",
+    "Pokémon Go December Community Weekend 2026 event guide",
+    "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "Nepal take on Jersey today; batting performance remains key challenge",
+    "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
+    "Government Shutdown Averted With Senate Vote, But Film Incentive Likely Will Have To Wait Until Next Congress",
+    "Airplane Parts and Function"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 3,
-      "entertainment": 3,
-      "music": 3,
-      "tech": 3,
-      "science": 3,
-      "nepal": 3,
+      "gaming": 4,
+      "entertainment": 4,
+      "music": 4,
+      "tech": 4,
+      "science": 4,
+      "nepal": 4,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 30
+    "calls": 31
   }
 }
