@@ -3544,7 +3544,9 @@
     "34648805b1fd16c2fcbfde1f13daefb60a539ea4f995e7eef8b0e52f2be2edd3",
     "01ea9e561d999e88eb8d1964372f409806e896027f03e9c4a9109e4f49d02520",
     "b596ff0e58141c0880d05a9906f5e6149c8475a207aadae9c44a0f278d45409d",
-    "439d009b53874e9643e3c77b8d8b983f9f32d9e43f1407da68ef6d3ebf2fc630"
+    "439d009b53874e9643e3c77b8d8b983f9f32d9e43f1407da68ef6d3ebf2fc630",
+    "7d3740bfdf891b7af58b23621611763898a08dbc23e2d0ee18ffa89198e2ea02",
+    "e820a6c6ec78a3737a622826ef40fe4d3106d6749d4a714dcea9a7a734fab0c2"
   ],
   "titles": [
     "LibreOffice downloads and donations surge as Europe grows wary of US tech",
@@ -3861,6 +3863,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 63
+    "calls": 64
   }
 }
