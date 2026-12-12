@@ -3490,15 +3490,15 @@
     "81b4377814b27bd46ed2a4d7d89b35039b744fd365d590d01b01ad12e14eaa4c",
     "6913132630c2d33749086e06e602d715f3f4d21f7f19ae7811eedc5f3bebae29",
     "04e8847748bdb5feb9a90d7577241c510d4f4d4b031469ef68d1201b013dea34",
-    "15dc227dc51de9d4408732e25aec219ca68f53e06883f2bf68d15d1f941a6b44"
+    "15dc227dc51de9d4408732e25aec219ca68f53e06883f2bf68d15d1f941a6b44",
+    "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
+    "d3bc0207a2ce1a56d6c611b8f971fb1182db418e884511b0741e68f0f16afda1",
+    "acec2468529c141b85f70afd84b19e78c38c36588e7be3f9f76c954d774ec1e0",
+    "86e13a3f85eb1b5f8f8de6217571ea8fcde907b256b275d811d6ce6013178400",
+    "30b40f678208bf735e6fe9f60147b59ff5100e0ba0faf2095668cb6a76bc8831",
+    "dbad8821f6b15b40ee3298fa75b8bc98c7e873097bf5f6f6f7bdb32e62fdfd7b"
   ],
   "titles": [
-    "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-    "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-    "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "Former product chief at X launches trust infrastructure startup called Foil",
-    "Can $34,000 buy you a decent job in China? This family thought so",
-    "A Twin Peaks Video Game is Coming",
     "Anthropic tries to block Claude from being used to crack security systems",
     "Ellie Goulding Discontinues Lawsuit Against Former Managers",
     "Sources: Grand Theft Auto 6′s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
@@ -3792,21 +3792,27 @@
     "Yo La Tengo Detail Spring 2027 Tour",
     "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
     "Aircraft Motion – Newton’s first law",
-    "Zoox co-founder’s newest project is a shape-shifting delivery robot"
+    "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+    "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "Foreign currency exchange rates fixed for today",
+    "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season",
+    "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
+    "Clair Obscur: Expedition 33 Fan Just Discovered Something Wild Hidden In A New Teaser",
+    "Aircraft Translations"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 2,
-      "entertainment": 2,
-      "music": 2,
-      "tech": 2,
-      "science": 2,
-      "nepal": 2,
+      "gaming": 3,
+      "entertainment": 3,
+      "music": 3,
+      "tech": 3,
+      "science": 3,
+      "nepal": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 20
+    "calls": 21
   }
 }
