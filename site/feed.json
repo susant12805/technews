@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-12T16:50:26.116399+00:00",
+  "updated": "2026-12-12T17:05:26.976980+00:00",
   "posts": [
+    {
+      "id": "d8a5c99375957be5ec33483b21813dd4b2f24ed2097f20b3e453f31f526cbeda",
+      "created_at": "2026-12-12T17:05:26.976980+00:00",
+      "category": "gaming",
+      "headline": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
+      "summary": "There are going to be a lot of characters in Avengers: Doomsday, but if these 11 characters don’t show up it just won’t make sense",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/avengers-doomsday-cast-missing-characters/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-11-at-10-05-35-am.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d8a5c99375957be5ec33483b21813dd4b2f24ed2097f20b3e453f31f526cbeda",
+      "source_title": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "8aac7847958aac7f370a9f7e4a43bd8f38d51b09ff7c293094c7d01fc0073441",
+      "created_at": "2026-12-12T17:05:26.975315+00:00",
+      "category": "nepal",
+      "headline": "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
+      "summary": "KATHMANDU: Rastriya Prajatantra Party (RPP) Chairman Rajendra Lingden has said that changing individuals or their conduct alone will not resolve the country’s existing problems, stressing the need for fundamental reforms in the state system, structure and electoral framework.…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/12/579072/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Rajendra-Lingden-e1797084044344-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8aac7847958aac7f370a9f7e4a43bd8f38d51b09ff7c293094c7d01fc0073441",
+      "source_title": "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "388cd24040f0b3e9cb849af948c967a0c46b165b96e30cc9dafba4e36f73a45c",
+      "created_at": "2026-12-12T17:05:26.973246+00:00",
+      "category": "entertainment",
+      "headline": "Martial Artist and Actor Al Leong Dies at 74",
+      "summary": "‘डाइ हार्ड’ र ‘लेथल हपन’ जस्ता चलचित्रहरूमा खलनायकको भूमिकाका लागि परिचित एल लिओङको ७४ वर्षको उमेरमा निधन भएको छ। उनले ‘बिग ट्रबल इन लिटिल चाइना’, ‘बिल एन्ड टेड्स एक्सीलेन्ट एड्भेन्चर’ र ‘र्यापिड फायर’ मा पनि अभिनय गरेका थिए।",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=388cd24040f0b3e9cb849af948c967a0c46b165b96e30cc9dafba4e36f73a45c",
+      "source_title": "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-12T17:05:26.973246+00:00"
+    },
     {
       "id": "beef818b234b4d6ae321e922aaea8776decf848caf56094670101c18f5341921",
       "created_at": "2026-12-12T16:50:26.116399+00:00",
@@ -2385,54 +2428,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-11T15:20:24.661166+00:00"
-    },
-    {
-      "id": "9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
-      "created_at": "2026-12-11T11:30:35.196808+00:00",
-      "category": "business",
-      "headline": "MPs Warn Over £9bn Unrecovered Covid Fraud",
-      "summary": "Members of Parliament have warned that more than £9 billion lost to Covid fraud is still waiting to be recovered. They are now calling for a full investigation into allegations of corruption and favouritism regarding procurement contracts.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5102/live/ed295970-f2f7-11f1-9563-dd8fe5256796.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
-      "headline_ne": "कोभिड धोखाधडीमा हराएको ९ अर्बभन्दा बढी रकम अझै उठ्न बाँकी: सांसदहरू",
-      "summary_ne": "सांसदहरूले कोभिड धोखाधडीका कारण गुमेको ९ अर्ब पाउन्डभन्दा बढी रकम अझै उठ्न बाँकी रहेको चेतावनी दिएका छन्। उनीहरूले खरिद ठेक्काहरूमा भ्रष्टाचार र पक्षपातको दाबीबारे पूर्ण छानबिन गर्न माग गरेका छन्।",
-      "source_title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
-      "created_at": "2026-12-11T11:10:32.102483+00:00",
-      "category": "tech",
-      "headline": "Border system flaws expose passport data of world leaders and travelers",
-      "summary": "Flaws in border systems have exposed sensitive passport data belonging to millions of travelers. The compromised information includes details for government officials, top executives, and celebrities.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
-      "headline_ne": "सिमा प्रणालीको त्रुटिले विश्वका नेता तथा यात्रीहरूको राहदानी डेटा उजागर गर्‍यो",
-      "summary_ne": "सिमा प्रणालीमा देखिएका त्रुटिहरूका कारण लाखौं यात्रीहरूको संवेदनशील राहदानी डेटा उजागर भएको छ। प्रभावित हुनेहरूमा सरकारी अधिकारीहरू, उच्च पदस्थ कार्यकारीहरू र सेलिब्रेटीहरू पनि रहेका छन्।",
-      "source_title": "The passport data of world leaders was exposed by flaws in border systems",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "8a7adf472a16028189963854fd36d5444306eb6e27f97c5a9cc0ca192398aba5",
-      "created_at": "2026-12-11T11:05:32.117444+00:00",
-      "category": "music",
-      "headline": "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
-      "summary": "The French electronic duo's first video game score spans more than 50 tracks in all. Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream Karan Singh",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/justice-grand-theft-auto-6-score-release/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_-Original-Score.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8a7adf472a16028189963854fd36d5444306eb6e27f97c5a9cc0ca192398aba5",
-      "source_title": "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जस्टिसले द वीकएन्ड र डीजोसँग मिलेर 'ग्रान्ड थेफ्ट अटो VI' को ओरिजिनल स्कोर एल्बम सार्वजनिक गरे: सुन्नुहोस्",
-      "summary_ne": "फ्रेन्च इलेक्ट्रोनिक जोडीको पहिलो भिडियो गेम स्कोरमा जम्मा ५० भन्दा बढी ट्र्याकहरू रहेका छन्। जस्टिसले द वीकएन्ड र डीजोसँग मिलेर 'ग्रान्ड थेफ्ट अटो VI' को ओरिजिनल स्कोर एल्बम सार्वजनिक गरे: सुन्नुहोस् - करण सिंह"
     }
   ]
 }

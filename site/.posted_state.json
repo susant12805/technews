@@ -3646,12 +3646,12 @@
     "78269def7a045b01850cd866e2b4c338d64d244ce121d3118273fd4930dfc81e",
     "0346d22e01bced7c5bd093d08bef306c1729ad49cb5ca76bcc4a4eb68e232543",
     "beef818b234b4d6ae321e922aaea8776decf848caf56094670101c18f5341921",
-    "c1aa953965fec142c08e148d996cde235fca4fb05e9c08db27e3ecceac40dc29"
+    "c1aa953965fec142c08e148d996cde235fca4fb05e9c08db27e3ecceac40dc29",
+    "388cd24040f0b3e9cb849af948c967a0c46b165b96e30cc9dafba4e36f73a45c",
+    "8aac7847958aac7f370a9f7e4a43bd8f38d51b09ff7c293094c7d01fc0073441",
+    "d8a5c99375957be5ec33483b21813dd4b2f24ed2097f20b3e453f31f526cbeda"
   ],
   "titles": [
-    "GTA 6 Online is reportedly still months away",
-    "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
-    "Star Wars: Knights of the Old Republic Remake Trailer Leaks, Revealing a Key Detail",
     "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
     "RSP Chair Lamichhane to skip Nepal Infrastructure summit closing ceremony",
     "‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment",
@@ -3948,21 +3948,24 @@
     "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
     "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”",
     "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
-    "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74"
+    "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
+    "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
+    "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
+    "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 15,
-      "entertainment": 15,
+      "gaming": 16,
+      "entertainment": 16,
       "music": 15,
       "tech": 11,
       "science": 6,
-      "nepal": 15,
+      "nepal": 16,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 150
+    "calls": 151
   }
 }
