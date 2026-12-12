@@ -3622,12 +3622,12 @@
     "ddb17db077877a5d7cd8062063ae5a64414581b3785a56ca5dccf4f1767d993f",
     "a9077a1cc86118d1f9252fe4ecd0c4f04e8ef7dd6228ec9333a31da34d25d3d1",
     "f097506fbe0760228cdcb01a8d650306f71a939e74ffe4d3cb6bbc392af3ae9e",
-    "8ad4b16c0f5a9421d49fd1ecae86a4a3afc80128e3cd33aaf991e01de8baac6f"
+    "8ad4b16c0f5a9421d49fd1ecae86a4a3afc80128e3cd33aaf991e01de8baac6f",
+    "1f1359d485f186a60fad6dee81917835ff1e9cb836c142ae98a3c899655614be",
+    "53ae79a69fa794e0cc0e2ce1a12120808d1b8e3675268221741fdfec34840df6",
+    "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f"
   ],
   "titles": [
-    "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
-    "A Wet Turnaround for the Four Corners",
-    "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived",
     "Nepal Infrastructure Summit: Investors express interest in 24 infrastructure projects",
     "‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson",
     "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
@@ -3924,21 +3924,24 @@
     "Budget to be allocated based on needs and priorities: Finance Minister Wagle",
     "Tom Cruise’s Most Terrifying Sci-Fi Movie Is Free to Watch on YouTube",
     "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones",
-    "Boston Calling Music Festival Postponed Again, Promises 2028 Return"
+    "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
+    "Nepal need 169 runs to win against Jersey",
+    "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
+    "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 13,
-      "entertainment": 13,
+      "gaming": 14,
+      "entertainment": 14,
       "music": 11,
       "tech": 9,
       "science": 6,
-      "nepal": 13,
+      "nepal": 14,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 130
+    "calls": 131
   }
 }
