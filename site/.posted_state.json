@@ -3481,15 +3481,15 @@
     "3a85bddc52e6b55310a0e79b208bdde3d7b2a598bbbf6932cb32d4183e5b9c47",
     "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
     "c078c6b604de9ebdb7ec6311c4de6ee967a680808dd0e336427cbb789b8ee3a4",
-    "c7642dfa5fe105f39c52a4b800965c8a8b474072b5d7141bd38ca5eb5a2de944"
+    "c7642dfa5fe105f39c52a4b800965c8a8b474072b5d7141bd38ca5eb5a2de944",
+    "4ce95d176c6cd156125d90f9c247dcdd6697287de203af8ff73003045d655c27",
+    "8f02912c44664508e589b6377ed4d2002b5e4de74444d3488a42344d8cf5b9e3",
+    "10f138ffd75174fc8a71867b06d23688ac4b316759a6d58c5db59afbacf66d3c",
+    "d10fb2127a0e82b4daba7a4f7131c74577170982807fe01981f90615b48ebaa1",
+    "c749add2fa1ac7248bd7e364b09befb4500459433c211a6b365bfd2ed0c24996",
+    "81b4377814b27bd46ed2a4d7d89b35039b744fd365d590d01b01ad12e14eaa4c"
   ],
   "titles": [
-    "Federal Reserve hikes US interest rate and signals further rise likely in 2027",
-    "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "Javier Pons Will Become President of Telemundo as Chairman Luis Fernández Readies Exit",
-    "Grand Theft Auto 6 Is Actually A Game About Dealing With Terrible Landlords",
-    "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
-    "Twin Peaks Game Made in Partnership with David Lynch Estate in the Works",
     "Five questions Nepal should ask before data centres become a national pledge",
     "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
     "Nvidia has reduced CEO Jensen Huang’s salary to $1",
@@ -3783,20 +3783,26 @@
     "Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas",
     "Google’s SynthID Detector is checking for C2PA metadata now",
     "Falling Object with Air Resistance",
-    "NEPSE drops 9.84 points as trading turnover declines"
+    "NEPSE drops 9.84 points as trading turnover declines",
+    "The Worst Movies of 2026",
+    "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "From Parliament to marketplace: Onsari Gharti Magar’s new journey with Rolpa’s local produce",
+    "Yo La Tengo Detail Spring 2027 Tour",
+    "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
+    "Aircraft Motion – Newton’s first law"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 1,
-      "entertainment": 1,
-      "music": 1,
-      "tech": 1,
-      "science": 1,
-      "nepal": 1
+      "gaming": 2,
+      "entertainment": 2,
+      "music": 2,
+      "tech": 2,
+      "science": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 10
+    "calls": 11
   }
 }
