@@ -3578,13 +3578,13 @@
     "6eb88b02a201cd9c67762a84b8176de02642da3e03cb667e1748b1e14308721e",
     "3dc512f6ed40f90206f521d0beedf3cf6cf7b557a7be4d4d56922a9282e0b0d2",
     "d202212f9bd9129e42e9260fa2c59feedd3f62560089dde0a681cc6c09656cf8",
-    "012c902e37565ebe6780e39c6a83487f89566fc355c07c293ebc735164d33690"
+    "012c902e37565ebe6780e39c6a83487f89566fc355c07c293ebc735164d33690",
+    "090cb5e65f12965d6619384c41a138012964d39bbbef70a7471261c1b0d172ab",
+    "9a2b6f97bcb12b714b00de538ec05ff26c7c3aa49a0284a00dc9b55ca05d2627",
+    "5b0f1dec2124675a1bdcb8e6ef6c09d0bce70f51cdc03fa37312584afddeb7dc",
+    "78d0c7dd59538f2979c320d0cae74f0342a00e339fbc189b9d35509e8151c392"
   ],
   "titles": [
-    "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-    "NASA Missions Benefit US Economy with Jobs, New Technologies",
-    "Nepal takes on UAE in ICC World Cup Qualifier Playoff today",
-    "Robert Pattinson on His Busy Year and James Bond Casting: “What Am I Supposed to Do, Say No?”",
     "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
     "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
     "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
@@ -3880,21 +3880,25 @@
     "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
     "Home Minister Gurung admitted to hospital following infection at dog-bite site",
     "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
-    "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert"
+    "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
+    "ICC World Cup Qualifiers: Nepal defeats Jersey by three wickets",
+    "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
+    "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
+    "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 9,
-      "entertainment": 9,
-      "music": 9,
+      "gaming": 10,
+      "entertainment": 10,
+      "music": 10,
       "tech": 7,
       "science": 5,
-      "nepal": 9,
+      "nepal": 10,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 90
+    "calls": 91
   }
 }
