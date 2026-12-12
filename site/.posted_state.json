@@ -3687,12 +3687,14 @@
     "7dc23541b0b6a13801bbeafd3da2d7bf0e5a16065478dc45aa35cba4ae83fe7d",
     "ff855fdf87fecd8f96d630e3249385d039b9ff3534ebe66b2a45c28d16d4748f",
     "5a290f09e0f66c5d576de72b60e530b149938555d0643f1196633f220c49ee33",
-    "c4ae2b4a7dec0706ad83a43723b9f4020cdcd1116802d1a2744f3756558431bd"
+    "c4ae2b4a7dec0706ad83a43723b9f4020cdcd1116802d1a2744f3756558431bd",
+    "52129f55c73ec3d465cd08952a044a2d3185cfb3329c751b6d8637066c1d137e",
+    "07befc16a592e25b76a2ec67e69c2bdfff7e2c64622769560d2d8831e7fd71aa",
+    "8429f62869f8380713adcbfd36b631f7d6ab64df68f023643d6603cc315f7bdd",
+    "fbdf58c02094af73afb8733c98818ca2bbd00940e31b8b824c99f9d7ba9b5367",
+    "7b5d588165d59db9743827c648d1ad2fa8623635b47e09f835cfd1ed60439844"
   ],
   "titles": [
-    "Astronomers have found something weird at the edge of our solar system",
-    "US inflation steady at 3.7% - here's what is happening with prices",
-    "I wore Google’s trendy new AI glasses for a week",
     "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
     "Honoring human rights defenders",
     "Gatwick reveals £7bn investment despite opposition",
@@ -3989,22 +3991,25 @@
     "RPP leader Kamal Thapa calls for inclusive democratic system involving monarchy",
     "Google may have paused its work with data labeling startup Mercor",
     "The Killers Guitarist Dave Keuning’s Home Burglarized, Woman and Baby Flee",
-    "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack"
+    "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
+    "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
+    "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
+    "Pastoralism as a way to revive the Himalaya"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 19,
-      "entertainment": 19,
+      "gaming": 20,
+      "entertainment": 20,
       "music": 19,
       "tech": 14,
       "science": 6,
-      "nepal": 19,
+      "nepal": 20,
       "ai": 4,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 190
+    "calls": 191
   }
 }
