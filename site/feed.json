@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12T14:40:44.695844+00:00",
+  "updated": "2026-12-12T15:05:23.235088+00:00",
   "posts": [
+    {
+      "id": "b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2",
+      "created_at": "2026-12-12T15:05:23.235088+00:00",
+      "category": "tech",
+      "headline": "Why the Proposed SpaceX-Tesla Merger Fell Apart",
+      "summary": "Former Verge reporter Sean O'Kane discusses the surprise proposed merger between SpaceX and Tesla that was abruptly called off. O'Kane recently joined The Wall Street Journal to cover Tesla.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2",
+      "headline_ne": "स्पेसएक्स र टेस्लाबीचको प्रस्तावित मर्जर किन असफल भयो?",
+      "summary_ne": "पूर्व भर्ज संवाददाता सिन ओ'केनले स्पेसएक्स र टेस्लाबीचको अचानक रद्द भएको प्रस्तावित मर्जरको बारेमा कुराकानी गरेका छन्। ओ'केन हालै टेस्ला बिट कोभ गर्न द वाल स्ट्रिट जर्नलमा आबद्ध भएका छन्।",
+      "source_title": "Why the SpaceX-Tesla merger fell apart",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f",
       "created_at": "2026-12-12T14:40:44.695844+00:00",
@@ -2419,22 +2435,6 @@
       "headline_ne": "जस्टिसले द वीकेंड र डीजोको सहकार्यसहित ५१ ट्र्याकको 'जीटीए सिक्स' साङ्गीतिक एल्बम सार्वजनिक गर्‍यो: अहिले नै सुन्नुहोस्",
       "summary_ne": "यो जोडीको यसअघि नै रिलिज भएको 'जीटीए सिक्स' को साउन्डट्र्याक गीत 'फ्लावर इन ए हरिकेन' हाल बिलबोर्ड हट १०० मा सातौं सातामा चलिरहेको छ।",
       "hot_since": "2026-12-12T09:35:19.021306+00:00"
-    },
-    {
-      "id": "3dcb49502c3171159bf18389eddc228a0bbbb7a1a3f06151122542d0357861b0",
-      "created_at": "2026-12-11T09:50:49.231584+00:00",
-      "category": "nepal",
-      "headline": "Prime Minister Shah consults election commission on holding local, provincial polls together",
-      "summary": "Election Commission says it needs at least 90 days to prepare for polls and will consult political parties on the election date.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/politics/2026/12/11/prime-minister-shah-consults-election-commission-on-holding-local-provincial-polls-together",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb2-1796973161.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3dcb49502c3171159bf18389eddc228a0bbbb7a1a3f06151122542d0357861b0",
-      "source_title": "Prime Minister Shah consults election commission on holding local, provincial polls together",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "प्रधानमन्त्री शाहले स्थानीय र प्रादेशिक चुनाव एकैसाथ गर्नेबारे निर्वाचन आयोगसँग परामर्श गरे",
-      "summary_ne": "निर्वाचन आयोगले चुनावको तयारीका लागि कम्तीमा ९० दिन ला ̧ग्ने र निर्वाचन मितिका सम्बन्धमा राजनीतिक दलहरूसँग परामर्श गर्ने बताएको छ।"
     }
   ]
 }

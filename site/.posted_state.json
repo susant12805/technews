@@ -3625,10 +3625,10 @@
     "8ad4b16c0f5a9421d49fd1ecae86a4a3afc80128e3cd33aaf991e01de8baac6f",
     "1f1359d485f186a60fad6dee81917835ff1e9cb836c142ae98a3c899655614be",
     "53ae79a69fa794e0cc0e2ce1a12120808d1b8e3675268221741fdfec34840df6",
-    "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f"
+    "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f",
+    "b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2"
   ],
   "titles": [
-    "Nepal Infrastructure Summit: Investors express interest in 24 infrastructure projects",
     "‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson",
     "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
     "US draft law that could restrict publication of open weights AI models [pdf]",
@@ -3927,14 +3927,15 @@
     "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
     "Nepal need 169 runs to win against Jersey",
     "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
-    "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies"
+    "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
+    "Why the SpaceX-Tesla merger fell apart"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 14,
       "entertainment": 14,
       "music": 11,
-      "tech": 9,
+      "tech": 10,
       "science": 6,
       "nepal": 14,
       "ai": 1
@@ -3942,6 +3943,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 134
+    "calls": 135
   }
 }
