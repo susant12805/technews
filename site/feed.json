@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12T20:40:24.289019+00:00",
+  "updated": "2026-12-12T20:55:24.127866+00:00",
   "posts": [
+    {
+      "id": "448c1ad557ea839cd7714c71cf312df143203861f29068d77393b3852857e0b0",
+      "created_at": "2026-12-12T20:55:24.127866+00:00",
+      "category": "ai",
+      "headline": "Google May Have Paused Work With Data Labeling Startup Mercor",
+      "summary": "Google appears to have paused its work with data labeling startup Mercor. This development is reportedly unrelated to accusations regarding Mercor's business activities in China.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=448c1ad557ea839cd7714c71cf312df143203861f29068d77393b3852857e0b0",
+      "headline_ne": "गुगलले डाटा लेबलिंग स्टार्टअप मर्कहरसँगको काम रोकेको हुन सक्ने",
+      "summary_ne": "गुगलले डाटा लेबलिंग स्टार्टअप मर्कहरसँगको काम स्थगित गरेको देखिन्छ। यो घटना मर्कहरको चीनमा रहेको व्यापारिक गतिविधिसँग जोडिएको आरोपहरूसँग सम्बन्धित नरहेको बताइएको छ।",
+      "source_title": "Google may have paused its work with data labeling startup Mercor",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3a90796d21abb29935143ed6ed9a7cccb8d0710d0ce50bc3de780269a6309b81",
       "created_at": "2026-12-12T20:40:24.289019+00:00",
@@ -2419,22 +2435,6 @@
       "hot_since": "2026-12-11T13:35:21.642435+00:00",
       "headline_ne": "एन्थ्रॉपिकका सीईओ डारियो अमोदेइद्वारा ट्रेस ऐनलाई समर्थन",
       "summary_ne": "एन्थ्रॉपिकका सीईओ डारियो अमोदेइले ट्रेस ऐनलाई समर्थन गर्नुभएको छ। आलोचकहरूका अनुसार यस कानुनले खुला स्रोतका ठूला भाषा मोडेलहरूमा नकारात्मक प्रभाव पार्न सक्छ।"
-    },
-    {
-      "id": "67cd78c81311c9676bbc4a93e7e49cf22b9cad68190e123a1cc617364fcfb8fc",
-      "created_at": "2026-12-11T13:25:27.473536+00:00",
-      "category": "music",
-      "headline": "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
-      "summary": "Rumors of a revival began earlier this year. The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster Liz Shannon Miller",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/the-simpsons-hit-and-run-video-game-trailer/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/the-simpsons-hit-and-run-video-game-remaster.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=67cd78c81311c9676bbc4a93e7e49cf22b9cad68190e123a1cc617364fcfb8fc",
-      "source_title": "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "द सिम्पसन्स: हिट एन्ड रन: २००३ को भिडियो गेम रिमास्टरको ट्रेलर हेर्नुहोस्",
-      "summary_ne": "यसको पुनरुत्थानको बारेमा यस वर्षको सुरुमा अफवाहहरू चलेका थिए। द सिम्पसन्स: हिट एन्ड रन: २००३ को भिडियो गेम रिमास्टरको ट्रेलर हेर्नुहोस् — लिज श्यानन मिलर"
     }
   ]
 }

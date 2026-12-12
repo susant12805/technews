@@ -3680,10 +3680,10 @@
     "d864d16a121ab35473d3f5fc2c378220d53d3a10ac990623e1ccac5f04e35f4f",
     "7fb92d78c1ea722490500b161a8884af6ce3474ebf47a91463a3fc4ef44b8ce2",
     "d1ea3c7dcaa37b88dfbf6f7230b5e2ad585d5aeb47b172752e5c925673b8db3b",
-    "3a90796d21abb29935143ed6ed9a7cccb8d0710d0ce50bc3de780269a6309b81"
+    "3a90796d21abb29935143ed6ed9a7cccb8d0710d0ce50bc3de780269a6309b81",
+    "448c1ad557ea839cd7714c71cf312df143203861f29068d77393b3852857e0b0"
   ],
   "titles": [
-    "Kelly Clarkson Gives Peek Into Her Dating Life and How it Matches Her Songwriting Preference: ‘Also Probably Why I’m Alone’",
     "Sol Bondy and Fred Burle, Producers on ‘Holy Spider’ and ‘The Secret Agent,’ to Be Honored by Max Ophüls Film Festival (EXCLUSIVE)",
     "10 Game Awards Announcement Predictions, Ranked from Least to Most Likely",
     "Astronomers have found something weird at the edge of our solar system",
@@ -3982,7 +3982,8 @@
     "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments",
     "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
     "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-    "RPP leader Kamal Thapa calls for inclusive democratic system involving monarchy"
+    "RPP leader Kamal Thapa calls for inclusive democratic system involving monarchy",
+    "Google may have paused its work with data labeling startup Mercor"
   ],
   "daily": {
     "2026-12-12": {
@@ -3992,12 +3993,12 @@
       "tech": 14,
       "science": 6,
       "nepal": 19,
-      "ai": 3,
+      "ai": 4,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 182
+    "calls": 183
   }
 }
