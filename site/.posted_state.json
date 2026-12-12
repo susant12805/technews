@@ -3594,12 +3594,13 @@
     "39d4710af136eac0d9e7ddf1169b097bcf6bc09e5d9abeb7d8ac161a33e71896",
     "8f5ffcd3de17231a2670f6d29c130d2af5e45e0c9dac0b788bb6fce022aa30ca",
     "3c37f5bacf1697b358c7c3e66b9109cd40ba3c9c330380529ab10c7f17dc03af",
-    "49f59cf45b79c94943e21fbb02c863bbbfeccac61847f981789c456cdb31cf9b"
+    "49f59cf45b79c94943e21fbb02c863bbbfeccac61847f981789c456cdb31cf9b",
+    "7873299b65719dc75c96ecf3bf80623eb8947abb54294ff9c2792914bfc5802f",
+    "1cb960e432a61ebb9324c05dd287a964f9c99737ade04ac39c0780752fed81a4",
+    "4585ec5ff7b7e2383ec9e7a8750f8d7a01ed33d5877aa353179c86673f38e81f",
+    "3b41e40d17cc1ed66ea01b249810d3dad008b7859a27a9ee2230c61a4777b15f"
   ],
   "titles": [
-    "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
-    "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
-    "Twisteddoodles on safety labels for gifts",
     "Gold and silver prices rise in domestic market",
     "Robert Downey Jr. Would ‘Rip’ Up ‘Iron Man’ Script Pages and Shout ‘This Is S—,’ Recalls Gwyneth Paltrow: We ‘Did a Lot of Improvising’",
     "How tracking tags are helping uncover threats to endangered hammerhead sharks",
@@ -3896,21 +3897,24 @@
     "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
     "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
     "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News",
-    "PCOS was renamed PMOS in 2026 – and 2 billion people took note"
+    "PCOS was renamed PMOS in 2026 – and 2 billion people took note",
+    "Gandaki clinch bronze in men’s volleyball at 10th National Games",
+    "007 First Light tops 5 million sales",
+    "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 10,
-      "entertainment": 10,
+      "gaming": 11,
+      "entertainment": 11,
       "music": 10,
       "tech": 7,
       "science": 6,
-      "nepal": 10,
+      "nepal": 11,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 100
+    "calls": 101
   }
 }
