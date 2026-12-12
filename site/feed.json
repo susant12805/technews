@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-12T17:30:30.967639+00:00",
+  "updated": "2026-12-12T17:45:31.258407+00:00",
   "posts": [
+    {
+      "id": "7537fdd6ab01ce6125447056990cfd9786e74818e8ba9ec15c713db18d6b8a01",
+      "created_at": "2026-12-12T17:45:31.258407+00:00",
+      "category": "business",
+      "headline": "Lego owner set to take over UK theme park giant",
+      "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf4e/live/b6f9ab00-c5a4-11f1-a64c-550be9e3c66b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7537fdd6ab01ce6125447056990cfd9786e74818e8ba9ec15c713db18d6b8a01",
+      "source_title": "Lego owner set to take over UK theme park giant",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "37dbdbfbebc98a815fe2f236de61de3bb2d3bf549cb5d1a81ec64a60ad67dbad",
+      "created_at": "2026-12-12T17:45:31.238564+00:00",
+      "category": "music",
+      "headline": "John Leguizamo Claimed Christopher Nolan Made Him Throw Puppies Off Cliff",
+      "summary": "Actor John Leguizamo stated that director Christopher Nolan had him throw real puppies off a cliff for a production. Leguizamo remarked that the action would make his character heavily disliked by audiences.",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/christopher-nolan-john-leguizamo-the-odyssey-puppies/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/John-Leguizamo-The-Odyssey.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=37dbdbfbebc98a815fe2f236de61de3bb2d3bf549cb5d1a81ec64a60ad67dbad",
+      "headline_ne": "क्रिस्टोफर नोलनले आफूलाई क्लिफबाट कुकुरका छाउराहरू फाल्न लगाएको जोन लेगुइजामोको दाबी",
+      "summary_ne": "अभिनेता जोन लेगुइजामोले निर्देशक क्रिस्टोफर नोलनले आफूलाई एक चलचित्रको दृश्यका लागि वास्तविक कुकुरका छाउराहरू क्लिफबाट फ्याँक्न लगाएको बताएका छन्। उनले यो कार्यले आफ्नो पात्रलाई दर्शकहरूमाझ अत्यधिक घृणास्पद बनाउने टिप्पणी गरे।",
+      "source_title": "Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2137846223283e0704ba0f7603905019392f3a850373d5c74da2f732f7fc00c2",
       "created_at": "2026-12-12T17:30:30.967639+00:00",
@@ -2400,37 +2430,6 @@
       "hot": false,
       "headline_ne": "mogwai ले पहिल्यै रिलिज नभएको गीत “If Not Destroyed: True” सार्वजनिक गरे",
       "summary_ne": "सन् २००२ मा रेकर्ड गरिएको यो गीत स्कटिश पोस्ट-रक ब्यान्डको आगामी संकलन 'ह्याप्पी टियर्स' (Happy Tears) मा समावेश हुनेछ।"
-    },
-    {
-      "id": "88df4e14ba9fefb445e926f2d56fb64c8c73bb76282a8252d22e06db1f05966e",
-      "created_at": "2026-12-11T12:15:26.307476+00:00",
-      "category": "entertainment",
-      "headline": "Eamonn Holmes death like losing a member of my family, says Hunniford",
-      "summary": "The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dafd/live/fffa81d0-f542-11f1-9603-853cf5de6bc0.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=88df4e14ba9fefb445e926f2d56fb64c8c73bb76282a8252d22e06db1f05966e",
-      "source_title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "इमोन होम्सको निधन परिवारको सदस्य गुमाए जस्तै भयो: हुनिफोर्ड",
-      "summary_ne": "बिहीबार निधन भएका ६७ वर्षीय उनी सन् २०२६ को अप्रिलमा आएको स्ट्रोकबाट निको हुँदै थिए।"
-    },
-    {
-      "id": "b54dc0fcbc9ac8d22d8341f55f5c02bfdec48d695dcbeefad516b56ce5546eeb",
-      "created_at": "2026-12-11T12:15:26.298696+00:00",
-      "category": "gaming",
-      "headline": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-      "summary": "A limited edition Nintendo Switch 2 themed after The Duskbloods is launching on the same day as FromSoftware's PvPvE multiplayer game, the console maker has announced, alongside a big Collector's Edition and a surprisingly cute amiibo. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
-      "image": "https://assetsio.gnwcdn.com/The-Duskbloods-%E2%80%93-Nintendo-Direct-_-Nintendo-Switch-2-1-58-screenshot.png?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b54dc0fcbc9ac8d22d8341f55f5c02bfdec48d695dcbeefad516b56ce5546eeb",
-      "source_title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-11T12:15:26.298696+00:00"
     }
   ]
 }

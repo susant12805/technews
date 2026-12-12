@@ -3654,11 +3654,11 @@
     "145f5dd3b2f3ae577dae2a29afedd96755e201130afa5f4fb8b8fdd68a492bc9",
     "41b9c2a9ea2e086d9722af15fe5b5f8b162f5f2ee66a7e049756fb225f0bc7dd",
     "2137846223283e0704ba0f7603905019392f3a850373d5c74da2f732f7fc00c2",
-    "79926a49e8e64f1de23accc60ef3f14ba7fe3187617b9822e503c02bb9b19bab"
+    "79926a49e8e64f1de23accc60ef3f14ba7fe3187617b9822e503c02bb9b19bab",
+    "37dbdbfbebc98a815fe2f236de61de3bb2d3bf549cb5d1a81ec64a60ad67dbad",
+    "7537fdd6ab01ce6125447056990cfd9786e74818e8ba9ec15c713db18d6b8a01"
   ],
   "titles": [
-    "‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment",
-    "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’",
     "Quantum stopwatch could be powered by chaos",
     "Older people who socialise with children live longer – even if they’re not relatives",
     "The most amazing space photos of 2026",
@@ -3956,21 +3956,24 @@
     "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
     "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
     "OpenAI’s new water and power numbers are missing the big picture",
-    "OpenAI reportedly sees major revenue slowdown"
+    "OpenAI reportedly sees major revenue slowdown",
+    "Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey",
+    "Lego owner set to take over UK theme park giant"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 16,
       "entertainment": 16,
-      "music": 15,
+      "music": 16,
       "tech": 12,
       "science": 6,
       "nepal": 16,
-      "ai": 2
+      "ai": 2,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 156
+    "calls": 157
   }
 }
