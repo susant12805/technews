@@ -3643,10 +3643,10 @@
     "4bb10b91d649b5c276d04b9adbfca71f5635f755c95f834effbff4a0559c0782",
     "7591b83434588bd92213a53ce2d142736112f674ea7d22943fa2668ed791580b",
     "76d06fa76fec3c6df6a1bd1b8dc3c2358c4c739ae8aa9016d417a5d66831b5f3",
-    "78269def7a045b01850cd866e2b4c338d64d244ce121d3118273fd4930dfc81e"
+    "78269def7a045b01850cd866e2b4c338d64d244ce121d3118273fd4930dfc81e",
+    "0346d22e01bced7c5bd093d08bef306c1729ad49cb5ca76bcc4a4eb68e232543"
   ],
   "titles": [
-    "Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’",
     "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
     "GTA 6 Online is reportedly still months away",
     "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
@@ -3945,13 +3945,14 @@
     "Five people, including former ward chairperson, arrested on drug trafficking charges",
     "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes",
     "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-    "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”"
+    "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”",
+    "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 15,
       "entertainment": 15,
-      "music": 13,
+      "music": 14,
       "tech": 11,
       "science": 6,
       "nepal": 15,
@@ -3960,6 +3961,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 147
+    "calls": 148
   }
 }
