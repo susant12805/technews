@@ -3621,10 +3621,10 @@
     "bc5fd16d6e33c71dcc1e8d653a55c016190c3a000298748504f2c22645fda294",
     "ddb17db077877a5d7cd8062063ae5a64414581b3785a56ca5dccf4f1767d993f",
     "a9077a1cc86118d1f9252fe4ecd0c4f04e8ef7dd6228ec9333a31da34d25d3d1",
-    "f097506fbe0760228cdcb01a8d650306f71a939e74ffe4d3cb6bbc392af3ae9e"
+    "f097506fbe0760228cdcb01a8d650306f71a939e74ffe4d3cb6bbc392af3ae9e",
+    "8ad4b16c0f5a9421d49fd1ecae86a4a3afc80128e3cd33aaf991e01de8baac6f"
   ],
   "titles": [
-    "Teenager dies in tipper-motorcycle collision",
     "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
     "A Wet Turnaround for the Four Corners",
     "Goodbye Star Wars, the Greatest Sci-Fi Trilogy of All Time Has Officially Arrived",
@@ -3923,13 +3923,14 @@
     "Search smuggling: AI rigs its research to prove its point",
     "Budget to be allocated based on needs and priorities: Finance Minister Wagle",
     "Tom Cruise’s Most Terrifying Sci-Fi Movie Is Free to Watch on YouTube",
-    "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones"
+    "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones",
+    "Boston Calling Music Festival Postponed Again, Promises 2028 Return"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 13,
       "entertainment": 13,
-      "music": 10,
+      "music": 11,
       "tech": 9,
       "science": 6,
       "nepal": 13,
@@ -3938,6 +3939,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 129
+    "calls": 130
   }
 }
