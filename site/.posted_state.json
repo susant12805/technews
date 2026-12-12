@@ -3487,10 +3487,10 @@
     "10f138ffd75174fc8a71867b06d23688ac4b316759a6d58c5db59afbacf66d3c",
     "d10fb2127a0e82b4daba7a4f7131c74577170982807fe01981f90615b48ebaa1",
     "c749add2fa1ac7248bd7e364b09befb4500459433c211a6b365bfd2ed0c24996",
-    "81b4377814b27bd46ed2a4d7d89b35039b744fd365d590d01b01ad12e14eaa4c"
+    "81b4377814b27bd46ed2a4d7d89b35039b744fd365d590d01b01ad12e14eaa4c",
+    "6913132630c2d33749086e06e602d715f3f4d21f7f19ae7811eedc5f3bebae29"
   ],
   "titles": [
-    "Five questions Nepal should ask before data centres become a national pledge",
     "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
     "Nvidia has reduced CEO Jensen Huang’s salary to $1",
     "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
@@ -3789,7 +3789,8 @@
     "From Parliament to marketplace: Onsari Gharti Magar’s new journey with Rolpa’s local produce",
     "Yo La Tengo Detail Spring 2027 Tour",
     "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
-    "Aircraft Motion – Newton’s first law"
+    "Aircraft Motion – Newton’s first law",
+    "Zoox co-founder’s newest project is a shape-shifting delivery robot"
   ],
   "daily": {
     "2026-12-12": {
@@ -3798,11 +3799,12 @@
       "music": 2,
       "tech": 2,
       "science": 2,
-      "nepal": 2
+      "nepal": 2,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 11
+    "calls": 12
   }
 }
