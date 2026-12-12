@@ -3671,12 +3671,12 @@
     "a934bae8d37b76c9166e3b1f64eaa43405a155b0fb55a896953302e2ce9e30ac",
     "077f870833f8a53df5caf6e0270cde54f47a6f873d2e77c8d4abc1c12ed80b15",
     "6cdfccfe5e211bc722cc040208d1d0b8ca8a3adf5e20c8bfb66e8f99e64df017",
-    "af13dc328db620be7a00294c6172cc927b810a607809090be39e444427feda13"
+    "af13dc328db620be7a00294c6172cc927b810a607809090be39e444427feda13",
+    "030444d04ca8318c45619161f8dc73f651c0ae33ff22f48a2d2b344e727d1023",
+    "660ff57ddcc9ce8c6c11ea6cb337d932c94824192a34521f7b21f7ad587e6200",
+    "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33"
   ],
   "titles": [
-    "Striking Locations From ‘Fjord’ & ‘Outer Banks’ Among EUFCN Awards Finalists",
-    "How do you capture a data center?",
-    "Phoebe Bridgers Team Ups With Punch Brothers for ‘Kill Me’ on ‘Kimmel’",
     "2027 will be the hottest year on record by a wide margin",
     "Royal Mail six-day delivery duty may need to change, regulator says",
     "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
@@ -3973,22 +3973,25 @@
     "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
     "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
     "NC directs districts to submit list of Deuba faction supporters within a week",
-    "Researchers derailed AI cyberattacks with video games"
+    "Researchers derailed AI cyberattacks with video games",
+    "Where to Stream UFC 335: Oliveira vs. Lopes",
+    "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free",
+    "Korala border blanketed in snow as severe cold intensifies"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 17,
-      "entertainment": 17,
+      "gaming": 18,
+      "entertainment": 18,
       "music": 16,
       "tech": 13,
       "science": 6,
-      "nepal": 17,
+      "nepal": 18,
       "ai": 3,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 170
+    "calls": 171
   }
 }
