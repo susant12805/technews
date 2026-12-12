@@ -3620,7 +3620,8 @@
     "345f38eff14ec18e594918f62e318a6390a1c03c930d16956ba9dccd581c00c2",
     "bc5fd16d6e33c71dcc1e8d653a55c016190c3a000298748504f2c22645fda294",
     "ddb17db077877a5d7cd8062063ae5a64414581b3785a56ca5dccf4f1767d993f",
-    "a9077a1cc86118d1f9252fe4ecd0c4f04e8ef7dd6228ec9333a31da34d25d3d1"
+    "a9077a1cc86118d1f9252fe4ecd0c4f04e8ef7dd6228ec9333a31da34d25d3d1",
+    "f097506fbe0760228cdcb01a8d650306f71a939e74ffe4d3cb6bbc392af3ae9e"
   ],
   "titles": [
     "Teenager dies in tipper-motorcycle collision",
@@ -3937,6 +3938,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 125
+    "calls": 126
   }
 }
