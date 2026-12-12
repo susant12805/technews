@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-12T19:50:41.816767+00:00",
+  "updated": "2026-12-12T20:40:24.289019+00:00",
   "posts": [
+    {
+      "id": "3a90796d21abb29935143ed6ed9a7cccb8d0710d0ce50bc3de780269a6309b81",
+      "created_at": "2026-12-12T20:40:24.289019+00:00",
+      "category": "nepal",
+      "headline": "RPP leader Kamal Thapa calls for inclusive democratic system involving monarchy",
+      "summary": "KATHMANDU: Former chairman of the Rastriya Prajatantra Party (RPP), Kamal Thapa, has called for the establishment of a Nepali model of democracy that accommodates all political forces, including the monarchy. Addressing the RPP’s eighth national general convention, which began…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/12/579043/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Kamal-Thapa-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3a90796d21abb29935143ed6ed9a7cccb8d0710d0ce50bc3de780269a6309b81",
+      "source_title": "RPP leader Kamal Thapa calls for inclusive democratic system involving monarchy",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "d1ea3c7dcaa37b88dfbf6f7230b5e2ad585d5aeb47b172752e5c925673b8db3b",
+      "created_at": "2026-12-12T20:40:24.276797+00:00",
+      "category": "gaming",
+      "headline": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+      "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely on. Read more",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
+      "image": "https://assetsio.gnwcdn.com/cyberpunk-2077-v.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d1ea3c7dcaa37b88dfbf6f7230b5e2ad585d5aeb47b172752e5c925673b8db3b",
+      "source_title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "7fb92d78c1ea722490500b161a8884af6ce3474ebf47a91463a3fc4ef44b8ce2",
+      "created_at": "2026-12-12T20:40:24.270990+00:00",
+      "category": "entertainment",
+      "headline": "‘Zero A.D.’ Overtakes ‘The Hunger Games’ to Claim Friday Box Office",
+      "summary": "एन्जल स्टुडियोजको बाइबलसम्बन्धी नाटक 'जिरो ए.डी.: द बर्थ अफ क्राइस्ट' ले शुक्रबार ६२ लाख ८० हजार डलर कमायो। यो नयाँ चलचित्र शीर्ष स्थानमा पुग्दै 'द हङ्गर गेम्स: सनराइज अन द रिपिङ' को वर्चस्वलाई तोडेको छ।",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/THE-NEW-EVE_D63_20241203_0108.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7fb92d78c1ea722490500b161a8884af6ce3474ebf47a91463a3fc4ef44b8ce2",
+      "source_title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-12T20:40:24.270990+00:00"
+    },
     {
       "id": "ce1a26f9b5d02a8ee54da82e3f1edae4ffbacc77b0f29c6f909cd132f1becb1a",
       "created_at": "2026-12-12T19:50:41.816767+00:00",
@@ -2390,55 +2433,6 @@
       "hot": false,
       "headline_ne": "द सिम्पसन्स: हिट एन्ड रन: २००३ को भिडियो गेम रिमास्टरको ट्रेलर हेर्नुहोस्",
       "summary_ne": "यसको पुनरुत्थानको बारेमा यस वर्षको सुरुमा अफवाहहरू चलेका थिए। द सिम्पसन्स: हिट एन्ड रन: २००३ को भिडियो गेम रिमास्टरको ट्रेलर हेर्नुहोस् — लिज श्यानन मिलर"
-    },
-    {
-      "id": "f6b24df84cdde436db4f4bc563e968a744ba79bedd1a1f1d724a53ffe0580ad8",
-      "created_at": "2026-12-11T13:25:27.406596+00:00",
-      "category": "science",
-      "headline": "Curve Ball Pitch Interactive",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Curve Ball Pitch Interactive With this simulation you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/hit.jpg?w=300",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f6b24df84cdde436db4f4bc563e968a744ba79bedd1a1f1d724a53ffe0580ad8",
-      "source_title": "Curve Ball Pitch Interactive",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कर्भ बल पिच इन्टरएक्टिभ",
-      "summary_ne": "एरोनटिक्ससम्बन्धी शुरुवातकर्ताहरूको गाइड: कर्भ बल पिच इन्टरएक्टिभ। यस सिमुलेशनको मद्दतले तपाईँ बलमा लाग्ने एरोडाइनामिक बलहरूलाई असर गर्ने कारकहरूको मान परिवर्तन गरी ठूला लिगका पिचरले कसरी कर्भबल फाल्छन् भन्ने अनुसन्धान गर्न सक्नुहुन्छ। यी त्यही बलहरू हुन् जसले..."
-    },
-    {
-      "id": "e30eb851c771d6c8463aeead8e88e1d312bce571776e5089068021770ed53827",
-      "created_at": "2026-12-11T13:25:27.394422+00:00",
-      "category": "gaming",
-      "headline": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-      "summary": "Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first music from the game and - in a brief glimpse on-stream - our first look at the protagonist for the…",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/persona-6-game-awards-2026",
-      "image": "https://assetsio.gnwcdn.com/Persona-6-split.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e30eb851c771d6c8463aeead8e88e1d312bce571776e5089068021770ed53827",
-      "source_title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "द गेम अवार्ड्स २०२६ मा देखियो ‘पर्सिना ६’, तर यो आँखाभन्दा कानका लागि बढी मनोरञ्जन",
-      "summary_ne": "आज द गेम अवार्ड्स २०२६ मा एट्लसले ‘पर्सिना ६’ बारे थोरै नयाँ जानकारी सार्वजनिक गरेको छ। कार्यक्रमका क्रममा, इन-हाउस संगीतकारहरूले खेलको पहिलो संगीत प्रस्तुत गरे र स्ट्रिममा देखिएको संक्षिप्त झलकमा खेलका मुख्य पात्रको पहिलो पटक झाँकी देख्न पाइयो।"
-    },
-    {
-      "id": "8cf059131ded8004e668d4e56ea934500f72a253e3996c4ef48a0d5dd424d2b5",
-      "created_at": "2026-12-11T13:25:27.390873+00:00",
-      "category": "entertainment",
-      "headline": "MrBeast Sparks Backlash in Italy for Filming ‘Beast Games’ in Rome’s Colosseum",
-      "summary": "MrBeast has sparked backlash in Rome for renting the Colosseum for “Beast Games” Season 3. The world’s most popular YouTuber, whose real name is Jimmy Donaldson, prompted controversy after his company Momentum Showdowns reportedly spent €2 million ($2.1 million) to shoot the…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/digital/global/mrbeast-backlash-beast-games-rome-colosseum-1236972324/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Mr-Beast.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8cf059131ded8004e668d4e56ea934500f72a253e3996c4ef48a0d5dd424d2b5",
-      "source_title": "MrBeast Sparks Backlash in Italy for Filming ‘Beast Games’ in Rome’s Colosseum",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "मिस्टर बिस्टले रोमको कोलिसियममा ‘बिस्ट गेम्स’ खिचेपछि इटालीमा विवाद सिर्जना",
-      "summary_ne": "मिस्टर बिस्टले ‘बिस्ट गेम्स’ सिजन ३ का लागि कोलिसियम भाडामा लिएपछि रोममा विवाद उत्पन्न भएको छ। जिम्मी डोनाल्डसन वास्तविक नाम भएका विश्वका सबैभन्दा लोकप्रिय युट्युबरको कम्पनी 'मोमेन्टम शोडाउन्ट्स'ले सुटिङका लागि करिब २० लाख युरो (२१ लाख अमेरिकी डलर) खर्च गरेको खबर बाहिरिएपछि यो विवाद सुरु भएको हो।",
-      "hot_since": "2026-12-11T20:20:21.741395+00:00"
     }
   ]
 }
