@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T18:15:39.573723+00:00",
+  "updated": "2026-12-12T19:15:26.529026+00:00",
   "posts": [
+    {
+      "id": "6cdfccfe5e211bc722cc040208d1d0b8ca8a3adf5e20c8bfb66e8f99e64df017",
+      "created_at": "2026-12-12T19:15:26.529026+00:00",
+      "category": "tech",
+      "headline": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6cdfccfe5e211bc722cc040208d1d0b8ca8a3adf5e20c8bfb66e8f99e64df017",
+      "source_title": "Researchers derailed AI cyberattacks with video games",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "149bbdf5e0296842470c5cd803c29a48546f5e16858abf5f53787b45fd9b5d9d",
       "created_at": "2026-12-12T18:15:39.573723+00:00",
@@ -2422,23 +2436,6 @@
       "hot": false,
       "headline_ne": "टर्क समीकरण (चङ्गाहरू)",
       "summary_ne": "एरोनटिक्ससम्बन्धी आरम्भकर्ताहरूको गाइड: टर्क समीकरण (चङ्गाहरू), न्युटनको गतिका नियम र टर्क। न्युटनको गतिसम्बन्धी पहिलो नियमअनुसार जब कुनै वस्तुमा लाग्ने सबै बाह्य बलहरू सन्तुलित हुन्छन्, तब कुनै कुल बाह्य बल हुँदैन र वस्तु स्थिर गतिमा अगाडि बढ्छ वा…"
-    },
-    {
-      "id": "afe76e65272a854f0524e4a4b05b73fd5ceb4c2fd2de8e8cb23caeb1ae5b68c1",
-      "created_at": "2026-12-11T13:00:50.752837+00:00",
-      "category": "tech",
-      "headline": "Elizabeth Warren is sharpening her knives for AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=afe76e65272a854f0524e4a4b05b73fd5ceb4c2fd2de8e8cb23caeb1ae5b68c1",
-      "source_title": "Elizabeth Warren is sharpening her knives for AI industry",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "एआई उद्योगविरुद्ध सिनेटर एलिजाबेथ वारेन कडा रूपमा प्रस्तुत हुँदै",
-      "summary_ne": "सिनेटर एलिजाबेथ वारेन (डी-एमए) ले सिनेट बैंकिङ समितिको आगामी अध्यक्षको रूपमा आफ्नो अधिकार प्रयोग गर्दै एआईलाई नियन्त्रणमा लिन तयार छिन्—जसका लागि कार्यकारीहरूलाई जेल सजायको धम्की दिनुपरे पनि उनले पछि नहट्ने भएकी छिन्। उनले भनिन्, “कम्पनी र कार्यकारीहरूले उनीहरूको कारणबाट हुने क्षतिको नागरिक र फौजदारी जवाफदेहीबाट उम्कन पाउनु हुँदैन…”",
-      "hot_since": "2026-12-11T18:15:23.403468+00:00"
     }
   ]
 }
