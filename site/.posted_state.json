@@ -3650,10 +3650,10 @@
     "388cd24040f0b3e9cb849af948c967a0c46b165b96e30cc9dafba4e36f73a45c",
     "8aac7847958aac7f370a9f7e4a43bd8f38d51b09ff7c293094c7d01fc0073441",
     "d8a5c99375957be5ec33483b21813dd4b2f24ed2097f20b3e453f31f526cbeda",
-    "7fd62c39afadbcc3f8d35af1becef9215a26e5478bd3f7d33f285497e89aa3cd"
+    "7fd62c39afadbcc3f8d35af1becef9215a26e5478bd3f7d33f285497e89aa3cd",
+    "145f5dd3b2f3ae577dae2a29afedd96755e201130afa5f4fb8b8fdd68a492bc9"
   ],
   "titles": [
-    "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
     "RSP Chair Lamichhane to skip Nepal Infrastructure summit closing ceremony",
     "‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment",
     "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’",
@@ -3952,14 +3952,15 @@
     "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
     "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
     "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
-    "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters"
+    "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
+    "OpenAI’s new water and power numbers are missing the big picture"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 16,
       "entertainment": 16,
       "music": 15,
-      "tech": 11,
+      "tech": 12,
       "science": 6,
       "nepal": 16,
       "ai": 1
@@ -3967,6 +3968,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 153
+    "calls": 154
   }
 }
