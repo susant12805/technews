@@ -111,8 +111,9 @@
       "headline_ne": "ओपनएआईको आम्दानीमा ठूलो गिरावट आएको रिपोर्ट",
       "summary_ne": "नोभेम्बर महिनामा ओपनएआईले आफ्ना अधिकांश आम्दानीका लक्ष्यहरू पूरा गर्न असफल भएको रिपोर्ट गरिएको छ। कम्पनीको आम्दानी वृद्धिमा ठूलो सुस्तता देखिएको छ।",
       "source_title": "OpenAI reportedly sees major revenue slowdown",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-12T18:45:27.609955+00:00"
     },
     {
       "id": "145f5dd3b2f3ae577dae2a29afedd96755e201130afa5f4fb8b8fdd68a492bc9",
