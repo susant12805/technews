@@ -3524,14 +3524,17 @@
     "a7cc9f119ea1c01b575136a40d5ed0b1a8f3223d95e2f86660d97e32a98d3f1a",
     "ea9ffc2f2ca8ec7ff3d2689959b3e5841009669f6d2e1d6582b04998390ff5eb",
     "f5caf709d83e908a7b75e79f564652f3348dacc274316041918d2e5f5caf90da",
-    "95ca1a640bee18623d279326093e14ba96d2eb07324a58575998b19bd95b889b"
+    "95ca1a640bee18623d279326093e14ba96d2eb07324a58575998b19bd95b889b",
+    "162f43b70ec5f1e1c47ccec6a265b41142f16ad097bb50a2c7cb72be5d44c444",
+    "60b8ad9be12a8bae1594721977102a3455108fd55694c1ff1cf49162deb5ab02",
+    "5d6b10b98db7bbb5674b4957a91d2a727c739acd6f1ecdbcd97f0144c714c02f",
+    "1e6987e4c9050fd3d680a825cc84dc53cae7eec62a4d07f93364aa0c2c77bd38",
+    "6fdfc295b6bb1fcaa102a487c134a584256d7f38c5a03852eda5bdbf664aec77",
+    "f4d134a368ded5719432043e490fc2d5107aed23fa23b6caccd1c5928f32608b",
+    "b9607d8d5cb242be04a1c3ea470e8de9564fd681a2a9e2626a5c2b351e71c43a",
+    "ddf42f6602af5c5f39a61593ef73d37852a019cbb7cef6b07aab8bb1e7af4a62"
   ],
   "titles": [
-    "Nvidia just issued a slew of new warnings about problems with its business",
-    "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-    "How Big a Streaming Bump Did the Most Critically Acclaimed Albums of 2026 Get From Their Big Year-End List Finishes?",
-    "Randy Newman Premieres a New Song About Taylor Swift at His Secret L.A. Comeback Show — and She’s There to Hear It",
-    "78th International Human Rights Day being observed today",
     "10 Most Iconic Green Cards in Magic: The Gathering History",
     "NASA Upgrades Weather Models for Weeks, Months Ahead",
     "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -3826,21 +3829,26 @@
     "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
     "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
     "VMware now requires “entitlement-verified logins” to access support articles",
-    "Fuselage"
+    "Fuselage",
+    "Sauraha gears up for 20th Elephant and Tourism Festival",
+    "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
+    "Predator Director Is Officially Rebooting Another Cinematic Classic",
+    "TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event",
+    "Matic is making a robot with arms"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 5,
-      "entertainment": 5,
-      "music": 5,
-      "tech": 5,
+      "gaming": 6,
+      "entertainment": 6,
+      "music": 6,
+      "tech": 6,
       "science": 5,
-      "nepal": 5,
+      "nepal": 6,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 50
+    "calls": 51
   }
 }
