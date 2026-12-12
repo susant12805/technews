@@ -3608,10 +3608,10 @@
     "b5b044b81491a26eb57126fd5d7c2b12178cbc61040de1a88c86f7aefe629f5e",
     "e346085df8f261cc5796e80176a00661e784d46e2ffe77129d7fc708314deed6",
     "e94f57c017ef469470adaba890d7baa5adae3ffd2d6500a1ba62dec03b8481b3",
-    "c00839e413081cfae44c7049d04baf366fa81038f38aa2f0ce15cf87c4814786"
+    "c00839e413081cfae44c7049d04baf366fa81038f38aa2f0ce15cf87c4814786",
+    "3162cb18ba14548e4b1cd153cd5820746091022ca319fa1ee8b3f92220431aad"
   ],
   "titles": [
-    "MusiCares Expands Program to Support Touring Professionals’ Health & Wellbeing",
     "GTA 6 Has Taken Over This Retirement Home",
     "‘Scrubs’ Zach Braff & Showrunner Aseem Batra Break Down Season 2 Finale & That J.D.-Elliott Moment, Share Season 3 Hopes & To-Do List",
     "Just how shady is Trump’s Nvidia stock?",
@@ -3910,14 +3910,15 @@
     "AI fan films have none of their low-budget predecessors’ human charm",
     "RPP’s eighth General Convention begins in Kathmandu",
     "7 Major Changes The Game Awards Needs to Make to Be Taken Seriously",
-    "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail"
+    "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
+    "Search smuggling: AI rigs its research to prove its point"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 12,
       "entertainment": 12,
       "music": 10,
-      "tech": 8,
+      "tech": 9,
       "science": 6,
       "nepal": 12,
       "ai": 1
@@ -3925,6 +3926,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 112
+    "calls": 113
   }
 }
