@@ -3612,12 +3612,13 @@
     "3162cb18ba14548e4b1cd153cd5820746091022ca319fa1ee8b3f92220431aad",
     "9aa532f4834093146079aaea00575daefad8a67a14d1a9a95fce60e46a072f74",
     "c52ae781e5db0379131ee81ace8de2bc70ad734eb740f1bca8480c0b211de626",
-    "7e2b9ac08bbba88abf0f41945e0d096bf463072aa20ad2c7c87804e2f18c7a05"
+    "7e2b9ac08bbba88abf0f41945e0d096bf463072aa20ad2c7c87804e2f18c7a05",
+    "cfe3a24fe01589d839730838f87cadeefff3e5846f3337321020588319fea105",
+    "6911cef3a5f91b0a188b1ec50999f9ea6f3bfeb843de92b8c400425ad5623616",
+    "577b296388bf51c2778d7b44aaa18ae671c432edfa3c2e2d7039fbf2b734ada1",
+    "ea1806bcc491839bcf9c521cc389934be1ffdac7f63a8e38c98dfc82bdcca881"
   ],
   "titles": [
-    "GTA 6 Has Taken Over This Retirement Home",
-    "‘Scrubs’ Zach Braff & Showrunner Aseem Batra Break Down Season 2 Finale & That J.D.-Elliott Moment, Share Season 3 Hopes & To-Do List",
-    "Just how shady is Trump’s Nvidia stock?",
     "Teenager dies in tipper-motorcycle collision",
     "Paul McCartney Calls Kevin Godley ‘Not Only a Friend but a Supremely Creative Artist’ in Heartfelt Tribute",
     "A Wet Turnaround for the Four Corners",
@@ -3914,21 +3915,24 @@
     "RPP’s eighth General Convention begins in Kathmandu",
     "7 Major Changes The Game Awards Needs to Make to Be Taken Seriously",
     "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
-    "Search smuggling: AI rigs its research to prove its point"
+    "Search smuggling: AI rigs its research to prove its point",
+    "Budget to be allocated based on needs and priorities: Finance Minister Wagle",
+    "Tom Cruise’s Most Terrifying Sci-Fi Movie Is Free to Watch on YouTube",
+    "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 12,
-      "entertainment": 12,
+      "gaming": 13,
+      "entertainment": 13,
       "music": 10,
       "tech": 9,
       "science": 6,
-      "nepal": 12,
+      "nepal": 13,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 120
+    "calls": 121
   }
 }
