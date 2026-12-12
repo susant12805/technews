@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-12T21:50:22.388736+00:00",
+  "updated": "2026-12-12T22:00:35.800118+00:00",
   "posts": [
+    {
+      "id": "44c37e13f15ac61092c6f9a7b896b87cd5e0a47292999ec243126d148184055a",
+      "created_at": "2026-12-12T22:00:35.800118+00:00",
+      "category": "music",
+      "headline": "Rosie O’Donnell Moving Back to the United States",
+      "summary": "O'Donnell, who relocated to Ireland following Donald Trump's presidential reelection in 2024, says she is returning home to the United States. Rosie O’Donnell Moving Back to the United States Alex Young",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/rosie-odonnell-moving-back-to-the-united-states/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Rosie-ODonnell.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=44c37e13f15ac61092c6f9a7b896b87cd5e0a47292999ec243126d148184055a",
+      "source_title": "Rosie O’Donnell Moving Back to the United States",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "92166f5e6b0d0983ad797ce56c50e91ebd5d1ffd1e6a5053d3bc981106e0182b",
+      "created_at": "2026-12-12T22:00:35.798220+00:00",
+      "category": "tech",
+      "headline": "MediaTek AP Driver Vulnerabilities Include WPA2/WPA3 Auth Bypass and DoS",
+      "summary": "Security advisories reveal multiple vulnerabilities in the MediaTek AP driver, including a WPA2/WPA3 authentication bypass, SAE key recovery, and pre-authentication denial of service. The flaws were detailed on the Openwall oss-security mailing list.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=92166f5e6b0d0983ad797ce56c50e91ebd5d1ffd1e6a5053d3bc981106e0182b",
+      "headline_ne": "मिडियाटेक एपी ड्राइभरमा डब्ल्युपिए२/डब्ल्युपिए३ प्रमाणीकरण बाइपास लगायतका त्रुटिहरू भेटिए",
+      "summary_ne": "सुरक्षा विवरणहरूले मिडियाटेक एपी ड्राइभरमा डब्ल्युपिए२/डब्ल्युपिए३ प्रमाणीकरण बाइपास, एसएई कुञ्जी रिकभरी र पूर्व-प्रमाणीकरण डिनायल अफ सर्भिस सहितका धेरै त्रुटिहरू रहेको देखाएका छन्। यी कमजोरीहरूको विवरण ओपनवाल ओएस-सुरक्षा मेलिङ सूचीमा सार्वजनिक गरिएको थियो।",
+      "source_title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-12T22:00:35.798220+00:00"
+    },
     {
       "id": "7b5d588165d59db9743827c648d1ad2fa8623635b47e09f835cfd1ed60439844",
       "created_at": "2026-12-12T21:50:22.388736+00:00",
@@ -2404,38 +2435,6 @@
       "trend": 5,
       "hot": true,
       "hot_since": "2026-12-11T15:50:35.322873+00:00"
-    },
-    {
-      "id": "88712397769b3cc50cca7f0eb9e3fdce7b5ccf8a4c51171b3d29ca1bb7fe6ba1",
-      "created_at": "2026-12-11T14:40:33.259363+00:00",
-      "category": "science",
-      "headline": "Static Pressure Measurement",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Static Pressure Measurement This page shows two photographs of a wind tunnel model of a turbine blade. The model is used for diagnostic testing to determine the pressure distribution around the blade. At the lower right of the figure, we have…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/static-pressure/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/screenshot-2026-06-15-155244.png?w=1054",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=88712397769b3cc50cca7f0eb9e3fdce7b5ccf8a4c51171b3d29ca1bb7fe6ba1",
-      "source_title": "Static Pressure Measurement",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्टाटिक प्रेसर मर्मेन्ट",
-      "summary_ne": "एरोनटिक्ससम्बन्धी आरम्भिक गाइड: स्टाटिक प्रेसर मर्मेन्ट। यस पृष्ठमा टर्बाइन ब्लेडको विन्ड टनेल मोडलका दुईवटा तस्बिरहरू देखाएका छन्। उक्त मोडलको प्रयोग ब्लेड वरिपरिको प्रेसर वितरण पत्ता लगाउन डायग्नोस्टिक परीक्षणका लागि गरिन्छ। चित्रको तल दायाँ छेउमा, हामीसँग..."
-    },
-    {
-      "id": "eba117ee6ff33d13938c785a3afb937f596c7bc73125e71b0c62a4942ef2f579",
-      "created_at": "2026-12-11T14:40:33.240408+00:00",
-      "category": "entertainment",
-      "headline": "Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations",
-      "summary": "Marine Atlan’s buzzy first feature La Gradiva has topped the nominations for the 32nd edition of France’s Lumière Awards which were unveiled on Friday. The film has scored seven nominations ahead of Antonin Baudry’s De Gaulle, Emmanuelle Marre’s A Man of His Time (Notre Salut)…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/lumiere-awards-la-gradiva-nominations-1237248071/",
-      "image": "https://deadline.com/wp-content/uploads/2026/05/1.Still_LA-GRADIVA.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=eba117ee6ff33d13938c785a3afb937f596c7bc73125e71b0c62a4942ef2f579",
-      "source_title": "Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "ल्युमिएर अवार्ड्स: पहिलो चलचित्र ‘ला ग्रादिवा’ को सर्वाधिक मनोनयन",
-      "summary_ne": "शुक्रवार सार्वजनिक गरिएको फ्रान्सको ३२औँ ल्युमिएर अवार्ड्समा मारिन आत्लानको चर्चित पहिलो फिचर चलचित्र 'ला ग्रादिवा' ले सर्वाधिक मनोनयन प्राप्त गरेको छ। एन्टोइन बाउड्रीको 'दी गोल' र इमानुएल मारेको 'ए म्यान अफ इज टाइम (नोत्र सालुत)' लाई पछि पार्दै यस चलचित्रले सातवटा मनोनयन प्राप्त गरेको छ।"
     }
   ]
 }

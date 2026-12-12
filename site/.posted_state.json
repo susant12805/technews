@@ -3692,11 +3692,13 @@
     "07befc16a592e25b76a2ec67e69c2bdfff7e2c64622769560d2d8831e7fd71aa",
     "8429f62869f8380713adcbfd36b631f7d6ab64df68f023643d6603cc315f7bdd",
     "fbdf58c02094af73afb8733c98818ca2bbd00940e31b8b824c99f9d7ba9b5367",
-    "7b5d588165d59db9743827c648d1ad2fa8623635b47e09f835cfd1ed60439844"
+    "7b5d588165d59db9743827c648d1ad2fa8623635b47e09f835cfd1ed60439844",
+    "92166f5e6b0d0983ad797ce56c50e91ebd5d1ffd1e6a5053d3bc981106e0182b",
+    "072f3c385730ead7fb3117284c442963abf3e7a97eea0baa0c99f48179aa75ac",
+    "44c37e13f15ac61092c6f9a7b896b87cd5e0a47292999ec243126d148184055a",
+    "33c20641a522bff0da32b5bf8dd1cd138f7128a9b05d650888b0b2f34eb59b9f"
   ],
   "titles": [
-    "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-    "Honoring human rights defenders",
     "Gatwick reveals £7bn investment despite opposition",
     "Drunken Goddess Reflux Sells A Million Copies In A Day After Canceling Its Demo Over AI Concerns",
     "Berlin Teasers: Anthony Hopkins, Nicholas Galitzine, Ella Purnell & Rachel Zegler Films Set To Debut At 2027 Edition",
@@ -3994,14 +3996,16 @@
     "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
     "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
     "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
-    "Pastoralism as a way to revive the Himalaya"
+    "Pastoralism as a way to revive the Himalaya",
+    "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+    "Rosie O’Donnell Moving Back to the United States"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 20,
       "entertainment": 20,
-      "music": 19,
-      "tech": 14,
+      "music": 20,
+      "tech": 15,
       "science": 6,
       "nepal": 20,
       "ai": 4,
@@ -4010,6 +4014,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 191
+    "calls": 192
   }
 }

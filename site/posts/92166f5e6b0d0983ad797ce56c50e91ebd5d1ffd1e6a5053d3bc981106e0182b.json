@@ -1,0 +1,17 @@
+{
+  "id": "92166f5e6b0d0983ad797ce56c50e91ebd5d1ffd1e6a5053d3bc981106e0182b",
+  "created_at": "2026-12-12T22:00:35.798220+00:00",
+  "category": "tech",
+  "headline": "MediaTek AP Driver Vulnerabilities Include WPA2/WPA3 Auth Bypass and DoS",
+  "summary": "Security advisories reveal multiple vulnerabilities in the MediaTek AP driver, including a WPA2/WPA3 authentication bypass, SAE key recovery, and pre-authentication denial of service. The flaws were detailed on the Openwall oss-security mailing list.",
+  "source_name": "Hacker News: Front Page",
+  "source_url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+  "image": null,
+  "post_url": "https://tech.susantgyawali.com.np/?slug=92166f5e6b0d0983ad797ce56c50e91ebd5d1ffd1e6a5053d3bc981106e0182b",
+  "headline_ne": "मिडियाटेक एपी ड्राइभरमा डब्ल्युपिए२/डब्ल्युपिए३ प्रमाणीकरण बाइपास लगायतका त्रुटिहरू भेटिए",
+  "summary_ne": "सुरक्षा विवरणहरूले मिडियाटेक एपी ड्राइभरमा डब्ल्युपिए२/डब्ल्युपिए३ प्रमाणीकरण बाइपास, एसएई कुञ्जी रिकभरी र पूर्व-प्रमाणीकरण डिनायल अफ सर्भिस सहितका धेरै त्रुटिहरू रहेको देखाएका छन्। यी कमजोरीहरूको विवरण ओपनवाल ओएस-सुरक्षा मेलिङ सूचीमा सार्वजनिक गरिएको थियो।",
+  "source_title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+  "trend": 3,
+  "hot": true,
+  "hot_since": "2026-12-12T22:00:35.798220+00:00"
+}
