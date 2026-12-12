@@ -3563,13 +3563,15 @@
     "c448f2188041686aa3171eb31e6d6022d35835dc6d06628c272149ff60b47d4c",
     "5ccb9b61756c599ac06a860336ab011e334f94e52f9cef5d27d50e796d62441b",
     "186366f89e54e402218d3ec32df8be6f7a5245db9abf6e1f2efcd7cf7c303ea5",
-    "29b2d71d44b83ec13ee69779db259a81c947abd3deaa89cbdab79f8339666892"
+    "29b2d71d44b83ec13ee69779db259a81c947abd3deaa89cbdab79f8339666892",
+    "6df967b9425d87b3a05001086df35cb912b3c0695a55a4d97e9cfc44cc6dd868",
+    "3816aedf3847929c4d7b451ae869470d5d1e4d533f3caba94585acdf195bcefd",
+    "70641598976769b6a0ef191aead636b203b560b86f086ab9bdeb4d25d082132c",
+    "82b239111ada4b376faf3a4b6e5b0470adcdd6b7352f67e6b6abd91eed431cef",
+    "d6d024dea3bee417bc8b95665962d52f0a4332f4eb1a8d04965b3146b2e88e9f",
+    "96a4885e6432950133ed84029a6bebb3378f6ce5a63aaf1d745095af6b5b40b6"
   ],
   "titles": [
-    "House House confirms it pulled Untitled Goose Game from Xbox",
-    "Aaron Carter’s Son to Receive $850,000 in Lawsuit Over Xanax Prescriptions",
-    "Nepal to bat first after UAE elects to field",
-    "‘Chicago Med’ Pays Tribute To Marlyne Barrett Following Death At 48",
     "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
     "NASA Missions Benefit US Economy with Jobs, New Technologies",
     "Nepal takes on UAE in ICC World Cup Qualifier Playoff today",
@@ -3865,21 +3867,25 @@
     "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”",
     "KU marks 35th foundation day, posthumously honours founding VC Sharma",
     "UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs",
-    "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming"
+    "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
+    "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
+    "Home Minister Gurung admitted to hospital following infection at dog-bite site",
+    "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
+    "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 8,
-      "entertainment": 8,
-      "music": 8,
+      "gaming": 9,
+      "entertainment": 9,
+      "music": 9,
       "tech": 7,
       "science": 5,
-      "nepal": 8,
+      "nepal": 9,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 80
+    "calls": 81
   }
 }
