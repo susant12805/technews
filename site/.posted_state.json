@@ -3539,14 +3539,14 @@
     "0922d5942e708c42ca5a488a1d43f46574fc6814a79f34bb48ec9278d14fa54b",
     "0ccb56fc4a5ee965228592a97847db6fd1fb5cda784eaf034896e1ce9249727e",
     "c79212e0cdf4c5f50ee24fc40fee3b8336e495585568568e64494659785c19c1",
-    "faf54a5a7bffa13fd6d00e349760cbbb38a2d92b135c6d5c830368b40090c3eb"
+    "faf54a5a7bffa13fd6d00e349760cbbb38a2d92b135c6d5c830368b40090c3eb",
+    "67389df79b13dd0cc85f32d7e5f5c30bf68f3f6fa270656a5d07927618b09bf8",
+    "34648805b1fd16c2fcbfde1f13daefb60a539ea4f995e7eef8b0e52f2be2edd3",
+    "01ea9e561d999e88eb8d1964372f409806e896027f03e9c4a9109e4f49d02520",
+    "b596ff0e58141c0880d05a9906f5e6149c8475a207aadae9c44a0f278d45409d",
+    "439d009b53874e9643e3c77b8d8b983f9f32d9e43f1407da68ef6d3ebf2fc630"
   ],
   "titles": [
-    "10 Most Iconic Green Cards in Magic: The Gathering History",
-    "NASA Upgrades Weather Models for Weeks, Months Ahead",
-    "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "Black Promoters Collective & City of New Orleans Partner to Produce New ONYX Festival",
-    "Ahead of Congressional Hearing, Movie Theaters and Creators Push to Get a Piece of Federal Film Tax Credit",
     "LibreOffice downloads and donations surge as Europe grows wary of US tech",
     "President calls for collective efforts to protect human rights",
     "The moment Mandy went viral... - GTA 6",
@@ -3841,21 +3841,26 @@
     "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
     "Predator Director Is Officially Rebooting Another Cinematic Classic",
     "TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event",
-    "Matic is making a robot with arms"
+    "Matic is making a robot with arms",
+    "Economic development possible only through government-private sector cooperation: Minister Timilsina",
+    "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
+    "U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online",
+    "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
+    "CDC finally reports all measles deaths after RFK Jr. deleted some from data"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 6,
-      "entertainment": 6,
-      "music": 6,
-      "tech": 6,
+      "gaming": 7,
+      "entertainment": 7,
+      "music": 7,
+      "tech": 7,
       "science": 5,
-      "nepal": 6,
+      "nepal": 7,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 60
+    "calls": 61
   }
 }
