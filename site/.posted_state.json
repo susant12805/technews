@@ -3593,7 +3593,8 @@
     "baa02c293b43036f509e7819f6b6437e8e52c2e4c5bbc652eef126b78c63f8ff",
     "39d4710af136eac0d9e7ddf1169b097bcf6bc09e5d9abeb7d8ac161a33e71896",
     "8f5ffcd3de17231a2670f6d29c130d2af5e45e0c9dac0b788bb6fce022aa30ca",
-    "3c37f5bacf1697b358c7c3e66b9109cd40ba3c9c330380529ab10c7f17dc03af"
+    "3c37f5bacf1697b358c7c3e66b9109cd40ba3c9c330380529ab10c7f17dc03af",
+    "49f59cf45b79c94943e21fbb02c863bbbfeccac61847f981789c456cdb31cf9b"
   ],
   "titles": [
     "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
@@ -3910,6 +3911,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 99
+    "calls": 100
   }
 }
