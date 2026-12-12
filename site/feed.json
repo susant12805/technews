@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12T11:05:24.321273+00:00",
+  "updated": "2026-12-12T12:05:30.916528+00:00",
   "posts": [
+    {
+      "id": "a9c456a3b56e835a632bb5a5c3ae9094b50d83dfc0b918125aa362df7d9135fa",
+      "created_at": "2026-12-12T12:05:30.916528+00:00",
+      "category": "tech",
+      "headline": "AI Fan Films Lack the Human Charm of Low-Budget Predecessors",
+      "summary": "Recent internet releases of AI-generated films, such as Odysseus: The Fall, attempt to mimic the look of professional studio blockbusters. However, critics note that these sloppy productions lack the human charm found in traditional low-budget fan films.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a9c456a3b56e835a632bb5a5c3ae9094b50d83dfc0b918125aa362df7d9135fa",
+      "headline_ne": "एआई फ्यान फिल्महरूमा कम बजेटका पारम्परिक चलचित्रजस्तो मानवीय आकर्षणको अभाव",
+      "summary_ne": "ओडिसियस: द फल लगायत हालै इन्टरनेटमा आएका एआईबाट निर्मित चलचित्रहरूले व्यावसायिक स्टुडियो ब्लकबस्टरको रूप नक्कल गर्ने प्रयास गरेका छन्। तर, यी लापरवाह प्रस्तुतिहरूमा परम्परागत कम बजेटका फ्यान फिल्महरूमा पाइने मानवीय आकर्षणको अभाव रहेको आलोचकहरूले औँल्याएका छन्।",
+      "source_title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3b41e40d17cc1ed66ea01b249810d3dad008b7859a27a9ee2230c61a4777b15f",
       "created_at": "2026-12-12T11:05:24.321273+00:00",
@@ -2421,23 +2437,6 @@
       "headline_ne": "फ्रमसफ्टवेयरले सार्वजनिक गर्‍यो अहिलेसम्मकै 'सबैभन्दा ठूलो' आर्मर्ड कोर, ट्रיילरमा देखियो को-अप फिचर",
       "summary_ne": "'दण्ड श्रम इकाईमा स्वागत छ, कैदी'",
       "hot_since": "2026-12-12T02:05:19.655208+00:00"
-    },
-    {
-      "id": "a44414c3c31bca5e4ac7fcd58d8455bbbabb416f6a27be650786bc1629bf9fba",
-      "created_at": "2026-12-11T07:25:32.497559+00:00",
-      "category": "nepal",
-      "headline": "Temporary housing construction begins for Budhi Gandaki flood-displaced families",
-      "summary": "GORKHA: Construction of temporary shelters has begun for 75 families displaced by the Budhi Gandaki flood that struck the district on October 11. The transitional housing units are being built with support from an international non-governmental organization for affected…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/11/578849/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/10/Budhigandaki-flood-Gorkha-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a44414c3c31bca5e4ac7fcd58d8455bbbabb416f6a27be650786bc1629bf9fba",
-      "source_title": "Temporary housing construction begins for Budhi Gandaki flood-displaced families",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-11T07:40:23.201070+00:00",
-      "headline_ne": "बुढीगण्डकी बाढीले विस्थापित परिवारका लागि अस्थायी आवास निर्माण सुरु",
-      "summary_ne": "गोरखा: गत असोज २५ गते (अक्टोबर ११) जिल्लामा आएको बुढीगण्डकीको बाढीबाट विस्थापित भएका ७५ परिवारका लागि अस्थायी आश्रयस्थल निर्माण सुरु गरिएको छ। प्रभावितहरूका लागि एक अन्तर्राष्ट्रिय गैरसरकारी संस्थाको सहयोगमा यी ट्रान्जिटर आवासहरू निर्माण गरिँदैछन्।"
     }
   ]
 }
