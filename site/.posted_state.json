@@ -3628,10 +3628,12 @@
     "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f",
     "b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2",
     "fd44141e8a6956098f3cc30b77c90b856977d4d6bfd888267dd0af47c399364c",
-    "906235db29f4b3d22049d3e7ac2efe89a0429dd7dbc57a25331b77bae72f2c51"
+    "906235db29f4b3d22049d3e7ac2efe89a0429dd7dbc57a25331b77bae72f2c51",
+    "dce2dfad3c075fd9a0d30c8c3f799b610c31fc1d1471a2d4d27ac86101a1462e",
+    "84bd4150fa3b8e28588a82604b7937a9090f88ead09939d11f9299fa00d05c14",
+    "6339ef9e4c9341e4765e8c44f1a7da91ceecfda0572c5d37f7bf40facd4ad0fc"
   ],
   "titles": [
-    "‘Werwulf’ First Reactions: Robert Eggers’ Latest Is the ‘Most Evil,’ ‘Gruesome’ Film of the Year With a ‘Bone-Chilling Performance’ From Aaron Taylor-Johnson",
     "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
     "US draft law that could restrict publication of open weights AI models [pdf]",
     "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
@@ -3930,13 +3932,14 @@
     "Nepal need 169 runs to win against Jersey",
     "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
     "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
-    "Why the SpaceX-Tesla merger fell apart"
+    "Why the SpaceX-Tesla merger fell apart",
+    "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 14,
       "entertainment": 14,
-      "music": 11,
+      "music": 12,
       "tech": 10,
       "science": 6,
       "nepal": 14,
@@ -3945,6 +3948,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 137
+    "calls": 138
   }
 }

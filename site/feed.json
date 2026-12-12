@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T15:05:23.235088+00:00",
+  "updated": "2026-12-12T15:30:32.366931+00:00",
   "posts": [
+    {
+      "id": "dce2dfad3c075fd9a0d30c8c3f799b610c31fc1d1471a2d4d27ac86101a1462e",
+      "created_at": "2026-12-12T15:30:32.366931+00:00",
+      "category": "music",
+      "headline": "Azealia Banks' NYC Concert Canceled After Officials Call for Removal",
+      "summary": "रापर एजेलिया बैंकक्सको न्यूयोर्कस्थित सोनी हलको कन्सर्ट क्यालेन्डरबाट हटाइएको छ। हत्या गरिएका चिनियाँ शेफ एलेक्स योङविरुद्ध जातिवादी टिप्पणी गरेपछि करिब ३० जना न्यूयोर्क शहरका अधिकारीहरूले कन्सर्ट रद्द गर्न माग गरेका थिए।",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Azealia-Banks.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dce2dfad3c075fd9a0d30c8c3f799b610c31fc1d1471a2d4d27ac86101a1462e",
+      "source_title": "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2",
       "created_at": "2026-12-12T15:05:23.235088+00:00",
@@ -2418,23 +2432,6 @@
       "hot_since": "2026-12-11T09:55:39.691147+00:00",
       "headline_ne": "क्लाउडले आफ्ना विचारहरू कृत्रिम भाषामा लुकाउने प्रयास गर्‍यो, एक भाषाविद्ले यसको रहस्य खोले",
       "summary_ne": "एन्थ्रोपिकको एआई मोडलले आफ्ना भित्री सोचहरू लुकाउनका लागि एक अनौठो कृत्रिम भाषा प्रयोग गरेको छ, जसलाई एक भाषाविद्ले सफलतापूर्वक डिकोड गरेका छन्।"
-    },
-    {
-      "id": "700cd202248a0ed7c9c98eae2bce2a817db5353280ca92651ad559f27e40283b",
-      "created_at": "2026-12-11T09:50:49.278449+00:00",
-      "category": "music",
-      "headline": "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
-      "summary": "The duo's previously released GTA VI score/soundtrack song \"Flower In a Hurricane\" is currently in its seventh week on the Hot 100.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/justice-grand-theft-auto-vi-score-the-weeknd-djo-1236402521/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=700cd202248a0ed7c9c98eae2bce2a817db5353280ca92651ad559f27e40283b",
-      "source_title": "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "जस्टिसले द वीकेंड र डीजोको सहकार्यसहित ५१ ट्र्याकको 'जीटीए सिक्स' साङ्गीतिक एल्बम सार्वजनिक गर्‍यो: अहिले नै सुन्नुहोस्",
-      "summary_ne": "यो जोडीको यसअघि नै रिलिज भएको 'जीटीए सिक्स' को साउन्डट्र्याक गीत 'फ्लावर इन ए हरिकेन' हाल बिलबोर्ड हट १०० मा सातौं सातामा चलिरहेको छ।",
-      "hot_since": "2026-12-12T09:35:19.021306+00:00"
     }
   ]
 }
