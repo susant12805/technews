@@ -3496,7 +3496,8 @@
     "acec2468529c141b85f70afd84b19e78c38c36588e7be3f9f76c954d774ec1e0",
     "86e13a3f85eb1b5f8f8de6217571ea8fcde907b256b275d811d6ce6013178400",
     "30b40f678208bf735e6fe9f60147b59ff5100e0ba0faf2095668cb6a76bc8831",
-    "dbad8821f6b15b40ee3298fa75b8bc98c7e873097bf5f6f6f7bdb32e62fdfd7b"
+    "dbad8821f6b15b40ee3298fa75b8bc98c7e873097bf5f6f6f7bdb32e62fdfd7b",
+    "7d4d97097b6d27aa39a023d335338e0a9d766e0a9ca0d9ed0300baaf02c5a3dd"
   ],
   "titles": [
     "Anthropic tries to block Claude from being used to crack security systems",
@@ -3813,6 +3814,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 25
+    "calls": 26
   }
 }
