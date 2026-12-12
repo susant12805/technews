@@ -3662,12 +3662,13 @@
     "0f0c6d1bf81ab52b85ec99fb84691ee6618bec52adf8cdfbf511eb71a5dfade3",
     "1add9b4566dc3b5017c606214a8b2487646820f3c3369084e8d4239da5968ab2",
     "a9bb80f03bcf56140926f2f4871a39462e6feec8e15d581bfd0cdfe3811a5dd7",
-    "ce4e87144dae4c67f27e81b05649186b7916fb7469e805e43a0690d69bde972e"
+    "ce4e87144dae4c67f27e81b05649186b7916fb7469e805e43a0690d69bde972e",
+    "5fa682904f47891a525ca8f00d10dde0fe0ac6531fc265ed01e4ed61904d5b18",
+    "7a91a9d566c3bfd906cc32f711857384685c47613b5890ea25740c88711a7121",
+    "149bbdf5e0296842470c5cd803c29a48546f5e16858abf5f53787b45fd9b5d9d",
+    "7b53a8906ef9b2c0bbe9dd9d2de675fcf6fcfa7d40c5d2b0418f5abcd8bef9ee"
   ],
   "titles": [
-    "Older people who socialise with children live longer – even if they’re not relatives",
-    "The most amazing space photos of 2026",
-    "Discipline, creativity and social responsibility should be promoted through education: President Paudel",
     "Did Rahul Kohli give the best game performance of the year?",
     "Striking Locations From ‘Fjord’ & ‘Outer Banks’ Among EUFCN Awards Finalists",
     "How do you capture a data center?",
@@ -3964,22 +3965,25 @@
     "OpenAI reportedly sees major revenue slowdown",
     "Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey",
     "Lego owner set to take over UK theme park giant",
-    "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers"
+    "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
+    "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
+    "NC directs districts to submit list of Deuba faction supporters within a week"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 16,
-      "entertainment": 16,
+      "gaming": 17,
+      "entertainment": 17,
       "music": 16,
       "tech": 12,
       "science": 6,
-      "nepal": 16,
+      "nepal": 17,
       "ai": 3,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 160
+    "calls": 161
   }
 }
