@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T17:45:31.258407+00:00",
+  "updated": "2026-12-12T18:00:47.347725+00:00",
   "posts": [
+    {
+      "id": "fc7346e1d133e05a00a138df7437429c8dd7746f1e1352f15f11ddbd71a26c35",
+      "created_at": "2026-12-12T18:00:47.347725+00:00",
+      "category": "ai",
+      "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fc7346e1d133e05a00a138df7437429c8dd7746f1e1352f15f11ddbd71a26c35",
+      "source_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7537fdd6ab01ce6125447056990cfd9786e74818e8ba9ec15c713db18d6b8a01",
       "created_at": "2026-12-12T17:45:31.258407+00:00",
@@ -2416,22 +2430,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-11T12:45:40.926920+00:00"
-    },
-    {
-      "id": "2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd",
-      "created_at": "2026-12-11T12:15:26.363540+00:00",
-      "category": "music",
-      "headline": "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
-      "summary": "Recorded in 2002, the song will appear on the Scottish post-rock band's upcoming compilation, Happy Tears. Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream Karan Singh",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/mogwai-if-not-destroyed-true-release/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Mogwai-Previously-Unreleased-Song-If-Not-Destroyed-True.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd",
-      "source_title": "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "mogwai ले पहिल्यै रिलिज नभएको गीत “If Not Destroyed: True” सार्वजनिक गरे",
-      "summary_ne": "सन् २००२ मा रेकर्ड गरिएको यो गीत स्कटिश पोस्ट-रक ब्यान्डको आगामी संकलन 'ह्याप्पी टियर्स' (Happy Tears) मा समावेश हुनेछ।"
     }
   ]
 }
