@@ -3637,10 +3637,12 @@
     "11d922fc492eb294005a1e462bb7f6b33df11f569e2347b426c7951ad3a79030",
     "25e48d3e676b082f7ba8361350778f839469d249f8b3179342ab6f44f1611ed6",
     "e22aeb20866daf72d75a4929cd3a363b3c23edc4f094e2ce7f5216d54328a0ee",
-    "80181a6147b8f1270cab672ed077ab4b8aaa0fc881afb6ab601e40a442660c0a"
+    "80181a6147b8f1270cab672ed077ab4b8aaa0fc881afb6ab601e40a442660c0a",
+    "4c1706b5e9bfc1f6331e693a231cf670cea84b538e71c364310d1d13c79b6503",
+    "6eeefd6a00e47fa5146923bca28331511153c77544d93feeddebba0febe1a813",
+    "4bb10b91d649b5c276d04b9adbfca71f5635f755c95f834effbff4a0559c0782"
   ],
   "titles": [
-    "Which of This Year’s Additions to the National Film Registry Is Your Favorite? Vote!",
     "ICC Cricket World Cup Qualifier Play-off: Nepal thrash UAE by 64 runs",
     "Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’",
     "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
@@ -3939,14 +3941,15 @@
     "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
     "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
     "Five people, including former ward chairperson, arrested on drug trafficking charges",
-    "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes"
+    "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes",
+    "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 15,
       "entertainment": 15,
       "music": 12,
-      "tech": 10,
+      "tech": 11,
       "science": 6,
       "nepal": 15,
       "ai": 1
@@ -3954,6 +3957,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 141
+    "calls": 142
   }
 }
