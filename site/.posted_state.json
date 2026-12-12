@@ -3474,15 +3474,16 @@
     "f8ce6468699592a71db8ec4c7cfe49701b7bb2adbab6d5090a08f14e97281494",
     "c933a2533a49210957ed318e9e43c027006970acc918741e16811bf23341188b",
     "df826b4c3ac259af6ead544595e46d64f68e6e41016443ec95e539e8ee6c5e4c",
-    "668d6d607762999f559cb585530aa4013b2bb083d010b91240ec0b69905ca5e6"
+    "668d6d607762999f559cb585530aa4013b2bb083d010b91240ec0b69905ca5e6",
+    "dce1d6eb6e4abdc73e211783bb3fe6c6926c0ab98acc5622eda7b1ac60866d70",
+    "f33ba39fdfe9999e39c2884c0d6044704d8aa8f38513a682700b71bccc4565e4",
+    "6491d47eade872432684fcf6d3992b2aefcfb9af7467cde847f6c8c2652b1583",
+    "3a85bddc52e6b55310a0e79b208bdde3d7b2a598bbbf6932cb32d4183e5b9c47",
+    "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
+    "c078c6b604de9ebdb7ec6311c4de6ee967a680808dd0e336427cbb789b8ee3a4",
+    "c7642dfa5fe105f39c52a4b800965c8a8b474072b5d7141bd38ca5eb5a2de944"
   ],
   "titles": [
-    "Dazzling Decorations Habitat Dex list for Pokémon Pokopia DLC",
-    "Google will spin up quantum computer at MIT in 2028",
-    "Drake ‘Not Like Us’ Case, Mariah ‘Christmas’ Win, Paris Jackson Ruling & More Music Law News",
-    "NASA Invites Media to Artemis III Short Stack Tanking Test",
-    "In memoriam: Ragini Upadhyay 1959-2026",
-    "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
     "Federal Reserve hikes US interest rate and signals further rise likely in 2027",
     "World Mechanics launches with $30 million to peer inside the AI that powers robots",
     "Javier Pons Will Become President of Telemundo as Chairman Luis Fernández Readies Exit",
@@ -3776,22 +3777,26 @@
     "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
     "Free Fall without Air Resistance",
     "NC President Gagan Thapa forms disciplinary committee amid parallel convention row",
-    "Jensen Huang was unsure if he had security clearance. How is that possible?"
+    "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "The Internet Reacts To The Game Awards 2026",
+    "‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time",
+    "Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas",
+    "Google’s SynthID Detector is checking for C2PA metadata now",
+    "Falling Object with Air Resistance",
+    "NEPSE drops 9.84 points as trading turnover declines"
   ],
   "daily": {
-    "2026-12-11": {
-      "music": 20,
-      "entertainment": 20,
-      "gaming": 20,
-      "science": 20,
-      "tech": 20,
-      "nepal": 20,
-      "business": 10,
-      "ai": 8
+    "2026-12-12": {
+      "gaming": 1,
+      "entertainment": 1,
+      "music": 1,
+      "tech": 1,
+      "science": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-11",
-    "calls": 200
+    "date": "2026-12-12",
+    "calls": 8
   }
 }

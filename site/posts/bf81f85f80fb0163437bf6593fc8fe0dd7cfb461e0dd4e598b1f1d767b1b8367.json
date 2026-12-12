@@ -1,0 +1,16 @@
+{
+  "id": "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
+  "created_at": "2026-12-12T00:00:43.970998+00:00",
+  "category": "tech",
+  "headline": "Google's SynthID Detector Now Checks C2PA Metadata",
+  "summary": "Google's SynthID Detector can now spot C2PA content credentials to flag AI-generated or AI-edited media and provide background information. SynthID is a Google-developed watermarking approach, though it is currently only supported by a few companies.",
+  "source_name": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+  "post_url": "https://tech.susantgyawali.com.np/?slug=bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
+  "headline_ne": "गुगलको सिन्थआईडी डिटेक्टरले अब सीटुपीए मेटाडाटा जाँच गर्ने",
+  "summary_ne": "गुगलको सिन्थआईडी डिटेक्टरले अब एआईद्वारा उत्पन्न वा सम्पादन गरिएका मिडियालाई पहिचान गर्न र पृष्ठभूमि जानकारी दिन सीटुपीए सामग्री प्रमाणहरू पत्та लगाउन सक्छ। सिन्थआईडी गुगलद्वारा विकसित वाटरमार्क गर्ने तरिका हो, यद्यपि हाल यसलाई केही कम्पनीहरूले मात्र समर्थन गरेका छन्।",
+  "source_title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "trend": 0,
+  "hot": false
+}
