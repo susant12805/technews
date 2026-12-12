@@ -3556,7 +3556,8 @@
     "8a9e2ed674b57814fd0a052d8286bb8f03e472e9fb089589df4f1e27a58f6c34",
     "fe14c6d4dec308c5cee63ae22b85f7f3d18bd20eb3fad85989248b98071b8746",
     "a50f4dd681ff68eac5812332db3e224e7016a093dc2c076927bdabc1fc8ca6b4",
-    "5bfcb760a6728531a50e3f869df0392ed06c639a8c14c83702d9e6e279b785c4"
+    "5bfcb760a6728531a50e3f869df0392ed06c639a8c14c83702d9e6e279b785c4",
+    "1dff474bfb30f17016713ee9fc638d6ccd2979e04fc078fddb4e4338b2055528"
   ],
   "titles": [
     "House House confirms it pulled Untitled Goose Game from Xbox",
@@ -3873,6 +3874,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 71
+    "calls": 72
   }
 }
