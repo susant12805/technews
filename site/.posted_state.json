@@ -3634,12 +3634,12 @@
     "6339ef9e4c9341e4765e8c44f1a7da91ceecfda0572c5d37f7bf40facd4ad0fc",
     "99069bcb5c4c1ec3569c32d9cc38951de06e924b4b7aa9f9f7ac6f6db135124d",
     "0043960287a5458fdf9419b5525d607abab2daaf1c4c81dbd967dc527e6cc71a",
-    "11d922fc492eb294005a1e462bb7f6b33df11f569e2347b426c7951ad3a79030"
+    "11d922fc492eb294005a1e462bb7f6b33df11f569e2347b426c7951ad3a79030",
+    "25e48d3e676b082f7ba8361350778f839469d249f8b3179342ab6f44f1611ed6",
+    "e22aeb20866daf72d75a4929cd3a363b3c23edc4f094e2ce7f5216d54328a0ee",
+    "80181a6147b8f1270cab672ed077ab4b8aaa0fc881afb6ab601e40a442660c0a"
   ],
   "titles": [
-    "Steam Officially Makes 9/10 Wild West Shooter Free to Keep Forever",
-    "US draft law that could restrict publication of open weights AI models [pdf]",
-    "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
     "Which of This Year’s Additions to the National Film Registry Is Your Favorite? Vote!",
     "ICC Cricket World Cup Qualifier Play-off: Nepal thrash UAE by 64 runs",
     "Nathan Fielder and Jennifer Lawrence Have a Wild Conversation About the Crucifixion of Jesus and Elizabeth Holmes: ‘Do You Feel Like You Have the Devil in You?’",
@@ -3936,21 +3936,24 @@
     "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
     "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
     "Why the SpaceX-Tesla merger fell apart",
-    "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef"
+    "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
+    "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
+    "Five people, including former ward chairperson, arrested on drug trafficking charges",
+    "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes"
   ],
   "daily": {
     "2026-12-12": {
-      "gaming": 14,
-      "entertainment": 14,
+      "gaming": 15,
+      "entertainment": 15,
       "music": 12,
       "tech": 10,
       "science": 6,
-      "nepal": 14,
+      "nepal": 15,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 140
+    "calls": 141
   }
 }
