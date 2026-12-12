@@ -3674,10 +3674,10 @@
     "af13dc328db620be7a00294c6172cc927b810a607809090be39e444427feda13",
     "030444d04ca8318c45619161f8dc73f651c0ae33ff22f48a2d2b344e727d1023",
     "660ff57ddcc9ce8c6c11ea6cb337d932c94824192a34521f7b21f7ad587e6200",
-    "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33"
+    "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33",
+    "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2"
   ],
   "titles": [
-    "2027 will be the hottest year on record by a wide margin",
     "Royal Mail six-day delivery duty may need to change, regulator says",
     "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
     "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -3976,14 +3976,15 @@
     "Researchers derailed AI cyberattacks with video games",
     "Where to Stream UFC 335: Oliveira vs. Lopes",
     "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free",
-    "Korala border blanketed in snow as severe cold intensifies"
+    "Korala border blanketed in snow as severe cold intensifies",
+    "OpenAI proves the abc conjecture [pdf]"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 18,
       "entertainment": 18,
       "music": 16,
-      "tech": 13,
+      "tech": 14,
       "science": 6,
       "nepal": 18,
       "ai": 3,
@@ -3992,6 +3993,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 172
+    "calls": 173
   }
 }

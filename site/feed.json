@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-12T19:25:21.876637+00:00",
+  "updated": "2026-12-12T19:40:29.171951+00:00",
   "posts": [
+    {
+      "id": "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
+      "created_at": "2026-12-12T19:40:29.171951+00:00",
+      "category": "tech",
+      "headline": "OpenAI publishes preprint claiming proof of the abc conjecture",
+      "summary": "OpenAI has released a preprint document detailing a proof for the abc conjecture. The paper was made available on GitHub in December 2026.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "image": "https://opengraph.githubassets.com/8f3d12fa86b65121bd1a165c2a0a1462ca941845aacd5968fa0d3e8c0e9303cf/openai/math",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
+      "headline_ne": "abc अनुमानको प्रमाणसहित ओपनएआईले प्रिप्रिन्ट प्रकाशित गर्‍यो",
+      "summary_ne": "ओपनएआईले abc अनुमानको प्रमाणसहितको एक प्रिप्रिन्ट कागजात सार्वजनिक गरेको छ। उक्त शोधपत्र सन् २०२६ को डिसेम्बरमा github मा उपलब्ध गराइएको हो।",
+      "source_title": "OpenAI proves the abc conjecture [pdf]",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-12T19:40:29.171951+00:00"
+    },
     {
       "id": "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33",
       "created_at": "2026-12-12T19:25:21.876637+00:00",
@@ -2421,22 +2438,6 @@
       "hot_since": "2026-12-11T13:25:27.388146+00:00",
       "headline_ne": "नेपाल बार एसोसिएसनद्वारा एआईको प्रयोगमा मानव अधिकारको सुनिश्चितताको माग",
       "summary_ne": "नेपाल बार एसोसिएसनले ४० बुँदे धनगढी घोषणापत्र-२०८३ जारी गर्दै कृत्रिम बौद्धिकता (एआई) को प्रयोगमा मानव अधिकार, पारदर्शीता र मानवीय दृष्टिकोण सुनिश्चित गर्न माग गरेको छ। संघले जलवायुजन्य क्षति र नोक्सानीको क्षतिपूर्तिको माग गर्नुका साथै सुशासन र उत्तरदायित्व प्रवर्द्धनमा पनि जोड दिएको छ।"
-    },
-    {
-      "id": "dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e",
-      "created_at": "2026-12-11T13:20:33.627208+00:00",
-      "category": "business",
-      "headline": "Oil prices drop to lowest since August amid Middle East peace hopes",
-      "summary": "Benchmark oil prices fell following events in the US and Israel that sparked hopes for easing hostilities in the Middle East. This decline brought oil prices down to their lowest level since August.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e",
-      "headline_ne": "अमेरिका-इरान युद्धमा शान्तिको आशाले अगストयताकै कम भयो तेलको मूल्य",
-      "summary_ne": "मध्यपूर्वमा शत्रुता कम हुने आशाहरूलाई प्रेरित गर्ने अमेरिका र इजरायलका घटनाहरू पछि बेन्चमार्क तेलको मूल्य घटेको छ। यस गिरावटले तेलको मूल्य अगस्ट यताकै निचो स्तरमा पुर्‍याएको छ।",
-      "source_title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
