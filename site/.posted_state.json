@@ -3651,10 +3651,11 @@
     "8aac7847958aac7f370a9f7e4a43bd8f38d51b09ff7c293094c7d01fc0073441",
     "d8a5c99375957be5ec33483b21813dd4b2f24ed2097f20b3e453f31f526cbeda",
     "7fd62c39afadbcc3f8d35af1becef9215a26e5478bd3f7d33f285497e89aa3cd",
-    "145f5dd3b2f3ae577dae2a29afedd96755e201130afa5f4fb8b8fdd68a492bc9"
+    "145f5dd3b2f3ae577dae2a29afedd96755e201130afa5f4fb8b8fdd68a492bc9",
+    "41b9c2a9ea2e086d9722af15fe5b5f8b162f5f2ee66a7e049756fb225f0bc7dd",
+    "2137846223283e0704ba0f7603905019392f3a850373d5c74da2f732f7fc00c2"
   ],
   "titles": [
-    "RSP Chair Lamichhane to skip Nepal Infrastructure summit closing ceremony",
     "‘The Murder of JonBenét Ramsey’ Review: Netflix True Crime Series Traps Melissa McCarthy in an Airless Reenactment",
     "Post Malone Delivers Career-Spanning One-Night Only Show & Makes Major Announcement: ‘Album’s Done’",
     "Quantum stopwatch could be powered by chaos",
@@ -3953,7 +3954,8 @@
     "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
     "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
     "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
-    "OpenAI’s new water and power numbers are missing the big picture"
+    "OpenAI’s new water and power numbers are missing the big picture",
+    "OpenAI reportedly sees major revenue slowdown"
   ],
   "daily": {
     "2026-12-12": {
@@ -3963,11 +3965,11 @@
       "tech": 12,
       "science": 6,
       "nepal": 16,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 154
+    "calls": 155
   }
 }
