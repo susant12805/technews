@@ -3675,10 +3675,11 @@
     "030444d04ca8318c45619161f8dc73f651c0ae33ff22f48a2d2b344e727d1023",
     "660ff57ddcc9ce8c6c11ea6cb337d932c94824192a34521f7b21f7ad587e6200",
     "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33",
-    "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2"
+    "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
+    "ce1a26f9b5d02a8ee54da82e3f1edae4ffbacc77b0f29c6f909cd132f1becb1a",
+    "d864d16a121ab35473d3f5fc2c378220d53d3a10ac990623e1ccac5f04e35f4f"
   ],
   "titles": [
-    "Royal Mail six-day delivery duty may need to change, regulator says",
     "Shopping for Christmas beauty gifts? Read this to avoid buying fakes online",
     "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
     "Speaker DP Aryal and Rabi Lamichhane skip infrastructure summit",
@@ -3977,13 +3978,14 @@
     "Where to Stream UFC 335: Oliveira vs. Lopes",
     "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free",
     "Korala border blanketed in snow as severe cold intensifies",
-    "OpenAI proves the abc conjecture [pdf]"
+    "OpenAI proves the abc conjecture [pdf]",
+    "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments"
   ],
   "daily": {
     "2026-12-12": {
       "gaming": 18,
       "entertainment": 18,
-      "music": 16,
+      "music": 17,
       "tech": 14,
       "science": 6,
       "nepal": 18,
@@ -3993,6 +3995,6 @@
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 173
+    "calls": 174
   }
 }
