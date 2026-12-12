@@ -3583,10 +3583,11 @@
     "9a2b6f97bcb12b714b00de538ec05ff26c7c3aa49a0284a00dc9b55ca05d2627",
     "5b0f1dec2124675a1bdcb8e6ef6c09d0bce70f51cdc03fa37312584afddeb7dc",
     "78d0c7dd59538f2979c320d0cae74f0342a00e339fbc189b9d35509e8151c392",
-    "55cd613dfe3c48dea1cc6ec000179bcec68f7d3e7fb4f3965a7300cd038af624"
+    "55cd613dfe3c48dea1cc6ec000179bcec68f7d3e7fb4f3965a7300cd038af624",
+    "362e10b0fb61c1b1fde5fd7ac69dddcf0783587778e67f9e83e7d5e5606c1955",
+    "80bbcc4976ff72baa34c11197c73f10f94792a116ea8c28eeade7dbbc666b394"
   ],
   "titles": [
-    "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
     "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
     "Steve Schnur, Pioneer of Music Supervision in Games, to Receive Legacy Award at 2027 Guild of Music Supervisors Awards",
     "Twisteddoodles on safety labels for gifts",
@@ -3885,7 +3886,8 @@
     "ICC World Cup Qualifiers: Nepal defeats Jersey by three wickets",
     "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
     "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
-    "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News"
+    "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News",
+    "PCOS was renamed PMOS in 2026 – and 2 billion people took note"
   ],
   "daily": {
     "2026-12-12": {
@@ -3893,13 +3895,13 @@
       "entertainment": 10,
       "music": 10,
       "tech": 7,
-      "science": 5,
+      "science": 6,
       "nepal": 10,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-12",
-    "calls": 91
+    "calls": 92
   }
 }
