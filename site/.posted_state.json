@@ -3710,12 +3710,12 @@
     "3e80f8f72468b1861424d22d4b2336186eba6316551e94c7990c9d3da8fe632c",
     "28a149f72a9ee5cd2f95eb59a7e645c832575522c5d179bd6b7f8e7ff5d8ff98",
     "2b45558ea86d13bcc1008c88bfa20a1bd93b5a2eed7e699542de6e91bddd071a",
-    "067a627bc39ab45289b7fa7bd76f3d1c03a7fec7d08a75eaa355b40a359e3dcc"
+    "067a627bc39ab45289b7fa7bd76f3d1c03a7fec7d08a75eaa355b40a359e3dcc",
+    "3578ca333cababad92c1d9230c9e3892f9262a4a8d9f82aa36898e44e4533d4f",
+    "128c32fd0736da45e533404d39a304391ec7b86adc7e93132c57506d9569d8bf",
+    "b0014466b5f3b0e896b9649c94463d34c98eab803f547395de883d9b50adf54c"
   ],
   "titles": [
-    "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "Investing in San Francisco",
-    "Sunflower’s AI email app is designed to make your inbox a calmer place",
     "Anthropic Leader Dario Amodei Named Time Magazine’s 2026 Person Of The Year",
     "Infrastructure Summit 2026: 105 EOIs received for 28 projects worth USD 22.6 billion",
     "EC Comics announces massive 2027 comeback with new series and a 70-year-old mystery",
@@ -4012,18 +4012,21 @@
     "Tracy Marander, Kurt Cobain Girlfriend Who Took ‘Bleach’ Cover Photo, Dies After Cancer Battle",
     "Opp’n parties launch signature campaign for winter session",
     "Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through",
-    "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’"
+    "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’",
+    "‘You Deserve Each Other’ Author Says Rom-Com Is “Not A True Adaptation”: “Almost Everything Of Mine Was Erased”",
+    "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
+    "Education Minister urges Dr K.C. to end hunger strike"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 2,
-      "gaming": 2,
-      "nepal": 2,
+      "entertainment": 3,
+      "gaming": 3,
+      "nepal": 3,
       "music": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 20
+    "calls": 21
   }
 }
