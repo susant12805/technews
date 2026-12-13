@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T12:00:36.288527+00:00",
+  "updated": "2026-12-13T12:05:23.516363+00:00",
   "posts": [
+    {
+      "id": "08185ae8164efb7521590fdaedac262f3f390c418e86ad2d935d9a32698a62fd",
+      "created_at": "2026-12-13T12:05:23.516363+00:00",
+      "category": "gaming",
+      "headline": "Phasmophobia Final 2026 Update Reworks Map and Brings Back Krampus",
+      "summary": "Phasmophobia's final update of 2026 is available now, featuring a rework of 42 Edgefield Road and a revamped player character look. The patch also marks the return of Krampus for the annual Winter's Jest festive event.",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026",
+      "image": "https://assetsio.gnwcdn.com/download_INfCDDN.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=08185ae8164efb7521590fdaedac262f3f390c418e86ad2d935d9a32698a62fd",
+      "headline_ne": "फ्यास्मोगोफिआको २०२६ को अन्तिम अपडेटले म्याप परिवर्तन गर्दै क्राम्पस फिर्ता ल्यायो",
+      "summary_ne": "फ्यास्मोगोफिआको २०२६ को अन्तिम अपडेट सार्वजनिक भएको छ, जसले ४२ एजफिल्ड रोडलाई नयाँ रूप दिनुका साथै खेलाडीको क्यारेक्टरको रूपमा पनि सुधार गरेको छ। यस बाहेक, वार्षिक 'विन्टर जेस्ट' उत्सवका लागि क्राम्पस पनि खेलमा फर्किएको छ।",
+      "source_title": "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
       "created_at": "2026-12-13T12:00:36.288527+00:00",
@@ -319,10 +335,11 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-12.21.36-AM.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a615f998667b86c4432e6090c64ade52d3fde5cb5dc5b2d1b4bf34628eb9f80f",
       "source_title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
-      "trend": 2,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "‘एसएनएल’ का होस्ट रोबर्ट डि नीरोले ट्रम्पको आलोचना गर्दै भने: ‘ट्रम्पले यो देशलाई नष्ट गर्दैछन्!’",
-      "summary_ne": "ह्वाइट हाउसको क्रिसमस पार्टीमाथिको हँसाउन असफल हास्यव्यङ्ग्य र ‘ट्याक्सी ड्राइभर’ चलचित्रमा आधारित डिजिटल सर्टमा परिणत भएको सुरुवाती मन्तव्यपछि, होस्ट रोबर्ट डि नीरो ‘एसएनएल’ को ‘यू टकिन टु मी?’ नामक स्केचमा देखिए, जहाँ यो चलचित्रका दिग्गज कलाकारले एउटा नक्कल टक शो होस्ट गरेका थिए।"
+      "summary_ne": "ह्वाइट हाउसको क्रिसमस पार्टीमाथिको हँसाउन असफल हास्यव्यङ्ग्य र ‘ट्याक्सी ड्राइभर’ चलचित्रमा आधारित डिजिटल सर्टमा परिणत भएको सुरुवाती मन्तव्यपछि, होस्ट रोबर्ट डि नीरो ‘एसएनएल’ को ‘यू टकिन टु मी?’ नामक स्केचमा देखिए, जहाँ यो चलचित्रका दिग्गज कलाकारले एउटा नक्कल टक शो होस्ट गरेका थिए।",
+      "hot_since": "2026-12-13T12:05:19.239183+00:00"
     },
     {
       "id": "93749c948c43517fb22de43c5934323ab909518a8dab7821d00738a2ccb62a07",
@@ -2428,22 +2445,6 @@
       "hot": false,
       "headline_ne": "समानान्तर महाधिवेशनको विवादबीच नेपाली कांग्रेसका सभापति गगन थापाद्वारा अनुशासन समिति गठन",
       "summary_ne": "काठमाडौं: नेपाली कांग्रेसका सभापति गगन थापाले पूर्वसभापति शेरबहादुर देउवापक्षीय नेता तथा कार्यकर्ताहरूले छुट्टै महाधिवेशन गर्ने तयारी गरिरहेका बेला उनीहरूमाथि कारबाही अगाडि बढाउने उद्देश्यले तीन सदस्यीय केन्द्रीय अनुशासन समिति गठन गरेका छन्।"
-    },
-    {
-      "id": "07785aad337902bcdd6459420bd88b7f02dd7c3008cb00134b74cf576489660f",
-      "created_at": "2026-12-11T21:50:39.877833+00:00",
-      "category": "science",
-      "headline": "Free Fall without Air Resistance",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=07785aad337902bcdd6459420bd88b7f02dd7c3008cb00134b74cf576489660f",
-      "source_title": "Free Fall without Air Resistance",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "वायु प्रतिरोध बिनाको स्वतन्त्र पतन",
-      "summary_ne": "एरोनटिक्सको शुरुवातकर्ताहरूको मार्गदर्शक: वायु प्रतिरोध बिनाको स्वतन्त्र पतन, तौल समीकरण। निर्वात (भ्याकुम) मा खस्ने वस्तुमा केवल एक बाह्य बल, गुरुत्वाकर्षण बल मात्र लाग्छ, जसलाई वस्तुको तौलको रूपमा व्यक्त गरिन्छ। तौल समीकरणले तौल W बराबर हुने भनेर परिभाषित गर्दछ..."
     }
   ]
 }

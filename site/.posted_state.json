@@ -3783,10 +3783,10 @@
     "0919e6d521f12aa0eb6ee6f33f28b421b096e9726b9e10f475c3ecb615ae55aa",
     "19abe2a12328028b2635347147678495cf31c758d9959b8fcc03c973185f36a8",
     "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
-    "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20"
+    "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
+    "08185ae8164efb7521590fdaedac262f3f390c418e86ad2d935d9a32698a62fd"
   ],
   "titles": [
-    "Minister Yadav pledges to connect youth potential to energy transformation",
     "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
     "Replica Spacesuit at Embassy of Italy",
     "Additional privacy information for Australian users",
@@ -4085,12 +4085,13 @@
     "Home Minister Gurung locks cleaning supervisor in bathroom for half an hour over hospital sanitation",
     "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman",
     "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-    "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'"
+    "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+    "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus"
   ],
   "daily": {
     "2026-12-13": {
       "entertainment": 11,
-      "gaming": 10,
+      "gaming": 11,
       "nepal": 11,
       "music": 3,
       "tech": 1,
@@ -4100,6 +4101,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 109
+    "calls": 110
   }
 }
