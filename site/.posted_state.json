@@ -3840,10 +3840,10 @@
     "6f72d99f15c9b9e11a40e355190b7d980c6400a151c75e461521b2424fc336ef",
     "555107626f8f9154a1071b614812bfd6eca8479f7e99ba0e8072ff8c463b85da",
     "2412921ac052eafdf3af7edff2caeda046d287ceadd3d09d212bb712559557a0",
-    "c6161a2a1978639d7255efb9c96caa821895764b6eddea72182e765123f7fafa"
+    "c6161a2a1978639d7255efb9c96caa821895764b6eddea72182e765123f7fafa",
+    "c10962271c1e4b9532f088dce82c2ba4315297c26816b59dcdf9253fd19b58be"
   ],
   "titles": [
-    "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
     "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
     "Xtreme Energy Drink partners with NepHop Nepal for hip-hop reality show ‘Hustle’",
     "Nvidia’s stock gives back its Huang bump entirely",
@@ -4142,7 +4142,8 @@
     "Apple's password reset is offline with error 503",
     "Critical Role Star Explains How Many Players Make the Ideal D&D Party",
     "NEA extends 33 kV transmission line in Upper Mustang",
-    "Deen Castronovo, Longtime Journey Drummer, Dead at 62"
+    "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
+    "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
   ],
   "daily": {
     "2026-12-13": {
@@ -4152,12 +4153,12 @@
       "music": 9,
       "tech": 3,
       "business": 4,
-      "science": 2,
+      "science": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 152
+    "calls": 153
   }
 }

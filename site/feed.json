@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T17:10:59.922302+00:00",
+  "updated": "2026-12-13T17:15:28.706144+00:00",
   "posts": [
+    {
+      "id": "c10962271c1e4b9532f088dce82c2ba4315297c26816b59dcdf9253fd19b58be",
+      "created_at": "2026-12-13T17:15:28.706144+00:00",
+      "category": "science",
+      "headline": "Kazakhstan Joins Artemis Accords as NASA Records Milestone Year",
+      "summary": "The Republic of Kazakhstan has signed the Artemis Accords, becoming the 79th signatory. This addition brings the total number of countries joining the pact in 2026 to a record 20 nations.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq202612130004-14b767.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c10962271c1e4b9532f088dce82c2ba4315297c26816b59dcdf9253fd19b58be",
+      "headline_ne": "NASA को कीर्तिमानी वर्षमा कजाकिस्तान आर्टिमिस सम्झौतामा सामेल",
+      "summary_ne": "कजाकिस्तान गणतन्त्र आर्टिमिस सम्झौतामा हस्ताक्षर गर्ने ७९औँ राष्ट्र बनेको छ। यस हस्ताक्षरसँगै सन् २०२६ मा यो सम्झौतामा सामेल हुने देशहरूको संख्या कीर्तिमानी २० पुगेको छ।",
+      "source_title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "555107626f8f9154a1071b614812bfd6eca8479f7e99ba0e8072ff8c463b85da",
       "created_at": "2026-12-13T17:10:59.922302+00:00",
@@ -153,10 +169,11 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/booxpicco1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=41831c64d0bc84a25fd08b3355b36f627452f91d1dec6667ce5d28d5995d3a4b",
       "source_title": "Boox’s Picco takes the tiny e-reader crown",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एक्सटेइन्कको प्रतिस्पर्धामा बुक्सले ल्यायो पिको इ-रिडर",
-      "summary_ne": "बुक्सले पिको नामक नयाँ सानो इ-रिडर सार्वजनिक गरेको छ, जुन एक्सटेइन्कका साना र सस्तो यन्त्रहरूसँग प्रतिस्पर्धा गर्न डिजाइन गरिएको हो। एन्ड्रोइडमा आधारित पाल्माभन्दा फरक, पिकोमा अध्ययनमा मात्र केन्द्रित सरल सफ्टवेयर राखिएको छ।"
+      "summary_ne": "बुक्सले पिको नामक नयाँ सानो इ-रिडर सार्वजनिक गरेको छ, जुन एक्सटेइन्कका साना र सस्तो यन्त्रहरूसँग प्रतिस्पर्धा गर्न डिजाइन गरिएको हो। एन्ड्रोइडमा आधारित पाल्माभन्दा फरक, पिकोमा अध्ययनमा मात्र केन्द्रित सरल सफ्टवेयर राखिएको छ।",
+      "hot_since": "2026-12-13T17:15:23.314151+00:00"
     },
     {
       "id": "74924e63068700c00b6052fb2f86ed2a563bd8ed653ca2e21521e14376ad7eaf",
@@ -2423,22 +2440,6 @@
       "hot": false,
       "headline_ne": "हवाइजहाजका पार्टपुर्जा र तिनका कार्यहरू",
       "summary_ne": "विमानशास्त्रसम्बन्धी शुरुआती गाइड: हवाइजहाजका पार्टपुर्जा र तिनका कार्यहरू। यस पेजमा हवाइजहाजका विभिन्न भागहरू र तिनको कामबारे जानकारी दिइएको छ। हवाइजहाज मानिस र सामानहरूलाई एक ठाउँबाट अर्को ठाउँमा पुर्‍याउन डिजाइन गरिएका यातायातका साधन हुन्। हवाइजहाजहरू विभिन्न आकार र..."
-    },
-    {
-      "id": "e9094e566eafe581db03b8a8b218286af59c8d883bfcb4d6e679231ab1ad9cc9",
-      "created_at": "2026-12-12T02:40:30.049013+00:00",
-      "category": "entertainment",
-      "headline": "Government Shutdown Averted With Senate Vote, But Film Incentive Likely Will Have To Wait Until Next Congress",
-      "summary": "Congress has taken its final step to avoid a government shutdown, as the Senate passed a bill that extends government funding through March 19. The vote was 82-14, and came just over three hours before funding lapsed. What still remains to be seen is passage of a farm bill…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/film-incentives-government-shutdown-vote-1237248718/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2309374302.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e9094e566eafe581db03b8a8b218286af59c8d883bfcb4d6e679231ab1ad9cc9",
-      "source_title": "Government Shutdown Averted With Senate Vote, But Film Incentive Likely Will Have To Wait Until Next Congress",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सिनेटको मतदानबाट सरकार बन्द हुने खतरा टर्यो, तर फिल्म प्रोत्साहनका लागि अर्को संसद् कुर्नुपर्ने",
-      "summary_ne": "मार्च १९ सम्मका लागि सरकारी कोषको म्याद थप्ने विधेयक सिनेटले पारित गरेसँगै कंग्रेसले सरकार बन्द हुन नदिने आफ्नो अन्तिम कदम चालेको छ। ८२-१४ मतले पारित भएको यो निर्णय कोष सकिनुभन्दा तीन घण्टाभन्दा केही समय अगाडि आएको हो। अब कृषि विधेयक पारित हुन भने बाँकी नै छ..."
     }
   ]
 }
