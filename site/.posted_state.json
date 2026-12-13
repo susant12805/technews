@@ -3770,11 +3770,11 @@
     "17fe1e646be0907767771fab31e8da26a6d057ebf6538c6d9ff76a6e1a5de8cd",
     "bf36ea4889dbcde1b79373f6a70ddce06f12fc1a4771750ccc931759b151d4f3",
     "5849133603377a1dc9e7ca998edfc71cb2b038b1d3171bc97b3dfa59f03e3e76",
-    "fb94ecd924fe63310fbd8cac1aa37a23a4cef8cd02d684b6c9103594c744f485"
+    "fb94ecd924fe63310fbd8cac1aa37a23a4cef8cd02d684b6c9103594c744f485",
+    "12721fc25896726ce3e2967cc38b189b56bfcc94bcb94ebe6c35768467f5aa9f",
+    "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6"
   ],
   "titles": [
-    "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
-    "How Did the Greatest Pop Stars Fare on Billboard’s 2026 Staff Year-End Albums and Songs Lists?",
     "Gemini Transcribe 1",
     "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
     "Lena Dunham Exits Broadway’s ‘10 Things I Hate About You’ Musical As Book Writer Citing Schedule Conflicts",
@@ -4072,13 +4072,15 @@
     "Humla’s highlands covered in snow",
     "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
     "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
-    "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch"
+    "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
+    "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
+    "Gold price rises by Rs 4,300 per tola in Nepali market"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 9,
+      "entertainment": 10,
       "gaming": 8,
-      "nepal": 9,
+      "nepal": 10,
       "music": 3,
       "tech": 1,
       "business": 3
@@ -4086,6 +4088,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 90
+    "calls": 91
   }
 }

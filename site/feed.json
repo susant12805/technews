@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-13T09:05:21.843175+00:00",
+  "updated": "2026-12-13T09:50:25.280924+00:00",
   "posts": [
+    {
+      "id": "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
+      "created_at": "2026-12-13T09:50:25.280924+00:00",
+      "category": "nepal",
+      "headline": "Gold price rises by Rs 4,300 per tola in Nepali market",
+      "summary": "KATHMANDU: The price of gold, which fell by Rs 7,300 per tola last Friday, has rebounded today, increasing by Rs 4,300 per tola to Rs 252,700. According to the Federation of Nepal Gold and Silver Dealers, the price of gold stood at Rs 248,400 per tola on Friday. The price of…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/13/579135/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2025/08/Gold-ornaments-displayed-in-a-shop-in-Kathmandu-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
+      "source_title": "Gold price rises by Rs 4,300 per tola in Nepali market",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "12721fc25896726ce3e2967cc38b189b56bfcc94bcb94ebe6c35768467f5aa9f",
+      "created_at": "2026-12-13T09:50:25.279600+00:00",
+      "category": "entertainment",
+      "headline": "Robert De Niro Channels 'Taxi Driver' in 'SNL' Monologue",
+      "summary": "रोबर्ट डी निरोले 'एसएनएल' मोनोलगका क्रममा आफ्नो 'ट्याक्सी ड्राइभर' चरित्रलाई विधि अभिनयमार्फत जीवन्त बनाए। यसबाहेक, भर्जन मेरी स्केचमा मिक ज्यागरले आश्चर्यजनक रूपमा अतिथि भूमिकामा देखिएका थिए।",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=12721fc25896726ce3e2967cc38b189b56bfcc94bcb94ebe6c35768467f5aa9f",
+      "source_title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-13T09:50:25.279600+00:00"
+    },
     {
       "id": "6b5d73179a09ba874c616f0c48e7c68801dd27136f98d28501e7c5e35e3a1d2f",
       "created_at": "2026-12-13T09:05:21.843175+00:00",
@@ -2414,38 +2443,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-11T21:00:47.972466+00:00"
-    },
-    {
-      "id": "d36e36cd8f4c946d0adf84b966aabffb847e95ed9cab7895b6132e412582c90a",
-      "created_at": "2026-12-11T20:41:11.123373+00:00",
-      "category": "nepal",
-      "headline": "‘Himalayas should be at the centre of Nepal’s overall economic development’",
-      "summary": "KATHMANDU: Minister for Culture, Tourism and Civil Aviation Khadak Raj Paudel has said the Himalayas should be placed at the centre of Nepal’s overall economic development, stressing the need to link the country’s mountain resources, culture and identity with its development…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/11/578948/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/07/Khadak-Raj-Paudel-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d36e36cd8f4c946d0adf84b966aabffb847e95ed9cab7895b6132e412582c90a",
-      "source_title": "‘Himalayas should be at the centre of Nepal’s overall economic development’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘हिमालयलाई नेपालको समग्र आर्थिक विकासको केन्द्रबिन्दु बनाउनुपर्छ’",
-      "summary_ne": "काठमाडौँ: संस्कृति, पर्यटन तथा नागरिक उड्डयनमन्त्री खडकराज पौडेलले नेपालको समग्र आर्थिक विकासको केन्द्रबिन्दुमा हिमाललाई राख्नुपर्ने बताएका छन्। उनले देशका हिमालका स्रोत, संस्कृति र पहिचानलाई विकाससँग जोड्नुपर्ने आवश्यकतामा जोड दिएका छन्।"
-    },
-    {
-      "id": "6e8372986f92f2281f7ca49f8faf318b107983b8d41fac08c13df9002fb66b4c",
-      "created_at": "2026-12-11T20:41:11.070568+00:00",
-      "category": "science",
-      "headline": "Historical Wind Tunnel Gallery",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6e8372986f92f2281f7ca49f8faf318b107983b8d41fac08c13df9002fb66b4c",
-      "source_title": "Historical Wind Tunnel Gallery",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ऐतिहासिक विन्ड टनेल ग्यालरी",
-      "summary_ne": "एरोनटिक्ससम्बन्धी आरम्भिक गाइड (BEGINNER’S GUIDE TO AERONAUTICS): विन्ड टनेलसम्बन्धी आरम्भिक गाइडको अतिरिक्त विशेषताको रूपमा, हामी विन्ड टनेलहरूको तस्बिरहरूको ग्यालरी समावेश गर्दैछौं। यी हाल NASA द्वारा प्रयोग भइरहेका विन्ड टनेलहरूका ऐतिहासिक तस्बिरहरू हुन्। ऐतिहासिक विन्ड टनेल ग्यालरी, विन्ड टनेलहरू..."
     }
   ]
 }
