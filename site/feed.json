@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T08:10:29.002428+00:00",
+  "updated": "2026-12-13T08:15:30.374518+00:00",
   "posts": [
+    {
+      "id": "747cdf060e57df7c96c2d9b5d2e8b9859752fa29a168f562c68bdd074233569f",
+      "created_at": "2026-12-13T08:15:30.374518+00:00",
+      "category": "business",
+      "headline": "Palace Warned Foreign Government Over Prince Andrew's Bankers",
+      "summary": "राजदरबारले पूर्व प्रिन्स एन्ड्रयूका व्यापारिक सहयोगीहरूबारेको जानकारी एक परराष्ट्र सरकारलाई पठाएको थियो। ती सहयोगीहरूको उत्तर कोरियासँग सम्बन्ध रहेको थियो।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/346a/live/dddafcc0-f56e-11f1-a177-cdd300155b36.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=747cdf060e57df7c96c2d9b5d2e8b9859752fa29a168f562c68bdd074233569f",
+      "headline_ne": "प्रिन्स एन्ड्रयूका बैंकरहरूको उत्तर कोरियाली सम्बन्धबारे राजदरबारको चेतावनी",
+      "summary_ne": "राजदरबारले पूर्वप्रिन्स एन्ड्रयूका व्यापारिक सहयोगीहरूबारेको जानकारी एक विदेशी सरकारलाई पठाएको थियो। ती सहयोगीहरूको उत्तर कोरियासँग सम्बन्ध रहेको थियो।",
+      "source_title": "Palace warning over Andrew bankers' North Korea links",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "db0148a0d52be38edfd55004fe687dc927e3c97fe79bf6a4fb2aeec6b92c6aee",
       "created_at": "2026-12-13T08:10:29.002428+00:00",
@@ -2423,23 +2439,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-11T20:41:10.914930+00:00"
-    },
-    {
-      "id": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
-      "created_at": "2026-12-11T20:00:40.797172+00:00",
-      "category": "ai",
-      "headline": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
-      "source_title": "Introducing GPT‑6.3 Astra",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-11T20:00:40.797172+00:00",
-      "headline_ne": "जिपिटी-६.३ अस्ट्रा सार्वजनिक",
-      "summary_ne": "हामी तपाईंको कठिनभन्दा कठिन कामहरूका लागि हाम्रो नयाँ प्रमुख मोडेल, जिपिटी-६.३ अस्ट्रा सार्वजनिक गर्दैछौँ।"
     }
   ]
 }

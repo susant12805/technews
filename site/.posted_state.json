@@ -3757,10 +3757,10 @@
     "84b6ff45a472674b37a82b1ee0b99d5c031a65135fc10abc738b9cf81f0a4961",
     "3262e62d53b42c67d643c9eb5dd65903abd46f5b4ce8f161e5f1e4e66a53a24f",
     "92367cd45d189f12fdaab0b67c71d5ff67ac25b23cbc3ed7292292b0f1b859ef",
-    "db0148a0d52be38edfd55004fe687dc927e3c97fe79bf6a4fb2aeec6b92c6aee"
+    "db0148a0d52be38edfd55004fe687dc927e3c97fe79bf6a4fb2aeec6b92c6aee",
+    "747cdf060e57df7c96c2d9b5d2e8b9859752fa29a168f562c68bdd074233569f"
   ],
   "titles": [
-    "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
     "The Milky Way might not collide with the Andromeda galaxy, after all",
     "Gemini in Chrome can now automatically apply saved AI skills",
     "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
@@ -4059,7 +4059,8 @@
     "Departmental teams dominate medal standings at 10th National Games",
     "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
     "How to keep your parcels safe from thieves ahead of Christmas",
-    "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?"
+    "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "Palace warning over Andrew bankers' North Korea links"
   ],
   "daily": {
     "2026-12-13": {
@@ -4068,11 +4069,11 @@
       "nepal": 8,
       "music": 2,
       "tech": 1,
-      "business": 2
+      "business": 3
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 77
+    "calls": 78
   }
 }
