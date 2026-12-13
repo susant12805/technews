@@ -3828,10 +3828,10 @@
     "a2c09ce84d0b7754bbc66590f57c68351d3b470f291b0685374b5f2a04d455df",
     "0fc3f1fdee93b2259f39f1a85f8eb931129c5f99fb2aad182a8c71fae8a55d57",
     "db35008352e0d055b33e89ba3199f86fb87fb8052bc2fb2d3d1111b1b4ee3f5a",
-    "02438c0fa44588f8f2d6245627887fc9dd894455717b9b1cf1bea499de66d7ce"
+    "02438c0fa44588f8f2d6245627887fc9dd894455717b9b1cf1bea499de66d7ce",
+    "5c4642ceada790708415cc2771f459cc18f915618aaa810f9985530756ea3960"
   ],
   "titles": [
-    "ADB urges faster project implementation to bridge Nepal’s infrastructure financing gap",
     "Why packaging is becoming collectable",
     "Future ‘Avatar’ Films Not Impacted By James Cameron’s Skydance Move",
     "Tibet House to Hold Final Benefit Concert at Carnegie Hall in March 2027",
@@ -4130,7 +4130,8 @@
     "Boox’s Picco takes the tiny e-reader crown",
     "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
     "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
-    "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha"
+    "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha",
+    "There’s more to the AI viking slop that’s circulating the internet"
   ],
   "daily": {
     "2026-12-13": {
@@ -4140,7 +4141,8 @@
       "music": 8,
       "tech": 2,
       "business": 4,
-      "science": 2
+      "science": 2,
+      "ai": 1
     }
   },
   "llm": {
