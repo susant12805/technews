@@ -3879,10 +3879,11 @@
     "7575e3b91da4a49d6a5a47c8d9e9d8e259199f65224d662d751b87cd0e723ca1",
     "c6ceecb0eafc02502c3acc3535d4ae4c6bfd4f572bd0cbe07aa5283a0d009049",
     "43b88fb1576c07378d5084ab9c63814f36d7576b68fb186950c8fee83a045afd",
-    "60db55b979e462137c768b5d4e78f7813f763242dcb5295b031ac3643ec894d6"
+    "60db55b979e462137c768b5d4e78f7813f763242dcb5295b031ac3643ec894d6",
+    "85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
+    "dbe5c1b0c04763ca293f33854feaf4a2c9b2c5c5344e5e334b5e683dc2ac3d2b"
   ],
   "titles": [
-    "Big Walk Dev Says ‘Free Palestine’ And Tells People To Cancel Their Game Pass Sub",
     "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
     "10th National Games: Tribhuvan Army Club leads medal tally with 101 gold medals",
     "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
@@ -4181,7 +4182,8 @@
     "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
     "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
     "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right Now’",
-    "Deuba confident Supreme Court will recognise his faction’s legitimacy"
+    "Deuba confident Supreme Court will recognise his faction’s legitimacy",
+    "AI is writing the equivalent of the public internet every 15 days"
   ],
   "daily": {
     "2026-12-13": {
@@ -4189,7 +4191,7 @@
       "gaming": 19,
       "nepal": 19,
       "music": 13,
-      "tech": 3,
+      "tech": 4,
       "business": 4,
       "science": 3,
       "ai": 2
@@ -4197,6 +4199,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 189
+    "calls": 190
   }
 }

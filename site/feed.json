@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-13T20:40:30.934119+00:00",
+  "updated": "2026-12-13T21:45:28.208137+00:00",
   "posts": [
+    {
+      "id": "85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
+      "created_at": "2026-12-13T21:45:28.208137+00:00",
+      "category": "tech",
+      "headline": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "https://www.sid.ai/research/llm-output-vs-human-text https://news.ycombinator.com/item?id=50879862",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "image": "https://www.sid.ai/share.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
+      "source_title": "AI is writing the equivalent of the public internet every 15 days",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-13T21:45:28.208137+00:00"
+    },
     {
       "id": "13592f909489bbbc25d9eaf4e99f183c441a990db14a7eb4cd65473a5aeb960b",
       "created_at": "2026-12-13T20:40:30.934119+00:00",
@@ -2438,22 +2453,6 @@
       "hot": false,
       "headline_ne": "शानदार 'पोकेमोन विथ गन्स' गेम सीमित समयका लागि पूर्ण रूपमा निःशुल्क",
       "summary_ne": "यो सप्ताहन्तमा स्टेम (Steam) मा पाल्वर्ल्ड (Palworld) गेम निःशुल्क खेल्न सकिने भएको छ। यसलाई कसरी प्राप्त गर्ने, यो गेम के बारेमा हो र यसमा तपाईंको सेभ गरिएको प्रगति कसरी अर्को संस्करणमा सर्छ भन्ने बारे यहाँ जानकारी दिइएको छ।"
-    },
-    {
-      "id": "01ea9e561d999e88eb8d1964372f409806e896027f03e9c4a9109e4f49d02520",
-      "created_at": "2026-12-12T06:15:28.170219+00:00",
-      "category": "music",
-      "headline": "U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online",
-      "summary": "Starting on Aug. 13, the iconic rock band hits the road with tour dates across North America.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/product-recommendations/u2-2027-the-greatest-show-on-earth-tour-tickets-shop-online-1236403516/",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/01/billboard-stubhub-logo.png?w=512&amp;h=512&amp;crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=01ea9e561d999e88eb8d1964372f409806e896027f03e9c4a9109e4f49d02520",
-      "source_title": "U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "U2 २०२७: ‘ग्रेटेस्ट शो अन अर्थ’ टुरका सस्तो टिकट अनलाइनमा कहाँ किन्ने?",
-      "summary_ne": "अगस्ट १३ देखि यो प्रसिद्ध रक ब्यान्ड उत्तर अमेरिकाका विभिन्न सहरहरूमा कन्सर्ट टुरका साथ प्रस्तुत हुँदैछ।"
     }
   ]
 }
