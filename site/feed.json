@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T10:00:35.246898+00:00",
+  "updated": "2026-12-13T11:02:50.398108+00:00",
   "posts": [
+    {
+      "id": "ece9977bb0e8a82ae5b7957f0f1fccf7bbf9a7157969b6cb66cce06662d5d89c",
+      "created_at": "2026-12-13T11:02:50.398108+00:00",
+      "category": "gaming",
+      "headline": "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
+      "summary": "Watch Rian Johnson’s Looper on Netflix. Joseph Gordon-Levitt plays a hit man ordered to kill his future self, played by Bruce Willis.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/looper-2.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ece9977bb0e8a82ae5b7957f0f1fccf7bbf9a7157969b6cb66cce06662d5d89c",
+      "source_title": "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6e6dadb3460b37bc4add921cb8b287735833686e46ce3b0dd314f08116912189",
       "created_at": "2026-12-13T10:00:35.246898+00:00",
@@ -2429,23 +2443,6 @@
       "hot_since": "2026-12-11T21:50:39.825512+00:00",
       "headline_ne": "बिरामीका कारण मेरिडिट ब्याक्सटरले 'फ्यामिली टाइज' को पुनर्मिलन कार्यक्रम गुमाइन्",
       "summary_ne": "लस एन्जलसको डल्बी थिएटरमा आयोजित 'NBC100' प्राइमटाइम विशेष कार्यक्रममा मेरिडिट ब्याक्सटर अनुपस्थित रहिन्। 'फ्यामिली टाइज' की अभिनेत्री सुरुमा प्रसारणमा उपस्थित हुने घोषणा गरिए पनि बिरामी भएका कारण प्रत्यक्ष पुनर्मिलनमा सहभागी हुन सकिनन्।"
-    },
-    {
-      "id": "d3d12ce9908fa365c220fe84e8161aed6ac4088f18c047817c7251083f63fdc9",
-      "created_at": "2026-12-11T21:35:22.166291+00:00",
-      "category": "business",
-      "headline": "Ryanair Reports Data Breach Affecting Half a Million Passengers",
-      "summary": "Airline Ryanair has reported a data breach that impacted half a million passengers. Separately, the UK sales platform Gumtree also reported a cyber-security incident involving private customer information.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d3d12ce9908fa365c220fe84e8161aed6ac4088f18c047817c7251083f63fdc9",
-      "headline_ne": "라이언에어 डेटा उल्लङ्घन, पाँच लाखभन्दा बढी यात्रु प्रभावित",
-      "summary_ne": "एयरलाइन्स कम्पनी라이언एरे डेटा उल्लङ्घन भएको जनाएको छ जसमा पाँच लाखभन्दा बढी यात्रु प्रभावित भएका छन्। छुट्टै घटनामा, बेलायती बिक्री प्लेटफर्म गमट्रीले पनि निजी ग्राहकको जानकारी प्रभावित पार्नेगरी साइबर-सुरक्षा घटना भएको बताएको छ।",
-      "source_title": "Ryanair reports data breach, affecting half a million passengers",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-12T13:05:17.443804+00:00"
     }
   ]
 }
