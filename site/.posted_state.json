@@ -3720,12 +3720,12 @@
     "484f3d08ed7505c6fd91416998c191bcdf7e7d807d03e6b8dce00f536f9ffece",
     "ec696392d802cf5ef78f9b326aec5905f51be4669d6493531a1d5030234dcf3c",
     "94611b04475babb8dc0cd6cf64b7931a437d11f32224676b5825743dc9f44f20",
-    "7e88d95979e3f8bbab9bde7707535980c0b5d31a5c57924754ee5d7433754d38"
+    "7e88d95979e3f8bbab9bde7707535980c0b5d31a5c57924754ee5d7433754d38",
+    "dcd2d0b5964571e14ddcdbb08a73c85896b835a1e7e517874942926ae2ff5003",
+    "0305059be31bb3f6c6bfcc1b4590cec3a9bb8b8d1aed4a0b6451a2d76269c5ae",
+    "12bafb8678142d3f9173a1756e49b8a3574f084c4926792529e1d22d2bb4a329"
   ],
   "titles": [
-    "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-    "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-    "Muse now integrates with Adobe, HubSpot, and more business platforms",
     "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
     "Instinct brings its AI agent to Google Messages with RCS support",
     "Nepal Infrastructure Summit: Agreements signed to advance five infrastructure projects",
@@ -4022,19 +4022,22 @@
     "T20 cricket series: Nepal ‘A’ to face Bahrain today",
     "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”",
     "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
-    "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
+    "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "Six arrested in drug bust involving more than 11.5 kg of illegal substances",
+    "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
+    "GTA 6’s Boat Chases Do Not Need to Be So Annoying"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 4,
-      "gaming": 4,
-      "nepal": 4,
+      "entertainment": 5,
+      "gaming": 5,
+      "nepal": 5,
       "music": 1,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 40
+    "calls": 41
   }
 }
