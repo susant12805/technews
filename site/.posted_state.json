@@ -3797,13 +3797,16 @@
     "4f8a3185a73e9c59fd99a8ec216c2996321d726e7755f738196fada070de62d5",
     "aa033ab3682acab58a80248853d1326228aab8ee48830ee9d98efba539d988c4",
     "fe87995bad3e183eee674e9a874dbdd70c2ba83a6e4ccf7ab56edd19b733eab5",
-    "a772c77ee1d56db23ff392401249be10de475c7346962caa3478310ce584afa7"
+    "a772c77ee1d56db23ff392401249be10de475c7346962caa3478310ce584afa7",
+    "a272538d3b62f114bfa1b7abfaf1cbe7f90d9c72865a0e9a74437dfb135f2fbe",
+    "1324882bb856af8bb770447df43e8162f47d663224a2108d0d95f544eccfde98",
+    "4f01a49641fe2d1d4ae4a8c18a112b2014f668033a49baf0dd2913bd56a1b62a",
+    "2d136d47168784c2c518e5ed7af820dfb36f8dff5c163c199fb471cf15b6d4b9",
+    "ec448e44eff57dec8813b2908c2cb2bca618fdc77296d8be3da31389ac7708d1",
+    "151f78cafe218ea783ee7da0ffaa8b9d2517489be72b8a74b83224c1531e7042",
+    "3f1af94e0d42bfc0e50709df62b5dedb013af31d02501f5fc45380f29c9ea89c"
   ],
   "titles": [
-    "Don McLean, “American Pie” Singer-Songwriter, Dies at 81",
-    "Michael McDonald’s Son Co-Wrote His GTA 6 Song After Childhood Grand Theft Auto Ban",
-    "GTA 6's Best Chapter Is the One Players Don’t Want to Finish",
-    "AlphaFold Kinome: Mapping the internal wiring of the cell",
     "Infrastructure summit exposes growing rift between RSP and Balen Shah-led government",
     "The great xenon paradox that has puzzled scientists for decades",
     "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
@@ -4099,14 +4102,18 @@
     "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
     "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
     "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End",
-    "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months"
+    "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
+    "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
+    "CAAN official arrested for allegedly taking bribe",
+    "Sensible that BBC is funded by 'everyone', director general says",
+    "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 12,
-      "gaming": 12,
-      "nepal": 12,
-      "music": 5,
+      "entertainment": 13,
+      "gaming": 13,
+      "nepal": 13,
+      "music": 6,
       "tech": 1,
       "business": 4,
       "science": 2
@@ -4114,6 +4121,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 120
+    "calls": 121
   }
 }
