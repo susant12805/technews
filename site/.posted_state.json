@@ -3727,12 +3727,12 @@
     "48154c51e79a0447908bf463d4f8cbe7f8f4589884b145dc3c9c6763ecb48a36",
     "1f5b7f43c64ed51a9bfcb7e04948030dc5b624c04cdbe61658bd60b433e43784",
     "2e642a50a29363fd87e9a728261d101e12a114b78873ab7157ce39e806c8fbd6",
-    "8b604fe9e5a60627a15070f211b8c910e780baabfbf65fc8ce1a127ad245fac3"
+    "8b604fe9e5a60627a15070f211b8c910e780baabfbf65fc8ce1a127ad245fac3",
+    "605a1152576672a2f16c580851279e3d8ca951aa352698008b9b6b886573f438",
+    "69cf682f5329328b0cb08f95bad2d7c04754ed2f177e39c04f8c0819aa253d51",
+    "7584fe50ab5be5347047431da8fdde2ea6449c9136b38725b5820b4499451134"
   ],
   "titles": [
-    "Eamonn Holmes Dies: Former BBC & ITV News Presenter Was 67",
-    "Instinct brings its AI agent to Google Messages with RCS support",
-    "Nepal Infrastructure Summit: Agreements signed to advance five infrastructure projects",
     "A Knight of the Seven Kingdoms Season 2 Trailer Leaks and Confirms Official Release Date",
     "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
     "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
@@ -4029,19 +4029,22 @@
     "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
     "Six arrested in drug bust involving more than 11.5 kg of illegal substances",
     "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
-    "GTA 6’s Boat Chases Do Not Need to Be So Annoying"
+    "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
+    "J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff”",
+    "Light to moderate rain expected today",
+    "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 5,
-      "gaming": 5,
-      "nepal": 5,
+      "entertainment": 6,
+      "gaming": 6,
+      "nepal": 6,
       "music": 1,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 50
+    "calls": 51
   }
 }
