@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-13T17:05:25.465008+00:00",
+  "updated": "2026-12-13T17:10:59.922302+00:00",
   "posts": [
+    {
+      "id": "555107626f8f9154a1071b614812bfd6eca8479f7e99ba0e8072ff8c463b85da",
+      "created_at": "2026-12-13T17:10:59.922302+00:00",
+      "category": "music",
+      "headline": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
+      "summary": "Longtime Journey drummer and vocalist Deen Castronovo has died at the age of 62. His family released a statement remembering him as an extraordinarily gifted musician whose music touched millions of lives.",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-181722542.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=555107626f8f9154a1071b614812bfd6eca8479f7e99ba0e8072ff8c463b85da",
+      "headline_ne": "Journey का लामो समयका ड्रमवादक डिन क्यास्ट्रोनोभोको ६२ वर्षको उमेरमा निधन",
+      "summary_ne": "Journey का लामो समयका ड्रमवादक तथा गायक डिन क्यास्ट्रोनोभोको ६२ वर्षको उमेरमा निधन भएको छ। उनका परिवारले एक विज्ञप्ति जारी गर्दै उहाँलाई करोौँ मानिसको जीवनलाई संगीतद्वारा छोएको अत्यन्त प्रतिभाशाली संगीतकारको रूपमा स्मरण गरेका छन्।",
+      "source_title": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-13T17:10:59.922302+00:00"
+    },
     {
       "id": "6f72d99f15c9b9e11a40e355190b7d980c6400a151c75e461521b2424fc336ef",
       "created_at": "2026-12-13T17:05:25.465008+00:00",
@@ -2422,22 +2439,6 @@
       "hot": false,
       "headline_ne": "सिनेटको मतदानबाट सरकार बन्द हुने खतरा टर्यो, तर फिल्म प्रोत्साहनका लागि अर्को संसद् कुर्नुपर्ने",
       "summary_ne": "मार्च १९ सम्मका लागि सरकारी कोषको म्याद थप्ने विधेयक सिनेटले पारित गरेसँगै कंग्रेसले सरकार बन्द हुन नदिने आफ्नो अन्तिम कदम चालेको छ। ८२-१४ मतले पारित भएको यो निर्णय कोष सकिनुभन्दा तीन घण्टाभन्दा केही समय अगाडि आएको हो। अब कृषि विधेयक पारित हुन भने बाँकी नै छ..."
-    },
-    {
-      "id": "3f02e4285d62e687bdc91741b88c1061707961b27ea49d59959ce19f1e055524",
-      "created_at": "2026-12-12T02:40:30.047689+00:00",
-      "category": "music",
-      "headline": "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
-      "summary": "After releasing two albums in '26, it's a well-deserved pivot for the pop star.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/charli-xcx-2026-recap-solo-break-writing-artists-1236404277/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3f02e4285d62e687bdc91741b88c1061707961b27ea49d59959ce19f1e055524",
-      "source_title": "Charli xcx Taking a Break From Her Solo Career to Write & Produce for Other Artists: ‘I Swear That’s Not a Lie This Time’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "चार्ली एक्ससीएक्सले अन्य कलाकारका लागि गीत लेख्न र प्रोड्युस गर्न सोलो क्यारियरबाट विश्राम लिँदै: ‘म कसम खान्छु यो पटक झुटो होइन’",
-      "summary_ne": "सन् २०२६ मा दुईवटा एल्बमहरू रिलिज गरेपछि, यो पप स्टारका लागि एक सुयोग्य मोड हो।"
     }
   ]
 }

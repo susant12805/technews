@@ -3837,10 +3837,12 @@
     "7b574e32a0751b877cb7b5cb19dc450c34747366cea23ee7d765d86b429187aa",
     "9f8f8d14f092e5b8dfeebb9d9fef514ef9ad6ad64cb4c2ad8efdbd5a5a02cd38",
     "c66196b232e68dcd46fab0132b298d4e926bb5bb436b859ab278d26601f07570",
-    "6f72d99f15c9b9e11a40e355190b7d980c6400a151c75e461521b2424fc336ef"
+    "6f72d99f15c9b9e11a40e355190b7d980c6400a151c75e461521b2424fc336ef",
+    "555107626f8f9154a1071b614812bfd6eca8479f7e99ba0e8072ff8c463b85da",
+    "2412921ac052eafdf3af7edff2caeda046d287ceadd3d09d212bb712559557a0",
+    "c6161a2a1978639d7255efb9c96caa821895764b6eddea72182e765123f7fafa"
   ],
   "titles": [
-    "BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’",
     "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
     "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
     "Xtreme Energy Drink partners with NepHop Nepal for hip-hop reality show ‘Hustle’",
@@ -4139,14 +4141,15 @@
     "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
     "Apple's password reset is offline with error 503",
     "Critical Role Star Explains How Many Players Make the Ideal D&D Party",
-    "NEA extends 33 kV transmission line in Upper Mustang"
+    "NEA extends 33 kV transmission line in Upper Mustang",
+    "Deen Castronovo, Longtime Journey Drummer, Dead at 62"
   ],
   "daily": {
     "2026-12-13": {
       "entertainment": 16,
       "gaming": 16,
       "nepal": 16,
-      "music": 8,
+      "music": 9,
       "tech": 3,
       "business": 4,
       "science": 2,
@@ -4155,6 +4158,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 151
+    "calls": 152
   }
 }
