@@ -3746,7 +3746,8 @@
     "00857fa2a0601ba64756ef769d880e61686c64c4c4e91f88bca42367eaf5854e",
     "302be1c31fa7e65059af291725044fe19145497ae849d975aaff7a2f1510f900",
     "c21ff6fb71691d47e901fad3f85ba4c7c997c54b9b77adbc5facb271b66c832a",
-    "1df92d0548b5eb1d17e60ddb1ade6987aeb3522a0d9187ac1e8fa5ed24baca3b"
+    "1df92d0548b5eb1d17e60ddb1ade6987aeb3522a0d9187ac1e8fa5ed24baca3b",
+    "c7878a1f81da19fc2040fca8ee881f697726defe96cca2af85b729ff28d84e36"
   ],
   "titles": [
     "Could open AI models be made illegal due to the risks to cryptography?",
@@ -4061,6 +4062,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 64
+    "calls": 65
   }
 }
