@@ -3784,12 +3784,14 @@
     "19abe2a12328028b2635347147678495cf31c758d9959b8fcc03c973185f36a8",
     "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
     "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
-    "08185ae8164efb7521590fdaedac262f3f390c418e86ad2d935d9a32698a62fd"
+    "08185ae8164efb7521590fdaedac262f3f390c418e86ad2d935d9a32698a62fd",
+    "3f1a6c76379fe1b369378812d688877b7c0c94da87787da7784d67ed6aa05afb",
+    "65dbd27d6868b69f82dc35c9c6487340dcca79c15ed99a08e8e0128c2655f54e",
+    "827ef607c600fa1672c217b208c3181a96cd237ed559de60e39daae947bc8c49",
+    "827ef607c600fa1672c217b208c3181a96cd237ed559de60e39daae947bc8c49",
+    "9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef"
   ],
   "titles": [
-    "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    "Replica Spacesuit at Embassy of Italy",
-    "Additional privacy information for Australian users",
     "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
     "Google engineer resigns over ‘reckless pace of AI development’",
     "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -4086,21 +4088,24 @@
     "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman",
     "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
     "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-    "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus"
+    "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
+    "Nepal A clinch Gelephu Men’s T20 International Series title",
+    "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+    "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 11,
+      "entertainment": 12,
       "gaming": 11,
-      "nepal": 11,
+      "nepal": 12,
       "music": 3,
       "tech": 1,
       "business": 4,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 110
+    "calls": 111
   }
 }
