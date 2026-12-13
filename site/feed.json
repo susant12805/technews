@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T19:35:29.674643+00:00",
+  "updated": "2026-12-13T20:00:41.048957+00:00",
   "posts": [
+    {
+      "id": "1bcc61c5cf21011fa863de27a9bc4623c1c71ec95643575bbcfa2f9da3ad4c12",
+      "created_at": "2026-12-13T20:00:41.048957+00:00",
+      "category": "music",
+      "headline": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
+      "summary": "The set follows his first leader, OCTANE , in February.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1bcc61c5cf21011fa863de27a9bc4623c1c71ec95643575bbcfa2f9da3ad4c12",
+      "source_title": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "147ee710fd9342b7d31e5f34bbe64e2f4d3cb2177c86ce8b8c548d040d7f4c81",
       "created_at": "2026-12-13T19:35:29.674643+00:00",
@@ -2434,22 +2448,6 @@
       "hot": false,
       "headline_ne": "टोमरो एक्स टुगेदरले संयुक्त राष्ट्रसंघ र युनिसेफको कार्यक्रममा युवाहरूलाई उनीहरूको 'आवाजको महत्त्व छ' भन्ने स्मरण गराए",
       "summary_ne": "यो सांगीतिक ब्यान्ड युवाहरूको मानसिक स्वास्थ्यका लागि संस्थाको विश्वव्यापी साझेदार हो।"
-    },
-    {
-      "id": "6fdfc295b6bb1fcaa102a487c134a584256d7f38c5a03852eda5bdbf664aec77",
-      "created_at": "2026-12-12T05:05:23.593891+00:00",
-      "category": "gaming",
-      "headline": "Predator Director Is Officially Rebooting Another Cinematic Classic",
-      "summary": "Prey and Predator: Badlands director Dan Trachtenberg is rebooting another classic, with a new Sleeping Beauty movie for Disney.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/predator-prey-dan-trachtenberg-sleeping-beauty-disney/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/pb-tp2-088901.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6fdfc295b6bb1fcaa102a487c134a584256d7f38c5a03852eda5bdbf664aec77",
-      "source_title": "Predator Director Is Officially Rebooting Another Cinematic Classic",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘प्रिडेटर’ निर्देशकले आधिकारिक रूपमा अर्को सिनेमेटिक क्लासिकको रिबुट गर्दै",
-      "summary_ne": "‘प्रे’ र ‘प्रिडेटर: ब्याडल्यान्ड्स’ का निर्देशक ड्यान ट्राचेनबर्गले डिज्नीका लागि ‘स्लिपइङ ब्युटी’ को नयाँ चलचित्रमार्फत अर्को क्लासिक चलचित्रको रिबुट गर्दैछन्।"
     }
   ]
 }
