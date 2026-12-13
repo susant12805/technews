@@ -3881,12 +3881,12 @@
     "43b88fb1576c07378d5084ab9c63814f36d7576b68fb186950c8fee83a045afd",
     "60db55b979e462137c768b5d4e78f7813f763242dcb5295b031ac3643ec894d6",
     "85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
-    "dbe5c1b0c04763ca293f33854feaf4a2c9b2c5c5344e5e334b5e683dc2ac3d2b"
+    "dbe5c1b0c04763ca293f33854feaf4a2c9b2c5c5344e5e334b5e683dc2ac3d2b",
+    "991ea260e2594c54e7955e77bbc9ed22ac7aca12fae8bca3d4389ae4d72deb30",
+    "40abcb8fbe142f263d49c5a76c937c92d465a78f2d59e4a301f2497b13e57b1d",
+    "c70c32729658976dd540c28709abca1138d41e9bb4093182f03fecd303346b5a"
   ],
   "titles": [
-    "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
-    "10th National Games: Tribhuvan Army Club leads medal tally with 101 gold medals",
-    "Janet Jackson Defends Justin Timberlake, Says They Were ‘Treated Unfairly’ After Super Bowl",
     "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
     "Justin Timberlake Details Britney Spears Breakup, Admits He “Should’ve Asked More Questions” About Janet Jackson Super Bowl Fallout in Docuseries",
     "IMF approves $105 million emergency financing for Nepal after floods",
@@ -4183,13 +4183,16 @@
     "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
     "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right Now’",
     "Deuba confident Supreme Court will recognise his faction’s legitimacy",
-    "AI is writing the equivalent of the public internet every 15 days"
+    "AI is writing the equivalent of the public internet every 15 days",
+    "‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update",
+    "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
+    "Dr Shashank assumes leadership of Deuba faction of NC"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 19,
-      "gaming": 19,
-      "nepal": 19,
+      "entertainment": 20,
+      "gaming": 20,
+      "nepal": 20,
       "music": 13,
       "tech": 4,
       "business": 4,
@@ -4199,6 +4202,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 190
+    "calls": 191
   }
 }
