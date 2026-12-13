@@ -3851,10 +3851,10 @@
     "7576f4ec241f73d03b7c17bf83775806ba72d869f5791676fb4f9edca3e1fd33",
     "280d73436fb5ad824a5473fc9417c71d528a499ad9923c7ceab5afb360a985b6",
     "7671748616200d268615982bddab6adfb3942c1ac327c6998fac22421a5c9c16",
-    "34f8296cada2817109174dc98529b0ec4d188879b42eda07fb2eb1e8c215f49f"
+    "34f8296cada2817109174dc98529b0ec4d188879b42eda07fb2eb1e8c215f49f",
+    "69aa95665ef4b26c7138c2336284f1f07c6dd425230446156ad2cb2c40a11b25"
   ],
   "titles": [
-    "The Game Awards 2026: Full Winners List (Updating Live)",
     "We’re Getting A BioShock Remake In 2028",
     "Gadi Eisenkot sworn in as Israel’s 15th Prime Minister",
     "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
@@ -4153,14 +4153,15 @@
     "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
     "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
     "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
-    "22 arrested with drugs across the country"
+    "22 arrested with drugs across the country",
+    "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82"
   ],
   "daily": {
     "2026-12-13": {
       "entertainment": 17,
       "gaming": 17,
       "nepal": 17,
-      "music": 9,
+      "music": 10,
       "tech": 3,
       "business": 4,
       "science": 3,
@@ -4169,6 +4170,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 162
+    "calls": 163
   }
 }

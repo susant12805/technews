@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T18:15:36.937254+00:00",
+  "updated": "2026-12-13T18:30:31.288810+00:00",
   "posts": [
+    {
+      "id": "69aa95665ef4b26c7138c2336284f1f07c6dd425230446156ad2cb2c40a11b25",
+      "created_at": "2026-12-13T18:30:31.288810+00:00",
+      "category": "music",
+      "headline": "Gerry Roslie, Singer of Garage Rock Pioneers The Sonics, Dies at 82",
+      "summary": "Gerry Roslie, the lead singer of the influential garage rock and punk precursor band The Sonics, has passed away at the age of 82. The band heavily influenced prominent acts such as Nirvana and The White Stripes.",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/gerry-roslie-of-the-sonics-dies/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/The-Sonics.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=69aa95665ef4b26c7138c2336284f1f07c6dd425230446156ad2cb2c40a11b25",
+      "headline_ne": "गेरेज रक ब्यान्ड द सोनिक्सका गायक गेरी रोस्लीको ८२ वर्षको उमेरमा निधन",
+      "summary_ne": "प्रभावशाली गेरेज रक र पंक पूर्ववर्ती ब्यान्ड द सोनिक्सका प्रमुख गायक गेरी रोस्लीको ८२ वर्षको उमेरमा निधन भएको छ। यो ब्यान्डले निर्भाना र द ह्वाइट स्ट्राइप्स जस्ता प्रसिद्ध सांगीतिक समूहहरूलाई गहिरो रूपमा प्रभावित गरेको थियो।",
+      "source_title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "34f8296cada2817109174dc98529b0ec4d188879b42eda07fb2eb1e8c215f49f",
       "created_at": "2026-12-13T18:15:36.937254+00:00",
@@ -2432,22 +2448,6 @@
       "hot": false,
       "headline_ne": "अदालतद्वारा रोक लगाउने प्रयास अस्वीकार, वाशिंगटन डिसीमा टिकट पुनर्विक्रय सीमा जनवरी १ बाटै लागू हुने",
       "summary_ne": "दुई वटा माध्यमिक बजार व्यापार समूहको विरोधका बाबजुद एक संघीय न्यायाधीशले डिसीको 'रिसेल एक्ट' (RESALE Act) लागू हुनबाट रोक्न अस्वीकार गरेका छन्।"
-    },
-    {
-      "id": "a3b97266aa27099fc1788a7f06f11064cda78ad8f6b778b2fc331221974608ae",
-      "created_at": "2026-12-12T03:50:45.450536+00:00",
-      "category": "gaming",
-      "headline": "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
-      "summary": "HBO Max and Paramount Plus are officially becoming one streaming service under Skydance as the Warner Bros.-Paramount merger completes.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/paramount-plus-hbo-max-streaming-service-skydance-warner-bros/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lioness.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a3b97266aa27099fc1788a7f06f11064cda78ad8f6b778b2fc331221974608ae",
-      "source_title": "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "प्रमुख स्ट्रिमिङ सेवालाई अलविदा: प्यारमाउन्ट प्लस औपचारिक रूपमा बन्द हुँदै",
-      "summary_ne": "वर्नर ब्रोज-प्यारमाउन्ट मर्जर सम्पन्न भएपछि एचबीओ म्याक्स र प्यारमाउन्ट प्लस औपचारिक रूपमा स्काइडाक्यको स्वामित्वमा एउटै स्ट्रिमिङ सेवा बन्दैछन्।"
     }
   ]
 }
