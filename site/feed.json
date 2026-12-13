@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T08:40:43.751244+00:00",
+  "updated": "2026-12-13T09:05:21.843175+00:00",
   "posts": [
+    {
+      "id": "6b5d73179a09ba874c616f0c48e7c68801dd27136f98d28501e7c5e35e3a1d2f",
+      "created_at": "2026-12-13T09:05:21.843175+00:00",
+      "category": "gaming",
+      "headline": "Peanuts' Mysterious Character Morag Makes Official Debut in 2027",
+      "summary": "Charlie Brown's Peanuts pen pal Morag is finally making her official debut after 68 years. Additionally, the mobile game Snoopy Unleashed will introduce a new pen pal named Mia on Apple TV in 2027.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/snoopy-unleashed-2027-apple-tv.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6b5d73179a09ba874c616f0c48e7c68801dd27136f98d28501e7c5e35e3a1d2f",
+      "headline_ne": "पिनट्सकी रहस्यमयी पात्र मोराग ६८ वर्षपछि आधिकारिक रूपमा पदार्पण गर्दै",
+      "summary_ne": "چارली ब्राउनकी पिनट्स पेन पल मोराग ६८ वर्षपछि आधिकारिक रूपमा पदार्पण गर्दैछिन्। साथै, मोबाइल गेम स्नुपी अनलिस्टेडले सन् २०२७ मा एप्पल टिभीमा मिया नामक नयाँ पेन पललाई परिचय गराउनेछ।",
+      "source_title": "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "19203b62d8b5f8933942ff7b6b5e3aa91c4ea74c7d4c47bce340b974d1c51e38",
       "created_at": "2026-12-13T08:40:43.751244+00:00",
@@ -2428,23 +2444,6 @@
       "hot": false,
       "headline_ne": "ऐतिहासिक विन्ड टनेल ग्यालरी",
       "summary_ne": "एरोनटिक्ससम्बन्धी आरम्भिक गाइड (BEGINNER’S GUIDE TO AERONAUTICS): विन्ड टनेलसम्बन्धी आरम्भिक गाइडको अतिरिक्त विशेषताको रूपमा, हामी विन्ड टनेलहरूको तस्बिरहरूको ग्यालरी समावेश गर्दैछौं। यी हाल NASA द्वारा प्रयोग भइरहेका विन्ड टनेलहरूका ऐतिहासिक तस्बिरहरू हुन्। ऐतिहासिक विन्ड टनेल ग्यालरी, विन्ड टनेलहरू..."
-    },
-    {
-      "id": "01333b87986fd9e48fb98be3780e03f858721ed53b3871acffe78cddbc2748c1",
-      "created_at": "2026-12-11T20:41:11.052163+00:00",
-      "category": "gaming",
-      "headline": "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
-      "summary": "That's more than Grand Theft Auto 6 , which needs around 215 GB on PS5 and Xbox",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
-      "image": "https://kotaku.com/app/uploads/2026/12/SSD-cloud-ff7-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=01333b87986fd9e48fb98be3780e03f858721ed53b3871acffe78cddbc2748c1",
-      "source_title": "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "फाइनान्सियल फेन्टासी ७ रेभेलेसनलाई एसएसडीमा २५० जीबी वा सोभन्दा बढी स्पेस आवश्यक पर्ने",
-      "summary_ne": "यो ग्रान्ड थेफ्ट अटो ६ भन्दा पनि बढी हो, जसलाई PS5 र Xbox मा लगभग २१५ जीबी आवश्यक पर्छ।",
-      "hot_since": "2026-12-12T08:15:21.329137+00:00"
     }
   ]
 }

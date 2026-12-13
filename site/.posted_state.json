@@ -3765,10 +3765,10 @@
     "0812e044db40042d4b1126839b3585f188ae2e0f0dcf47d28bab1954102e42a0",
     "b75ef77e9ff401059a525a013f3cda7246a5e830fa44410b0d70fe9cba85d05f",
     "19203b62d8b5f8933942ff7b6b5e3aa91c4ea74c7d4c47bce340b974d1c51e38",
-    "dc495e5433e1bd2e2f488895997c8113002a4df35f830ea36137118c1d05d20c"
+    "dc495e5433e1bd2e2f488895997c8113002a4df35f830ea36137118c1d05d20c",
+    "6b5d73179a09ba874c616f0c48e7c68801dd27136f98d28501e7c5e35e3a1d2f"
   ],
   "titles": [
-    "Infrastructure summit concludes with five MoUs",
     "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
     "How Did the Greatest Pop Stars Fare on Billboard’s 2026 Staff Year-End Albums and Songs Lists?",
     "Gemini Transcribe 1",
@@ -4067,12 +4067,13 @@
     "Palace warning over Andrew bankers' North Korea links",
     "Humla’s highlands covered in snow",
     "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
-    "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’"
+    "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
+    "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch"
   ],
   "daily": {
     "2026-12-13": {
       "entertainment": 9,
-      "gaming": 7,
+      "gaming": 8,
       "nepal": 9,
       "music": 3,
       "tech": 1,
@@ -4081,6 +4082,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 84
+    "calls": 85
   }
 }
