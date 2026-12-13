@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T12:15:34.203754+00:00",
+  "updated": "2026-12-13T12:35:23.902484+00:00",
   "posts": [
+    {
+      "id": "4f8a3185a73e9c59fd99a8ec216c2996321d726e7755f738196fada070de62d5",
+      "created_at": "2026-12-13T12:35:23.902484+00:00",
+      "category": "music",
+      "headline": "Bruce Springsteen and Mick Jagger Play Tiny NYC Club Show",
+      "summary": "रक दिग्गजहरू ब्रूस स्प्रिंगस्टीन, मिक ज्यागर, माइकल स्टाइप र पाटी स्मिथले इर्भिङ प्लाजामा एक विशेष सांगीतिक प्रस्तुतिमा सहकार्य गरेका छन्। उनीहरूलाई उक्त कार्यक्रममा एन्ड्र्यू वाट र चाड स्मिथले ब्याकअप गरेका थिए।",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/springsteen-mick-jagger-michael-stipe-patti-smith-played-a-tiny-nyc-club-show/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Mick-Jagger-and-Bruce-Springsteen.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4f8a3185a73e9c59fd99a8ec216c2996321d726e7755f738196fada070de62d5",
+      "source_title": "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef",
       "created_at": "2026-12-13T12:15:34.203754+00:00",
@@ -2427,23 +2441,6 @@
       "source_title": "Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "f33ba39fdfe9999e39c2884c0d6044704d8aa8f38513a682700b71bccc4565e4",
-      "created_at": "2026-12-12T00:00:41.140981+00:00",
-      "category": "entertainment",
-      "headline": "Today Show Intruder Pleads Guilty to Hate Crime Against Craig Melvin",
-      "summary": "Andrew Truelove has pleaded guilty to committing a hate crime after rushing Today show anchor Craig Melvin and yelling a racial slur at him. The Manhattan District Attorney's Office confirmed the guilty plea, and Truelove now faces potential jail time.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/craig-melvin-today-show-attacker-guilty-hate-crime-1236972756/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2235740951.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f33ba39fdfe9999e39c2884c0d6044704d8aa8f38513a682700b71bccc4565e4",
-      "headline_ne": "क्रेग मेल्भिनमाथि आक्रमण गर्ने र नस्लवादी शब्द प्रयोग गर्ने व्यक्ति दोषी ठहर",
-      "summary_ne": "टुडे शोका प्रस्तुतकर्ता क्रेग मेल्भिनमाथि आक्रमण गर्दै नस्लवादी शब्द प्रयोग गर्ने एन्ड्रु ट्रुलभले घृणा अपराध गरेको स्वीकार गरेका छन्। म्यानहट्टन जिल्ला ATTORNEY को कार्यालयले यो पुष्टि गरेको छ र उनले अब जेल सजायको सामना गर्नुपर्नेछ।",
-      "source_title": "‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-12T00:00:41.140981+00:00"
     }
   ]
 }

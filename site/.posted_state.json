@@ -3792,10 +3792,11 @@
     "9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef",
     "625b4eef8d28f76d890954e847de18066ca5fb08746da4b4dcb0469b4d6ba500",
     "929ecca12b1af8088abfdeefaeb4f5c81e20445622464311e9c3fda9cf754993",
-    "c70e07f797b176dba7d820908a19c987923c51d351a69edc32de306709e966f4"
+    "c70e07f797b176dba7d820908a19c987923c51d351a69edc32de306709e966f4",
+    "15fe50c743be82b5886b0fb195ac9fc30bb4618b8d5a9cdbf73752fae62ba5da",
+    "4f8a3185a73e9c59fd99a8ec216c2996321d726e7755f738196fada070de62d5"
   ],
   "titles": [
-    "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
     "Google engineer resigns over ‘reckless pace of AI development’",
     "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
     "Don McLean, “American Pie” Singer-Songwriter, Dies at 81",
@@ -4094,14 +4095,15 @@
     "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
     "Nepal A clinch Gelephu Men’s T20 International Series title",
     "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-    "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future"
+    "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
+    "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show"
   ],
   "daily": {
     "2026-12-13": {
       "entertainment": 12,
       "gaming": 11,
       "nepal": 12,
-      "music": 3,
+      "music": 4,
       "tech": 1,
       "business": 4,
       "science": 2
@@ -4109,6 +4111,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 113
+    "calls": 114
   }
 }
