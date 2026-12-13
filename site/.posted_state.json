@@ -3831,13 +3831,15 @@
     "02438c0fa44588f8f2d6245627887fc9dd894455717b9b1cf1bea499de66d7ce",
     "5c4642ceada790708415cc2771f459cc18f915618aaa810f9985530756ea3960",
     "b5e2067fe1d6073631d04f203d2b5ba5d3ba01402928068d27e85433d11375d5",
-    "67c64f3ed608887a23566a99fa2978d15b1a66fc0070cdcb38608931e75345c9"
+    "67c64f3ed608887a23566a99fa2978d15b1a66fc0070cdcb38608931e75345c9",
+    "ce39bf57fbe23fe004f15b1cf70b327faccd8081eb40c1b26dd240fefde649bc",
+    "497c994400a63273c69d17121cbab6d87191543cdafeccf33ecb9571b4b68d66",
+    "7b574e32a0751b877cb7b5cb19dc450c34747366cea23ee7d765d86b429187aa",
+    "9f8f8d14f092e5b8dfeebb9d9fef514ef9ad6ad64cb4c2ad8efdbd5a5a02cd38",
+    "c66196b232e68dcd46fab0132b298d4e926bb5bb436b859ab278d26601f07570",
+    "6f72d99f15c9b9e11a40e355190b7d980c6400a151c75e461521b2424fc336ef"
   ],
   "titles": [
-    "Why packaging is becoming collectable",
-    "Future ‘Avatar’ Films Not Impacted By James Cameron’s Skydance Move",
-    "Tibet House to Hold Final Benefit Concert at Carnegie Hall in March 2027",
-    "Should you always go to work socials?",
     "BioWare Fans Put Billboard Truck Outside Game Awards: ‘Geoff, Help Us Save Mass Effect’",
     "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
     "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
@@ -4133,15 +4135,19 @@
     "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
     "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
     "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha",
-    "There’s more to the AI viking slop that’s circulating the internet"
+    "There’s more to the AI viking slop that’s circulating the internet",
+    "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
+    "Apple's password reset is offline with error 503",
+    "Critical Role Star Explains How Many Players Make the Ideal D&D Party",
+    "NEA extends 33 kV transmission line in Upper Mustang"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 15,
-      "gaming": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "nepal": 16,
       "music": 8,
-      "tech": 2,
+      "tech": 3,
       "business": 4,
       "science": 2,
       "ai": 1
@@ -4149,6 +4155,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 150
+    "calls": 151
   }
 }
