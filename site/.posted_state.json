@@ -3739,12 +3739,15 @@
     "1c17f50e626d680d6b92f21864b33550169363071c09b9e8d9b0480b9988402a",
     "6a0615e2fb16b9d36bd4339cf553bd7263adf9c073f0e64e789b596b2dd6f0fd",
     "f51bebbbf3b60b9547bfdbad97b17fa478e0bfbc60d8c764fad9e82ce3cb2e24",
-    "963b62eb8dfde4d80e84c966de3d145b3c805e36b532fac78db3de9657ada3c6"
+    "963b62eb8dfde4d80e84c966de3d145b3c805e36b532fac78db3de9657ada3c6",
+    "93749c948c43517fb22de43c5934323ab909518a8dab7821d00738a2ccb62a07",
+    "5370b4147effa3e4ad03366c90c968fad2ba12acc3d12fd5c5d286a0b8e5a608",
+    "a615f998667b86c4432e6090c64ade52d3fde5cb5dc5b2d1b4bf34628eb9f80f",
+    "00857fa2a0601ba64756ef769d880e61686c64c4c4e91f88bca42367eaf5854e",
+    "302be1c31fa7e65059af291725044fe19145497ae849d975aaff7a2f1510f900",
+    "c21ff6fb71691d47e901fad3f85ba4c7c997c54b9b77adbc5facb271b66c832a"
   ],
   "titles": [
-    "A Knight of the Seven Kingdoms Season 2 Trailer Leaks and Confirms Official Release Date",
-    "SXSW Music Announces Class of 2027 Program Showcasing Emerging Artists",
-    "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
     "Could open AI models be made illegal due to the risks to cryptography?",
     "Speaker Aryal leaves for Qatar",
     "Iman Vellani Confirms Return as Ms. Marvel in Avengers: Doomsday",
@@ -4041,19 +4044,22 @@
     "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
     "J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff”",
     "Light to moderate rain expected today",
-    "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals"
+    "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals",
+    "Fifteen injured in bus accident on Tokha–Chhahare road",
+    "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
+    "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 6,
-      "gaming": 6,
-      "nepal": 6,
+      "entertainment": 7,
+      "gaming": 7,
+      "nepal": 7,
       "music": 1,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 60
+    "calls": 61
   }
 }
