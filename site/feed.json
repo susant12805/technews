@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-13T12:35:23.902484+00:00",
+  "updated": "2026-12-13T13:00:39.962866+00:00",
   "posts": [
+    {
+      "id": "a772c77ee1d56db23ff392401249be10de475c7346962caa3478310ce584afa7",
+      "created_at": "2026-12-13T13:00:39.962866+00:00",
+      "category": "music",
+      "headline": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
+      "summary": "How can she ever top a year like this? Maybe by winning an Oscar and a Golden Globe in 2027.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/lists/taylor-swift-birthday-2026-highlights/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a772c77ee1d56db23ff392401249be10de475c7346962caa3478310ce584afa7",
+      "source_title": "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "aa033ab3682acab58a80248853d1326228aab8ee48830ee9d98efba539d988c4",
+      "created_at": "2026-12-13T13:00:39.960918+00:00",
+      "category": "gaming",
+      "headline": "Dropout Star Vic Michaelis Discusses Very Important People Season 4",
+      "summary": "Polygon interviewed Dropout star Vic Michaelis to discuss season 4 of Very Important People and their character's arc.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/very-important-people-vic-michaelis.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aa033ab3682acab58a80248853d1326228aab8ee48830ee9d98efba539d988c4",
+      "headline_ne": "ड्रपआउटकी स्टार भिक माइकलिससँग 'भेरी इम्पोर्टेन्ट पिपल' सिजन ४ बारे कुराकानी",
+      "summary_ne": "पोलिगनले ड्रपआउटकी स्टार भिक माइकलिससँग 'भेरी इम्पोर्टेन्ट पिपल' सिजन ४ र उनको पात्रको कथाबारे कुराकानी गरेको छ।",
+      "source_title": "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4f8a3185a73e9c59fd99a8ec216c2996321d726e7755f738196fada070de62d5",
       "created_at": "2026-12-13T12:35:23.902484+00:00",
@@ -2410,39 +2440,6 @@
       "hot": false,
       "headline_ne": "वायु प्रतिरोधसहित खस्ने वस्तुहरूमाथि काम गर्ने बलहरूको बारेमा नासाले स्पष्ट पार्‍यो",
       "summary_ne": "नासाको एरोनटिक्ससम्बन्धी शुरुआती गाइडले वायुमण्डलमा खस्ने वस्तुले दुईवटा बाह्य बल अनुभव गर्ने बताएको छ। यी बलहरू वस्तुको तौलका रूपमा रहेको गुरुत्वाकर्षण बल र एरोडाइनामिक तान हुन्।"
-    },
-    {
-      "id": "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
-      "created_at": "2026-12-12T00:00:43.970998+00:00",
-      "category": "tech",
-      "headline": "Google's SynthID Detector Now Checks C2PA Metadata",
-      "summary": "Google's SynthID Detector can now spot C2PA content credentials to flag AI-generated or AI-edited media and provide background information. SynthID is a Google-developed watermarking approach, though it is currently only supported by a few companies.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
-      "headline_ne": "गुगलको सिन्थआईडी डिटेक्टरले अब सीटुपीए मेटाडाटा जाँच गर्ने",
-      "summary_ne": "गुगलको सिन्थआईडी डिटेक्टरले अब एआईद्वारा उत्पन्न वा सम्पादन गरिएका मिडियालाई पहिचान गर्न र पृष्ठभूमि जानकारी दिन सीटुपीए सामग्री प्रमाणहरू पत्та लगाउन सक्छ। सिन्थआईडी गुगलद्वारा विकसित वाटरमार्क गर्ने तरिका हो, यद्यपि हाल यसलाई केही कम्पनीहरूले मात्र समर्थन गरेका छन्।",
-      "source_title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-12T06:00:33.936871+00:00"
-    },
-    {
-      "id": "3a85bddc52e6b55310a0e79b208bdde3d7b2a598bbbf6932cb32d4183e5b9c47",
-      "created_at": "2026-12-12T00:00:42.955726+00:00",
-      "category": "music",
-      "headline": "Sony WH-1000XM6 Headphones Drop to Record-Low $338 Before Christmas",
-      "summary": "Sony's premium WH-1000XM6 over-ear headphones are currently marked down by 27% to a record-low price of $338 ahead of the Christmas holiday.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/sony-wh-1000xm6-christmas-deal-2026/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Sony-WH-1000XM6-noise-canceling-headphones-christmas-deal.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3a85bddc52e6b55310a0e79b208bdde3d7b2a598bbbf6932cb32d4183e5b9c47",
-      "headline_ne": "क्रिसमसअघि सोनी WH-1000XM6 हेडफोनको मूल्य घटेर ३३८ डलर पुग्यो",
-      "summary_ne": "क्रिसमसको अवसरमा सोनीका प्रिमियम ओभर-इयर WH-1000XM6 हेडफोनको मूल्य २७ प्रतिशतले घटेर ३३८ डलरको न्यून विन्दुमा पुगेको छ।",
-      "source_title": "Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
