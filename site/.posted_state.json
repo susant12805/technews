@@ -3822,12 +3822,12 @@
     "dd5cc1bdc2f8f37c593d26fcceb405eea8f12a13a7a3bc8224aa8b3317b8b334",
     "799f01580f7d276254f3edf2db65213f88542bfbcc56cf28b7138c69f905425b",
     "f89367413d06df9a600a5f29e516dbdc4d91817aa9028a8f6acbdf071849d6a3",
-    "0fcaa3a1a35ea2ac0d5c38a692fcf860ea6550e824f5562c48b90a717962fe46"
+    "0fcaa3a1a35ea2ac0d5c38a692fcf860ea6550e824f5562c48b90a717962fe46",
+    "10fa3dbfc241f0805f24a51c410fe33b580c0dc65590c088e06d605cd44af4d7",
+    "15eab97594c2773a84ed6dd938c825b8c6705e398541ec80ce48858db3dbd25b",
+    "a2c09ce84d0b7754bbc66590f57c68351d3b470f291b0685374b5f2a04d455df"
   ],
   "titles": [
-    "‘It’s Improviser Christmas’: Very Important People’s Vic Michaelis on How Ben Schwartz Took Over the Premiere",
-    "Humpback whales use their huge fins as radiators to avoid overheating",
-    "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
     "ADB urges faster project implementation to bridge Nepal’s infrastructure financing gap",
     "Why packaging is becoming collectable",
     "Future ‘Avatar’ Films Not Impacted By James Cameron’s Skydance Move",
@@ -4124,13 +4124,16 @@
     "Home minister orders removal of VIP beds at Bir Hospital",
     "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
     "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
-    "Boox’s Picco takes the tiny e-reader crown"
+    "Boox’s Picco takes the tiny e-reader crown",
+    "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
+    "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+    "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 14,
-      "gaming": 14,
-      "nepal": 14,
+      "entertainment": 15,
+      "gaming": 15,
+      "nepal": 15,
       "music": 8,
       "tech": 2,
       "business": 4,
@@ -4139,6 +4142,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 140
+    "calls": 141
   }
 }

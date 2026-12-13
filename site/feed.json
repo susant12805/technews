@@ -1,6 +1,49 @@
 {
-  "updated": "2026-12-13T15:00:47.112345+00:00",
+  "updated": "2026-12-13T15:50:35.589612+00:00",
   "posts": [
+    {
+      "id": "a2c09ce84d0b7754bbc66590f57c68351d3b470f291b0685374b5f2a04d455df",
+      "created_at": "2026-12-13T15:50:35.589612+00:00",
+      "category": "nepal",
+      "headline": "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha",
+      "summary": "SANKHUWASABHA: Property worth more than Rs 2.3 million was destroyed in two separate fire incidents in Sankhuwasabha district. A house belonging to Karna Bahadur Kulung in Silichong Rural Municipality-2 caught fire, causing property damage worth around Rs 1 million, according…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/13/579213/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2022/08/FIRE-image-for-Representation-640x360.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a2c09ce84d0b7754bbc66590f57c68351d3b470f291b0685374b5f2a04d455df",
+      "source_title": "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "15eab97594c2773a84ed6dd938c825b8c6705e398541ec80ce48858db3dbd25b",
+      "created_at": "2026-12-13T15:50:35.586495+00:00",
+      "category": "gaming",
+      "headline": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+      "summary": "Roger Craig Smith, who has just been confirmed as Batman in Injustice 3 , will reportedly also voice the Caped Crusader in Rocksteady's next Batman: Arkham game. Read more",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+      "image": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=15eab97594c2773a84ed6dd938c825b8c6705e398541ec80ce48858db3dbd25b",
+      "source_title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "10fa3dbfc241f0805f24a51c410fe33b580c0dc65590c088e06d605cd44af4d7",
+      "created_at": "2026-12-13T15:50:35.583992+00:00",
+      "category": "entertainment",
+      "headline": "‘SNL’ Weekend Update Targets Former Israeli Prime Minister Benjamin Netanyahu",
+      "summary": "यस साताको ‘सटरडे नाइट लाइभ’ को विकेन्ड अपडेट खण्डमा इजरायलका पूर्वप्रधानमन्त्री बेन्जामिन नेतन्याहूमाथि व्यंग्य गरिएको थियो। कार्यक्रममा ह्वाइट हाउसको क्रिसमस पार्टीसम्बन्धी कोल्ड ओपन र ‘टाक्सी ड्राइभर’ तथा डोनाल्ड ट्रम्पसँग सम्बन्धित स्केचहरू पनि समावेश थिए।",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-12.55.33-AM.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=10fa3dbfc241f0805f24a51c410fe33b580c0dc65590c088e06d605cd44af4d7",
+      "source_title": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-13T15:50:35.583992+00:00"
+    },
     {
       "id": "41831c64d0bc84a25fd08b3355b36f627452f91d1dec6667ce5d28d5995d3a4b",
       "created_at": "2026-12-13T15:00:47.112345+00:00",
@@ -2397,54 +2440,6 @@
       "hot": false,
       "headline_ne": "क्लेर अब्स्कुर: एक्सपेिडिसन ३३ का फ्यानले नयाँ टिजरमा लुकेको अनौठो कुरा पत्ता लगाए",
       "summary_ne": "के स्यान्डफल इन्टरएक्टिभले यो चर्चित आरपीजीका लागि नयाँ कुराको संकेत दिइरहेको छ?"
-    },
-    {
-      "id": "86e13a3f85eb1b5f8f8de6217571ea8fcde907b256b275d811d6ce6013178400",
-      "created_at": "2026-12-12T01:25:24.689945+00:00",
-      "category": "music",
-      "headline": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
-      "summary": "The Eternal Sunshine Tour film and an accompanying live album are set to arrive on Dec. 12.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/lists/ariana-grande-eternal-sunshine-tour-diaries-documentary-recap/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=86e13a3f85eb1b5f8f8de6217571ea8fcde907b256b275d811d6ce6013178400",
-      "source_title": "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "आर्याना ग्रान्डेको डकुमेन्ट्री ‘द इटरनल सनसाइन डायरिज: द मेकिङ अफ द टुर’ बाट थाहा भएका ७ कुराहरू",
-      "summary_ne": "‘द इटरनल सनसाइन टुर’ फिल्म र यससँगै आउने लाइभ एल्बम डिसेम्बर १२ मा सार्वजनिक हुने भएका छन्।"
-    },
-    {
-      "id": "acec2468529c141b85f70afd84b19e78c38c36588e7be3f9f76c954d774ec1e0",
-      "created_at": "2026-12-12T01:25:24.687492+00:00",
-      "category": "entertainment",
-      "headline": "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’…",
-      "summary": "A column chronicling conversations and events on the awards circuit. Immigration into the U.S. may not be popular with MAGA, but immigration into awards season is red hot this year. “This is truly the European Awards West,” a veteran awards publicist told me the other morning…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/oscar-ballots-out-irwin-winkler-interview-notes-on-season-1237247314/",
-      "image": "https://deadline.com/wp-content/uploads/2017/03/oscar-ballots-best-picture.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=acec2468529c141b85f70afd84b19e78c38c36588e7be3f9f76c954d774ec1e0",
-      "source_title": "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एडेमीका सदस्यहरूले वर्षको पहिलो ओस्कार भोटका लागि मतपत्र पाए, साथै पि.जे. ब्रायनले वास्तविक ‘रकी’ सँगको कुराकानीमा ‘आई प्ले इर्विन’ प्रस्तुत गर्दै…",
-      "summary_ne": "अवार्ड्स यात्राका कुराकानी र घटनाहरू समेट्ने एक स्तम्भ। अमेरिकामा आप्रवासीहरूलाई MAGA ले मन नपराए पनि, यस वर्ष अवार्ड्स सिजनमा भने आप्रवासन अत्यधिक तातेको छ। एक अनुभवी अवार्ड्स प्रचारकले मलाई गएको बिहान भने, “यो साँच्चै नै युरोपियन अवार्ड्स वेस्ट हो…”"
-    },
-    {
-      "id": "d3bc0207a2ce1a56d6c611b8f971fb1182db418e884511b0741e68f0f16afda1",
-      "created_at": "2026-12-12T01:25:24.682911+00:00",
-      "category": "nepal",
-      "headline": "Foreign currency exchange rates fixed for today",
-      "summary": "KATHMANDU: Nepal Rastra Bank has fixed the foreign currency exchange rates for today (Friday). According to the central bank, the buying rate of one US dollar has been set at Rs 147.58 and the selling rate at Rs 148.18. Similarly, the buying and selling rates of one European…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/12/578976/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2024/05/Nepal-rastra-bank-640x360.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d3bc0207a2ce1a56d6c611b8f971fb1182db418e884511b0741e68f0f16afda1",
-      "source_title": "Foreign currency exchange rates fixed for today",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "आजका लागि विदेशी मुद्राको विनिमय दर निर्धारण",
-      "summary_ne": "काठमाडौँ: नेपाल राष्ट्र बैंकले आज (शुक्रबार) का लागि विदेशी मुद्राको विनिमय दर निर्धारण गरेको छ। केन्द्रीय बैंकका अनुसार एक अमेरिकी डलरको खरिद दर १४७.५८ रुपैयाँ र बिक्री दर १४८.१८ रुपैयाँ कायम गरिएको छ। त्यसैगरी, एक युरोको खरिद र बिक्री दर..."
     }
   ]
 }
