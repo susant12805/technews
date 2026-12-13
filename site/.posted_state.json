@@ -3789,7 +3789,9 @@
     "65dbd27d6868b69f82dc35c9c6487340dcca79c15ed99a08e8e0128c2655f54e",
     "827ef607c600fa1672c217b208c3181a96cd237ed559de60e39daae947bc8c49",
     "827ef607c600fa1672c217b208c3181a96cd237ed559de60e39daae947bc8c49",
-    "9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef"
+    "9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef",
+    "625b4eef8d28f76d890954e847de18066ca5fb08746da4b4dcb0469b4d6ba500",
+    "929ecca12b1af8088abfdeefaeb4f5c81e20445622464311e9c3fda9cf754993"
   ],
   "titles": [
     "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
@@ -4106,6 +4108,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 111
+    "calls": 112
   }
 }
