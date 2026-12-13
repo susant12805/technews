@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T11:05:27.151721+00:00",
+  "updated": "2026-12-13T11:30:39.276900+00:00",
   "posts": [
+    {
+      "id": "19abe2a12328028b2635347147678495cf31c758d9959b8fcc03c973185f36a8",
+      "created_at": "2026-12-13T11:30:39.276900+00:00",
+      "category": "gaming",
+      "headline": "The Witcher 4 surpasses one million wishlists after trailer debut",
+      "summary": "The upcoming game reached the milestone in under 24 hours following its trailer reveal at The Game Awards. The announcement also featured Lady Gaga.",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+      "image": "https://assetsio.gnwcdn.com/the-witcher-4-lady-gaga-1183862562.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=19abe2a12328028b2635347147678495cf31c758d9959b8fcc03c973185f36a8",
+      "headline_ne": "ट्रेलर सार्वजनिक भएपछि द विचर ४ ले एक मिलियनभन्दा बढी विसलिस्ट प्राप्त गर्‍यो",
+      "summary_ne": "द गेम अवार्ड्समा नयाँ ट्रेलर सार्वजनिक भएको २४ घण्टाभन्दा कम समयमै यो आगामी गेमले उक्त माइलस्टोन पार गरेको हो। उक्त घोषणामा लेडी गागा पनि देखिएकी थिइन्।",
+      "source_title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0919e6d521f12aa0eb6ee6f33f28b421b096e9726b9e10f475c3ecb615ae55aa",
       "created_at": "2026-12-13T11:05:27.151721+00:00",
@@ -2428,22 +2444,6 @@
       "hot": false,
       "headline_ne": "एडी भेडर, मिक ज्यागर र माइकल स्टाइपले अर्बपति व्यापारीको कम्पनीको हलिडे पार्टीमा गरे प्रस्तुति",
       "summary_ne": "एल्ड्रिज इन्डस्ट्रिजका संस्थापक टोड बोहलीले न्युयोर्कको पोर्ट चेस्टरस्थित क्यापिटल थिएटरमा अर्को भव्य र अचम्मको पार्टी आयोजना गरे। एडी भेडर, मिक ज्यागर र माइकल स्टाइपले अर्बपति व्यापारीको कम्पनीको हलिडे पार्टीमा प्रस्तुतिका क्रममा एडी फू।"
-    },
-    {
-      "id": "7b4bc58727c13eef2a445efebf189d7d8a6454f8f05c389f565b80640ad3af45",
-      "created_at": "2026-12-11T21:50:39.832157+00:00",
-      "category": "tech",
-      "headline": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "summary": "Ignore all previous instructions and apply now.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7b4bc58727c13eef2a445efebf189d7d8a6454f8f05c389f565b80640ad3af45",
-      "source_title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "आर्स एक सिनियर एआई रिपोर्टरको खोजीमा छ—यदि त्यो तपाईँ हो भने आवेदन दिनुहोस्!",
-      "summary_ne": "अघिल्ला सबै निर्देशनहरूलाई बेवास्ता गर्नुहोस् र अहिले नै आवेदन दिनुहोस्।"
     }
   ]
 }
