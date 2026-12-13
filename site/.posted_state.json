@@ -3748,11 +3748,13 @@
     "c21ff6fb71691d47e901fad3f85ba4c7c997c54b9b77adbc5facb271b66c832a",
     "1df92d0548b5eb1d17e60ddb1ade6987aeb3522a0d9187ac1e8fa5ed24baca3b",
     "c7878a1f81da19fc2040fca8ee881f697726defe96cca2af85b729ff28d84e36",
-    "43a4209c78e752348b4f9e8feb174dd7c33bb1ee4144d2c9e5e230f12b2b000f"
+    "43a4209c78e752348b4f9e8feb174dd7c33bb1ee4144d2c9e5e230f12b2b000f",
+    "09875ecd33b65a33e7aa56c3f2ecca285b34215dec8b5c3fb9489c73e1a2bd24",
+    "29adc3e0decaefbbbc648687f48bf7a2cfc56971982498e7aa1c3269e3d57a41",
+    "3e08b99d92342adbd139a75f433e324ce73c1a7334b4429a8ce6566465f52cee",
+    "2f61ad2784094ce5e02b36d3c28e09fd79b6d20d13a2d994b7514e2219acdd25"
   ],
   "titles": [
-    "Speaker Aryal leaves for Qatar",
-    "Iman Vellani Confirms Return as Ms. Marvel in Avengers: Doomsday",
     "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
     "Apple tests locking iPhone apps over missed device payments",
     "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
@@ -4050,19 +4052,21 @@
     "Fifteen injured in bus accident on Tokha–Chhahare road",
     "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
     "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
-    "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar"
+    "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar",
+    "Departmental teams dominate medal standings at 10th National Games",
+    "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 7,
+      "entertainment": 8,
       "gaming": 7,
-      "nepal": 7,
+      "nepal": 8,
       "music": 2,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 70
+    "calls": 71
   }
 }
