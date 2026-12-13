@@ -3758,12 +3758,15 @@
     "3262e62d53b42c67d643c9eb5dd65903abd46f5b4ce8f161e5f1e4e66a53a24f",
     "92367cd45d189f12fdaab0b67c71d5ff67ac25b23cbc3ed7292292b0f1b859ef",
     "db0148a0d52be38edfd55004fe687dc927e3c97fe79bf6a4fb2aeec6b92c6aee",
-    "747cdf060e57df7c96c2d9b5d2e8b9859752fa29a168f562c68bdd074233569f"
+    "747cdf060e57df7c96c2d9b5d2e8b9859752fa29a168f562c68bdd074233569f",
+    "46bd54a1ffd15ff85362aa9294d52a81cdef50ccff8d3f7bb75314d13056b1fd",
+    "dbc07ae3e2fdd92b6a58780f1a7405eafe91308a0a9fa07bfda19a9b810cce3b",
+    "671ae595f1c077659ff1ef7a8e7f6ab1431034b3b7be7dcdada14ea5d076901f",
+    "0812e044db40042d4b1126839b3585f188ae2e0f0dcf47d28bab1954102e42a0",
+    "b75ef77e9ff401059a525a013f3cda7246a5e830fa44410b0d70fe9cba85d05f",
+    "19203b62d8b5f8933942ff7b6b5e3aa91c4ea74c7d4c47bce340b974d1c51e38"
   ],
   "titles": [
-    "The Milky Way might not collide with the Andromeda galaxy, after all",
-    "Gemini in Chrome can now automatically apply saved AI skills",
-    "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
     "Infrastructure summit concludes with five MoUs",
     "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
     "How Did the Greatest Pop Stars Fare on Billboard’s 2026 Staff Year-End Albums and Songs Lists?",
@@ -4060,20 +4063,23 @@
     "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
     "How to keep your parcels safe from thieves ahead of Christmas",
     "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    "Palace warning over Andrew bankers' North Korea links"
+    "Palace warning over Andrew bankers' North Korea links",
+    "Humla’s highlands covered in snow",
+    "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
+    "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 8,
+      "entertainment": 9,
       "gaming": 7,
-      "nepal": 8,
-      "music": 2,
+      "nepal": 9,
+      "music": 3,
       "tech": 1,
       "business": 3
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 80
+    "calls": 81
   }
 }
