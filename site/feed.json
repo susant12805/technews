@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T21:50:30.577568+00:00",
+  "updated": "2026-12-13T21:55:23.792326+00:00",
   "posts": [
+    {
+      "id": "7d9bd49f7a3238b9e721524645abee59768f4c2fde17aed0c04b85fb26ae0b8c",
+      "created_at": "2026-12-13T21:55:23.792326+00:00",
+      "category": "ai",
+      "headline": "Next year, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7d9bd49f7a3238b9e721524645abee59768f4c2fde17aed0c04b85fb26ae0b8c",
+      "source_title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c70c32729658976dd540c28709abca1138d41e9bb4093182f03fecd303346b5a",
       "created_at": "2026-12-13T21:50:30.577568+00:00",
@@ -2431,22 +2445,6 @@
       "hot": false,
       "headline_ne": "चिनियाँ क्याटलग खरिद गर्न युएमजी र टेमासेकद्वारा ८० करोड डलरको संयुक्त लगानी",
       "summary_ne": "उक्त संयुक्त उद्यम अझै स्वीकृतिको पर्खाइमा छ, तर यसले विश्वको चौथो ठूलो संगीत बजारप्रतिको युएमजीको आत्मविश्वासलाई झल्काउँछ।"
-    },
-    {
-      "id": "8a9e2ed674b57814fd0a052d8286bb8f03e472e9fb089589df4f1e27a58f6c34",
-      "created_at": "2026-12-12T07:25:21.945618+00:00",
-      "category": "nepal",
-      "headline": "KU marks 35th foundation day, posthumously honours founding VC Sharma",
-      "summary": "Kathmandu, Dec 12: The Kathmandu University celebrated its 35th foundation day with a special commemorative programme ho...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/89686",
-      "image": "https://risingnepaldaily.com/storage/media/113479/images-(2).jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8a9e2ed674b57814fd0a052d8286bb8f03e472e9fb089589df4f1e27a58f6c34",
-      "source_title": "KU marks 35th foundation day, posthumously honours founding VC Sharma",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "काठमाडौं विश्वविद्यालयको ३५औँ वार्षिकोत्सव, संस्थापक उपकुलपति शर्मालाई मरणोपरान्त सम्मान",
-      "summary_ne": "काठमाडौं, मंसिर २६: काठमाडौं विश्वविद्यालयले एक विशेष स्मरणीय कार्यक्रम आयोजना गरी आफ्नो ३५औँ स्थापना दिवस मनाएको छ..."
     }
   ]
 }
