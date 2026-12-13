@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-13T02:40:28.923073+00:00",
+  "updated": "2026-12-13T03:15:28.417365+00:00",
   "posts": [
+    {
+      "id": "ec696392d802cf5ef78f9b326aec5905f51be4669d6493531a1d5030234dcf3c",
+      "created_at": "2026-12-13T03:15:28.417365+00:00",
+      "category": "tech",
+      "headline": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "summary": "A proof of the Extended Riemann Hypothesis associated with OpenAI has successfully passed lean checks. The verification details are available through the provided source links.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://math.mit.edu/~drew/erh/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ec696392d802cf5ef78f9b326aec5905f51be4669d6493531a1d5030234dcf3c",
+      "headline_ne": "ओपनएआईको विस्तारित रिमान परिकल्पनाको प्रमाण लिइन जाँचमा सफल",
+      "summary_ne": "ओपनएआईसँग जोडिएको विस्तारित रिमान परिकल्पनाको प्रमाणले लिइन जाँच सफलतापूर्वक पार गरेको छ। यसको प्रमाणीकरणका विवरणहरू उपलब्ध स्रोत लिङ्कहरू मार्फत हेर्न सकिन्छ।",
+      "source_title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-13T03:15:28.417365+00:00"
+    },
     {
       "id": "484f3d08ed7505c6fd91416998c191bcdf7e7d807d03e6b8dce00f536f9ffece",
       "created_at": "2026-12-13T02:40:28.923073+00:00",
@@ -2427,22 +2444,6 @@
       "hot": false,
       "headline_ne": "विङलेट्स",
       "summary_ne": "एरोनटिक्सको शुरुवातकर्ताको गाइड: विङलेट्स र एरोडाइनामिक ड्र्यागका कारकहरू। कुनै पनि वस्तुले उत्पन्न गर्ने एरोडाइनामिक ड्र्यागको मात्रालाई प्रभावित गर्ने धेरै कारकहरू हुन्छन्। ड्र्याग वस्तुको आकार, प्रकार, झुकाव र त्यसबाट बहने हावाको प्रवाहको अवस्थामा निर्भर गर्दछ..."
-    },
-    {
-      "id": "54991189bcbe34c3084ceed06b65158dd740143402e0b7c9273fddda16603ca4",
-      "created_at": "2026-12-11T17:05:29.104215+00:00",
-      "category": "nepal",
-      "headline": "Saudi Ambassador discusses health cooperation with Nepal’s Health Minister",
-      "summary": "KATHMANDU: Saudi Arabia’s Ambassador to Nepal, Fahad bin Mohammed bin Mnikhr, paid a courtesy call on Health and Food Safety Minister Nisha Mehta on Friday. According to the ministry, the meeting focused on bilateral relations between Nepal and Saudi Arabia, particularly…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/11/578925/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Fahad-bin-Mohammed-bin-Mnikhr-Nisha-Mehta-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=54991189bcbe34c3084ceed06b65158dd740143402e0b7c9273fddda16603ca4",
-      "source_title": "Saudi Ambassador discusses health cooperation with Nepal’s Health Minister",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "साउदी राजदूत र स्वास्थ्यमन्त्रीबीच स्वास्थ्य क्षेत्रको सहकार्यबारे छलफल",
-      "summary_ne": "काठमाडौँ: नेपालका लागि साउदी अरबका राजदूत फहद बिन मोहम्मद बिन मनिख्रले शुक्रबार स्वास्थ्य तथा खाद्य सुरक्षा मन्त्री निशा मेहतासँग शिष्टाचार भेटवार्ता गरेका छन्। मन्त्रालयका अनुसार भेटवार्तामा नेपाल र साउदी अरबबीचको द्विपक्षीय सम्बन्ध, विशेष गरी..."
     }
   ]
 }

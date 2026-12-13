@@ -3717,10 +3717,10 @@
     "69e607428302efaab26e231dd9ecb9e50e37c9cbe5ebee119a03f5193e3d8a50",
     "55917a8366b7c73e5eeb830c9094461567da6603f5bc79f43e2c3b4a73880ecd",
     "68aff6683cc90bcaaf9dea027d2261d7b4a114044f1f6e5a71b28b52b83fc253",
-    "484f3d08ed7505c6fd91416998c191bcdf7e7d807d03e6b8dce00f536f9ffece"
+    "484f3d08ed7505c6fd91416998c191bcdf7e7d807d03e6b8dce00f536f9ffece",
+    "ec696392d802cf5ef78f9b326aec5905f51be4669d6493531a1d5030234dcf3c"
   ],
   "titles": [
-    "Daft Punk’s Thomas Bangalter to Curate Japanese Festival Kyotophonie",
     "The US needs rare earth minerals. This startup has a cleaner way to get them.",
     "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
     "Muse now integrates with Adobe, HubSpot, and more business platforms",
@@ -4019,18 +4019,20 @@
     "Education Minister urges Dr K.C. to end hunger strike",
     "T20 cricket series: Nepal ‘A’ to face Bahrain today",
     "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”",
-    "5 Sci-Fi Sequels That Are 10/10 Masterpieces"
+    "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
+    "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks"
   ],
   "daily": {
     "2026-12-13": {
       "entertainment": 4,
       "gaming": 4,
       "nepal": 4,
-      "music": 1
+      "music": 1,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 35
+    "calls": 36
   }
 }
