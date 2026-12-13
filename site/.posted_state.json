@@ -3827,7 +3827,8 @@
     "15eab97594c2773a84ed6dd938c825b8c6705e398541ec80ce48858db3dbd25b",
     "a2c09ce84d0b7754bbc66590f57c68351d3b470f291b0685374b5f2a04d455df",
     "0fc3f1fdee93b2259f39f1a85f8eb931129c5f99fb2aad182a8c71fae8a55d57",
-    "db35008352e0d055b33e89ba3199f86fb87fb8052bc2fb2d3d1111b1b4ee3f5a"
+    "db35008352e0d055b33e89ba3199f86fb87fb8052bc2fb2d3d1111b1b4ee3f5a",
+    "02438c0fa44588f8f2d6245627887fc9dd894455717b9b1cf1bea499de66d7ce"
   ],
   "titles": [
     "ADB urges faster project implementation to bridge Nepal’s infrastructure financing gap",
@@ -4144,6 +4145,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 144
+    "calls": 145
   }
 }
