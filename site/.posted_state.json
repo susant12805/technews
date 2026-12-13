@@ -3857,12 +3857,13 @@
     "a056de34d5783875a9b466ace23a4dd4b9389c87a2ff90d9bf2048d6361ac900",
     "e243f5fcb0dc9c2f6bbf0c29d43799c801e0e6ec8c2028d3319f982c5a7423ca",
     "6eee45bf3d50905ccf64d40296966ea266a50596d1c2ad9775dfaf23a74b97b7",
-    "0190551753f88bbc0e16da3ecdb69c5c1a37000f13ef4b39c3cd42fcc66f2d98"
+    "0190551753f88bbc0e16da3ecdb69c5c1a37000f13ef4b39c3cd42fcc66f2d98",
+    "b43b1ac6ebb5f126ea97dff19ba4a6c1b3bda37c1ff6ccf37c477b39c5d1bae1",
+    "541ffeee2315833b4b8deb2f058977623f69061ab227e10ce9e93b6ca428282e",
+    "3e74fccbe910df220ad7fe112e1e97af9117d5fdb80f66bd9f1d926578990e4b",
+    "6d6a68edc540f08589088ca492dab412c18b53662aaba0e6068dc9618d08aade"
   ],
   "titles": [
-    "Gadi Eisenkot sworn in as Israel’s 15th Prime Minister",
-    "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "Don McLean’s Girlfriend Paris Dylan Mourns Musician’s Death: ‘My Rock, My Safe Space, My Best Friend’",
     "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
     "Lady Gaga Set to Star in The Witcher 4 (The Video Game)",
     "‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
@@ -4159,13 +4160,16 @@
     "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
     "22 arrested with drugs across the country",
     "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
-    "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’"
+    "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
+    "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”",
+    "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
+    "Paddy production increases by 414,000 metric tonnes in Madhes"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 17,
-      "gaming": 17,
-      "nepal": 17,
+      "entertainment": 18,
+      "gaming": 18,
+      "nepal": 18,
       "music": 11,
       "tech": 3,
       "business": 4,
@@ -4175,6 +4179,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 170
+    "calls": 171
   }
 }
