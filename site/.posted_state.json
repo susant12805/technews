@@ -3703,12 +3703,12 @@
     "63bb3ebbe26bdbbbfb756187e30bb813a51226beb90a645a49b52492c4f2282e",
     "447ea1f1151cf5fda450d54b77b58177fd3cf042eb16e341f3de0fb324d9a554",
     "1b1713029099c789530b6b6ca2b354e9b935690fc9600f95a0b5f3502dc9c810",
-    "c246c7b30bfd0ae13334e04f3ddd57d9d27ce6553059455aea311cfb5ad70bae"
+    "c246c7b30bfd0ae13334e04f3ddd57d9d27ce6553059455aea311cfb5ad70bae",
+    "4f556c756d729641c4f34521510ade9af7e1f32bba8e835ecc47c24a6d42a8bb",
+    "a2425328710a8f3020cf7fa5dc736103e9f37f1e032421d9f6eec734ed726369",
+    "279d0db76367700a5fd90b46ac7bd8b9a620bc16cecb2331bdc478e842119165"
   ],
   "titles": [
-    "Five groups show interest in Nijgadh airport, three in Upper Arun hydropower project",
-    "You can now ask Gemini for Home to remember things you might forget",
-    "BMI and waist size changing in opposite directions may be a red flag",
     "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
     "Investing in San Francisco",
     "Sunflower’s AI email app is designed to make your inbox a calmer place",
@@ -4005,18 +4005,21 @@
     "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
     "5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History",
     "Nepse slips below 2,600 as turnover drops and selling pressure persists",
-    "Tracy Marander, Kurt Cobain Girlfriend Who Took ‘Bleach’ Cover Photo, Dies After Cancer Battle"
+    "Tracy Marander, Kurt Cobain Girlfriend Who Took ‘Bleach’ Cover Photo, Dies After Cancer Battle",
+    "Opp’n parties launch signature campaign for winter session",
+    "Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through",
+    "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 1,
-      "gaming": 1,
-      "nepal": 1,
+      "entertainment": 2,
+      "gaming": 2,
+      "nepal": 2,
       "music": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 10
+    "calls": 11
   }
 }
