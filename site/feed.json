@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T13:25:28.497015+00:00",
+  "updated": "2026-12-13T14:35:21.717655+00:00",
   "posts": [
+    {
+      "id": "5232db3ec08682a35873021aedcd27d452b369b044c9112411be8811fd01038b",
+      "created_at": "2026-12-13T14:35:21.717655+00:00",
+      "category": "music",
+      "headline": "Mick Jagger Plays Jesus’ Grandmother on SNL",
+      "summary": "The Rolling Stones frontman followed up a club show at Irving Plaza by hightailing it to 30 Rock for a surprise cameo on SNL. Mick Jagger Plays Jesus’ Grandmother on SNL Alex Young",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/mick-jagger-jesus-grandmother-snl/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Mick-Jagger-as-Jesus-Grandma.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5232db3ec08682a35873021aedcd27d452b369b044c9112411be8811fd01038b",
+      "source_title": "Mick Jagger Plays Jesus’ Grandmother on SNL",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "151f78cafe218ea783ee7da0ffaa8b9d2517489be72b8a74b83224c1531e7042",
       "created_at": "2026-12-13T13:25:28.497015+00:00",
@@ -351,10 +365,11 @@
       "image": "https://deadline.com/wp-content/uploads/2026/12/Jamie-Newton-Survivor-2-shot.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=dbc07ae3e2fdd92b6a58780f1a7405eafe91308a0a9fa07bfda19a9b810cce3b",
       "source_title": "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
-      "trend": 2,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "जेमी न्यूटनको निधन: ‘सर्भाइभर: ग्वाटेमाला’ का प्रतियोगी ४५ वर्षका थिए",
-      "summary_ne": "'सर्भाइभर' का दर्शकहरूले सिजन ११ को 'सर्भाइभर: ग्वाटेमाला' बाट चिन्न सक्ने जेमी न्यूटनको निधन भएको छ। उनी ४५ वर्षका थिए। शनिबार, जेमीका जुम्ल्याहा दाजु रामीले उक्त रियालिटी शोका प्रतियोगी तथा अमेरिकी वायुसेनाका सदस्यको निधन भएको घोषणा गरेका हुन्। मृत्युको कारण र अन्य विवरण भने खुलाइएको छैन..."
+      "summary_ne": "'सर्भाइभर' का दर्शकहरूले सिजन ११ को 'सर्भाइभर: ग्वाटेमाला' बाट चिन्न सक्ने जेमी न्यूटनको निधन भएको छ। उनी ४५ वर्षका थिए। शनिबार, जेमीका जुम्ल्याहा दाजु रामीले उक्त रियालिटी शोका प्रतियोगी तथा अमेरिकी वायुसेनाका सदस्यको निधन भएको घोषणा गरेका हुन्। मृत्युको कारण र अन्य विवरण भने खुलाइएको छैन...",
+      "hot_since": "2026-12-13T14:35:17.960022+00:00"
     },
     {
       "id": "46bd54a1ffd15ff85362aa9294d52a81cdef50ccff8d3f7bb75314d13056b1fd",
@@ -2427,22 +2442,6 @@
       "hot": false,
       "headline_ne": "यो ला टेङ्गोद्वारा २०२७ को वसन्तकालीन भ्रमणको विवरण सार्वजनिक",
       "summary_ne": "मे र जुन महिनामा उत्तर अमेरिकाभर “एन इभनिंग विथ यो ला टेङ्गो” को अनुभव लिनुहोस्।"
-    },
-    {
-      "id": "10f138ffd75174fc8a71867b06d23688ac4b316759a6d58c5db59afbacf66d3c",
-      "created_at": "2026-12-12T00:15:30.499807+00:00",
-      "category": "nepal",
-      "headline": "From Parliament to marketplace: Onsari Gharti Magar’s new journey with Rolpa’s local produce",
-      "summary": "KATHMANDU: For years, Onsari Gharti Magar was at the centre of Nepal’s political landscape, making decisions that shaped the country’s parliamentary affairs. As Nepal’s first female Speaker of Parliament, she made history at a relatively young age. Today, however, her days are…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/12/578934/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Onsari-Gharti-Magar-e1797000239858-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=10f138ffd75174fc8a71867b06d23688ac4b316759a6d58c5db59afbacf66d3c",
-      "source_title": "From Parliament to marketplace: Onsari Gharti Magar’s new journey with Rolpa’s local produce",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "संसद्देखि बजारसम्म: रोल्पाको स्थानीय उत्पादनसँग ओनसरी घर्ती मगरको नयाँ यात्रा",
-      "summary_ne": "काठमाडौं: वर्षौंसम्म ओनसरी घर्ती मगर नेपालको राजनीतिक परिदृश्यको केन्द्रमा रहँदै देशको संसदीय मामिलालाई आकार दिने निर्णयहरू गरिन्। नेपालकी पहिलो महिला सभामुखका रूपमा उनले अपेक्षाकृत युवा उमेरमै इतिहास रचेकी थिइन्। तर, आज उनका दिनहरू…"
     }
   ]
 }
