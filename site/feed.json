@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T11:30:39.276900+00:00",
+  "updated": "2026-12-13T12:00:36.288527+00:00",
   "posts": [
+    {
+      "id": "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
+      "created_at": "2026-12-13T12:00:36.288527+00:00",
+      "category": "business",
+      "headline": "Museums shift focus toward experiences, shops, and parties over two decades",
+      "summary": "Museums have evolved significantly over the past 20 years. They now place a greater emphasis on parties, shops, and experiences.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeed/live/d527a440-f580-11f1-a11e-7d1d67700488.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
+      "headline_ne": "संग्रहालयहरूले दुई दशकमा अनुभव, पसल र पार्टीहरूमा बढी ध्यान केन्द्रित गरेका छन्",
+      "summary_ne": "गएको २० वर्षमा संग्रहालयहरूमा ठूलो परिवर्तन आएको छ। उनीहरूले अहिले पार्टी, पसल र अनुभवहरूमा बढी ध्यान दिन थालेका छन्।",
+      "source_title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "19abe2a12328028b2635347147678495cf31c758d9959b8fcc03c973185f36a8",
       "created_at": "2026-12-13T11:30:39.276900+00:00",
@@ -2428,22 +2444,6 @@
       "hot": false,
       "headline_ne": "वायु प्रतिरोध बिनाको स्वतन्त्र पतन",
       "summary_ne": "एरोनटिक्सको शुरुवातकर्ताहरूको मार्गदर्शक: वायु प्रतिरोध बिनाको स्वतन्त्र पतन, तौल समीकरण। निर्वात (भ्याकुम) मा खस्ने वस्तुमा केवल एक बाह्य बल, गुरुत्वाकर्षण बल मात्र लाग्छ, जसलाई वस्तुको तौलको रूपमा व्यक्त गरिन्छ। तौल समीकरणले तौल W बराबर हुने भनेर परिभाषित गर्दछ..."
-    },
-    {
-      "id": "4efd965fccff6c9cabc4285b9aed694ecc2fc5b578e74df24e804c97cc715beb",
-      "created_at": "2026-12-11T21:50:39.836304+00:00",
-      "category": "music",
-      "headline": "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
-      "summary": "Eldridge Industries founder Todd Boehly held another ridiculous bash at Capitol Theatre in Port Chester, New York. Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party Eddie Fu",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/eddie-vedder-mick-jagger-eldridge-industries-holiday-party/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/eddie-vedder-mick-jagger-michael-stipe.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4efd965fccff6c9cabc4285b9aed694ecc2fc5b578e74df24e804c97cc715beb",
-      "source_title": "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एडी भेडर, मिक ज्यागर र माइकल स्टाइपले अर्बपति व्यापारीको कम्पनीको हलिडे पार्टीमा गरे प्रस्तुति",
-      "summary_ne": "एल्ड्रिज इन्डस्ट्रिजका संस्थापक टोड बोहलीले न्युयोर्कको पोर्ट चेस्टरस्थित क्यापिटल थिएटरमा अर्को भव्य र अचम्मको पार्टी आयोजना गरे। एडी भेडर, मिक ज्यागर र माइकल स्टाइपले अर्बपति व्यापारीको कम्पनीको हलिडे पार्टीमा प्रस्तुतिका क्रममा एडी फू।"
     }
   ]
 }
