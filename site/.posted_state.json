@@ -3776,11 +3776,13 @@
     "6e6dadb3460b37bc4add921cb8b287735833686e46ce3b0dd314f08116912189",
     "2b589e87b9b58992093257cbd3ff742409a03528693cec617d416f288115b9ad",
     "77a6cc632543d0e414b869107810f27c3989b5c1369e7d4f1440de5636a7f1a2",
-    "ece9977bb0e8a82ae5b7957f0f1fccf7bbf9a7157969b6cb66cce06662d5d89c"
+    "ece9977bb0e8a82ae5b7957f0f1fccf7bbf9a7157969b6cb66cce06662d5d89c",
+    "6a6434df1dd7e44a1af522722a15bc64524fb55d704d2a94fc578486823cc2db",
+    "15988a42b9f8dcfbe28e6d731eef5a9f0c779ba392ba44821e8f223ad813f70e",
+    "f7087916fb9d231aa5f752bae025347e6b148007ea32fa9941bb8a3be8b208d1",
+    "0919e6d521f12aa0eb6ee6f33f28b421b096e9726b9e10f475c3ecb615ae55aa"
   ],
   "titles": [
-    "Lena Dunham Exits Broadway’s ‘10 Things I Hate About You’ Musical As Book Writer Citing Schedule Conflicts",
-    "Olivia Dean Brings Elegance & Bops to Her Soulful Tiny Desk Concert: ‘I’ve Been Waiting to Do This’",
     "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
     "Gemini Notebook upgrade promises 93% fewer hallucinations",
     "Minister Yadav pledges to connect youth potential to energy transformation",
@@ -4078,13 +4080,15 @@
     "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
     "Gold price rises by Rs 4,300 per tola in Nepali market",
     "Extraordinary new cat species was mistaken as a stray on Bolivian road",
-    "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix"
+    "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
+    "Home Minister Gurung locks cleaning supervisor in bathroom for half an hour over hospital sanitation",
+    "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 10,
+      "entertainment": 11,
       "gaming": 9,
-      "nepal": 10,
+      "nepal": 11,
       "music": 3,
       "tech": 1,
       "business": 3,
@@ -4093,6 +4097,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 100
+    "calls": 101
   }
 }
