@@ -3861,10 +3861,10 @@
     "b43b1ac6ebb5f126ea97dff19ba4a6c1b3bda37c1ff6ccf37c477b39c5d1bae1",
     "541ffeee2315833b4b8deb2f058977623f69061ab227e10ce9e93b6ca428282e",
     "3e74fccbe910df220ad7fe112e1e97af9117d5fdb80f66bd9f1d926578990e4b",
-    "6d6a68edc540f08589088ca492dab412c18b53662aaba0e6068dc9618d08aade"
+    "6d6a68edc540f08589088ca492dab412c18b53662aaba0e6068dc9618d08aade",
+    "147ee710fd9342b7d31e5f34bbe64e2f4d3cb2177c86ce8b8c548d040d7f4c81"
   ],
   "titles": [
-    "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
     "Lady Gaga Set to Star in The Witcher 4 (The Video Game)",
     "‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
     "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
@@ -4163,7 +4163,8 @@
     "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
     "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”",
     "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
-    "Paddy production increases by 414,000 metric tonnes in Madhes"
+    "Paddy production increases by 414,000 metric tonnes in Madhes",
+    "Claude users’ biggest request is AI safety"
   ],
   "daily": {
     "2026-12-13": {
@@ -4174,11 +4175,11 @@
       "tech": 3,
       "business": 4,
       "science": 3,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 171
+    "calls": 172
   }
 }

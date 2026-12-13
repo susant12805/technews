@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T19:25:22.165325+00:00",
+  "updated": "2026-12-13T19:35:29.674643+00:00",
   "posts": [
+    {
+      "id": "147ee710fd9342b7d31e5f34bbe64e2f4d3cb2177c86ce8b8c548d040d7f4c81",
+      "created_at": "2026-12-13T19:35:29.674643+00:00",
+      "category": "ai",
+      "headline": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=147ee710fd9342b7d31e5f34bbe64e2f4d3cb2177c86ce8b8c548d040d7f4c81",
+      "source_title": "Claude users’ biggest request is AI safety",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6d6a68edc540f08589088ca492dab412c18b53662aaba0e6068dc9618d08aade",
       "created_at": "2026-12-13T19:25:22.165325+00:00",
@@ -2430,22 +2444,6 @@
       "hot": false,
       "headline_ne": "‘प्रिडेटर’ निर्देशकले आधिकारिक रूपमा अर्को सिनेमेटिक क्लासिकको रिबुट गर्दै",
       "summary_ne": "‘प्रे’ र ‘प्रिडेटर: ब्याडल्यान्ड्स’ का निर्देशक ड्यान ट्राचेनबर्गले डिज्नीका लागि ‘स्लिपइङ ब्युटी’ को नयाँ चलचित्रमार्फत अर्को क्लासिक चलचित्रको रिबुट गर्दैछन्।"
-    },
-    {
-      "id": "1e6987e4c9050fd3d680a825cc84dc53cae7eec62a4d07f93364aa0c2c77bd38",
-      "created_at": "2026-12-12T05:05:23.581073+00:00",
-      "category": "entertainment",
-      "headline": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
-      "summary": "The Hulu comedy pilot inspired by “The Cable Guy” starring Jake Johnson and Damon Wayans Jr. will not be moving forward to series, Variety has learned exclusively. The pilot was originally reported to be in the works at Hulu in June. It would have marked a reunion for Johnson…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Cable-Guy-Pilot-Hulu-Jake-Johnson-Damon-Wayans-Jr.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1e6987e4c9050fd3d680a825cc84dc53cae7eec62a4d07f93364aa0c2c77bd38",
-      "source_title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जेक जोन्सन र डेमोन वायान्स जुनियर अभिनित ‘केबल गाइ’ को पाइलट हुलुमा अगाडि नबढ्ने",
-      "summary_ne": "भेराटीका अनुसार जेक जोन्सन र डेमोन वायान्स जुनियर अभिनित तथा «द केबल गाइ» बाट प्रेरित हुलुको हास्य टेलिभिजन पाइलट अब शृङ्खलाको रूपमा अगाडि नबढ्ने भएको छ। यो पाइलट जुन महिनामा हुलुमा निर्माणको चरणमा रहेको बताइएको थियो। यसले जोन्सनको पुनर्मिलनलाई समेत सङ्केत गर्नेथियो।"
     }
   ]
 }
