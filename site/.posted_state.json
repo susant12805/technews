@@ -3816,10 +3816,10 @@
     "5586b3398e72744dcf4d38626927b11d9a56442099b268263a7ffa4fc214b763",
     "bf5a461d245fa72fc64d568ce7e91b2edc8271f8324aab2c0b5e761dbfa97dc6",
     "74924e63068700c00b6052fb2f86ed2a563bd8ed653ca2e21521e14376ad7eaf",
-    "0e503606079605acc4a7c477cb8079645fe3b43cd6876c24ffc76fe05169fc10"
+    "0e503606079605acc4a7c477cb8079645fe3b43cd6876c24ffc76fe05169fc10",
+    "41831c64d0bc84a25fd08b3355b36f627452f91d1dec6667ce5d28d5995d3a4b"
   ],
   "titles": [
-    "TelevisaUnivision Ups CFO Juan Pablo Newman To CEO, Replacing Daniel Alegre After Two-Year Run",
     "‘It’s Improviser Christmas’: Very Important People’s Vic Michaelis on How Ben Schwartz Took Over the Premiere",
     "Humpback whales use their huge fins as radiators to avoid overheating",
     "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -4118,7 +4118,8 @@
     "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
     "Home minister orders removal of VIP beds at Bir Hospital",
     "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
-    "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82"
+    "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
+    "Boox’s Picco takes the tiny e-reader crown"
   ],
   "daily": {
     "2026-12-13": {
@@ -4126,13 +4127,13 @@
       "gaming": 14,
       "nepal": 14,
       "music": 8,
-      "tech": 1,
+      "tech": 2,
       "business": 4,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 133
+    "calls": 134
   }
 }
