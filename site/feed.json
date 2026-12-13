@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-13T18:30:31.288810+00:00",
+  "updated": "2026-12-13T19:00:38.160141+00:00",
   "posts": [
+    {
+      "id": "e243f5fcb0dc9c2f6bbf0c29d43799c801e0e6ec8c2028d3319f982c5a7423ca",
+      "created_at": "2026-12-13T19:00:38.160141+00:00",
+      "category": "music",
+      "headline": "The Killers Guitarist Dave Keuning's Wife Escapes Burglars Through Window",
+      "summary": "द किलर्सका गिटारवादक डेभ कुनिङको लस एन्जलसस्थित घरमा डिसेम्बर ११ का दिन चोरहरूबाट बच्न उनकी पत्नीले बच्चा बोकेर झ्यालबाट उफ्रेकी थिइन्। घटनापछि उनकी छोरी सुरक्षित रहेको उनले बताइन्।",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/the-killers-guitarist-wife-jumps-window-burglary-baby-1236405164/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e243f5fcb0dc9c2f6bbf0c29d43799c801e0e6ec8c2028d3319f982c5a7423ca",
+      "source_title": "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-13T19:00:38.160141+00:00"
+    },
     {
       "id": "69aa95665ef4b26c7138c2336284f1f07c6dd425230446156ad2cb2c40a11b25",
       "created_at": "2026-12-13T18:30:31.288810+00:00",
@@ -2435,22 +2450,6 @@
       "hot": false,
       "headline_ne": "भ्लिएमवेयरले सपोर्ट लेखहरूमा पहुँच पाउन अब «इन्टाइटलग्राम प्रमाणित लगइन» अनिवार्य गरेको छ",
       "summary_ne": "यसले «प्लेटफर्म सुरक्षा» लाई बढावा दिनेब्रडकमले एर्सलाई बताएको छ।"
-    },
-    {
-      "id": "70b942d1c3c24cab0a3ed466fb7bd12c6b5844f7dc7991f8c4cb3a5279aa3fcd",
-      "created_at": "2026-12-12T03:50:45.465649+00:00",
-      "category": "music",
-      "headline": "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
-      "summary": "A federal judge refused to stop the rollout of D.C.'s RESALE Act amid opposition from two secondary market trade groups.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/dc-ticket-resale-price-cap-lawsuits-judge-denies-injunction/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=70b942d1c3c24cab0a3ed466fb7bd12c6b5844f7dc7991f8c4cb3a5279aa3fcd",
-      "source_title": "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अदालतद्वारा रोक लगाउने प्रयास अस्वीकार, वाशिंगटन डिसीमा टिकट पुनर्विक्रय सीमा जनवरी १ बाटै लागू हुने",
-      "summary_ne": "दुई वटा माध्यमिक बजार व्यापार समूहको विरोधका बाबजुद एक संघीय न्यायाधीशले डिसीको 'रिसेल एक्ट' (RESALE Act) लागू हुनबाट रोक्न अस्वीकार गरेका छन्।"
     }
   ]
 }
