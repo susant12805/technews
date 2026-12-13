@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T06:15:39.597959+00:00",
+  "updated": "2026-12-13T07:20:28.137133+00:00",
   "posts": [
+    {
+      "id": "43a4209c78e752348b4f9e8feb174dd7c33bb1ee4144d2c9e5e230f12b2b000f",
+      "created_at": "2026-12-13T07:20:28.137133+00:00",
+      "category": "music",
+      "headline": "Motorhead Icon Lemmy Kilmister's Ashes to Be Enshrined in Australia",
+      "summary": "मेलबर्नको रक बार चेरी बार मोटरहेडको लेमी फोरएभर मेमोरियल प्रोग्रामको पहिलो अस्ट्रेलियाली घर बन्ने भएको छ। मोटरहडका फ्रन्टम्यान लेमी किल्मिस्टरको अवशेष स्थापित गर्ने समारोह जनवरी ९ का लागि तय गरिएको छ।",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rock/lemmy-kilmister-ashes-cherry-bar-melbourne-lemmy-forever-1236404317/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=43a4209c78e752348b4f9e8feb174dd7c33bb1ee4144d2c9e5e230f12b2b000f",
+      "source_title": "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "302be1c31fa7e65059af291725044fe19145497ae849d975aaff7a2f1510f900",
       "created_at": "2026-12-13T06:15:39.597959+00:00",
@@ -2428,23 +2442,6 @@
       "hot": false,
       "headline_ne": "नेटफ्लिक्सले २०३० र २०३४ को फिफा विश्वकप प्रसारण गर्ने",
       "summary_ne": "यसअघि फक्सले पछिल्ला तीनवटा प्रतियोगिताहरूको अंग्रेजी भाषाको प्रसारण अधिकार प्राप्त गरेको थियो। नेटफ्लिक्सले २०३० र २०३४ को फिफा विश्वकप प्रसारण गर्नेछ। पाओलो रागुसा"
-    },
-    {
-      "id": "f9de558c5610d080f657d70cb0424ffc310f7f3f522723ac213e81df66902f57",
-      "created_at": "2026-12-11T19:25:40.041694+00:00",
-      "category": "entertainment",
-      "headline": "‘Sunrise On The Reaping’ & ‘Zero A.D.: The Birth Of Christ’ Battle For No. 1; Angel Studios Pic Has Near $10M In Presales",
-      "summary": "Before everybody goes to the movies next weekend for Avengers: Doomsday and Dune: Part Three, hardly anyone will be at the movies this weekend with only one wide entry, Angel Studios’ Zero A.D.: The Birth of Christ. The pic from Sound of Freedom and Cabrini director Alejandro…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Zero-A.D.-The-Birth-of-Christ-.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f9de558c5610d080f657d70cb0424ffc310f7f3f522723ac213e81df66902f57",
-      "source_title": "‘Sunrise On The Reaping’ & ‘Zero A.D.: The Birth Of Christ’ Battle For No. 1; Angel Studios Pic Has Near $10M In Presales",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-11T19:25:40.041694+00:00",
-      "headline_ne": "‘सनराइज अन द रिपिङ’ र ‘जिरो ए.डी.: द बर्थ अफ क्राइस्ट’ बीच पहिलो स्थानका लागि प्रतिस्पर्धा, एन्जल स्टुडियोजको फिल्मले करिब १ करोड डलरको प्रि-सेल गर्‍यो",
-      "summary_ne": "अर्को साता ‘एभेन्जर्स: डुम्सडे’ र ‘ड्युन: पार्ट थ्री’ हेर्न दर्शकहरू हलमा जानुअघि यो साता हलहरूमा खासै भिडभाड हुनेछैन, जसमा एन्जल स्टुडियोजको ‘जिरो ए.डी.: द बर्थ अफ क्राइस्ट’ मात्र एक ठूलो रिलिज हुनेछ। ‘साउन्ड अफ फ्रीडम’ र ‘क्याब्रिनी’ का निर्देशक अलेजान्द्रोको यो फिल्म..."
     }
   ]
 }

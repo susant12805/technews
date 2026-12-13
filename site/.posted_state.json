@@ -3747,10 +3747,10 @@
     "302be1c31fa7e65059af291725044fe19145497ae849d975aaff7a2f1510f900",
     "c21ff6fb71691d47e901fad3f85ba4c7c997c54b9b77adbc5facb271b66c832a",
     "1df92d0548b5eb1d17e60ddb1ade6987aeb3522a0d9187ac1e8fa5ed24baca3b",
-    "c7878a1f81da19fc2040fca8ee881f697726defe96cca2af85b729ff28d84e36"
+    "c7878a1f81da19fc2040fca8ee881f697726defe96cca2af85b729ff28d84e36",
+    "43a4209c78e752348b4f9e8feb174dd7c33bb1ee4144d2c9e5e230f12b2b000f"
   ],
   "titles": [
-    "Could open AI models be made illegal due to the risks to cryptography?",
     "Speaker Aryal leaves for Qatar",
     "Iman Vellani Confirms Return as Ms. Marvel in Avengers: Doomsday",
     "Another Beloved Indie Game Has Been Pulled From Xbox In Support Of BDS Boycott",
@@ -4049,19 +4049,20 @@
     "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals",
     "Fifteen injured in bus accident on Tokha–Chhahare road",
     "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
-    "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests"
+    "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+    "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar"
   ],
   "daily": {
     "2026-12-13": {
       "entertainment": 7,
       "gaming": 7,
       "nepal": 7,
-      "music": 1,
+      "music": 2,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 69
+    "calls": 70
   }
 }
