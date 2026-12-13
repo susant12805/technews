@@ -3868,12 +3868,12 @@
     "1bcc61c5cf21011fa863de27a9bc4623c1c71ec95643575bbcfa2f9da3ad4c12",
     "5b44a3d0042aa5605a26b67ddb582033f2d266aa47748e3018c9c0dad3871c2d",
     "bedf90e080a84620844ef299a664f3776837211e109cd710e7489c4d77c8ee4f",
-    "a5cbb88e4d61700bceb3d8f980cc91f326dca76e45f5bb81591e62f3d1991acd"
+    "a5cbb88e4d61700bceb3d8f980cc91f326dca76e45f5bb81591e62f3d1991acd",
+    "df45601ef862c8e804fb538210e5849ae2bf0b39d8526b5e7f1e961e3bbb6a44",
+    "08a832759c682b71ff84cc521a8a4b08d63bf1fe22330ca5ca0ecd264de74c5c",
+    "13592f909489bbbc25d9eaf4e99f183c441a990db14a7eb4cd65473a5aeb960b"
   ],
   "titles": [
-    "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
-    "10th National Games: Nepal Police Club wins four table tennis gold medals",
-    "Google’s new Gemini transcription models are built right into the app",
     "Big Walk Dev Says ‘Free Palestine’ And Tells People To Cancel Their Game Pass Sub",
     "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
     "10th National Games: Tribhuvan Army Club leads medal tally with 101 gold medals",
@@ -4170,13 +4170,16 @@
     "Paddy production increases by 414,000 metric tonnes in Madhes",
     "Claude users’ biggest request is AI safety",
     "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
-    "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death"
+    "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
+    "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
+    "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right Now’",
+    "Deuba confident Supreme Court will recognise his faction’s legitimacy"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "gaming": 19,
+      "nepal": 19,
       "music": 13,
       "tech": 3,
       "business": 4,
@@ -4186,6 +4189,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 180
+    "calls": 181
   }
 }
