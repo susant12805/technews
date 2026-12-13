@@ -3855,7 +3855,9 @@
     "69aa95665ef4b26c7138c2336284f1f07c6dd425230446156ad2cb2c40a11b25",
     "60426da06f1ff86ec61ca16ae2f22cfcd76fa3aef6eceb33c7297c26e819644c",
     "a056de34d5783875a9b466ace23a4dd4b9389c87a2ff90d9bf2048d6361ac900",
-    "e243f5fcb0dc9c2f6bbf0c29d43799c801e0e6ec8c2028d3319f982c5a7423ca"
+    "e243f5fcb0dc9c2f6bbf0c29d43799c801e0e6ec8c2028d3319f982c5a7423ca",
+    "6eee45bf3d50905ccf64d40296966ea266a50596d1c2ad9775dfaf23a74b97b7",
+    "0190551753f88bbc0e16da3ecdb69c5c1a37000f13ef4b39c3cd42fcc66f2d98"
   ],
   "titles": [
     "Gadi Eisenkot sworn in as Israel’s 15th Prime Minister",
@@ -4173,6 +4175,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 167
+    "calls": 170
   }
 }
