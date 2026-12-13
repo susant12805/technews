@@ -45,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=7671748616200d268615982bddab6adfb3942c1ac327c6998fac22421a5c9c16",
       "source_title": "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "पोस्ट मेलोनको अनौठो कार्ड गेम घोषणाले वास्तवमा धेरै अर्थ राख्छ",
+      "summary_ne": "पोस्ट मेलोनले 'म्याजिक: द ग्यादरिङ'प्रतिको आफ्नो प्रेमलाई काउब्वै रोबोटहरू भएको खेलमा ल्याउँदैछन्"
     },
     {
       "id": "280d73436fb5ad824a5473fc9417c71d528a499ad9923c7ceab5afb360a985b6",
@@ -1303,8 +1305,9 @@
       "headline_ne": "गुगलले डाटा लेबलिंग स्टार्टअप मर्कहरसँगको काम रोकेको हुन सक्ने",
       "summary_ne": "गुगलले डाटा लेबलिंग स्टार्टअप मर्कहरसँगको काम स्थगित गरेको देखिन्छ। यो घटना मर्कहरको चीनमा रहेको व्यापारिक गतिविधिसँग जोडिएको आरोपहरूसँग सम्बन्धित नरहेको बताइएको छ।",
       "source_title": "Google may have paused its work with data labeling startup Mercor",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-13T18:35:19.422489+00:00"
     },
     {
       "id": "3a90796d21abb29935143ed6ed9a7cccb8d0710d0ce50bc3de780269a6309b81",
