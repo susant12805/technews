@@ -3848,12 +3848,12 @@
     "e3a245939c31e341b2fccf8435cccf5d4b0018712d7088808fc5adb887938fce",
     "f932a63aeb67373a551390accdd70d2109ccb571da2367c54ea23e46e9cd8ba9",
     "4f52a88784c0614a3affb3a0c9cc107a1fd246e485c157ebc1199c21a44fa441",
-    "7576f4ec241f73d03b7c17bf83775806ba72d869f5791676fb4f9edca3e1fd33"
+    "7576f4ec241f73d03b7c17bf83775806ba72d869f5791676fb4f9edca3e1fd33",
+    "280d73436fb5ad824a5473fc9417c71d528a499ad9923c7ceab5afb360a985b6",
+    "7671748616200d268615982bddab6adfb3942c1ac327c6998fac22421a5c9c16",
+    "34f8296cada2817109174dc98529b0ec4d188879b42eda07fb2eb1e8c215f49f"
   ],
   "titles": [
-    "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "Xtreme Energy Drink partners with NepHop Nepal for hip-hop reality show ‘Hustle’",
-    "Nvidia’s stock gives back its Huang bump entirely",
     "The Game Awards 2026: Full Winners List (Updating Live)",
     "We’re Getting A BioShock Remake In 2028",
     "Gadi Eisenkot sworn in as Israel’s 15th Prime Minister",
@@ -4150,13 +4150,16 @@
     "Critical Role Star Explains How Many Players Make the Ideal D&D Party",
     "NEA extends 33 kV transmission line in Upper Mustang",
     "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
-    "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year"
+    "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
+    "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
+    "22 arrested with drugs across the country"
   ],
   "daily": {
     "2026-12-13": {
-      "entertainment": 16,
-      "gaming": 16,
-      "nepal": 16,
+      "entertainment": 17,
+      "gaming": 17,
+      "nepal": 17,
       "music": 9,
       "tech": 3,
       "business": 4,
@@ -4166,6 +4169,6 @@
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 160
+    "calls": 161
   }
 }
