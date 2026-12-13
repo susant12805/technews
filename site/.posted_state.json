@@ -3772,10 +3772,10 @@
     "5849133603377a1dc9e7ca998edfc71cb2b038b1d3171bc97b3dfa59f03e3e76",
     "fb94ecd924fe63310fbd8cac1aa37a23a4cef8cd02d684b6c9103594c744f485",
     "12721fc25896726ce3e2967cc38b189b56bfcc94bcb94ebe6c35768467f5aa9f",
-    "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6"
+    "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
+    "6e6dadb3460b37bc4add921cb8b287735833686e46ce3b0dd314f08116912189"
   ],
   "titles": [
-    "Gemini Transcribe 1",
     "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
     "Lena Dunham Exits Broadway’s ‘10 Things I Hate About You’ Musical As Book Writer Citing Schedule Conflicts",
     "Olivia Dean Brings Elegance & Bops to Her Soulful Tiny Desk Concert: ‘I’ve Been Waiting to Do This’",
@@ -4074,7 +4074,8 @@
     "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
     "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
     "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
-    "Gold price rises by Rs 4,300 per tola in Nepali market"
+    "Gold price rises by Rs 4,300 per tola in Nepali market",
+    "Extraordinary new cat species was mistaken as a stray on Bolivian road"
   ],
   "daily": {
     "2026-12-13": {
@@ -4083,11 +4084,12 @@
       "nepal": 10,
       "music": 3,
       "tech": 1,
-      "business": 3
+      "business": 3,
+      "science": 1
     }
   },
   "llm": {
     "date": "2026-12-13",
-    "calls": 91
+    "calls": 92
   }
 }

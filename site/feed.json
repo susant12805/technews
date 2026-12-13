@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T09:50:25.280924+00:00",
+  "updated": "2026-12-13T10:00:35.246898+00:00",
   "posts": [
+    {
+      "id": "6e6dadb3460b37bc4add921cb8b287735833686e46ce3b0dd314f08116912189",
+      "created_at": "2026-12-13T10:00:35.246898+00:00",
+      "category": "science",
+      "headline": "New cat species discovered after being mistaken for a stray",
+      "summary": "In 2026, researchers recorded the first new cat species in over a century. The extraordinary animal was initially mistaken for a stray on a Bolivian road.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2598235-see-some-of-the-incredible-species-that-were-new-to-science-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320166110.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6e6dadb3460b37bc4add921cb8b287735833686e46ce3b0dd314f08116912189",
+      "headline_ne": "बोलिभियाको सडकमा फेला परेको नयाँ बिरालोको प्रजाति",
+      "summary_ne": "सन् २०२६ मा एक शताब्दीभन्दा बढी समयमा पहिलो पटक नयाँ बिरालोको प्रजाति रेकर्ड गरिएको छ। बोलिभियाको सडकमा छाडा जनावर ठानिएको उक्त अनौठो बिरालोलाई वैज्ञानिकहरूले पत्ता लगाएका हुन्।",
+      "source_title": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
       "created_at": "2026-12-13T09:50:25.280924+00:00",
@@ -2426,23 +2442,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-12T13:05:17.443804+00:00"
-    },
-    {
-      "id": "a2eb26cd40fb67a781207ce2d7747d92afd7240a030ffa0761bdeb96f3d4b65c",
-      "created_at": "2026-12-11T21:00:47.972466+00:00",
-      "category": "ai",
-      "headline": "SpaceX is building a wall around its Colossus data center",
-      "summary": "SpaceX is constructing a 64-foot wall around its Colossus data centers. The facilities have previously faced lawsuits claiming they are noise nuisances.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a2eb26cd40fb67a781207ce2d7747d92afd7240a030ffa0761bdeb96f3d4b65c",
-      "headline_ne": "स्पेसएक्सले आफ्नो कोलोसस डाटा सेन्टर वरपर पर्खाल निर्माण गर्दै",
-      "summary_ne": "स्पेसएक्सले आफ्ना कोलोसस डाटा सेन्टरहरूको वरपर ६४ फिट अग्लो पर्खाल निर्माण गरिरहेको छ। यी सुविधाहरूमाथि यसअघि आवाजको गडबडी सिर्जना गरेको दाबीसहित मुद्दाहरू दायर गरिएका थिए।",
-      "source_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-11T21:00:47.972466+00:00"
     }
   ]
 }
