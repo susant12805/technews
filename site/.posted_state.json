@@ -4033,10 +4033,11 @@
     "ff427413515f38ed5b87b28de05bdc63084e9a318d21b8ec83ecafaca6b02be5",
     "8f96360be2287a04fff910ed5f18e72c97a25a7ba1f7d0d49487b811e1f5a21f",
     "a9c8122ad9f38bd48669b71c552e295b29a39f7299c4d227dc38dbc68dc40fcc",
-    "3bc6db398811c499b47dea67e0c5d688a8ef78c49c1d4d9afdf49fcfd5dad317"
+    "3bc6db398811c499b47dea67e0c5d688a8ef78c49c1d4d9afdf49fcfd5dad317",
+    "d55f8494175189af840b5acc22aa2e2661453f713811bbea761a22568e54a30e",
+    "a3fdb50f1446c81568f6a5dfd2697ee160dbf9446d37b63a9685afef781ac0c2"
   ],
   "titles": [
-    "Android Auto’s big redesign is starting to roll out",
     "J.K. Rowling Will Not Attend ‘Harry Potter’ Series World Premiere in London",
     "Opeth Announce 10th Anniversary Reissue of Sorceress",
     "Saudi Ambassador discusses health cooperation with Nepal’s Health Minister",
@@ -4335,7 +4336,8 @@
     "Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration",
     "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
     "Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record",
-    "NASA Data to Discovery Challenge"
+    "NASA Data to Discovery Challenge",
+    "Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6?"
   ],
   "daily": {
     "2026-12-14": {
@@ -4344,13 +4346,13 @@
       "nepal": 14,
       "business": 4,
       "tech": 5,
-      "music": 11,
+      "music": 12,
       "science": 10,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 132
+    "calls": 133
   }
 }
