@@ -4063,13 +4063,14 @@
     "b450e4ba86b2f2c9cc42f0598202d4cb8d71a6bb4bafa5327b71d78df0a00015",
     "a169ae359371af10b98fdd00fdba5978dd680d2b2b0987c878b5507e5621a61c",
     "7ce666b206b068e8f985d5ceb54dea3eb64df36429e431660f4e69e60a4b01f6",
-    "b614dacc701a2053782e991362b524965801ac1057e1f77d9ad7514680f279f7"
+    "b614dacc701a2053782e991362b524965801ac1057e1f77d9ad7514680f279f7",
+    "de2b46556dafb91fe60632359e1f8c648017fcc0fa7b5f9c732f11f6fe7f3326",
+    "435c240ec7fdbf7efd49a148521a48aff248c054e2c9dc5267a9303e0e1ab39e",
+    "985939bb168db5194420412eb5aa8fd79bea44ef02671e87f31746d894b87cb7",
+    "81064604861f11b5a6f9a66601a7a38bce3c0653c0432198a3a7f7860d4c3bdb",
+    "2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb"
   ],
   "titles": [
-    "Introducing GPT‑6.3 Astra",
-    "‘Werwulf’ Artisans on Creating a Bleak and Emotional 13th-Century World and Music Score for Robert Eggers",
-    "Gotye Sues Doechii Over “Anxiety”",
-    "GPT-6.3 Astra",
     "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
     "Historical Wind Tunnel Gallery",
     "‘Himalayas should be at the centre of Nepal’s overall economic development’",
@@ -4365,22 +4366,26 @@
     "Iron deficiency affects nearly half of women of reproductive age in the US",
     "Gemini AI is getting a Muse-like agentic makeover",
     "Google’s new Gemini agent takes on Muse and Instinct",
-    "Kara raises $8.2M to cool AI chips with lab-grown diamonds"
+    "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "WWE Founder Vince McMahon’s Sex-Trafficking Accuser Comes Forward in New Docuseries ‘Ringleader: Vince McMahon and the Dark World of Wrestling’ (EXCLUSIVE)",
+    "Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out'",
+    "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+    "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 15,
-      "gaming": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "nepal": 16,
       "business": 6,
       "tech": 9,
-      "music": 15,
+      "music": 16,
       "science": 14,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 150
+    "calls": 151
   }
 }
