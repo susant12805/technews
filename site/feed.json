@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T15:30:45.137011+00:00",
+  "updated": "2026-12-14T15:45:33.929972+00:00",
   "posts": [
+    {
+      "id": "80f79616bb889479f31064aad3e7254516c67f0be6db97fb91dd69b00802f956",
+      "created_at": "2026-12-14T15:45:33.929972+00:00",
+      "category": "science",
+      "headline": "New study questions methods for detecting life on zombie planets",
+      "summary": "एक हालैको अध्ययनले बाह्यग्रहहरूमा जीवन भेट्टाउन वायुमण्डलीय ग्यासहरू कसरी अध्ययन गरिन्छ भन्ने विषयमा शङ्का व्यक्त गरेको छ। अनुसन्धानले जीवनको सङ्केत पत्ता लगाउने हालका विधिहरू भ्रमपूर्ण हुन सक्ने सुझाव दिएको छ।",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-1152x648.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=80f79616bb889479f31064aad3e7254516c67f0be6db97fb91dd69b00802f956",
+      "source_title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "34e3f7bbc21577ad158e3541a0fad514af56c586c27dbc5075490cc1622699b9",
       "created_at": "2026-12-14T15:30:45.137011+00:00",
@@ -2428,22 +2442,6 @@
       "hot_since": "2026-12-13T05:05:32.493726+00:00",
       "headline_ne": "परिवारको कारण देखाउँदै जे.के. रोलिंग ह्यारी पोटर एचबीओ प्रिमियरमा अनुपस्थित हुने",
       "summary_ne": "लेखिका जे.के. रोलिंगले पारिवारिक मामिलाका कारण आगामी ह्यारी पोटर एचबीओ प्रिमियरमा उपस्थित नहुने बताएकी छिन्। उनले एक्समा सम्भावित विरोधको सामना गर्ने विषयमा पनि पोस्ट गरेकी छिन्।"
-    },
-    {
-      "id": "12bafb8678142d3f9173a1756e49b8a3574f084c4926792529e1d22d2bb4a329",
-      "created_at": "2026-12-13T03:50:25.951025+00:00",
-      "category": "gaming",
-      "headline": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-      "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/gta-6-boat-chases/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-boat-chase.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=12bafb8678142d3f9173a1756e49b8a3574f084c4926792529e1d22d2bb4a329",
-      "source_title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "GTA ६ का डुङ्गाको पिछा गर्ने दृश्यहरू किन यति झन्झटिलो हुनुपर्दैन",
-      "summary_ne": "रकस्टारको पछिल्लो गेममा रहेका रोमाञ्चक डुङ्गाका दृश्यहरू बटन-म्यापिङको गडबडीका कारण आफ्नो केही आकर्षण गुमाउन पुगेका छन्।"
     }
   ]
 }

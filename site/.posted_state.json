@@ -4046,10 +4046,11 @@
     "035f90916ca988fdbda070c7c98e1d38bfae6009711cfcd7e7d816942fa69348",
     "19734fbf79aa6d3190d5ce66f17040bc74667d30f1a8dbba09edfd18272fde80",
     "34e3f7bbc21577ad158e3541a0fad514af56c586c27dbc5075490cc1622699b9",
-    "162bf5a9e2f4ab41e97dd786eae30096ab6d4f7ce563d1a4f93e56a2dce6ff82"
+    "162bf5a9e2f4ab41e97dd786eae30096ab6d4f7ce563d1a4f93e56a2dce6ff82",
+    "80f79616bb889479f31064aad3e7254516c67f0be6db97fb91dd69b00802f956",
+    "80f79616bb889479f31064aad3e7254516c67f0be6db97fb91dd69b00802f956"
   ],
   "titles": [
-    "‘From’ Wraps Filming For Fifth & Final Season",
     "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
     "This is Microsoft’s new Windows 11 wallpaper",
     "GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore",
@@ -4348,7 +4349,8 @@
     "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
     "Stack Overflow’s boss insists it isn’t dying",
     "Ed Maverick Announces Biggest Tour of His Career, Including Landmark US Dates",
-    "Publishers say Meta planned book-scanning operation to train AI on millions of titles"
+    "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+    "\"Zombie Planets\" appear to harbor life, but that may be an illusion"
   ],
   "daily": {
     "2026-12-14": {
@@ -4358,12 +4360,12 @@
       "business": 4,
       "tech": 8,
       "music": 14,
-      "science": 10,
+      "science": 11,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 139
+    "calls": 140
   }
 }
