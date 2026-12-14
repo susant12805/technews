@@ -4056,10 +4056,10 @@
     "7fa7a10076e465bf4534c915c1edbe822e5c507cdbb7521b75d40962c4224cd4",
     "f2a95558b9d8ed8d43ab445d88cbd0ede458968d2da8756c3ed4d7ce32c1ece5",
     "fa60f9f4f9c1f1849beb7fbc19c9c2c406522e50dd5d3e6d0f6dad2a9d4ac190",
-    "e8ebb3c86fff524983b239c2b7b951418d4465212c9124d8cdc5c1344a3f8c17"
+    "e8ebb3c86fff524983b239c2b7b951418d4465212c9124d8cdc5c1344a3f8c17",
+    "0a624596bb73c28aaa57dc9072a41128852abb25634503d266bccb24fee94043"
   ],
   "titles": [
-    "‘Sunrise On The Reaping’ & ‘Zero A.D.: The Birth Of Christ’ Battle For No. 1; Angel Studios Pic Has Near $10M In Presales",
     "Netflix to Broadcast 2030 and 2034 FIFA World Cups",
     "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
     "Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year",
@@ -4358,7 +4358,8 @@
     "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
     "OpenAI reveals mathematical proof that was thought to be decades away",
     "Earth, Wind & Fire Announce Summer 2027 US Tour",
-    "Trade wars, real wars and the economics of the G20"
+    "Trade wars, real wars and the economics of the G20",
+    "13 fiendishly difficult scientific riddles to test your mind"
   ],
   "daily": {
     "2026-12-14": {
@@ -4368,12 +4369,12 @@
       "business": 5,
       "tech": 8,
       "music": 15,
-      "science": 12,
+      "science": 13,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 141
+    "calls": 142
   }
 }
