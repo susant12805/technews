@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T05:05:25.334392+00:00",
+  "updated": "2026-12-14T05:15:28.939917+00:00",
   "posts": [
+    {
+      "id": "81cdaf8cc7a1091ab2caeeb3b6860d321f3c50756398d1e9ecdf5b167e4a1129",
+      "created_at": "2026-12-14T05:15:28.939917+00:00",
+      "category": "business",
+      "headline": "Anthropic Chief Executive Admits We Do Not Know How AI Works",
+      "summary": "एन्थ्रोपिकका प्रमुख डारियो अमोडिएले कृत्रिम बौद्धिकता (एआई) मोडलहरूले वास्तवमा कसरी काम गर्छन् भन्ने कुरा मानिसलाई थाहा नभएको बताएका छन्। उनले एआईको विकास प्रक्रियालाई पुल डिजाइन गर्नुभन्दा बिरुवा हुर्काउनु जस्तो भएको तुलना गरेका छन्।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=81cdaf8cc7a1091ab2caeeb3b6860d321f3c50756398d1e9ecdf5b167e4a1129",
+      "source_title": "Anthropic boss says 'we don't know how' AI models work",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "087c22b3f068b97242594c5f78ab0780943f2790f6b200f04d9e0f383a1210bd",
       "created_at": "2026-12-14T05:05:25.334392+00:00",
@@ -2440,23 +2454,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-12T17:35:15.906578+00:00"
-    },
-    {
-      "id": "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f",
-      "created_at": "2026-12-12T14:40:44.695844+00:00",
-      "category": "entertainment",
-      "headline": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing…",
-      "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET. Family is at the heart of both “The Odyssey” and “Michael,” for better and…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/features/john-leguizamo-jaafar-jackson-the-odyssey-michael-challenges-1236966241/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Jaafar-Jackson-John-Leguizamo-Actors-on-Actors.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f",
-      "source_title": "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "जोन लेगुइजामो र जाफर ज्याक्सनले ‘द ओडिसी’ र ‘माइकल’ का कठिन चुनौतीहरू खोले, जलेको टाउकोको छालादेखि वान्ता गर्नेसम्म...",
-      "summary_ne": "यो अन्तर्वार्ता भेराइटी र सीएनएनको 'एक्टर्स अन एक्टर्स' शृङ्खलाको हिस्सा हो। सीएनएन डटकम/वाच (वा सीएनएन एप) र भेराइटीको युट्युब च्यानलमा आजै अमेरिकी पूर्वी समयअनुसार अपराह्न ४ बजेदेखि पूरा भिडियो अन्तर्वार्ता हेर्नुहोस्। 'द ओडिसी' र 'माइकल' दुवैमा परिवार नै केन्द्रबिन्दुमा रहेको छ...",
-      "hot_since": "2026-12-12T16:20:22.317934+00:00"
     }
   ]
 }
