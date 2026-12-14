@@ -4004,12 +4004,13 @@
     "7ac61742127543fdb1fd0a4369c00939bf1848739689ee4d1e46522c6650a612",
     "44043a75db02affd94fc6e51089505e7e653561b018722422d9bc1c26b46bf2c",
     "9f094719455b1f7bc9beefbbb3bfa1acb244d788731443a93f0fa7b470b105a0",
-    "98cb62bde7e76e145a1371b920b8d1d2655845d5974dc43ce0cea41718c00c5d"
+    "98cb62bde7e76e145a1371b920b8d1d2655845d5974dc43ce0cea41718c00c5d",
+    "75e3b12d79c3f4558ce65f5a4824e41dcd3d5ebcbf5e236e5b555843f3a1dfc0",
+    "58159900f5194bb8efe553c5ef6c68a4c9f10c3f45d92a68f48fe9d69475eba9",
+    "e5e40d3defefcfd7c91a0ad7360ba8c302192968b8c5a1145ea44bd9927ed13d",
+    "62931daa78bd72a2985952529d531f5ce054bccaaa924a31204f0e3359c4dbc5"
   ],
   "titles": [
-    "Curve Ball Pitch Interactive",
-    "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
-    "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
     "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
     "JoJo Siwa Tells Internet to Can the ‘Timeline’ Talk While Discussing Chris Hughes Breakup For the First Time: ‘Go On About Your Day’",
     "Whoops We All Relied on Microsoft and Got Burned Again",
@@ -4306,13 +4307,16 @@
     "Kim Stanley Robinson imagines Antarctica in 2033",
     "Kim Stanley Robinson on Antarctica’s crucial role this century",
     "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video",
-    "AI vultures devour remains of bankrupt companies and feast on employee data"
+    "AI vultures devour remains of bankrupt companies and feast on employee data",
+    "President Paudel issues Ordinance to Amend Forest and Environment Laws",
+    "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
+    "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 11,
-      "gaming": 11,
-      "nepal": 11,
+      "entertainment": 12,
+      "gaming": 12,
+      "nepal": 12,
       "business": 3,
       "tech": 5,
       "music": 4,
@@ -4322,6 +4326,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 110
+    "calls": 111
   }
 }
