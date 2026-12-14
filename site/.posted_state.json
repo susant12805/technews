@@ -4001,7 +4001,9 @@
     "a4cd47f53ff6ae201d17802c8cac1e74ecadb277cac489f372cfb5439fb87846",
     "821c206f0b99e322e44a48f29e08e0155ee545636cd0ba94e83eadb3f6d8b347",
     "b58592ba18e8b2b2bdb865f78c411f946019600c0f8f2c391f39d563403c5f87",
-    "7ac61742127543fdb1fd0a4369c00939bf1848739689ee4d1e46522c6650a612"
+    "7ac61742127543fdb1fd0a4369c00939bf1848739689ee4d1e46522c6650a612",
+    "44043a75db02affd94fc6e51089505e7e653561b018722422d9bc1c26b46bf2c",
+    "9f094719455b1f7bc9beefbbb3bfa1acb244d788731443a93f0fa7b470b105a0"
   ],
   "titles": [
     "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
@@ -4319,6 +4321,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 109
+    "calls": 110
   }
 }
