@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T08:40:33.193416+00:00",
+  "updated": "2026-12-14T09:00:37.900869+00:00",
   "posts": [
+    {
+      "id": "6ea4020f77e6c02183c39dfd562eb7ccb00c9e160dcecf3c7489763f9c533e9a",
+      "created_at": "2026-12-14T09:00:37.900869+00:00",
+      "category": "science",
+      "headline": "Innovations Aim to Boost the Brain's Waste-Disposal System",
+      "summary": "सन् २०२६ मा मस्तिष्कको फोहर सफा गर्ने प्रणाली, ग्लाम्फेटिक प्रणालीलाई बढावा दिने सम्भावित तरिकाहरू प्रकाशमा आएका छन्। मस्तिष्कलाई स्वस्थ राख्ने यी नवीन उपायहरूमा जोखिमहरू पनि रहेका छन्।",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2597660-the-brains-cleaning-system-is-being-boosted-in-innovative-and-risky-ways/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_319162416.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6ea4020f77e6c02183c39dfd562eb7ccb00c9e160dcecf3c7489763f9c533e9a",
+      "source_title": "The brain’s cleaning system is being boosted in innovative – and risky – ways",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d7efee44541dcbb74745c857f1fa324fb45592cad194a45f5ae24a9856898bab",
       "created_at": "2026-12-14T08:40:33.193416+00:00",
@@ -2442,23 +2456,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-12T18:45:27.609955+00:00"
-    },
-    {
-      "id": "145f5dd3b2f3ae577dae2a29afedd96755e201130afa5f4fb8b8fdd68a492bc9",
-      "created_at": "2026-12-12T17:25:24.067515+00:00",
-      "category": "tech",
-      "headline": "OpenAI Reveals Energy Use Data for Single ChatGPT Queries",
-      "summary": "एउटा नयाँ प्राविधिक प्रतिवेदन र ब्लग पोस्टमा, ओपनएआईले एउटा मात्र च्याटजीपीटी प्रश्नले मध्यभागमा ०.३३ वाट-घण्टा ऊर्जा खपत गर्ने घोषणा गरेको छ। कम्पनीले यो ऊर्जा खपतलाई लगभग १५ सेकेन्ड टेलिभिजन हेरेकोसँग तुलना गरेको छ। आलोचकहरूले यी मापनहरूले डेटा केन्द्रहरूले स्थानीय समुदायहरूमा पार्ने फराकिलো प्रभावलाई समेट्न नसकेको औँल्याएका छन्।",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=145f5dd3b2f3ae577dae2a29afedd96755e201130afa5f4fb8b8fdd68a492bc9",
-      "source_title": "OpenAI’s new water and power numbers are missing the big picture",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "ओपनएआईद्वारा एउटै च्याटजीपीटी प्रश्नमा खपत हुने ऊर्जाको डाटा सार्वजनिक",
-      "summary_ne": "एउटा नयाँ प्राविधिक प्रतिवेदन र ब्लग पोस्टमा, ओपनएआईले एउटा मात्र च्याटजीपीटी प्रश्नले मध्यभागमा ०.३३ वाट-घण्टा ऊर्जा खपत गर्ने घोषणा गरेको छ। कम्पनीले यो ऊर्जा खपतलाई लगभग १५ सेकेन्ड टेलिभिजन हेरेकोसँग तुलना गरेको छ। आलोचकहरूले यी मापनहरूले डेटा केन्द्रहरूले स्थानीय समुदायहरूमा पार्ने फराकिलो प्रभावलाई समेट्न नसकेको औँल्याएका छन्।",
-      "hot_since": "2026-12-13T07:55:19.535081+00:00"
     }
   ]
 }
