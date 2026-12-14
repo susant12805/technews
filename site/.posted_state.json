@@ -3909,13 +3909,14 @@
     "d11a6e5faab55b681074710712e4f3187b018ae776381cabd600c1d575f8d168",
     "fb58181089fc917c39e347ef6c41cb7707938cef7513b9c2caee76da58c0c0ef",
     "f34f03b61f4e1228d89a20bb0eee33ad179d72dfb69d91159199d2cd62312d74",
-    "bd8766659b7bf4d758d2a29e54ceb393fadf78902e7cb2775d746e26171bc23a"
+    "bd8766659b7bf4d758d2a29e54ceb393fadf78902e7cb2775d746e26171bc23a",
+    "088241956a18f967cf6a41428793f3876341d636bb6441bb2be229ae8dab21de",
+    "53c0caf0356246d488e2c69ef0af242dca6ad85ed7d3a945e31b40cb6da5417d",
+    "354e588c3df7883c72f4aed816d8729b9a59e00994816d7f2830820dd2534f92",
+    "7e4d5c28e1e03e3b1dfc2fec729aece570e1bd886797b3935e6dc10abb26f8f5",
+    "618ba9eb72274668dddeceba2e58c40cedaea7e3ee63466c425dce038362ed76"
   ],
   "titles": [
-    "Twin Cyclones, Opposite Spin",
-    "Spectacular Geminid meteor shower will peak in intensity this weekend",
-    "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
-    "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
     "PM Balen to meet Election Commission officials today",
     "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
     "What GWR renationalisation means for passengers",
@@ -4211,18 +4212,22 @@
     "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater",
     "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
     "Conservationists warn fish farming could threaten birdlife at Badhaiya Lake",
-    "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out"
+    "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+    "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’",
+    "Western disturbance brings cloudy skies, chances of rain",
+    "Should India's bank customers be worried about their money?",
+    "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 1,
-      "gaming": 1,
-      "nepal": 1,
-      "business": 1
+      "entertainment": 2,
+      "gaming": 2,
+      "nepal": 2,
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 10
+    "calls": 11
   }
 }
