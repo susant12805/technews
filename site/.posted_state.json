@@ -3918,12 +3918,12 @@
     "c49e0133a517f3740060243214adf3f3c1d70fed0793c5e39c9b5f962f3c7379",
     "539f1e1ad54c34a835ad05787b91ad1bc5fa103bf12baa0ce6e751fbcf0d2758",
     "7e60e33017821c47e10bf2ca652379d62e86286269745c11712621028224e9e9",
-    "98005dd53fe637fbfdd0d97ec36bfb248cac8dc46ad1440a4a3ec36521e9951d"
+    "98005dd53fe637fbfdd0d97ec36bfb248cac8dc46ad1440a4a3ec36521e9951d",
+    "ea9bac7997550608a7c849d9ab0d606a781b8fcd9129ab3d630f7b8f5a838513",
+    "f8828dc44e4170e463763c5c20bc34d456644fa7a4a10f2ee577215a05072cfd",
+    "e94ff24122e5c15ae9608e39bdeed2d67e5cb43a81cf37971be8563fe5d3c577"
   ],
   "titles": [
-    "PM Balen to meet Election Commission officials today",
-    "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
-    "What GWR renationalisation means for passengers",
     "Dark matter may have finally been detected this year",
     "UK economy sees no growth in October",
     "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
@@ -4220,18 +4220,21 @@
     "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’",
     "Western disturbance brings cloudy skies, chances of rain",
     "Should India's bank customers be worried about their money?",
-    "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer"
+    "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
+    "World Cup Qualifier Playoff: Nepal eye fourth consecutive victory",
+    "‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee",
+    "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 2,
-      "gaming": 2,
-      "nepal": 2,
+      "entertainment": 3,
+      "gaming": 3,
+      "nepal": 3,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 20
+    "calls": 21
   }
 }
