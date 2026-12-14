@@ -4060,12 +4060,12 @@
     "0a624596bb73c28aaa57dc9072a41128852abb25634503d266bccb24fee94043",
     "bf6f23027ebccfd8936d4899ae7c3aec84f9a9bbf308e936a6606bce0127068a",
     "459da267e3e9b40046ea119f11da43fedf5e64b679e9fcb8af39bdf49f7423d5",
-    "b450e4ba86b2f2c9cc42f0598202d4cb8d71a6bb4bafa5327b71d78df0a00015"
+    "b450e4ba86b2f2c9cc42f0598202d4cb8d71a6bb4bafa5327b71d78df0a00015",
+    "a169ae359371af10b98fdd00fdba5978dd680d2b2b0987c878b5507e5621a61c",
+    "7ce666b206b068e8f985d5ceb54dea3eb64df36429e431660f4e69e60a4b01f6",
+    "b614dacc701a2053782e991362b524965801ac1057e1f77d9ad7514680f279f7"
   ],
   "titles": [
-    "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
-    "Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year",
-    "Basic Object Motion",
     "Introducing GPT‑6.3 Astra",
     "‘Werwulf’ Artisans on Creating a Bleak and Emotional 13th-Century World and Music Score for Robert Eggers",
     "Gotye Sues Doechii Over “Anxiety”",
@@ -4362,18 +4362,21 @@
     "Earth, Wind & Fire Announce Summer 2027 US Tour",
     "Trade wars, real wars and the economics of the G20",
     "13 fiendishly difficult scientific riddles to test your mind",
-    "Iron deficiency affects nearly half of women of reproductive age in the US"
+    "Iron deficiency affects nearly half of women of reproductive age in the US",
+    "Gemini AI is getting a Muse-like agentic makeover",
+    "Google’s new Gemini agent takes on Muse and Instinct",
+    "Kara raises $8.2M to cool AI chips with lab-grown diamonds"
   ],
   "daily": {
     "2026-12-14": {
       "entertainment": 15,
       "gaming": 15,
       "nepal": 15,
-      "business": 5,
-      "tech": 8,
+      "business": 6,
+      "tech": 9,
       "music": 15,
       "science": 14,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
