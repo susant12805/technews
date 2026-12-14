@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T22:00:41.614046+00:00",
+  "updated": "2026-12-14T22:20:28.345499+00:00",
   "posts": [
+    {
+      "id": "f713cad26e4481b829f0b87a1f6228d014a65329717c0191233434f85af76f82",
+      "created_at": "2026-12-14T22:20:28.345499+00:00",
+      "category": "science",
+      "headline": "NASA Opens Media Accreditation for Boeing Starliner-1 Launch",
+      "summary": "NASA has opened media accreditation for the upcoming uncrewed Boeing Starliner-1 mission to the International Space Station. Scheduled for as early as January 2027, the engineering mission will evaluate the spacecraft's technical performance to guide future redesigns.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f713cad26e4481b829f0b87a1f6228d014a65329717c0191233434f85af76f82",
+      "headline_ne": "बोइङको स्टारलाइनर-१ प्रक्षेपणका लागि नासाद्वारा सञ्चारकर्मीलाई आह्वान",
+      "summary_ne": "अन्तर्राष्ट्रिय अन्तरिक्ष स्टेशनतर्फको आगामी मानवरहित बोइङ स्टारलाइनर-१ मिसनका लागि नासाले सञ्चारकर्मीहरूको मान्यता खुलाएको छ। जनवरी २०२७ सम्ममा हुने यो इन्जिनियरिङ मिसनले अन्तरिक्षयानको प्राविधिक कार्यसम्पादनको मूल्याङ्कन गर्नेछ र भविष्यको डिजाइन सुधारका लागि सहयोग पुर्‍याउनेछ।",
+      "source_title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8525ee1aac513bea4fc3088b3a111126d6e10673ad9e91df2799968f8f0bf350",
       "created_at": "2026-12-14T22:00:41.614046+00:00",
@@ -623,10 +639,11 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb",
       "source_title": "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "‘द भ्वाइस: सेलिब्रेटी’ मा इन्फ्लुएन्सर, खेलाडी, सुपर बावल च्याम्पियन, ड्र्याग रेसर र मोडलहरूको रोचक सहभागिता रहने",
-      "summary_ne": "एनबीसीमा फेब्रुअरी १ मा प्रसारण हुने यो विशेष संस्करणको सञ्चालन केके पामरले गर्नेछिन्।"
+      "summary_ne": "एनबीसीमा फेब्रुअरी १ मा प्रसारण हुने यो विशेष संस्करणको सञ्चालन केके पामरले गर्नेछिन्।",
+      "hot_since": "2026-12-14T22:20:23.008876+00:00"
     },
     {
       "id": "81064604861f11b5a6f9a66601a7a38bce3c0653c0432198a3a7f7860d4c3bdb",
@@ -2410,22 +2427,6 @@
       "source_title": "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "34f8296cada2817109174dc98529b0ec4d188879b42eda07fb2eb1e8c215f49f",
-      "created_at": "2026-12-13T18:15:36.937254+00:00",
-      "category": "nepal",
-      "headline": "22 arrested with drugs across the country",
-      "summary": "KATHMANDU: Police have arrested 22 people with various drugs from different parts of the country during routine patrols and security checks. According to the Central Police Newsroom, an Indian national was arrested at Tribhuvan International Airport with six kilogrammes of…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/13/579199/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/09/pakrau-khabarhub-400x220.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=34f8296cada2817109174dc98529b0ec4d188879b42eda07fb2eb1e8c215f49f",
-      "source_title": "22 arrested with drugs across the country",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "देशभरबाट लागुऔषधसहित २२ जना पक्राउ",
-      "summary_ne": "काठमाडौँ: नियमित गस्ती तथा सुरक्षा जाँचका क्रममा देशका विभिन्न भागबाट प्रहरीले विभिन्न किसिमका लागुऔषधसहित २२ जनालाई पक्राउ गरेको छ। केन्द्रीय प्रहरी समाचार कक्षका अनुसार त्रिभुवन अन्तर्राष्ट्रिय विमानस्थलबाट ६ किलोग्राम... लागुऔषधसहित एक भारतीय नागरिक पक्राउ परेका छन्।"
     }
   ]
 }
