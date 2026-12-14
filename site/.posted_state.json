@@ -3977,10 +3977,10 @@
     "4fdf838bb49d5e06a1c28828b494f944bedcc8cfe346dffb33f4b2afc85fc6ff",
     "b6fd21b072f490e6b7e1365115789365524c4473155cca10e0f2c77f93563fb5",
     "6ea4020f77e6c02183c39dfd562eb7ccb00c9e160dcecf3c7489763f9c533e9a",
-    "96c8d33578322aeb1cd0dec985cc7b46b6bf258b48c492f5a111135a01b25cf2"
+    "96c8d33578322aeb1cd0dec985cc7b46b6bf258b48c492f5a111135a01b25cf2",
+    "55a77f533689f2359e641aeb7bda30fbf37d73b66341eb3b1df2841b87e76951"
   ],
   "titles": [
-    "President Paudel authenticates Ordinance to amend some Nepal Acts Related to Electricity",
     "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
     "Eamonn Holmes death like losing a member of my family, says Hunniford",
     "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
@@ -4279,7 +4279,8 @@
     "Bodies of two men found in Khumbu region",
     "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
     "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
-    "The brain’s cleaning system is being boosted in innovative – and risky – ways"
+    "The brain’s cleaning system is being boosted in innovative – and risky – ways",
+    "Will Titan be the first place humans dive in the ocean of another world?"
   ],
   "daily": {
     "2026-12-14": {
@@ -4289,11 +4290,11 @@
       "business": 3,
       "tech": 3,
       "music": 3,
-      "science": 3
+      "science": 4
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 84
+    "calls": 85
   }
 }
