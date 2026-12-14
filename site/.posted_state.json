@@ -4111,14 +4111,16 @@
     "29af788cd2ea3f59e35a1deef68c219542ecbcc46f864cfab0d462f6a54146b4",
     "691a0bc5e8f4fbd8c3496acfddf6cc97fd20d36d67d197d4391f6385e5af0fe1",
     "f66937d94665667496ae23350289a23eca306ffc8b6673ec8bf234e2fd6301f6",
-    "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e"
+    "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+    "888c1f29a4170a3b1d75335458bb444a76e7a980c7eb6c713f10e06806808545",
+    "9ca3da0a8f6e7c9b7a25ca1126423c0953ee0313f91555d0be7fc1c09a64c771",
+    "590f7dc6e3aaf69c4e60ac1de1d339cda9b09472cf2ea8b98bf777953f1eff33",
+    "4cb3a93c9ce204e1a2b784ec7929b91ba8bb4c923d48e8fffdfc747e5c303e27",
+    "15fb8e21d8e626494a104d3bfcb009784b0eca1741266d20ab4aaac587350b51",
+    "6568702204b9c92be5db61758a308b08f3efc5693b84c7d4f70a36827a876f40",
+    "3d39d1aba1ad60255a7d5c326c74eafcec6939c7682de97f1394f61bc6a74561"
   ],
   "titles": [
-    "Google’s SynthID Detector is checking for C2PA metadata now",
-    "Falling Object with Air Resistance",
-    "NEPSE drops 9.84 points as trading turnover declines",
-    "The Worst Movies of 2026",
-    "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
     "From Parliament to marketplace: Onsari Gharti Magar’s new journey with Rolpa’s local produce",
     "Yo La Tengo Detail Spring 2027 Tour",
     "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
@@ -4413,22 +4415,27 @@
     "The AI clone economy",
     "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
     "Cyclones Spinning in Opposite Directions",
-    "Meet Skydive"
+    "Meet Skydive",
+    "Universal Names Chelsey Summey SVP of Global Communications",
+    "How A Lightsaber Got Smashed During A Knights Of The Old Republic Recording Session",
+    "Gulmi produces oranges worth over Rs 308 million",
+    "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
+    "ClickHouse raises $500M at $25B valuation from Goldman Sachs"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 17,
-      "gaming": 17,
-      "nepal": 17,
-      "business": 6,
+      "entertainment": 18,
+      "gaming": 18,
+      "nepal": 18,
+      "business": 7,
       "tech": 14,
-      "music": 17,
+      "music": 18,
       "science": 17,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 170
+    "calls": 171
   }
 }
