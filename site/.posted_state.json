@@ -4109,11 +4109,11 @@
     "1ff47f36a5ab7ae7d3df5a18d1a7c2f742c6ecd7483f59515a44a157fd816f39",
     "e921ede348b011c7bbc6915eb5f780b992af8e51a2069666262d6d374b8aa9cb",
     "29af788cd2ea3f59e35a1deef68c219542ecbcc46f864cfab0d462f6a54146b4",
-    "691a0bc5e8f4fbd8c3496acfddf6cc97fd20d36d67d197d4391f6385e5af0fe1"
+    "691a0bc5e8f4fbd8c3496acfddf6cc97fd20d36d67d197d4391f6385e5af0fe1",
+    "f66937d94665667496ae23350289a23eca306ffc8b6673ec8bf234e2fd6301f6",
+    "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e"
   ],
   "titles": [
-    "‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time",
-    "Sony’s WH-1000XM6 Headphones Hit Record-Low $338 Ahead of Christmas",
     "Google’s SynthID Detector is checking for C2PA metadata now",
     "Falling Object with Air Resistance",
     "NEPSE drops 9.84 points as trading turnover declines",
@@ -4411,7 +4411,9 @@
     "Will new incentives finally force oil and gas producers to plug methane leaks?",
     "Apple’s iOS 27.3 update expands Siri AI",
     "The AI clone economy",
-    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"
+    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+    "Cyclones Spinning in Opposite Directions",
+    "Meet Skydive"
   ],
   "daily": {
     "2026-12-14": {
@@ -4421,12 +4423,12 @@
       "business": 6,
       "tech": 14,
       "music": 17,
-      "science": 16,
-      "ai": 4
+      "science": 17,
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 169
+    "calls": 170
   }
 }

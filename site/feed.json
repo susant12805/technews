@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-14T19:00:43.808709+00:00",
+  "updated": "2026-12-14T19:20:33.471642+00:00",
   "posts": [
+    {
+      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+      "created_at": "2026-12-14T19:20:33.471642+00:00",
+      "category": "ai",
+      "headline": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/meet-skydive",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+      "source_title": "Meet Skydive",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f66937d94665667496ae23350289a23eca306ffc8b6673ec8bf234e2fd6301f6",
+      "created_at": "2026-12-14T19:20:33.223884+00:00",
+      "category": "science",
+      "headline": "NOAA-20 Satellite Captures Twin Cyclones Spinning in Opposite Directions",
+      "summary": "The NOAA-20 satellite captured an image of two tropical cyclones churning side by side over the Indian Ocean. Cyclone Kaani, located north of the equator, spun counterclockwise, while Cyclone Bertrand to the south spun clockwise.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f66937d94665667496ae23350289a23eca306ffc8b6673ec8bf234e2fd6301f6",
+      "headline_ne": "NOAA-20 उपग्रहले उल्टो दिशाहरूमा घुम्ने जुम्ल्याहा चक्रवातहरूको तस्बिर खिчеको छ",
+      "summary_ne": "NOAA-20 उपग्रहले हिन्द महासागरमा सँगै घुमिरहेका दुई वटा ट्रपिकल चक्रवातहरूको तस्बिर खिचेको छ। भूमध्यरेखाको उत्तरमा रहेको चक्रवात कानी घडीको विपरीत दिशामा घुम्यो भने दक्षिणमा रहेको बर्ट्रेंड घडीको दिशामै घुम्यो।",
+      "source_title": "Cyclones Spinning in Opposite Directions",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "29af788cd2ea3f59e35a1deef68c219542ecbcc46f864cfab0d462f6a54146b4",
       "created_at": "2026-12-14T19:00:43.808709+00:00",
@@ -2407,38 +2437,6 @@
       "hot": false,
       "headline_ne": "टेेलर स्विफ्ट ३७ वर्षकी हुँदा, उनका गत (र सम्भवतः उत्कृष्ट!) १२ महिनाका ७ ठूला विशेषताहरू",
       "summary_ne": "उनले यस्तो वर्षलाई कसरी पछि पार्न सक्छिन्? सायद २०२७ मा ओस्कार र गोल्डेन ग्लोब जितेर।"
-    },
-    {
-      "id": "aa033ab3682acab58a80248853d1326228aab8ee48830ee9d98efba539d988c4",
-      "created_at": "2026-12-13T13:00:39.960918+00:00",
-      "category": "gaming",
-      "headline": "Dropout Star Vic Michaelis Discusses Very Important People Season 4",
-      "summary": "Polygon interviewed Dropout star Vic Michaelis to discuss season 4 of Very Important People and their character's arc.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/dropout-very-important-people-season-4-vic-michaeli-interview/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/very-important-people-vic-michaelis.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=aa033ab3682acab58a80248853d1326228aab8ee48830ee9d98efba539d988c4",
-      "headline_ne": "ड्रपआउटकी स्टार भिक माइकलिससँग 'भेरी इम्पोर्टेन्ट पिपल' सिजन ४ बारे कुराकानी",
-      "summary_ne": "पोलिगनले ड्रपआउटकी स्टार भिक माइकलिससँग 'भेरी इम्पोर्टेन्ट पिपल' सिजन ४ र उनको पात्रको कथाबारे कुराकानी गरेको छ।",
-      "source_title": "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "4f8a3185a73e9c59fd99a8ec216c2996321d726e7755f738196fada070de62d5",
-      "created_at": "2026-12-13T12:35:23.902484+00:00",
-      "category": "music",
-      "headline": "Bruce Springsteen and Mick Jagger Play Tiny NYC Club Show",
-      "summary": "रक दिग्गजहरू ब्रूस स्प्रिंगस्टीन, मिक ज्यागर, माइकल स्टाइप र पाटी स्मिथले इर्भिङ प्लाजामा एक विशेष सांगीतिक प्रस्तुतिमा सहकार्य गरेका छन्। उनीहरूलाई उक्त कार्यक्रममा एन्ड्र्यू वाट र चाड स्मिथले ब्याकअप गरेका थिए।",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/springsteen-mick-jagger-michael-stipe-patti-smith-played-a-tiny-nyc-club-show/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Mick-Jagger-and-Bruce-Springsteen.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4f8a3185a73e9c59fd99a8ec216c2996321d726e7755f738196fada070de62d5",
-      "source_title": "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ब्रूस स्प्रिंगस्टीन र मिक ज्यागरले न्यूयोर्कको एउटा सानो क्लबमा प्रस्तुत गरे सांगीतिक कार्यक्रम",
-      "summary_ne": "रक दिग्गजहरू ब्रूस स्प्रिंगस्टीन, मिक ज्यागर, माइकल स्टाइप र पाटी स्मिथले इर्भिङ प्लाजामा एक विशेष सांगीतिक प्रस्तुतिमा सहकार्य गरेका छन्। उनीहरूलाई उक्त कार्यक्रममा एन्ड्र्यू वाट र चाड स्मिथले ब्याकअप गरेका थिए।"
     }
   ]
 }
