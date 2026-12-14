@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T18:40:28.576747+00:00",
+  "updated": "2026-12-14T19:00:43.808709+00:00",
   "posts": [
+    {
+      "id": "29af788cd2ea3f59e35a1deef68c219542ecbcc46f864cfab0d462f6a54146b4",
+      "created_at": "2026-12-14T19:00:43.808709+00:00",
+      "category": "tech",
+      "headline": "OpenAI Upgrades macOS App with Skydive and GPT-6.1 Terra",
+      "summary": "ओपनएआईले च्याटजीपीटीको म्याकओएस डेस्कटप एपमा स्काइडाइभ नामक ठूलो अपडेट सार्वजनिक गरेको छ। नयाँ जिपिटी-६.१ टेरा मोडलमा आधारित यो इन्टरफेसले कार्यहरू छिटो पूरा गर्न कम्प्युटर नियन्त्रण गर्न सक्छ।",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=29af788cd2ea3f59e35a1deef68c219542ecbcc46f864cfab0d462f6a54146b4",
+      "source_title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "13c687123e33893b6efe0244d1f54c0ed23fd38f97ea72f2e13bcde13ab46111",
       "created_at": "2026-12-14T18:40:28.576747+00:00",
@@ -2421,22 +2435,6 @@
       "hot": false,
       "headline_ne": "ब्रूस स्प्रिंगस्टीन र मिक ज्यागरले न्यूयोर्कको एउटा सानो क्लबमा प्रस्तुत गरे सांगीतिक कार्यक्रम",
       "summary_ne": "रक दिग्गजहरू ब्रूस स्प्रिंगस्टीन, मिक ज्यागर, माइकल स्टाइप र पाटी स्मिथले इर्भिङ प्लाजामा एक विशेष सांगीतिक प्रस्तुतिमा सहकार्य गरेका छन्। उनीहरूलाई उक्त कार्यक्रममा एन्ड्र्यू वाट र चाड स्मिथले ब्याकअप गरेका थिए।"
-    },
-    {
-      "id": "9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef",
-      "created_at": "2026-12-13T12:15:34.203754+00:00",
-      "category": "entertainment",
-      "headline": "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
-      "summary": "BBC director-general Matt Brittin has said he is “desperate” for government answers about how the UK’s national broadcaster will be funded beyond next year. Brittin appeared on BBC politics show Sunday with Laura Kuenssberg to make the case for the corporation ahead of a Labour…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/bbc-boss-rues-chaos-over-funding-ahead-of-crunch-week-1237249086/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-10.22.37.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9dc03f76f6d033fa78b533619709a9ab3b66af03300b6d7d7b9bb309b7ac23ef",
-      "source_title": "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बीबीसीको भविष्यलाई लिएर अन्योल छाएपछि निर्देशक जनरल मट्ट ब्रिटिनले कोष व्यवस्थापनबारे स्पष्टताका लागि ‘निराशजनक रूपमा छटपटिएको’ बताए",
-      "summary_ne": "बीबीसीका निर्देशक-जनरल मट्ट ब्रिटिनले बेलायतको राष्ट्रिय प्रसारण संस्थालाई अर्को वर्षपछि कसरी कोष उपलब्ध गराइन्छ भन्ने विषयमा सरकारबाट जवाफ पाउन आफू ‘निराशजनक रूपमा छटपटिएको’ बताएका छन्। लेबर पार्टीको कार्यकाल अघि संस्थाको पक्षमा वकालत गर्न ब्रिटिन बीबीसीको राजनीतिक कार्यक्रम ‘सन्डे विथ लउरा कुएन्सबर्ग’ मा उपस्थित भएका थिए।"
     }
   ]
 }
