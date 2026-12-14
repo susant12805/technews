@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T20:46:37.868626+00:00",
+  "updated": "2026-12-14T21:20:30.433796+00:00",
   "posts": [
+    {
+      "id": "87231c3d4532340d79632cb8242595e523729fcef11bf4c5c3dc98bd9a75c679",
+      "created_at": "2026-12-14T21:20:30.433796+00:00",
+      "category": "tech",
+      "headline": "Apple's Russia Sanctions Compliance Affects Exiled Developers",
+      "summary": "एप्पलले रुส छाडेका डेभलपरहरूलाई उनीहरूको खाता पुनःस्थापना गर्न एपहरू हटाउन आग्रह गरेको छ। कम्पनीको यो नीतिले नागरिकतालाई ध्यान दिएको छैन।",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=87231c3d4532340d79632cb8242595e523729fcef11bf4c5c3dc98bd9a75c679",
+      "source_title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e818a8ac823d6cfca177b13860afbeac80f696fdfe9927e1016b47ce4debd35a",
       "created_at": "2026-12-14T20:46:37.868626+00:00",
@@ -2414,23 +2428,6 @@
       "hot_since": "2026-12-13T17:05:25.456126+00:00",
       "headline_ne": "एप्पलको पासवर्ड रिसेट ५०३ त्रुटिसँगै अफलाइन",
       "summary_ne": "https://iforgot.apple.com/ र https://news.ycombinator.com/item?id=50875702"
-    },
-    {
-      "id": "ce39bf57fbe23fe004f15b1cf70b327faccd8081eb40c1b26dd240fefde649bc",
-      "created_at": "2026-12-13T17:05:25.168099+00:00",
-      "category": "entertainment",
-      "headline": "Universal Becomes First Studio to Cross $2 Billion in 2026",
-      "summary": "युनिभर्सल फिल्म सन् २०२६ मा उत्तर अमेरिकी बक्स अफिसमा २ अर्ब डलर पार गर्ने पहिलो प्रमुख स्टुडियो बनेको छ। यो उपलब्धि स्टुडियोको इतिहासमा एकै वर्षमा घरेलु बक्स अफिसमा २ अर्ब डलरको सीमा नाघेको यो दोस्रो पटक हो।",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-      "image": "https://deadline.com/wp-content/uploads/2021/10/Universal-Pictures-Logo.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ce39bf57fbe23fe004f15b1cf70b327faccd8081eb40c1b26dd240fefde649bc",
-      "source_title": "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-13T17:05:25.168099+00:00",
-      "headline_ne": "युनिभर्सल सन् २०२६ मा २ अर्ब डलर कमाउने पहिलो स्टुडियो बन्यो",
-      "summary_ne": "युनिभर्सल फिल्म सन् २०२६ मा उत्तर अमेरिकी बक्स अफिसमा २ अर्ब डलर पार गर्ने पहिलो प्रमुख स्टुडियो बनेको छ। यो उपलब्धि स्टुडियोको इतिहासमा एकै वर्षमा घरेलु बक्स अफिसमा २ अर्ब डलरको सीमा नाघेको यो दोस्रो पटक हो।"
     }
   ]
 }
