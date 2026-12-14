@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T15:10:26.619536+00:00",
+  "updated": "2026-12-14T15:30:45.137011+00:00",
   "posts": [
+    {
+      "id": "34e3f7bbc21577ad158e3541a0fad514af56c586c27dbc5075490cc1622699b9",
+      "created_at": "2026-12-14T15:30:45.137011+00:00",
+      "category": "tech",
+      "headline": "Meta planned industrial book-scanning operation to train AI models",
+      "summary": "Internal documents from copyright lawsuits reveal Meta's \"Project Vellum,\" an operation aimed at purchasing and scanning millions of physical books to train AI models. The plan sought to avoid book piracy concerns by using physical copies, potentially destroying them during the process.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=34e3f7bbc21577ad158e3541a0fad514af56c586c27dbc5075490cc1622699b9",
+      "headline_ne": "एआई मोडललाई तालिम दिन मेटाले पुस्तक स्क्यानिङ गर्ने योजना बनाएको खुलासा",
+      "summary_ne": "प्रतिलिपि अधिकारसम्बन्धी मुद्दाहरूका क्रममा बाहिर आएका आन्तरिक कागजातहरूले मेटाको 'प्रोजेक्ट भेल्लुम' नामक योजनाको खुलासा गरेका छन्। यस योजनाअन्तर्गत एआई मोडललाई तालिम दिन लाखौं भौतिक पुस्तकहरू खरिद गरी स्क्यान गर्ने लक्ष्य राखिएको थियो र यस प्रक्रियामा पुस्तकहरू नष्टसमेत हुन सक्ने थिए।",
+      "source_title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f0f0efc91816c4a71f98902868e6fef4c0edb0b095ac96b07958a3ab00aeb7bf",
       "created_at": "2026-12-14T15:10:26.619536+00:00",
@@ -2426,22 +2442,6 @@
       "hot": false,
       "headline_ne": "GTA ६ का डुङ्गाको पिछा गर्ने दृश्यहरू किन यति झन्झटिलो हुनुपर्दैन",
       "summary_ne": "रकस्टारको पछिल्लो गेममा रहेका रोमाञ्चक डुङ्गाका दृश्यहरू बटन-म्यापिङको गडबडीका कारण आफ्नो केही आकर्षण गुमाउन पुगेका छन्।"
-    },
-    {
-      "id": "0305059be31bb3f6c6bfcc1b4590cec3a9bb8b8d1aed4a0b6451a2d76269c5ae",
-      "created_at": "2026-12-13T03:50:25.944035+00:00",
-      "category": "entertainment",
-      "headline": "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
-      "summary": "SPOILERS: This post contains details about the Yellowjackets, Season 4 episode “Burnout” As Yellowjackets approaches its final destination, this week’s episode brought Natalie’s arc one step closer to the end. Series co-creators Bart Nickerson and Ashley Lyle explained to…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/yellowjackets-creators-theme-song-natalie-crash-course-adult-self-1237249013/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Yellowjackets_404_DS_0421_0916_RT.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0305059be31bb3f6c6bfcc1b4590cec3a9bb8b8d1aed4a0b6451a2d76269c5ae",
-      "source_title": "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘येलो ज्याकेट्स’ का सर्र्देशकहरूले किशोरी न्याटालीको वयस्क रूपसँगको ‘क्र्यास कोर्स’ लाई बुझाउन थिम गीत प्रयोग गरे",
-      "summary_ne": "सचेत गराउछौँ: यो सामग्रीमा 'येलो ज्याकेट्स' को चौथो सिजनको 'बर्नआउट' एपिसोडसम्बन्धी विवरणहरू समावेश छन्। 'येलो ज्याकेट्स' आफ्नो अन्तिम गन्तव्यतर्फ अघि बढिरहँदा, यस हप्ताको एपिसोडले न्याटालीको कथालाई अन्त्यको नजिक पुर्याएको छ। शृङ्खलाका सह-सर्देशकहरू बार्ट निकरसन र एश्ले लाइलले..."
     }
   ]
 }

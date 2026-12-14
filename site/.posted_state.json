@@ -4044,10 +4044,10 @@
     "ae5a079d9bc196cdd02e07b719c43cb71f7ce86ec65babf8b5447b3cf1656d65",
     "f0f0efc91816c4a71f98902868e6fef4c0edb0b095ac96b07958a3ab00aeb7bf",
     "035f90916ca988fdbda070c7c98e1d38bfae6009711cfcd7e7d816942fa69348",
-    "19734fbf79aa6d3190d5ce66f17040bc74667d30f1a8dbba09edfd18272fde80"
+    "19734fbf79aa6d3190d5ce66f17040bc74667d30f1a8dbba09edfd18272fde80",
+    "34e3f7bbc21577ad158e3541a0fad514af56c586c27dbc5075490cc1622699b9"
   ],
   "titles": [
-    "Hear Dead Man’s Bones’ New Song “Blue Light”",
     "‘From’ Wraps Filming For Fifth & Final Season",
     "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
     "This is Microsoft’s new Windows 11 wallpaper",
@@ -4346,7 +4346,8 @@
     "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
     "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
     "Stack Overflow’s boss insists it isn’t dying",
-    "Ed Maverick Announces Biggest Tour of His Career, Including Landmark US Dates"
+    "Ed Maverick Announces Biggest Tour of His Career, Including Landmark US Dates",
+    "Publishers say Meta planned book-scanning operation to train AI on millions of titles"
   ],
   "daily": {
     "2026-12-14": {
@@ -4354,7 +4355,7 @@
       "gaming": 14,
       "nepal": 14,
       "business": 4,
-      "tech": 7,
+      "tech": 8,
       "music": 14,
       "science": 10,
       "ai": 1
@@ -4362,6 +4363,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 137
+    "calls": 138
   }
 }
