@@ -3922,12 +3922,13 @@
     "ea9bac7997550608a7c849d9ab0d606a781b8fcd9129ab3d630f7b8f5a838513",
     "f8828dc44e4170e463763c5c20bc34d456644fa7a4a10f2ee577215a05072cfd",
     "e94ff24122e5c15ae9608e39bdeed2d67e5cb43a81cf37971be8563fe5d3c577",
-    "633b02f51097aa6f6868a172380854788e9fdbe8ff9751ea281f1f9585bb024c"
+    "633b02f51097aa6f6868a172380854788e9fdbe8ff9751ea281f1f9585bb024c",
+    "0abc87fed2ef1ddab543824315983253de07efb11aaf8fd0cc76b3d3154d11f5",
+    "0e001d0b0e7262dfbd588d96530a06ac2eb886605e99ccb2ee42435afad1a469",
+    "76fc128d25df647774e269e09f10a30fb8b2a423c7bb867c26bb48050f6b3d69",
+    "91ba5e2f58a52e7ada716a78607ae497579824edbbae681cc52bf94938dc707a"
   ],
   "titles": [
-    "Dark matter may have finally been detected this year",
-    "UK economy sees no growth in October",
-    "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
     "Temporary housing construction begins for Budhi Gandaki flood-displaced families",
     "FromSoftware Reveals ‘Largest’ Armored Core Ever With Co-Op In A Trailer That Goes So Hard",
     "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’",
@@ -4224,18 +4225,21 @@
     "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
     "World Cup Qualifier Playoff: Nepal eye fourth consecutive victory",
     "‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee",
-    "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect"
+    "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
+    "Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang",
+    "Bibaha Panchami being observed today",
+    "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 3,
-      "gaming": 3,
-      "nepal": 3,
+      "entertainment": 4,
+      "gaming": 4,
+      "nepal": 4,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 30
+    "calls": 31
   }
 }
