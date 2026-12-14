@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T19:40:26.512660+00:00",
+  "updated": "2026-12-14T19:50:30.971883+00:00",
   "posts": [
+    {
+      "id": "97181b81c82cf152efad03055a352237cab761b77b10a5b15bbe5da15697a085",
+      "created_at": "2026-12-14T19:50:30.971883+00:00",
+      "category": "tech",
+      "headline": "Microsoft Azure experiences 11-hour cloud outage",
+      "summary": "Microsoft faced another cloud reliability issue resulting in an 11-hour Azure outage. Tooling and permissions problems caused a delay in the automated recovery process.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=97181b81c82cf152efad03055a352237cab761b77b10a5b15bbe5da15697a085",
+      "headline_ne": "माइक्रोसफ्ट एजरमा ११ घण्टासम्म क्लाउड सेवा अवरुद्ध",
+      "summary_ne": "माइक्रोसफ्टले पुनः क्लाउड विश्वसनीयतामा समस्या व्यहोरेको छ, जसका कारण एजर सेवा ११ घण्टासम्म बन्द भयो। उपकरण र अनुमतिसम्बन्धी समस्याले गर्दा स्वचालित पुनःप्राप्ति प्रक्रियामा ढिलाइ भएको थियो।",
+      "source_title": "Microsoft cloud reliability woes continue with 11-hour Azure outage",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "025a559b3b58a01e2ea75dd3a6a9f807da61e1d59a72de070d48a91f5e417efa",
       "created_at": "2026-12-14T19:40:26.512660+00:00",
@@ -2412,23 +2428,6 @@
       "hot": false,
       "headline_ne": "गृहमन्त्रीद्वारा वीर अस्पतालका भिआइपी बेडहरू हटाउन निर्देशन",
       "summary_ne": "मन्त्री गुरुङको यो निर्देशन आइतबार घटेको एक छुट्टै घटनापछि आएको छ, जसमा मन्त्रीको आदेशमा अस्पतालको सरसफाइको जिम्मेवारी सम्हालेका एक सुपरभाइजरलाई आधा घण्टासम्म बाथरुममा थुनिएको थियो।"
-    },
-    {
-      "id": "3bfbfd33602b3bfd3a4c16f2a9650c845f26dd767e24735764a2db9b04e779a2",
-      "created_at": "2026-12-13T14:40:25.578755+00:00",
-      "category": "entertainment",
-      "headline": "Lee Majors, 'Six Million Dollar Man' Star, Dies at 87",
-      "summary": "टेल्भिजन सिरिज ‘सिक्स मिलियन डलर म्यान’ का लागि प्रख्यात अभिनेता ली मेजरकाे ८७ वर्षको उमेरमा निधन भएको छ। उनको निधनको पुष्टि उनकी पत्नी फेथ मेजरले एक विज्ञप्तिमार्फत गरेकी हुन्। उनले ‘द फल गाइ’ र ‘द बिग भ्याली’ लगायतका अन्य टेलिभिजन सिरिजहरूमा पनि अभिनय गरेका थिए।",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Lee-Majors.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3bfbfd33602b3bfd3a4c16f2a9650c845f26dd767e24735764a2db9b04e779a2",
-      "source_title": "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-13T14:40:25.578755+00:00",
-      "headline_ne": "‘सिक्स मिलियन डलर म्यान’ का स्टार ली मेजरको ८७ वर्षको उमेरमा निधन",
-      "summary_ne": "टेल्भिजन सिरिज ‘सिक्स मिलियन डलर म्यान’ का लागि प्रख्यात अभिनेता ली मेजरकाे ८७ वर्षको उमेरमा निधन भएको छ। उनको निधनको पुष्टि उनकी पत्नी फेथ मेजरले एक विज्ञप्तिमार्फत गरेकी हुन्। उनले ‘द फल गाइ’ र ‘द बिग भ्याली’ लगायतका अन्य टेलिभिजन सिरिजहरूमा पनि अभिनय गरेका थिए।"
     }
   ]
 }

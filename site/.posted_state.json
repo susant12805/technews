@@ -4125,10 +4125,10 @@
     "7e11171c995f1b314d0af825f2686bc47cecc3b9db05ba8849e5de8638fd34e2",
     "025a559b3b58a01e2ea75dd3a6a9f807da61e1d59a72de070d48a91f5e417efa",
     "c97333c5aca0bcec6921a8a0f4564d98a21e2d2dab3bc39448b9e70969b7673f",
-    "b260ced2f89230526ba4829d8508467bcc2a8042e2071e9b66c8c10e632d3186"
+    "b260ced2f89230526ba4829d8508467bcc2a8042e2071e9b66c8c10e632d3186",
+    "97181b81c82cf152efad03055a352237cab761b77b10a5b15bbe5da15697a085"
   ],
   "titles": [
-    "Yo La Tengo Detail Spring 2027 Tour",
     "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
     "Aircraft Motion – Newton’s first law",
     "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -4427,7 +4427,8 @@
     "Gulmi produces oranges worth over Rs 308 million",
     "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
     "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-    "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+    "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "Microsoft cloud reliability woes continue with 11-hour Azure outage"
   ],
   "daily": {
     "2026-12-14": {
@@ -4435,7 +4436,7 @@
       "gaming": 18,
       "nepal": 18,
       "business": 7,
-      "tech": 14,
+      "tech": 15,
       "music": 18,
       "science": 17,
       "ai": 6
@@ -4443,6 +4444,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 173
+    "calls": 174
   }
 }
