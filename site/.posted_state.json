@@ -3947,10 +3947,11 @@
     "6d6db411ec1d662c91691c4f466229c220d598467cab6708cb704f47c75c7f1a",
     "087c22b3f068b97242594c5f78ab0780943f2790f6b200f04d9e0f383a1210bd",
     "81cdaf8cc7a1091ab2caeeb3b6860d321f3c50756398d1e9ecdf5b167e4a1129",
-    "d9a894b983d7ca569cb0879bb277ec38b768bee6cdfe50b672313a17ba1ef4fa"
+    "d9a894b983d7ca569cb0879bb277ec38b768bee6cdfe50b672313a17ba1ef4fa",
+    "54b4333cadadf8c2b4c29e3dcf63e395ffbbd6768a7860444b8dc9711992763b",
+    "4e73fd5640d6763fbae1f14206536ae113b794629d7ef3497032d39ea6639f55"
   ],
   "titles": [
-    "Prime Minister Shah consults election commission on holding local, provincial polls together",
     "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
     "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
     "Royal Society winner Kit Chapman on what the alchemists did for science",
@@ -4249,7 +4250,8 @@
     "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
     "Speaker Aryal calls for review of Nepal-Qatar labour agreement",
     "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
-    "Anthropic boss says 'we don't know how' AI models work"
+    "Anthropic boss says 'we don't know how' AI models work",
+    "Record Heat in California’s Coastal Waters"
   ],
   "daily": {
     "2026-12-14": {
@@ -4258,7 +4260,8 @@
       "nepal": 6,
       "business": 3,
       "tech": 3,
-      "music": 2
+      "music": 2,
+      "science": 1
     }
   },
   "llm": {

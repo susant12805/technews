@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T05:15:28.939917+00:00",
+  "updated": "2026-12-14T05:50:23.051489+00:00",
   "posts": [
+    {
+      "id": "4e73fd5640d6763fbae1f14206536ae113b794629d7ef3497032d39ea6639f55",
+      "created_at": "2026-12-14T05:50:23.051489+00:00",
+      "category": "science",
+      "headline": "Record Heat in California’s Coastal Waters",
+      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/record-heat-in-california’s-coastal-waters/marineheatwave_mur_20261209.jpg?w=1439&#038;h=1730&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4e73fd5640d6763fbae1f14206536ae113b794629d7ef3497032d39ea6639f55",
+      "source_title": "Record Heat in California’s Coastal Waters",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "81cdaf8cc7a1091ab2caeeb3b6860d321f3c50756398d1e9ecdf5b167e4a1129",
       "created_at": "2026-12-14T05:15:28.939917+00:00",
@@ -2443,23 +2457,6 @@
       "headline_ne": "अधिकारीहरूले हटाउन माग गरेपछि एजेलिया बैंकक्सको एनवाइसी कन्सर्ट रद्द",
       "summary_ne": "रापर एजेलिया बैंकक्सको न्यूयोर्कस्थित सोनी हलको कन्सर्ट क्यालेन्डरबाट हटाइएको छ। हत्या गरिएका चिनियाँ शेफ एलेक्स योङविरुद्ध जातिवादी टिप्पणी गरेपछि करिब ३० जना न्यूयोर्क शहरका अधिकारीहरूले कन्सर्ट रद्द गर्न माग गरेका थिए।",
       "hot_since": "2026-12-12T18:05:18.905677+00:00"
-    },
-    {
-      "id": "b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2",
-      "created_at": "2026-12-12T15:05:23.235088+00:00",
-      "category": "tech",
-      "headline": "Why the Proposed SpaceX-Tesla Merger Fell Apart",
-      "summary": "Former Verge reporter Sean O'Kane discusses the surprise proposed merger between SpaceX and Tesla that was abruptly called off. O'Kane recently joined The Wall Street Journal to cover Tesla.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2",
-      "headline_ne": "स्पेसएक्स र टेस्लाबीचको प्रस्तावित मर्जर किन असफल भयो?",
-      "summary_ne": "पूर्व भर्ज संवाददाता सिन ओ'केनले स्पेसएक्स र टेस्लाबीचको अचानक रद्द भएको प्रस्तावित मर्जरको बारेमा कुराकानी गरेका छन्। ओ'केन हालै टेस्ला बिट कोभ गर्न द वाल स्ट्रिट जर्नलमा आबद्ध भएका छन्।",
-      "source_title": "Why the SpaceX-Tesla merger fell apart",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-12T17:35:15.906578+00:00"
     }
   ]
 }
