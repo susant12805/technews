@@ -4180,10 +4180,12 @@
     "9a36c3e6cd022cc52f4847924c26bb8087fe760df597bf5edc4a7b15e4f08deb",
     "1f41ef57881d6e4cd2932316c72b996ee02f50f216849668a49ae653bc986ec5",
     "755f416d2ca096e56a6f694d6aae42811b862b999010c8461c82f21606efd6a8",
-    "22ca6cd6c5474715b2468eb3392527ffb535c760bd0ba873331994f0bde8fae6"
+    "22ca6cd6c5474715b2468eb3392527ffb535c760bd0ba873331994f0bde8fae6",
+    "062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813",
+    "d90d9efff27c1746df4b4d0cf0b86ad3fa5bfaacaab88fbbdb1240b79ee09c0f",
+    "121d000309e097aec0de4487cff3aacf70b4763dbaccbcebfe438d355296d922"
   ],
   "titles": [
-    "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
     "D.C. Ticket Resale Cap Still Set for Jan. 1 as Judge Denies Effort to Block It",
     "VMware now requires “entitlement-verified logins” to access support articles",
     "Fuselage",
@@ -4482,7 +4484,8 @@
     "From Tickets to Tech, Here Are the Best Last-Minute Christmas Gifts for Music Lovers to Shop Online",
     "Is insurance the answer?",
     "Kodiak launches daily driverless freight runs in Texas",
-    "NASA Invites Media to Boeing’s Starliner Launch"
+    "NASA Invites Media to Boeing’s Starliner Launch",
+    "Preserving human understanding in the age of superintelligence"
   ],
   "daily": {
     "2026-12-14": {
@@ -4493,7 +4496,7 @@
       "tech": 20,
       "music": 20,
       "science": 19,
-      "ai": 8
+      "ai": 9
     }
   },
   "llm": {
