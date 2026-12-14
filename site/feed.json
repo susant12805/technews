@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T06:15:26.851029+00:00",
+  "updated": "2026-12-14T07:02:49.968686+00:00",
   "posts": [
+    {
+      "id": "c6018547f986bddee3203ea8a5971b2bb4c403be1b4b9a68fd49d38ab10e3148",
+      "created_at": "2026-12-14T07:02:49.968686+00:00",
+      "category": "science",
+      "headline": "Could liquid flow batteries solve the energy storage crunch?",
+      "summary": "अस्थिर नवीकरणीय स्रोतहरूबाट ऊर्जा भण्डारण गर्न बेलायत र अन्य क्षेत्रका विद्युत् ग्रिडहरू उपेक्षित फ्लो ब्याट्रीतर्फ फर्किरहेका छन्। दशकौंसम्म यो प्रविधि लिथियम ब्याट्रीको पक्षमा ठूलो मात्रामा बेवास्ता गरिएको थियो।",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601601-could-liquid-flow-batteries-solve-the-energy-storage-crunch/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322093333.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c6018547f986bddee3203ea8a5971b2bb4c403be1b4b9a68fd49d38ab10e3148",
+      "headline_ne": "के तरल फ्लो ब्याट्रीले ऊर्जा भण्डारणको समस्या समाधान गर्न सक्छ?",
+      "summary_ne": "अस्थिर नवीकरणीय स्रोतहरूबाट ऊर्जा भण्डारण गर्न बेलायत र अन्य क्षेत्रका विद्युत् ग्रिडहरू उपेक्षित फ्लो ब्याट्रीतर्फ फर्किरहेका छन्। दशकौंसम्म यो प्रविधि लिथियम ब्याट्रीको पक्षमा ठूलो मात्रामा बेवास्ता गरिएको थियो।",
+      "source_title": "Could liquid flow batteries solve the energy storage crunch?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b68d8827fe1f5e08244183a8dab6d3589de4cb189112db3191d7672c0401e3d5",
       "created_at": "2026-12-14T06:15:26.851029+00:00",
@@ -2445,23 +2461,6 @@
       "hot": false,
       "headline_ne": "कार्ली साइमनलाई पार्किन्सन्स रोग भएको खुलासा",
       "summary_ne": "गायिका तथा गीतकार कार्ली साइमनले आफूलाई पार्किन्सन्स रोग लागेको खुलासा गरेकी छिन्, जसबारे उनले २०२२ मा नै पत्ता लगाएकी थिइन्। उनले यसै वर्षको जुलाईमा मात्र आफ्नो अवस्थाबारे सार्वजनिक रूपमा बताएकी हुन्।"
-    },
-    {
-      "id": "4c1706b5e9bfc1f6331e693a231cf670cea84b538e71c364310d1d13c79b6503",
-      "created_at": "2026-12-12T16:01:21.580418+00:00",
-      "category": "tech",
-      "headline": "Apple Store Employees Sign Customers Up for Auto-Renewing Trials Without Consent",
-      "summary": "Apple Store employees are reportedly signing customers up for auto-renewing subscription trials without their consent. Details of the practice have emerged through documentation on consumer rights.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4c1706b5e9bfc1f6331e693a231cf670cea84b538e71c364310d1d13c79b6503",
-      "headline_ne": "Apple Store का कर्मचारीहरूले अनुमतिबिना नै ग्राहकहरूलाई स्वतः नवीकरण हुने TRIAL मा साइन अप गराउँदै",
-      "summary_ne": "Apple Store का कर्मचारीहरूले ग्राहकहरूको सहमतिबिना नै उनीहरूलाई स्वतः नवीकरण हुने सदस्यता TRIAL मा साइन अप गराइरहेका छन्। उपभोक्ता अधिकारसम्बन्धी कागजातहरूबाट यो अभ्यास बाहिर आएको हो।",
-      "source_title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-12T16:01:21.580418+00:00"
     }
   ]
 }
