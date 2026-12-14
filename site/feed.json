@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T05:50:23.051489+00:00",
+  "updated": "2026-12-14T06:00:46.361232+00:00",
   "posts": [
+    {
+      "id": "2215859897ae81aa93c98d56c563517f6af5af4fe4657d6dcf1e300e98989e1f",
+      "created_at": "2026-12-14T06:00:46.361232+00:00",
+      "category": "music",
+      "headline": "Frankie Valli Hospitalized Months After Canceling Tour",
+      "summary": "The 92-year-old Four Seasons frontman was taken to Cedars-Sinai on Thursday as a precaution. The hospitalization comes months after he canceled a tour to focus on his health.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2215859897ae81aa93c98d56c563517f6af5af4fe4657d6dcf1e300e98989e1f",
+      "headline_ne": "टुर रद्द गरेको महिनादिन, फ्रान्की भाली अस्पताल भर्ना",
+      "summary_ne": "९२ वर्षीय फोर सिजनका फ्रन्टम्यानलाई सावधानी अपनाउँदै बिहीवार सिडार्स-सिनाईमा लगिएको हो। स्वास्थ्यमा ध्यान दिन भन्दै उनले टुर रद्द गरेको केही महिनापछि यो घटना भएको हो।",
+      "source_title": "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4e73fd5640d6763fbae1f14206536ae113b794629d7ef3497032d39ea6639f55",
       "created_at": "2026-12-14T05:50:23.051489+00:00",
@@ -2442,23 +2458,6 @@
       "source_title": "Fortnite Officially Reveals Winterfest 2026 with 2-Minute Trailer",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "dce2dfad3c075fd9a0d30c8c3f799b610c31fc1d1471a2d4d27ac86101a1462e",
-      "created_at": "2026-12-12T15:30:32.366931+00:00",
-      "category": "music",
-      "headline": "Azealia Banks' NYC Concert Canceled After Officials Call for Removal",
-      "summary": "रापर एजेलिया बैंकक्सको न्यूयोर्कस्थित सोनी हलको कन्सर्ट क्यालेन्डरबाट हटाइएको छ। हत्या गरिएका चिनियाँ शेफ एलेक्स योङविरुद्ध जातिवादी टिप्पणी गरेपछि करिब ३० जना न्यूयोर्क शहरका अधिकारीहरूले कन्सर्ट रद्द गर्न माग गरेका थिए।",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/azealia-banks-chinese-chef-concert/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Azealia-Banks.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=dce2dfad3c075fd9a0d30c8c3f799b610c31fc1d1471a2d4d27ac86101a1462e",
-      "source_title": "Azealia Banks’ NYC Concert Pulled Following Racist Remarks About Slain Chinese Chef",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "अधिकारीहरूले हटाउन माग गरेपछि एजेलिया बैंकक्सको एनवाइसी कन्सर्ट रद्द",
-      "summary_ne": "रापर एजेलिया बैंकक्सको न्यूयोर्कस्थित सोनी हलको कन्सर्ट क्यालेन्डरबाट हटाइएको छ। हत्या गरिएका चिनियाँ शेफ एलेक्स योङविरुद्ध जातिवादी टिप्पणी गरेपछि करिब ३० जना न्यूयोर्क शहरका अधिकारीहरूले कन्सर्ट रद्द गर्न माग गरेका थिए।",
-      "hot_since": "2026-12-12T18:05:18.905677+00:00"
     }
   ]
 }

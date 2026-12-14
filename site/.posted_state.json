@@ -3949,10 +3949,10 @@
     "81cdaf8cc7a1091ab2caeeb3b6860d321f3c50756398d1e9ecdf5b167e4a1129",
     "d9a894b983d7ca569cb0879bb277ec38b768bee6cdfe50b672313a17ba1ef4fa",
     "54b4333cadadf8c2b4c29e3dcf63e395ffbbd6768a7860444b8dc9711992763b",
-    "4e73fd5640d6763fbae1f14206536ae113b794629d7ef3497032d39ea6639f55"
+    "4e73fd5640d6763fbae1f14206536ae113b794629d7ef3497032d39ea6639f55",
+    "2215859897ae81aa93c98d56c563517f6af5af4fe4657d6dcf1e300e98989e1f"
   ],
   "titles": [
-    "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
     "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
     "Royal Society winner Kit Chapman on what the alchemists did for science",
     "Negligence or cover up? Solving the mystery of Europe’s missing supernova",
@@ -4251,7 +4251,8 @@
     "Speaker Aryal calls for review of Nepal-Qatar labour agreement",
     "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
     "Anthropic boss says 'we don't know how' AI models work",
-    "Record Heat in California’s Coastal Waters"
+    "Record Heat in California’s Coastal Waters",
+    "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’"
   ],
   "daily": {
     "2026-12-14": {
@@ -4260,12 +4261,12 @@
       "nepal": 6,
       "business": 3,
       "tech": 3,
-      "music": 2,
+      "music": 3,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 58
+    "calls": 59
   }
 }
