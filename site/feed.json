@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-14T14:55:29.331231+00:00",
+  "updated": "2026-12-14T15:00:47.815132+00:00",
   "posts": [
+    {
+      "id": "2f7fed10451e483cd7d46fe391e11fb5c4ceddaa709d95f9f07231d1d44ceefb",
+      "created_at": "2026-12-14T15:00:47.815132+00:00",
+      "category": "music",
+      "headline": "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
+      "summary": "Camilo joins Cafecito Con at Starbucks Wynwood to talk coffee rituals, family life, and touring — plus the stories behind ‘Para Cuando Sean Mayores.’ From his go-to order and why coffee feels like a grounding daily ritual, to life with Evaluna, fatherhood lessons about staying…",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/video/camilo-on-coffee-rituals-family-touring/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2f7fed10451e483cd7d46fe391e11fb5c4ceddaa709d95f9f07231d1d44ceefb",
+      "source_title": "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "085a977f87cda9ff0b2b0ebdd25713332965af59b96a1f6e6fe6a32f96de25d5",
+      "created_at": "2026-12-14T15:00:47.705007+00:00",
+      "category": "tech",
+      "headline": "Google Antigravity CLI Issue Logs 287 GB for Small Task",
+      "summary": "गुगल एन्टिग्राभिटी सीएलआईको एउटा समस्याका कारण २५ एमबीको पृष्ठभूमि कार्य लगका लागि करिब ३.५ घण्टामा करिब २८७ जीबी डाटा लेखिएको छ। यो समस्या गिटहब इस्युमार्फत रिपोर्ट गरिएको हो र ह्याकर न्युजमा यसको चर्चा गरिएको छ।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "image": "https://opengraph.githubassets.com/0a363715d03f394c1fc6551fb7620a1382c16a73d63028fe0f20a74ad5ab4863/google-antigravity/antigravity-cli/issues/1641",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=085a977f87cda9ff0b2b0ebdd25713332965af59b96a1f6e6fe6a32f96de25d5",
+      "source_title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-14T15:00:47.705007+00:00"
+    },
     {
       "id": "a3fdb50f1446c81568f6a5dfd2697ee160dbf9446d37b63a9685afef781ac0c2",
       "created_at": "2026-12-14T14:55:29.331231+00:00",
@@ -458,10 +487,11 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675",
       "source_title": "Xbox walks back profanity suspensions over GTA 6 achievement",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "माइक्रोसफ्टद्वारा जीटीए ६ को उपलब्धि जोडिएका एक्सबक्सका अभद्र भाषासम्बन्धी प्रतिबन्धहरू खारेज",
-      "summary_ne": "जीटीए ६ को एउटा अभद्र शीर्षक भएको उपलब्धि स्वचालित रूपमा सेयर हुँदा प्रोफाइलमा प्रतिबन्ध पाएका एक्सबक्स प्रयोगकर्ताहरूको सजाय माइक्रोसफ्टले फिर्ता लिइरहेको छ। च्याप्टर २ को मुख्य मिसन पूरा गरेपछि प्राप्त हुने उक्त उपलब्धि प्रयोगकर्ताहरूको अनलाइन गतिविधि फिडमा स्वतः सेयर भएको थियो।"
+      "summary_ne": "जीटीए ६ को एउटा अभद्र शीर्षक भएको उपलब्धि स्वचालित रूपमा सेयर हुँदा प्रोफाइलमा प्रतिबन्ध पाएका एक्सबक्स प्रयोगकर्ताहरूको सजाय माइक्रोसफ्टले फिर्ता लिइरहेको छ। च्याप्टर २ को मुख्य मिसन पूरा गरेपछि प्राप्त हुने उक्त उपलब्धि प्रयोगकर्ताहरूको अनलाइन गतिविधि फिडमा स्वतः सेयर भएको थियो।",
+      "hot_since": "2026-12-14T15:00:38.988801+00:00"
     },
     {
       "id": "35d3f5ed0808ea5bb76f7b492e02a030fd42aa9b17097ffcbb96ae8a3f27f057",
@@ -2412,38 +2442,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-13T03:15:28.417365+00:00"
-    },
-    {
-      "id": "484f3d08ed7505c6fd91416998c191bcdf7e7d807d03e6b8dce00f536f9ffece",
-      "created_at": "2026-12-13T02:40:28.923073+00:00",
-      "category": "gaming",
-      "headline": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
-      "summary": "These classic, time-tested picks never disappoint.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mv5botrknjuxntetotzjzs00yzzllwjlotutowy1ythjmthimmrjxkeyxkfqcgc-_v1_.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=484f3d08ed7505c6fd91416998c191bcdf7e7d807d03e6b8dce00f536f9ffece",
-      "source_title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "१०/१० उत्कृष्ट कृति भएका ५ साइन्स-फिक्सन सिक्वेलहरू",
-      "summary_ne": "समयको कसौटीमा खरो उत्रिएका यी क्लासिक चलचित्रहरूले कहिल्यै निराश बनाउँदैनन्।"
-    },
-    {
-      "id": "68aff6683cc90bcaaf9dea027d2261d7b4a114044f1f6e5a71b28b52b83fc253",
-      "created_at": "2026-12-13T02:40:28.915950+00:00",
-      "category": "entertainment",
-      "headline": "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”",
-      "summary": "After 30 years, the family of JonBenét Ramsey is still seeking justice for her killing, which is the subject of Netflix’s latest true crime series. Following Thursday’s release of The Murder of JonBenét Ramsey, the late child beauty pageant winner’s family claimed that “no one…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/JBR_103_CL_1029_0480r.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=68aff6683cc90bcaaf9dea027d2261d7b4a114044f1f6e5a71b28b52b83fc253",
-      "source_title": "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जोनबेनेट राम्सेको परिवारको नेटफ्लिक्स शृङ्खलाप्रतिको प्रतिक्रिया: ‘उनलाई टीभीको लागि बनाइएको अर्को चलचित्र होइन, न्याय चाहिएको छ’",
-      "summary_ne": "३० वर्षपछि पनि जोनबेनेट राम्सेको परिवारले उनको हत्याको निम्ति न्याय खोजिरहेको छ, जुन नेटफ्लिक्सको पछिल्लो ट्रूम क्रिम शृङ्खलाको विषय बनेको छ। बिहीबार 'द मर्डर अफ जोनबेनेट राम्से' रिलिज भएपछि, मृत बाल सुन्दरी प्रतियोगिता विजेताको परिवारले दाबी गरे कि “कोही पनि…”"
     }
   ]
 }

@@ -4035,11 +4035,13 @@
     "a9c8122ad9f38bd48669b71c552e295b29a39f7299c4d227dc38dbc68dc40fcc",
     "3bc6db398811c499b47dea67e0c5d688a8ef78c49c1d4d9afdf49fcfd5dad317",
     "d55f8494175189af840b5acc22aa2e2661453f713811bbea761a22568e54a30e",
-    "a3fdb50f1446c81568f6a5dfd2697ee160dbf9446d37b63a9685afef781ac0c2"
+    "a3fdb50f1446c81568f6a5dfd2697ee160dbf9446d37b63a9685afef781ac0c2",
+    "085a977f87cda9ff0b2b0ebdd25713332965af59b96a1f6e6fe6a32f96de25d5",
+    "1e05c17b65377e1f133d78058fba3dbf27211d2abede99542178aa5975d4673e",
+    "2f7fed10451e483cd7d46fe391e11fb5c4ceddaa709d95f9f07231d1d44ceefb",
+    "ca49c35e5567bcc38595269dbf74956ded0cff3d835fd690b7736622850a87e8"
   ],
   "titles": [
-    "J.K. Rowling Will Not Attend ‘Harry Potter’ Series World Premiere in London",
-    "Opeth Announce 10th Anniversary Reissue of Sorceress",
     "Saudi Ambassador discusses health cooperation with Nepal’s Health Minister",
     "Winglets",
     "Hear Dead Man’s Bones’ New Song “Blue Light”",
@@ -4337,7 +4339,9 @@
     "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
     "Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record",
     "NASA Data to Discovery Challenge",
-    "Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6?"
+    "Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6?",
+    "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+    "Camilo on Coffee Rituals, Family & Touring | Cafecito Con"
   ],
   "daily": {
     "2026-12-14": {
@@ -4345,14 +4349,14 @@
       "gaming": 14,
       "nepal": 14,
       "business": 4,
-      "tech": 5,
-      "music": 12,
+      "tech": 6,
+      "music": 13,
       "science": 10,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 133
+    "calls": 134
   }
 }
