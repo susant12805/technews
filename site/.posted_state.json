@@ -4013,12 +4013,14 @@
     "9325053117672ade4f7ee7b21272cde0ea63e2424621bd9db821187d6087f52e",
     "f2d1ae4f6e22b00b787c22e122e1079015545260bcf9ea65e5dd2a094299a0cf",
     "cb72bf7eb656a5920fd0be6cf681074a23ef0641dde92530e629a02d0e8c1d8b",
-    "2bb322f8e9f635c79f2d3ad8cc05bb2c21546008ab01d82629630260e6f7e0fb"
+    "2bb322f8e9f635c79f2d3ad8cc05bb2c21546008ab01d82629630260e6f7e0fb",
+    "f5bd24c14aa86acf26a725b81bc7e2079fe306af4a934e5f6c2b064deb6012bb",
+    "28c24ec249d74159876b299027d3df5a01531a11bb924c89a2dc53a35ebc98e1",
+    "64a1237574194e0c2aa17890577dd9fc6fe55fe1f1ae69c22102d78836aaa448",
+    "2e73f6ec89cc5ba4e6136bb0cb076f2f02502edd2215209162e93e29a6c72566",
+    "09343b2df9bfb55f88ee6f78bbd184157a257211867d219353bf49bddf51c334"
   ],
   "titles": [
-    "Finance Minister Wagle urges EPF to channel investments into productive sectors",
-    "Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations",
-    "Static Pressure Measurement",
     "OpenFace – a permanent archive for open-source AI models",
     "Capcom Finally Stopped Holding Out And Revealed The Next Ace Attorney Game",
     "Prime Minister’s Office announces 13 key achievements for the week",
@@ -4315,13 +4317,16 @@
     "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)",
     "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
     "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
-    "AJ Bell latest firm hit by suspected cyber attack"
+    "AJ Bell latest firm hit by suspected cyber attack",
+    "NEPSE sheds 14.21 points as market turnover reaches Rs 3.53 billion",
+    "Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch",
+    "‘Slow Horses’ Producer, BBC Film Chief and Neon Executive Among Speakers at European Film Market Conference"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 12,
-      "gaming": 12,
-      "nepal": 12,
+      "entertainment": 13,
+      "gaming": 13,
+      "nepal": 13,
       "business": 4,
       "tech": 5,
       "music": 6,
@@ -4331,6 +4336,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 120
+    "calls": 121
   }
 }
