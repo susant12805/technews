@@ -77,7 +77,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=7fa7a10076e465bf4534c915c1edbe822e5c507cdbb7521b75d40962c4224cd4",
       "source_title": "OpenAI reveals mathematical proof that was thought to be decades away",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "OpenAI ले दशकौँ टाढा मानिएको गणितीय प्रमाण सार्वजनिक गर्‍यो",
+      "summary_ne": "एन्थ्रोपिकले आठ वटा सङ्ख्या सिद्धान्तका पजलहरू समाधान गरेको दाबी गरेको केही दिनपछि, OpenAI ले 'शान्चुएलको अनुमान' को प्रमाणसहित १२ वटा समस्याहरूको विस्तृत समाधान प्रकाशित गर्दै आफ्नो प्रतिद्वन्द्वीलाई पछि पारेको छ।"
     },
     {
       "id": "9f7de87277604ad7fb201eaf2631bd68840aa16555efd75a300dd85b384a091c",
@@ -153,8 +155,9 @@
       "headline_ne": "एआई मोडललाई तालिम दिन मेटाले पुस्तक स्क्यानिङ गर्ने योजना बनाएको खुलासा",
       "summary_ne": "प्रतिलिपि अधिकारसम्बन्धी मुद्दाहरूका क्रममा बाहिर आएका आन्तरिक कागजातहरूले मेटाको 'प्रोजेक्ट भेल्लुम' नामक योजनाको खुलासा गरेका छन्। यस योजनाअन्तर्गत एआई मोडललाई तालिम दिन लाखौं भौतिक पुस्तकहरू खरिद गरी स्क्यान गर्ने लक्ष्य राखिएको थियो र यस प्रक्रियामा पुस्तकहरू नष्टसमेत हुन सक्ने थिए।",
       "source_title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-14T16:40:32.032015+00:00"
     },
     {
       "id": "f0f0efc91816c4a71f98902868e6fef4c0edb0b095ac96b07958a3ab00aeb7bf",
