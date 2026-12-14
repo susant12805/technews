@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T17:15:42.284646+00:00",
+  "updated": "2026-12-14T17:20:36.790861+00:00",
   "posts": [
+    {
+      "id": "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
+      "created_at": "2026-12-14T17:20:36.790861+00:00",
+      "category": "science",
+      "headline": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+      "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
+      "source_title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
       "created_at": "2026-12-14T17:15:42.284646+00:00",
@@ -2411,22 +2425,6 @@
       "source_title": "Extraordinary new cat species was mistaken as a stray on Bolivian road",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
-      "created_at": "2026-12-13T09:50:25.280924+00:00",
-      "category": "nepal",
-      "headline": "Gold price rises by Rs 4,300 per tola in Nepali market",
-      "summary": "KATHMANDU: The price of gold, which fell by Rs 7,300 per tola last Friday, has rebounded today, increasing by Rs 4,300 per tola to Rs 252,700. According to the Federation of Nepal Gold and Silver Dealers, the price of gold stood at Rs 248,400 per tola on Friday. The price of…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/13/579135/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/08/Gold-ornaments-displayed-in-a-shop-in-Kathmandu-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
-      "source_title": "Gold price rises by Rs 4,300 per tola in Nepali market",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "नेपाली बजारमा सुनको मूल्य प्रतितोला ४,३०० रुपैयाँले बढ्यो",
-      "summary_ne": "काठमाडौं: गएको शुक्रबार प्रतितोला ७,३०० रुपैयाँले घटेको सुनको मूल्य आज पुनः बढेको छ। आज प्रतितोला ४,३०० रुपैयाँले वृद्धि भई सुनको मूल्य २ लाख ५२ हजार ७ सय रुपैयाँ पुगेको छ। नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार शुक्रबार सुनको मूल्य प्रतितोला २ लाख ४८ हजार ४ सय रुपैयाँ रहेको थियो।"
     }
   ]
 }

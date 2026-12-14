@@ -4072,10 +4072,11 @@
     "cfcf886565751b0217ba5edc2191d9b8d3bc2de17d9665aed8173f70233516e3",
     "89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843",
     "7f5c74ffd83112624a845b71d906632f174c9e9c5a29d1ae4367432efd97b0b9",
-    "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a"
+    "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
+    "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
+    "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387"
   ],
   "titles": [
-    "‘Himalayas should be at the centre of Nepal’s overall economic development’",
     "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "Ryanair reports data breach, affecting half a million passengers",
     "‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’",
@@ -4374,7 +4375,8 @@
     "US space, energy and patent agencies hit by new AI hacking wave, data shows",
     "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
     "The free Gemini Agent begins rolling out in Gemini app today",
-    "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+    "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "Monkeys solve the \"knapsack problem\" using approaches like algorithms"
   ],
   "daily": {
     "2026-12-14": {
@@ -4384,7 +4386,7 @@
       "business": 6,
       "tech": 10,
       "music": 16,
-      "science": 14,
+      "science": 15,
       "ai": 3
     }
   },
