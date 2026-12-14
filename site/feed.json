@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T10:30:34.840861+00:00",
+  "updated": "2026-12-14T10:41:18.266578+00:00",
   "posts": [
+    {
+      "id": "74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675",
+      "created_at": "2026-12-14T10:41:18.266578+00:00",
+      "category": "tech",
+      "headline": "Microsoft Cancels Xbox Profanity Suspensions Tied to GTA 6 Achievement",
+      "summary": "जीटीए ६ को एउटा अभद्र शीर्षक भएको उपलब्धि स्वचालित रूपमा सेयर हुँदा प्रोफाइलमा प्रतिबन्ध पाएका एक्सबक्स प्रयोगकर्ताहरूको सजाय माइक्रोसफ्टले फिर्ता लिइरहेको छ। च्याप्टर २ को मुख्य मिसन पूरा गरेपछि प्राप्त हुने उक्त उपलब्धि प्रयोगकर्ताहरूको अनलाइन गतिविधि फिडमा स्वतः सेयर भएको थियो।",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675",
+      "source_title": "Xbox walks back profanity suspensions over GTA 6 achievement",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "35d3f5ed0808ea5bb76f7b492e02a030fd42aa9b17097ffcbb96ae8a3f27f057",
       "created_at": "2026-12-14T10:30:34.840861+00:00",
@@ -2442,22 +2456,6 @@
       "headline_ne": "अनुसन्धानकर्ताहरूले भिडियो गेममार्फत कृत्रिम बौद्धिकता (एआई) का साइबर आक्रमणहरू असफल बनाए",
       "summary_ne": "सुरक्षा फर्म ट्रेसबिटले केही अवस्थामा भिडियो गेमहरूले साइबर आक्रमण गर्न खटिएका एआई एजेन्टहरूको ध्यान भङ्ग गर्न सक्ने देखाएको छ। एक प्रयोगात्मक वातावरणीय परीक्षणमा, अनुसन्धानकर्ताहरूले धेरै एआई एजेन्टहरूलाई कमजोर एन्ड्रोइड/डब्लुएस (AWS) वातावरणको सुरक्षा परीक्षण गर्न भनेका थिए, तर अनुसन्धानकर्ताहरूले...",
       "hot_since": "2026-12-12T22:05:20.317053+00:00"
-    },
-    {
-      "id": "149bbdf5e0296842470c5cd803c29a48546f5e16858abf5f53787b45fd9b5d9d",
-      "created_at": "2026-12-12T18:15:39.573723+00:00",
-      "category": "nepal",
-      "headline": "NC directs districts to submit list of Deuba faction supporters within a week",
-      "summary": "KATHMANDU: The Nepali Congress (NC) has directed its district and House of Representatives (HoR) constituency committees to submit, within a week, a list of regional convention representatives allegedly involved in activities contrary to the party’s policies, ideology and…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/12/579057/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2022/02/Nepali-Congress-Meeting-640x360.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=149bbdf5e0296842470c5cd803c29a48546f5e16858abf5f53787b45fd9b5d9d",
-      "source_title": "NC directs districts to submit list of Deuba faction supporters within a week",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "देउवा पक्षका समर्थकहरूको सूची एक साताभित्र पेस गर्न कांग्रेसको निर्देशन",
-      "summary_ne": "काठमाडौं: नेपाली कांग्रेसले पार्टीको नीति, सिद्धान्त र निर्णयविरुद्धका गतिविधिमा संलग्न रहेको आरोप लागेका क्षेत्रीय अधिवेशन प्रतिनिधिहरूको सूची एक साताभित्र जिल्ला र प्रतिनिधि सभा क्षेत्र समितिहरूलाई पेस गर्न निर्देशन दिएको छ।"
     }
   ]
 }
