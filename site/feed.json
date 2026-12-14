@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T02:41:27.522139+00:00",
+  "updated": "2026-12-14T03:15:29.807788+00:00",
   "posts": [
+    {
+      "id": "a048f57672acc8d3d9df80417e6e8cd50fa9352ae9b4434d1ffc28bb7f2e3c98",
+      "created_at": "2026-12-14T03:15:29.807788+00:00",
+      "category": "tech",
+      "headline": "Google Fi adds Verizon as a second 5G network",
+      "summary": "Google Fi has added support for Verizon, providing users with a second 5G network option. The update expands the carrier's network capabilities.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Super_Network_SocialShare.width-1300.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a048f57672acc8d3d9df80417e6e8cd50fa9352ae9b4434d1ffc28bb7f2e3c98",
+      "headline_ne": "गुगल फाइले दोस्रो ५जी नेटवर्कको रूपमा भेरिजोन थप्यो",
+      "summary_ne": "गुगल फाइले प्रयोगकर्ताहरूलाई दोस्रो ५जी नेटवर्कको विकल्प प्रदान गर्दै भेरिजोनको समर्थन थपेको छ। यो अद्यावधिकले क्यारियरको नेटवर्क क्षमताहरू विस्तार गरेको छ।",
+      "source_title": "Google Fi adds Verizon as a second 5G network",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-14T03:15:29.807788+00:00"
+    },
     {
       "id": "76fc128d25df647774e269e09f10a30fb8b2a423c7bb867c26bb48050f6b3d69",
       "created_at": "2026-12-14T02:41:27.522139+00:00",
@@ -2440,22 +2457,6 @@
       "summary_ne": "राष्ट्रिय प्रजातन्त्र पार्टीको आठौँ केन्द्रीय महाधिवेशन काठमाडौंको खुलामञ्चमा सुरु भएको छ। 'नयाँ ऊर्जा, नयाँ दिशा र नयाँ यात्रा' नारासहित आयोजित यस महाधिवेशनमा देशैभरबाट करिब ४,२०० प्रतिनिधिहरू सहभागी भएका छन्।",
       "source_title": "RPP’s eighth General Convention begins in Kathmandu",
       "trend": 2,
-      "hot": false
-    },
-    {
-      "id": "a9c456a3b56e835a632bb5a5c3ae9094b50d83dfc0b918125aa362df7d9135fa",
-      "created_at": "2026-12-12T12:05:30.916528+00:00",
-      "category": "tech",
-      "headline": "AI Fan Films Lack the Human Charm of Low-Budget Predecessors",
-      "summary": "Recent internet releases of AI-generated films, such as Odysseus: The Fall, attempt to mimic the look of professional studio blockbusters. However, critics note that these sloppy productions lack the human charm found in traditional low-budget fan films.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a9c456a3b56e835a632bb5a5c3ae9094b50d83dfc0b918125aa362df7d9135fa",
-      "headline_ne": "एआई फ्यान फिल्महरूमा कम बजेटका पारम्परिक चलचित्रजस्तो मानवीय आकर्षणको अभाव",
-      "summary_ne": "ओडिसियस: द फल लगायत हालै इन्टरनेटमा आएका एआईबाट निर्मित चलचित्रहरूले व्यावसायिक स्टुडियो ब्लकबस्टरको रूप नक्कल गर्ने प्रयास गरेका छन्। तर, यी लापरवाह प्रस्तुतिहरूमा परम्परागत कम बजेटका फ्यान फिल्महरूमा पाइने मानवीय आकर्षणको अभाव रहेको आलोचकहरूले औँल्याएका छन्।",
-      "source_title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "trend": 0,
       "hot": false
     }
   ]

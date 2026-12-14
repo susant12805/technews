@@ -3926,10 +3926,10 @@
     "0abc87fed2ef1ddab543824315983253de07efb11aaf8fd0cc76b3d3154d11f5",
     "0e001d0b0e7262dfbd588d96530a06ac2eb886605e99ccb2ee42435afad1a469",
     "76fc128d25df647774e269e09f10a30fb8b2a423c7bb867c26bb48050f6b3d69",
-    "91ba5e2f58a52e7ada716a78607ae497579824edbbae681cc52bf94938dc707a"
+    "91ba5e2f58a52e7ada716a78607ae497579824edbbae681cc52bf94938dc707a",
+    "a048f57672acc8d3d9df80417e6e8cd50fa9352ae9b4434d1ffc28bb7f2e3c98"
   ],
   "titles": [
-    "Temporary housing construction begins for Budhi Gandaki flood-displaced families",
     "FromSoftware Reveals ‘Largest’ Armored Core Ever With Co-Op In A Trailer That Goes So Hard",
     "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’",
     "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -4228,18 +4228,20 @@
     "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
     "Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang",
     "Bibaha Panchami being observed today",
-    "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation"
+    "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
+    "Google Fi adds Verizon as a second 5G network"
   ],
   "daily": {
     "2026-12-14": {
       "entertainment": 4,
       "gaming": 4,
       "nepal": 4,
-      "business": 2
+      "business": 2,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 35
+    "calls": 36
   }
 }
