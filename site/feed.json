@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T14:42:42.118063+00:00",
+  "updated": "2026-12-14T14:45:31.636565+00:00",
   "posts": [
+    {
+      "id": "a9c8122ad9f38bd48669b71c552e295b29a39f7299c4d227dc38dbc68dc40fcc",
+      "created_at": "2026-12-14T14:45:31.636565+00:00",
+      "category": "music",
+      "headline": "Billboard Discusses Major 2026 Music Industry Trends In Podcast",
+      "summary": "Host Kristin Robinson and Billboard colleagues review major 2026 music business stories on a special podcast episode. Discussions cover acquisitions, chart-topping tours, and the rise of AI music on streaming platforms.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/video/biggest-music-business-stories-2026-on-the-record/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a9c8122ad9f38bd48669b71c552e295b29a39f7299c4d227dc38dbc68dc40fcc",
+      "headline_ne": "बिलबोर्डले पोडकास्टमा सन् २०२६ का प्रमुख संगीत उद्योगका प्रवृत्तिहरू छलफल गर्‍यो",
+      "summary_ne": "होस्ट क्रिस्टिन रोबिन्सन र बिलबोर्डका सहकर्मीहरूले एक विशेष पोडकास्ट एपिसोडमा सन् २०२६ का प्रमुख संगीत व्यापारका कथाहरू समीक्षा गरेका छन्। छलफलमा अधिग्रहणहरू, शीर्ष स्थानमा रहेका टुरहरू, र स्ट्रिमिंग प्लेटफर्महरूमा एआई संगीतको वृद्धिलाई समेटिएको छ।",
+      "source_title": "Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "8f96360be2287a04fff910ed5f18e72c97a25a7ba1f7d0d49487b811e1f5a21f",
       "created_at": "2026-12-14T14:42:42.118063+00:00",
@@ -2432,23 +2448,6 @@
       "headline_ne": "शिक्षा मन्त्रीद्वारा डा. केसीलाई अनशन अन्त्य गर्न आग्रह",
       "summary_ne": "काठमाडौँ: शिक्षा तथा खेलकुद मन्त्री सस्मित पोखरेलले चिकित्सा शिक्षामा सुधारको माग गर्दै बर्दिवासमा आमरण अनशनरत डा. गोविन्द केसीलाई आफ्नो अनशन तोड्न र त्यसको सट्टा संवाद तथा सहकार्यको बाटो अपनाउन आग्रह गर्नुभएको छ। एक विद्यार्थी नेताको…",
       "hot_since": "2026-12-13T01:45:20.808426+00:00"
-    },
-    {
-      "id": "128c32fd0736da45e533404d39a304391ec7b86adc7e93132c57506d9569d8bf",
-      "created_at": "2026-12-13T01:25:21.725200+00:00",
-      "category": "gaming",
-      "headline": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
-      "summary": "To quote Captain Picard: \"Things are only impossible until they're not.\"",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/for_all_mankind_unit_photo_10904.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=128c32fd0736da45e533404d39a304391ec7b86adc7e93132c57506d9569d8bf",
-      "source_title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-13T01:25:21.725200+00:00",
-      "headline_ne": "एप्पलको ५ भागको शृङ्खलाका कारण 'स्टार ट्रेक' अब टेलिभिजनको सर्वोत्कृष्ट अन्तरिक्ष अन्वेषण साइ-फाइ रहेन",
-      "summary_ne": "च्याप्टर पिकार्डको भनाइ उद्धृत गर्नुपर्दा: \"कुनै पनि कुरा असम्भव हुँदैन, जबसम्म त्यो असम्भव नै रहन्छ।\""
     }
   ]
 }

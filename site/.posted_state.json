@@ -4031,10 +4031,10 @@
     "b4ae6249d193d7871fef231e03cfee73e75712cdd05dfe7d52a658509828c757",
     "a0de1f114e682724f91c0d76d0e66363ee19a92dbb12a9cf4cc11746c63a48d3",
     "ff427413515f38ed5b87b28de05bdc63084e9a318d21b8ec83ecafaca6b02be5",
-    "8f96360be2287a04fff910ed5f18e72c97a25a7ba1f7d0d49487b811e1f5a21f"
+    "8f96360be2287a04fff910ed5f18e72c97a25a7ba1f7d0d49487b811e1f5a21f",
+    "a9c8122ad9f38bd48669b71c552e295b29a39f7299c4d227dc38dbc68dc40fcc"
   ],
   "titles": [
-    "SpaceX-inspired heat pump startup raises $320M to cool data centers",
     "How to start the Silksong Sea of Sorrow DLC",
     "Android Auto’s big redesign is starting to roll out",
     "J.K. Rowling Will Not Attend ‘Harry Potter’ Series World Premiere in London",
@@ -4333,7 +4333,8 @@
     "Coincidence? Yeah, Right — Kansas City Chiefs Celebrate Travis Kelce’s Magic No. 13 Career Milestone on Taylor Swift’s Bday",
     "Opposition parties submit petition to President to convene Federal Parliament session",
     "Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration",
-    "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think"
+    "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
+    "Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record"
   ],
   "daily": {
     "2026-12-14": {
@@ -4342,13 +4343,13 @@
       "nepal": 14,
       "business": 4,
       "tech": 5,
-      "music": 10,
+      "music": 11,
       "science": 9,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 131
+    "calls": 132
   }
 }
