@@ -4010,11 +4010,11 @@
     "e5e40d3defefcfd7c91a0ad7360ba8c302192968b8c5a1145ea44bd9927ed13d",
     "62931daa78bd72a2985952529d531f5ce054bccaaa924a31204f0e3359c4dbc5",
     "e662d7905e2da9ae3953e794e156d2518afcde428564099996cb698fe60ecb12",
-    "9325053117672ade4f7ee7b21272cde0ea63e2424621bd9db821187d6087f52e"
+    "9325053117672ade4f7ee7b21272cde0ea63e2424621bd9db821187d6087f52e",
+    "f2d1ae4f6e22b00b787c22e122e1079015545260bcf9ea65e5dd2a094299a0cf",
+    "cb72bf7eb656a5920fd0be6cf681074a23ef0641dde92530e629a02d0e8c1d8b"
   ],
   "titles": [
-    "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
-    "JoJo Siwa Tells Internet to Can the ‘Timeline’ Talk While Discussing Chris Hughes Breakup For the First Time: ‘Go On About Your Day’",
     "Whoops We All Relied on Microsoft and Got Burned Again",
     "Finance Minister Wagle urges EPF to channel investments into productive sectors",
     "Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations",
@@ -4312,7 +4312,9 @@
     "AI vultures devour remains of bankrupt companies and feast on employee data",
     "President Paudel issues Ordinance to Amend Forest and Environment Laws",
     "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
-    "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)"
+    "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)",
+    "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
+    "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame"
   ],
   "daily": {
     "2026-12-14": {
@@ -4321,13 +4323,13 @@
       "nepal": 12,
       "business": 3,
       "tech": 5,
-      "music": 4,
+      "music": 6,
       "science": 8,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 116
+    "calls": 117
   }
 }

@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-14T12:15:28.980109+00:00",
+  "updated": "2026-12-14T13:03:13.354300+00:00",
   "posts": [
+    {
+      "id": "cb72bf7eb656a5920fd0be6cf681074a23ef0641dde92530e629a02d0e8c1d8b",
+      "created_at": "2026-12-14T13:03:13.354300+00:00",
+      "category": "music",
+      "headline": "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
+      "summary": "Dave Grohl, Jon Platt & William \"Mickey\" Stevenson were on hand to honor these songwriting greats.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cb72bf7eb656a5920fd0be6cf681074a23ef0641dde92530e629a02d0e8c1d8b",
+      "source_title": "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f2d1ae4f6e22b00b787c22e122e1079015545260bcf9ea65e5dd2a094299a0cf",
+      "created_at": "2026-12-14T13:03:13.352824+00:00",
+      "category": "music",
+      "headline": "Entertainment Law Initiative to Honor Attorney Louise C. West in 2027",
+      "summary": "Attorney Louise C. West will be honored at the 2027 Entertainment Law Initiative event. The Grammy Week event is scheduled for Friday, February 5, two days before the Grammy Awards.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f2d1ae4f6e22b00b787c22e122e1079015545260bcf9ea65e5dd2a094299a0cf",
+      "headline_ne": "सन् २०२७ को इन्टरटेनमेन्ट ल इनिसिएटिभ कार्यक्रममा एड्भोकेट लुई सी. वेस्ट सम्मानित हुने",
+      "summary_ne": "एड्भोकेट लुई सी. वेस्टलाई सन् २०२७ को इन्टरटेनमेन्ट ल इनिसिएटिभ कार्यक्रममा सम्मानित गरिने भएको छ। ग्राममी सप्ताहको यो कार्यक्रम ग्राममी अवार्डको दुई दिनअघि फेब्रुअरी ५ शुक्रबारका दिन हुनेछ।",
+      "source_title": "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "62931daa78bd72a2985952529d531f5ce054bccaaa924a31204f0e3359c4dbc5",
       "created_at": "2026-12-14T12:15:28.980109+00:00",
@@ -2422,38 +2452,6 @@
       "hot": false,
       "headline_ne": "पोस्ट मेलोनले आफ्नो नयाँ ‘नर्ड’ भिडियो गेम, Etsy द्वारा प्रतिबन्धित भएको र १० लाख डलरमा कुन ‘स्टार वार्स’ म्याजिक: द ग्यादरिङ कार्ड खरिद गर्ने भन्ने बारेमा खुलाए",
       "summary_ne": "पोस्ट मेलोन एक स्वघोषित 'विशाल नर्ड' हुन्, जसले आफ्नो डेक-बिल्डिङ रणनीति भिडियो गेम बनाएर टेबलटप सङ्कलनयोग्य कार्ड गेमप्रतिको प्रेमलाई नयाँ उचाइमा पुऱ्याउने निर्णय गरेका छन्। बिहीबार, मेलोन (वास्तविक नाम अस्टिन पोस्ट) ले २०२६ को गेम अवार्ड्सको मञ्चमा..."
-    },
-    {
-      "id": "07befc16a592e25b76a2ec67e69c2bdfff7e2c64622769560d2d8831e7fd71aa",
-      "created_at": "2026-12-12T21:50:22.370234+00:00",
-      "category": "gaming",
-      "headline": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
-      "summary": "While confidence in the brand remains strong, employee optimism with the higher ups is sinking and their sense of belonging at the company has tanked",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168",
-      "image": "https://kotaku.com/app/uploads/2026/02/Asha-Sharma-Matt-Booty-crop-1280x720.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=07befc16a592e25b76a2ec67e69c2bdfff7e2c64622769560d2d8831e7fd71aa",
-      "source_title": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "आन्तरिक सर्भेक्षणको चुहिएको नतिजा: एक्सबक्सका कर्मचारीहरूमा नेतृत्वप्रति विश्वास घट्दै",
-      "summary_ne": "ब्रान्डप्रतिको विश्वास बलियो रहे पनि उच्च अधिकारीहरूप्रति कर्मचारीहरूको आशावादी सोच खस्कँदै गएको छ र कम्पनीमा उनीहरूको अपनापनको भावनामा भारी गिरावट आएको छ।"
-    },
-    {
-      "id": "7dc23541b0b6a13801bbeafd3da2d7bf0e5a16065478dc45aa35cba4ae83fe7d",
-      "created_at": "2026-12-12T21:10:24.974975+00:00",
-      "category": "music",
-      "headline": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
-      "summary": "New York politicians called for cancelation of rapper's Sony Hall show on Dec. 14 following Banks' \"dehumanizing comments\" about \"Jacky\" Liang",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2210535982.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7dc23541b0b6a13801bbeafd3da2d7bf0e5a16065478dc45aa35cba4ae83fe7d",
-      "source_title": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "सबवे आक्रमणमा मारिएका व्यक्तिविरुद्ध जातिवादी टिप्पणी गरेपछि एजेलिया बैंकको कन्सर्ट ‘स्थगन’",
-      "summary_ne": "बैंकले ‘ज्याकी’ लियाङविरुद्ध दिएको ‘अमानवीय टिप्पणी’ पछि डिसेम्बर १४ मा हुने सोनी हलको कन्सर्ट रद्द गर्न न्यूयोर्कका राजनीतिज्ञहरूले माग गरेका थिए।"
     }
   ]
 }
