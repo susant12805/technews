@@ -3927,10 +3927,11 @@
     "0e001d0b0e7262dfbd588d96530a06ac2eb886605e99ccb2ee42435afad1a469",
     "76fc128d25df647774e269e09f10a30fb8b2a423c7bb867c26bb48050f6b3d69",
     "91ba5e2f58a52e7ada716a78607ae497579824edbbae681cc52bf94938dc707a",
-    "a048f57672acc8d3d9df80417e6e8cd50fa9352ae9b4434d1ffc28bb7f2e3c98"
+    "a048f57672acc8d3d9df80417e6e8cd50fa9352ae9b4434d1ffc28bb7f2e3c98",
+    "a5c9189b98422f60221a120120848ea22c310a9f32d2b764c47adec7f2eca158",
+    "99128cf524f7a31b265ebb2850ac16db62ed17e1dbe72af70efe5cd8d04dc3b7"
   ],
   "titles": [
-    "FromSoftware Reveals ‘Largest’ Armored Core Ever With Co-Op In A Trailer That Goes So Hard",
     "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’",
     "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
     "Nepal and Australia discuss ways to strengthen bilateral cooperation",
@@ -4229,7 +4230,8 @@
     "Azealia Banks NYC Concert Canceled After Backlash Over Rapper’s Racist Remarks About Jacky Liang",
     "Bibaha Panchami being observed today",
     "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
-    "Google Fi adds Verizon as a second 5G network"
+    "Google Fi adds Verizon as a second 5G network",
+    "I’m leaving Canonical and planning to support open source software in Namibia"
   ],
   "daily": {
     "2026-12-14": {
@@ -4237,11 +4239,11 @@
       "gaming": 4,
       "nepal": 4,
       "business": 2,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 39
+    "calls": 40
   }
 }

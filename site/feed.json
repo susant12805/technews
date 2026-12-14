@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-14T03:15:29.807788+00:00",
+  "updated": "2026-12-14T03:45:28.811240+00:00",
   "posts": [
+    {
+      "id": "a5c9189b98422f60221a120120848ea22c310a9f32d2b764c47adec7f2eca158",
+      "created_at": "2026-12-14T03:45:28.811240+00:00",
+      "category": "tech",
+      "headline": "Canonical Employee Announces Departure to Support Open Source in Namibia",
+      "summary": "एक व्यक्तίले नामिबियामा ओपन सोर्स सफ्टवेयरलाई सहयोग गर्ने योजनासहित क्यामोनिकल छोड्ने घोषणा गरेका छन्। यससम्बन्धी थप विवरण ह्याकर न्युजमा साझा गरिएको व्यक्तिगत ब्लग पोस्टमार्फत आएको हो।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://vurt.org/articles/leaving-canonical/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a5c9189b98422f60221a120120848ea22c310a9f32d2b764c47adec7f2eca158",
+      "source_title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-14T03:45:28.811240+00:00"
+    },
     {
       "id": "a048f57672acc8d3d9df80417e6e8cd50fa9352ae9b4434d1ffc28bb7f2e3c98",
       "created_at": "2026-12-14T03:15:29.807788+00:00",
@@ -2442,22 +2457,6 @@
       "hot": false,
       "headline_ne": "गम्भीरतापूर्वक लिइनका लागि द गेम अवार्ड्सले गर्नुपर्ने ७ वटा प्रमुख परिवर्तनहरू",
       "summary_ne": "द गेम अवार्ड्स लगभग एउटा गम्भीर अवार्ड शो भइसकेको छ, तर यसले यी सुधारहरू गरेर विश्वसनीयता बढाउन र अन्योल हटाउनुपर्छ।"
-    },
-    {
-      "id": "9bdee9af7fa3eb535b4cb758dbddd8a0352f31aec72c1c65a0c9333c0f6e3c87",
-      "created_at": "2026-12-12T12:15:35.598911+00:00",
-      "category": "nepal",
-      "headline": "RPP's Eighth General Convention Begins in Kathmandu",
-      "summary": "The Rastriya Prajatantra Party has started its eighth central general convention at Khulamanch in Kathmandu. The event features the slogan 'New Energy, New Direction and New Journey' and has gathered around 4,200 delegates nationwide.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/12/579025/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/RPP_-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9bdee9af7fa3eb535b4cb758dbddd8a0352f31aec72c1c65a0c9333c0f6e3c87",
-      "headline_ne": "राप्रपाको आठौँ महाधिवेशन काठमाडौंमा सुरु",
-      "summary_ne": "राष्ट्रिय प्रजातन्त्र पार्टीको आठौँ केन्द्रीय महाधिवेशन काठमाडौंको खुलामञ्चमा सुरु भएको छ। 'नयाँ ऊर्जा, नयाँ दिशा र नयाँ यात्रा' नारासहित आयोजित यस महाधिवेशनमा देशैभरबाट करिब ४,२०० प्रतिनिधिहरू सहभागी भएका छन्।",
-      "source_title": "RPP’s eighth General Convention begins in Kathmandu",
-      "trend": 2,
-      "hot": false
     }
   ]
 }
