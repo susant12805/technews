@@ -3996,12 +3996,14 @@
     "66bf6df2dd410a2330897b84e13ac7336713ac052a1316f2656ec7ae43c42059",
     "feab8b436c4e09dd0f18240990d5aa572c56c282247e2b0f75b5d0d366ac2d46",
     "62830d5f661f5fa09e2edc4b7576c36114c641d85c48d5df0fd26104aa1a2c16",
-    "17c181c6286ee3ace6e5f1bb155f8995935136f5cea880b5269ea08ee048e31b"
+    "17c181c6286ee3ace6e5f1bb155f8995935136f5cea880b5269ea08ee048e31b",
+    "7085eee51123fdac67dd88739d0c05ac5e789cce75c78db903442673054ff667",
+    "a4cd47f53ff6ae201d17802c8cac1e74ecadb277cac489f372cfb5439fb87846",
+    "821c206f0b99e322e44a48f29e08e0155ee545636cd0ba94e83eadb3f6d8b347",
+    "b58592ba18e8b2b2bdb865f78c411f946019600c0f8f2c391f39d563403c5f87",
+    "7ac61742127543fdb1fd0a4369c00939bf1848739689ee4d1e46522c6650a612"
   ],
   "titles": [
-    "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "Nepal Bar insists on guarantee of human rights in AI use",
-    "MrBeast Sparks Backlash in Italy for Filming ‘Beast Games’ in Rome’s Colosseum",
     "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
     "Curve Ball Pitch Interactive",
     "The Simpsons: Hit and Run: Watch the Trailer for the 2003 Video Game Remaster",
@@ -4298,7 +4300,10 @@
     "Tanahun bus accident death toll rises to five",
     "‘Capturing Bigfoot’ Film Getting UK Release With Sky",
     "3 Incredible Series to Binge Watch on Netflix This Week (December 14 - 18)",
-    "Australia’s week of cyber chaos is a taste of things to come"
+    "Australia’s week of cyber chaos is a taste of things to come",
+    "Kim Stanley Robinson imagines Antarctica in 2033",
+    "Kim Stanley Robinson on Antarctica’s crucial role this century",
+    "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video"
   ],
   "daily": {
     "2026-12-14": {
@@ -4307,13 +4312,13 @@
       "nepal": 11,
       "business": 3,
       "tech": 4,
-      "music": 3,
-      "science": 6,
+      "music": 4,
+      "science": 8,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 108
+    "calls": 109
   }
 }
