@@ -4057,10 +4057,10 @@
     "f2a95558b9d8ed8d43ab445d88cbd0ede458968d2da8756c3ed4d7ce32c1ece5",
     "fa60f9f4f9c1f1849beb7fbc19c9c2c406522e50dd5d3e6d0f6dad2a9d4ac190",
     "e8ebb3c86fff524983b239c2b7b951418d4465212c9124d8cdc5c1344a3f8c17",
-    "0a624596bb73c28aaa57dc9072a41128852abb25634503d266bccb24fee94043"
+    "0a624596bb73c28aaa57dc9072a41128852abb25634503d266bccb24fee94043",
+    "bf6f23027ebccfd8936d4899ae7c3aec84f9a9bbf308e936a6606bce0127068a"
   ],
   "titles": [
-    "Netflix to Broadcast 2030 and 2034 FIFA World Cups",
     "Power supply to be disrupted in parts of Kathmandu and Lalitpur on Saturday",
     "Geoff Keighley Made The Right Call Not To Feature Muppets At The Game Awards This Year",
     "Basic Object Motion",
@@ -4359,7 +4359,8 @@
     "OpenAI reveals mathematical proof that was thought to be decades away",
     "Earth, Wind & Fire Announce Summer 2027 US Tour",
     "Trade wars, real wars and the economics of the G20",
-    "13 fiendishly difficult scientific riddles to test your mind"
+    "13 fiendishly difficult scientific riddles to test your mind",
+    "Iron deficiency affects nearly half of women of reproductive age in the US"
   ],
   "daily": {
     "2026-12-14": {
@@ -4369,12 +4370,12 @@
       "business": 5,
       "tech": 8,
       "music": 15,
-      "science": 13,
+      "science": 14,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 142
+    "calls": 143
   }
 }
