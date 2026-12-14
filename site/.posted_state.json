@@ -3958,12 +3958,14 @@
     "9a48ebaa74daa8324478486b992437626abf7036cc8d8fb3a68d04f553f16cfa",
     "b68d8827fe1f5e08244183a8dab6d3589de4cb189112db3191d7672c0401e3d5",
     "c6018547f986bddee3203ea8a5971b2bb4c403be1b4b9a68fd49d38ab10e3148",
-    "1bddc35f54135461cea9192149c391c7a46e8ea9681aa9ad58ab52dc6af7894f"
+    "1bddc35f54135461cea9192149c391c7a46e8ea9681aa9ad58ab52dc6af7894f",
+    "01af6ee434ca9e428ed5336202f2311097875a07ef07005e9cf695971fc93b1e",
+    "5d31c922fae3f9bc7d4f4626708af6d09bbfef36418e9f4d114c3836564596d7",
+    "e9f30e45d0697555f597de8dd81cfea3314cd16ec3ad5f9e27455e53148416a1",
+    "079f2de1e8fb56b7e91e71ab5a0ecc003ffac8ff2579aca2f76823ac0b35e7ec",
+    "cd5d99ae7809aa3e69cc834677b370cef175bf752a50f142eb45bb5828b9ed08"
   ],
   "titles": [
-    "Paolo Sorrentino Back In Business At Netflix With Series Adaptation Of ‘Everybody’s Right’",
-    "Nepal improves Global Hunger Index standings",
-    "Nic Cage’s Unnerving 'Silence of the Lambs' Riff Officially Arrives on Netflix",
     "Justice Release Grand Theft Auto VI Original Score Album with The Weeknd & Djo: Stream",
     "The passport data of world leaders was exposed by flaws in border systems",
     "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
@@ -4260,13 +4262,16 @@
     "Meta’s Instagram, Facebook, WhatsApp down for thousands of users",
     "Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month",
     "Pokémon Horizons Officially Returns to Netflix in 2027",
-    "Could liquid flow batteries solve the energy storage crunch?"
+    "Could liquid flow batteries solve the energy storage crunch?",
+    "Deuba faction to pursue legal and political battle for Nepali Congress’ official status",
+    "BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham",
+    "10 X-Men Movie Scenes That Are 10/10 Masterpieces"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 7,
-      "gaming": 7,
-      "nepal": 7,
+      "entertainment": 8,
+      "gaming": 8,
+      "nepal": 8,
       "business": 3,
       "tech": 3,
       "music": 3,
@@ -4275,6 +4280,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 70
+    "calls": 71
   }
 }
