@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-14T18:06:42.011143+00:00",
+  "updated": "2026-12-14T18:10:38.259548+00:00",
   "posts": [
+    {
+      "id": "732acdc835b4a05abed0b1ae440f5df4bfe67912eec369e7b0749bef5701b235",
+      "created_at": "2026-12-14T18:10:38.259548+00:00",
+      "category": "entertainment",
+      "headline": "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
+      "summary": "Lionsgate has acquired the book project “Pretend” by Temple Fury. Paul Feig is attached to produce and direct the feature with “Obsession” breakout Inde Navarrette signed on to star and produce. The logline for the project — which Temple Fury brought directly to Feig and his…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/news/inde-navarrette-pretend-lionsgate-paul-feig-1236974022/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/inde-navarrette-paul-feig.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=732acdc835b4a05abed0b1ae440f5df4bfe67912eec369e7b0749bef5701b235",
+      "source_title": "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-14T18:10:38.259548+00:00"
+    },
     {
       "id": "017143eb5312d28e29af4e049b6ec19c3b57797919285875292d8f7b57d8bb4d",
       "created_at": "2026-12-14T18:06:42.011143+00:00",
@@ -96,8 +111,9 @@
       "headline_ne": "जेमिनी एपमा नि:शुल्क जेमिनी एजेन्ट उपलब्ध हुन सुरु",
       "summary_ne": "जेमिनी एपमा जेमिनी एजेन्ट रोल आउट हुन थालेको छ। यो मोबाइल, वेब, म्याकओएस र विन्डोजभरि एउटै निरन्तर च्याटमा सञ्चालन हुन्छ।",
       "source_title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-14T18:10:33.699435+00:00"
     },
     {
       "id": "2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb",
@@ -2417,22 +2433,6 @@
       "source_title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "0919e6d521f12aa0eb6ee6f33f28b421b096e9726b9e10f475c3ecb615ae55aa",
-      "created_at": "2026-12-13T11:05:27.151721+00:00",
-      "category": "entertainment",
-      "headline": "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman",
-      "summary": "This weekend, the Saturday Night Live family is mourning the death of a day-one member of the NBC sketch comedy show’s crew. Saturday’s episode featured a title card in tribute to Stephen “Demo” DeMaria, the show’s carpenter and foreman since it premiered in 1975, who died at…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/snl-pays-tribute-50-year-carpenter-foreman-stephen-demaria-1237249064/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-10.01.45-PM.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0919e6d521f12aa0eb6ee6f33f28b421b096e9726b9e10f475c3ecb615ae55aa",
-      "source_title": "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘एसएनएल’ ले ५० वर्षसम्म कार्पेन्टर र फोरम्यान रहेका स्टेफेन डिमारियालाई श्रद्धाञ्जली अर्पण गर्‍यो",
-      "summary_ne": "यस सप्ताहन्त, 'स्याटरडे नाइट लाइभ' परिवारले एनबिसीको यस स्केच कमिटी शोको सुरुवाती दिनदेखिको एक सदस्यको निधनमा शोक मनाएको छ। शनिबारको एपिसोडमा शोका कार्पेन्टर र सन् १९७५ मा प्रिमियर भएदेखिका फोरम्यान स्टेफेन “डेमो” डिमारियाको स्मृतिमा एक शीर्षक कार्ड प्रस्तुत गरिएको थियो, जिनकाे..."
     }
   ]
 }
