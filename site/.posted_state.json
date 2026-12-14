@@ -3979,12 +3979,14 @@
     "6ea4020f77e6c02183c39dfd562eb7ccb00c9e160dcecf3c7489763f9c533e9a",
     "96c8d33578322aeb1cd0dec985cc7b46b6bf258b48c492f5a111135a01b25cf2",
     "55a77f533689f2359e641aeb7bda30fbf37d73b66341eb3b1df2841b87e76951",
-    "ae911d0fefd86c153a9de591dfdfbc44556948166fbfe3d4762ca2902576e0bd"
+    "ae911d0fefd86c153a9de591dfdfbc44556948166fbfe3d4762ca2902576e0bd",
+    "c3482e26909e782970a309ed60121417499e5660798fd3537bb7e0211a7f24ce",
+    "669787dfbdc0bc995fcae9284d83394e0cdf7df7cec08f3f51917cf61b09100f",
+    "caa783faa6c4fd269812c311a8c6ed9f646a177deadbb863df4d0cdf328a69ed",
+    "e02e9aaadd607a9fee681217ca0220c99a6a1ed44656bf709d00a94a5cc3bb4c",
+    "c561693dabb1a2a50a9837ca8fef4452dc3d64286dc3e7678f034f679cb4d95a"
   ],
   "titles": [
-    "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
-    "Eamonn Holmes death like losing a member of my family, says Hunniford",
-    "Mogwai Unearth Previously Unreleased Song “If Not Destroyed: True”: Stream",
     "Pretraining data can play a large role in misalignment",
     "NHS contract with Palantir to cost three times original estimate",
     "Meta’s Muse Charm is a little too cute",
@@ -4281,13 +4283,16 @@
     "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
     "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
     "The brain’s cleaning system is being boosted in innovative – and risky – ways",
-    "Will Titan be the first place humans dive in the ocean of another world?"
+    "Will Titan be the first place humans dive in the ocean of another world?",
+    "Nepal beats Canada by five wickets",
+    "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
+    "Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 9,
-      "gaming": 9,
-      "nepal": 9,
+      "entertainment": 10,
+      "gaming": 10,
+      "nepal": 10,
       "business": 3,
       "tech": 3,
       "music": 3,
@@ -4296,6 +4301,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 90
+    "calls": 91
   }
 }
