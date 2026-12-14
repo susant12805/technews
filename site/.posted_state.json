@@ -4048,14 +4048,15 @@
     "34e3f7bbc21577ad158e3541a0fad514af56c586c27dbc5075490cc1622699b9",
     "162bf5a9e2f4ab41e97dd786eae30096ab6d4f7ce563d1a4f93e56a2dce6ff82",
     "80f79616bb889479f31064aad3e7254516c67f0be6db97fb91dd69b00802f956",
-    "80f79616bb889479f31064aad3e7254516c67f0be6db97fb91dd69b00802f956"
+    "80f79616bb889479f31064aad3e7254516c67f0be6db97fb91dd69b00802f956",
+    "a12f6ecb0afb91310dc97b575e5699770449229f63fc336d985deabb92c999f6",
+    "8b249b441e584c131d9563a751b50845c89750abb1fae17f6dd2665bcef9de55",
+    "8022cd557a16198e2aea9ec2b9a2b7cc6e0cba0bed6ba81dde95bd20389b684f",
+    "9f7de87277604ad7fb201eaf2631bd68840aa16555efd75a300dd85b384a091c",
+    "7fa7a10076e465bf4534c915c1edbe822e5c507cdbb7521b75d40962c4224cd4",
+    "f2a95558b9d8ed8d43ab445d88cbd0ede458968d2da8756c3ed4d7ce32c1ece5"
   ],
   "titles": [
-    "Nepali Army cadet Suman Thapa wins two top awards at UK’s Sandhurst military academy",
-    "This is Microsoft’s new Windows 11 wallpaper",
-    "GTA 6's Jason and Lucia Dating IRL Rumors Are Getting Harder To Ignore",
-    "Over-exercising may accelerate ageing across multiple organs",
-    "Why dim software factories are the way forward",
     "A Statement from Cryptography Researchers",
     "‘Sunrise On The Reaping’ & ‘Zero A.D.: The Birth Of Christ’ Battle For No. 1; Angel Studios Pic Has Near $10M In Presales",
     "Netflix to Broadcast 2030 and 2034 FIFA World Cups",
@@ -4350,22 +4351,27 @@
     "Stack Overflow’s boss insists it isn’t dying",
     "Ed Maverick Announces Biggest Tour of His Career, Including Landmark US Dates",
     "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "\"Zombie Planets\" appear to harbor life, but that may be an illusion"
+    "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+    "Deuba faction moves to update party committee with Election Commission",
+    "Rosie O’Donnell Returns to U.S. After Ireland Move Over Trump’s Election: ‘I’m Back and I’m Staying’",
+    "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
+    "OpenAI reveals mathematical proof that was thought to be decades away",
+    "Earth, Wind & Fire Announce Summer 2027 US Tour"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 14,
-      "gaming": 14,
-      "nepal": 14,
+      "entertainment": 15,
+      "gaming": 15,
+      "nepal": 15,
       "business": 4,
       "tech": 8,
-      "music": 14,
-      "science": 11,
+      "music": 15,
+      "science": 12,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 140
+    "calls": 141
   }
 }
