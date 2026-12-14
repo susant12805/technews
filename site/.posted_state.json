@@ -3929,12 +3929,13 @@
     "91ba5e2f58a52e7ada716a78607ae497579824edbbae681cc52bf94938dc707a",
     "a048f57672acc8d3d9df80417e6e8cd50fa9352ae9b4434d1ffc28bb7f2e3c98",
     "a5c9189b98422f60221a120120848ea22c310a9f32d2b764c47adec7f2eca158",
-    "99128cf524f7a31b265ebb2850ac16db62ed17e1dbe72af70efe5cd8d04dc3b7"
+    "99128cf524f7a31b265ebb2850ac16db62ed17e1dbe72af70efe5cd8d04dc3b7",
+    "e97c3233f83431a240d659256a7563172f8b97cc6e8c082d7a70d840a614be26",
+    "a248cc01fcc3ece71e958f668d7624b2ee416cb567cd70875300f33e69f6c36d",
+    "a67bd11be0232c81f0dedda09b1317025cd7506472b7be81bf1f526aeebf70eb",
+    "b43be2fc46422f4b81d446c77a64567f823dfb8e34a370e76a9ad40b55b27482"
   ],
   "titles": [
-    "John Mayer Mourns Death of Father Richard Mayer: ‘I Miss Him Already’",
-    "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "Nepal and Australia discuss ways to strengthen bilateral cooperation",
     "GTA 6 sweeps 2027 Game Awards... and Lady Gaga makes a surprise appearance",
     "25 Years Later, Tom Cruise’s Strangest Sci-Fi Thriller Still Feels Like a Fever Dream",
     "2027 BRIT Awards: Take That to Collect Outstanding Contribution Prize, First Group to Win in More Than a Decade",
@@ -4231,19 +4232,22 @@
     "Bibaha Panchami being observed today",
     "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
     "Google Fi adds Verizon as a second 5G network",
-    "I’m leaving Canonical and planning to support open source software in Namibia"
+    "I’m leaving Canonical and planning to support open source software in Namibia",
+    "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
+    "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional”",
+    "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 4,
-      "gaming": 4,
-      "nepal": 4,
+      "entertainment": 5,
+      "gaming": 5,
+      "nepal": 5,
       "business": 2,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 40
+    "calls": 41
   }
 }
