@@ -4039,10 +4039,11 @@
     "085a977f87cda9ff0b2b0ebdd25713332965af59b96a1f6e6fe6a32f96de25d5",
     "1e05c17b65377e1f133d78058fba3dbf27211d2abede99542178aa5975d4673e",
     "2f7fed10451e483cd7d46fe391e11fb5c4ceddaa709d95f9f07231d1d44ceefb",
-    "ca49c35e5567bcc38595269dbf74956ded0cff3d835fd690b7736622850a87e8"
+    "ca49c35e5567bcc38595269dbf74956ded0cff3d835fd690b7736622850a87e8",
+    "4d2081e7300d2add14783428c90fa04668ac066a56272fe93b62e0b5ec4f660a",
+    "ae5a079d9bc196cdd02e07b719c43cb71f7ce86ec65babf8b5447b3cf1656d65"
   ],
   "titles": [
-    "Saudi Ambassador discusses health cooperation with Nepal’s Health Minister",
     "Winglets",
     "Hear Dead Man’s Bones’ New Song “Blue Light”",
     "‘From’ Wraps Filming For Fifth & Final Season",
@@ -4341,7 +4342,8 @@
     "NASA Data to Discovery Challenge",
     "Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6?",
     "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-    "Camilo on Coffee Rituals, Family & Touring | Cafecito Con"
+    "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
+    "Stack Overflow’s boss insists it isn’t dying"
   ],
   "daily": {
     "2026-12-14": {
@@ -4349,7 +4351,7 @@
       "gaming": 14,
       "nepal": 14,
       "business": 4,
-      "tech": 6,
+      "tech": 7,
       "music": 13,
       "science": 10,
       "ai": 1
@@ -4357,6 +4359,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 134
+    "calls": 135
   }
 }
