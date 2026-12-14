@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T17:05:28.916556+00:00",
+  "updated": "2026-12-14T17:10:34.676774+00:00",
   "posts": [
+    {
+      "id": "89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843",
+      "created_at": "2026-12-14T17:10:34.676774+00:00",
+      "category": "tech",
+      "headline": "Free Gemini Agent begins rolling out in the Gemini app",
+      "summary": "The Gemini Agent is rolling out in the Gemini app. It operates within a single continuous chat across mobile, web, macOS, and Windows.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843",
+      "headline_ne": "जेमिनी एपमा नि:शुल्क जेमिनी एजेन्ट उपलब्ध हुन सुरु",
+      "summary_ne": "जेमिनी एपमा जेमिनी एजेन्ट रोल आउट हुन थालेको छ। यो मोबाइल, वेब, म्याकओएस र विन्डोजभरि एउटै निरन्तर च्याटमा सञ्चालन हुन्छ।",
+      "source_title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb",
       "created_at": "2026-12-14T17:05:28.916556+00:00",
@@ -2412,22 +2428,6 @@
       "hot_since": "2026-12-13T09:50:25.279600+00:00",
       "headline_ne": "रोबर्ट डी निरोले 'एसएनएल' मोनोलगमा 'ट्याक्सी ड्राइभर' चरित्रलाई जीवन्त बनाए",
       "summary_ne": "रोबर्ट डी निरोले 'एसएनएल' मोनोलगका क्रममा आफ्नो 'ट्याक्सी ड्राइभर' चरित्रलाई विधि अभिनयमार्फत जीवन्त बनाए। यसबाहेक, भर्जन मेरी स्केचमा मिक ज्यागरले आश्चर्यजनक रूपमा अतिथि भूमिकामा देखिएका थिए।"
-    },
-    {
-      "id": "6b5d73179a09ba874c616f0c48e7c68801dd27136f98d28501e7c5e35e3a1d2f",
-      "created_at": "2026-12-13T09:05:21.843175+00:00",
-      "category": "gaming",
-      "headline": "Peanuts' Mysterious Character Morag Makes Official Debut in 2027",
-      "summary": "Charlie Brown's Peanuts pen pal Morag is finally making her official debut after 68 years. Additionally, the mobile game Snoopy Unleashed will introduce a new pen pal named Mia on Apple TV in 2027.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/snoopy-unleashed-2027-apple-tv.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6b5d73179a09ba874c616f0c48e7c68801dd27136f98d28501e7c5e35e3a1d2f",
-      "headline_ne": "पिनट्सकी रहस्यमयी पात्र मोराग ६८ वर्षपछि आधिकारिक रूपमा पदार्पण गर्दै",
-      "summary_ne": "چارली ब्राउनकी पिनट्स पेन पल मोराग ६८ वर्षपछि आधिकारिक रूपमा पदार्पण गर्दैछिन्। साथै, मोबाइल गेम स्नुपी अनलिस्टेडले सन् २०२७ मा एप्पल टिभीमा मिया नामक नयाँ पेन पललाई परिचय गराउनेछ।",
-      "source_title": "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

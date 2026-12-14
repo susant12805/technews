@@ -4068,10 +4068,11 @@
     "435c240ec7fdbf7efd49a148521a48aff248c054e2c9dc5267a9303e0e1ab39e",
     "985939bb168db5194420412eb5aa8fd79bea44ef02671e87f31746d894b87cb7",
     "81064604861f11b5a6f9a66601a7a38bce3c0653c0432198a3a7f7860d4c3bdb",
-    "2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb"
+    "2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb",
+    "cfcf886565751b0217ba5edc2191d9b8d3bc2de17d9665aed8173f70233516e3",
+    "89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843"
   ],
   "titles": [
-    "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
     "Historical Wind Tunnel Gallery",
     "‘Himalayas should be at the centre of Nepal’s overall economic development’",
     "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -4370,7 +4371,8 @@
     "WWE Founder Vince McMahon’s Sex-Trafficking Accuser Comes Forward in New Docuseries ‘Ringleader: Vince McMahon and the Dark World of Wrestling’ (EXCLUSIVE)",
     "Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out'",
     "US space, energy and patent agencies hit by new AI hacking wave, data shows",
-    "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models"
+    "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
+    "The free Gemini Agent begins rolling out in Gemini app today"
   ],
   "daily": {
     "2026-12-14": {
@@ -4378,7 +4380,7 @@
       "gaming": 16,
       "nepal": 16,
       "business": 6,
-      "tech": 9,
+      "tech": 10,
       "music": 16,
       "science": 14,
       "ai": 2
@@ -4386,6 +4388,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 151
+    "calls": 152
   }
 }
