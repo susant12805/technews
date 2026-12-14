@@ -4098,10 +4098,11 @@
     "84bda0aaef7678d92d0c5037753e9428259baaf2b0e8ccaecec91da927795ec7",
     "5410625b4f9dcddccce55f13986ae0f550c7b16b6aab3a93828994a8c4636573",
     "5fd432df070711d1bbb0ea745384d45eb0854e5c9a01e319d96197ae6c995849",
-    "e708773bc442b23b3bb1ffe163d8f47d5f4cac7d25d47986cd988a6cc60938df"
+    "e708773bc442b23b3bb1ffe163d8f47d5f4cac7d25d47986cd988a6cc60938df",
+    "b51abb30b89b27d7dfcf070b1fb81bdc053b43cbf39bc1d02ef3aa4512ad4bfb",
+    "6e19ae8d3ef87439cf93f8f57f522fa7dea37d8563bbd45518f56c1e729067d5"
   ],
   "titles": [
-    "NC President Gagan Thapa forms disciplinary committee amid parallel convention row",
     "Jensen Huang was unsure if he had security clearance. How is that possible?",
     "The Internet Reacts To The Game Awards 2026",
     "‘Today’ Intruder Who Lunged at Craig Melvin and Called Him a Racial Slur Pleads Guilty to Hate Crime, Faces Jail Time",
@@ -4400,7 +4401,8 @@
     "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
     "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
     "Case filed against 28, including former minister, over alleged fraud involving Malaysia-bound workers",
-    "Will new incentives finally force oil and gas producers to plug methane leaks?"
+    "Will new incentives finally force oil and gas producers to plug methane leaks?",
+    "Apple’s iOS 27.3 update expands Siri AI"
   ],
   "daily": {
     "2026-12-14": {
@@ -4408,7 +4410,7 @@
       "gaming": 17,
       "nepal": 17,
       "business": 6,
-      "tech": 12,
+      "tech": 13,
       "music": 17,
       "science": 16,
       "ai": 3
@@ -4416,6 +4418,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 163
+    "calls": 164
   }
 }
