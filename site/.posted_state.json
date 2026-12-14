@@ -4084,10 +4084,10 @@
     "b572d0e14b120c48a88a3d26edf286fee8aa36c0670db59ed792a02fdf478096",
     "04f0584fe796dab3050bd24151f4f69e7b50490d781b7a50e97d1b22ea152783",
     "1759a18f08ab616efbe162d46157ff8bc50cbd5bfde5a5778b5419811ec43a10",
-    "39a577b10dc0f56ea7c284311badf91b3a93a3f108b04671cd7279486744bbff"
+    "39a577b10dc0f56ea7c284311badf91b3a93a3f108b04671cd7279486744bbff",
+    "017143eb5312d28e29af4e049b6ec19c3b57797919285875292d8f7b57d8bb4d"
   ],
   "titles": [
-    "‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’",
     "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
     "Ars is looking to hire a senior AI reporter—apply if that's you!",
     "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
@@ -4386,7 +4386,8 @@
     "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
     "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
     "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-    "The Lord of the Rings: The Hunt for Gollum First Trailer: Back to Middle-earth We Go"
+    "The Lord of the Rings: The Hunt for Gollum First Trailer: Back to Middle-earth We Go",
+    "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement"
   ],
   "daily": {
     "2026-12-14": {
@@ -4394,7 +4395,7 @@
       "gaming": 16,
       "nepal": 16,
       "business": 6,
-      "tech": 11,
+      "tech": 12,
       "music": 17,
       "science": 15,
       "ai": 3
@@ -4402,6 +4403,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 159
+    "calls": 160
   }
 }
