@@ -3904,12 +3904,13 @@
     "d2174e39929b16aa6a9ee92ed481f68b770ba0b66a540a9dab93f385d803a8de",
     "c828d44feea0219d751c738b27070bc4e7b00eb1b3795839152a054531dd1d46",
     "c465110dfc78a443c8466aed5a9e0ca8b9f34efbb357b1cb7c06481507ec1594",
-    "2f05fc60eb217f966d45d83973048744a3eb048ec6eeacfe8aac8c8120b35d14"
+    "2f05fc60eb217f966d45d83973048744a3eb048ec6eeacfe8aac8c8120b35d14",
+    "b4bd4132638b1d589d681219b63c876d224a5fb5b28019fc7a163089e2c46b78",
+    "d11a6e5faab55b681074710712e4f3187b018ae776381cabd600c1d575f8d168",
+    "fb58181089fc917c39e347ef6c41cb7707938cef7513b9c2caee76da58c0c0ef",
+    "f34f03b61f4e1228d89a20bb0eee33ad179d72dfb69d91159199d2cd62312d74"
   ],
   "titles": [
-    "Justin Timberlake Details Britney Spears Breakup, Admits He “Should’ve Asked More Questions” About Janet Jackson Super Bowl Fallout in Docuseries",
-    "IMF approves $105 million emergency financing for Nepal after floods",
-    "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
     "Janet Jackson Will Talk About the 2004 Super Bowl Performance in New Justin Timberlake Documentary",
     "Twin Cyclones, Opposite Spin",
     "Spectacular Geminid meteor shower will peak in intensity this weekend",
@@ -4206,22 +4207,20 @@
     "‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update",
     "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
     "Dr Shashank assumes leadership of Deuba faction of NC",
-    "Next year, Apple could launch smart glasses and so many iPhones"
+    "Next year, Apple could launch smart glasses and so many iPhones",
+    "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater",
+    "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
+    "Conservationists warn fish farming could threaten birdlife at Badhaiya Lake"
   ],
   "daily": {
-    "2026-12-13": {
-      "entertainment": 20,
-      "gaming": 20,
-      "nepal": 20,
-      "music": 13,
-      "tech": 4,
-      "business": 4,
-      "science": 3,
-      "ai": 3
+    "2026-12-14": {
+      "entertainment": 1,
+      "gaming": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-13",
-    "calls": 200
+    "date": "2026-12-14",
+    "calls": 7
   }
 }
