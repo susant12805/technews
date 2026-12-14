@@ -3994,10 +3994,10 @@
     "4e7fc67b245c86839bc86c357f16c3ca5ac403eb5d2199cf60fccf79c52f7af5",
     "4c8975849b984587c9039f7f783b00e3a291b7225d7cd1c76728c6f8c334316a",
     "66bf6df2dd410a2330897b84e13ac7336713ac052a1316f2656ec7ae43c42059",
-    "feab8b436c4e09dd0f18240990d5aa572c56c282247e2b0f75b5d0d366ac2d46"
+    "feab8b436c4e09dd0f18240990d5aa572c56c282247e2b0f75b5d0d366ac2d46",
+    "62830d5f661f5fa09e2edc4b7576c36114c641d85c48d5df0fd26104aa1a2c16"
   ],
   "titles": [
-    "Kite Balance and Stability",
     "Oil price falls to lowest since August on US-Iran war peace hopes",
     "Nepal Bar insists on guarantee of human rights in AI use",
     "MrBeast Sparks Backlash in Italy for Filming ‘Beast Games’ in Rome’s Colosseum",
@@ -4296,7 +4296,8 @@
     "Xbox walks back profanity suspensions over GTA 6 achievement",
     "Tanahun bus accident death toll rises to five",
     "‘Capturing Bigfoot’ Film Getting UK Release With Sky",
-    "3 Incredible Series to Binge Watch on Netflix This Week (December 14 - 18)"
+    "3 Incredible Series to Binge Watch on Netflix This Week (December 14 - 18)",
+    "Australia’s week of cyber chaos is a taste of things to come"
   ],
   "daily": {
     "2026-12-14": {
@@ -4306,12 +4307,12 @@
       "business": 3,
       "tech": 4,
       "music": 3,
-      "science": 5,
+      "science": 6,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 102
+    "calls": 103
   }
 }

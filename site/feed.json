@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T11:05:34.240337+00:00",
+  "updated": "2026-12-14T11:15:28.271399+00:00",
   "posts": [
+    {
+      "id": "62830d5f661f5fa09e2edc4b7576c36114c641d85c48d5df0fd26104aa1a2c16",
+      "created_at": "2026-12-14T11:15:28.271399+00:00",
+      "category": "science",
+      "headline": "Australia Cyberattacks Show Vulnerability to AI-Aided Criminals",
+      "summary": "Recent cyberattacks targeting major Australian organizations highlight widespread vulnerabilities to criminals using artificial intelligence. The affected entities include a major bank, the national postal service, government agencies, and the country's largest food retailer.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604188-australias-week-of-cyber-chaos-is-a-taste-of-things-to-come/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324208772.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=62830d5f661f5fa09e2edc4b7576c36114c641d85c48d5df0fd26104aa1a2c16",
+      "headline_ne": "अष्ट्रेलियामा साइबर आक्रमणले एआईको प्रयोग गर्ने अपराधीहरूप्रतिको कमजोरी देखाएको छ",
+      "summary_ne": "अष्ट्रेलियाका ठूला संस्थाहरूलाई लक्षित गरी हालै गरिएका साइबर आक्रमणहरूले कृत्रिम बौद्धिकता प्रयोग गर्ने अपराधीहरूप्रतिको व्यापक कमजोरीलाई उजागर गरेका छन्। प्रभावित संस्थाहरूमा एउटा प्रमुख बैंक, राष्ट्रिय हुलाक सेवा, सरकारी निकायहरू र देशको सबैभन्दा ठूलो खाद्य खुद्रा बिक्रेता समावेश छन्।",
+      "source_title": "Australia’s week of cyber chaos is a taste of things to come",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "feab8b436c4e09dd0f18240990d5aa572c56c282247e2b0f75b5d0d366ac2d46",
       "created_at": "2026-12-14T11:05:34.240337+00:00",
@@ -2437,22 +2453,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-12T19:40:29.171951+00:00"
-    },
-    {
-      "id": "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33",
-      "created_at": "2026-12-12T19:25:21.876637+00:00",
-      "category": "nepal",
-      "headline": "Korala border blanketed in snow as severe cold intensifies",
-      "summary": "MUSTANG: Snowfall has begun in the Nepal-China North Korala border area, increasing the cold and raising concerns over possible disruptions to cross-border trade and transportation. According to the Armed Police Border Outpost (BOP), snowfall began at 1:00 pm today in the…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/12/579049/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Snow-Korala-e1797076257256-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33",
-      "source_title": "Korala border blanketed in snow as severe cold intensifies",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कोराला सीमाक्षेत्रमा हिमपात, अत्यधिक चिसो बढ्यो",
-      "summary_ne": "मुस्ताङ: नेपाल-चीनको उत्तरी कोराला सीमाक्षेत्रमा हिमपात सुरु भएको छ। यसले चिसो बढाउनुका साथै सीमापार व्यापार र यातायात अवरुद्ध हुने सम्भावनाप्रति चिन्ता बढाएको छ। सशस्त्र प्रहरीको बोर्डर आउटपोस्ट (बीओपी) का अनुसार आज दिउँसो १:०० बजेदेखि हिमपात सुरु भएको हो..."
     }
   ]
 }
