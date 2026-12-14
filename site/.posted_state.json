@@ -4075,10 +4075,10 @@
     "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
     "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
     "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
-    "ef3bb4821cbc4e7be79019f77782165cc2ed41282b08f3b6f76d6a6c6c617bec"
+    "ef3bb4821cbc4e7be79019f77782165cc2ed41282b08f3b6f76d6a6c6c617bec",
+    "a8f9f6b7470cac8adbd50b470e10024a120930b2c96fdc0469f7cccfdbe2d40a"
   ],
   "titles": [
-    "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "Ryanair reports data breach, affecting half a million passengers",
     "‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’",
     "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
@@ -4377,7 +4377,8 @@
     "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
     "The free Gemini Agent begins rolling out in Gemini app today",
     "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "Monkeys solve the \"knapsack problem\" using approaches like algorithms"
+    "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+    "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri"
   ],
   "daily": {
     "2026-12-14": {
@@ -4385,7 +4386,7 @@
       "gaming": 16,
       "nepal": 16,
       "business": 6,
-      "tech": 10,
+      "tech": 11,
       "music": 16,
       "science": 15,
       "ai": 3
@@ -4393,6 +4394,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 155
+    "calls": 156
   }
 }
