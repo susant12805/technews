@@ -12,10 +12,11 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=69780eba1cd6f4cb0820e82e4141bba409cf707978b94bac6d86589849c87b3a",
       "source_title": "Coincidence? Yeah, Right — Kansas City Chiefs Celebrate Travis Kelce’s Magic No. 13 Career Milestone on Taylor Swift’s Bday",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "संयोग? कदापि होइन — कन्सास सिटी चिफ्सले टेलर स्विफ्टको जन्मदिनमा ट्राभिस केल्सेको जादुई १३औँ क्यारियर माइलस्टोन मनाए",
-      "summary_ne": "१३ स्विफ्टको जादुई नम्बर हो भन्ने कुरा उनीहरूलाई पक्कै पनि थाहा छ, हैन त?"
+      "summary_ne": "१३ स्विफ्टको जादुई नम्बर हो भन्ने कुरा उनीहरूलाई पक्कै पनि थाहा छ, हैन त?",
+      "hot_since": "2026-12-14T14:30:27.773978+00:00"
     },
     {
       "id": "82c42bc7162ae22420c4642e5d2fca7f1c72d997738e8f85d289b4b47e553db5",
@@ -45,7 +46,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=223763b1f7cc1d2b5373df56532da3103910ac95e906514a21317725adcd6141",
       "source_title": "Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "मासाचुसेट्सको टिकट सुधार ऐनलाई बिली एलिस, ओलिभिया रोड्रिगो र चापेल रोआनको पनि समर्थन",
+      "summary_ne": "'द ग्रेट डिभाइड ऐन' नोआ काहानको एल्बमको नामबाट राखिएको हो, जो यो कानुनलाई समर्थन गर्ने पहिलो कलाकारहरूमध्ये एक हुन्।"
     },
     {
       "id": "3a28ea5cbadf6a7e6d07d881b408fca0a00c6ddc143fb60c4afcf44a85dc7471",
