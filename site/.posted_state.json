@@ -4137,13 +4137,14 @@
     "aae3732dee38df88d6c97662deaf763f8c76e864e93ffffcdb5eb9816f4d0fc7",
     "4d9d358f842ec7481852c3990282433e4ebf50ffe1b90550e2439e1f71d4781f",
     "1ec34529822cf97f1392bd6a49df0c4088f85306cc3d621b87dd11b7c07f017c",
-    "b6a255bfb01ce6edc4fb2a8c552b451975e1cc011f688ec3276c02448f1c09fb"
+    "b6a255bfb01ce6edc4fb2a8c552b451975e1cc011f688ec3276c02448f1c09fb",
+    "5b12893fc368e22730a98c38831ce2ae9d375bcf2492838a72cac1a9a36d56ca",
+    "ef3c6641fa221607b9364966224a444f859eb7cab552830962eb852224aeee00",
+    "bb4df2daf37d4a29c262de59a397d16dc392589287d68fee541410e0ac6e811f",
+    "ae816c90abae80f276ee707bbc7d5ea6c3123fae660095f8e8b6bbabccb24f4f",
+    "e6883344fb6b568b92bc19dd0083a7a3d7c4930d6b03d476dcf9ce890c90816f"
   ],
   "titles": [
-    "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-    "Foreign currency exchange rates fixed for today",
-    "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season",
-    "7 Things We Learned From Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Documentary",
     "Clair Obscur: Expedition 33 Fan Just Discovered Something Wild Hidden In A New Teaser",
     "Aircraft Translations",
     "Pokémon Go December Community Weekend 2026 event guide",
@@ -4439,22 +4440,26 @@
     "Microsoft cloud reliability woes continue with 11-hour Azure outage",
     "Skydive",
     "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
-    "Service Degradation on Microsoft 365"
+    "Service Degradation on Microsoft 365",
+    "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
+    "Silksong’s DLC Feels Underwhelming So Far, But Its First Boss Is A Welcome Punch In The Face",
+    "Bhotekoshi flood causes Rs 472.66 billion in damages",
+    "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "gaming": 19,
+      "nepal": 19,
       "business": 7,
       "tech": 17,
-      "music": 18,
+      "music": 19,
       "science": 18,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 180
+    "calls": 181
   }
 }
