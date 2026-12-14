@@ -4070,10 +4070,11 @@
     "81064604861f11b5a6f9a66601a7a38bce3c0653c0432198a3a7f7860d4c3bdb",
     "2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb",
     "cfcf886565751b0217ba5edc2191d9b8d3bc2de17d9665aed8173f70233516e3",
-    "89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843"
+    "89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843",
+    "7f5c74ffd83112624a845b71d906632f174c9e9c5a29d1ae4367432efd97b0b9",
+    "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a"
   ],
   "titles": [
-    "Historical Wind Tunnel Gallery",
     "‘Himalayas should be at the centre of Nepal’s overall economic development’",
     "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "Ryanair reports data breach, affecting half a million passengers",
@@ -4372,7 +4373,8 @@
     "Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out'",
     "US space, energy and patent agencies hit by new AI hacking wave, data shows",
     "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
-    "The free Gemini Agent begins rolling out in Gemini app today"
+    "The free Gemini Agent begins rolling out in Gemini app today",
+    "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
   ],
   "daily": {
     "2026-12-14": {
@@ -4383,11 +4385,11 @@
       "tech": 10,
       "music": 16,
       "science": 14,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 152
+    "calls": 153
   }
 }

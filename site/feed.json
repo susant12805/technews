@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T17:10:34.676774+00:00",
+  "updated": "2026-12-14T17:15:42.284646+00:00",
   "posts": [
+    {
+      "id": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
+      "created_at": "2026-12-14T17:15:42.284646+00:00",
+      "category": "ai",
+      "headline": "OpenAI and NORAD partner for ChatGPT holiday activities",
+      "summary": "OpenAI and NORAD have teamed up to introduce three holiday activities within ChatGPT. Users can design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
+      "headline_ne": "ओपनएआई र नोराडले च्याटजीपीटीमा ल्याए चाडपर्वका गतिविधिहरू",
+      "summary_ne": "ओपनएआई र नोराडले च्याटजीपीटीमा तीन वटा चाडपर्वका गतिविधिहरू ल्याउन सहकार्य गरेका छन्। प्रयोगकर्ताहरूले इल्फको पहिरन डिजाइन गर्न, खेलौनाको विचारलाई रङ भर्ने पानामा बदल्न वा चाडपर्वको कथा सिर्जना गर्न सक्नेछन्।",
+      "source_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843",
       "created_at": "2026-12-14T17:10:34.676774+00:00",
@@ -2411,23 +2427,6 @@
       "hot": false,
       "headline_ne": "नेपाली बजारमा सुनको मूल्य प्रतितोला ४,३०० रुपैयाँले बढ्यो",
       "summary_ne": "काठमाडौं: गएको शुक्रबार प्रतितोला ७,३०० रुपैयाँले घटेको सुनको मूल्य आज पुनः बढेको छ। आज प्रतितोला ४,३०० रुपैयाँले वृद्धि भई सुनको मूल्य २ लाख ५२ हजार ७ सय रुपैयाँ पुगेको छ। नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार शुक्रबार सुनको मूल्य प्रतितोला २ लाख ४८ हजार ४ सय रुपैयाँ रहेको थियो।"
-    },
-    {
-      "id": "12721fc25896726ce3e2967cc38b189b56bfcc94bcb94ebe6c35768467f5aa9f",
-      "created_at": "2026-12-13T09:50:25.279600+00:00",
-      "category": "entertainment",
-      "headline": "Robert De Niro Channels 'Taxi Driver' in 'SNL' Monologue",
-      "summary": "रोबर्ट डी निरोले 'एसएनएल' मोनोलगका क्रममा आफ्नो 'ट्याक्सी ड्राइभर' चरित्रलाई विधि अभिनयमार्फत जीवन्त बनाए। यसबाहेक, भर्जन मेरी स्केचमा मिक ज्यागरले आश्चर्यजनक रूपमा अतिथि भूमिकामा देखिएका थिए।",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=12721fc25896726ce3e2967cc38b189b56bfcc94bcb94ebe6c35768467f5aa9f",
-      "source_title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-13T09:50:25.279600+00:00",
-      "headline_ne": "रोबर्ट डी निरोले 'एसएनएल' मोनोलगमा 'ट्याक्सी ड्राइभर' चरित्रलाई जीवन्त बनाए",
-      "summary_ne": "रोबर्ट डी निरोले 'एसएनएल' मोनोलगका क्रममा आफ्नो 'ट्याक्सी ड्राइभर' चरित्रलाई विधि अभिनयमार्फत जीवन्त बनाए। यसबाहेक, भर्जन मेरी स्केचमा मिक ज्यागरले आश्चर्यजनक रूपमा अतिथि भूमिकामा देखिएका थिए।"
     }
   ]
 }
