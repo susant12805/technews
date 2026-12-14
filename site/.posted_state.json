@@ -4135,7 +4135,9 @@
     "64efa6ab50b4f6f0df773e8a9b04c98f7c4f1b326b8852e0c4e45dafe995f27d",
     "a4dd171da1dc7ba28bc73ec7ba432b19c63e3ffb1be01480105a2a2e5c041a76",
     "aae3732dee38df88d6c97662deaf763f8c76e864e93ffffcdb5eb9816f4d0fc7",
-    "4d9d358f842ec7481852c3990282433e4ebf50ffe1b90550e2439e1f71d4781f"
+    "4d9d358f842ec7481852c3990282433e4ebf50ffe1b90550e2439e1f71d4781f",
+    "1ec34529822cf97f1392bd6a49df0c4088f85306cc3d621b87dd11b7c07f017c",
+    "b6a255bfb01ce6edc4fb2a8c552b451975e1cc011f688ec3276c02448f1c09fb"
   ],
   "titles": [
     "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
@@ -4453,6 +4455,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 179
+    "calls": 180
   }
 }
