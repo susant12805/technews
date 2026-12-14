@@ -4012,10 +4012,10 @@
     "e662d7905e2da9ae3953e794e156d2518afcde428564099996cb698fe60ecb12",
     "9325053117672ade4f7ee7b21272cde0ea63e2424621bd9db821187d6087f52e",
     "f2d1ae4f6e22b00b787c22e122e1079015545260bcf9ea65e5dd2a094299a0cf",
-    "cb72bf7eb656a5920fd0be6cf681074a23ef0641dde92530e629a02d0e8c1d8b"
+    "cb72bf7eb656a5920fd0be6cf681074a23ef0641dde92530e629a02d0e8c1d8b",
+    "2bb322f8e9f635c79f2d3ad8cc05bb2c21546008ab01d82629630260e6f7e0fb"
   ],
   "titles": [
-    "Whoops We All Relied on Microsoft and Got Burned Again",
     "Finance Minister Wagle urges EPF to channel investments into productive sectors",
     "Lumière Awards: First Film Breakout ‘La Gradiva’ Tops Nominations",
     "Static Pressure Measurement",
@@ -4314,14 +4314,15 @@
     "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
     "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)",
     "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
-    "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame"
+    "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
+    "AJ Bell latest firm hit by suspected cyber attack"
   ],
   "daily": {
     "2026-12-14": {
       "entertainment": 12,
       "gaming": 12,
       "nepal": 12,
-      "business": 3,
+      "business": 4,
       "tech": 5,
       "music": 6,
       "science": 8,
@@ -4330,6 +4331,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 118
+    "calls": 119
   }
 }

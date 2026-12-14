@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T13:03:13.354300+00:00",
+  "updated": "2026-12-14T13:10:32.822096+00:00",
   "posts": [
+    {
+      "id": "2bb322f8e9f635c79f2d3ad8cc05bb2c21546008ab01d82629630260e6f7e0fb",
+      "created_at": "2026-12-14T13:10:32.822096+00:00",
+      "category": "business",
+      "headline": "Investment Firm AJ Bell Impacted by Suspected Cyber Attack",
+      "summary": "Investment firm AJ Bell has identified a security incident and is currently contacting customers who have been affected. The company reported being hit by the suspected cyber attack.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de3a/live/095beb40-f7bb-11f1-be2c-e9bf5c9acdce.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2bb322f8e9f635c79f2d3ad8cc05bb2c21546008ab01d82629630260e6f7e0fb",
+      "headline_ne": "लगानी फर्म एजे बेल शङ्कास्पद साइबर आक्रमणको चपेटामा",
+      "summary_ne": "लगानी फर्म एजे बेलले सुरक्षा घटना पहिचान गरेको छ र प्रभावित ग्राहकहरूसँग सम्पर्क गरिरहेको छ। कम्पनीले शङ्कास्पद साइबर आक्रमणमा परेको जानकारी दिएको छ।",
+      "source_title": "AJ Bell latest firm hit by suspected cyber attack",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cb72bf7eb656a5920fd0be6cf681074a23ef0641dde92530e629a02d0e8c1d8b",
       "created_at": "2026-12-14T13:03:13.354300+00:00",
@@ -2438,22 +2454,6 @@
       "hot": false,
       "headline_ne": "हिमालयलाई पुनर्जीवित गर्ने माध्यमका रूपमा पशुपालन",
       "summary_ne": "चरन र मौसमी रूपमा पशुपन्छीको आवतजावतले चरन क्षेत्र तथा स्थानीय बासिन्दाको जीविकोपार्जनको रक्षा गर्छ।"
-    },
-    {
-      "id": "fbdf58c02094af73afb8733c98818ca2bbd00940e31b8b824c99f9d7ba9b5367",
-      "created_at": "2026-12-12T21:50:22.372988+00:00",
-      "category": "entertainment",
-      "headline": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
-      "summary": "Post Malone is a self-proclaimed “giant nerd” who has decided to take his love for tabletop collectible card games to a whole new level by creating his own deck-building strategy video game. On Thursday, Malone (born Austin Post) took the stage at the 2026 Game Awards in Los…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/gaming/news/post-malone-magic-the-gathering-new-game-star-cards-etsy-1236973053/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Post-Malone-Game-Awards.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fbdf58c02094af73afb8733c98818ca2bbd00940e31b8b824c99f9d7ba9b5367",
-      "source_title": "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पोस्ट मेलोनले आफ्नो नयाँ ‘नर्ड’ भिडियो गेम, Etsy द्वारा प्रतिबन्धित भएको र १० लाख डलरमा कुन ‘स्टार वार्स’ म्याजिक: द ग्यादरिङ कार्ड खरिद गर्ने भन्ने बारेमा खुलाए",
-      "summary_ne": "पोस्ट मेलोन एक स्वघोषित 'विशाल नर्ड' हुन्, जसले आफ्नो डेक-बिल्डिङ रणनीति भिडियो गेम बनाएर टेबलटप सङ्कलनयोग्य कार्ड गेमप्रतिको प्रेमलाई नयाँ उचाइमा पुऱ्याउने निर्णय गरेका छन्। बिहीबार, मेलोन (वास्तविक नाम अस्टिन पोस्ट) ले २०२६ को गेम अवार्ड्सको मञ्चमा..."
     }
   ]
 }
