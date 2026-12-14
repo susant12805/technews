@@ -4127,11 +4127,12 @@
     "c97333c5aca0bcec6921a8a0f4564d98a21e2d2dab3bc39448b9e70969b7673f",
     "b260ced2f89230526ba4829d8508467bcc2a8042e2071e9b66c8c10e632d3186",
     "97181b81c82cf152efad03055a352237cab761b77b10a5b15bbe5da15697a085",
-    "e9bfa2a626fc84eba1861a87143c10ee1924c10fb38b223ca44567de3316c05b"
+    "e9bfa2a626fc84eba1861a87143c10ee1924c10fb38b223ca44567de3316c05b",
+    "d508b7de7adced7db5e681573e86236f91892b29324d53a3b6691e22e3fd8275",
+    "824f8412ad184b8ac2726b09510b38c5683f798c5bf24a88ae12f0857b1aa178",
+    "923b9952edeafd47c3b35639726ea9bb9bc57a2534c8f54c0fc799ccdeb72c0b"
   ],
   "titles": [
-    "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
-    "Aircraft Motion – Newton’s first law",
     "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
     "Foreign currency exchange rates fixed for today",
@@ -4429,7 +4430,9 @@
     "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
     "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
     "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "Microsoft cloud reliability woes continue with 11-hour Azure outage"
+    "Microsoft cloud reliability woes continue with 11-hour Azure outage",
+    "Skydive",
+    "Ancient predator with tiny arms tears up the rules of dinosaur evolution"
   ],
   "daily": {
     "2026-12-14": {
@@ -4437,9 +4440,9 @@
       "gaming": 18,
       "nepal": 18,
       "business": 7,
-      "tech": 15,
+      "tech": 16,
       "music": 18,
-      "science": 17,
+      "science": 18,
       "ai": 6
     }
   },
