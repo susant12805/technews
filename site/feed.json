@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T20:01:08.309986+00:00",
+  "updated": "2026-12-14T20:15:33.338130+00:00",
   "posts": [
+    {
+      "id": "a4dd171da1dc7ba28bc73ec7ba432b19c63e3ffb1be01480105a2a2e5c041a76",
+      "created_at": "2026-12-14T20:15:33.338130+00:00",
+      "category": "tech",
+      "headline": "Microsoft 365 Experiences Service Degradation",
+      "summary": "स्थिति पृष्ठका अनुसार माइक्रोसफ्ट ३६५ मा सेवा अवरोधका समस्या देखिएका छन्। चलिरहेको यो अवरोधबाट प्रयोगकर्ताहरू प्रभावित हुन सक्छन्।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://status.cloud.microsoft/#2026-12-14",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a4dd171da1dc7ba28bc73ec7ba432b19c63e3ffb1be01480105a2a2e5c041a76",
+      "headline_ne": "माइक्रोसफ्ट ३६५ मा सेवा अवरोध",
+      "summary_ne": "स्थिति पृष्ठका अनुसार माइक्रोसफ्ट ३६५ मा सेवा अवरोधका समस्या देखिएका छन्। चलिरहेको यो अवरोधबाट प्रयोगकर्ताहरू प्रभावित हुन सक्छन्।",
+      "source_title": "Service Degradation on Microsoft 365",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-14T20:15:33.338130+00:00"
+    },
     {
       "id": "824f8412ad184b8ac2726b09510b38c5683f798c5bf24a88ae12f0857b1aa178",
       "created_at": "2026-12-14T20:01:08.309986+00:00",
@@ -2414,22 +2431,6 @@
       "headline_ne": "एक्सटेइन्कको प्रतिस्पर्धामा बुक्सले ल्यायो पिको इ-रिडर",
       "summary_ne": "बुक्सले पिको नामक नयाँ सानो इ-रिडर सार्वजनिक गरेको छ, जुन एक्सटेइन्कका साना र सस्तो यन्त्रहरूसँग प्रतिस्पर्धा गर्न डिजाइन गरिएको हो। एन्ड्रोइडमा आधारित पाल्माभन्दा फरक, पिकोमा अध्ययनमा मात्र केन्द्रित सरल सफ्टवेयर राखिएको छ।",
       "hot_since": "2026-12-13T17:15:23.314151+00:00"
-    },
-    {
-      "id": "74924e63068700c00b6052fb2f86ed2a563bd8ed653ca2e21521e14376ad7eaf",
-      "created_at": "2026-12-13T14:40:26.599915+00:00",
-      "category": "music",
-      "headline": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
-      "summary": "\"Gerry Roslie was one of rock and roll's greatest ever vocalists,\" Primal Scream writes of influential singer beloved by Dave Grohl, the Cramps, and LCD Soundsystem",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-85096843.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=74924e63068700c00b6052fb2f86ed2a563bd8ed653ca2e21521e14376ad7eaf",
-      "source_title": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अग्रणी ग्यारेज ब्यान्ड 'द सोनिक्र्स'का प्रमुख गायक गेरी रोस्लीको ८२ वर्षको उमेरमा निधन",
-      "summary_ne": "डेभ ग्रोह्ल, द क्राम्प्स र एलसीडी साउन्डसिस्टमद्वारा अत्यधिक रुजाइएको प्रभावशाली गायक रोस्लीबारे 'प्राइमल स्क्रिम'ले लेखेको छ, 'गेरी रोस्ली रक एन्ड रोलका अहिलेसम्मकै महान् गायकहरूमध्ये एक हुनुहुन्थ्यो।'"
     }
   ]
 }

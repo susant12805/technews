@@ -4131,10 +4131,11 @@
     "d508b7de7adced7db5e681573e86236f91892b29324d53a3b6691e22e3fd8275",
     "824f8412ad184b8ac2726b09510b38c5683f798c5bf24a88ae12f0857b1aa178",
     "923b9952edeafd47c3b35639726ea9bb9bc57a2534c8f54c0fc799ccdeb72c0b",
-    "3801104492433d3449ad2e74de341dea73bc323bec1e5394d35b2f618c968de7"
+    "3801104492433d3449ad2e74de341dea73bc323bec1e5394d35b2f618c968de7",
+    "64efa6ab50b4f6f0df773e8a9b04c98f7c4f1b326b8852e0c4e45dafe995f27d",
+    "a4dd171da1dc7ba28bc73ec7ba432b19c63e3ffb1be01480105a2a2e5c041a76"
   ],
   "titles": [
-    "Zoox co-founder’s newest project is a shape-shifting delivery robot",
     "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
     "Foreign currency exchange rates fixed for today",
     "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season",
@@ -4433,7 +4434,8 @@
     "OpenAI’s Skydive offers high-speed voice-controlled computer use",
     "Microsoft cloud reliability woes continue with 11-hour Azure outage",
     "Skydive",
-    "Ancient predator with tiny arms tears up the rules of dinosaur evolution"
+    "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
+    "Service Degradation on Microsoft 365"
   ],
   "daily": {
     "2026-12-14": {
@@ -4441,7 +4443,7 @@
       "gaming": 18,
       "nepal": 18,
       "business": 7,
-      "tech": 16,
+      "tech": 17,
       "music": 18,
       "science": 18,
       "ai": 6
@@ -4449,6 +4451,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 177
+    "calls": 178
   }
 }
