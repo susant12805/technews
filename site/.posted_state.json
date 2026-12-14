@@ -3989,12 +3989,14 @@
     "e6d3c5a3a9868d9163c6585ea6cbc4a3e8f91f8c932b9f983f2257f69d559f5c",
     "7b6ef29baf130629dc790c3c97ce68fee90a1f47237d9c03f426bc6459195f71",
     "35d3f5ed0808ea5bb76f7b492e02a030fd42aa9b17097ffcbb96ae8a3f27f057",
-    "74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675"
+    "74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675",
+    "2dcbcf1c726661254952b92cfe5caa1fdedf372168f0cc8107084f607619d519",
+    "4e7fc67b245c86839bc86c357f16c3ca5ac403eb5d2199cf60fccf79c52f7af5",
+    "4c8975849b984587c9039f7f783b00e3a291b7225d7cd1c76728c6f8c334316a",
+    "66bf6df2dd410a2330897b84e13ac7336713ac052a1316f2656ec7ae43c42059",
+    "feab8b436c4e09dd0f18240990d5aa572c56c282247e2b0f75b5d0d366ac2d46"
   ],
   "titles": [
-    "Elizabeth Warren is sharpening her knives for AI industry",
-    "Torque Equation (Kites)",
-    "Inclination Effect (Kites)",
     "Kite Balance and Stability",
     "Oil price falls to lowest since August on US-Iran war peace hopes",
     "Nepal Bar insists on guarantee of human rights in AI use",
@@ -4291,13 +4293,16 @@
     "Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard",
     "Doctors are getting paid $500 an hour to create AI clones of themselves",
     "What the maths problems AI can’t solve reveal about the limits of knowledge",
-    "Xbox walks back profanity suspensions over GTA 6 achievement"
+    "Xbox walks back profanity suspensions over GTA 6 achievement",
+    "Tanahun bus accident death toll rises to five",
+    "‘Capturing Bigfoot’ Film Getting UK Release With Sky",
+    "3 Incredible Series to Binge Watch on Netflix This Week (December 14 - 18)"
   ],
   "daily": {
     "2026-12-14": {
-      "entertainment": 10,
-      "gaming": 10,
-      "nepal": 10,
+      "entertainment": 11,
+      "gaming": 11,
+      "nepal": 11,
       "business": 3,
       "tech": 4,
       "music": 3,
@@ -4307,6 +4312,6 @@
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 100
+    "calls": 101
   }
 }
