@@ -4022,10 +4022,11 @@
     "46e16c2f1614faa870c2a71b06a26b3a0e6fc78bafd61f6a9d34056062020df9",
     "289eaaa56b94bb30f782c26308e4d8561f5c296886c6d4ab0ff3012116a39474",
     "3a28ea5cbadf6a7e6d07d881b408fca0a00c6ddc143fb60c4afcf44a85dc7471",
-    "223763b1f7cc1d2b5373df56532da3103910ac95e906514a21317725adcd6141"
+    "223763b1f7cc1d2b5373df56532da3103910ac95e906514a21317725adcd6141",
+    "a346bf371851ff1c4f5daec414345aaf62a3a8321ba6ade166f7ebe42a509d63",
+    "82c42bc7162ae22420c4642e5d2fca7f1c72d997738e8f85d289b4b47e553db5"
   ],
   "titles": [
-    "Rocket Propulsion",
     "‘Welcome to the Age of Feudal Media’ Traces the Decline of Monoculture",
     "MJ Lenderman Shares Holiday Song “J. Christmas”",
     "Jensen Huang had another bad day in Congress",
@@ -4324,7 +4325,8 @@
     "‘Slow Horses’ Producer, BBC Film Chief and Neon Executive Among Speakers at European Film Market Conference",
     "Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’",
     "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
-    "Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act"
+    "Billie Eilish, Olivia Rodrigo, Chappell Roan Add Their Support to Massachusetts Ticketing Reform Act",
+    "David Bowie to Receive U.N.’s Inaugural Global Limelight Award"
   ],
   "daily": {
     "2026-12-14": {
@@ -4333,13 +4335,13 @@
       "nepal": 13,
       "business": 4,
       "tech": 5,
-      "music": 8,
+      "music": 9,
       "science": 9,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 125
+    "calls": 126
   }
 }
