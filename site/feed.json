@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T20:40:31.325988+00:00",
+  "updated": "2026-12-14T20:46:37.868626+00:00",
   "posts": [
+    {
+      "id": "e818a8ac823d6cfca177b13860afbeac80f696fdfe9927e1016b47ce4debd35a",
+      "created_at": "2026-12-14T20:46:37.868626+00:00",
+      "category": "ai",
+      "headline": "Perplexity Raises Funds at $35 Billion Valuation With Nvidia Participation",
+      "summary": "AI startup Perplexity has secured funding at a $35 billion valuation. The round included participation from Nvidia, driven by the success of the company's pivot to enterprise artificial intelligence.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e818a8ac823d6cfca177b13860afbeac80f696fdfe9927e1016b47ce4debd35a",
+      "headline_ne": "एनभिडियाको सहभागितामा पर्प्लेक्सिटी ३५ अर्ब डलर मूल्यांकनमा रकम संकलन गर्दै",
+      "summary_ne": "एआई स्टार्टअप पर्प्लेक्सिटीले ३५ अर्ब डलरको मूल्यांकनमा लगानी जुटाएको छ। इन्टरप्राइज एआईतर्फको सफल कदमका कारण यस लगानी चरणमा एनभिडियाले पनि सहभागिता जनाएको छ।",
+      "source_title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e6883344fb6b568b92bc19dd0083a7a3d7c4930d6b03d476dcf9ce890c90816f",
       "created_at": "2026-12-14T20:40:31.325988+00:00",
@@ -2406,23 +2422,6 @@
       "hot_since": "2026-12-13T17:05:25.168099+00:00",
       "headline_ne": "युनिभर्सल सन् २०२६ मा २ अर्ब डलर कमाउने पहिलो स्टुडियो बन्यो",
       "summary_ne": "युनिभर्सल फिल्म सन् २०२६ मा उत्तर अमेरिकी बक्स अफिसमा २ अर्ब डलर पार गर्ने पहिलो प्रमुख स्टुडियो बनेको छ। यो उपलब्धि स्टुडियोको इतिहासमा एकै वर्षमा घरेलु बक्स अफिसमा २ अर्ब डलरको सीमा नाघेको यो दोस्रो पटक हो।"
-    },
-    {
-      "id": "5c4642ceada790708415cc2771f459cc18f915618aaa810f9985530756ea3960",
-      "created_at": "2026-12-13T16:30:30.691145+00:00",
-      "category": "ai",
-      "headline": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5c4642ceada790708415cc2771f459cc18f915618aaa810f9985530756ea3960",
-      "source_title": "There’s more to the AI viking slop that’s circulating the internet",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "इन्टरनेटमा भाइरल भइरहेको एआई भाइकिङ स्लोपमा बाहिर देखिएभन्दा धेरै कुरा छन्",
-      "summary_ne": "यी भिडियोहरूले अति-दक्षिणपन्थी राजनीतिक आन्दोलनहरूसँग जोडिएका भाइकिङ-प्रेरित बिम्बहरू झल्काउँछन्।",
-      "hot_since": "2026-12-13T16:55:19.116947+00:00"
     }
   ]
 }

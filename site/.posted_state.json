@@ -4142,10 +4142,12 @@
     "ef3c6641fa221607b9364966224a444f859eb7cab552830962eb852224aeee00",
     "bb4df2daf37d4a29c262de59a397d16dc392589287d68fee541410e0ac6e811f",
     "ae816c90abae80f276ee707bbc7d5ea6c3123fae660095f8e8b6bbabccb24f4f",
-    "e6883344fb6b568b92bc19dd0083a7a3d7c4930d6b03d476dcf9ce890c90816f"
+    "e6883344fb6b568b92bc19dd0083a7a3d7c4930d6b03d476dcf9ce890c90816f",
+    "a67e4580122cf3e2a85816a4dadb9d99cc344d66e3b57525a87cb788be7c28d6",
+    "34e098febf378e15d69817951c0c2423736049f9e94ba94f31635e9a15b23a6f",
+    "e818a8ac823d6cfca177b13860afbeac80f696fdfe9927e1016b47ce4debd35a"
   ],
   "titles": [
-    "Clair Obscur: Expedition 33 Fan Just Discovered Something Wild Hidden In A New Teaser",
     "Aircraft Translations",
     "Pokémon Go December Community Weekend 2026 event guide",
     "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -4444,7 +4446,8 @@
     "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
     "Silksong’s DLC Feels Underwhelming So Far, But Its First Boss Is A Welcome Punch In The Face",
     "Bhotekoshi flood causes Rs 472.66 billion in damages",
-    "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200"
+    "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200",
+    "Perplexity raises at $35 billion valuation with participation from Nvidia"
   ],
   "daily": {
     "2026-12-14": {
@@ -4455,11 +4458,11 @@
       "tech": 17,
       "music": 19,
       "science": 18,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 181
+    "calls": 182
   }
 }
