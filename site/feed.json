@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T09:50:27.869014+00:00",
+  "updated": "2026-12-14T10:05:22.534745+00:00",
   "posts": [
+    {
+      "id": "833f860e6b5bed5137037dcbace1d13c3fd8e81bd1b0d5c68ace59ca3f2e9797",
+      "created_at": "2026-12-14T10:05:22.534745+00:00",
+      "category": "ai",
+      "headline": "Startups are paying doctors to create artificial intelligence clones",
+      "summary": "औषधि कम्पनीहरूले चिकित्सकको बजार अनुसन्धानमा अर्बौं डलर खर्च गर्छन्, तर स्टार्टअपहरूले वास्तविक चिकित्सकको सट्टा उनीहरूका एआई क्लोनहरूसँग अन्तर्वार्ता लिन चिकित्सकहरूलाई पैसा तिरेर सस्तो विकल्प दिइरहेका छन्। यी स्टार्टअपहरूले औषधि कम्पनीहरूले परामर्श गर्न सक्ने एआई संस्करणहरू निर्माण गर्न वास्तविक चिकित्सकहरूको अन्तर्वार्ता लिन्छन्।",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=833f860e6b5bed5137037dcbace1d13c3fd8e81bd1b0d5c68ace59ca3f2e9797",
+      "source_title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e02e9aaadd607a9fee681217ca0220c99a6a1ed44656bf709d00a94a5cc3bb4c",
       "created_at": "2026-12-14T09:50:27.869014+00:00",
@@ -2438,23 +2452,6 @@
       "hot": false,
       "headline_ne": "कान्स विजेता ‘द ड्रिमड एडभेन्चर’ हाइनान टापु महोत्सवमा उत्कृष्ट, ट्राइन डायरहोल्मले जितिन् अभिनय पुरस्कार",
       "summary_ne": "मे महिनामा कान्स फिल्म फेस्टिभलमा जुरी पुरस्कार जितेको भलेस्का ग्रिसेबाचको चलचित्र ‘द ड्रिमड एडभेन्चर’ले डिसेम्बर १२ मा आयोजित ८औँ हाइनान टापु अन्तर्राष्ट्रिय चलचित्र महोत्सवको गोल्डेन कोकोनट अवार्ड्समा उत्कृष्ट चलचित्र र उत्कृष्ट पटकथा लेखकको उपाधि जितेको छ। डेनिस अभिनेत्री..."
-    },
-    {
-      "id": "5fa682904f47891a525ca8f00d10dde0fe0ac6531fc265ed01e4ed61904d5b18",
-      "created_at": "2026-12-12T18:15:39.553724+00:00",
-      "category": "gaming",
-      "headline": "Naughty Dog Veteran Links New Game Crossfire to GTA 6",
-      "summary": "A Naughty Dog veteran has drawn a connection between his new studio's debut game, Crossfire, and Grand Theft Auto 6. He suggested that the upcoming game is heading in a direction his studio has previously explored.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5fa682904f47891a525ca8f00d10dde0fe0ac6531fc265ed01e4ed61904d5b18",
-      "headline_ne": "सटीक डगका पूर्वकर्मचारीले क्रसफायर र जीटीए ६ बीच समानता देखे",
-      "summary_ne": "नटी डगका एक पूर्वकर्मचारीले आफ्नो नयाँ स्टुडियोको पहिलो खेल क्रसफायर र ग्रान्ड थेफ्ट अटो ६ बीच सम्बन्ध रहेको औंल्याएका छन्। उनले आगामी खेलले आफ्नो स्टुडियोले पहिले नै अन्वेषण गरिसकेको बाटो पछ्याइरहेको बताएका छन्।",
-      "source_title": "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-12T18:15:39.553724+00:00"
     }
   ]
 }
