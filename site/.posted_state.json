@@ -4076,10 +4076,14 @@
     "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
     "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
     "ef3bb4821cbc4e7be79019f77782165cc2ed41282b08f3b6f76d6a6c6c617bec",
-    "a8f9f6b7470cac8adbd50b470e10024a120930b2c96fdc0469f7cccfdbe2d40a"
+    "a8f9f6b7470cac8adbd50b470e10024a120930b2c96fdc0469f7cccfdbe2d40a",
+    "475ea753eade18d9a800225eb78052fee2915ebfe4b62b66a54a3cb5eba06f26",
+    "0b2021a8bd7eaf4197e60c1de7954e965f32c98a802f4f02ff13ee07e3dbe7db",
+    "681a590be3d607bd534ee8ab274b0b5968c34533ff1a321008be4cb6104a69cd",
+    "71cc1a5800050ea26f907618187319ec02b3504c0d65efcbc9aa0c51da829f40",
+    "b572d0e14b120c48a88a3d26edf286fee8aa36c0670db59ed792a02fdf478096"
   ],
   "titles": [
-    "Ryanair reports data breach, affecting half a million passengers",
     "‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’",
     "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
     "Ars is looking to hire a senior AI reporter—apply if that's you!",
@@ -4378,7 +4382,8 @@
     "The free Gemini Agent begins rolling out in Gemini app today",
     "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
     "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-    "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri"
+    "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+    "The Lord of the Rings: The Hunt for Gollum First Trailer: Back to Middle-earth We Go"
   ],
   "daily": {
     "2026-12-14": {
@@ -4387,13 +4392,13 @@
       "nepal": 16,
       "business": 6,
       "tech": 11,
-      "music": 16,
+      "music": 17,
       "science": 15,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 156
+    "calls": 157
   }
 }

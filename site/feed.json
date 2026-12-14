@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-14T17:40:43.907747+00:00",
+  "updated": "2026-12-14T17:45:41.585139+00:00",
   "posts": [
+    {
+      "id": "475ea753eade18d9a800225eb78052fee2915ebfe4b62b66a54a3cb5eba06f26",
+      "created_at": "2026-12-14T17:45:41.585139+00:00",
+      "category": "music",
+      "headline": "The Lord of the Rings: The Hunt for Gollum Releases December 2027",
+      "summary": "The Andy Serkis-directed prequel titled The Lord of the Rings: The Hunt for Gollum is scheduled to arrive in theaters on December 17th, 2027.",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/lord-of-the-rings-hunt-for-gollum-trailer/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/the-lord-of-the-rings-the-hunt-for-gollum-trailer.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=475ea753eade18d9a800225eb78052fee2915ebfe4b62b66a54a3cb5eba06f26",
+      "headline_ne": "द लर्ड अफ द रिङ्ग्स: द हन्ट फर गोलम डिसेम्बर २०२७ मा रिलीज हुने",
+      "summary_ne": "एन्डी सर्किस्द्वारा निर्देशित प्रिक्वेल फिल्म 'द लर्ड अफ द रिङ्ग्स: द हन्ट फर गोलम' सन् २०२७ को डिसेम्बर १७ मा हलहरूमा प्रदर्शनमा आउने भएको छ।",
+      "source_title": "The Lord of the Rings: The Hunt for Gollum First Trailer: Back to Middle-earth We Go",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-14T17:45:41.585139+00:00"
+    },
     {
       "id": "a8f9f6b7470cac8adbd50b470e10024a120930b2c96fdc0469f7cccfdbe2d40a",
       "created_at": "2026-12-14T17:40:43.907747+00:00",
@@ -2413,22 +2430,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-13T11:05:27.131843+00:00"
-    },
-    {
-      "id": "ece9977bb0e8a82ae5b7957f0f1fccf7bbf9a7157969b6cb66cce06662d5d89c",
-      "created_at": "2026-12-13T11:02:50.398108+00:00",
-      "category": "gaming",
-      "headline": "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
-      "summary": "Watch Rian Johnson’s Looper on Netflix. Joseph Gordon-Levitt plays a hit man ordered to kill his future self, played by Bruce Willis.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/looper-2.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ece9977bb0e8a82ae5b7957f0f1fccf7bbf9a7157969b6cb66cce06662d5d89c",
-      "source_title": "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ब्रूस विलिसको ११७ मिनेट लामो टाइम-ट्राभल थ्रिलर नेटफ्लिक्सको उत्कृष्ट साइन्स-फिक्सन चलचित्रमध्ये एक",
-      "summary_ne": "नेटफ्लिक्समा रायन जोन्सनको 'लूपर' हेर्नुहोस्। जोसेफ गॉर्डन-लेभिटले आफ्नो भविष्यको रूप (जसको भूमिका ब्रूस विलिसले खेलेका छन्) लाई मार्न आदेश पाएका एक सुटरको भूमिका निभाएका छन्।"
     }
   ]
 }
