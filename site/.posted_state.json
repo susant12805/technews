@@ -4087,12 +4087,14 @@
     "39a577b10dc0f56ea7c284311badf91b3a93a3f108b04671cd7279486744bbff",
     "017143eb5312d28e29af4e049b6ec19c3b57797919285875292d8f7b57d8bb4d",
     "732acdc835b4a05abed0b1ae440f5df4bfe67912eec369e7b0749bef5701b235",
-    "ea5a89e7b294d1492a695a546e912a8a90824a45662f08763ccc639a36943486"
+    "ea5a89e7b294d1492a695a546e912a8a90824a45662f08763ccc639a36943486",
+    "214417db01ff698ab9e02b3e832f0fed7c89bd7f4aae97500132b9408b67d745",
+    "dc9bff62a514364444b74492df7be9e7a397636b7c68f74eaaa346227a6c1be7",
+    "157c3ec258b86b325c080db63c1a336ddd79790117015c9cf94fa3c5e607a3c4",
+    "6d530c3a09a491e1229982f072effbc6d1b9616985c0debb7fcd049ab676f0a9",
+    "a159482a1a0062277bc9273318692790d21df5d41c128e62e68763390881d3cd"
   ],
   "titles": [
-    "Ars is looking to hire a senior AI reporter—apply if that's you!",
-    "Eddie Vedder, Mick Jagger, and Michael Stipe Play Billionaire’s Company Holiday Party",
-    "Free Fall without Air Resistance",
     "NC President Gagan Thapa forms disciplinary committee amid parallel convention row",
     "Jensen Huang was unsure if he had security clearance. How is that possible?",
     "The Internet Reacts To The Game Awards 2026",
@@ -4389,22 +4391,25 @@
     "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
     "The Lord of the Rings: The Hunt for Gollum First Trailer: Back to Middle-earth We Go",
     "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-    "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig"
+    "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
+    "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
+    "Case filed against 28, including former minister, over alleged fraud involving Malaysia-bound workers",
+    "Will new incentives finally force oil and gas producers to plug methane leaks?"
   ],
   "daily": {
     "2026-12-14": {
       "entertainment": 17,
-      "gaming": 16,
-      "nepal": 16,
+      "gaming": 17,
+      "nepal": 17,
       "business": 6,
       "tech": 12,
       "music": 17,
-      "science": 15,
+      "science": 16,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-14",
-    "calls": 160
+    "calls": 161
   }
 }
