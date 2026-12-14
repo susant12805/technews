@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-14T18:35:29.502101+00:00",
+  "updated": "2026-12-14T18:40:28.576747+00:00",
   "posts": [
+    {
+      "id": "13c687123e33893b6efe0244d1f54c0ed23fd38f97ea72f2e13bcde13ab46111",
+      "created_at": "2026-12-14T18:40:28.576747+00:00",
+      "category": "ai",
+      "headline": "The AI clone economy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=13c687123e33893b6efe0244d1f54c0ed23fd38f97ea72f2e13bcde13ab46111",
+      "source_title": "The AI clone economy",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b51abb30b89b27d7dfcf070b1fb81bdc053b43cbf39bc1d02ef3aa4512ad4bfb",
       "created_at": "2026-12-14T18:35:29.502101+00:00",
@@ -94,8 +108,9 @@
       "headline_ne": "माइक्रोसफ्टले जीटीए ६ उपलब्धि जोडिएको एक्सबक्स नियमन समस्या समाधान गर्‍यो",
       "summary_ne": "माइक्रोसफ्टले एक्सबक्स नियमन प्रणालीको दुरुपयोग गरेर ग्रान्ड थेफ्ट अटो ६ को उपलब्धिको निहुँमा खेलाडीहरूलाई गलत तरिकाले निलम्बन गर्ने समस्या समाधान गरेको जनाएको छ। कम्पनीले समाधानअघि सो समस्याका कारण धेरै खेलाडीहरू गलत रूपमा निलम्बनमा परेको पुष्टि गरेको छ।",
       "source_title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-14T18:40:23.053257+00:00"
     },
     {
       "id": "475ea753eade18d9a800225eb78052fee2915ebfe4b62b66a54a3cb5eba06f26",
@@ -2418,22 +2433,6 @@
       "hot": false,
       "headline_ne": "बीबीसीको भविष्यलाई लिएर अन्योल छाएपछि निर्देशक जनरल मट्ट ब्रिटिनले कोष व्यवस्थापनबारे स्पष्टताका लागि ‘निराशजनक रूपमा छटपटिएको’ बताए",
       "summary_ne": "बीबीसीका निर्देशक-जनरल मट्ट ब्रिटिनले बेलायतको राष्ट्रिय प्रसारण संस्थालाई अर्को वर्षपछि कसरी कोष उपलब्ध गराइन्छ भन्ने विषयमा सरकारबाट जवाफ पाउन आफू ‘निराशजनक रूपमा छटपटिएको’ बताएका छन्। लेबर पार्टीको कार्यकाल अघि संस्थाको पक्षमा वकालत गर्न ब्रिटिन बीबीसीको राजनीतिक कार्यक्रम ‘सन्डे विथ लउरा कुएन्सबर्ग’ मा उपस्थित भएका थिए।"
-    },
-    {
-      "id": "827ef607c600fa1672c217b208c3181a96cd237ed559de60e39daae947bc8c49",
-      "created_at": "2026-12-13T12:15:34.202520+00:00",
-      "category": "science",
-      "headline": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308813126-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=827ef607c600fa1672c217b208c3181a96cd237ed559de60e39daae947bc8c49",
-      "source_title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एल निनोले रोगको प्रकोप निम्त्याउन सक्छः के निगरानी प्रणालीले यसलाई पहिल्यै रोक्न सक्ला?",
-      "summary_ne": "“सुपर एल निनेा” ले कीर्तिमान कायम गरिरहँदा, प्रारम्भिक चेतावनी दिने मोडलले रोग पहिचान गर्न मद्दत गर्न सक्छ।"
     }
   ]
 }
