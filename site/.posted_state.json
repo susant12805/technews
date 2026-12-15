@@ -4386,14 +4386,18 @@
     "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
     "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
     "755277ad6c50831fabdfa07924b6fff168447f7d70f0eb9192a3e6b4948c6498",
-    "36cd3c034800949469389dad991aeaa723b733e8b0b0690556e4de4f11b62b41"
+    "36cd3c034800949469389dad991aeaa723b733e8b0b0690556e4de4f11b62b41",
+    "f28f0832ac180b48524ac9b57fe6cf483b979aa2584ec9aa01b4e9f3a8ea79f0",
+    "811d18efcdbfa2cbfdbb40d2af286c899160b63b33c7a47656828fbe8109c273",
+    "29a85b775cec791d793b0bd39da81f29fde907dff8a4af2b66f9889aae8010c7",
+    "4a730eba561b8dda03a5a6ea9dfd2c6669160f46ee12cf58e274e3445ba5c35a",
+    "116f56d93560bf91394dbfdf49673b5263bbba93e693473a82bf11bdf9843188",
+    "09fffcbd230a3c2cb0b5992e6a07a2fabe54c87508ee08e06f1630a3404940ba",
+    "acab6bd05a8d09d012fd046e13b3f14f8712371ffb06cedf7e9606cf960fa7a2",
+    "1a81b9a5bb1e9e1e9360b4291b6d4e11133beb935432fee85c8f128e03e1cbb6",
+    "86dc4ead3a785c19d868f183918c1e42d20b0fa1bbed702c6020516132d49db3"
   ],
   "titles": [
-    "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-    "Six arrested in drug bust involving more than 11.5 kg of illegal substances",
-    "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
-    "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-    "J.K. Rowling Says She’s Not Attending ‘Harry Potter’ HBO Premiere Due to “Family Stuff”",
     "Light to moderate rain expected today",
     "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals",
     "Fifteen injured in bus accident on Tokha–Chhahare road",
@@ -4688,22 +4692,27 @@
     "Nvidia reportedly pauses AI chip shipments to China",
     "The Dia browser is going all in on the split screen",
     "Arctic saw record greening, worsening ocean acidification in 2026",
-    "Car finance compensation scheme axed - how does it affect you?"
+    "Car finance compensation scheme axed - how does it affect you?",
+    "Al Pacino, Carol Burnett & Samuel L. Jackson Among Presenters And Guests For Golden Globes Special Honoring Melissa McCarthy & Sylvester Stallone",
+    "Alabama Shakes Line Up 2027 Tour",
+    "\"It won't be the last we hear of this\" - As we await a verdict in Rockstar's landmark employment tribunal, we ask what happens next",
+    "PM Balen calls Cabinet meeting for Wednesday",
+    "Multimedia: NASA Finds New Structures at Solar System’s Edge"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 14,
-      "music": 14,
-      "nepal": 14,
-      "gaming": 14,
+      "entertainment": 15,
+      "music": 15,
+      "nepal": 15,
+      "gaming": 15,
       "business": 10,
       "ai": 8,
       "tech": 8,
-      "science": 7
+      "science": 8
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 140
+    "calls": 141
   }
 }
