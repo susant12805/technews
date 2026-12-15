@@ -4213,10 +4213,10 @@
     "9498973667299b3d0983814718f18fb8e55855e0210b0f3f82193a4f0006f0ef",
     "f5ea74b203079164bc52c3a2780ae60e331da2a4a2116f2a43309bf94afbb2b5",
     "6c1f7a96331348e199a023bdfb80e7426d82c5b13145aa6ba02de529fb17a6f7",
-    "1e8e4f4466a12541d8997a58c697171c063c119cb34f90416fac7c9713985954"
+    "1e8e4f4466a12541d8997a58c697171c063c119cb34f90416fac7c9713985954",
+    "c2212ada8cb53f000789b633ea6a80657990fbb54cea3d43cf3c546b9ba1000c"
   ],
   "titles": [
-    "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
     "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
     "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”",
     "KU marks 35th foundation day, posthumously honours founding VC Sharma",
@@ -4515,7 +4515,8 @@
     "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
     "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases",
     "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
-    "Opposition MPs petition president to summon special parliamentary session"
+    "Opposition MPs petition president to summon special parliamentary session",
+    "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out"
   ],
   "daily": {
     "2026-12-15": {
@@ -4523,11 +4524,12 @@
       "music": 2,
       "nepal": 2,
       "gaming": 2,
-      "business": 1
+      "business": 1,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 15
+    "calls": 16
   }
 }

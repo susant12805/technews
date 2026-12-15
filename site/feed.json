@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T00:15:30.757230+00:00",
+  "updated": "2026-12-15T00:50:27.667421+00:00",
   "posts": [
+    {
+      "id": "c2212ada8cb53f000789b633ea6a80657990fbb54cea3d43cf3c546b9ba1000c",
+      "created_at": "2026-12-15T00:50:27.667421+00:00",
+      "category": "ai",
+      "headline": "Oracle claims funding secured through 2030 for AI expansion",
+      "summary": "ओराकलले सन् २०३० सम्म कृत्रिम बौद्धिकता (एआई) विस्तारका लागि आवश्यक कोष पूर्ण रूपमा सुरक्षित रहेको बताएको छ। बजारका शङ्का गर्नेहरूको आशङ्का खारेज गर्दै कम्पनीले यस्तो दाबी गरेको हो। यद्यपि, कम्पनीको बाँकी कार्यसम्पादन दायित्वहरूले पुँजीगत खर्च र राजस्वबीचको अन्तरलाई उजागर गरेका छन्।",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c2212ada8cb53f000789b633ea6a80657990fbb54cea3d43cf3c546b9ba1000c",
+      "source_title": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c3844b48381d957bc219cadf921099100bde80887bd20e09aa51933fb6a402de",
       "created_at": "2026-12-15T00:15:30.757230+00:00",
@@ -2415,23 +2429,6 @@
       "hot": false,
       "headline_ne": "इभ अनलाइनमा ठूलो डेटा ह्याच, खेलाडीहरूको वास्तविक पहिचान बाहिरिने खतरा",
       "summary_ne": "विकासकर्ता फेन्रिस क्रिएसनले कमजोरी सुधार गरिएको बताएका छन्, तर खेलाडीहरूलाई उनीहरूको व्यक्तिगत जानकारी, विशेष गरी सन् २०१९ भन्दा अगाडिका खाताहरू जोखिममा परेको हुन सक्ने चेतावनी दिएका छन्।"
-    },
-    {
-      "id": "991ea260e2594c54e7955e77bbc9ed22ac7aca12fae8bca3d4389ae4d72deb30",
-      "created_at": "2026-12-13T21:50:30.546021+00:00",
-      "category": "entertainment",
-      "headline": "Upcoming 'Avengers: Doomsday' and 'Dune 3' Projected for Massive Global Openings",
-      "summary": "डिजनीको 'एभेन्जर्स: डुम्सडे' र वार्नर ब्रोज/लेजेन्ड्रीको 'ड्युन: पार्ट ३' ले संयुक्त रूपमा १ अर्ब ७ करोड डलरको वैश्विक ओपनिङ गर्ने स्रोतहरूको अनुमानसँगै वैश्विक बक्स अफिसमा यो साताको अन्त्य शान्त रह्यो। यसैबीच, 'हङ्गर गेम्स' फ्रन्चाइजीले ५५ करोड ४० लाख डलरभन्दा बढीको कुल कमाइ गरेको छ।",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA-WB134-MCDAVDO-WD043-MCDHUGA-LG062-1500.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=991ea260e2594c54e7955e77bbc9ed22ac7aca12fae8bca3d4389ae4d72deb30",
-      "source_title": "‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-13T21:50:30.546021+00:00",
-      "headline_ne": "आउँदो 'एभेन्जर्स: डुम्सडे' र 'ड्युन ३' को विश्वव्यापी रूपमा अत्यधिक ठूलो ओपनिङ हुने अनुमान",
-      "summary_ne": "डिजनीको 'एभेन्जर्स: डुम्सडे' र वार्नर ब्रोज/लेजेन्ड्रीको 'ड्युन: पार्ट ३' ले संयुक्त रूपमा १ अर्ब ७ करोड डलरको वैश्विक ओपनिङ गर्ने स्रोतहरूको अनुमानसँगै वैश्विक बक्स अफिसमा यो साताको अन्त्य शान्त रह्यो। यसैबीच, 'हङ्गर गेम्स' फ्रन्चाइजीले ५५ करोड ४० लाख डलरभन्दा बढीको कुल कमाइ गरेको छ।"
     }
   ]
 }
