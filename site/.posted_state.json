@@ -4256,7 +4256,8 @@
     "f59ffb2a2f9f5de9df3fd79d9f0724718524a3e00e71d050ae3830b882480b7f",
     "42cef52d9ffa7374692212d281e1c5fc4b73ecbcaf13f38a686ca5b9a55849b6",
     "c842bad561ef3d51862fa1162f1de14e9cc5e6c40618038d8d81a5384747c8f6",
-    "d3209c56b1194e4c7fea01820ed3e99d62c4713309cc311ac660738645e17d85"
+    "d3209c56b1194e4c7fea01820ed3e99d62c4713309cc311ac660738645e17d85",
+    "669a75e8a1d4232c445328bdff63cfda6e3459a9eb7081f12e0993aadf899168"
   ],
   "titles": [
     "7 Major Changes The Game Awards Needs to Make to Be Taken Seriously",
@@ -4574,6 +4575,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 59
+    "calls": 60
   }
 }
