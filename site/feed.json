@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-15T12:45:29.123818+00:00",
+  "updated": "2026-12-15T13:00:54.140626+00:00",
   "posts": [
+    {
+      "id": "df28ddf8c49da8729d977ea2677587055d71b77a25766551dabc63bbe4f8030f",
+      "created_at": "2026-12-15T13:00:54.140626+00:00",
+      "category": "science",
+      "headline": "Charles Darwin’s Soho Christmas",
+      "summary": "It is the festive season of 1837. The father of evolution finds himself in Soho and sets out to find a wife, carouse with intellectuals and develop his famous theory",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2588586-charles-darwins-soho-christmas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320413538.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=df28ddf8c49da8729d977ea2677587055d71b77a25766551dabc63bbe4f8030f",
+      "source_title": "Charles Darwin’s Soho Christmas",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "fff3f760bad965f66c6157dc0a721c82132662431e9c8f9d72addcc14e941d0f",
+      "created_at": "2026-12-15T13:00:54.139274+00:00",
+      "category": "science",
+      "headline": "Intense heat and rolling catastrophes became increasingly normal in 2026",
+      "summary": "Earth's superheated climate was made even more extreme by the arrival of a monster El Niño this year, resulting in record temperatures, thousands of deaths and rising seas",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323875711.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fff3f760bad965f66c6157dc0a721c82132662431e9c8f9d72addcc14e941d0f",
+      "source_title": "Intense heat and rolling catastrophes became increasingly normal in 2026",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880",
       "created_at": "2026-12-15T12:45:29.123818+00:00",
@@ -2392,40 +2420,6 @@
       "hot": false,
       "headline_ne": "‘हार्पुन’ का निर्देशक रोब ग्रान्ट र निर्माता माइकल पिटरसनद्वारा बर्लिन-बाउन्ड ‘हक्स’ सार्वजनिक (एक्सक्लुसिभ)",
       "summary_ne": "‘हार्पुन’, ‘फेक ब्लड’ र ‘मोन आमी’ जस्ता चलचित्रमार्फत क्यानाडाका एक महत्त्वपूर्ण विधागत चलचित्र निर्माताका रूपमा उदाएका रोब ग्रान्टले रक्तपातयुक्त साइ-फाइ हROR कमेडी ‘हक्स’ मा आफ्ना दीर्घकालीन सहकर्मी तथा निर्माता माइकल पिटरसनसँग सहकार्य गर्दैछन्।"
-    },
-    {
-      "id": "e5e40d3defefcfd7c91a0ad7360ba8c302192968b8c5a1145ea44bd9927ed13d",
-      "created_at": "2026-12-14T12:15:28.969742+00:00",
-      "category": "gaming",
-      "headline": "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
-      "summary": "The latest Armored Core is designed to be an entry point for new players",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/armored-core-prisoners-vigils-fromsoftware-new-mecha-game-2001008354",
-      "image": "https://kotaku.com/app/uploads/2026/12/Armored-Core-Prisinors-Vigil-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e5e40d3defefcfd7c91a0ad7360ba8c302192968b8c5a1145ea44bd9927ed13d",
-      "source_title": "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T12:15:28.969742+00:00",
-      "headline_ne": "आर्मर्ड कोर: प्रिजनर्स भिगिलका निर्देशकले फ्रम सफ्टवेयरको नयाँ मेचा गेमबारे थप जानकारी साझा गरे",
-      "summary_ne": "पछिल्लो आर्मर्ड कोर नयाँ खेलाडीहरूका लागि प्रवेशविन्दु बन्ने गरी डिजाइन गरिएको हो।"
-    },
-    {
-      "id": "75e3b12d79c3f4558ce65f5a4824e41dcd3d5ebcbf5e236e5b555843f3a1dfc0",
-      "created_at": "2026-12-14T12:15:28.963740+00:00",
-      "category": "nepal",
-      "headline": "President Paudel Issues Ordinance to Amend Forest and Environment Laws",
-      "summary": "President Ram Chandra Paudel has issued the Ordinance to Amend Certain Nepal Acts Relating to Forests and the Environment for Investment Facilitation and Infrastructure Development, 2083. The ordinance was issued upon the recommendation of the Council of Ministers.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/14/579330/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Ram-Chandra-Paudel-1-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=75e3b12d79c3f4558ce65f5a4824e41dcd3d5ebcbf5e236e5b555843f3a1dfc0",
-      "headline_ne": "राष्ट्रपति पौडेलद्वारा वन तथा वातावरणसम्बन्धी कानुन संशोधन अध्यादेश जारी",
-      "summary_ne": "राष्ट्रपति रामचन्द्र पौडेलले लगानी सहजीकरण तथा पूर्वाधार विकासका लागि केही नेपाल ऐन संशोधन गर्ने अध्यादेश, २०८३ जारी गर्नुभएको छ। मन्त्रिपरिषद्को सिफारिसमा सो अध्यादेश जारी गरिएको राष्ट्रपति कार्यालयले जनाएको छ।",
-      "source_title": "President Paudel issues Ordinance to Amend Forest and Environment Laws",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-14T12:15:28.963740+00:00"
     }
   ]
 }

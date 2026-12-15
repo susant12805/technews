@@ -4345,11 +4345,11 @@
     "19fd2ef2b4ecada86b21898852407062be8f7db3c04cf586069522a868bb71dd",
     "f73a09f09b473c1adf6ae7e1b0078bdf6062deae13dcecd05b8752b25c99994e",
     "00c7e38b15a05399d6daf9f4cba53ea680b048633285e68c342769b19c0bafe6",
-    "e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880"
+    "e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880",
+    "fff3f760bad965f66c6157dc0a721c82132662431e9c8f9d72addcc14e941d0f",
+    "df28ddf8c49da8729d977ea2677587055d71b77a25766551dabc63bbe4f8030f"
   ],
   "titles": [
-    "RPP leader Kamal Thapa calls for inclusive democratic system involving monarchy",
-    "Google may have paused its work with data labeling startup Mercor",
     "The Killers Guitarist Dave Keuning’s Home Burglarized, Woman and Baby Flee",
     "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
     "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
@@ -4647,7 +4647,9 @@
     "Claude now lets you create widgets on iOS and Android",
     "Neuralwatt says it can double inference capacity without new power plants — here’s how",
     "Sainsbury's latest business to be hit by data breach",
-    "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
+    "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "Intense heat and rolling catastrophes became increasingly normal in 2026",
+    "Charles Darwin’s Soho Christmas"
   ],
   "daily": {
     "2026-12-15": {
@@ -4658,11 +4660,11 @@
       "business": 7,
       "ai": 5,
       "tech": 4,
-      "science": 3
+      "science": 5
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 116
+    "calls": 117
   }
 }
