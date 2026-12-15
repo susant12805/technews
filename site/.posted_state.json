@@ -4227,13 +4227,13 @@
     "dc75ef0897da350b2117492e90671ab893bcfe0822db844ad85fccb99af39ae3",
     "18e1a30e69046c7332479da8972f4c9fa2782d2ba0a7608f6218487256b20882",
     "f83854041f99c09f6a604740c2413e57ac46aafff5d3a643c00b8a14a253cfc9",
-    "2747cd2f24d048e3d47cd6a215d562760a5d5026eb6f21eab02f1e53c6ac280b"
+    "2747cd2f24d048e3d47cd6a215d562760a5d5026eb6f21eab02f1e53c6ac280b",
+    "1cbe14ccac470b870d90f20a326273260876a98139d665dc050e6037194f9b5a",
+    "9dafec60521d17bd9137fd3454e4d56981b377df1e0bbcaad976da3466e68fdc",
+    "2596cdc36a22e73188806a39527a3ad01298475ecaf398428900e0d4cabf180d",
+    "efe3c62674c2d5e9bc48ce0b8aaa76da56a3e369ea70b768b66e7e741179ef73"
   ],
   "titles": [
-    "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
-    "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
-    "Home Minister Gurung admitted to hospital following infection at dog-bite site",
-    "What we've been playing - \"If there's not a big update coming to them after launch, that'll be a real bummer\"",
     "Guns N’ Roses Take Three Attempts to Open Melbourne Stadium Concert",
     "ICC World Cup Qualifiers: Nepal defeats Jersey by three wickets",
     "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
@@ -4529,20 +4529,24 @@
     "Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’",
     "NRB fixes foreign exchange rates for today",
     "Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online",
-    "These New Bass Pro Shop-Branded Cashmere Onesies From Brad Pitt Cost $5,000"
+    "These New Bass Pro Shop-Branded Cashmere Onesies From Brad Pitt Cost $5,000",
+    "Frankie Valli Moved to ICU After Being Hospitalized for Four Days",
+    "Kathmandu’s minimum temperature drops to 3.7 degrees Celsius",
+    "Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’",
+    "Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 3,
-      "music": 3,
-      "nepal": 3,
-      "gaming": 3,
+      "entertainment": 4,
+      "music": 4,
+      "nepal": 4,
+      "gaming": 4,
       "business": 1,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 30
+    "calls": 31
   }
 }
