@@ -4422,10 +4422,10 @@
     "369e186561167ab138a22f2cc366b4eedaad57881872822175e7afcb42208b3a",
     "3482788127ab5564e9a33d695c030b151732025f06c8079bfbf687740b2204f4",
     "6940d3b1ddb679a504e3922a15775018a50f59b7b1d7eb0994f7edb10c771a99",
-    "6bdf4cb632de7f7c4b8c8877d3188673f9b502902dd1b8445c5f4d96d480326c"
+    "6bdf4cb632de7f7c4b8c8877d3188673f9b502902dd1b8445c5f4d96d480326c",
+    "3a4549cb4b49b4b75d03cd8dc9bc3a9af5957da5f8a3f9ce5f203cd8e3a8e461"
   ],
   "titles": [
-    "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
     "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
     "Gold price rises by Rs 4,300 per tola in Nepali market",
     "Extraordinary new cat species was mistaken as a stray on Bolivian road",
@@ -4724,7 +4724,8 @@
     "Nepathya brings Nepali folk-rock to life for Melbourne audience",
     "Modest Mouse’s Mr. Brock Announces Solo Tour With Kevin Morby",
     "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-    "How Meesho lets AI clear low-risk pull requests"
+    "How Meesho lets AI clear low-risk pull requests",
+    "Cleaning up ships’ pollution caused even more warming than we thought"
   ],
   "daily": {
     "2026-12-15": {
@@ -4735,11 +4736,11 @@
       "business": 10,
       "ai": 9,
       "tech": 13,
-      "science": 12
+      "science": 13
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 158
+    "calls": 159
   }
 }

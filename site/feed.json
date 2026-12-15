@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T17:25:30.575399+00:00",
+  "updated": "2026-12-15T18:00:58.948154+00:00",
   "posts": [
+    {
+      "id": "3a4549cb4b49b4b75d03cd8dc9bc3a9af5957da5f8a3f9ce5f203cd8e3a8e461",
+      "created_at": "2026-12-15T18:00:58.948154+00:00",
+      "category": "science",
+      "headline": "Cleaning up ships’ pollution caused even more warming than we thought",
+      "summary": "Climate models may have severely underestimated how much warming was unmasked when shipping fleets cut their sulphur emissions by 80 per cent",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324215496.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3a4549cb4b49b4b75d03cd8dc9bc3a9af5957da5f8a3f9ce5f203cd8e3a8e461",
+      "source_title": "Cleaning up ships’ pollution caused even more warming than we thought",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
       "created_at": "2026-12-15T17:25:30.575399+00:00",
@@ -2405,23 +2419,6 @@
       "source_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843",
-      "created_at": "2026-12-14T17:10:34.676774+00:00",
-      "category": "tech",
-      "headline": "Free Gemini Agent begins rolling out in the Gemini app",
-      "summary": "The Gemini Agent is rolling out in the Gemini app. It operates within a single continuous chat across mobile, web, macOS, and Windows.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=89c2f170fe24c70ce34bbc190792dedbff1c52ec98b87f2a1fb093dd36a9c843",
-      "headline_ne": "जेमिनी एपमा नि:शुल्क जेमिनी एजेन्ट उपलब्ध हुन सुरु",
-      "summary_ne": "जेमिनी एपमा जेमिनी एजेन्ट रोल आउट हुन थालेको छ। यो मोबाइल, वेब, म्याकओएस र विन्डोजभरि एउटै निरन्तर च्याटमा सञ्चालन हुन्छ।",
-      "source_title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T18:10:33.699435+00:00"
     }
   ]
 }
