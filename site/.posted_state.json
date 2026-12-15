@@ -4292,10 +4292,11 @@
     "47e14c38dd52abbe647223c2e14ad2f779cf108e0282ca8a93af89b067fda0b9",
     "0dc0d8e31d2c76a6092dafc8142db8523fa77a1c6d8e4d30317b44e9c521029f",
     "39c56f8bebe69b2c233802b8e9cb5a5cfd7339fab37ac5854a61f79155051740",
-    "dc150127a290ea72c20272a2ee6346da063cbe55e155310797c9d5add4cd9eb4"
+    "dc150127a290ea72c20272a2ee6346da063cbe55e155310797c9d5add4cd9eb4",
+    "ad7d132bc8bd4b159d1efdd5e9daea07b45b8ee7c84b8380f6aa5a5434da309a",
+    "429654dc48a788beae47aabd9a200cb176303c8256482a644e042be4dbc758e6"
   ],
   "titles": [
-    "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
     "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
     "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
     "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
@@ -4594,7 +4595,8 @@
     "Zendaya Reveals the “Ongoing Battle” Between Her and Tom Holland",
     "The Witcher 4 Devs Wanted To Ensure That ‘Every Ending Of The Witcher 3 Can Be Honored’",
     "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
-    "AI taught robots to think. Now they need to learn to move."
+    "AI taught robots to think. Now they need to learn to move.",
+    "The smallest thing in the universe could be a black hole"
   ],
   "daily": {
     "2026-12-15": {
@@ -4605,11 +4607,11 @@
       "business": 5,
       "ai": 2,
       "tech": 2,
-      "science": 2
+      "science": 3
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 83
+    "calls": 84
   }
 }

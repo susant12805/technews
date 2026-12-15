@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T08:42:39.303102+00:00",
+  "updated": "2026-12-15T09:01:25.570409+00:00",
   "posts": [
+    {
+      "id": "ad7d132bc8bd4b159d1efdd5e9daea07b45b8ee7c84b8380f6aa5a5434da309a",
+      "created_at": "2026-12-15T09:01:25.570409+00:00",
+      "category": "science",
+      "headline": "The smallest object in the universe could be a black hole",
+      "summary": "Columnist Leah Crane explores the question of the universe's smallest object. She notes that the definition is complicated, but concludes the smallest object is likely a black hole.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323724219.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ad7d132bc8bd4b159d1efdd5e9daea07b45b8ee7c84b8380f6aa5a5434da309a",
+      "headline_ne": "ब्रह्माण्डको सबैभन्दा सानो वस्तु ब्ल्याक होल हुन सक्ने",
+      "summary_ne": "स्तम्भकार लिया क्रेनले ब्रह्माण्डको सबैभन्दा सानो वस्तुको बारेमा विचार प्रस्तुत गरेकी छिन्। परिभाषा जटिल भए पनि उनले सबैभन्दा सानो वस्तु सम्भवतः ब्ल्याक होल भएको නිनिष्कर्ष निकालेकी छिन्।",
+      "source_title": "The smallest thing in the universe could be a black hole",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "47e14c38dd52abbe647223c2e14ad2f779cf108e0282ca8a93af89b067fda0b9",
       "created_at": "2026-12-15T08:42:39.303102+00:00",
@@ -2413,22 +2429,6 @@
       "hot_since": "2026-12-14T08:40:33.161555+00:00",
       "headline_ne": "खुम्बु क्षेत्रमा दुई पुरुषको शव फेला",
       "summary_ne": "खुम्बु क्षेत्रको मेरा पिक पदमार्गस्थित छेत्रला पासको हिउँमा दुई पुरुषको शव फेला परेको छ। खुम्बु पासाङल्हामु गाउँपालिका-२ स्थित छेत्रला पासमा ४ हजार मिटरभन्दा बढी उचाइमा शव भेटिएका हुन् र मृतकहरूको पहिचान खुलेको छैन।"
-    },
-    {
-      "id": "cd5d99ae7809aa3e69cc834677b370cef175bf752a50f142eb45bb5828b9ed08",
-      "created_at": "2026-12-14T07:25:36.869703+00:00",
-      "category": "gaming",
-      "headline": "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
-      "summary": "From Quicksilver's incredible rescues to Magneto's brutal revenge, these X-Men movie scenes are superhero cinema at its best.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/best-x-men-franchise-movie-scenes/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/08/maxresdefault.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cd5d99ae7809aa3e69cc834677b370cef175bf752a50f142eb45bb5828b9ed08",
-      "source_title": "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एक्स-मेन चलचित्रका १० दृश्य, जो १०/10 उत्कृष्ट कृति हुन्",
-      "summary_ne": "क्विकसिलभरको अनौठो उद्धार कार्यदेखि म्याग्नेटोको क्रूर बदलासम्म, यी एक्स-मेन चलचित्रका दृश्यहरू उत्कृष्ट सुपरहिरो सिनेमा हुन्।"
     }
   ]
 }
