@@ -4193,13 +4193,16 @@
     "5875a0702174bac2cd51570d4d1f5b2d8142cd3eab4ad153db25fa068ae685e6",
     "a17d4487a0db26da9a990020e727b99fd32967ae4db492f36092d4a8efefc34b",
     "b4b6f0e8d498f4d08164a2ff28cce117bd86c8ec69b8d44ddda0f968f9aa6b07",
-    "6583ef42303e75a35e3ec9365cb2351ffe16942d052b355ec04fb312ecc37870"
+    "6583ef42303e75a35e3ec9365cb2351ffe16942d052b355ec04fb312ecc37870",
+    "0e94f185426ca8b9ec4c8841c4063d39491b3b2d0978d4c213c242302c9c4dbd",
+    "a4acd098d3c1811dce00a445b72f488b055fafa4e2599f34c3f1214dcff0cc7f",
+    "fb6aa392fb8d7688936f4ab04a78ca2dcf9d65cb004dd56f0302ddf805e2e2f6",
+    "b1185e233379dd9af0a70e739d840e5d5c6f761cf8f9058cb5b7a425b4745ced",
+    "057ccbc3e44e7723dd3a4b5060f2c3cd508b904bf3d44778f83b9ed5eb5b3d10",
+    "6f17b77853dddf408f0e580f9add3f534e214f2e9ee59fe75d852ed2c603aec3",
+    "6737eea7c6306320be507fabb41543afaeee7b9d0fdca2ea61085c13ef75ca7a"
   ],
   "titles": [
-    "Fuselage",
-    "Sauraha gears up for 20th Elephant and Tourism Festival",
-    "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
-    "Predator Director Is Officially Rebooting Another Cinematic Classic",
     "TOMORROW X TOGETHER Reminds Young People Their ‘Voices Matter’ at United Nations UNICEF Event",
     "Matic is making a robot with arms",
     "Economic development possible only through government-private sector cooperation: Minister Timilsina",
@@ -4495,22 +4498,22 @@
     "NASA Invites Media to Boeing’s Starliner Launch",
     "Preserving human understanding in the age of superintelligence",
     "‘Crystal Lake’ Renewed for Season 2 at Peacock",
-    "Billionaire Warren Buffett leaves millions for longtime employees"
+    "Billionaire Warren Buffett leaves millions for longtime employees",
+    "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
+    "Dionne Warwick Announces Retirement After 66 Years",
+    "Public offices told to update grievance officers’ contact details within three days",
+    "The Witcher 4 Fandom Is Eating Itself Alive Over Lady Gaga’s Casting"
   ],
   "daily": {
-    "2026-12-14": {
-      "entertainment": 21,
-      "gaming": 20,
-      "nepal": 20,
-      "business": 8,
-      "tech": 20,
-      "music": 20,
-      "science": 19,
-      "ai": 9
+    "2026-12-15": {
+      "entertainment": 1,
+      "music": 1,
+      "nepal": 1,
+      "gaming": 1
     }
   },
   "llm": {
-    "date": "2026-12-14",
-    "calls": 200
+    "date": "2026-12-15",
+    "calls": 8
   }
 }
