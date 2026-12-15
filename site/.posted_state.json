@@ -4283,14 +4283,15 @@
     "f0108664c27bcf3bb4ad365c9c9c035e0cdfe1f87db5279bd472e9798f282fd8",
     "e4fc83576ffb85d57323976649ba9c5403cc94c918d3649430d3427a46331466",
     "17ac5c311b907662197ee46e4abd7ec68ad2d8158b609d92b67d514ae3225cdf",
-    "89003601e7c1e6539fb02fd36795de0fde675c4257b1fd25af22590818343822"
+    "89003601e7c1e6539fb02fd36795de0fde675c4257b1fd25af22590818343822",
+    "6a3b304e54a5787a851d267077ac38950bf7316dc158306c407f75ba636bcf61",
+    "218e0e507f4ed1d55eb5f544279abd87c30a18e87efc26cd553977a060b5765c",
+    "51145bb73fd831995e0beeab9e2d5b756c8a5bb0362b1324d68c6872b8aa83d6",
+    "a41fd42b690a1d3c0aa5e2051675f6ca997fca9db2e853e13376846430631d06",
+    "8bb410207070465ae606779e916de588195f1d05d9c328255032603391ddafb0",
+    "47e14c38dd52abbe647223c2e14ad2f779cf108e0282ca8a93af89b067fda0b9"
   ],
   "titles": [
-    "Five people, including former ward chairperson, arrested on drug trafficking charges",
-    "Emmanuel Marre’s ‘A Man of His Time,’ Marine Atlan’s ‘La Gradiva’ Win Louis Delluc Prizes",
-    "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-    "Carly Simon Opens Up About Living with Parkinson’s Disease: “You and Your Body Are Storming Off in Different Directions”",
-    "Karol G Makes a Blind Dancer’s ‘Dream Come True’ in Bogotá & More Uplifting Moments in Latin Music",
     "Al Leong, Hollywood’s Go-To ’80s Bad Guy, Dead at 74",
     "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
     "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
@@ -4585,22 +4586,27 @@
     "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
     "Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist",
     "Pay growth fails to outstrip price rises for first time in more than three years",
-    "Car finance compensation scheme abandoned after watchdog errors"
+    "Car finance compensation scheme abandoned after watchdog errors",
+    "Free press prerequisite for democracy: Speaker Aryal",
+    "Zendaya Reveals the “Ongoing Battle” Between Her and Tom Holland",
+    "The Witcher 4 Devs Wanted To Ensure That ‘Every Ending Of The Witcher 3 Can Be Honored’",
+    "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
+    "AI taught robots to think. Now they need to learn to move."
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 8,
-      "music": 8,
-      "nepal": 8,
-      "gaming": 8,
+      "entertainment": 9,
+      "music": 9,
+      "nepal": 9,
+      "gaming": 9,
       "business": 5,
-      "ai": 1,
+      "ai": 2,
       "tech": 2,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 80
+    "calls": 81
   }
 }
