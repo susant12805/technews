@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-15T19:25:28.692553+00:00",
+  "updated": "2026-12-15T19:50:29.816101+00:00",
   "posts": [
+    {
+      "id": "e21ede455f0f09f137c028ed44c60a58e9f48406b51756adbd4d1e4eb0ffab80",
+      "created_at": "2026-12-15T19:50:29.816101+00:00",
+      "category": "ai",
+      "headline": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e21ede455f0f09f137c028ed44c60a58e9f48406b51756adbd4d1e4eb0ffab80",
+      "source_title": "AI agents are running into a busywork problem",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "6520c88d70568254e4aaa35c7a1276cfa726fb0a40f874bb6e02531d54f7529d",
+      "created_at": "2026-12-15T19:50:29.667197+00:00",
+      "category": "entertainment",
+      "headline": "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions",
+      "summary": "फिल्म एकेडेमीले मंगलबार १२ विधामा सन् २०२७ को ओस्कार सर्टलिस्ट सार्वजनिक गरेको छ। ‘द ओडिसी’ ले सात स्थान प्राप्त गर्दै अग्रस्थान हासिल गरेको छ। यसैबीच, ‘डिगर’, ‘ड्युन: पार्ट थ्री’ र ‘ला बोला नेग्रा’ ले पाँच–पाँच स्थान प्राप्त गर्दै बराबरी गरेका छन्।",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/2027-oscars-shortlists-1236777296/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6520c88d70568254e4aaa35c7a1276cfa726fb0a40f874bb6e02531d54f7529d",
+      "source_title": "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-15T19:50:29.667197+00:00"
+    },
     {
       "id": "1b045355b53571cb1620b7fc1f9a3968e8cbca7d7659d58b6573cd9cb0c70dca",
       "created_at": "2026-12-15T19:25:28.692553+00:00",
@@ -2386,37 +2415,6 @@
       "hot": false,
       "headline_ne": "गोल्डम्यान स्याक्सबाट ५० करोड डलर लगानी जुटाउँदै क्लिकहाउसको मूल्य २५ अर्ब डलर पुग्यो",
       "summary_ne": "यो पछिल्लो लगानीसँगै एजेन्टहरूको लागि डाटाबेसमा काम गर्ने स्टार्टअप क्लिकहाउसको बजार मूल्य करिब एक वर्षमा १५ अर्ब डलरबाट बढेर २५ अर्ब डलर पुगेको छ।"
-    },
-    {
-      "id": "6568702204b9c92be5db61758a308b08f3efc5693b84c7d4f70a36827a876f40",
-      "created_at": "2026-12-14T19:25:33.547269+00:00",
-      "category": "music",
-      "headline": "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
-      "summary": "The pop star plays Aurelia in the upcoming video game.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6568702204b9c92be5db61758a308b08f3efc5693b84c7d4f70a36827a876f40",
-      "source_title": "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "मानव मासु खाएको नाटक गरेको र ‘द विचर ४’ मा गाउने सम्भावनाबारे लेडी गागाले खोलिन् मुख",
-      "summary_ne": "आगामी भिडियो गेममा पप स्टारले अरेलियाको भूमिका निर्वाह गरेकी छिन्।",
-      "hot_since": "2026-12-14T22:00:36.003170+00:00"
-    },
-    {
-      "id": "15fb8e21d8e626494a104d3bfcb009784b0eca1741266d20ab4aaac587350b51",
-      "created_at": "2026-12-14T19:25:33.529690+00:00",
-      "category": "nepal",
-      "headline": "Gulmi produces oranges worth over Rs 308 million",
-      "summary": "GULMI: Orange production in Gulmi district has reached 5,616 metric tonnes this year, generating an estimated revenue of Rs 308.88 million. Production has increased by 600 metric tonnes compared to last year, when the district harvested 5,016 metric tonnes, according to the…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/14/579358/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/12/Oranges-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=15fb8e21d8e626494a104d3bfcb009784b0eca1741266d20ab4aaac587350b51",
-      "source_title": "Gulmi produces oranges worth over Rs 308 million",
-      "trend": 2,
-      "hot": false
     }
   ]
 }

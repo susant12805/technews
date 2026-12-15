@@ -4449,11 +4449,13 @@
     "220902bd6d898580c0ac22166d1a1591949035c489a6aca4c2a3cf61528f8ef1",
     "1b045355b53571cb1620b7fc1f9a3968e8cbca7d7659d58b6573cd9cb0c70dca",
     "40ada73113f72c93b4b0f1fbe810caf3b1336d5b4a02af05838418cd973d9fff",
-    "f0cfa9a3252c2e9255473f3e925786bbbabada5d666f6b31dab7714246ba3d00"
+    "f0cfa9a3252c2e9255473f3e925786bbbabada5d666f6b31dab7714246ba3d00",
+    "6520c88d70568254e4aaa35c7a1276cfa726fb0a40f874bb6e02531d54f7529d",
+    "d608c68ef166de094e44143a44565f2e75c81c8cdf10bef22c6ed0caf9e4b947",
+    "3e1fbe7f408a8143d4cb9c5a998eedaa2e77e86c9969c942dfc368d4d222b312",
+    "e21ede455f0f09f137c028ed44c60a58e9f48406b51756adbd4d1e4eb0ffab80"
   ],
   "titles": [
-    "CAAN official arrested for allegedly taking bribe",
-    "Sensible that BBC is funded by 'everyone', director general says",
     "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
     "Mick Jagger Plays Jesus’ Grandmother on SNL",
     "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
@@ -4751,22 +4753,24 @@
     "“We Cannot Say Goodbye to Each Other”: Casey McQuiston Returns to ‘Red, White & Royal Blue’ With a Novella and Sequel Film",
     "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
     "AI is getting smarter — and better at hiding what it’s up to",
-    "Fixed deposit interest rates decline marginally at commercial banks in Poush"
+    "Fixed deposit interest rates decline marginally at commercial banks in Poush",
+    "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions",
+    "AI agents are running into a busywork problem"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 18,
+      "entertainment": 19,
       "music": 18,
       "nepal": 18,
       "gaming": 18,
       "business": 10,
-      "ai": 11,
+      "ai": 12,
       "tech": 18,
       "science": 14
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 173
+    "calls": 174
   }
 }
