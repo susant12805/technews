@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=78fd77c2905aa798c1fd7581e6431d6dcf879f78bbfbeb17d4fcd3f072d9193e",
       "source_title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "अन्तर्राष्ट्रिय अन्तरिक्ष स्टेशनको क्रू-१३ ड्रागन अन्तरिक्षयान स्थानान्तरणको नासाद्वारा कभरेजको घोषणा",
+      "summary_ne": "अन्तर्राष्ट्रिय अन्तरिक्ष स्टेशनमा रहेका चार जना चालक दलका सदस्यहरूले डिसेम्बर २१, सोमबारका दिन आफ्नो ड्रागन अन्तरिक्षयानलाई अर्को डकिङ पोर्टमा सार्नेछन्। आगामी अन्तरिक्षयान सञ्चालनका लागि हार्मोनी मोडलको अगाडिको पोर्ट खाली गर्न यो सरुवा गर्न लागिएको हो, जसको प्रत्यक्ष प्रसारण बिहान ६ बजे EST देखि सुरु हुनेछ।"
     },
     {
       "id": "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7",
@@ -1971,10 +1973,11 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
       "post_url": "https://tech.susantgyawali.com.np/?slug=062ab09e0119b326dbd6b47a0a2cfe800aa96f0d55912f45376c9dc2a8543813",
       "source_title": "Preserving human understanding in the age of superintelligence",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "अति-बुद्धimattako (सुपरइन्टेलिजेन्स) युगमा मानव समझदारीको संरक्षण",
-      "summary_ne": "ओपनएआईले एआई अनुसन्धानलाई कसरी मानव निर्देशनमै राख्ने योजना बनाएको छ र यसले किन पूर्ण रूपमा स्वतः पुनरावृत्ति हुने आत्म-सुधार (रिकर्सिभ सेल्फ-इम्प्रुभमेन्ट) लाई अगाडि बढाउने छैन भन्ने बारेमा जानकारी गराएको छ।"
+      "summary_ne": "ओपनएआईले एआई अनुसन्धानलाई कसरी मानव निर्देशनमै राख्ने योजना बनाएको छ र यसले किन पूर्ण रूपमा स्वतः पुनरावृत्ति हुने आत्म-सुधार (रिकर्सिभ सेल्फ-इम्प्रुभमेन्ट) लाई अगाडि बढाउने छैन भन्ने बारेमा जानकारी गराएको छ।",
+      "hot_since": "2026-12-15T19:05:25.292691+00:00"
     },
     {
       "id": "f713cad26e4481b829f0b87a1f6228d014a65329717c0191233434f85af76f82",
