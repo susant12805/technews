@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T15:00:49.373330+00:00",
+  "updated": "2026-12-15T15:15:32.863169+00:00",
   "posts": [
+    {
+      "id": "6043eb3673f217d2459262d5eb7ac52107c400f98263e623de128af24da31324",
+      "created_at": "2026-12-15T15:15:32.863169+00:00",
+      "category": "ai",
+      "headline": "Nvidia Reportedly Pauses AI Chip Shipments to China",
+      "summary": "Nvidia is halting shipments of several artificial intelligence chips to China. This pause occurs despite the sales technically being permitted under existing U.S. export control regulations.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6043eb3673f217d2459262d5eb7ac52107c400f98263e623de128af24da31324",
+      "headline_ne": "एनभिडियाले चीनमा एआई चिप्सको ढुवानी रोकेको रिपोर्ट",
+      "summary_ne": "एनभिडियाले चीनमा विभिन्न एआई चिप्सको ढुवानी स्थगित गरिरहेको छ। हालको अमेरिकी निर्यात नियन्त्रण कानुनअन्तर्गत यी चिपहरू बिक्री गर्न प्राविधिक रूपमा अनुमति भए पनि यो रोक लगाइएको हो।",
+      "source_title": "Nvidia reportedly pauses AI chip shipments to China",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b5875c0122ada8703763b059e9d0b8c8df099dc02b219b6c1f91e3bc9800260e",
       "created_at": "2026-12-15T15:00:49.373330+00:00",
@@ -2409,20 +2425,6 @@
       "image": "https://consequence.net/wp-content/uploads/2026/12/Kerry-King-M-Shadows.jpg?quality=80",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a3fdb50f1446c81568f6a5dfd2697ee160dbf9446d37b63a9685afef781ac0c2",
       "source_title": "Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6?",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "3bc6db398811c499b47dea67e0c5d688a8ef78c49c1d4d9afdf49fcfd5dad317",
-      "created_at": "2026-12-14T14:50:27.217805+00:00",
-      "category": "science",
-      "headline": "NASA Data to Discovery Challenge",
-      "summary": "The NASA Data to Discovery Challenge invites researchers to put that data to work. Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3bc6db398811c499b47dea67e0c5d688a8ef78c49c1d4d9afdf49fcfd5dad317",
-      "source_title": "NASA Data to Discovery Challenge",
       "trend": 0,
       "hot": false
     }
