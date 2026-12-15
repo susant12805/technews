@@ -4457,10 +4457,12 @@
     "3edcb62bd9137a65714a3572ca61fdb313154946ee667bc7020cb17bd5797f0d",
     "b7e437ed8bd09f3f95927b161ff5ec69b5338e170ab590f25df00ade94025f78",
     "c7c19e122714067e73d5938473df4c60960fb7e6177671b8e09d4bdac0492ead",
-    "70412666f6b52ecf8e9dd465d273233d370328b025983a5742483847c49eda6a"
+    "70412666f6b52ecf8e9dd465d273233d370328b025983a5742483847c49eda6a",
+    "f34c6f03dd84ceb405b3566ab483326ed82638ab4ebf0c395a4d74bee29a8046",
+    "dde358542b8113f7c4a441b5db2bc037e76c39bd15a1fafcc26eb36666122554",
+    "520da783f1f02bbdf6408f57be2bed80b5a959a81b780452ff306c16938f16cc"
   ],
   "titles": [
-    "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
     "Mick Jagger Plays Jesus’ Grandmother on SNL",
     "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
     "Home minister orders removal of VIP beds at Bir Hospital",
@@ -4759,7 +4761,8 @@
     "AI is getting smarter — and better at hiding what it’s up to",
     "Fixed deposit interest rates decline marginally at commercial banks in Poush",
     "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions",
-    "AI agents are running into a busywork problem"
+    "AI agents are running into a busywork problem",
+    "Will a cuter robot get physical AI into homes faster?"
   ],
   "daily": {
     "2026-12-15": {
@@ -4768,13 +4771,13 @@
       "nepal": 18,
       "gaming": 18,
       "business": 10,
-      "ai": 12,
+      "ai": 13,
       "tech": 18,
       "science": 14
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 179
+    "calls": 180
   }
 }
