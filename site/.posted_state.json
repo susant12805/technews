@@ -4299,13 +4299,15 @@
     "8cd3cc4a43601a9b879b82249e57ee0dfb241324640a567cc57d6f7a7c5fac1b",
     "8c76893148817b247da1fa8df569f12f7a214243506dee8f6a507e8c9eb38b53",
     "93b12c4907bc6258328ee8301137975bf5c664946554bb9b1623beb78425a96c",
-    "7bf3e1b334939c651e5d82c937084c544e48d6759032e4161dbea21c565fef30"
+    "7bf3e1b334939c651e5d82c937084c544e48d6759032e4161dbea21c565fef30",
+    "975b62de8382f9cd7c3d28657da00f4722396862cc3a70f55baacc77d7ce08c3",
+    "e1e93a9d0310ab708f615f2c9686f7d93f6328f0432c1c964924f80be4463c81",
+    "20b08a9a708c32c33b4ea6c7e4a8572afe0c2eaec9f6e1b04657a310a22ec75f",
+    "ef4556061c715eb830e959864692a39317feaed157ffc2b2d5a0d6152901c88d",
+    "6df556a78809c3d8dbb3e0bd150497dc22063a7b5628bd80f0f61f8fd92a17e0",
+    "f73fcdb4ef2b816ad3fb4731185baa41c668611bd5dd397cc660e5e29d337f3b"
   ],
   "titles": [
-    "Al Leong, Martial Artist and Bad Guy in ‘Die Hard,’ ‘Lethal Weapon’ and More, Dies at 74",
-    "Leadership change alone cannot solve problems; systemic reform is necessary: RPP Chair Lingden",
-    "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
-    "OpenAI’s new water and power numbers are missing the big picture",
     "OpenAI reportedly sees major revenue slowdown",
     "Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey",
     "Lego owner set to take over UK theme park giant",
@@ -4601,14 +4603,18 @@
     "The Witcher 4 Devs Wanted To Ensure That ‘Every Ending Of The Witcher 3 Can Be Honored’",
     "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
     "AI taught robots to think. Now they need to learn to move.",
-    "The smallest thing in the universe could be a black hole"
+    "The smallest thing in the universe could be a black hole",
+    "Seven arrested for harassing passengers in Balkhu",
+    "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break",
+    "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
+    "Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 9,
-      "music": 9,
-      "nepal": 9,
-      "gaming": 9,
+      "entertainment": 10,
+      "music": 10,
+      "nepal": 10,
+      "gaming": 10,
       "business": 5,
       "ai": 2,
       "tech": 2,
@@ -4617,6 +4623,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 90
+    "calls": 91
   }
 }
