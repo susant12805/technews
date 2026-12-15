@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=b5875c0122ada8703763b059e9d0b8c8df099dc02b219b6c1f91e3bc9800260e",
       "source_title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "धेरै उपग्रह, थोरै रकेट: प्रक्षेपण संकट समाधान गर्ने ६ उपाय",
+      "summary_ne": "उपग्रहहरूको बाढी भए पनि स्पेसएक्सको विकल्प बन्न कोही पनि तयार छैनन्।"
     },
     {
       "id": "8623b4bc31deda0d6f7c7d9db7d30d10ee409b22c66ae98ebc21a20057d95e13",
@@ -149,8 +151,9 @@
       "headline_ne": "ह्युस्टनमा जोडिएका म्याक मिनीहरूको ढुवानी एप्पलले सुरु गर्‍यो",
       "summary_ne": "विश्वभरबाट ल्याइएका सामानहरू प्रयोग गरी ह्युस्टनमा जोडिएका पहिलो म्याक मिनीहरूको ढुवानी एप्पलले सुरु गरेको छ। यी यन्त्रहरू अर्को हप्ता ग्राहककहाँ पुग्ने अपेक्षा गरिएको छ। एप्पलले फेब्रुअरीमा सोही स्थानमा म्याक मिनी उत्पादन गर्ने र त्यसको आकार दोब्बर बनाउने घोषणा गरेको थियो।",
       "source_title": "Apple begins shipping Mac Minis assembled in Houston",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T15:05:25.439843+00:00"
     },
     {
       "id": "2f833277792ac8b79f3d21b4c93fc22ceea1171ad42e8b4e2a344fd31977603f",
