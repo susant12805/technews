@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T16:00:50.648550+00:00",
+  "updated": "2026-12-15T16:05:29.298059+00:00",
   "posts": [
+    {
+      "id": "ff95f8a8cc405d74a01e54014373e3f11f03ae86c25bd1701a87ffb0b23f4329",
+      "created_at": "2026-12-15T16:05:29.298059+00:00",
+      "category": "tech",
+      "headline": "Public’s new trading platform is built around AI",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ff95f8a8cc405d74a01e54014373e3f11f03ae86c25bd1701a87ffb0b23f4329",
+      "source_title": "Public’s new trading platform is built around AI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f4b8a89ba0f0bfc532d3ab883e4613a6293d78c5facb5e7b0c1b68ca50f002ff",
       "created_at": "2026-12-15T16:00:50.648550+00:00",
@@ -159,8 +173,9 @@
       "headline_ne": "एनभिडियाले चीनमा एआई चिप्सको ढुवानी रोकेको रिपोर्ट",
       "summary_ne": "एनभिडियाले चीनमा विभिन्न एआई चिप्सको ढुवानी स्थगित गरिरहेको छ। हालको अमेरिकी निर्यात नियन्त्रण कानुनअन्तर्गत यी चिपहरू बिक्री गर्न प्राविधिक रूपमा अनुमति भए पनि यो रोक लगाइएको हो।",
       "source_title": "Nvidia reportedly pauses AI chip shipments to China",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T16:05:18.559207+00:00"
     },
     {
       "id": "b5875c0122ada8703763b059e9d0b8c8df099dc02b219b6c1f91e3bc9800260e",
@@ -2400,22 +2415,6 @@
       "headline_ne": "अर्थ, विन्ड एन्ड फायरले २०२७ को ग्रीष्मकालीन अमेरिकी टुरको घोषणा गरे",
       "summary_ne": "३२ कन्सर्टको यो टुर उनीहरूको यसअघि घोषणा गरिएको २०२५ (नोट: २०२७) को वसन्तकालीन टुरपछिको हो र जुन ८ मा कन्सास सिटीबाट सुरु हुनेछ। अर्थ, विन्ड एन्ड फायरले २०२७ को ग्रीष्मकालीन अमेरिकी टुरको घोषणा गरे — पाओलो रागुसा",
       "hot_since": "2026-12-14T20:20:21.639241+00:00"
-    },
-    {
-      "id": "7fa7a10076e465bf4534c915c1edbe822e5c507cdbb7521b75d40962c4224cd4",
-      "created_at": "2026-12-14T15:50:35.384586+00:00",
-      "category": "science",
-      "headline": "OpenAI reveals mathematical proof that was thought to be decades away",
-      "summary": "A few days after Anthropic claimed to have solved eight number theory puzzles, OpenAI has leapfrogged its rival by publishing detailed solutions to 12 problems including a proof of Schanuel's conjecture",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324232990.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7fa7a10076e465bf4534c915c1edbe822e5c507cdbb7521b75d40962c4224cd4",
-      "source_title": "OpenAI reveals mathematical proof that was thought to be decades away",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "OpenAI ले दशकौँ टाढा मानिएको गणितीय प्रमाण सार्वजनिक गर्‍यो",
-      "summary_ne": "एन्थ्रोपिकले आठ वटा सङ्ख्या सिद्धान्तका पजलहरू समाधान गरेको दाबी गरेको केही दिनपछि, OpenAI ले 'शान्चुएलको अनुमान' को प्रमाणसहित १२ वटा समस्याहरूको विस्तृत समाधान प्रकाशित गर्दै आफ्नो प्रतिद्वन्द्वीलाई पछि पारेको छ।"
     }
   ]
 }
