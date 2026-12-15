@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-15T14:30:40.131189+00:00",
+  "updated": "2026-12-15T14:35:22.949494+00:00",
   "posts": [
+    {
+      "id": "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
+      "created_at": "2026-12-15T14:35:22.949494+00:00",
+      "category": "ai",
+      "headline": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
+      "source_title": "AI use is accelerating. So is the gap between companies.",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "8e3524aa5ac597c7dbd08cf66182747af24e8a03148d685fe6a37e4a08824118",
+      "created_at": "2026-12-15T14:35:22.807369+00:00",
+      "category": "ai",
+      "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8e3524aa5ac597c7dbd08cf66182747af24e8a03148d685fe6a37e4a08824118",
+      "source_title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "601c0ea36790d3218bd212c60ea6fd4d9d939df1066abef6cf3be24287ef6882",
       "created_at": "2026-12-15T14:30:40.131189+00:00",
@@ -2398,36 +2426,6 @@
       "hot": false,
       "headline_ne": "मासाचुसेट्सको टिकट सुधार ऐनलाई बिली एलिस, ओलिभिया रोड्रिगो र चापेल रोआनको पनि समर्थन",
       "summary_ne": "'द ग्रेट डिभाइड ऐन' नोआ काहानको एल्बमको नामबाट राखिएको हो, जो यो कानुनलाई समर्थन गर्ने पहिलो कलाकारहरूमध्ये एक हुन्।"
-    },
-    {
-      "id": "3a28ea5cbadf6a7e6d07d881b408fca0a00c6ddc143fb60c4afcf44a85dc7471",
-      "created_at": "2026-12-14T14:00:44.152316+00:00",
-      "category": "science",
-      "headline": "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
-      "summary": "Everyone knows the dinosaurs went extinct 66 million years ago. Except, actually, some lived on in a strange and inhospitable ecosystem now submerged beneath the sea",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2593174-in-the-lost-world-of-zealandia-dinosaurs-thrived-long-after-the-asteroid-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_321802938.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3a28ea5cbadf6a7e6d07d881b408fca0a00c6ddc143fb60c4afcf44a85dc7471",
-      "source_title": "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "46e16c2f1614faa870c2a71b06a26b3a0e6fc78bafd61f6a9d34056062020df9",
-      "created_at": "2026-12-14T13:30:34.506999+00:00",
-      "category": "music",
-      "headline": "Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’",
-      "summary": "The singer hasn't shared how she celebrated her big day on Sunday (Dec. 13), but she definitely wasn't in Cincinnati watching her husband's team lose to the Bengals.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/pop/taylor-swift-celebrates-37th-birthday-throwback-pic-message-1236405823/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=46e16c2f1614faa870c2a71b06a26b3a0e6fc78bafd61f6a9d34056062020df9",
-      "source_title": "Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "टेलर स्विफ्टले देखाइन् बाल्यकालको तस्बिर र स्विफ्टिजलाई मीठो सन्देशसहित मनाइन् ३७औँ जन्मदिन: ‘म तिमीहरूलाई माया गर्छु’",
-      "summary_ne": "गायिकाले आइतबार (डिसेम्बर १३) आफ्नो जन्मदिन कसरी मनाइन् भन्ने खुलाएकी छैनन्, तर उनीCincinnati मा आफ्नो पतिको टिम बेन्गाल्ससँग हारेको खेल हेर्न भने गएकी थिइनन्।"
     }
   ]
 }
