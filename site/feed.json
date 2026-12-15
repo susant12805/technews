@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-15T21:40:58.472318+00:00",
+  "updated": "2026-12-15T21:52:37.240545+00:00",
   "posts": [
+    {
+      "id": "f6d9d133b7c79ce34eee7d2f1b83252de1143a8050bf9e1ab9482f0ea5b0e424",
+      "created_at": "2026-12-15T21:52:37.240545+00:00",
+      "category": "nepal",
+      "headline": "Shivnath and Thori top provincial local governance rankings",
+      "summary": "Shivnath leads among rural municipalities in Sudurpashchim, while Thori ranks first in Madhesh in the government’s latest performance assessment.",
+      "source_name": "The Kathmandu Post",
+      "source_url": "https://kathmandupost.com/national/2026/12/15/shivnath-and-thori-top-provincial-local-governance-rankings",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/sibnathgapa1151220260824321000x0-1797326008.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f6d9d133b7c79ce34eee7d2f1b83252de1143a8050bf9e1ab9482f0ea5b0e424",
+      "source_title": "Shivnath and Thori top provincial local governance rankings",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "b8649e1fd997a7ee532b8e3b638be1e1b780dcf153d028c937034ce53b059af8",
+      "created_at": "2026-12-15T21:52:36.098312+00:00",
+      "category": "music",
+      "headline": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
+      "summary": "The couple’s relationship from 20 years ago is back in the spotlight with new ‘Timberlake’ documentary series",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/justin-timberlake-britney-spears-abortion-1235676394/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/justin-timberlake-britney-spears-abortion.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b8649e1fd997a7ee532b8e3b638be1e1b780dcf153d028c937034ce53b059af8",
+      "source_title": "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T21:52:36.098312+00:00"
+    },
+    {
+      "id": "dbf9a9b0666d15dcd8fabfd3bb2997d8d1d023854cf2ba73cbd95e894b5f5c13",
+      "created_at": "2026-12-15T21:52:35.946290+00:00",
+      "category": "gaming",
+      "headline": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+      "summary": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dbf9a9b0666d15dcd8fabfd3bb2997d8d1d023854cf2ba73cbd95e894b5f5c13",
+      "source_title": "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T21:52:35.946290+00:00"
+    },
     {
       "id": "eecd25eb3c4af6173ab908b2a8ed28485b32a973962e2a0ccc45899adcfe40bf",
       "created_at": "2026-12-15T21:40:58.472318+00:00",
@@ -2378,54 +2422,6 @@
       "hot": false,
       "headline_ne": "एप्पलको रुस प्रतिबन्ध पालनाले निर्वासित डेभलपरहरू प्रभावित",
       "summary_ne": "रुस छाडेका डेभलपरहरूलाई उनीहरूको खाता पुनःस्थापना गर्न एप्पलले एपहरू हटाउन आग्रह गरेको छ। कम्पनीको यो नीतिले नागरिकतालाई ध्यान दिएको छैन।"
-    },
-    {
-      "id": "e818a8ac823d6cfca177b13860afbeac80f696fdfe9927e1016b47ce4debd35a",
-      "created_at": "2026-12-14T20:46:37.868626+00:00",
-      "category": "ai",
-      "headline": "Perplexity Raises Funds at $35 Billion Valuation With Nvidia Participation",
-      "summary": "AI startup Perplexity has secured funding at a $35 billion valuation. The round included participation from Nvidia, driven by the success of the company's pivot to enterprise artificial intelligence.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e818a8ac823d6cfca177b13860afbeac80f696fdfe9927e1016b47ce4debd35a",
-      "headline_ne": "एनभिडियाको सहभागितामा पर्प्लेक्सिटी ३५ अर्ब डलर मूल्यांकनमा रकम संकलन गर्दै",
-      "summary_ne": "एआई स्टार्टअप पर्प्लेक्सिटीले ३५ अर्ब डलरको मूल्यांकनमा लगानी जुटाएको छ। इन्टरप्राइज एआईतर्फको सफल कदमका कारण यस लगानी चरणमा एनभिडियाले पनि सहभागिता जनाएको छ।",
-      "source_title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "e6883344fb6b568b92bc19dd0083a7a3d7c4930d6b03d476dcf9ce890c90816f",
-      "created_at": "2026-12-14T20:40:31.325988+00:00",
-      "category": "music",
-      "headline": "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200",
-      "summary": "The 1984 classic tops the Global 200 for a fifth week and Global Excl. U.S. for a fourth.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/chart-beat/wham-last-christmas-global-charts-all-holiday-1236406273/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e6883344fb6b568b92bc19dd0083a7a3d7c4930d6b03d476dcf9ce890c90816f",
-      "source_title": "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ह्यामको 'लास्ट क्रिष्टमस' बिलबोर्ड ग्लोबल २०० को सम्पूर्ण-चाडपर्व शीर्ष १० मा अग्रस्थानमा",
-      "summary_ne": "सन् १९८४ को यो क्लासिक गीतले ग्लोबल २०० मा पाँचौं हप्ता र अमेरिकाबाहेकको ग्लोबल चार्टमा चौथो हप्ता शीर्ष स्थान ओगटेको छ।"
-    },
-    {
-      "id": "bb4df2daf37d4a29c262de59a397d16dc392589287d68fee541410e0ac6e811f",
-      "created_at": "2026-12-14T20:40:31.310991+00:00",
-      "category": "nepal",
-      "headline": "Bhotekoshi flood causes Rs 472.66 billion in damages",
-      "summary": "KATHMANDU: Nepal suffered total losses and damages worth Rs 472.66 billion due to the August 26 glacial disaster in Bhotekoshi, according to a Post-Disaster Needs Assessment (PDNA) unveiled by the National Planning Commission (NPC). “At prevailing prices, damages and losses are…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/14/579314/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/08/rasuwa-bhotekoshi-1-1-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bb4df2daf37d4a29c262de59a397d16dc392589287d68fee541410e0ac6e811f",
-      "source_title": "Bhotekoshi flood causes Rs 472.66 billion in damages",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "भोटेकोशी बाढीबाट ४७२ अर्ब ६६ करोड रुपैयाँ बराबरको क्षति",
-      "summary_ne": "काठमाडौं: राष्ट्रिय योजना आयोग (NPC) ले सार्वजनिक गरेको विपद्पश्चातको आवश्यकता मूल्याङ्कन (PDNA) प्रतिवेदन अनुसार भोटेकोशीमा गत साउन ११ (अगस्ट २६) मा गएको हिमनदी विपद्का कारण नेपालले कुल ४७२ अर्ब ६६ करोड रुपैयाँ बराबरको क्षति व्यहोरेको छ। “प्रचलित मूल्यका आधारमा क्षति तथा नोक्सानी…”"
     }
   ]
 }

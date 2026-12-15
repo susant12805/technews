@@ -4481,12 +4481,14 @@
     "ab546075fe29a37cfcc9507e4929cec1ea5a8734ab823443a0e0dd03fa07d3fd",
     "49994f542383ee35cb19694c2068d5ce54f3372bfbae293541d7c61822e4806b",
     "60ba9d4fdaaa9d17324c68987ad487821c3a13074ce5f1a8acef3981c165629b",
-    "eecd25eb3c4af6173ab908b2a8ed28485b32a973962e2a0ccc45899adcfe40bf"
+    "eecd25eb3c4af6173ab908b2a8ed28485b32a973962e2a0ccc45899adcfe40bf",
+    "dbf9a9b0666d15dcd8fabfd3bb2997d8d1d023854cf2ba73cbd95e894b5f5c13",
+    "b8649e1fd997a7ee532b8e3b638be1e1b780dcf153d028c937034ce53b059af8",
+    "cb54ba7291cbad397c24292c79620a0e85aac0f588afcea9874a712843391f61",
+    "f6d9d133b7c79ce34eee7d2f1b83252de1143a8050bf9e1ab9482f0ea5b0e424",
+    "cf0958b9ccddf5d9027b335951ca08bdc3c3343349bb97ef02ad8fa7246a7b1d"
   ],
   "titles": [
-    "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
-    "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha",
-    "There’s more to the AI viking slop that’s circulating the internet",
     "Universal First Studio To Cross $2B At 2026 Domestic Box Office",
     "Apple's password reset is offline with error 503",
     "Critical Role Star Explains How Many Players Make the Ideal D&D Party",
@@ -4783,14 +4785,17 @@
     "Muse AI now has a Windows app",
     "A new kind of cyberattack is targeting coding agents",
     "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’",
-    "Nvidia is latest to challenge Jev with its first open weight decision model"
+    "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
+    "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
+    "Shivnath and Thori top provincial local governance rankings"
   ],
   "daily": {
     "2026-12-15": {
       "entertainment": 20,
-      "music": 19,
-      "nepal": 19,
-      "gaming": 19,
+      "music": 20,
+      "nepal": 20,
+      "gaming": 20,
       "business": 10,
       "ai": 15,
       "tech": 19,
@@ -4799,6 +4804,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 190
+    "calls": 191
   }
 }
