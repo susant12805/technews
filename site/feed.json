@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T07:30:32.559302+00:00",
+  "updated": "2026-12-15T08:20:26.168180+00:00",
   "posts": [
+    {
+      "id": "89003601e7c1e6539fb02fd36795de0fde675c4257b1fd25af22590818343822",
+      "created_at": "2026-12-15T08:20:26.168180+00:00",
+      "category": "business",
+      "headline": "Car finance compensation scheme abandoned after watchdog errors",
+      "summary": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=89003601e7c1e6539fb02fd36795de0fde675c4257b1fd25af22590818343822",
+      "source_title": "Car finance compensation scheme abandoned after watchdog errors",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "633b798edbb1c9e265e9134b9d88979f71c03f4d1a8cdc03f8c58e2f2fc9305e",
       "created_at": "2026-12-15T07:30:32.559302+00:00",
@@ -2416,23 +2430,6 @@
       "hot_since": "2026-12-14T06:15:26.828731+00:00",
       "headline_ne": "जो कार्नाहनले एक महिनाभन्दा कम समयमा ‘ब्याड ब्वाइज ५’ लेख्न एआईको प्रयोग गरे",
       "summary_ne": "लेखक तथा निर्देशकले जागिर खोस्न सक्ने र स्टुडियो प्रणालीभित्र दबाब तथा पतन निम्त्याउन सक्ने प्रविधिको 'खतरा' बारे चर्चा गर्दै आफूले कसरी क्लाउडलाई 'अनुसन्धान सहायक' को रूपमा प्रयोग गरे भन्ने बारेमा बताए।"
-    },
-    {
-      "id": "776d7c3131007217242ce9f3e9ecd22fe79d10aed8bd219120a4f0713f5aae1a",
-      "created_at": "2026-12-14T06:15:26.766090+00:00",
-      "category": "nepal",
-      "headline": "Meta Platforms Suffer Outages for Thousands of Users",
-      "summary": "Thousands of users experienced disruptions across Meta's social media and messaging platforms. Instagram recorded the highest number of outage reports among the affected services.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/science-technology/2026/12/14/meta-s-instagram-facebook-whatsapp-down-for-thousands-of-users",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/4DC5H4KEIBOTFL5ZCBDTNK3EZ4-1797227006.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=776d7c3131007217242ce9f3e9ecd22fe79d10aed8bd219120a4f0713f5aae1a",
-      "headline_ne": "हजारौं प्रयोगकर्ताका लागि मेटाका प्लेटफर्महरूमा अवरोध",
-      "summary_ne": "हजारौं प्रयोगकर्ताले मेटाका सामाजिक सञ्जाल र सन्देश आदानप्रदान गर्ने प्लेटफर्महरूमा अवरोध भएको रिपोर्ट गरेका छन्। प्रभावित सेवाहरूमध्ये इन्स्टाग्राममा सबैभन्दा बढी आउटेज रिपोर्ट गरिएको छ।",
-      "source_title": "Meta’s Instagram, Facebook, WhatsApp down for thousands of users",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-14T06:15:26.766090+00:00"
     }
   ]
 }
