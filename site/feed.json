@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T17:05:25.380486+00:00",
+  "updated": "2026-12-15T17:10:48.449173+00:00",
   "posts": [
+    {
+      "id": "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
+      "created_at": "2026-12-15T17:10:48.449173+00:00",
+      "category": "science",
+      "headline": "Neanderthals Used Ocher for Reindeer Hides During Ice Age",
+      "summary": "Neanderthal hunters sought reindeer for warm hides in addition to meat. They used ocher while working these reindeer hides during the last Ice Age.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
+      "headline_ne": "हिमयुगमा निएन्डर्टलहरूले रेनडियरको छाला प्रशोधन गर्न ओकर प्रयोग गर्थे",
+      "summary_ne": "निएन्डर्टल सिकारीहरूले मासुका साथै न्यानो छालाका लागि पनि रेनडियर खोज्थे। उनीहरू अन्तिम हिमयुगमा रेनडियरको छाला प्रशोधन गर्ने क्रममा ओकर प्रयोग गर्दथे।",
+      "source_title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "94ec864f32185c6aa0a953d2cca58c839eaa8a10ffdf8efbe78dfbd57b67d881",
       "created_at": "2026-12-15T17:05:25.380486+00:00",
@@ -2395,23 +2411,6 @@
       "headline_ne": "‘द भ्वाइस: सेलिब्रेटी’ मा इन्फ्लुएन्सर, खेलाडी, सुपर बावल च्याम्पियन, ड्र्याग रेसर र मोडलहरूको रोचक सहभागिता रहने",
       "summary_ne": "एनबीसीमा फेब्रुअरी १ मा प्रसारण हुने यो विशेष संस्करणको सञ्चालन केके पामरले गर्नेछिन्।",
       "hot_since": "2026-12-14T22:20:23.008876+00:00"
-    },
-    {
-      "id": "81064604861f11b5a6f9a66601a7a38bce3c0653c0432198a3a7f7860d4c3bdb",
-      "created_at": "2026-12-14T17:05:28.880629+00:00",
-      "category": "nepal",
-      "headline": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
-      "summary": "Experts expressed alarm at how quickly the discovery of a single crack in commonly deployed software could escalate into a global cybercrime spree.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/science-technology/2026/12/14/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/PZG3N5TNUJK75GDRUKIFXQ7Q3U-1797252806.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=81064604861f11b5a6f9a66601a7a38bce3c0653c0432198a3a7f7860d4c3bdb",
-      "source_title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T17:05:28.880629+00:00",
-      "headline_ne": "नयाँ एआई ह्याकिङ लहरबाट अमेरिकाका अन्तरिक्ष, ऊर्जा र पेटेन्ट एजेन्सीहरू प्रभावित, डेटाले देखायो",
-      "summary_ne": "व्यापक रूपमा प्रयोग हुने सफ्टवेयरमा देखिएको एउटा मात्र त्रुटि कति छिटो विश्वव्यापी साइवरअपराधको शृङ्खलामा परिणत हुन सक्छ भन्ने विषयले विज्ञहरूलाई चिन्तित तुल्याएको छ।"
     }
   ]
 }

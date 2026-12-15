@@ -4414,10 +4414,11 @@
     "580461ec3559dcc2e8d7f94a6c3a04d64e8305ddeef6c24326c7102119477c78",
     "fa7a32e5f7b4dc78303d18c1228f889ea3ecadf521906a138095244e3c0002df",
     "2374d3545f5e8aae3992d1873b4e67f68dc514db0eab3315ab16c7b1529e7337",
-    "94ec864f32185c6aa0a953d2cca58c839eaa8a10ffdf8efbe78dfbd57b67d881"
+    "94ec864f32185c6aa0a953d2cca58c839eaa8a10ffdf8efbe78dfbd57b67d881",
+    "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
+    "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c"
   ],
   "titles": [
-    "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
     "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
     "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
     "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
@@ -4716,7 +4717,8 @@
     "‘Wonka’s The Golden Ticket’ Renewed for Season 2 at Netflix",
     "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
     "Nepathya brings Nepali folk-rock to life for Melbourne audience",
-    "Modest Mouse’s Mr. Brock Announces Solo Tour With Kevin Morby"
+    "Modest Mouse’s Mr. Brock Announces Solo Tour With Kevin Morby",
+    "Neanderthals used ocher to work reindeer hides during the last Ice Age"
   ],
   "daily": {
     "2026-12-15": {
@@ -4727,11 +4729,11 @@
       "business": 10,
       "ai": 8,
       "tech": 13,
-      "science": 11
+      "science": 12
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 151
+    "calls": 152
   }
 }
