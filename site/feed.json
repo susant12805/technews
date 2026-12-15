@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-15T02:40:39.959743+00:00",
+  "updated": "2026-12-15T03:20:36.242725+00:00",
   "posts": [
+    {
+      "id": "e778e8e8502a35e8eaba749867905fb7e618aba30486018b84949f6b920a61bd",
+      "created_at": "2026-12-15T03:20:36.242725+00:00",
+      "category": "tech",
+      "headline": "GPT-6.3 Astra Excels at Video Creation and 3D Modeling",
+      "summary": "According to reports shared on Hacker News, the GPT-6.3 Astra model demonstrates strong capabilities in video creation and 3D modeling tasks. Further details were provided through a link to Simon Willison's website.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e778e8e8502a35e8eaba749867905fb7e618aba30486018b84949f6b920a61bd",
+      "headline_ne": "जीपीटी-६.३ अस्त्र भिडियो निर्माण र थ्रीडी मोडलिङमा उत्कृष्ट",
+      "summary_ne": "हकर न्युजमा साझा गरिएका विवरण अनुसार, जीपीटी-६.३ अस्त्र मोडलले भिडियो निर्माण र थ्रीडी मोडलिङ कार्यहरूमा बलियो क्षमता प्रदर्शन गरेको छ। यससम्बन्धी थप विवरण साइमन विलिसनको वेबसाइटको लिङ्कमार्फत उपलब्ध गराइएको थियो।",
+      "source_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T03:20:36.242725+00:00"
+    },
     {
       "id": "efe3c62674c2d5e9bc48ce0b8aaa76da56a3e369ea70b768b66e7e741179ef73",
       "created_at": "2026-12-15T02:40:39.959743+00:00",
@@ -2417,22 +2434,6 @@
       "hot": false,
       "headline_ne": "के भारतका बैंक ग्राहकहरूले आफ्नो पैसालाई लिएर चिन्ता लिनुपर्छ?",
       "summary_ne": "ऋणदाताहरूले सुरक्षा उपायहरू सुदृढ गर्दै आए पनि विश्वव्यापी आक्रमणहरूले ग्राहकको डरलाई बढावा दिएका छन्।"
-    },
-    {
-      "id": "53c0caf0356246d488e2c69ef0af242dca6ad85ed7d3a945e31b40cb6da5417d",
-      "created_at": "2026-12-14T00:15:43.676793+00:00",
-      "category": "nepal",
-      "headline": "Western disturbance brings cloudy skies, chances of rain",
-      "summary": "KATHMANDU: Cold weather is likely to persist across several parts of the country, with a western low-pressure system bringing cloudy skies, light rain and snowfall to the Himalayan and hilly regions today. The Weather Forecasting Division said the Himalayan region is currently…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/14/579219/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2021/10/Weather-1-e1750897810127-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=53c0caf0356246d488e2c69ef0af242dca6ad85ed7d3a945e31b40cb6da5417d",
-      "source_title": "Western disturbance brings cloudy skies, chances of rain",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पश्चिमी वायुको प्रभावले आंशिक बदली, वर्षा र हिमपातको सम्भावना",
-      "summary_ne": "काठमाडौं: पश्चिमी न्यूनचापीय प्रणालीको प्रभावका कारण देशका अधिकांश भूभागमा चिसो बढेको छ। आज हिमाल र पहाडी क्षेत्रमा आंशिकदेखि सामान्य बदली रही हल्का वर्षा तथा हिमपातको सम्भावना रहेको छ। मौसम पूर्वानुमान महाशाखाका अनुसार हाल हिमाली क्षेत्रमा..."
     }
   ]
 }
