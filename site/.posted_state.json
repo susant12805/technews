@@ -4236,10 +4236,11 @@
     "706c871b252b9b078845cc7e11fca1fd9d946ba647ba43a386bc66654ad12930",
     "194d015e7a0f9e5bce3a0cf993d407005108496a0db007b55f80ef39a9bc84c5",
     "e778e8e8502a35e8eaba749867905fb7e618aba30486018b84949f6b920a61bd",
-    "cfade64fe1e21357fecb1462de5c0159cb13b63bbe67cfd5fe784db2e9697a13"
+    "cfade64fe1e21357fecb1462de5c0159cb13b63bbe67cfd5fe784db2e9697a13",
+    "071f789c4e2195df20a2e9984d00ddb4e507d48138d65a17c98856d00b51a040",
+    "908a674de2a7a464e520091996df024e00a9143469f9b52b1f0271c7d0801a26"
   ],
   "titles": [
-    "ICC World Cup Qualifiers: Nepal defeats Jersey by three wickets",
     "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
     "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
     "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News",
@@ -4538,7 +4539,8 @@
     "Kathmandu’s minimum temperature drops to 3.7 degrees Celsius",
     "Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’",
     "Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming",
-    "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+    "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "I got hacked and now treat local security with more care"
   ],
   "daily": {
     "2026-12-15": {
@@ -4548,11 +4550,11 @@
       "gaming": 4,
       "business": 1,
       "ai": 1,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 38
+    "calls": 39
   }
 }
