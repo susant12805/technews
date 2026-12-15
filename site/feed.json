@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-15T21:52:37.240545+00:00",
+  "updated": "2026-12-15T21:55:25.847315+00:00",
   "posts": [
+    {
+      "id": "2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
+      "created_at": "2026-12-15T21:55:25.847315+00:00",
+      "category": "tech",
+      "headline": "OpenPilot 1.0",
+      "summary": "https://blog.comma.ai/openpilot1.0/ https://news.ycombinator.com/item?id=50909348",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://blog.comma.ai/openpilot1.0/",
+      "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
+      "source_title": "OpenPilot 1.0",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T21:55:25.847315+00:00"
+    },
     {
       "id": "f6d9d133b7c79ce34eee7d2f1b83252de1143a8050bf9e1ab9482f0ea5b0e424",
       "created_at": "2026-12-15T21:52:37.240545+00:00",
@@ -2406,22 +2421,6 @@
       "hot": false,
       "headline_ne": "स्पेसएक्सले अर्को स्टारशिप उडान आइतबारका लागि तय गर्‍यो",
       "summary_ne": "स्पेसएक्सले आफ्नो अर्को स्टारशिप उडान आइतवारका लागि निर्धारण गरेको छ। आगामी प्रक्षेपणमा बुस्टर समात्ने उद्देश्यले गरिएका केही परिमार्जनहरू समावेश छन्।"
-    },
-    {
-      "id": "87231c3d4532340d79632cb8242595e523729fcef11bf4c5c3dc98bd9a75c679",
-      "created_at": "2026-12-14T21:20:30.433796+00:00",
-      "category": "tech",
-      "headline": "Apple's Russia Sanctions Compliance Affects Exiled Developers",
-      "summary": "एप्पलले रुส छाडेका डेभलपरहरूलाई उनीहरूको खाता पुनःस्थापना गर्न एपहरू हटाउन आग्रह गरेको छ। कम्पनीको यो नीतिले नागरिकतालाई ध्यान दिएको छैन।",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=87231c3d4532340d79632cb8242595e523729fcef11bf4c5c3dc98bd9a75c679",
-      "source_title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एप्पलको रुस प्रतिबन्ध पालनाले निर्वासित डेभलपरहरू प्रभावित",
-      "summary_ne": "रुस छाडेका डेभलपरहरूलाई उनीहरूको खाता पुनःस्थापना गर्न एप्पलले एपहरू हटाउन आग्रह गरेको छ। कम्पनीको यो नीतिले नागरिकतालाई ध्यान दिएको छैन।"
     }
   ]
 }
