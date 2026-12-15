@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T13:50:37.629310+00:00",
+  "updated": "2026-12-15T14:10:37.290269+00:00",
   "posts": [
+    {
+      "id": "2f833277792ac8b79f3d21b4c93fc22ceea1171ad42e8b4e2a344fd31977603f",
+      "created_at": "2026-12-15T14:10:37.290269+00:00",
+      "category": "business",
+      "headline": "Tesla's Self-Driving System Approved for Entire EU",
+      "summary": "Tesla states the approval is a positive step toward releasing the technology in the UK. However, safety concerns have been raised by campaigners regarding the system.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2f833277792ac8b79f3d21b4c93fc22ceea1171ad42e8b4e2a344fd31977603f",
+      "headline_ne": "टेस्लाको सेल्फ-ड्राइभिङ प्रणाली सम्पूर्ण ईयूमा स्वीकृत",
+      "summary_ne": "यो स्वीकृति बेलायतमा उक्त प्रविधि सार्वजनिक गर्ने दिशातर्फको सकारात्मक कदम भएको टेस्लाले जनाएको छ। यद्यपि, अभियानकर्मीहरूले यस प्रणालीलाई लिएर सुरक्षासम्बन्धी चिन्ता व्यक्त गरेका छन्।",
+      "source_title": "Tesla's self-driving system approved for whole of EU",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "823a3d02e3213066254dfc3ffc37b8db06ec181515b2da0a83add58b2e4feea2",
       "created_at": "2026-12-15T13:50:37.629310+00:00",
@@ -216,8 +232,9 @@
       "image": "https://deadline.com/wp-content/uploads/2026/05/200723.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=eda855a20ba39ce9e108805e6ade5d45c9e3dc51a6c36f01ca21814cc76139f8",
       "source_title": "Goya Awards: ‘La Bola Negra’ Dominates With Record-Matching 20 Nominations",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-15T14:10:22.865390+00:00"
     },
     {
       "id": "b1ebc721a405b628fc54a760734fc1b7178a8b7ca8625174e5410eb6cbab64d8",
@@ -2407,22 +2424,6 @@
       "hot": false,
       "headline_ne": "युरोपियन फिल्म मार्केट सम्मेलनमा ‘स्लो हर्सिज’का निर्माता, बिबिसी फिल्म प्रमुख र नियोनका कार्यकारी वक्ताका रूपमा रहने",
       "summary_ne": "फेब्रुअरी १० देखि १६ सम्म बर्लिनमा आयोजना हुने युरोपियन फिल्म मार्केट (इएफएम) ले इएफएम सम्मेलनमा भाग लिने केही प्रमुख वक्ताहरूको घोषणा गरेको छ। इएफएमले पुस्तकलाई स्क्रिनमा रूपान्तरण गर्ने कार्यमा विस्तारित कार्यक्रमसहित आगामी वर्ष आफ्ना गतिविधिहरू थप बढाउने पनि घोषणा गरेको छ।"
-    },
-    {
-      "id": "28c24ec249d74159876b299027d3df5a01531a11bb924c89a2dc53a35ebc98e1",
-      "created_at": "2026-12-14T13:25:25.442689+00:00",
-      "category": "gaming",
-      "headline": "Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch",
-      "summary": "Grinding Gear Games' action RPG has left early access and gone free-to-play on PC, PS5, and Xbox",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/path-of-exile-2-steam-players-launch/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/12/path-of-exile-2-best-classes-8.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=28c24ec249d74159876b299027d3df5a01531a11bb924c89a2dc53a35ebc98e1",
-      "source_title": "Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "भर्जन १.० सार्वजनिक भएपछि 'पथ अफ एक्साइल २' का प्रयोगकर्ता एकैपटक करिब १० लाख पुगे",
-      "summary_ne": "ग्राइन्डिङ गियर गेम्सको यो एक्सन आरपीजी गेम अर्ली एक्सेसबाट बाहिर आएर पीसी, पीएस५ र एक्सबक्समा निःशुल्क (फ्री-टु-प्ले) उपलब्ध भएको छ।"
     }
   ]
 }
