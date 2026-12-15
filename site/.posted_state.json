@@ -4257,13 +4257,15 @@
     "42cef52d9ffa7374692212d281e1c5fc4b73ecbcaf13f38a686ca5b9a55849b6",
     "c842bad561ef3d51862fa1162f1de14e9cc5e6c40618038d8d81a5384747c8f6",
     "d3209c56b1194e4c7fea01820ed3e99d62c4713309cc311ac660738645e17d85",
-    "669a75e8a1d4232c445328bdff63cfda6e3459a9eb7081f12e0993aadf899168"
+    "669a75e8a1d4232c445328bdff63cfda6e3459a9eb7081f12e0993aadf899168",
+    "59cc60afc3414faa2cb14a1c11f7ba4fb8cbeda0c729cea0c55a88e4ee228925",
+    "490ed41a8a234b0a3878e0e87f7bcae47ddcb1f4e3876d46a0097d55d3e5970a",
+    "8df8bdf7728bf9c5049e058106c5cf0cd854c54d822080af381775c3014d970e",
+    "10937af58c969dc026cd2c13286d0b15707cd9805fdd140d6247d32432702151",
+    "264405511be825b80bdb3ac0b21eb08273e768e3fbd11b096ea565e11a120bf8",
+    "44f0bb449a036760aa260d3e941115e9b5ef4096fc217a022613cbe4d2fd0b47"
   ],
   "titles": [
-    "7 Major Changes The Game Awards Needs to Make to Be Taken Seriously",
-    "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
-    "Search smuggling: AI rigs its research to prove its point",
-    "Budget to be allocated based on needs and priorities: Finance Minister Wagle",
     "Tom Cruise’s Most Terrifying Sci-Fi Movie Is Free to Watch on YouTube",
     "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones",
     "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
@@ -4559,14 +4561,18 @@
     "Warner Bros. Warns ‘The Pitt’ Lawsuit Could Chill Hollywood’s Creative Process",
     "Nepal and Namibia in race for World Cup Qualifier Playoff title",
     "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
-    "Many Shades of Lake Magadi"
+    "Many Shades of Lake Magadi",
+    "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
+    "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side",
+    "‘The Voice’ Crowns Its Season 30 Winner",
+    "Opposition petition to summon Parliament sets up constitutional showdown"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 6,
-      "music": 6,
-      "nepal": 6,
-      "gaming": 6,
+      "entertainment": 7,
+      "music": 7,
+      "nepal": 7,
+      "gaming": 7,
       "business": 1,
       "ai": 1,
       "tech": 2,
@@ -4575,6 +4581,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 60
+    "calls": 61
   }
 }
