@@ -4333,13 +4333,14 @@
     "13cacda9c3672185bdb03cc273d492dd3966a101b60dec3242dc79ce39545b27",
     "16e6a33fea261d9b72a64f8a1f23591cf1b16c853aa872dbe5b26cc3f4254c36",
     "26b95f4dad397c21d6ec6c8db7e8c62ef594115e4cb186a43c0781fbc9489e5d",
-    "457af3ebdaa06ab9ce8ca6d1dc375a8ff723fc3712ee03ebe452af25596800d8"
+    "457af3ebdaa06ab9ce8ca6d1dc375a8ff723fc3712ee03ebe452af25596800d8",
+    "b1ebc721a405b628fc54a760734fc1b7178a8b7ca8625174e5410eb6cbab64d8",
+    "eda855a20ba39ce9e108805e6ade5d45c9e3dc51a6c36f01ca21814cc76139f8",
+    "88cbfa6850928d0ff6c3362606664254ce554b4a50edb23122cffd9f2409d205",
+    "80de1c2f18fbb818a40f89d236faaa49cea7166599329a0482800e840ae1e7cb",
+    "0616198d6e72cb73d845cda8d6649262d54cf219ba2d25325dd580c491273fbc"
   ],
   "titles": [
-    "Researchers derailed AI cyberattacks with video games",
-    "Where to Stream UFC 335: Oliveira vs. Lopes",
-    "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free",
-    "Korala border blanketed in snow as severe cold intensifies",
     "OpenAI proves the abc conjecture [pdf]",
     "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments",
     "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
@@ -4635,14 +4636,18 @@
     "DMA’S Named Most-Played Artist on Australia’s Triple J in 2026",
     "Fujifilm issues warning as vibe-coded firmware goes viral",
     "First major redesign of euro banknotes revealed",
-    "In 2026, AI entertainment was still too sloppy for its own good"
+    "In 2026, AI entertainment was still too sloppy for its own good",
+    "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+    "Goya Awards: ‘La Bola Negra’ Dominates With Record-Matching 20 Nominations",
+    "Nepali Army helicopter rescues mother and infant in Bajura",
+    "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 11,
-      "music": 11,
-      "nepal": 11,
-      "gaming": 11,
+      "entertainment": 12,
+      "music": 12,
+      "nepal": 12,
+      "gaming": 12,
       "business": 6,
       "ai": 2,
       "tech": 4,
@@ -4651,6 +4656,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 110
+    "calls": 111
   }
 }
