@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-15T15:51:03.213239+00:00",
+  "updated": "2026-12-15T16:00:50.648550+00:00",
   "posts": [
+    {
+      "id": "f4b8a89ba0f0bfc532d3ab883e4613a6293d78c5facb5e7b0c1b68ca50f002ff",
+      "created_at": "2026-12-15T16:00:50.648550+00:00",
+      "category": "science",
+      "headline": "How I created a winter feast using the foraging techniques of ancient humans",
+      "summary": "Our ancient ancestors had sophisticated ways of making plants into surprisingly tasty snacks. Benjamin Taub set out to follow in their footsteps",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2599289-how-i-created-a-winter-feast-using-the-foraging-techniques-of-ancient-humans/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320876444.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f4b8a89ba0f0bfc532d3ab883e4613a6293d78c5facb5e7b0c1b68ca50f002ff",
+      "source_title": "How I created a winter feast using the foraging techniques of ancient humans",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "cd69f02b97fe27c4870b13fb96b5545f1bd505728d77d783b53951c858660b77",
+      "created_at": "2026-12-15T16:00:50.646604+00:00",
+      "category": "science",
+      "headline": "Engineered electromagnetic fields could make objects disappear without a cloak",
+      "summary": "Researchers have found that carefully engineered electromagnetic fields can manipulate light to make objects completely vanish. This approach could potentially make items disappear without the need for a physical cloak.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323528119.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cd69f02b97fe27c4870b13fb96b5545f1bd505728d77d783b53951c858660b77",
+      "headline_ne": "इन्जिनियर गरिएको इलेक्ट्रोम्याग्नेटिक क्षेत्रले वस्तुहरूलाई लुगा विना गायब बनाउन सक्ने",
+      "summary_ne": "शोधकर्ताहरूले सावधानीपूर्वक इन्जिनियर गरिएको इलेक्ट्रोम्याग्नेटिक क्षेत्रले प्रकाशलाई नियन्त्रण गरेर वस्तुहरूलाई पूर्ण रूपमा गायब बनाउन सक्ने पत्ता लगाएका छन्। यस दृष्टिकोणले भौतिक खोल (Cloak) को आवश्यकता बिना वस्तुहरूलाई गायब बनाउन सम्भव बनाउन सक्छ।",
+      "source_title": "Invisibility fields could make objects disappear without a cloak",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "86dc4ead3a785c19d868f183918c1e42d20b0fa1bbed702c6020516132d49db3",
       "created_at": "2026-12-15T15:51:03.213239+00:00",
@@ -2386,40 +2416,6 @@
       "hot": false,
       "headline_ne": "OpenAI ले दशकौँ टाढा मानिएको गणितीय प्रमाण सार्वजनिक गर्‍यो",
       "summary_ne": "एन्थ्रोपिकले आठ वटा सङ्ख्या सिद्धान्तका पजलहरू समाधान गरेको दाबी गरेको केही दिनपछि, OpenAI ले 'शान्चुएलको अनुमान' को प्रमाणसहित १२ वटा समस्याहरूको विस्तृत समाधान प्रकाशित गर्दै आफ्नो प्रतिद्वन्द्वीलाई पछि पारेको छ।"
-    },
-    {
-      "id": "9f7de87277604ad7fb201eaf2631bd68840aa16555efd75a300dd85b384a091c",
-      "created_at": "2026-12-14T15:50:35.361493+00:00",
-      "category": "gaming",
-      "headline": "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
-      "summary": "The directors behind Star Wars: Knights of the Old Republic Remake explains what's new in their take on the classic RPG.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/star-wars-kotor-remake-interview/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knights-of-the-old-republic-villain.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9f7de87277604ad7fb201eaf2631bd68840aa16555efd75a300dd85b384a091c",
-      "source_title": "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T15:50:35.361493+00:00",
-      "headline_ne": "स्टार वार्स: कोटर रिमेक, फ्यानहरूले वर्षौंदेखि अनुमान गर्दै आएका कुराहरूमा ‘केही नयाँ थप्दै’",
-      "summary_ne": "स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेकका निर्देशकहरूले यस क्लासिक आरपीजीको नयाँ संस्करणमा के नयाँ छ भन्ने बारेमा स्पष्टीकरण दिएका छन्।"
-    },
-    {
-      "id": "8022cd557a16198e2aea9ec2b9a2b7cc6e0cba0bed6ba81dde95bd20389b684f",
-      "created_at": "2026-12-14T15:50:35.359757+00:00",
-      "category": "entertainment",
-      "headline": "Rosie O’Donnell Returns to U.S. After Ireland Move Over Trump’s Election: ‘I’m Back and I’m Staying’",
-      "summary": "Rosie O’Donnell, who announced last year she had moved to Ireland because of Donald Trump, has returned home to the U.S. “I’m back, and I’m staying,” she said in a 10-minute TikTok video on Monday. ”And I’m very excited about being around my friends and family and being back…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/global/rosie-odonnell-moves-back-us-ireland-trump-1236973809/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Rosie-ODonnell.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8022cd557a16198e2aea9ec2b9a2b7cc6e0cba0bed6ba81dde95bd20389b684f",
-      "source_title": "Rosie O’Donnell Returns to U.S. After Ireland Move Over Trump’s Election: ‘I’m Back and I’m Staying’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T15:50:35.359757+00:00",
-      "headline_ne": "ट्रम्पको निर्वाचनपछि आयरल्याण्ड सरेकी रोजी ओडोनेलको अमेरिकामै फिर्ती: ‘म फर्किएँ र यहीं बस्छु’",
-      "summary_ne": "डोनाल्ड ट्रम्पका कारण गत वर्ष आयरल्याण्ड सरेको घोषणा गरेकी रोजी ओडोनेल स्वदेश अमेरिका फर्किएकी छिन्। उनले सोमबार १० मिनेटको टिकटक भिडियोमा भनिन्, “म फर्किएँ र यहीं बस्छु।” साथै, उनले आफ्ना साथीहरू र परिवारको वरपर रहन पाएकोमा तथा फर्कन पाउँदा धेरै उत्साहित भएको बताइन।"
     }
   ]
 }
