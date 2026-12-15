@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-15T18:05:28.682095+00:00",
+  "updated": "2026-12-15T18:10:43.592773+00:00",
   "posts": [
+    {
+      "id": "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
+      "created_at": "2026-12-15T18:10:43.592773+00:00",
+      "category": "tech",
+      "headline": "Ask HN: How do I stop getting dumber",
+      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50906074",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
+      "source_title": "Ask HN: How do I stop getting dumber",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T18:10:43.592773+00:00"
+    },
     {
       "id": "65243fa546e0dd39e442e9964acd7f74f8d6b4a78d39aae766977aed471256da",
       "created_at": "2026-12-15T18:05:28.682095+00:00",
@@ -2403,22 +2418,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-14T17:50:25.622267+00:00"
-    },
-    {
-      "id": "375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
-      "created_at": "2026-12-14T17:20:36.790861+00:00",
-      "category": "science",
-      "headline": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-      "summary": "Evidence suggests they identify an upper bounds on the best possible result.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=375d85cd08ee87162bcfdedf806b18741bc4dd1c2cd9d604f1241a5b03775387",
-      "source_title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बाँदरहरूले एल्गोरिदमजस्ता तरिका प्रयोग गरेर 'न्यापस्याक समस्या' हल गरे",
-      "summary_ne": "तिनीहरूले उत्तम सम्भावित नतिजाका लागि उपल्लो सीमा निर्धारण गर्ने गरेको प्रमाण भेटिएको छ।"
     }
   ]
 }
