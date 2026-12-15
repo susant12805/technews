@@ -4400,11 +4400,12 @@
     "f4b8a89ba0f0bfc532d3ab883e4613a6293d78c5facb5e7b0c1b68ca50f002ff",
     "ff95f8a8cc405d74a01e54014373e3f11f03ae86c25bd1701a87ffb0b23f4329",
     "22162d103fd5b520d582fe3ec7088876b7ebfe74ffbde9d42b8ecb10f5241b5f",
-    "9bf02b9d10ca6aa8849b47a12a7100744c9110b0b8b00836c189bbfe50fe0ac2"
+    "9bf02b9d10ca6aa8849b47a12a7100744c9110b0b8b00836c189bbfe50fe0ac2",
+    "63e807e15cc8f5f00eda4eecbd8c79879bbe3a3f6e8111ec5276f7bdbdb286ca",
+    "37cf59f57b777d6b5d90d70a4db6d244487aaaca9bd18b9bf29372ad98d067c6",
+    "6fda7b351f3c12d2de0df4f1cef058a3405c0b22947a7c4f3b5e6fb59744a000"
   ],
   "titles": [
-    "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
-    "‘No Last Calls for Legends’: Lemmy Kilmister’s Ashes to Be Enshrined at Melbourne Rock Bar",
     "Departmental teams dominate medal standings at 10th National Games",
     "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
     "How to keep your parcels safe from thieves ahead of Christmas",
@@ -4702,7 +4703,9 @@
     "Invisibility fields could make objects disappear without a cloak",
     "How I created a winter feast using the foraging techniques of ancient humans",
     "Public’s new trading platform is built around AI",
-    "Former Microsoft exec Joe Belfiore is back with a new AI app"
+    "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "Great Egret at NASA Kennedy"
   ],
   "daily": {
     "2026-12-15": {
@@ -4712,12 +4715,12 @@
       "gaming": 15,
       "business": 10,
       "ai": 8,
-      "tech": 10,
-      "science": 10
+      "tech": 11,
+      "science": 11
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 148
+    "calls": 149
   }
 }

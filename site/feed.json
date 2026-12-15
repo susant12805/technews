@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-15T16:30:47.894780+00:00",
+  "updated": "2026-12-15T16:50:42.432135+00:00",
   "posts": [
+    {
+      "id": "6fda7b351f3c12d2de0df4f1cef058a3405c0b22947a7c4f3b5e6fb59744a000",
+      "created_at": "2026-12-15T16:50:42.432135+00:00",
+      "category": "science",
+      "headline": "Great Egret at NASA Kennedy",
+      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6fda7b351f3c12d2de0df4f1cef058a3405c0b22947a7c4f3b5e6fb59744a000",
+      "source_title": "Great Egret at NASA Kennedy",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "37cf59f57b777d6b5d90d70a4db6d244487aaaca9bd18b9bf29372ad98d067c6",
+      "created_at": "2026-12-15T16:50:42.430321+00:00",
+      "category": "tech",
+      "headline": "Wikimedia Hardware Costs Triple Due to Component Shortages and AI Bots",
+      "summary": "The Wikimedia Foundation announced that its annual hardware costs have tripled to $13 million due to component shortages and price hikes. The nonprofit stated that traffic from AI bots is also contributing to the issue.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=37cf59f57b777d6b5d90d70a4db6d244487aaaca9bd18b9bf29372ad98d067c6",
+      "headline_ne": "कम्पोनेन्ट अभाव र एआई बोटका कारण विकिपिडियाको हार्डवेयर खर्च तीन गुणाले बढ्यो",
+      "summary_ne": "विकिपिडिया सञ्चालन गर्ने विकिमिडिया फाउन्डेसनले कम्पोनेन्टको अभाव र मूल्य वृद्धिका कारण वार्षिक हार्डवेयर खर्च तीन गुणा बढेर १ करोड ३० लाख डलर पुगेको बताएको छ। गैरनाफामुखी संस्थाले एआई बोटहरूको ट्राफिकका कारण पनि समस्या थपिएको जनाएको छ।",
+      "source_title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "22162d103fd5b520d582fe3ec7088876b7ebfe74ffbde9d42b8ecb10f5241b5f",
       "created_at": "2026-12-15T16:30:47.894780+00:00",
@@ -2384,38 +2414,6 @@
       "hot": false,
       "headline_ne": "अमेरिकामा प्रजनन उमेरका लगभग आधा महिलाहरूमा आइरनको कमी",
       "summary_ne": "आइरनको कमी पत्ता लगाउने मापदण्डमा गरिएको नयाँ संशोधनपछि अमेरिकामा १२ देखि ४९ वर्ष उमेर समूहका लगभग आधा किशोरी तथा महिलाहरू यो समस्याबाट प्रभावित भएको देखिएको छ।"
-    },
-    {
-      "id": "0a624596bb73c28aaa57dc9072a41128852abb25634503d266bccb24fee94043",
-      "created_at": "2026-12-14T16:01:46.008377+00:00",
-      "category": "science",
-      "headline": "13 fiendishly difficult scientific riddles to test your mind",
-      "summary": "An asteroid impact, a mysterious bone and a mathematical constant concealed in song. What better way to exercise the grey matter than to take a tour through Earth’s history, solving riddles as you go?",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2589328-13-fiendishly-difficult-scientific-riddles-to-test-your-mind/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_322551050.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0a624596bb73c28aaa57dc9072a41128852abb25634503d266bccb24fee94043",
-      "source_title": "13 fiendishly difficult scientific riddles to test your mind",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "तपाईँको दिमाग जाँच गर्न वैज्ञानिक रूपमा अत्यन्त कठिन १३ वटा पहेलीहरू",
-      "summary_ne": "एउटा क्षुद्रग्रहको प्रभाव, रहस्यमय हाड र गीतमा लुकेको गणितीय स्थिरांक। पृथ्वीको इतिहासको यात्रा गर्दै, जाँदाजाँदै पहेलियाँहरू समाधान गर्नुभन्दा दिमागलाई कसरत गराउने उत्तम तरिका अरू के हुन सक्छ?"
-    },
-    {
-      "id": "fa60f9f4f9c1f1849beb7fbc19c9c2c406522e50dd5d3e6d0f6dad2a9d4ac190",
-      "created_at": "2026-12-14T15:55:25.989282+00:00",
-      "category": "business",
-      "headline": "Trade wars, real wars and the economics of the G20",
-      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d4/live/231a55b0-f7d1-11f1-a11e-7d1d67700488.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fa60f9f4f9c1f1849beb7fbc19c9c2c406522e50dd5d3e6d0f6dad2a9d4ac190",
-      "source_title": "Trade wars, real wars and the economics of the G20",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "व्यापार युद्ध, वास्तविक युद्ध र जी-२० को अर्थशास्त्र",
-      "summary_ne": "व्यापार युद्धदेखि वास्तविक युद्ध र एआई (कृत्रिम बौद्धिकता) ले सिर्जना गरेका जोखिमहरूसम्म, बीबीसीका फाइसल इस्लामले जी-२० शिखर सम्मेलनमा रहेका मुख्य मुद्दाहरूको विश्लेषण गरेका छन्।"
     }
   ]
 }
