@@ -4314,13 +4314,18 @@
     "10058015649ffafae08ef3c2aeacbf5fad251874a0051be1776f622b6e335636",
     "6d6d7270ff1c09a26a80a24869c5f90ee3eb8c0c818437582354a15222d36d41",
     "fd04dbe3676727292bcaa21ba102ff8a57fdc60e978e67a0b896bb10993443da",
-    "5a51191df60d916aa2dad3dae184d64cd2f740f6472b190d4b334b084ce08fdf"
+    "5a51191df60d916aa2dad3dae184d64cd2f740f6472b190d4b334b084ce08fdf",
+    "628a3de3ba0eafd1fd3caeaa1b9915494ca0305ca581149d43aab281386c9660",
+    "f7ba306ee3a9488e258966e6c54ed25224891f98aa0e0920766defcd2c380fec",
+    "98321414aecb4cc1a2a052b37400e2dfe720166d672d3bc37817d61bfd8c8971",
+    "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
+    "7407b0eaf03241041f5858f4ae7349384b4c19c389484ea914c0126d315c83f1",
+    "2ce950a9662d8f1dcdbf083ba2b004b69cc9f69b01c7d98414779b92551bb591",
+    "419afcac5f4252c54c6d9489a7af7a2a8d1988655e0ab3365b7b39ce7bae95fe",
+    "d94eace1fae32b93c3ff6db01ef89325ba5286de5503565f559675be1841488c",
+    "63658a0f8adef0e6087866d9929238255c5d7e2878b4a370771c04c52f382679"
   ],
   "titles": [
-    "OpenAI reportedly sees major revenue slowdown",
-    "Christopher Nolan Had John Leguizamo Throw Real Puppies Off a Cliff in The Odyssey",
-    "Lego owner set to take over UK theme park giant",
-    "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
     "Naughty Dog Veteran on GTA 6: ‘They’re Skating to Where We’ve Been for a Very Long Time’",
     "Cannes Winner ‘The Dreamed Adventure’ Tops Hainan Island Festival as Trine Dyrholm Takes Acting Prize",
     "NC directs districts to submit list of Deuba faction supporters within a week",
@@ -4616,14 +4621,18 @@
     "Seven arrested for harassing passengers in Balkhu",
     "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break",
     "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
-    "Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester"
+    "Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester",
+    "‘Line of Duty’ to End With Season 7",
+    "First Avengers: Doomsday Reactions Are In, and the Verdict Is Mixed",
+    "Finance Committee directs EPF to submit future action plan within a week",
+    "DMA’S Named Most-Played Artist on Australia’s Triple J in 2026"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 10,
-      "music": 10,
-      "nepal": 10,
-      "gaming": 10,
+      "entertainment": 11,
+      "music": 11,
+      "nepal": 11,
+      "gaming": 11,
       "business": 5,
       "ai": 2,
       "tech": 2,
@@ -4632,6 +4641,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 100
+    "calls": 101
   }
 }
