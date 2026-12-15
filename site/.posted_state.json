@@ -4246,13 +4246,13 @@
     "dd3969fc1247beb3a4e1d44e2e0291983c4b3d42a395871c7cbd368046807679",
     "4a816152430d7747e5ac9e294b9a382a78b35f504e2fd3c15a29c37d75e1717e",
     "01c0a33691afae7116be79ced92ff056137108ca999d6ed4e556c56c822cad79",
-    "1091c0f81858967cb832eaefe793fde9d6f8b0a77f1f60a12e9c52fac0c6598f"
+    "1091c0f81858967cb832eaefe793fde9d6f8b0a77f1f60a12e9c52fac0c6598f",
+    "1f4332dc41d491efe6d6900db3b499ea06b8fdaaa02ce7751032110829adfab2",
+    "4150c1813b99185f4292f1bee6ce2e7185981629b81bfa970421c2cb612f4305",
+    "e8ac441cdf809a4b3e3082e3ee05652528e087b860e25df93cecfc39115cc2d1",
+    "912840326aeee50202df6a363a1216fcf24fd05cf117374966f0720f555c2a83"
   ],
   "titles": [
-    "Gandaki clinch bronze in men’s volleyball at 10th National Games",
-    "007 First Light tops 5 million sales",
-    "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
-    "AI fan films have none of their low-budget predecessors’ human charm",
     "RPP’s eighth General Convention begins in Kathmandu",
     "7 Major Changes The Game Awards Needs to Make to Be Taken Seriously",
     "China Film Archive Bets on AI Restoration as Thai Counterpart Warns of Fabricated Detail",
@@ -4548,14 +4548,18 @@
     "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
     "Five parliamentary committees scheduled to meet today",
     "The Killers’ Dave Keuning Seeks Public’s Help in Identifying Armed Intruders Who Broke Into House",
-    "It’s Officially the End of an Era for Modern Star Trek"
+    "It’s Officially the End of an Era for Modern Star Trek",
+    "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
+    "Warner Bros. Warns ‘The Pitt’ Lawsuit Could Chill Hollywood’s Creative Process",
+    "Nepal and Namibia in race for World Cup Qualifier Playoff title",
+    "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 5,
-      "music": 5,
-      "nepal": 5,
-      "gaming": 5,
+      "entertainment": 6,
+      "music": 6,
+      "nepal": 6,
+      "gaming": 6,
       "business": 1,
       "ai": 1,
       "tech": 2
@@ -4563,6 +4567,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 50
+    "calls": 51
   }
 }
