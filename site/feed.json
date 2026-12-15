@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-15T11:05:31.190879+00:00",
+  "updated": "2026-12-15T11:35:32.505863+00:00",
   "posts": [
+    {
+      "id": "b43a7461902c5cdb610532f18fe14198c1002958cd32a31bb03016cfdde45f47",
+      "created_at": "2026-12-15T11:35:32.505863+00:00",
+      "category": "business",
+      "headline": "First major redesign of euro banknotes revealed",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b43a7461902c5cdb610532f18fe14198c1002958cd32a31bb03016cfdde45f47",
+      "source_title": "First major redesign of euro banknotes revealed",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "02aa10514418946c905207ee69bedf30816b641334ff0c2bd4fb9117bf6cd4b1",
+      "created_at": "2026-12-15T11:35:32.476482+00:00",
+      "category": "tech",
+      "headline": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=02aa10514418946c905207ee69bedf30816b641334ff0c2bd4fb9117bf6cd4b1",
+      "source_title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "63658a0f8adef0e6087866d9929238255c5d7e2878b4a370771c04c52f382679",
       "created_at": "2026-12-15T11:05:31.190879+00:00",
@@ -2402,38 +2430,6 @@
       "headline_ne": "माइक्रोसफ्टद्वारा जीटीए ६ को उपलब्धि जोडिएका एक्सबक्सका अभद्र भाषासम्बन्धी प्रतिबन्धहरू खारेज",
       "summary_ne": "जीटीए ६ को एउटा अभद्र शीर्षक भएको उपलब्धि स्वचालित रूपमा सेयर हुँदा प्रोफाइलमा प्रतिबन्ध पाएका एक्सबक्स प्रयोगकर्ताहरूको सजाय माइक्रोसफ्टले फिर्ता लिइरहेको छ। च्याप्टर २ को मुख्य मिसन पूरा गरेपछि प्राप्त हुने उक्त उपलब्धि प्रयोगकर्ताहरूको अनलाइन गतिविधि फिडमा स्वतः सेयर भएको थियो।",
       "hot_since": "2026-12-14T15:00:38.988801+00:00"
-    },
-    {
-      "id": "35d3f5ed0808ea5bb76f7b492e02a030fd42aa9b17097ffcbb96ae8a3f27f057",
-      "created_at": "2026-12-14T10:30:34.840861+00:00",
-      "category": "science",
-      "headline": "What the maths problems AI can’t solve reveal about the limits of knowledge",
-      "summary": "AI’s flood of solutions to previously intractable mathematical problems suggests they are more than a match for us in joining logical dots. But are they capable of pushing the boundaries of thought itself?",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2600823-what-the-maths-problems-ai-cant-solve-reveal-about-the-limits-of-knowledge/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323569584.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=35d3f5ed0808ea5bb76f7b492e02a030fd42aa9b17097ffcbb96ae8a3f27f057",
-      "source_title": "What the maths problems AI can’t solve reveal about the limits of knowledge",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआईले समाधान गर्न नसक्ने गणितीय समस्याहरूले ज्ञानको सीमाबारे के खुलाउँछन्?",
-      "summary_ne": "पहिले समाधान गर्न असम्भव भनिएका गणितीय समस्याहरूमा एआईले समाधानको बाढी ल्याउनुले तार्किक कुराहरू जोड्ने मामिलामा तिनीहरू हामीभन्दा धेरै अगाडि रहेको संकेत गर्छ। तर के तिनीहरू विचारको दायरालाई नै फराकिलो पार्न सक्षम छन्?"
-    },
-    {
-      "id": "833f860e6b5bed5137037dcbace1d13c3fd8e81bd1b0d5c68ace59ca3f2e9797",
-      "created_at": "2026-12-14T10:05:22.534745+00:00",
-      "category": "ai",
-      "headline": "Startups are paying doctors to create artificial intelligence clones",
-      "summary": "औषधि कम्पनीहरूले चिकित्सकको बजार अनुसन्धानमा अर्बौं डलर खर्च गर्छन्, तर स्टार्टअपहरूले वास्तविक चिकित्सकको सट्टा उनीहरूका एआई क्लोनहरूसँग अन्तर्वार्ता लिन चिकित्सकहरूलाई पैसा तिरेर सस्तो विकल्प दिइरहेका छन्। यी स्टार्टअपहरूले औषधि कम्पनीहरूले परामर्श गर्न सक्ने एआई संस्करणहरू निर्माण गर्न वास्तविक चिकित्सकहरूको अन्तर्वार्ता लिन्छन्।",
-      "source_name": "Artificial intelligence – MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=833f860e6b5bed5137037dcbace1d13c3fd8e81bd1b0d5c68ace59ca3f2e9797",
-      "source_title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्टार्टअपहरूले आर्टिफिसियल इन्टेलिजेन्स क्लोन बनाउन चिकित्सकहरूलाई पैसा तिर्दै",
-      "summary_ne": "औषधि कम्पनीहरूले चिकित्सकको बजार अनुसन्धानमा अर्बौं डलर खर्च गर्छन्, तर स्टार्टअपहरूले वास्तविक चिकित्सकको सट्टा उनीहरूका एआई क्लोनहरूसँग अन्तर्वार्ता लिन चिकित्सकहरूलाई पैसा तिरेर सस्तो विकल्प दिइरहेका छन्। यी स्टार्टअपहरूले औषधि कम्पनीहरूले परामर्श गर्न सक्ने एआई संस्करणहरू निर्माण गर्न वास्तविक चिकित्सकहरूको अन्तर्वार्ता लिन्छन्।"
     }
   ]
 }
