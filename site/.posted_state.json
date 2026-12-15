@@ -4349,13 +4349,14 @@
     "fff3f760bad965f66c6157dc0a721c82132662431e9c8f9d72addcc14e941d0f",
     "df28ddf8c49da8729d977ea2677587055d71b77a25766551dabc63bbe4f8030f",
     "005d24adee82ad5b31551bda7aeda890c77374c98a176f0572fee18f5b770319",
-    "a5142b355dc9b52bc6e9e429be30e46e265e5ba1a3d853abdce81a85da475576"
+    "a5142b355dc9b52bc6e9e429be30e46e265e5ba1a3d853abdce81a85da475576",
+    "b9aac1a9bb64dd3b3e651426573fff5d18abd77f070bab5498737ff52193b146",
+    "4b68ec2b0e6fa9435048c0b4ded1e93139d2060982e88bfb547ac6205f5400de",
+    "b5239328984a61eab589e791cb1f5e29a3f5ef7289b6b57760b1dcdf86d6f477",
+    "28f35ec8341ec98bb0baca96176fd3691ed57d1de0fa927187853baca1265dbe",
+    "a389d6d26be24c73b0a61dfd84f4992cda5831dff43c92583500d5bb6baf911f"
   ],
   "titles": [
-    "The Killers Guitarist Dave Keuning’s Home Burglarized, Woman and Baby Flee",
-    "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
-    "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
-    "Post Malone on His New ‘Nerd’ Video Game, Being Blocked by Etsy and What ‘Star Wars’ Magic: The Gathering Card He Would Buy for $1 Million",
     "Pastoralism as a way to revive the Himalaya",
     "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
     "Rosie O’Donnell Moving Back to the United States",
@@ -4651,14 +4652,18 @@
     "Sainsbury's latest business to be hit by data breach",
     "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
     "Intense heat and rolling catastrophes became increasingly normal in 2026",
-    "Charles Darwin’s Soho Christmas"
+    "Charles Darwin’s Soho Christmas",
+    "Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’",
+    "President summons House of Representatives session for December 23",
+    "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic",
+    "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 12,
-      "music": 12,
-      "nepal": 12,
-      "gaming": 12,
+      "entertainment": 13,
+      "music": 13,
+      "nepal": 13,
+      "gaming": 13,
       "business": 7,
       "ai": 5,
       "tech": 4,
@@ -4667,6 +4672,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 120
+    "calls": 121
   }
 }
