@@ -4355,10 +4355,10 @@
     "b5239328984a61eab589e791cb1f5e29a3f5ef7289b6b57760b1dcdf86d6f477",
     "28f35ec8341ec98bb0baca96176fd3691ed57d1de0fa927187853baca1265dbe",
     "a389d6d26be24c73b0a61dfd84f4992cda5831dff43c92583500d5bb6baf911f",
-    "3b217d106d75ec86ca5c45aa481bbebfc05eeece49fdb4bec70102b0ec73ed10"
+    "3b217d106d75ec86ca5c45aa481bbebfc05eeece49fdb4bec70102b0ec73ed10",
+    "823a3d02e3213066254dfc3ffc37b8db06ec181515b2da0a83add58b2e4feea2"
   ],
   "titles": [
-    "Pastoralism as a way to revive the Himalaya",
     "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
     "Rosie O’Donnell Moving Back to the United States",
     "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
@@ -4657,7 +4657,8 @@
     "Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’",
     "President summons House of Representatives session for December 23",
     "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic",
-    "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces"
+    "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces",
+    "Hubble Reveals the Darker Side of Star Formation"
   ],
   "daily": {
     "2026-12-15": {
@@ -4668,11 +4669,11 @@
       "business": 7,
       "ai": 5,
       "tech": 4,
-      "science": 5
+      "science": 6
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 123
+    "calls": 124
   }
 }
