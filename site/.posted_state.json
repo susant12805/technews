@@ -4239,13 +4239,13 @@
     "cfade64fe1e21357fecb1462de5c0159cb13b63bbe67cfd5fe784db2e9697a13",
     "071f789c4e2195df20a2e9984d00ddb4e507d48138d65a17c98856d00b51a040",
     "908a674de2a7a464e520091996df024e00a9143469f9b52b1f0271c7d0801a26",
-    "7e374844eb99c3c13f5de496636a56921917e1b421a70a1a53c48ac3da3ca733"
+    "7e374844eb99c3c13f5de496636a56921917e1b421a70a1a53c48ac3da3ca733",
+    "d1b8d85a923cf99115098a3f7d2b9582e3e66adc84274556141cc72a920c7319",
+    "f4cd7c65294572fe90d1b6eb9beb79f6ad5102c53524f6f04ab16f50d28733bd",
+    "5c7d7387744bc5bfdf31ef50cd4b34fc43d20e09e37e9cdbe98b9f9a17a19ee0",
+    "dd3969fc1247beb3a4e1d44e2e0291983c4b3d42a395871c7cbd368046807679"
   ],
   "titles": [
-    "John Higgins Quit ‘SNL’ and Went Straight to His ‘Bad Day’ Callback … in Tears",
-    "10 Funniest 'Far Side' Comics About Penguins That Prove Gary Larson Is Unbeatable",
-    "What Is the No. 1 Song on the Billboard Hot 100 Year-End Chart of 2026? | Billboard News",
-    "PCOS was renamed PMOS in 2026 – and 2 billion people took note",
     "Gandaki clinch bronze in men’s volleyball at 10th National Games",
     "007 First Light tops 5 million sales",
     "France’s Lumiere Awards: ‘La Gradiva’ and ‘De Gaulle’ Lead Nominations",
@@ -4541,14 +4541,18 @@
     "Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’",
     "Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming",
     "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "I got hacked and now treat local security with more care"
+    "I got hacked and now treat local security with more care",
+    "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
+    "Five parliamentary committees scheduled to meet today",
+    "The Killers’ Dave Keuning Seeks Public’s Help in Identifying Armed Intruders Who Broke Into House",
+    "It’s Officially the End of an Era for Modern Star Trek"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 4,
-      "music": 4,
-      "nepal": 4,
-      "gaming": 4,
+      "entertainment": 5,
+      "music": 5,
+      "nepal": 5,
+      "gaming": 5,
       "business": 1,
       "ai": 1,
       "tech": 2
@@ -4556,6 +4560,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 40
+    "calls": 41
   }
 }
