@@ -4441,14 +4441,15 @@
     "d71d65199b2006fc35834f429d36cb6eea32c0119a50c0d7af174ceee05749c6",
     "aa74797187b444ee2bed8152aa27e0c2aacbfc91345987ad16793ecb1a5e6f3c",
     "36b77b871f4efee63611f9ced8350933624b06b09e5ccdf3883fd573de9cff14",
-    "dacc1385a1e660ab84e937f8612e40c0fb6eba83ff9b1965f8fcad49b2b8aeeb"
+    "dacc1385a1e660ab84e937f8612e40c0fb6eba83ff9b1965f8fcad49b2b8aeeb",
+    "3d68df106127578a5d3fabcbf3a94b0b2ae1bfa561f4cbfc3f9514183340fb54",
+    "86de123a97a09c199d14bfbf6219a68253c70b87c085e19be2cdb1ed349a2985",
+    "7f12c5209fb980f67804c4225346632b6891bd745e2140c7aaa2199ac03cde4b",
+    "c870ca5521f2fbf9ad5e1ae96765c764fdd9d5536c96adc4fee87918f85b5704",
+    "220902bd6d898580c0ac22166d1a1591949035c489a6aca4c2a3cf61528f8ef1",
+    "1b045355b53571cb1620b7fc1f9a3968e8cbca7d7659d58b6573cd9cb0c70dca"
   ],
   "titles": [
-    "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
-    "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
-    "‘Dead in a Ditch’: Vic Michaelis Already Knows How Very Important People Will End",
-    "As Taylor Swift Turns 37, Here Are 7 Highlights of Her Past (And Maybe Best!) 12 Months",
-    "Mick Jagger Plays the Virgin Mary’s Mother in Surprise ‘SNL’ Cameo With Robert De Niro",
     "CAAN official arrested for allegedly taking bribe",
     "Sensible that BBC is funded by 'everyone', director general says",
     "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
@@ -4743,22 +4744,27 @@
     "The judgement bubble",
     "Dynamic Weird Machine Programming",
     "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-    "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices"
+    "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+    "GTA 6's Out of Control Mods Have Pirates Feeling Smug",
+    "“We Cannot Say Goodbye to Each Other”: Casey McQuiston Returns to ‘Red, White & Royal Blue’ With a Novella and Sequel Film",
+    "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
+    "AI is getting smarter — and better at hiding what it’s up to",
+    "Fixed deposit interest rates decline marginally at commercial banks in Poush"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 17,
-      "music": 17,
-      "nepal": 17,
-      "gaming": 17,
+      "entertainment": 18,
+      "music": 18,
+      "nepal": 18,
+      "gaming": 18,
       "business": 10,
       "ai": 11,
-      "tech": 17,
+      "tech": 18,
       "science": 14
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 170
+    "calls": 171
   }
 }
