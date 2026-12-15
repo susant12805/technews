@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T20:40:29.746339+00:00",
+  "updated": "2026-12-15T20:50:24.856337+00:00",
   "posts": [
+    {
+      "id": "efb8d0597200d8959bd89f58b35e67d578163e0041e364a6a63783001712c0f4",
+      "created_at": "2026-12-15T20:50:24.856337+00:00",
+      "category": "ai",
+      "headline": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=efb8d0597200d8959bd89f58b35e67d578163e0041e364a6a63783001712c0f4",
+      "source_title": "A new kind of cyberattack is targeting coding agents",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7c5a6b862d6d7901e4584d44a1c7a6aebf733231fdf05b2f6e712532f1564229",
       "created_at": "2026-12-15T20:40:29.746339+00:00",
@@ -2403,23 +2417,6 @@
       "hot_since": "2026-12-14T20:40:31.299957+00:00",
       "headline_ne": "‘एभेन्जर्स: डुम्सडे’ का कलाकारहरूले काई सेनाटको लाइभस्ट्रिमप्रतिको प्रतिक्रिया दिए",
       "summary_ne": "‘एभेन्जर्स: डुम्सडे’ का कलाकारहरूले ग्लोबल प्रेस टुरको क्रममा काई सेनाटको लाइभस्ट्रिममा सहभागी भएको अनुभवबारे प्रतिक्रिया दिएका छन्। सेबास्टियन स्टेनले उक्त अनुभवलाई पार्टी वा अन्त्येष्टि जस्तो भएको बताए भने एन्थोनी म्याकीले त्यहाँ के भइरहेको छ आफूलाई पत्तो नभएको स्वीकार गरे। त्यस्तै, वाएटका अनुसार यो उनको जीवनको सबैभन्दा अनौठो अनुभव थियो।"
-    },
-    {
-      "id": "a4dd171da1dc7ba28bc73ec7ba432b19c63e3ffb1be01480105a2a2e5c041a76",
-      "created_at": "2026-12-14T20:15:33.338130+00:00",
-      "category": "tech",
-      "headline": "Microsoft 365 Experiences Service Degradation",
-      "summary": "स्थिति पृष्ठका अनुसार माइक्रोसफ्ट ३६५ मा सेवा अवरोधका समस्या देखिएका छन्। चलिरहेको यो अवरोधबाट प्रयोगकर्ताहरू प्रभावित हुन सक्छन्।",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://status.cloud.microsoft/#2026-12-14",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a4dd171da1dc7ba28bc73ec7ba432b19c63e3ffb1be01480105a2a2e5c041a76",
-      "headline_ne": "माइक्रोसफ्ट ३६५ मा सेवा अवरोध",
-      "summary_ne": "स्थिति पृष्ठका अनुसार माइक्रोसफ्ट ३६५ मा सेवा अवरोधका समस्या देखिएका छन्। चलिरहेको यो अवरोधबाट प्रयोगकर्ताहरू प्रभावित हुन सक्छन्।",
-      "source_title": "Service Degradation on Microsoft 365",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T20:15:33.338130+00:00"
     }
   ]
 }

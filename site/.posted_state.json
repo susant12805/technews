@@ -4467,10 +4467,11 @@
     "265460a30c62ff7bb007a36e37300933ccf5df42b0438c7e7ef3b5a74482989f",
     "5ad0b9a7a236939af47c5839c3e3de2f547966ee0e1c5e1e4e5803b7e8979dbc",
     "7c5a6b862d6d7901e4584d44a1c7a6aebf733231fdf05b2f6e712532f1564229",
-    "6163daaebd68822eb4d3ef08d5c8fab2429297671aec37f0d90ea5baa47e7e0c"
+    "6163daaebd68822eb4d3ef08d5c8fab2429297671aec37f0d90ea5baa47e7e0c",
+    "efb8d0597200d8959bd89f58b35e67d578163e0041e364a6a63783001712c0f4",
+    "f99242098e1a3e8e05bc5aa51ff3d7a859e009dda9dd3cf76cb1378a175b6915"
   ],
   "titles": [
-    "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
     "Boox’s Picco takes the tiny e-reader crown",
     "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
     "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
@@ -4769,7 +4770,8 @@
     "Queen Latifah Returns to Host 2027 American Music Awards",
     "You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It",
     "Indian envoy pays courtesy call on VP Yadav",
-    "Muse AI now has a Windows app"
+    "Muse AI now has a Windows app",
+    "A new kind of cyberattack is targeting coding agents"
   ],
   "daily": {
     "2026-12-15": {
@@ -4778,7 +4780,7 @@
       "nepal": 19,
       "gaming": 19,
       "business": 10,
-      "ai": 13,
+      "ai": 14,
       "tech": 19,
       "science": 14
     }
