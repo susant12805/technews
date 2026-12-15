@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T06:45:29.237184+00:00",
+  "updated": "2026-12-15T06:50:31.464544+00:00",
   "posts": [
+    {
+      "id": "2e984d99b61ad91dd9772f2dc028415022d375a14f3a80ca52ed4b8f728d3b08",
+      "created_at": "2026-12-15T06:50:31.464544+00:00",
+      "category": "business",
+      "headline": "Shoppers turn to discounted yellow sticker items to cut Christmas dinner costs",
+      "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/995f/live/6b48f9d0-f7d7-11f1-8195-9b194497d3ab.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2e984d99b61ad91dd9772f2dc028415022d375a14f3a80ca52ed4b8f728d3b08",
+      "headline_ne": "क्रिसमसको खानाको खर्च कटौती गर्न उपभोक्ताहरू छुट भएका वस्तुतर्फ आकर्षित",
+      "summary_ne": "क्रिसमसको खानाको लागत घटाउने प्रयासस्वरूप केही उपभोक्ताहरू छुट मूल्यका पहेँलो स्टिकर लागेका सामानहरू खरिद गर्नतर्फ लागेका छन्।",
+      "source_title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "22ef1820b82c0814d05a76c91c3f24d15fd5295e5d00aabfb2d2d57181d19ae7",
       "created_at": "2026-12-15T06:45:29.237184+00:00",
@@ -2416,22 +2432,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-14T05:05:25.325959+00:00"
-    },
-    {
-      "id": "0d0cc3757317ab1685df7bdfab41cbc4249f3f464e70dedff25f844b1c9ea40f",
-      "created_at": "2026-12-14T05:00:37.630725+00:00",
-      "category": "music",
-      "headline": "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
-      "summary": "Patti Smith, Michael Stipe and Trey Anastasio also joined Chad Smith and Andrew Watt’s house band at New York’s Irving Plaza.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0d0cc3757317ab1685df7bdfab41cbc4249f3f464e70dedff25f844b1c9ea40f",
-      "source_title": "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मिक ज्यागर र ब्रुस स्प्रिंगस्टीनले स्टारर 'स्मिथ एन्ड वाट स्टेहाउस' कन्सर्टमा ‘बिस्ट अफ बर्डेन’ गाए",
-      "summary_ne": "न्युयोर्कको इर्भिङ प्लाजामा भएको कन्सर्टमा पाटी स्मिथ, माइकल स्टाइप र ट्रे एनाटासियोले पनि चाड स्मिथ र एन्ड्र्यु वाटको हाउस ब्यान्डसँग प्रस्तुति दिएका थिए।"
     }
   ]
 }
