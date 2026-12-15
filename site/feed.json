@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T11:35:32.505863+00:00",
+  "updated": "2026-12-15T12:00:38.806251+00:00",
   "posts": [
+    {
+      "id": "26b95f4dad397c21d6ec6c8db7e8c62ef594115e4cb186a43c0781fbc9489e5d",
+      "created_at": "2026-12-15T12:00:38.806251+00:00",
+      "category": "tech",
+      "headline": "In 2026, AI entertainment was still too sloppy for its own good",
+      "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-ENTERTAINMENT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=26b95f4dad397c21d6ec6c8db7e8c62ef594115e4cb186a43c0781fbc9489e5d",
+      "source_title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b43a7461902c5cdb610532f18fe14198c1002958cd32a31bb03016cfdde45f47",
       "created_at": "2026-12-15T11:35:32.505863+00:00",
@@ -2417,23 +2431,6 @@
       "hot_since": "2026-12-14T11:05:34.226439+00:00",
       "headline_ne": "तनहुँ बस दुर्घटना: मृतकको सङ्ख्या पाँच पुग्यो",
       "summary_ne": "तनहुँको घिरिङ गाउँपालिका-४ मा भएको बस दुर्घटनामा परेर ज्यान गुमाउनेको सङ्ख्या पाँच पुगेको छ। घिरिङबाट नवलपुरको डेढगाउँतर्फ जाँदै गरेको उक्त बस दुर्घटनामा परेर चालक सुजन परियारसहित पाँच जनाको मृत्यु भएको हो।"
-    },
-    {
-      "id": "74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675",
-      "created_at": "2026-12-14T10:41:18.266578+00:00",
-      "category": "tech",
-      "headline": "Microsoft Cancels Xbox Profanity Suspensions Tied to GTA 6 Achievement",
-      "summary": "जीटीए ६ को एउटा अभद्र शीर्षक भएको उपलब्धि स्वचालित रूपमा सेयर हुँदा प्रोफाइलमा प्रतिबन्ध पाएका एक्सबक्स प्रयोगकर्ताहरूको सजाय माइक्रोसफ्टले फिर्ता लिइरहेको छ। च्याप्टर २ को मुख्य मिसन पूरा गरेपछि प्राप्त हुने उक्त उपलब्धि प्रयोगकर्ताहरूको अनलाइन गतिविधि फिडमा स्वतः सेयर भएको थियो।",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=74117042e959bb6b0ad26913a7821342c47bb27649de2a8451ab64f284aa7675",
-      "source_title": "Xbox walks back profanity suspensions over GTA 6 achievement",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "माइक्रोसफ्टद्वारा जीटीए ६ को उपलब्धि जोडिएका एक्सबक्सका अभद्र भाषासम्बन्धी प्रतिबन्धहरू खारेज",
-      "summary_ne": "जीटीए ६ को एउटा अभद्र शीर्षक भएको उपलब्धि स्वचालित रूपमा सेयर हुँदा प्रोफाइलमा प्रतिबन्ध पाएका एक्सबक्स प्रयोगकर्ताहरूको सजाय माइक्रोसफ्टले फिर्ता लिइरहेको छ। च्याप्टर २ को मुख्य मिसन पूरा गरेपछि प्राप्त हुने उक्त उपलब्धि प्रयोगकर्ताहरूको अनलाइन गतिविधि फिडमा स्वतः सेयर भएको थियो।",
-      "hot_since": "2026-12-14T15:00:38.988801+00:00"
     }
   ]
 }
