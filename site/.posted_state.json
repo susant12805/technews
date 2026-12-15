@@ -4268,10 +4268,10 @@
     "8c52afcc74658f7d5d71c3b7e8f8d03c0c45cd45f940849982e2a3a99d7f1d83",
     "22ef1820b82c0814d05a76c91c3f24d15fd5295e5d00aabfb2d2d57181d19ae7",
     "2e984d99b61ad91dd9772f2dc028415022d375a14f3a80ca52ed4b8f728d3b08",
-    "49da1c85a840aaf3077bf1da415ea25b4a4bb2cb31a4ba625355a867911d2d35"
+    "49da1c85a840aaf3077bf1da415ea25b4a4bb2cb31a4ba625355a867911d2d35",
+    "873e571848725a98846cc3f4d53f9133fb71624d206d51360492c3b2113cc04a"
   ],
   "titles": [
-    "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
     "Nepal need 169 runs to win against Jersey",
     "Control Resonant Director Reveals Remedy Planned Its Major Protagonist Switch From the Beginning",
     "John Leguizamo and Jaafar Jackson Break Down the Most Grueling Challenges of ‘The Odyssey’ and ‘Michael,’ From Burnt Scalps to Throwing Real Puppies",
@@ -4570,7 +4570,8 @@
     "‘The Voice’ Crowns Its Season 30 Winner",
     "Opposition petition to summon Parliament sets up constitutional showdown",
     "UK electric vehicle sales target to be cut by government",
-    "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items"
+    "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+    "Quantum computers are now closer than ever to being useful – and dangerous"
   ],
   "daily": {
     "2026-12-15": {
@@ -4581,11 +4582,11 @@
       "business": 3,
       "ai": 1,
       "tech": 2,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 66
+    "calls": 67
   }
 }

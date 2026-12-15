@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T06:50:31.464544+00:00",
+  "updated": "2026-12-15T07:00:49.181988+00:00",
   "posts": [
+    {
+      "id": "873e571848725a98846cc3f4d53f9133fb71624d206d51360492c3b2113cc04a",
+      "created_at": "2026-12-15T07:00:49.181988+00:00",
+      "category": "science",
+      "headline": "Quantum computers advance toward utility and risk in 2026",
+      "summary": "Quantum computers are closer than ever to becoming both useful and dangerous. The progress is driven by hardware improvements and advances in error-correction methods in 2026.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318285559.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=873e571848725a98846cc3f4d53f9133fb71624d206d51360492c3b2113cc04a",
+      "headline_ne": "क्वान्टम कम्प्युटरहरू २०२६ मा उपयोगी र खतरनाक बन्ने नजिक",
+      "summary_ne": "हार्डवेयर सुधार र त्रुटि-सच्याउने विधिहरूमा भएको प्रगतिका कारण क्वान्टम कम्प्युटरहरू उपयोगी र खतरनाक दुवै बन्नेतर्फ पहिलेभन्दा बढी नजिक पुगेका छन्।",
+      "source_title": "Quantum computers are now closer than ever to being useful – and dangerous",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2e984d99b61ad91dd9772f2dc028415022d375a14f3a80ca52ed4b8f728d3b08",
       "created_at": "2026-12-15T06:50:31.464544+00:00",
@@ -2415,23 +2431,6 @@
       "hot": false,
       "headline_ne": "नेपाल-कतार श्रम सम्झौता पुनरावलोकन गर्न सभामुख अर्यालको आग्रह",
       "summary_ne": "काठमाडौँ: सभामुख देवप्रसाद अर्यालले कतारमा कार्यरत नेपाली श्रमिकहरूको अधिकार, हित र सुरक्षा सुनिश्चित गर्न नेपाल-कतार श्रम सम्झौता संशोधन गर्नुपर्ने आवश्यकतामा जोड दिएका छन्। दोहास्थित नेपाली राजदूतावासका अनुसार सभामुख अर्यालले..."
-    },
-    {
-      "id": "1dbf9d613e343f6bc2e26d6ab7d8589c9902aeda3f0b219d506063e947571d61",
-      "created_at": "2026-12-14T05:05:25.325959+00:00",
-      "category": "entertainment",
-      "headline": "Jake Reiner Speaks Out One Year After Parents' Deaths",
-      "summary": "Jake Reiner is speaking out one year after the deaths of his parents, Rob and Michele Reiner. His brother, Nick Reiner, has pleaded not guilty to their murder. Jake also stated there was no argument with his brother at a Conan O'Brien party.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/",
-      "image": "https://variety.com/wp-content/uploads/2025/12/GettyImages-2215021980.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1dbf9d613e343f6bc2e26d6ab7d8589c9902aeda3f0b219d506063e947571d61",
-      "headline_ne": "आमाबुबाको निधनको एक वर्षपछि जेक रेइनरले खोले मुख",
-      "summary_ne": "आमाबुबा रोब र मिचेल रेइनरको निधन भएको एक वर्षपछि जेक रेइनरले यस विषयमा बोलेका छन्। उनका भाइ निक रेइनरले उनीहरूको हत्याको अभियोगमा दोषी नभएको दाबी गरेका छन्। जेकले कोनन ओब्रायनको पार्टीमा आफ्नो भाइबीच कुनै विवाद नभएको पनि बताएका छन्।",
-      "source_title": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T05:05:25.325959+00:00"
     }
   ]
 }
