@@ -4469,7 +4469,8 @@
     "7c5a6b862d6d7901e4584d44a1c7a6aebf733231fdf05b2f6e712532f1564229",
     "6163daaebd68822eb4d3ef08d5c8fab2429297671aec37f0d90ea5baa47e7e0c",
     "efb8d0597200d8959bd89f58b35e67d578163e0041e364a6a63783001712c0f4",
-    "f99242098e1a3e8e05bc5aa51ff3d7a859e009dda9dd3cf76cb1378a175b6915"
+    "f99242098e1a3e8e05bc5aa51ff3d7a859e009dda9dd3cf76cb1378a175b6915",
+    "b2479f7f225e4527c298f621d15deebae5cace3c584228879eab877120e19f99"
   ],
   "titles": [
     "Boox’s Picco takes the tiny e-reader crown",
@@ -4787,6 +4788,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 182
+    "calls": 183
   }
 }
