@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-15T12:15:39.899362+00:00",
+  "updated": "2026-12-15T12:25:20.421010+00:00",
   "posts": [
+    {
+      "id": "49ed5ffadecc759239e3a058060c19353495b318b89429c9eb41128bbae10608",
+      "created_at": "2026-12-15T12:25:20.421010+00:00",
+      "category": "ai",
+      "headline": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=49ed5ffadecc759239e3a058060c19353495b318b89429c9eb41128bbae10608",
+      "source_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "b9a90148188fac143f35c97210938932b434ce1e527dfbcddbb777b359f80547",
+      "created_at": "2026-12-15T12:25:20.358890+00:00",
+      "category": "ai",
+      "headline": "Claude now lets you create widgets on iOS and Android",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b9a90148188fac143f35c97210938932b434ce1e527dfbcddbb777b359f80547",
+      "source_title": "Claude now lets you create widgets on iOS and Android",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0616198d6e72cb73d845cda8d6649262d54cf219ba2d25325dd580c491273fbc",
       "created_at": "2026-12-15T12:15:39.899362+00:00",
@@ -2395,38 +2423,6 @@
       "headline_ne": "रोसालियाको 'लक्स टुर' कन्सर्ट फिल्म अमेजन म्युजिक र प्राइम भिडियोमा आउँदै",
       "summary_ne": "'द लक्स टुर - लाइभ फ्रम मियामी' को ट्रेलर आज सार्वजनिक हुँदैछ।",
       "hot_since": "2026-12-14T14:55:21.292235+00:00"
-    },
-    {
-      "id": "b58592ba18e8b2b2bdb865f78c411f946019600c0f8f2c391f39d563403c5f87",
-      "created_at": "2026-12-14T12:00:42.568258+00:00",
-      "category": "science",
-      "headline": "Kim Stanley Robinson on Antarctica’s crucial role this century",
-      "summary": "Acclaimed science-fiction author Kim Stanley Robinson talks to Rowan Hooper about possible mass extinction, the danger of dystopias and his new book on Antarctica, The Best Journey in the World",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2600325-kim-stanley-robinson-on-antarcticas-crucial-role-this-century/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324213484.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b58592ba18e8b2b2bdb865f78c411f946019600c0f8f2c391f39d563403c5f87",
-      "source_title": "Kim Stanley Robinson on Antarctica’s crucial role this century",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "यस शताब्दीमा अन्टार्कटिकाको महत्त्वपूर्ण भूमिकाबारे किम स्टेन्ली रोबिन्सन",
-      "summary_ne": "प्रख्यात विज्ञान-कथन (साइन्स फिक्सन) लेखक किम स्टेन्ली रोबिन्सनाले रोआन हुपरसँग सम्भावित सामूहिक लोप,डिस्टोपिया (संकटग्रस्त भविष्य) को खतरा र अन्टार्कटिकाबारे उनको नयाँ पुस्तक 'द बेस्ट जर्नी इन द वर्ल्ड' का बारेमा कुराकानी गर्नुभएको छ।"
-    },
-    {
-      "id": "821c206f0b99e322e44a48f29e08e0155ee545636cd0ba94e83eadb3f6d8b347",
-      "created_at": "2026-12-14T12:00:42.566733+00:00",
-      "category": "science",
-      "headline": "Kim Stanley Robinson imagines Antarctica in 2033",
-      "summary": "साइन्स-फिक्सन लेखक किम स्टेनली रोबिन्सनले आफ्नो नयाँ पुस्तक 'द बेस्ट जर्नी इन द वर्ल्ड' बाट एक अंश सार्वजनिक गरेका छन्। उक्त अंशमा सन् २०३३ र त्यसपछि पश्चिम अन्टार्कटिक हिउँको सतह बचाउन वैज्ञानिक प्रयासहरू गरिने कल्पना गरिएको छ।",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601200-kim-stanley-robinson-imagines-antarctica-in-2033/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI322086956.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=821c206f0b99e322e44a48f29e08e0155ee545636cd0ba94e83eadb3f6d8b347",
-      "source_title": "Kim Stanley Robinson imagines Antarctica in 2033",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "किम स्टेनली रोबिन्सनले सन् २०३३ को अन्टार्कटिकाको कल्पना गरे",
-      "summary_ne": "साइन्स-फिक्सन लेखक किम स्टेनली रोबिन्सनले आफ्नो नयाँ पुस्तक 'द बेस्ट जर्नी इन द वर्ल्ड' बाट एक अंश सार्वजनिक गरेका छन्। उक्त अंशमा सन् २०३३ र त्यसपछि पश्चिम अन्टार्कटिक हिउँको सतह बचाउन वैज्ञानिक प्रयासहरू गरिने कल्पना गरिएको छ।"
     }
   ]
 }

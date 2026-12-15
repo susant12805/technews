@@ -4338,11 +4338,11 @@
     "eda855a20ba39ce9e108805e6ade5d45c9e3dc51a6c36f01ca21814cc76139f8",
     "88cbfa6850928d0ff6c3362606664254ce554b4a50edb23122cffd9f2409d205",
     "80de1c2f18fbb818a40f89d236faaa49cea7166599329a0482800e840ae1e7cb",
-    "0616198d6e72cb73d845cda8d6649262d54cf219ba2d25325dd580c491273fbc"
+    "0616198d6e72cb73d845cda8d6649262d54cf219ba2d25325dd580c491273fbc",
+    "b9a90148188fac143f35c97210938932b434ce1e527dfbcddbb777b359f80547",
+    "49ed5ffadecc759239e3a058060c19353495b318b89429c9eb41128bbae10608"
   ],
   "titles": [
-    "OpenAI proves the abc conjecture [pdf]",
-    "Britney Spears Seemingly Responds to Justin Timberlake’s ‘Cry Me a River’ Documentary Comments",
     "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
     "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
     "RPP leader Kamal Thapa calls for inclusive democratic system involving monarchy",
@@ -4640,7 +4640,9 @@
     "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
     "Goya Awards: ‘La Bola Negra’ Dominates With Record-Matching 20 Nominations",
     "Nepali Army helicopter rescues mother and infant in Bajura",
-    "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall"
+    "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall",
+    "Claude now lets you create widgets on iOS and Android",
+    "Neuralwatt says it can double inference capacity without new power plants — here’s how"
   ],
   "daily": {
     "2026-12-15": {
@@ -4649,7 +4651,7 @@
       "nepal": 12,
       "gaming": 12,
       "business": 6,
-      "ai": 2,
+      "ai": 4,
       "tech": 4,
       "science": 3
     }
