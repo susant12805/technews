@@ -4204,13 +4204,16 @@
     "9b3f5107501d4776cd668bd7be8e8ec413f15c826b71e841a49d55f534b15b3e",
     "096292f7359a811489f979a00f62087cba7d602608a1b87d3c47750128cadc16",
     "be7dd943d58146611d41c5ec13034d24e628432e1a6fc6d8c5c54dccf60a589b",
-    "7384e19e13502121cd7358abf5cf8f17ae1f79144bf560d927dd544d1a087714"
+    "7384e19e13502121cd7358abf5cf8f17ae1f79144bf560d927dd544d1a087714",
+    "cdf9d096935e599ef2e0883f1ee2a24dd7953b8e5d7cbcccba1824d48ac973e5",
+    "7ac9b52feed67fc81c98e16318513b5e00fade9cd17b1aef81a4f5aaf891df4c",
+    "3479343c1697dabdcf5864a0817e12b41f86cc3f93f875d07dfbcb68780eaea5",
+    "c3844b48381d957bc219cadf921099100bde80887bd20e09aa51933fb6a402de",
+    "68c085b74bf37128fcbd370fdccd600240cd7d4e9c2e4159bb18c270b9385ef1",
+    "9498973667299b3d0983814718f18fb8e55855e0210b0f3f82193a4f0006f0ef",
+    "f5ea74b203079164bc52c3a2780ae60e331da2a4a2116f2a43309bf94afbb2b5"
   ],
   "titles": [
-    "Matic is making a robot with arms",
-    "Economic development possible only through government-private sector cooperation: Minister Timilsina",
-    "Beyond Fest Declares “We’d Rather Fold” Than Spotlight AI-Generated Films: “Creative Theft”",
-    "U2 2027: Here’s Where to Shop Affordable Greatest Show On Earth Tour Tickets Online",
     "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
     "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
     "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”",
@@ -4506,19 +4509,23 @@
     "Dionne Warwick Announces Retirement After 66 Years",
     "Public offices told to update grievance officers’ contact details within three days",
     "The Witcher 4 Fandom Is Eating Itself Alive Over Lady Gaga’s Casting",
-    "Will the Nvidia scandal help rival chip makers?"
+    "Will the Nvidia scandal help rival chip makers?",
+    "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+    "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases",
+    "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
+    "Opposition MPs petition president to summon special parliamentary session"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 1,
-      "music": 1,
-      "nepal": 1,
-      "gaming": 1,
+      "entertainment": 2,
+      "music": 2,
+      "nepal": 2,
+      "gaming": 2,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 10
+    "calls": 11
   }
 }
