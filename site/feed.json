@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-15T12:25:20.421010+00:00",
+  "updated": "2026-12-15T12:45:29.123818+00:00",
   "posts": [
+    {
+      "id": "e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880",
+      "created_at": "2026-12-15T12:45:29.123818+00:00",
+      "category": "ai",
+      "headline": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880",
+      "source_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f73a09f09b473c1adf6ae7e1b0078bdf6062deae13dcecd05b8752b25c99994e",
+      "created_at": "2026-12-15T12:45:29.023626+00:00",
+      "category": "business",
+      "headline": "Sainsbury's Food to Order website hit by data breach",
+      "summary": "Criminals have targeted Sainsbury's Food to Order website in a data breach. Names, phone numbers, email addresses, and home addresses are believed to have been compromised.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06af/live/654d6050-f883-11f1-9aef-8f395e25563d.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f73a09f09b473c1adf6ae7e1b0078bdf6062deae13dcecd05b8752b25c99994e",
+      "headline_ne": "सेन्सबरीको फूड टु अर्डर वेबसाइट डेटा उल्लङ्घनबाट प्रभावित",
+      "summary_ne": "अपराधीहरूले सेन्सबरीको फूड टु अर्डर वेबसाइटलाई लक्षित गरी डेटा उल्लङ्घन गरेका छन्। यस घटनामा नाम, फोन नम्बर, इमेल र घरको ठेगानाहरू प्रभावित भएको आशङ्का गरिएको छ।",
+      "source_title": "Sainsbury's latest business to be hit by data breach",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "49ed5ffadecc759239e3a058060c19353495b318b89429c9eb41128bbae10608",
       "created_at": "2026-12-15T12:25:20.421010+00:00",
@@ -2394,39 +2424,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-14T12:15:28.963740+00:00"
-    },
-    {
-      "id": "98cb62bde7e76e145a1371b920b8d1d2655845d5974dc43ce0cea41718c00c5d",
-      "created_at": "2026-12-14T12:10:29.002436+00:00",
-      "category": "tech",
-      "headline": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=98cb62bde7e76e145a1371b920b8d1d2655845d5974dc43ce0cea41718c00c5d",
-      "source_title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआई गिद्धहरूले टाट पल्टिएका कम्पनीहरूको अवशेष खाँदै र कर्मचारीको डाटामा रजाइँ गर्दै",
-      "summary_ne": "गुगलले स्पिरिटको डाटा खरिद गर्ने तयारी गरिरहँदा शंकास्पद रूपमा हुने टाट पल्टिएको बेलाको बिक्री रोक्न एफटीसीलाई आग्रह गरिएको छ।"
-    },
-    {
-      "id": "7ac61742127543fdb1fd0a4369c00939bf1848739689ee4d1e46522c6650a612",
-      "created_at": "2026-12-14T12:00:42.569537+00:00",
-      "category": "music",
-      "headline": "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video",
-      "summary": "The trailer for The LUX Tour - Live From Miami premieres today.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7ac61742127543fdb1fd0a4369c00939bf1848739689ee4d1e46522c6650a612",
-      "source_title": "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "रोसालियाको 'लक्स टुर' कन्सर्ट फिल्म अमेजन म्युजिक र प्राइम भिडियोमा आउँदै",
-      "summary_ne": "'द लक्स टुर - लाइभ फ्रम मियामी' को ट्रेलर आज सार्वजनिक हुँदैछ।",
-      "hot_since": "2026-12-14T14:55:21.292235+00:00"
     }
   ]
 }
