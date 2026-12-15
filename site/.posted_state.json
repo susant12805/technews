@@ -4480,10 +4480,10 @@
     "f83e17392e3fd4f32b427bfe710f531ca86cfce2c22a14cae4d3021f2511133a",
     "ab546075fe29a37cfcc9507e4929cec1ea5a8734ab823443a0e0dd03fa07d3fd",
     "49994f542383ee35cb19694c2068d5ce54f3372bfbae293541d7c61822e4806b",
-    "60ba9d4fdaaa9d17324c68987ad487821c3a13074ce5f1a8acef3981c165629b"
+    "60ba9d4fdaaa9d17324c68987ad487821c3a13074ce5f1a8acef3981c165629b",
+    "eecd25eb3c4af6173ab908b2a8ed28485b32a973962e2a0ccc45899adcfe40bf"
   ],
   "titles": [
-    "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
     "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
     "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha",
     "There’s more to the AI viking slop that’s circulating the internet",
@@ -4782,7 +4782,8 @@
     "Indian envoy pays courtesy call on VP Yadav",
     "Muse AI now has a Windows app",
     "A new kind of cyberattack is targeting coding agents",
-    "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’"
+    "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’",
+    "Nvidia is latest to challenge Jev with its first open weight decision model"
   ],
   "daily": {
     "2026-12-15": {
@@ -4791,13 +4792,13 @@
       "nepal": 19,
       "gaming": 19,
       "business": 10,
-      "ai": 14,
+      "ai": 15,
       "tech": 19,
       "science": 14
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 187
+    "calls": 189
   }
 }
