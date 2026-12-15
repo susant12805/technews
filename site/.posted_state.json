@@ -4488,7 +4488,9 @@
     "f6d9d133b7c79ce34eee7d2f1b83252de1143a8050bf9e1ab9482f0ea5b0e424",
     "cf0958b9ccddf5d9027b335951ca08bdc3c3343349bb97ef02ad8fa7246a7b1d",
     "2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
-    "6c55c50be92d7234ec94590cdaf1430b2d8eac4828ad810055e478bffa0693ab"
+    "6c55c50be92d7234ec94590cdaf1430b2d8eac4828ad810055e478bffa0693ab",
+    "9f93ceecb3f0a90d5ac0ae97fb282fb196eb985b6367d3a24766c1cbaf4b1f56",
+    "6d241b1e7da1ff18063f5ca555c3373b203e506575ef4b80134e5fe771d19fa8"
   ],
   "titles": [
     "Apple's password reset is offline with error 503",
@@ -4806,6 +4808,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 191
+    "calls": 192
   }
 }
