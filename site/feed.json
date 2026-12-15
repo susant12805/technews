@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T18:50:26.892062+00:00",
+  "updated": "2026-12-15T18:55:24.303332+00:00",
   "posts": [
+    {
+      "id": "aa74797187b444ee2bed8152aa27e0c2aacbfc91345987ad16793ecb1a5e6f3c",
+      "created_at": "2026-12-15T18:55:24.303332+00:00",
+      "category": "tech",
+      "headline": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aa74797187b444ee2bed8152aa27e0c2aacbfc91345987ad16793ecb1a5e6f3c",
+      "source_title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "78fd77c2905aa798c1fd7581e6431d6dcf879f78bbfbeb17d4fcd3f072d9193e",
       "created_at": "2026-12-15T18:50:26.892062+00:00",
@@ -2393,22 +2407,6 @@
       "headline_ne": "ओपनएआईले म्याकओएस एपमा 'स्काइडाइभ' र 'जिपिटी-६.१ टेरा' थप्यो",
       "summary_ne": "ओपनएआईले च्याटजीपीटीको म्याकओएस डेस्कटप एपमा स्काइडाइभ नामक ठूलो अपडेट सार्वजनिक गरेको छ। नयाँ जिपिटी-६.१ टेरा मोडलमा आधारित यो इन्टरफेसले कार्यहरू छिटो पूरा गर्न कम्प्युटर नियन्त्रण गर्न सक्छ।",
       "hot_since": "2026-12-15T00:45:20.814410+00:00"
-    },
-    {
-      "id": "13c687123e33893b6efe0244d1f54c0ed23fd38f97ea72f2e13bcde13ab46111",
-      "created_at": "2026-12-14T18:40:28.576747+00:00",
-      "category": "ai",
-      "headline": "The AI clone economy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on…",
-      "source_name": "Artificial intelligence – MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=13c687123e33893b6efe0244d1f54c0ed23fd38f97ea72f2e13bcde13ab46111",
-      "source_title": "The AI clone economy",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआई क्लोन अर्थव्यवस्था",
-      "summary_ne": "यो कथा सुरुमा एआईसम्बन्धी हाम्रो साप्ताहिक समाचारपत्र 'द एल्गोरिदम' मा प्रकाशित भएको थियो। यस्ता कथाहरू आफ्नो इनबक्समा सबैभन्दा पहिले पाउन यहाँ साइन अप गर्नुहोस्। अक्टोबरमा, मेरो ब्रायन मिचेलसँग एउटा राम्रो तर अनौठो फोनवार्ता भयो, जो अर्ध-सेवानिवृत्त नेफ्रोलोजी विशेषज्ञ (अर्थात मिर्गौला रोगसम्बन्धी डाक्टर) हुन्।"
     }
   ]
 }
