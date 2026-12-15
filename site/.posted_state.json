@@ -4219,13 +4219,14 @@
     "3e55455e3f7ff3e988daf8ca0449cc9f6a6b5d2073903551dc2cf12742c8fae7",
     "252b31caf440ba461a6940a459ed20722f42133d7669604e526f9a1c55dd229e",
     "0ce8e69662fef8cd6eb0d173878577dfda52786e1cb31dacf89999932983b482",
-    "98e820f877a289ff6430c33845ae8186adc5828a3332423a73e19f1486669acb"
+    "98e820f877a289ff6430c33845ae8186adc5828a3332423a73e19f1486669acb",
+    "fe81b410736898e2ce59e5d7672022f73bc821458faa4fa3d9e636d7beffe78a",
+    "9159254129e4d4999b851745f8750e514354d7694713f97e3450d17244579107",
+    "846e13450f06bcefa4c317f54612613b32c263f1761441d9ec74011790e27d3b",
+    "56c29282fa1cfc1ce9ddeed32c9d6304d5d85936149fb2846d1a4bc7d5856521",
+    "dc75ef0897da350b2117492e90671ab893bcfe0822db844ad85fccb99af39ae3"
   ],
   "titles": [
-    "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
-    "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”",
-    "KU marks 35th foundation day, posthumously honours founding VC Sharma",
-    "UMG & Temasek Form $800 Million JV to Buy Chinese Catalogs",
     "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
     "Quentin Tarantino Says It’s Hard to Find “Real Men” to Cast in Modern Hollywood",
     "Home Minister Gurung admitted to hospital following infection at dog-bite site",
@@ -4521,20 +4522,24 @@
     "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases",
     "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
     "Opposition MPs petition president to summon special parliamentary session",
-    "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out"
+    "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+    "Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’",
+    "NRB fixes foreign exchange rates for today",
+    "Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online",
+    "These New Bass Pro Shop-Branded Cashmere Onesies From Brad Pitt Cost $5,000"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 2,
-      "music": 2,
-      "nepal": 2,
-      "gaming": 2,
+      "entertainment": 3,
+      "music": 3,
+      "nepal": 3,
+      "gaming": 3,
       "business": 1,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 20
+    "calls": 21
   }
 }
