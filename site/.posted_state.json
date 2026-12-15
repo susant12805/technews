@@ -4308,7 +4308,9 @@
     "f73fcdb4ef2b816ad3fb4731185baa41c668611bd5dd397cc660e5e29d337f3b",
     "84a4a790753f85e857d3715e1b307c44ad2846e5c3183f7743aa60d54b0c1874",
     "d70a09e0ccf01ad0b0dd7ec60a4ba9c8c451f0be4e8c91d3a4da077ab4e2f9ce",
-    "73d32e4d8ad7711312890c89c6dc3d680c08b7e34cf5bb68b63087ec8c072a68"
+    "73d32e4d8ad7711312890c89c6dc3d680c08b7e34cf5bb68b63087ec8c072a68",
+    "1b2fb0cb6da14920f0604ef0b2ebea8dd1eda6e0b7ca4b95ab93c8cd303f5ae3",
+    "6fac73680b92a67c7ae44213b9e06b352cb0d55d940496aa0334715a679c2d0c"
   ],
   "titles": [
     "OpenAI reportedly sees major revenue slowdown",
@@ -4626,6 +4628,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 91
+    "calls": 92
   }
 }
