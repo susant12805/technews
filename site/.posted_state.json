@@ -4461,13 +4461,14 @@
     "f34c6f03dd84ceb405b3566ab483326ed82638ab4ebf0c395a4d74bee29a8046",
     "dde358542b8113f7c4a441b5db2bc037e76c39bd15a1fafcc26eb36666122554",
     "520da783f1f02bbdf6408f57be2bed80b5a959a81b780452ff306c16938f16cc",
-    "4efbdc2721e16d46ff49fe8e84242aefc66450cae62d780af95495c506b15a7f"
+    "4efbdc2721e16d46ff49fe8e84242aefc66450cae62d780af95495c506b15a7f",
+    "8914f03d6f8d8c5f4b9d8ab9f115a9894dd9f8518347badb405f06007b72434b",
+    "3ef95ea6933c6e4f1d010ee314bb7c5693d4a96194a273f17076702d817b06c5",
+    "265460a30c62ff7bb007a36e37300933ccf5df42b0438c7e7ef3b5a74482989f",
+    "5ad0b9a7a236939af47c5839c3e3de2f547966ee0e1c5e1e4e5803b7e8979dbc",
+    "7c5a6b862d6d7901e4584d44a1c7a6aebf733231fdf05b2f6e712532f1564229"
   ],
   "titles": [
-    "Mick Jagger Plays Jesus’ Grandmother on SNL",
-    "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
-    "Home minister orders removal of VIP beds at Bir Hospital",
-    "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
     "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
     "Boox’s Picco takes the tiny e-reader crown",
     "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
@@ -4763,22 +4764,26 @@
     "Fixed deposit interest rates decline marginally at commercial banks in Poush",
     "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions",
     "AI agents are running into a busywork problem",
-    "Will a cuter robot get physical AI into homes faster?"
+    "Will a cuter robot get physical AI into homes faster?",
+    "Queen Latifah Returns to Host 2027 American Music Awards",
+    "You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It",
+    "Indian envoy pays courtesy call on VP Yadav",
+    "Muse AI now has a Windows app"
   ],
   "daily": {
     "2026-12-15": {
       "entertainment": 19,
-      "music": 18,
-      "nepal": 18,
-      "gaming": 18,
+      "music": 19,
+      "nepal": 19,
+      "gaming": 19,
       "business": 10,
       "ai": 13,
-      "tech": 18,
+      "tech": 19,
       "science": 14
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 180
+    "calls": 181
   }
 }
