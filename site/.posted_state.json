@@ -4407,13 +4407,16 @@
     "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
     "632efebc602c654de071c6d25cacd2691754c95d31f903fa645dd19e32e1a86c",
     "4fdc4e45ed634ca0b2679a73b352827a613c3c334b98d12d2f0dcf1a42350372",
-    "21047be2b005600b22ce5235aaa926142dc070980b2d53bc61ab51fee6cff401"
+    "21047be2b005600b22ce5235aaa926142dc070980b2d53bc61ab51fee6cff401",
+    "e5e01779c9206041b657f89f5f3a17cecb6ec6fc20abcad6ec04831de675edd6",
+    "1e77ee92954d7d6e56f47e2d3fc5c60fcdff2a10c41635696a849291f106c714",
+    "707dbc1dd195c5b6df185734e444cbf33fa9c11a3202ac7ec7d61480382cccae",
+    "580461ec3559dcc2e8d7f94a6c3a04d64e8305ddeef6c24326c7102119477c78",
+    "fa7a32e5f7b4dc78303d18c1228f889ea3ecadf521906a138095244e3c0002df",
+    "2374d3545f5e8aae3992d1873b4e67f68dc514db0eab3315ab16c7b1529e7337",
+    "94ec864f32185c6aa0a953d2cca58c839eaa8a10ffdf8efbe78dfbd57b67d881"
   ],
   "titles": [
-    "How to keep your parcels safe from thieves ahead of Christmas",
-    "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    "Palace warning over Andrew bankers' North Korea links",
-    "Humla’s highlands covered in snow",
     "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
     "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
     "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
@@ -4709,14 +4712,18 @@
     "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
     "Great Egret at NASA Kennedy",
     "Researcher releases iOS zero-day after no response from Apple",
-    "I tried Apple’s new indoor security camera"
+    "I tried Apple’s new indoor security camera",
+    "‘Wonka’s The Golden Ticket’ Renewed for Season 2 at Netflix",
+    "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
+    "Nepathya brings Nepali folk-rock to life for Melbourne audience",
+    "Modest Mouse’s Mr. Brock Announces Solo Tour With Kevin Morby"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 15,
-      "music": 15,
-      "nepal": 15,
-      "gaming": 15,
+      "entertainment": 16,
+      "music": 16,
+      "nepal": 16,
+      "gaming": 16,
       "business": 10,
       "ai": 8,
       "tech": 13,
@@ -4725,6 +4732,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 150
+    "calls": 151
   }
 }
