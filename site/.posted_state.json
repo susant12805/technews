@@ -4455,7 +4455,9 @@
     "3e1fbe7f408a8143d4cb9c5a998eedaa2e77e86c9969c942dfc368d4d222b312",
     "e21ede455f0f09f137c028ed44c60a58e9f48406b51756adbd4d1e4eb0ffab80",
     "3edcb62bd9137a65714a3572ca61fdb313154946ee667bc7020cb17bd5797f0d",
-    "b7e437ed8bd09f3f95927b161ff5ec69b5338e170ab590f25df00ade94025f78"
+    "b7e437ed8bd09f3f95927b161ff5ec69b5338e170ab590f25df00ade94025f78",
+    "c7c19e122714067e73d5938473df4c60960fb7e6177671b8e09d4bdac0492ead",
+    "70412666f6b52ecf8e9dd465d273233d370328b025983a5742483847c49eda6a"
   ],
   "titles": [
     "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
@@ -4773,6 +4775,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 177
+    "calls": 178
   }
 }
