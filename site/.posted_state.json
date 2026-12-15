@@ -4403,10 +4403,11 @@
     "9bf02b9d10ca6aa8849b47a12a7100744c9110b0b8b00836c189bbfe50fe0ac2",
     "63e807e15cc8f5f00eda4eecbd8c79879bbe3a3f6e8111ec5276f7bdbdb286ca",
     "37cf59f57b777d6b5d90d70a4db6d244487aaaca9bd18b9bf29372ad98d067c6",
-    "6fda7b351f3c12d2de0df4f1cef058a3405c0b22947a7c4f3b5e6fb59744a000"
+    "6fda7b351f3c12d2de0df4f1cef058a3405c0b22947a7c4f3b5e6fb59744a000",
+    "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
+    "632efebc602c654de071c6d25cacd2691754c95d31f903fa645dd19e32e1a86c"
   ],
   "titles": [
-    "Departmental teams dominate medal standings at 10th National Games",
     "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
     "How to keep your parcels safe from thieves ahead of Christmas",
     "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
@@ -4705,7 +4706,8 @@
     "Public’s new trading platform is built around AI",
     "Former Microsoft exec Joe Belfiore is back with a new AI app",
     "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-    "Great Egret at NASA Kennedy"
+    "Great Egret at NASA Kennedy",
+    "Researcher releases iOS zero-day after no response from Apple"
   ],
   "daily": {
     "2026-12-15": {
@@ -4715,12 +4717,12 @@
       "gaming": 15,
       "business": 10,
       "ai": 8,
-      "tech": 11,
+      "tech": 12,
       "science": 11
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 149
+    "calls": 150
   }
 }

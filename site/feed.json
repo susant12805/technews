@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-15T16:50:42.432135+00:00",
+  "updated": "2026-12-15T16:55:33.814725+00:00",
   "posts": [
+    {
+      "id": "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
+      "created_at": "2026-12-15T16:55:33.814725+00:00",
+      "category": "tech",
+      "headline": "Researcher Releases iOS Zero-Day Exploit After Apple Fails to Respond",
+      "summary": "Apple बाट कुनै प्रतिक्रिया नआएपछि एक अनुसन्धानकर्ताले GitHub मा iOS को शून्य-दिन कमजोरी (zero-day exploit) सार्वजनिक गरेका छन्। यो सार्वजनिक निष्कासनले प्याच नगरिएको कमजोरीतर्फ ध्यान खिचेको छ।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/lostfnm/hotd0g",
+      "image": "https://opengraph.githubassets.com/59cf5add55e2d0abdb31f7f080875093ad58538f87258ae9162a511b996d431b/lostfnm/hotd0g",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
+      "source_title": "Researcher releases iOS zero-day after no response from Apple",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-15T16:55:33.814725+00:00"
+    },
     {
       "id": "6fda7b351f3c12d2de0df4f1cef058a3405c0b22947a7c4f3b5e6fb59744a000",
       "created_at": "2026-12-15T16:50:42.432135+00:00",
@@ -2398,22 +2413,6 @@
       "source_title": "Gemini AI is getting a Muse-like agentic makeover",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "bf6f23027ebccfd8936d4899ae7c3aec84f9a9bbf308e936a6606bce0127068a",
-      "created_at": "2026-12-14T16:05:28.704137+00:00",
-      "category": "science",
-      "headline": "Iron deficiency affects nearly half of women of reproductive age in the US",
-      "summary": "Updated guidelines have changed the threshold for diagnosing iron deficiency, which means almost half of girls and women aged 12 to 49 in the US now qualify",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604460-iron-deficiency-affects-nearly-half-of-women-of-reproductive-age-in-the-us/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324216941_82bbd1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bf6f23027ebccfd8936d4899ae7c3aec84f9a9bbf308e936a6606bce0127068a",
-      "source_title": "Iron deficiency affects nearly half of women of reproductive age in the US",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अमेरिकामा प्रजनन उमेरका लगभग आधा महिलाहरूमा आइरनको कमी",
-      "summary_ne": "आइरनको कमी पत्ता लगाउने मापदण्डमा गरिएको नयाँ संशोधनपछि अमेरिकामा १२ देखि ४९ वर्ष उमेर समूहका लगभग आधा किशोरी तथा महिलाहरू यो समस्याबाट प्रभावित भएको देखिएको छ।"
     }
   ]
 }
