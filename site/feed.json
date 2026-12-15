@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T05:05:35.035027+00:00",
+  "updated": "2026-12-15T05:50:34.249245+00:00",
   "posts": [
+    {
+      "id": "c842bad561ef3d51862fa1162f1de14e9cc5e6c40618038d8d81a5384747c8f6",
+      "created_at": "2026-12-15T05:50:34.249245+00:00",
+      "category": "science",
+      "headline": "Many Shades of Lake Magadi",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c842bad561ef3d51862fa1162f1de14e9cc5e6c40618038d8d81a5384747c8f6",
+      "source_title": "Many Shades of Lake Magadi",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "912840326aeee50202df6a363a1216fcf24fd05cf117374966f0720f555c2a83",
       "created_at": "2026-12-15T05:05:35.035027+00:00",
@@ -2417,23 +2431,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-14T03:50:31.056725+00:00"
-    },
-    {
-      "id": "a5c9189b98422f60221a120120848ea22c310a9f32d2b764c47adec7f2eca158",
-      "created_at": "2026-12-14T03:45:28.811240+00:00",
-      "category": "tech",
-      "headline": "Canonical Employee Announces Departure to Support Open Source in Namibia",
-      "summary": "एक व्यक्तίले नामिबियामा ओपन सोर्स सफ्टवेयरलाई सहयोग गर्ने योजनासहित क्यामोनिकल छोड्ने घोषणा गरेका छन्। यससम्बन्धी थप विवरण ह्याकर न्युजमा साझा गरिएको व्यक्तिगत ब्लग पोस्टमार्फत आएको हो।",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://vurt.org/articles/leaving-canonical/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a5c9189b98422f60221a120120848ea22c310a9f32d2b764c47adec7f2eca158",
-      "source_title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T03:45:28.811240+00:00",
-      "headline_ne": "नामिबियामा ओपन सोर्सलाई सहयोग गर्न क्यामोनिकलका कर्मचारीले छाडे जागिर",
-      "summary_ne": "एक व्यक्तिको नामिबियामा ओपन सोर्स सफ्टवेयरलाई सहयोग गर्ने योजनासहित क्यामोनिकल छोड्ने घोषणा। यससम्बन्धी थप विवरण ह्याकर न्युजमा साझा गरिएको व्यक्तिगत ब्लग पोस्टमार्फत बाहिर आएको छ।"
     }
   ]
 }
