@@ -4425,14 +4425,17 @@
     "6bdf4cb632de7f7c4b8c8877d3188673f9b502902dd1b8445c5f4d96d480326c",
     "3a4549cb4b49b4b75d03cd8dc9bc3a9af5957da5f8a3f9ce5f203cd8e3a8e461",
     "65243fa546e0dd39e442e9964acd7f74f8d6b4a78d39aae766977aed471256da",
-    "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0"
+    "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
+    "f8d4f39c541a37a5dc4fd2439442e05bfd970b6c56b9e0276315642ca8ffc047",
+    "b2fd4ad8f79a30e3aac2f88a7a06b25286d23113222eee1b21fe4fa7a3150c26",
+    "565b412cf24ea968e731f4d2d3b86acf0ecd70b5ba5222fdccdb7817a0295edd",
+    "8cba6fc1a874f077d434f2ed3341d3da98a7e60de313a922d4fb06f97159465c",
+    "2b4a8d5cd5ac390bd62a440f469e6c36840636d5e34eece8ed2ccffc31b7141d",
+    "dbedfd6ee4cc46a2f4255494d693738055fc7a73b276cf2fc3c92a1f94eccb19",
+    "17ed63382734bfc3ef5cccb42808afc4ed6a0425a8a7dbdec11df7c84a41a439",
+    "ca607b3ee19c8430d00a96c734acbea4f827056b23f89cf7c950ba068fd77549"
   ],
   "titles": [
-    "Extraordinary new cat species was mistaken as a stray on Bolivian road",
-    "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
-    "Home Minister Gurung locks cleaning supervisor in bathroom for half an hour over hospital sanitation",
-    "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman",
-    "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
     "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
     "Phasmophobia's final update of 2026 reworks 42 Edgefield Road and brings back Krampus",
     "Nepal A clinch Gelephu Men’s T20 International Series title",
@@ -4727,22 +4730,27 @@
     "How Meesho lets AI clear low-risk pull requests",
     "Cleaning up ships’ pollution caused even more warming than we thought",
     "Google announces Lyria 4 music AI with more \"creative control\"",
-    "Ask HN: How do I stop getting dumber"
+    "Ask HN: How do I stop getting dumber",
+    "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
+    "10 Things We Just Learned About The Witcher 4",
+    "Billy Joel Plays Classics During Rare Florida Stage Appearance",
+    "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "Aryal appointed chair of Citizen Investment Trust"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 16,
-      "music": 16,
-      "nepal": 16,
-      "gaming": 16,
+      "entertainment": 17,
+      "music": 17,
+      "nepal": 17,
+      "gaming": 17,
       "business": 10,
       "ai": 9,
-      "tech": 15,
+      "tech": 16,
       "science": 13
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 160
+    "calls": 161
   }
 }
