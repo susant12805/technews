@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T14:10:37.290269+00:00",
+  "updated": "2026-12-15T14:30:40.131189+00:00",
   "posts": [
+    {
+      "id": "601c0ea36790d3218bd212c60ea6fd4d9d939df1066abef6cf3be24287ef6882",
+      "created_at": "2026-12-15T14:30:40.131189+00:00",
+      "category": "tech",
+      "headline": "Apple Starts Shipping Houston-Assembled Mac Minis",
+      "summary": "Apple has begun shipping the first Mac minis assembled in Houston using globally sourced components. Customers are expected to receive the devices next week. This follows Apple's February announcement that it would produce the computers at the site and double its size.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=601c0ea36790d3218bd212c60ea6fd4d9d939df1066abef6cf3be24287ef6882",
+      "headline_ne": "ह्युस्टनमा जोडिएका म्याक मिनीहरूको ढुवानी एप्पलले सुरु गर्‍यो",
+      "summary_ne": "विश्वभरबाट ल्याइएका सामानहरू प्रयोग गरी ह्युस्टनमा जोडिएका पहिलो म्याक मिनीहरूको ढुवानी एप्पलले सुरु गरेको छ। यी यन्त्रहरू अर्को हप्ता ग्राहककहाँ पुग्ने अपेक्षा गरिएको छ। एप्पलले फेब्रुअरीमा सोही स्थानमा म्याक मिनी उत्पादन गर्ने र त्यसको आकार दोब्बर बनाउने घोषणा गरेको थियो।",
+      "source_title": "Apple begins shipping Mac Minis assembled in Houston",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2f833277792ac8b79f3d21b4c93fc22ceea1171ad42e8b4e2a344fd31977603f",
       "created_at": "2026-12-15T14:10:37.290269+00:00",
@@ -2412,22 +2428,6 @@
       "hot": false,
       "headline_ne": "टेलर स्विफ्टले देखाइन् बाल्यकालको तस्बिर र स्विफ्टिजलाई मीठो सन्देशसहित मनाइन् ३७औँ जन्मदिन: ‘म तिमीहरूलाई माया गर्छु’",
       "summary_ne": "गायिकाले आइतबार (डिसेम्बर १३) आफ्नो जन्मदिन कसरी मनाइन् भन्ने खुलाएकी छैनन्, तर उनीCincinnati मा आफ्नो पतिको टिम बेन्गाल्ससँग हारेको खेल हेर्न भने गएकी थिइनन्।"
-    },
-    {
-      "id": "2e73f6ec89cc5ba4e6136bb0cb076f2f02502edd2215209162e93e29a6c72566",
-      "created_at": "2026-12-14T13:25:25.452893+00:00",
-      "category": "entertainment",
-      "headline": "‘Slow Horses’ Producer, BBC Film Chief and Neon Executive Among Speakers at European Film Market Conference",
-      "summary": "The European Film Market, which runs Feb. 10-16 in Berlin, has revealed some of the key speakers taking part in the EFM Conference. The EFM also announced that it is boosting its activities next year with an expanded program on book to screen adaptations, an initiative focused…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/global/european-film-market-book-market-doc-series-pitch-1236973748/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/EFM-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2e73f6ec89cc5ba4e6136bb0cb076f2f02502edd2215209162e93e29a6c72566",
-      "source_title": "‘Slow Horses’ Producer, BBC Film Chief and Neon Executive Among Speakers at European Film Market Conference",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "युरोपियन फिल्म मार्केट सम्मेलनमा ‘स्लो हर्सिज’का निर्माता, बिबिसी फिल्म प्रमुख र नियोनका कार्यकारी वक्ताका रूपमा रहने",
-      "summary_ne": "फेब्रुअरी १० देखि १६ सम्म बर्लिनमा आयोजना हुने युरोपियन फिल्म मार्केट (इएफएम) ले इएफएम सम्मेलनमा भाग लिने केही प्रमुख वक्ताहरूको घोषणा गरेको छ। इएफएमले पुस्तकलाई स्क्रिनमा रूपान्तरण गर्ने कार्यमा विस्तारित कार्यक्रमसहित आगामी वर्ष आफ्ना गतिविधिहरू थप बढाउने पनि घोषणा गरेको छ।"
     }
   ]
 }

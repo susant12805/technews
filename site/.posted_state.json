@@ -4359,10 +4359,10 @@
     "823a3d02e3213066254dfc3ffc37b8db06ec181515b2da0a83add58b2e4feea2",
     "2f833277792ac8b79f3d21b4c93fc22ceea1171ad42e8b4e2a344fd31977603f",
     "69629957f1632f4fa040b2adfc3fd5529e2c165a0168f358fb2522657a4cc63e",
-    "4cb2fe57092971671e63c6db18563c6a7e81fa376804bec29474110158979e12"
+    "4cb2fe57092971671e63c6db18563c6a7e81fa376804bec29474110158979e12",
+    "601c0ea36790d3218bd212c60ea6fd4d9d939df1066abef6cf3be24287ef6882"
   ],
   "titles": [
-    "Rosie O’Donnell Moving Back to the United States",
     "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but Hopes to ‘Chat About Hermione’ in the Future: ‘It Would Be Great’",
     "5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History",
     "Nepse slips below 2,600 as turnover drops and selling pressure persists",
@@ -4661,7 +4661,8 @@
     "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic",
     "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces",
     "Hubble Reveals the Darker Side of Star Formation",
-    "Tesla's self-driving system approved for whole of EU"
+    "Tesla's self-driving system approved for whole of EU",
+    "Apple begins shipping Mac Minis assembled in Houston"
   ],
   "daily": {
     "2026-12-15": {
@@ -4671,12 +4672,12 @@
       "gaming": 13,
       "business": 8,
       "ai": 5,
-      "tech": 4,
+      "tech": 5,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 129
+    "calls": 130
   }
 }
