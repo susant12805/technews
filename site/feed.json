@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T15:40:50.390727+00:00",
+  "updated": "2026-12-15T15:45:41.487983+00:00",
   "posts": [
+    {
+      "id": "36cd3c034800949469389dad991aeaa723b733e8b0b0690556e4de4f11b62b41",
+      "created_at": "2026-12-15T15:45:41.487983+00:00",
+      "category": "business",
+      "headline": "Car finance compensation scheme details and impact examined",
+      "summary": "ऋणदाता र डिलरहरूबीचको कमिसन व्यवस्थाका कारण लाखौं मानिसहरू क्षतिपूर्ति पाउन योग्य हुन सक्छन्। सम्भावित भुक्तानीहरू यी वित्तीय सम्झौताहरू कसरी गरिएका थिए भन्ने कुरामा आधारित छन्।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0492/live/d6c616f0-f87e-11f1-a11e-7d1d67700488.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=36cd3c034800949469389dad991aeaa723b733e8b0b0690556e4de4f11b62b41",
+      "source_title": "Car finance compensation scheme axed - how does it affect you?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
       "created_at": "2026-12-15T15:40:50.390727+00:00",
@@ -2414,22 +2428,6 @@
       "source_title": "Stack Overflow’s boss insists it isn’t dying",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "2f7fed10451e483cd7d46fe391e11fb5c4ceddaa709d95f9f07231d1d44ceefb",
-      "created_at": "2026-12-14T15:00:47.815132+00:00",
-      "category": "music",
-      "headline": "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
-      "summary": "Camilo joins Cafecito Con at Starbucks Wynwood to talk coffee rituals, family life, and touring — plus the stories behind ‘Para Cuando Sean Mayores.’ From his go-to order and why coffee feels like a grounding daily ritual, to life with Evaluna, fatherhood lessons about staying…",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/video/camilo-on-coffee-rituals-family-touring/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2f7fed10451e483cd7d46fe391e11fb5c4ceddaa709d95f9f07231d1d44ceefb",
-      "source_title": "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कफिको संस्कार, परिवार र साङ्गीतिक भ्रमणबारे क्यामिलो: ‘क्याफिसिटो कोन’ मा कुराकानी",
-      "summary_ne": "क्यामिलो स्टारबक्स विन्वुडको ‘क्याफिसिटो कोन’ मा सहभागी हुँदै कफिको संस्कार, पारिवारिक जीवन र साङ्गीतिक भ्रमणका साथै ‘पारा कुआन्डो सिएन मायोरेस’ पछाडिका कथाहरूकाबारे कुराकानी गरेका छन्। उनले आफ्नो विशेष कफी अर्डर, कफी किन दैनिक जीवनको महत्वपूर्ण हिस्सा जस्तो लाग्छ भन्ने विषयदेखि इभालुनासँगको जीवन र प्यारेन्टिङका पाठहरूबारे चर्चा गरेका छन्।"
     }
   ]
 }

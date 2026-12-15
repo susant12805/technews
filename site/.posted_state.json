@@ -4384,10 +4384,11 @@
     "45132e2366adc67ecada3ffd097dffd2c6c9cd124202b5592fc2bb79322fe504",
     "3f898b307c541792e6e8dd00f342d823bda88428f5b401ac2985a116152e3e72",
     "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
-    "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce"
+    "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
+    "755277ad6c50831fabdfa07924b6fff168447f7d70f0eb9192a3e6b4948c6498",
+    "36cd3c034800949469389dad991aeaa723b733e8b0b0690556e4de4f11b62b41"
   ],
   "titles": [
-    "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
     "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
     "Six arrested in drug bust involving more than 11.5 kg of illegal substances",
     "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
@@ -4686,7 +4687,8 @@
     "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
     "Nvidia reportedly pauses AI chip shipments to China",
     "The Dia browser is going all in on the split screen",
-    "Arctic saw record greening, worsening ocean acidification in 2026"
+    "Arctic saw record greening, worsening ocean acidification in 2026",
+    "Car finance compensation scheme axed - how does it affect you?"
   ],
   "daily": {
     "2026-12-15": {
@@ -4694,7 +4696,7 @@
       "music": 14,
       "nepal": 14,
       "gaming": 14,
-      "business": 9,
+      "business": 10,
       "ai": 8,
       "tech": 8,
       "science": 7
@@ -4702,6 +4704,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 139
+    "calls": 140
   }
 }
