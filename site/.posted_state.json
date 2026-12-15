@@ -4365,13 +4365,13 @@
     "0d362fdeb40d6694db37a047dbfa57bbd9536ac4abf7b5d25b6e4d3604ecf98a",
     "8e3524aa5ac597c7dbd08cf66182747af24e8a03148d685fe6a37e4a08824118",
     "8e3524aa5ac597c7dbd08cf66182747af24e8a03148d685fe6a37e4a08824118",
-    "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8"
+    "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
+    "5b6e7e9dd2b6e679b81c7e6ae42372057ddd1595fd6fc1c3d2a3373a71aaf142",
+    "6514a26272ece208b992173a40258d20714bcd2acfddcf602b6c07e5421c1536",
+    "62f6ea29548e14087febe253bc0ee3e9e0f15dddbde9e496faed709ac186f060",
+    "cf1d7a1e8b8448a8c774ca0974439abc491503d02d1a3e49810a4a9bbde546dd"
   ],
   "titles": [
-    "Nepse slips below 2,600 as turnover drops and selling pressure persists",
-    "Tracy Marander, Kurt Cobain Girlfriend Who Took ‘Bleach’ Cover Photo, Dies After Cancer Battle",
-    "Opp’n parties launch signature campaign for winter session",
-    "Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through",
     "Joe Carnahan Says He Wrote a ‘Bad Boys 5’ Script in Three Weeks Using AI as a ‘Research Assistant’: ‘It’s Extraordinary’",
     "‘You Deserve Each Other’ Author Says Rom-Com Is “Not A True Adaptation”: “Almost Everything Of Mine Was Erased”",
     "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
@@ -4667,14 +4667,18 @@
     "Tesla's self-driving system approved for whole of EU",
     "Apple begins shipping Mac Minis assembled in Houston",
     "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "AI use is accelerating. So is the gap between companies."
+    "AI use is accelerating. So is the gap between companies.",
+    "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
+    "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+    "The Killers’ Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars",
+    "Inter-Parliamentary Forum can make parliamentary practices more effective: President Paudel"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 13,
-      "music": 13,
-      "nepal": 13,
-      "gaming": 13,
+      "entertainment": 14,
+      "music": 14,
+      "nepal": 14,
+      "gaming": 14,
       "business": 8,
       "ai": 7,
       "tech": 5,
@@ -4683,6 +4687,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 130
+    "calls": 131
   }
 }
