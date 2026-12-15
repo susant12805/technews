@@ -4470,10 +4470,15 @@
     "6163daaebd68822eb4d3ef08d5c8fab2429297671aec37f0d90ea5baa47e7e0c",
     "efb8d0597200d8959bd89f58b35e67d578163e0041e364a6a63783001712c0f4",
     "f99242098e1a3e8e05bc5aa51ff3d7a859e009dda9dd3cf76cb1378a175b6915",
-    "b2479f7f225e4527c298f621d15deebae5cace3c584228879eab877120e19f99"
+    "b2479f7f225e4527c298f621d15deebae5cace3c584228879eab877120e19f99",
+    "8736f903aa8b871dfa520f07d5bd6471893378a178879091a5e86519372db1e2",
+    "2acf22319c5f9ef919d2bd040967ac196aa368c6c5d6d174d5b387ee521b2cb6",
+    "e6e9f77e66a4915f681eeb8c09aeceefec98cbec5f8ad9f6ce31a764507ce218",
+    "ff7506b7327d10cdc139d97f2d40f1954a299408a1483850917472fc301210b0",
+    "ea43f892682634c1f9882fb0225a5122e32828d9140f37a44c2f174ae236771f",
+    "3a2d45634e1240cf9bbd41ec58cf2ccd42a8594619b273f2b8403be40153006d"
   ],
   "titles": [
-    "Boox’s Picco takes the tiny e-reader crown",
     "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
     "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
     "Fire destroys property worth over Rs 2.3 million in Sankhuwasabha",
@@ -4772,11 +4777,12 @@
     "You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It",
     "Indian envoy pays courtesy call on VP Yadav",
     "Muse AI now has a Windows app",
-    "A new kind of cyberattack is targeting coding agents"
+    "A new kind of cyberattack is targeting coding agents",
+    "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’"
   ],
   "daily": {
     "2026-12-15": {
-      "entertainment": 19,
+      "entertainment": 20,
       "music": 19,
       "nepal": 19,
       "gaming": 19,
@@ -4788,6 +4794,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 183
+    "calls": 184
   }
 }
