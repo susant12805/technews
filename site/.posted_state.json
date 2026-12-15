@@ -4215,7 +4215,8 @@
     "6c1f7a96331348e199a023bdfb80e7426d82c5b13145aa6ba02de529fb17a6f7",
     "1e8e4f4466a12541d8997a58c697171c063c119cb34f90416fac7c9713985954",
     "c2212ada8cb53f000789b633ea6a80657990fbb54cea3d43cf3c546b9ba1000c",
-    "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850"
+    "cf43bdf1328935a67eb62f09b147a6ee4728b5f278a5c60ee30c6406fa3d5850",
+    "3e55455e3f7ff3e988daf8ca0449cc9f6a6b5d2073903551dc2cf12742c8fae7"
   ],
   "titles": [
     "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
@@ -4531,6 +4532,6 @@
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 16
+    "calls": 17
   }
 }
