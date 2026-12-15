@@ -4436,10 +4436,11 @@
     "ca607b3ee19c8430d00a96c734acbea4f827056b23f89cf7c950ba068fd77549",
     "4e15380ee7ce05b52ce0f9e57bdece7ab77b75b2f7ffc583299d1c50c253e6b0",
     "e86aae62215a24bc76a7862cd15a735f9bd214f565c5b86e64468bb6043a84b7",
-    "70536a5d567ee8ef09014a3a25eded4ba3c42c755e01e56cce75611ccb5fd0d2"
+    "70536a5d567ee8ef09014a3a25eded4ba3c42c755e01e56cce75611ccb5fd0d2",
+    "78fd77c2905aa798c1fd7581e6431d6dcf879f78bbfbeb17d4fcd3f072d9193e",
+    "d71d65199b2006fc35834f429d36cb6eea32c0119a50c0d7af174ceee05749c6"
   ],
   "titles": [
-    "Nepal A clinch Gelephu Men’s T20 International Series title",
     "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
     "BBC Boss “Desperate” For Clarity On Funding As He Rues Chaos Over UK Broadcaster’s Future",
     "Springsteen, Mick Jagger, Michael Stipe, Patti Smith Played a Tiny NYC Club Show",
@@ -4738,7 +4739,8 @@
     "Google’s Lyria 4 lays out a song’s structure before generating it",
     "Aryal appointed chair of Citizen Investment Trust",
     "The judgement bubble",
-    "Dynamic Weird Machine Programming"
+    "Dynamic Weird Machine Programming",
+    "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation"
   ],
   "daily": {
     "2026-12-15": {
@@ -4749,11 +4751,11 @@
       "business": 10,
       "ai": 11,
       "tech": 16,
-      "science": 13
+      "science": 14
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 165
+    "calls": 166
   }
 }
