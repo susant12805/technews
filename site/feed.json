@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T07:25:25.508518+00:00",
+  "updated": "2026-12-15T07:30:32.559302+00:00",
   "posts": [
+    {
+      "id": "633b798edbb1c9e265e9134b9d88979f71c03f4d1a8cdc03f8c58e2f2fc9305e",
+      "created_at": "2026-12-15T07:30:32.559302+00:00",
+      "category": "business",
+      "headline": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=633b798edbb1c9e265e9134b9d88979f71c03f4d1a8cdc03f8c58e2f2fc9305e",
+      "source_title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "87baf7cebfb8c8e18a0ea43c6a14c32d7f85bedf2ac1c3fb80d3ab30c79bacf1",
       "created_at": "2026-12-15T07:25:25.508518+00:00",
@@ -2409,23 +2423,6 @@
       "trend": 7,
       "hot": true,
       "hot_since": "2026-12-14T06:15:26.766090+00:00"
-    },
-    {
-      "id": "2215859897ae81aa93c98d56c563517f6af5af4fe4657d6dcf1e300e98989e1f",
-      "created_at": "2026-12-14T06:00:46.361232+00:00",
-      "category": "music",
-      "headline": "Frankie Valli Hospitalized Months After Canceling Tour",
-      "summary": "The 92-year-old Four Seasons frontman was taken to Cedars-Sinai on Thursday as a precaution. The hospitalization comes months after he canceled a tour to focus on his health.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2215859897ae81aa93c98d56c563517f6af5af4fe4657d6dcf1e300e98989e1f",
-      "headline_ne": "टुर रद्द गरेको महिनादिन, फ्रान्की भाली अस्पताल भर्ना",
-      "summary_ne": "९२ वर्षीय फोर सिजनका फ्रन्टम्यानलाई सावधानी अपनाउँदै बिहीवार सिडार्स-सिनाईमा लगिएको हो। स्वास्थ्यमा ध्यान दिन भन्दै उनले टुर रद्द गरेको केही महिनापछि यो घटना भएको हो।",
-      "source_title": "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-14T06:55:17.512668+00:00"
     }
   ]
 }
