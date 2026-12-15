@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-15T16:55:33.814725+00:00",
+  "updated": "2026-12-15T17:00:42.410653+00:00",
   "posts": [
+    {
+      "id": "21047be2b005600b22ce5235aaa926142dc070980b2d53bc61ab51fee6cff401",
+      "created_at": "2026-12-15T17:00:42.410653+00:00",
+      "category": "tech",
+      "headline": "I tried Apple’s new indoor security camera",
+      "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door lock, and thermostat to start pairing…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=21047be2b005600b22ce5235aaa926142dc070980b2d53bc61ab51fee6cff401",
+      "source_title": "I tried Apple’s new indoor security camera",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
       "created_at": "2026-12-15T16:55:33.814725+00:00",
@@ -2399,20 +2413,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-14T18:00:34.335913+00:00"
-    },
-    {
-      "id": "a169ae359371af10b98fdd00fdba5978dd680d2b2b0987c878b5507e5621a61c",
-      "created_at": "2026-12-14T17:00:39.515634+00:00",
-      "category": "tech",
-      "headline": "Gemini AI is getting a Muse-like agentic makeover",
-      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a169ae359371af10b98fdd00fdba5978dd680d2b2b0987c878b5507e5621a61c",
-      "source_title": "Gemini AI is getting a Muse-like agentic makeover",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

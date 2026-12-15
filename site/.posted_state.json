@@ -4405,10 +4405,11 @@
     "37cf59f57b777d6b5d90d70a4db6d244487aaaca9bd18b9bf29372ad98d067c6",
     "6fda7b351f3c12d2de0df4f1cef058a3405c0b22947a7c4f3b5e6fb59744a000",
     "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
-    "632efebc602c654de071c6d25cacd2691754c95d31f903fa645dd19e32e1a86c"
+    "632efebc602c654de071c6d25cacd2691754c95d31f903fa645dd19e32e1a86c",
+    "4fdc4e45ed634ca0b2679a73b352827a613c3c334b98d12d2f0dcf1a42350372",
+    "21047be2b005600b22ce5235aaa926142dc070980b2d53bc61ab51fee6cff401"
   ],
   "titles": [
-    "Mick Jagger Crashes Robert De Niro’s ‘SNL’ Nativity Sketch In Drag As Mary’s Bickering Mother",
     "How to keep your parcels safe from thieves ahead of Christmas",
     "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
     "Palace warning over Andrew bankers' North Korea links",
@@ -4707,7 +4708,8 @@
     "Former Microsoft exec Joe Belfiore is back with a new AI app",
     "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
     "Great Egret at NASA Kennedy",
-    "Researcher releases iOS zero-day after no response from Apple"
+    "Researcher releases iOS zero-day after no response from Apple",
+    "I tried Apple’s new indoor security camera"
   ],
   "daily": {
     "2026-12-15": {
@@ -4717,7 +4719,7 @@
       "gaming": 15,
       "business": 10,
       "ai": 8,
-      "tech": 12,
+      "tech": 13,
       "science": 11
     }
   },
