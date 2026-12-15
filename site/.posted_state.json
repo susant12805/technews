@@ -4417,10 +4417,10 @@
     "94ec864f32185c6aa0a953d2cca58c839eaa8a10ffdf8efbe78dfbd57b67d881",
     "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
     "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
-    "0edb7f44d95a0b12182476e811b9b794baef33fd157b3c9ccf6b960e2aa5005d"
+    "0edb7f44d95a0b12182476e811b9b794baef33fd157b3c9ccf6b960e2aa5005d",
+    "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c"
   ],
   "titles": [
-    "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
     "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
     "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
     "Gold price rises by Rs 4,300 per tola in Nepali market",
@@ -4719,7 +4719,8 @@
     "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
     "Nepathya brings Nepali folk-rock to life for Melbourne audience",
     "Modest Mouse’s Mr. Brock Announces Solo Tour With Kevin Morby",
-    "Neanderthals used ocher to work reindeer hides during the last Ice Age"
+    "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+    "How Meesho lets AI clear low-risk pull requests"
   ],
   "daily": {
     "2026-12-15": {
@@ -4728,13 +4729,13 @@
       "nepal": 16,
       "gaming": 16,
       "business": 10,
-      "ai": 8,
+      "ai": 9,
       "tech": 13,
       "science": 12
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 153
+    "calls": 154
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T17:10:48.449173+00:00",
+  "updated": "2026-12-15T17:25:30.575399+00:00",
   "posts": [
+    {
+      "id": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
+      "created_at": "2026-12-15T17:25:30.575399+00:00",
+      "category": "ai",
+      "headline": "Meesho Uses AI to Handle Low-Risk Code Reviews",
+      "summary": "Meesho has implemented an AI-powered code review system built with GPT-6.1 Sol and the Codex SDK. The tool checks for proven bugs and flags higher-risk code changes for human review.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
+      "headline_ne": "मीशोले कम जोखिम भएका कोड समीक्षाका लागि एआई प्रयोग गर्छ",
+      "summary_ne": "मीशोले जीपीटी-६.१ सोल र कोडेक्स एसडीके प्रयोग गरेर एआई-संचालित कोड समीक्षा प्रणाली लागू गरेको छ। यो उपकरणले प्रमाणित बगहरू जाँच गर्छ र मानव समीक्षाका लागि उच्च जोखिम भएका कोड परिवर्तनहरूलाई चिन्ह लगाउँछ।",
+      "source_title": "How Meesho lets AI clear low-risk pull requests",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
       "created_at": "2026-12-15T17:10:48.449173+00:00",
@@ -549,10 +565,11 @@
       "image": "https://deadline.com/wp-content/uploads/2026/10/Screenshot-2026-10-13-at-11.16.38-AM-e1791916307140.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=28f35ec8341ec98bb0baca96176fd3691ed57d1de0fa927187853baca1265dbe",
       "source_title": "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "‘नार्निया: द म्याजिसियन्स नेफ्यू’ ट्रेलर: सी. एस. लुईसको क्लासिक कृतिको ग्रेटा गर्विगको पंक रक रूपान्तरण",
-      "summary_ne": "अपडेट गरिएको — डिसेम्बर १५, बिहान ५ बजे पीटी: नेटफ्लिक्सले ग्रेटा गर्विगको नार्निया रूपान्तरणको पहिलो पूर्ण ट्रेलर सार्वजनिक गरेको छ। यसलाई माथि हेर्नुहोस्। मूल समाचार: ‘नार्निया: द म्याजिसियन्स नेफ्यू’ को ग्रेटा गर्विगको निर्देशनमा बनेको रूपान्तरणको पहिलो ट्रेलर आएको छ, जसले दर्शकहरूलाई..."
+      "summary_ne": "अपडेट गरिएको — डिसेम्बर १५, बिहान ५ बजे पीटी: नेटफ्लिक्सले ग्रेटा गर्विगको नार्निया रूपान्तरणको पहिलो पूर्ण ट्रेलर सार्वजनिक गरेको छ। यसलाई माथि हेर्नुहोस्। मूल समाचार: ‘नार्निया: द म्याजिसियन्स नेफ्यू’ को ग्रेटा गर्विगको निर्देशनमा बनेको रूपान्तरणको पहिलो ट्रेलर आएको छ, जसले दर्शकहरूलाई...",
+      "hot_since": "2026-12-15T17:25:18.991580+00:00"
     },
     {
       "id": "4b68ec2b0e6fa9435048c0b4ded1e93139d2060982e88bfb547ac6205f5400de",
@@ -2396,23 +2413,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-14T18:10:33.699435+00:00"
-    },
-    {
-      "id": "2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb",
-      "created_at": "2026-12-14T17:05:28.916556+00:00",
-      "category": "music",
-      "headline": "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
-      "summary": "Keke Palmer will host the special edition slated to premiere on Feb. 1 on NBC.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/tv-film/the-voice-celebrity-edition-eclectic-cast-1236405833/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2878e746a4c98223eda72642ffbc543aec6b581c7f8124157f1971a12dab9fbb",
-      "source_title": "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "‘द भ्वाइस: सेलिब्रेटी’ मा इन्फ्लुएन्सर, खेलाडी, सुपर बावल च्याम्पियन, ड्र्याग रेसर र मोडलहरूको रोचक सहभागिता रहने",
-      "summary_ne": "एनबीसीमा फेब्रुअरी १ मा प्रसारण हुने यो विशेष संस्करणको सञ्चालन केके पामरले गर्नेछिन्।",
-      "hot_since": "2026-12-14T22:20:23.008876+00:00"
     }
   ]
 }
