@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-15T14:50:34.227672+00:00",
+  "updated": "2026-12-15T15:00:49.373330+00:00",
   "posts": [
+    {
+      "id": "b5875c0122ada8703763b059e9d0b8c8df099dc02b219b6c1f91e3bc9800260e",
+      "created_at": "2026-12-15T15:00:49.373330+00:00",
+      "category": "tech",
+      "headline": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+      "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b5875c0122ada8703763b059e9d0b8c8df099dc02b219b6c1f91e3bc9800260e",
+      "source_title": "So many satellites, so few rockets: 6 ideas to fix the launch crisis",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "8623b4bc31deda0d6f7c7d9db7d30d10ee409b22c66ae98ebc21a20057d95e13",
+      "created_at": "2026-12-15T15:00:49.371726+00:00",
+      "category": "tech",
+      "headline": "Tesla Gets EU Approval for Assisted Driving Software Rollout",
+      "summary": "Tesla's assisted driving system has secured backing from European Union countries, clearing a major regulatory hurdle for the automaker. Tesla announced on X that the software is ready and will be rolled out following formal approval.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8623b4bc31deda0d6f7c7d9db7d30d10ee409b22c66ae98ebc21a20057d95e13",
+      "headline_ne": "टेस्लाको ड्राइभिङ सफ्टवेयरलाई युरोपियन युनियनको अनुमति",
+      "summary_ne": "टेस्लाको असिस्टेड ड्राइभिङ प्रणालीले युरोपियन युनियनका देशहरूको समर्थन प्राप्त गरेको छ, जसले अटोमेकरका लागि नियामक बाधा पार गरेको छ। टेस्लाले एक्समार्फत सफ्टवेयर तयार रहेको र औपचारिक स्वीकृतिपछि रोलआउट हुने घोषणा गरेको छ।",
+      "source_title": "Tesla gets the green light for FSD rollout in Europe",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6c1ff9e433c9af762908a8f35a5b32db5f3fd47df5914f3e1d3df9e98f0e0535",
       "created_at": "2026-12-15T14:50:34.227672+00:00",
@@ -2390,36 +2420,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2022/12/iss066e084304_advanced-plant-habitat.jpg?w=2048",
       "post_url": "https://tech.susantgyawali.com.np/?slug=3bc6db398811c499b47dea67e0c5d688a8ef78c49c1d4d9afdf49fcfd5dad317",
       "source_title": "NASA Data to Discovery Challenge",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "a9c8122ad9f38bd48669b71c552e295b29a39f7299c4d227dc38dbc68dc40fcc",
-      "created_at": "2026-12-14T14:45:31.636565+00:00",
-      "category": "music",
-      "headline": "Billboard Discusses Major 2026 Music Industry Trends In Podcast",
-      "summary": "Host Kristin Robinson and Billboard colleagues review major 2026 music business stories on a special podcast episode. Discussions cover acquisitions, chart-topping tours, and the rise of AI music on streaming platforms.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/video/biggest-music-business-stories-2026-on-the-record/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a9c8122ad9f38bd48669b71c552e295b29a39f7299c4d227dc38dbc68dc40fcc",
-      "headline_ne": "बिलबोर्डले पोडकास्टमा सन् २०२६ का प्रमुख संगीत उद्योगका प्रवृत्तिहरू छलफल गर्‍यो",
-      "summary_ne": "होस्ट क्रिस्टिन रोबिन्सन र बिलबोर्डका सहकर्मीहरूले एक विशेष पोडकास्ट एपिसोडमा सन् २०२६ का प्रमुख संगीत व्यापारका कथाहरू समीक्षा गरेका छन्। छलफलमा अधिग्रहणहरू, शीर्ष स्थानमा रहेका टुरहरू, र स्ट्रिमिंग प्लेटफर्महरूमा एआई संगीतको वृद्धिलाई समेटिएको छ।",
-      "source_title": "Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record",
-      "trend": 2,
-      "hot": false
-    },
-    {
-      "id": "8f96360be2287a04fff910ed5f18e72c97a25a7ba1f7d0d49487b811e1f5a21f",
-      "created_at": "2026-12-14T14:42:42.118063+00:00",
-      "category": "gaming",
-      "headline": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than…",
-      "summary": "Aside from the studio's inimitable sense of weirdery, If there's one thing you can count on Control and Alan Wake developer Remedy Entertainment to do, it's to surprise players with each new game. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/next-remedy-game-unlike-control-resonant",
-      "image": "https://assetsio.gnwcdn.com/control-resonant-upside-down-new-york-shot-crop-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8f96360be2287a04fff910ed5f18e72c97a25a7ba1f7d0d49487b811e1f5a21f",
-      "source_title": "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
       "trend": 0,
       "hot": false
     }

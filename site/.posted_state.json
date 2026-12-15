@@ -4373,11 +4373,14 @@
     "3acaee064f26dab6de7eccb8afd4e22cbb299271d913fcd48c3a209d6caa81c2",
     "94a62cf05c1f07c78a966cd670ffa628317a53bf734d7096f1e5a63c6b106019",
     "86b56799f1899b31e2181d07bdcd3018b0c9970a20213ceb171888ae467cfeee",
-    "6c1ff9e433c9af762908a8f35a5b32db5f3fd47df5914f3e1d3df9e98f0e0535"
+    "6c1ff9e433c9af762908a8f35a5b32db5f3fd47df5914f3e1d3df9e98f0e0535",
+    "658eeb9e1f184029557a4c7be2fc3d8c7b2907aace16717732d397d60db94936",
+    "0eeee995a09873edd397fdf95f6324c730983d0b43ac43ff4447716e299b16e0",
+    "7329ae1fa043d2f70172d2f58e0cc7f33579b396ee1c69ae954c8b2491e93e23",
+    "8623b4bc31deda0d6f7c7d9db7d30d10ee409b22c66ae98ebc21a20057d95e13",
+    "b5875c0122ada8703763b059e9d0b8c8df099dc02b219b6c1f91e3bc9800260e"
   ],
   "titles": [
-    "‘You Deserve Each Other’ Author Says Rom-Com Is “Not A True Adaptation”: “Almost Everything Of Mine Was Erased”",
-    "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
     "Education Minister urges Dr K.C. to end hunger strike",
     "T20 cricket series: Nepal ‘A’ to face Bahrain today",
     "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”",
@@ -4675,7 +4678,9 @@
     "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
     "The Killers’ Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars",
     "Inter-Parliamentary Forum can make parliamentary practices more effective: President Paudel",
-    "Water firms to cut bills by £209m over poor performance, Ofwat says"
+    "Water firms to cut bills by £209m over poor performance, Ofwat says",
+    "Tesla gets the green light for FSD rollout in Europe",
+    "So many satellites, so few rockets: 6 ideas to fix the launch crisis"
   ],
   "daily": {
     "2026-12-15": {
@@ -4685,12 +4690,12 @@
       "gaming": 14,
       "business": 9,
       "ai": 7,
-      "tech": 5,
+      "tech": 7,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-15",
-    "calls": 133
+    "calls": 134
   }
 }
