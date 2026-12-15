@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-15T18:00:58.948154+00:00",
+  "updated": "2026-12-15T18:05:28.682095+00:00",
   "posts": [
+    {
+      "id": "65243fa546e0dd39e442e9964acd7f74f8d6b4a78d39aae766977aed471256da",
+      "created_at": "2026-12-15T18:05:28.682095+00:00",
+      "category": "tech",
+      "headline": "Google Announces Lyria 4 Music AI",
+      "summary": "Google has announced the Lyria 4 music AI model. The DeepMind team believes the technology can serve as an element of creative expression.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=65243fa546e0dd39e442e9964acd7f74f8d6b4a78d39aae766977aed471256da",
+      "headline_ne": "गुगलले ल्यायो लिरिया ४ म्युजिक एआई",
+      "summary_ne": "गुगलले लिरिया ४ म्युजिक एआई मोडलको घोषणा गरेको छ। डिपमाइन्ड टोलीले यो प्रविधि सिर्जनात्मक अभिव्यक्तिको एक माध्यम बन्न सक्ने विश्वास व्यक्त गरेको छ।",
+      "source_title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3a4549cb4b49b4b75d03cd8dc9bc3a9af5957da5f8a3f9ce5f203cd8e3a8e461",
       "created_at": "2026-12-15T18:00:58.948154+00:00",
@@ -2403,22 +2419,6 @@
       "hot": false,
       "headline_ne": "बाँदरहरूले एल्गोरिदमजस्ता तरिका प्रयोग गरेर 'न्यापस्याक समस्या' हल गरे",
       "summary_ne": "तिनीहरूले उत्तम सम्भावित नतिजाका लागि उपल्लो सीमा निर्धारण गर्ने गरेको प्रमाण भेटिएको छ।"
-    },
-    {
-      "id": "974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
-      "created_at": "2026-12-14T17:15:42.284646+00:00",
-      "category": "ai",
-      "headline": "OpenAI and NORAD partner for ChatGPT holiday activities",
-      "summary": "OpenAI and NORAD have teamed up to introduce three holiday activities within ChatGPT. Users can design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/norad-tracks-santa-2026",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=974ad9b2839a5e5f6e747d1b846e20bd9010fda999333e476faaa061c472365a",
-      "headline_ne": "ओपनएआई र नोराडले च्याटजीपीटीमा ल्याए चाडपर्वका गतिविधिहरू",
-      "summary_ne": "ओपनएआई र नोराडले च्याटजीपीटीमा तीन वटा चाडपर्वका गतिविधिहरू ल्याउन सहकार्य गरेका छन्। प्रयोगकर्ताहरूले इल्फको पहिरन डिजाइन गर्न, खेलौनाको विचारलाई रङ भर्ने पानामा बदल्न वा चाडपर्वको कथा सिर्जना गर्न सक्नेछन्।",
-      "source_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
