@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-16T13:25:33.203549+00:00",
+  "updated": "2026-12-16T13:30:40.719307+00:00",
   "posts": [
+    {
+      "id": "e337042c10ce8f8494a81f66023cdfba9154cafe1ef985bf757e34f41e406d80",
+      "created_at": "2026-12-16T13:30:40.719307+00:00",
+      "category": "science",
+      "headline": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e337042c10ce8f8494a81f66023cdfba9154cafe1ef985bf757e34f41e406d80",
+      "source_title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "525e9a4a169e51d47823986f86ab39551640fd070689bd35276371e6c44c21d0",
+      "created_at": "2026-12-16T13:30:40.715993+00:00",
+      "category": "business",
+      "headline": "Travelodge criticised for axing bookings for rough sleepers",
+      "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2594/live/1f362970-f94c-11f1-91f0-89536d3253f4.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=525e9a4a169e51d47823986f86ab39551640fd070689bd35276371e6c44c21d0",
+      "source_title": "Travelodge criticised for axing bookings for rough sleepers",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a54ad5c841e0af279add8055276dc45d150d336075ae9574f16e477d1fbd692b",
       "created_at": "2026-12-16T13:25:33.203549+00:00",
@@ -2409,39 +2437,6 @@
       "hot": false,
       "headline_ne": "एआईको प्रयोग तीव्र गतिमा बढ्दै, कम्पनीहरूबीचको दूरी पनि बढ्यो",
       "summary_ne": "सन् २०२६ मा कर्पोरेट क्षेत्रमा एआईको प्रयोग दोब्बरभन्दा बढीले वृद्धि भएको छ र एजेन्टहरू विभिन्न उद्योगहरूमा फैलिएका छन्। अग्रगामी फर्महरूले एआईसँग कसरी काम गर्छन् र सन् २०२७ मा एजेन्टिक इन्टरप्राइजका लागि कसरी तयारी गर्ने भन्ने बारेमा हेर्नुहोस्।"
-    },
-    {
-      "id": "8e3524aa5ac597c7dbd08cf66182747af24e8a03148d685fe6a37e4a08824118",
-      "created_at": "2026-12-15T14:35:22.807369+00:00",
-      "category": "ai",
-      "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8e3524aa5ac597c7dbd08cf66182747af24e8a03148d685fe6a37e4a08824118",
-      "source_title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "निःशुल्क एआई उपकरणका लागि विज्ञापनले तिर्न सक्ने विश्वासका साथ फ्रीबफले उठायो १ करोड ५० लाख डलर",
-      "summary_ne": "वाइ कम्बिनेटर समर्थित यस स्टार्टअपले १० लाख प्रयोगकर्ता र ७५ लाख डलर वार्षिक रन रेट रहेको बताएको छ।"
-    },
-    {
-      "id": "601c0ea36790d3218bd212c60ea6fd4d9d939df1066abef6cf3be24287ef6882",
-      "created_at": "2026-12-15T14:30:40.131189+00:00",
-      "category": "tech",
-      "headline": "Apple Starts Shipping Houston-Assembled Mac Minis",
-      "summary": "Apple has begun shipping the first Mac minis assembled in Houston using globally sourced components. Customers are expected to receive the devices next week. This follows Apple's February announcement that it would produce the computers at the site and double its size.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268759_Mac_Mini_AKrales_0079.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=601c0ea36790d3218bd212c60ea6fd4d9d939df1066abef6cf3be24287ef6882",
-      "headline_ne": "ह्युस्टनमा जोडिएका म्याक मिनीहरूको ढुवानी एप्पलले सुरु गर्‍यो",
-      "summary_ne": "विश्वभरबाट ल्याइएका सामानहरू प्रयोग गरी ह्युस्टनमा जोडिएका पहिलो म्याक मिनीहरूको ढुवानी एप्पलले सुरु गरेको छ। यी यन्त्रहरू अर्को हप्ता ग्राहककहाँ पुग्ने अपेक्षा गरिएको छ। एप्पलले फेब्रुअरीमा सोही स्थानमा म्याक मिनी उत्पादन गर्ने र त्यसको आकार दोब्बर बनाउने घोषणा गरेको थियो।",
-      "source_title": "Apple begins shipping Mac Minis assembled in Houston",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T15:05:25.439843+00:00"
     }
   ]
 }
