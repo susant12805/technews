@@ -4511,15 +4511,16 @@
     "3c9b8932ceaf9875723639f5eb9853e304c6f8e221890e76b4a445289a200906",
     "90264d8b01216c79ec94045e0d0b4d7c0197cde6a9b8afc476a5f80aa377721b",
     "e44f70779c516bd0a00438aa0c5f267334f5eb5727ee750adace6127ec5b953f",
-    "37befb49e73999e8c91d76dd05b2d73368446b5cc6cf0c99b18f459a993c7840"
+    "37befb49e73999e8c91d76dd05b2d73368446b5cc6cf0c99b18f459a993c7840",
+    "5bded3cfbffa0975192061d301d656ee5f892229c599fb319ce13e8fa75d31cb",
+    "6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b",
+    "a6deb062a97693166d730590c2e49d09740fe3b2df1eb37253919ea20060378d",
+    "dfdc94c1143b225da380569fb3bb1a0a03ae6c21b51027fcd368351c3165e9c7",
+    "daa70d208a1cc1636020b50afc4db4908006777820807f71776195489b4e1f57",
+    "bf9aa7545996088c7af2e8d54b2ae0a7aecf7f5e8036b7ade5798948c67271c4",
+    "2a5162d426a95f20ff7a830e0b2aee3347ed3a0ad9a538c6a3ea0d38b974dc37"
   ],
   "titles": [
-    "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
-    "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
-    "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”",
-    "27 Years Later, One of the Best Animated Sci-Fi Movies Ever Made Is Now on HBO Max",
-    "Paddy production increases by 414,000 metric tonnes in Madhes",
-    "Claude users’ biggest request is AI safety",
     "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
     "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
     "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
@@ -4813,20 +4814,26 @@
     "Nepal receives Rs 847.55 billion in remittances in four months",
     "Avengers: Doomsday Is an Epic Bummer: Review",
     "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
-    "World’s oldest saltwater crocodile fossil found in Taiwan"
+    "World’s oldest saltwater crocodile fossil found in Taiwan",
+    "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
+    "Go Contributions in the LLM Era",
+    "Charli XCX Shortlisted for 2027 Oscars",
+    "Naked mole rats can breathe through their skin",
+    "Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start",
+    "Snow and ice disrupt air and road links to Humla"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 1,
-      "tech": 1,
-      "nepal": 1,
-      "music": 1,
-      "gaming": 1,
-      "science": 1
+      "entertainment": 2,
+      "tech": 2,
+      "nepal": 2,
+      "music": 2,
+      "gaming": 2,
+      "science": 2
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 10
+    "calls": 11
   }
 }
