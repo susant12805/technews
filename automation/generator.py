@@ -43,7 +43,9 @@ SYSTEM_PROMPT = (
     + _NEPALI_RULES + " "
     'Respond with JSON only: {"headline": "...", "summary": "...", "score": <1-10>, '
     '"headline_ne": "...", "summary_ne": "..."}. '
-    "headline: factual, at most 12 words. summary: 2-3 sentences."
+    "headline: factual, at most 12 words. summary: 2-3 sentences. "
+    "IMPORTANT: headline and summary MUST be in English; only headline_ne and "
+    "summary_ne are in Nepali."
 )
 
 TRANSLATE_PROMPT = (
@@ -134,6 +136,16 @@ def extract_json(text: str) -> dict:
     return json.loads(text[start : end + 1])
 
 
+def clean_source(name: str) -> str:
+    """'Hacker News: Front Page' -> 'Hacker News' (for text shown to readers)."""
+    return re.sub(r":\s.*$", "", name or "").strip() or name
+
+
+def is_nepali(text: str) -> bool:
+    """Does the text contain Devanagari (Nepali) script?"""
+    return bool(_DEVANAGARI.search(text or ""))
+
+
 def _nepali(data: dict) -> tuple[str, str] | None:
     """Validated (headline_ne, summary_ne) from an LLM reply, or None."""
     head = str(data.get("headline_ne", "")).strip()
@@ -151,7 +163,7 @@ def template_content(article: dict) -> tuple[str, str]:
     summary = truncate(strip_html(article["summary"]), 280)
     # Hacker News items often only contain a "Comments" link — don't post that.
     if len(summary) < 20:
-        summary = f"Read the full story at {article['source']}."
+        summary = f"Read the full story at {clean_source(article['source'])}."
     return headline, summary
 
 
@@ -167,6 +179,13 @@ def llm_content(article: dict) -> tuple[str, str, int, tuple[str, str] | None]:
     summary = str(data.get("summary", "")).strip()
     if not headline or not summary:
         raise ValueError("LLM JSON missing headline or summary")
+    # The model sometimes writes the English fields in Nepali too. Never let Nepali
+    # into the English version: fall back to the source's own text for that field.
+    if is_nepali(headline) or is_nepali(summary):
+        print("[generator] LLM put Nepali in an English field; using source text for it")
+        source_headline, source_summary = template_content(article)
+        headline = source_headline if is_nepali(headline) else headline
+        summary = source_summary if is_nepali(summary) else summary
     try:
         score = int(data.get("score", 10))
     except (TypeError, ValueError):

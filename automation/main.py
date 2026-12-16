@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import trending
-from fetcher import fetch_candidates, page_image, relevant
+from fetcher import fetch_candidates, page_description, page_image, relevant
 import generator
 from generator import build_post
 
@@ -157,6 +157,36 @@ def refresh_hot(fetched: list[dict], signals: dict, now: datetime) -> int:
     return changed
 
 
+def repair_english(limit: int | None = 10) -> int:
+    """Fix posts whose English headline/summary came back in Nepali from the LLM.
+
+    The English summary is rebuilt from the article page's own description (so it
+    is still the source's text); the Nepali translation is kept. Returns how many.
+    """
+    fixed = 0
+    for path in POSTS_DIR.glob("*.json"):
+        try:
+            post = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError:
+            continue
+        if not (generator.is_nepali(post.get("headline")) or generator.is_nepali(post.get("summary"))):
+            continue
+        if limit is not None and fixed >= limit:
+            break  # each repair fetches a page; keep runs short (the rest are fixed next run)
+        if generator.is_nepali(post.get("headline")):
+            post["headline"] = generator.truncate(post.get("source_title") or post["source_name"], 140)
+        if generator.is_nepali(post.get("summary")):
+            desc = generator.strip_html(page_description(post["source_url"]) or "")
+            if len(desc) >= 40 and not generator.is_nepali(desc):
+                post["summary"] = generator.truncate(desc, 280)
+            else:
+                post["summary"] = f"Read the full story at {generator.clean_source(post['source_name'])}."
+        write_json(path, post)
+        fixed += 1
+        print(f"[main] repaired English text: {post['headline'][:70]}")
+    return fixed
+
+
 def translate_missing(now: datetime) -> int:
     """Add Nepali to recent posts that don't have it yet (newest first). Returns how many."""
     posts = []
@@ -257,6 +287,7 @@ def main(dry_run: bool = False) -> int:
 
     newly_hot = refresh_hot(fetched, signals, now)
     translated = translate_missing(now)
+    repaired = repair_english()
     state["llm"] = {"date": today, "calls": llm_today + generator.calls_used()}
     if generator.calls_used():
         print(f"[main] LLM calls: {generator.calls_used()} this run, {state['llm']['calls']}/{LLM_DAILY_BUDGET} today")
@@ -268,7 +299,7 @@ def main(dry_run: bool = False) -> int:
 
     if skipped:
         print("[main] skipped: " + ", ".join(f"{n} {why}" for why, n in skipped.items()))
-    if not posted and not newly_hot and not translated:
+    if not posted and not newly_hot and not translated and not repaired:
         print("[main] nothing new this run")
         return 0
     feed = rebuild_feed()

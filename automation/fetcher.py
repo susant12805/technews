@@ -172,6 +172,25 @@ def page_image(url: str) -> str | None:
     return None
 
 
+_DESC_RE = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:description|twitter:description|description)["\'][^>]*>',
+    re.IGNORECASE,
+)
+
+
+def page_description(url: str) -> str | None:
+    """The article page's own short description (og:description etc.). Never raises."""
+    try:
+        response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=10)
+        for tag in _DESC_RE.finditer(response.text[:300_000]):
+            content = re.search(r'content=["\']([^"\']+)', tag.group(0), re.IGNORECASE)
+            if content and content.group(1).strip():
+                return html.unescape(content.group(1)).strip()
+    except Exception as exc:
+        print(f"[fetcher] no page description for {url}: {exc.__class__.__name__}")
+    return None
+
+
 def normalize(entry, category: str, source: str, keyword_filter: bool) -> dict | None:
     """Turn one feedparser entry into our article dict (None if unusable)."""
     url = (entry.get("link") or "").strip()
