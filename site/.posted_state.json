@@ -4798,7 +4798,8 @@
     "021ea967d0cb623ba3a45ea19987ad1305989a3bab109bb98f1274817c3135fc",
     "93a71b450a723b7d8e1ea66bdd9c3e538ce2dd7ced30d251eebce7bb4bf0705f",
     "f3da83ffa19865de4e4e7e70200268659081a07e674f6156939006d76ddab275",
-    "c9812b0a07bd6718e21a82e9d87f88c08defb8f68166eeba61f5c36ea5cdb2f4"
+    "c9812b0a07bd6718e21a82e9d87f88c08defb8f68166eeba61f5c36ea5cdb2f4",
+    "fc3425478b7282a8a7ef10e130d0005fa669419abbeab11fb1affa777ba759d1"
   ],
   "titles": [
     "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
@@ -5116,6 +5117,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 186
+    "calls": 187
   }
 }
