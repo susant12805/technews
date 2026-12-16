@@ -4725,14 +4725,17 @@
     "14602b39d273094c551edeb2fc26bfcb80511688e8bc029551aa5a053a3bfcda",
     "a10bfbd28f07ef6b55564a1e58a301987580a5f861d2fbd89f8a7d772eeaac55",
     "9c3e89ff2f04b5d223d5bbf9f525b18ca60f08d7d01c2d2a23ad9bea8b8a3f0e",
-    "7e1ae5dbca1fab4131be6798b8bfb552d79249b980934d51ac2d6335db1f028f"
+    "7e1ae5dbca1fab4131be6798b8bfb552d79249b980934d51ac2d6335db1f028f",
+    "f27521e53cd46ecd40584ee49b3c609f20240bef3d24e856082560f238c28a08",
+    "10f6f099e18fca55deec08bb98d23523013f69219d92b14a182167dbb52e92e8",
+    "a5a456d982cc5e0eaf1469201791fe4a742bdfd90589839f26be1e5ced6b6464",
+    "9ef368cc5218f7f02b0762d02ccfd68b1088604c029130451fe369b6313b01ad",
+    "b7f10fc5bfc7855735144d8c61ec6e89ed2ad7ef79fa31375d99c46e6096aea5",
+    "94246f787756dfaca0a33317549a879eab9cafa2e7b0cf2e9ac0976d1ec8039a",
+    "b262234db4a8360ad0804ce35201d1448e15e9946cd3985103652e9483f6a18a",
+    "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360"
   ],
   "titles": [
-    "Trade wars, real wars and the economics of the G20",
-    "13 fiendishly difficult scientific riddles to test your mind",
-    "Iron deficiency affects nearly half of women of reproductive age in the US",
-    "Gemini AI is getting a Muse-like agentic makeover",
-    "Google’s new Gemini agent takes on Muse and Instinct",
     "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
     "WWE Founder Vince McMahon’s Sex-Trafficking Accuser Comes Forward in New Docuseries ‘Ringleader: Vince McMahon and the Dark World of Wrestling’ (EXCLUSIVE)",
     "Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out'",
@@ -5027,15 +5030,20 @@
     "Superconductor discovered that works at highest temperature yet",
     "The bold sex experiments that could save blue cheese from oblivion",
     "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-    "OSIRIS-APEX Sees Earth from a Distance"
+    "OSIRIS-APEX Sees Earth from a Distance",
+    "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
+    "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+    "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
+    "SC issues show-cause order to government",
+    "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 15,
-      "tech": 15,
-      "nepal": 15,
-      "music": 15,
-      "gaming": 15,
+      "entertainment": 16,
+      "tech": 16,
+      "nepal": 16,
+      "music": 16,
+      "gaming": 16,
       "science": 15,
       "business": 9,
       "ai": 8
@@ -5043,6 +5051,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 150
+    "calls": 151
   }
 }
