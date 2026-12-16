@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T13:46:01.850365+00:00",
+  "updated": "2026-12-16T13:55:28.151815+00:00",
   "posts": [
+    {
+      "id": "5c54b31f9f315e5a1f4d000e822bd0db469867d1c5fd27f5e7ddd6eba3f814d1",
+      "created_at": "2026-12-16T13:55:28.151815+00:00",
+      "category": "science",
+      "headline": "NASA's Hubble Captures Exploding Star Image",
+      "summary": "NASA's Hubble Space Telescope has captured an image of an exploding star. This visual builds on the mission's defining legacy of measuring the universe's expansion rate, known as the Hubble Constant.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&#038;h=452&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5c54b31f9f315e5a1f4d000e822bd0db469867d1c5fd27f5e7ddd6eba3f814d1",
+      "headline_ne": "नासाको हबलले खिट्यो विस्फोट भइरहेको ताराको तस्बिर",
+      "summary_ne": "नासाको हबल अन्तरिक्ष टेलिस्कोपले विस्फोट भइरहेको एउटा ताराको तस्बिर खिचेको छ। यो तस्बिर ब्रह्माण्डको विस्तार दर नाप्ने हबल कन्स्टेन्टसम्बन्धी मिसनको ऐतिहासिक विरासतमा आधारित छ।",
+      "source_title": "NASA’s Hubble Catches an Exploding Star",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c53bd663f882149e5ced2f26ffbf92e8dda6202de64dc2a07f884738509b4be9",
       "created_at": "2026-12-16T13:46:01.850365+00:00",
@@ -2424,23 +2440,6 @@
       "hot_since": "2026-12-15T14:40:27.908669+00:00",
       "headline_ne": "स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेकले एआई प्रयोग गर्दैन, 'केवल मानिसहरू' प्रयोग गर्छन्: विकासकर्ता",
       "summary_ne": "आगामी स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेकका विकासकर्ताहरूले खेल बनाउँदा, जस अन्तर्गत कला, सम्पत्ति सिर्जना र कोड समेत पर्दछ, जेनेरेटिभ एआई प्रयोग नगरिएको बताएका छन्। थप पढ्नुहोस्"
-    },
-    {
-      "id": "5b6e7e9dd2b6e679b81c7e6ae42372057ddd1595fd6fc1c3d2a3373a71aaf142",
-      "created_at": "2026-12-15T14:40:27.906512+00:00",
-      "category": "entertainment",
-      "headline": "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
-      "summary": "It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew.” The footage finally reveals Meryl Streep’s Aslan after the teaser that dropped earlier this year only included the iconic lion’s silhouette.…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/narnia.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5b6e7e9dd2b6e679b81c7e6ae42372057ddd1595fd6fc1c3d2a3373a71aaf142",
-      "source_title": "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T14:40:27.906512+00:00",
-      "headline_ne": "‘नार्निया: द म्याजिसियन्स नेफ्यू’ को ट्रेलर सार्वजनिक: मेरिल स्ट्रिपको स्वर र असलानको पूर्ण रूप देखाइयो",
-      "summary_ne": "नेटफ्लिक्सले ग्रेटा गेर्विगको फिल्म ‘नार्निया: द म्याजिसियन्स नेफ्यू’ को आधिकारिक ट्रेलर सार्वजनिक गरेसँगै नार्निया फर्किने समय नजिकिँदै आएको छ। यसअघि यो वर्षको सुरुमा आएको टिजरमा यो प्रतिष्ठित सिंहको केवल छाया मात्र देखाइएकोमा, यस नयाँ फुटेजले अन्ततः मेरिल स्ट्रिपको स्वर रहेको असलान पात्रलाई पूर्ण रूपमा देखाएको छ।"
     }
   ]
 }
