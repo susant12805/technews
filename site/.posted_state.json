@@ -4753,11 +4753,13 @@
     "159b41b7aff1454ff3f4a0cb97528d257652a22426c032ba4c5d2cbc023141ad",
     "f6302b4557bd5f57ec5da2654afbe549209c62255b13ce8d238d7ac9037999a0",
     "fd7b6c4fe476906fd0ea1f70c04f3801eac8994bc0f53e52c52666f89ae9f023",
-    "b24f169b62ce012dcd114dde45f1a63e9137ea8aa07552779abbb966e7a2accc"
+    "b24f169b62ce012dcd114dde45f1a63e9137ea8aa07552779abbb966e7a2accc",
+    "05fed2278e8fd917363e0cd2ea6018dbc9c12a2366ce0baff59f0236ee775335",
+    "2d3a0b08ac3e0062e7eb8bfcb1e2dba1796778b1281a04440e0d88be963b82f7",
+    "8c65bfef756ae0a99fcbdb154f46e63b0278b362ef39aabbf97607ffbfeadba9",
+    "1cc6b8a7e0722bb45cb376627dc131ee9879d37a8a657bab373415a63f75b0b2"
   ],
   "titles": [
-    "The Lord of the Rings: The Hunt for Gollum First Trailer: Back to Middle-earth We Go",
-    "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
     "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
     "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
     "Case filed against 28, including former minister, over alleged fraud involving Malaysia-bound workers",
@@ -5055,7 +5057,9 @@
     "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
     "Prime Minister Shah appeals to register public grievances though Hello Sarkar",
     "Parker Posey On ‘Wild Horse Nine’s Wit And Chemistry, Her Next Dream Role, A Soapy Start & Who’d Play Her In Her Biopic",
-    "Twisteddoodles: Why is Santa like the head of a research group?"
+    "Twisteddoodles: Why is Santa like the head of a research group?",
+    "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "New BBC licence fee plan for every household set out by Nandy"
   ],
   "daily": {
     "2026-12-16": {
@@ -5065,12 +5069,12 @@
       "music": 17,
       "gaming": 17,
       "science": 17,
-      "business": 9,
+      "business": 11,
       "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 163
+    "calls": 164
   }
 }

@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-16T18:15:34.225504+00:00",
+  "updated": "2026-12-16T18:35:37.272396+00:00",
   "posts": [
+    {
+      "id": "1cc6b8a7e0722bb45cb376627dc131ee9879d37a8a657bab373415a63f75b0b2",
+      "created_at": "2026-12-16T18:35:37.272396+00:00",
+      "category": "business",
+      "headline": "New BBC licence fee plan for every household set out by Nandy",
+      "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38ce/live/459dd750-f953-11f1-a11e-7d1d67700488.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1cc6b8a7e0722bb45cb376627dc131ee9879d37a8a657bab373415a63f75b0b2",
+      "source_title": "New BBC licence fee plan for every household set out by Nandy",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "8c65bfef756ae0a99fcbdb154f46e63b0278b362ef39aabbf97607ffbfeadba9",
+      "created_at": "2026-12-16T18:35:37.269031+00:00",
+      "category": "business",
+      "headline": "US States Sue OpenAI, Anthropic, and Google Over AI Safety",
+      "summary": "Several US states have filed a lawsuit against OpenAI, Anthropic, and Google to halt what they describe as ultrahazardous artificial intelligence. The plaintiffs are seeking mandatory safety measures, including holding AI companies liable for harms caused by their models.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8c65bfef756ae0a99fcbdb154f46e63b0278b362ef39aabbf97607ffbfeadba9",
+      "headline_ne": "एआई सुरक्षालाई लिएर अमेरिकी राज्यहरूद्वारा ओपनएआई, एन्थ्रोपिक र गुगल विरुद्ध मुद्दा",
+      "summary_ne": "अति खतरनाक भनिएको कृत्रिम बौद्धिकतालाई रोक्न धेरै अमेरिकी राज्यहरूले ओपनएआई, एन्थ्रोपिक र गुगल विरुद्ध मुद्दा दायर गरेका छन्।वादीहरूले एआई कम्पनीहरूलाई उनीहरूको मोडलले पुर्‍याउने क्षतिको लागि उत्तरदायी बनाउने लगायतका अनिवार्य सुरक्षा उपायहरूको माग गरिरहेका छन्।",
+      "source_title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "fd7b6c4fe476906fd0ea1f70c04f3801eac8994bc0f53e52c52666f89ae9f023",
       "created_at": "2026-12-16T18:15:34.225504+00:00",
@@ -2386,40 +2416,6 @@
       "hot": false,
       "headline_ne": "गुगलको 'लिरिया ४' ले गीत बनाउनुअघि यसको संरचना तयार गर्ने",
       "summary_ne": "गुगलको संगीत बनाउने एआईको पछिल्लो संस्करण 'लिरिया ४' ले गीत उत्पादन गर्नुअघि एउटा खाका तयार गर्नेछ, जसले 'इन्ट्रो र विल्ड-अपदेखि भर्स, कोरस, ब्रिज, आउट्रोसम्मका खण्डहरू, साथै बीपीएम, बाद्यवादन, शैली र शब्दहरू' समावेश गर्नेछ। यी खण्डहरूमा समयको संकेत (टाइमस्ट्याम्प) दिइएको हुनेछ, त्यसैले..."
-    },
-    {
-      "id": "2b4a8d5cd5ac390bd62a440f469e6c36840636d5e34eece8ed2ccffc31b7141d",
-      "created_at": "2026-12-15T18:15:26.081915+00:00",
-      "category": "music",
-      "headline": "Billy Joel Plays Classics During Rare Florida Stage Appearance",
-      "summary": "The selections he played at Florida Atlantic University include \"Uptown Girl,\" \"Just the Way You Are,\" and \"New York State of Mind.\" Billy Joel Plays Classics During Rare Florida Stage Appearance Eddie Fu",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/billy-joel-plays-classics-rare-performance-florida/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Billy-Joel-returns-stage-Florida-Atlantic-University-resized-cropped.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2b4a8d5cd5ac390bd62a440f469e6c36840636d5e34eece8ed2ccffc31b7141d",
-      "source_title": "Billy Joel Plays Classics During Rare Florida Stage Appearance",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "दुर्लभ फ्लोरिडा मञ्चमा बिली जोएलले प्रस्तुत गरे पुराना र प्रसिद्ध साङ्गीतिक रचनाहरू",
-      "summary_ne": "फ्लोरिडा एटलान्टिक युनिभर्सिटीमा उनले प्रस्तुत गरेका रचनाहरूमा \"अपटाउन गर्ल\", \"जस्ट द वे यू आर\" र \"न्यु योर्क स्टेट अफ माइन्ड\" रहेका छन्। दुर्लभ फ्लोरिडा मञ्चमा बिली जोएलले प्रस्तुत गरे पुराना र प्रसिद्ध साङ्गीतिक रचनाहरू — एडी फू",
-      "hot_since": "2026-12-16T08:40:22.226483+00:00"
-    },
-    {
-      "id": "8cba6fc1a874f077d434f2ed3341d3da98a7e60de313a922d4fb06f97159465c",
-      "created_at": "2026-12-15T18:15:26.077381+00:00",
-      "category": "gaming",
-      "headline": "10 Things We Just Learned About The Witcher 4",
-      "summary": "It's Ciri's time to shine",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/10-things-we-know-about-the-witcher-4-2001009383",
-      "image": "https://kotaku.com/app/uploads/2026/12/The_Witcher_IV_Cinematic_Reveal_CLEAN-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8cba6fc1a874f077d434f2ed3341d3da98a7e60de313a922d4fb06f97159465c",
-      "source_title": "10 Things We Just Learned About The Witcher 4",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T18:15:26.077381+00:00",
-      "headline_ne": "द विचर ४ का बारेमा हामीले भर्खरै थाहा पाएका १० कुराहरू",
-      "summary_ne": "यो सिरिको चम्किने पालो हो"
     }
   ]
 }
