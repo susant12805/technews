@@ -4761,10 +4761,10 @@
     "21816e2f9b1ea1c943e04855adc08f6da3bfdeee12b3d945ce41429417337e22",
     "f72cd8667601944211534df4b1096a49c7e1e189d4e81b73e255e2f591f825e6",
     "ecaf9f63114a560f8406c4fd59e2c420951d3e57aeafc2ca80e23fad0ecf4845",
-    "ff03bce5c615cadc3484278af85dae137f23b3a993f4b954e3c14d4f118f89a7"
+    "ff03bce5c615cadc3484278af85dae137f23b3a993f4b954e3c14d4f118f89a7",
+    "c0a2bc366fa1e4fb419648bfb254e06c6f9a46e0dd3bd91e4466f05dcb970493"
   ],
   "titles": [
-    "After the runaway success of Baldur's Gate 3, we're finally getting our first look at Larian's Divinity gameplay.... in April 2027",
     "Case filed against 28, including former minister, over alleged fraud involving Malaysia-bound workers",
     "Will new incentives finally force oil and gas producers to plug methane leaks?",
     "Apple’s iOS 27.3 update expands Siri AI",
@@ -5063,7 +5063,8 @@
     "Twisteddoodles: Why is Santa like the head of a research group?",
     "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "New BBC licence fee plan for every household set out by Nandy",
-    "Two arrested in fraud investigation at Evri"
+    "Two arrested in fraud investigation at Evri",
+    "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
   ],
   "daily": {
     "2026-12-16": {
@@ -5074,7 +5075,7 @@
       "gaming": 17,
       "science": 17,
       "business": 12,
-      "ai": 9
+      "ai": 10
     }
   },
   "llm": {

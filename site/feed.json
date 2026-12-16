@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T18:40:27.178791+00:00",
+  "updated": "2026-12-16T19:15:29.321447+00:00",
   "posts": [
+    {
+      "id": "c0a2bc366fa1e4fb419648bfb254e06c6f9a46e0dd3bd91e4466f05dcb970493",
+      "created_at": "2026-12-16T19:15:29.321447+00:00",
+      "category": "ai",
+      "headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c0a2bc366fa1e4fb419648bfb254e06c6f9a46e0dd3bd91e4466f05dcb970493",
+      "source_title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "21816e2f9b1ea1c943e04855adc08f6da3bfdeee12b3d945ce41429417337e22",
       "created_at": "2026-12-16T18:40:27.178791+00:00",
@@ -2408,22 +2422,6 @@
       "source_title": "The judgement bubble",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "ca607b3ee19c8430d00a96c734acbea4f827056b23f89cf7c950ba068fd77549",
-      "created_at": "2026-12-15T18:15:26.157121+00:00",
-      "category": "nepal",
-      "headline": "Aryal appointed chair of Citizen Investment Trust",
-      "summary": "KATHMANDU: Comptroller General Baikuntha Prasad Aryal has been appointed chairperson of the Board of Directors of the Citizen Investment Trust (CIT). Following his appointment, Aryal took the oath of office and secrecy before Finance Minister Dr Swarnim Wagle today. He was…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/15/579493/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Baikuntha-Prasad-Aryal-Swarnim-Wagle-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ca607b3ee19c8430d00a96c734acbea4f827056b23f89cf7c950ba068fd77549",
-      "source_title": "Aryal appointed chair of Citizen Investment Trust",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अर्याल नागरिक लगानी कोषको अध्यक्षमा नियुक्त",
-      "summary_ne": "काठमाडौँ: महालेखा नियन्त्रक बैकुण्ठप्रसाद अर्याल नागरिक लगानी कोष (सीआईटी) को सञ्चालक समितिमा अध्यक्ष नियुक्त हुनुभएको छ। नियुक्तिपश्चात् अर्यालले आज अर्थमन्त्री डा. स्वर्णिम वाग्लेसमक्ष पद तथा गोपनियताको शपथ लिनुभएको छ। उहाँ..."
     }
   ]
 }
