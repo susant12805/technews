@@ -126,6 +126,19 @@ Deploy, then go to **Project → Settings → Domains** and add your domain, or 
 >
 > *Cloudflare Pages also works (output directory `site`, no build command), but its free plan has a monthly build limit that this schedule can exceed.*
 
+### 2b. Deploy from the workflow, not on every push (required at this run frequency)
+The automation commits every few minutes, and Vercel's Hobby plan allows only about 100 deployments a day. Even deployments skipped by an "ignored build step" appear to count. So Vercel must **not** deploy on every push. Instead, the workflow deploys with the Vercel CLI, at most every 20 minutes and only when the site changed, or after 5 minutes for a breaking story (`automation/deploy_gate.py`, which records the last deployment in `deploy_state.json`).
+
+1. Keep **one** Vercel project for this repo (delete any duplicate). Each connected project deploys every commit.
+2. In that project: **Settings → Git → Disconnect**, so pushes no longer deploy. The domain and the Root Directory (`site`) stay as they are.
+3. Create a token at **vercel.com/account/tokens**.
+4. Add three GitHub Actions secrets:
+   - `VERCEL_TOKEN`: the token
+   - `VERCEL_PROJECT_ID`: Project → Settings → General → Project ID
+   - `VERCEL_ORG_ID`: your account's or team's ID (Account/Team Settings → General → "Vercel ID" / Team ID)
+
+Without these secrets the deploy step is skipped.
+
 ### 3. Domain
 The site's domain is **`https://tech.susantgyawali.com.np`**. It's set in:
 

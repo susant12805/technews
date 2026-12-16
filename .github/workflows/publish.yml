@@ -17,6 +17,12 @@ jobs:
   post:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      # Vercel deploys come from this workflow (not from every git push), so the site
+      # stays under Vercel's ~100 deployments/day limit. Leave these secrets unset to skip.
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
     steps:
       # Check out the latest main (not the commit the run was queued on), so a run
       # that waited behind another one sees the posts and state that run pushed.
@@ -53,3 +59,17 @@ jobs:
           git commit -m "post: news update" || echo "Nothing to commit"
           git pull --rebase
           git push
+
+      # Deploy only when the site changed and enough time has passed (see deploy_gate.py):
+      # at most every 20 min, or after 5 min for a breaking story.
+      - name: Deploy to Vercel (rate-limited)
+        if: env.VERCEL_TOKEN != ''
+        run: |
+          if python automation/deploy_gate.py check; then
+            npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"
+            python automation/deploy_gate.py mark
+            git add deploy_state.json
+            git commit -m "deploy: site published to Vercel"
+            git pull --rebase
+            git push
+          fi
