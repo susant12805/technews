@@ -4598,10 +4598,11 @@
     "083d54ff854193c342fc84e2ae31f954d45e0a322c206ed8d810875e256eea29",
     "d26eec38fe1be2ba54086f64f191d103f48ee0b954ebabc6ffa54b9f0beaaf1d",
     "01b428a56f9c16a35baf660feab794579f151afa9a1c7e5f256c31501a0d6e76",
-    "af8f0868d7dfefe8d0d53ab255656b57cc0185b51bc71d30b3e584e5289b6b51"
+    "af8f0868d7dfefe8d0d53ab255656b57cc0185b51bc71d30b3e584e5289b6b51",
+    "9089fde58a2ad38123c8ca6c313736429b204206fea8695987313148412c964f",
+    "a2bdad94eaaa06e5eb28a362c91221e50cd86de2de87f9a1f38adcbfec1828c2"
   ],
   "titles": [
-    "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
     "Anthropic boss says 'we don't know how' AI models work",
     "Record Heat in California’s Coastal Waters",
     "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
@@ -4900,12 +4901,13 @@
     "Two Koshi ministers announce resignations at UML meeting",
     "Former CNN Anchor Dating Freed Hamas Hostage After Meeting During Interview",
     "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
-    "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux"
+    "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux",
+    "AI was cheap until we couldn't work without it"
   ],
   "daily": {
     "2026-12-16": {
       "entertainment": 8,
-      "tech": 5,
+      "tech": 6,
       "nepal": 8,
       "music": 8,
       "gaming": 8,
@@ -4916,6 +4918,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 74
+    "calls": 75
   }
 }
