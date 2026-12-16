@@ -4510,10 +4510,10 @@
     "a5aaa3e03fcc468302557abf5d1b3abaddaaf5b3a897d32f43206b6bf15eed0b",
     "3c9b8932ceaf9875723639f5eb9853e304c6f8e221890e76b4a445289a200906",
     "90264d8b01216c79ec94045e0d0b4d7c0197cde6a9b8afc476a5f80aa377721b",
-    "e44f70779c516bd0a00438aa0c5f267334f5eb5727ee750adace6127ec5b953f"
+    "e44f70779c516bd0a00438aa0c5f267334f5eb5727ee750adace6127ec5b953f",
+    "37befb49e73999e8c91d76dd05b2d73368446b5cc6cf0c99b18f459a993c7840"
   ],
   "titles": [
-    "22 arrested with drugs across the country",
     "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
     "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
     "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”",
@@ -4812,7 +4812,8 @@
     "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
     "Nepal receives Rs 847.55 billion in remittances in four months",
     "Avengers: Doomsday Is an Epic Bummer: Review",
-    "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty"
+    "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
+    "World’s oldest saltwater crocodile fossil found in Taiwan"
   ],
   "daily": {
     "2026-12-16": {
@@ -4820,11 +4821,12 @@
       "tech": 1,
       "nepal": 1,
       "music": 1,
-      "gaming": 1
+      "gaming": 1,
+      "science": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 8
+    "calls": 10
   }
 }

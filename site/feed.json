@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T00:01:07.139532+00:00",
+  "updated": "2026-12-16T00:05:26.165318+00:00",
   "posts": [
+    {
+      "id": "37befb49e73999e8c91d76dd05b2d73368446b5cc6cf0c99b18f459a993c7840",
+      "created_at": "2026-12-16T00:05:26.165318+00:00",
+      "category": "science",
+      "headline": "World's Oldest Saltwater Crocodile Fossil Discovered in Taiwan",
+      "summary": "A jawbone fragment found in Taiwan has been identified as belonging to a modern saltwater crocodile. This discovery pushes back the known history of the species to over 400,000 years ago and extends its historical geographic range further north.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604577-worlds-oldest-saltwater-crocodile-fossil-found-in-taiwan/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324213717.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=37befb49e73999e8c91d76dd05b2d73368446b5cc6cf0c99b18f459a993c7840",
+      "headline_ne": "विश्वको सबैभन्दा पुरानो नुनिलो पानीको गोहीको फसिल ताइवानमा फेला",
+      "summary_ne": "ताइवानमा भेटिएको बंगारोको टुक्रा आधुनिक नुनिलो पानीको गोहीसँग मेल खाएको छ। यस खोजले यस प्रजातिको ज्ञात इतिहासलाई ४ लाख वर्षभन्दा बढी समयपछाडि धकेलेको छ र यसको दायरालाई उत्तरतर्फ विस्तार गरेको छ।",
+      "source_title": "World’s oldest saltwater crocodile fossil found in Taiwan",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e44f70779c516bd0a00438aa0c5f267334f5eb5727ee750adace6127ec5b953f",
       "created_at": "2026-12-16T00:01:07.139532+00:00",
@@ -44,10 +60,11 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2020/05/Nepal_Rastra_Bank-2-640x360.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=556618741fa346a573fa64b2f793a95f5070e84541dc436bec3d9e3044b0b5d9",
       "source_title": "Nepal receives Rs 847.55 billion in remittances in four months",
-      "trend": 2,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "नेपालले चार महिनामा पायाे ८४७ अर्ब ५५ करोड रूपैयाँ रेमिट्यान्स",
-      "summary_ne": "चालु आर्थिक वर्षको पहिलो चार महिनामा (साउनदेखि कात्तिक मसान्तसम्म) नेपालले ८४७ अर्ब ५५ करोड रूपैयाँ विप्रेषण (रेमिट्यान्स) प्राप्त गरेको छ। नेपाल राष्ट्र बैंकले सार्वजनिक गरेको चालु आर्थिक वर्षको वर्तमान आर्थिक तथा वित्तीय स्थिति प्रतिवेदन अनुसार गत वर्षको सोही अवधिको तुलनामा विप्रेषण inflows २३.३ प्रतिशतले बढेको हो।"
+      "summary_ne": "चालु आर्थिक वर्षको पहिलो चार महिनामा (साउनदेखि कात्तिक मसान्तसम्म) नेपालले ८४७ अर्ब ५५ करोड रूपैयाँ विप्रेषण (रेमिट्यान्स) प्राप्त गरेको छ। नेपाल राष्ट्र बैंकले सार्वजनिक गरेको चालु आर्थिक वर्षको वर्तमान आर्थिक तथा वित्तीय स्थिति प्रतिवेदन अनुसार गत वर्षको सोही अवधिको तुलनामा विप्रेषण inflows २३.३ प्रतिशतले बढेको हो।",
+      "hot_since": "2026-12-16T00:05:21.360654+00:00"
     },
     {
       "id": "aac0e6565cdfb04ab0860617c0fe7e73f653291589967b25235b0a0c2adbdd28",
@@ -111,7 +128,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=806193fe1593be8790f2c270d65d8a55deb3dcfeace3996600502072face6007",
       "source_title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "ओपनएआईका सुरक्षा अडिटर्समध्ये एक गुडफायरले २.१ अर्ब डलरको मूल्यांकनमा २० करोड डलर जुटायो",
+      "summary_ne": "सन् २०२४ मा स्थापित गुडफायरले यसले सिर्जना गरेका शक्तिशाली मोडलहरूलाई अझ राम्रोसँग बुझ्न (र नियन्त्रण गर्न) मद्दत गर्न ओपनएआईद्वारा भर्खरै नियुक्त गरिएका थोरै संख्याका कम्पनीहरूमध्ये एक हो।"
     },
     {
       "id": "2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
@@ -2403,22 +2422,6 @@
       "headline_ne": "अति-बुद्धimattako (सुपरइन्टेलिजेन्स) युगमा मानव समझदारीको संरक्षण",
       "summary_ne": "ओपनएआईले एआई अनुसन्धानलाई कसरी मानव निर्देशनमै राख्ने योजना बनाएको छ र यसले किन पूर्ण रूपमा स्वतः पुनरावृत्ति हुने आत्म-सुधार (रिकर्सिभ सेल्फ-इम्प्रुभमेन्ट) लाई अगाडि बढाउने छैन भन्ने बारेमा जानकारी गराएको छ।",
       "hot_since": "2026-12-15T19:05:25.292691+00:00"
-    },
-    {
-      "id": "f713cad26e4481b829f0b87a1f6228d014a65329717c0191233434f85af76f82",
-      "created_at": "2026-12-14T22:20:28.345499+00:00",
-      "category": "science",
-      "headline": "NASA Opens Media Accreditation for Boeing Starliner-1 Launch",
-      "summary": "NASA has opened media accreditation for the upcoming uncrewed Boeing Starliner-1 mission to the International Space Station. Scheduled for as early as January 2027, the engineering mission will evaluate the spacecraft's technical performance to guide future redesigns.",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f713cad26e4481b829f0b87a1f6228d014a65329717c0191233434f85af76f82",
-      "headline_ne": "बोइङको स्टारलाइनर-१ प्रक्षेपणका लागि नासाद्वारा सञ्चारकर्मीलाई आह्वान",
-      "summary_ne": "अन्तर्राष्ट्रिय अन्तरिक्ष स्टेशनतर्फको आगामी मानवरहित बोइङ स्टारलाइनर-१ मिसनका लागि नासाले सञ्चारकर्मीहरूको मान्यता खुलाएको छ। जनवरी २०२७ सम्ममा हुने यो इन्जिनियरिङ मिसनले अन्तरिक्षयानको प्राविधिक कार्यसम्पादनको मूल्याङ्कन गर्नेछ र भविष्यको डिजाइन सुधारका लागि सहयोग पुर्‍याउनेछ।",
-      "source_title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
