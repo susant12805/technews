@@ -66,10 +66,17 @@ jobs:
         if: env.VERCEL_TOKEN != ''
         run: |
           if python automation/deploy_gate.py check; then
-            npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"
-            python automation/deploy_gate.py mark
+            if npx --yes vercel@latest deploy --prod --yes --token "$VERCEL_TOKEN"; then
+              python automation/deploy_gate.py mark
+              message="deploy: site published to Vercel"
+            else
+              python automation/deploy_gate.py failed   # back off before retrying
+              message="deploy: failed, retrying later"
+              failed=1
+            fi
             git add deploy_state.json
-            git commit -m "deploy: site published to Vercel"
+            git commit -m "$message"
             git pull --rebase
             git push
+            [ -z "$failed" ]   # still mark the run as failed so it's visible
           fi
