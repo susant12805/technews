@@ -4625,10 +4625,11 @@
     "89f204346b84e08470e56435cb2473a9c5fe10a7d980d75411db2a82f417e904",
     "9c920e67ec782bc32f4f4bbfa9f2bf9ed7fed3fac486a83689a0b90dae97692c",
     "03e91806a79e3338a6fd34dcd7a08860a8f4de68b84ab4c17336f19cdf7d5e81",
-    "05aa17b811cccda7f46507c97ffe8df33db14149f42281d2aeceec00a066c71d"
+    "05aa17b811cccda7f46507c97ffe8df33db14149f42281d2aeceec00a066c71d",
+    "d41bc4eb546543d73098f3d01fb90fad0998af6646941dccbeff34e37fb5c7f0",
+    "a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a"
   ],
   "titles": [
-    "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
     "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
     "The brain’s cleaning system is being boosted in innovative – and risky – ways",
     "Will Titan be the first place humans dive in the ocean of another world?",
@@ -4927,7 +4928,8 @@
     "Govt exempts household electricity consumption up to 150 units from VAT",
     "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return",
     "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
-    "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations"
+    "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
+    "Heat therapy has become the hot new thing for a healthy life"
   ],
   "daily": {
     "2026-12-16": {
@@ -4936,13 +4938,13 @@
       "nepal": 10,
       "music": 10,
       "gaming": 10,
-      "science": 5,
+      "science": 6,
       "business": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 91
+    "calls": 92
   }
 }

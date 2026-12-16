@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T09:51:48.514739+00:00",
+  "updated": "2026-12-16T10:00:50.880383+00:00",
   "posts": [
+    {
+      "id": "a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a",
+      "created_at": "2026-12-16T10:00:50.880383+00:00",
+      "category": "science",
+      "headline": "Heat Therapy May Lower Risks of Heart Attacks and Alzheimer's",
+      "summary": "Getting hot through heat therapy can lower the risk of heart attacks and Alzheimer's disease. It may also help the body prepare for dangerous heatwaves.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a",
+      "headline_ne": "heat therapy ले हृदयघात र अल्जाइमरको जोखिम घटाउन सक्ने",
+      "summary_ne": "heat therapy को माध्यमबाट शरीर तातो बनाउँदा हृदयघात र अल्जाइमर रोगको जोखिम कम हुन सक्छ। यसले खतरनाक heatwave हरूका लागि शरीरलाई तयार पार्न पनि मद्दत गर्न सक्छ।",
+      "source_title": "Heat therapy has become the hot new thing for a healthy life",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "05aa17b811cccda7f46507c97ffe8df33db14149f42281d2aeceec00a066c71d",
       "created_at": "2026-12-16T09:51:48.514739+00:00",
@@ -2431,23 +2447,6 @@
       "hot": false,
       "headline_ne": "द विचर ४ मा जेराल्ट फर्कन सक्छन्, तर यसको मतलब यो होइन कि तपाईंले उनलाई खेल्न पाउनुहुनेछ",
       "summary_ne": "द विचर ४ मुख्यतया सिरीको खेल हो र यो सिरीको नेतृत्वमा आउने नयाँ ट्रिलोजी (त्रय) को सुरुवात हो। शृङ्खलाका अन्य सबै खेलहरूका मुख्य पात्र गेराल्ट अफ रिभिया फिर्ता भए पनि, हामीले खेलमा वास्तवमा उनको नियन्त्रण गर्न पाउने छैनौं। थप पढ्नुहोस्"
-    },
-    {
-      "id": "20b08a9a708c32c33b4ea6c7e4a8572afe0c2eaec9f6e1b04657a310a22ec75f",
-      "created_at": "2026-12-15T09:50:26.806992+00:00",
-      "category": "entertainment",
-      "headline": "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break",
-      "summary": "The Hollywood Reporter's executive editor of awards coverage updates his picks for all 24 categories.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/lists/oscar-predictions-2027-feinberg-forecast-ahead-christmas/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=20b08a9a708c32c33b4ea6c7e4a8572afe0c2eaec9f6e1b04657a310a22ec75f",
-      "source_title": "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T09:50:26.806992+00:00",
-      "headline_ne": "फिनबर्ग फिकास्ट मार्फत ओस्कार अनुमान: क्रिसमस बिदाअघि स्कटको अपडेटेड छनोट",
-      "summary_ne": "द हलिउड रिपोर्टरका अवार्ड्स कभरेजसम्बन्धी कार्यकारी सम्पादकले सबै २४ वटा विधाका लागि आफ्ना छनोटहरू अपडेट गरेका छन्।"
     }
   ]
 }
