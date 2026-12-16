@@ -4743,10 +4743,10 @@
     "ea8eb6cc78eee08274dfeaea27d00c7f9aac08218c7c7dc33382d80c1194e74d",
     "91d450931f3fa0222ce7651d193256104b385f2a6a7af4d1adb97afb4caef873",
     "b76c05a53fc297746ffa903ca34752413db7dd6b7caf6a241d1e9ddb8d746f8f",
-    "6cb439645477d8e78a43fdeb8efbf83e07ee9f0a01fc3e3c87f0e7c47fc1661c"
+    "6cb439645477d8e78a43fdeb8efbf83e07ee9f0a01fc3e3c87f0e7c47fc1661c",
+    "c032af68a03992029fd4b8cfeced9c8fbe4e599fe98c2f62c46b4e1d847928a6"
   ],
   "titles": [
-    "Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out'",
     "US space, energy and patent agencies hit by new AI hacking wave, data shows",
     "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
     "The free Gemini Agent begins rolling out in Gemini app today",
@@ -5045,7 +5045,8 @@
     "SC issues show-cause order to government",
     "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company",
     "Gemini Titanium",
-    "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+    "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "Tom Gauld on the allure of the astrobiology department’s Christmas drinks"
   ],
   "daily": {
     "2026-12-16": {
@@ -5054,13 +5055,13 @@
       "nepal": 16,
       "music": 16,
       "gaming": 16,
-      "science": 15,
+      "science": 16,
       "business": 9,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 158
+    "calls": 159
   }
 }
