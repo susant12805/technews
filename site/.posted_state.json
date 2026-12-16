@@ -4789,11 +4789,12 @@
     "76b5e6c25a21ec2bba334e2021226afaa1257dfd4250c92d14a5ab17c5ea93c0",
     "0ad3c50397eced3159720662e4c133dd74079bc22da2f6ba5b54efb90bc6db79",
     "abdeffae154513250327bf5e22b9c79fb7af1ba6a37c9039dd55e4d0a0d63303",
-    "8e848783af9968bbba14f25c0bc78e1284a7d384897428105c48ee227a50e96a"
+    "8e848783af9968bbba14f25c0bc78e1284a7d384897428105c48ee227a50e96a",
+    "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9",
+    "96a239baf184c8b88bea5551ec66b76f7e09cda49de0406cccf02521c8f3ab3d",
+    "c493ceb3c8f92aa2d9bc71074748d6da184adbe06ac0c10667d6d78b34d1cb83"
   ],
   "titles": [
-    "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-    "OpenAI’s Skydive offers high-speed voice-controlled computer use",
     "Microsoft cloud reliability woes continue with 11-hour Azure outage",
     "Skydive",
     "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
@@ -5091,22 +5092,24 @@
     "AI undermines decades of research on effective problem solving",
     "Muse arrives on Meta AI glasses in the US",
     "Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’",
-    "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites"
+    "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+    "Government divides diplomatic missions into four categories",
+    "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age"
   ],
   "daily": {
     "2026-12-16": {
       "entertainment": 19,
       "tech": 19,
-      "nepal": 18,
+      "nepal": 19,
       "music": 19,
       "gaming": 19,
       "science": 19,
-      "business": 12,
+      "business": 13,
       "ai": 11
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 181
+    "calls": 182
   }
 }
