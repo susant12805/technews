@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T12:25:22.644312+00:00",
+  "updated": "2026-12-16T12:30:37.823416+00:00",
   "posts": [
+    {
+      "id": "428c317337fd4a773c4bb0e68ba27cc5fa01e9510285aef039533d1f3633645b",
+      "created_at": "2026-12-16T12:30:37.823416+00:00",
+      "category": "business",
+      "headline": "UK Inflation Rises in September Due to Fuel Prices",
+      "summary": "UK inflation increased in September. The rise was driven by higher prices for petrol and diesel.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=428c317337fd4a773c4bb0e68ba27cc5fa01e9510285aef039533d1f3633645b",
+      "headline_ne": "ઇન્धनको मूल्य वृद्धिका कारण सेप्टेम्बरमा बेलायतको मुद्रास्फीति बढ्यो",
+      "summary_ne": "सेप्टेम्बरमा बेलायतको मुद्रास्फीति बढेको छ। पेट्रोल र डिजेलको मूल्यमा भएको वृद्धिका कारण यो वृद्धि भएको हो।",
+      "source_title": "What is happening to UK prices?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
       "created_at": "2026-12-16T12:25:22.644312+00:00",
@@ -2434,22 +2450,6 @@
       "source_title": "Sainsbury's latest business to be hit by data breach",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "49ed5ffadecc759239e3a058060c19353495b318b89429c9eb41128bbae10608",
-      "created_at": "2026-12-15T12:25:20.421010+00:00",
-      "category": "ai",
-      "headline": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=49ed5ffadecc759239e3a058060c19353495b318b89429c9eb41128bbae10608",
-      "source_title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नयाँ ऊर्जा संयन्त्रबिना नै इन्फरेन्स क्षमता दोब्बर गर्न सकिने न्यूरलवाटको दाबी — कसरी सम्भव छ त?",
-      "summary_ne": "न्यूरलवाटले एउटा यस्तो सफ्टवेयर निर्माण गरेको छ, जसले आजका डेटा सेन्टरहरूलाई अतिरिक्त शक्तिको आवश्यकताबिना नै दोब्बर इन्फरेन्स क्षमता ह्यान्डल गर्न अनुमति दिने कम्पनीको दाबी छ।"
     }
   ]
 }

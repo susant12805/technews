@@ -4651,10 +4651,11 @@
     "ba0a7a2758d96e5f746b8891a04cc83576cc4a17e74414a4d0401e5169bbb1bc",
     "8580244f018556a0f5f8add68d18fd00136b7bf5da4434eb6467aa3ab5c08648",
     "3de60aa67342b415dad27f372b9405ae39155480903146252481e2c413c820b9",
-    "4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28"
+    "4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
+    "428c317337fd4a773c4bb0e68ba27cc5fa01e9510285aef039533d1f3633645b",
+    "2deb09f6f652d747dbf26828ab44e6de8c6f1347b93ddb73ef23dc23865c09ae"
   ],
   "titles": [
-    "Kim Stanley Robinson on Antarctica’s crucial role this century",
     "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video",
     "AI vultures devour remains of bankrupt companies and feast on employee data",
     "President Paudel issues Ordinance to Amend Forest and Environment Laws",
@@ -4953,7 +4954,8 @@
     "Hikmat Karki re-elected as UML Koshi Parliamentary Party leader",
     "Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: ‘This Year Has Been Extremely Difficult’",
     "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
-    "His lawyer is ChatGPT. When can he show it confidential evidence?"
+    "His lawyer is ChatGPT. When can he show it confidential evidence?",
+    "What is happening to UK prices?"
   ],
   "daily": {
     "2026-12-16": {
@@ -4963,12 +4965,12 @@
       "music": 11,
       "gaming": 12,
       "science": 8,
-      "business": 6,
+      "business": 7,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 112
+    "calls": 113
   }
 }
