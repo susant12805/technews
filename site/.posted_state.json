@@ -4628,10 +4628,10 @@
     "05aa17b811cccda7f46507c97ffe8df33db14149f42281d2aeceec00a066c71d",
     "d41bc4eb546543d73098f3d01fb90fad0998af6646941dccbeff34e37fb5c7f0",
     "a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a",
-    "0a60c9a8ded3292018bfc872db3d0451c7927294038f2b8ea6e09494bf715616"
+    "0a60c9a8ded3292018bfc872db3d0451c7927294038f2b8ea6e09494bf715616",
+    "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035"
   ],
   "titles": [
-    "The brain’s cleaning system is being boosted in innovative – and risky – ways",
     "Will Titan be the first place humans dive in the ocean of another world?",
     "Nepal beats Canada by five wickets",
     "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
@@ -4930,7 +4930,8 @@
     "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
     "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
     "Heat therapy has become the hot new thing for a healthy life",
-    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach"
+    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "How Deutsche Telekom turns conversation into connection"
   ],
   "daily": {
     "2026-12-16": {
@@ -4941,11 +4942,11 @@
       "gaming": 10,
       "science": 6,
       "business": 6,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 94
+    "calls": 95
   }
 }
