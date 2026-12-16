@@ -4744,10 +4744,11 @@
     "91d450931f3fa0222ce7651d193256104b385f2a6a7af4d1adb97afb4caef873",
     "b76c05a53fc297746ffa903ca34752413db7dd6b7caf6a241d1e9ddb8d746f8f",
     "6cb439645477d8e78a43fdeb8efbf83e07ee9f0a01fc3e3c87f0e7c47fc1661c",
-    "c032af68a03992029fd4b8cfeced9c8fbe4e599fe98c2f62c46b4e1d847928a6"
+    "c032af68a03992029fd4b8cfeced9c8fbe4e599fe98c2f62c46b4e1d847928a6",
+    "65813f76416602504bc872e1db0845b6b30594a3a7d797b9937578553c9436f8",
+    "cf427f988965fe4f79ceb5f148a4e994c4e9a9f06b4c089f6f1292e0849f3acb"
   ],
   "titles": [
-    "US space, energy and patent agencies hit by new AI hacking wave, data shows",
     "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
     "The free Gemini Agent begins rolling out in Gemini app today",
     "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -5046,7 +5047,8 @@
     "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company",
     "Gemini Titanium",
     "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "Tom Gauld on the allure of the astrobiology department’s Christmas drinks"
+    "Tom Gauld on the allure of the astrobiology department’s Christmas drinks",
+    "Cognition acquires Zellic, its second cyber acquisition in as many months"
   ],
   "daily": {
     "2026-12-16": {
@@ -5057,11 +5059,11 @@
       "gaming": 16,
       "science": 16,
       "business": 9,
-      "ai": 8
+      "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 159
+    "calls": 160
   }
 }

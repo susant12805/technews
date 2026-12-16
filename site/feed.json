@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T18:00:40.236510+00:00",
+  "updated": "2026-12-16T18:05:24.999281+00:00",
   "posts": [
+    {
+      "id": "cf427f988965fe4f79ceb5f148a4e994c4e9a9f06b4c089f6f1292e0849f3acb",
+      "created_at": "2026-12-16T18:05:24.999281+00:00",
+      "category": "ai",
+      "headline": "Cognition Acquires Zellic to Expand Cybersecurity Offerings",
+      "summary": "Cognition, the creator of the AI coding agent Devin, has acquired Zellic. This marks the company's second cybersecurity acquisition in two months as it builds out its security offerings.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cf427f988965fe4f79ceb5f148a4e994c4e9a9f06b4c089f6f1292e0849f3acb",
+      "headline_ne": "साइबर सुरक्षा सेवा विस्तार गर्न कग्निसनले जेब्लिकलाई खरिद गर्‍यो",
+      "summary_ne": "एआई कोडिङ एजेन्ट डेभिनको निर्माता कग्निसनले अर्को स्टार्टअप जेब्लिकलाई खरिद गरेको छ। सुरक्षा सेवाहरू विस्तार गर्ने क्रममा कम्पनीले दुई महिनामा गरेको यो दोस्रो साइबर सुरक्षा अधिग्रहण हो।",
+      "source_title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c032af68a03992029fd4b8cfeced9c8fbe4e599fe98c2f62c46b4e1d847928a6",
       "created_at": "2026-12-16T18:00:40.236510+00:00",
@@ -2410,23 +2426,6 @@
       "source_title": "How Meesho lets AI clear low-risk pull requests",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
-      "created_at": "2026-12-15T17:10:48.449173+00:00",
-      "category": "science",
-      "headline": "Neanderthals Used Ocher for Reindeer Hides During Ice Age",
-      "summary": "Neanderthal hunters sought reindeer for warm hides in addition to meat. They used ocher while working these reindeer hides during the last Ice Age.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a2d9889e42ef9c2214968c78d38c8edb1ddd5defc7dcd483f617485c0142d23c",
-      "headline_ne": "हिमयुगमा निएन्डर्टलहरूले रेनडियरको छाला प्रशोधन गर्न ओकर प्रयोग गर्थे",
-      "summary_ne": "निएन्डर्टल सिकारीहरूले मासुका साथै न्यानो छालाका लागि पनि रेनडियर खोज्थे। उनीहरू अन्तिम हिमयुगमा रेनडियरको छाला प्रशोधन गर्ने क्रममा ओकर प्रयोग गर्दथे।",
-      "source_title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T20:35:18.736391+00:00"
     }
   ]
 }
