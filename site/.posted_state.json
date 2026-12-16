@@ -4735,10 +4735,11 @@
     "b262234db4a8360ad0804ce35201d1448e15e9946cd3985103652e9483f6a18a",
     "620dd4cd8a62a45fc01006286f8cbbdfb502631e50be7feae1d5b4421f284360",
     "e6ecaf238b364a61dae29a9f689e37859907b7bdd63cb8826f8b6c4eded9810d",
-    "80420881745e26e0dabfe098918774430a6da71736fb2169701080d31a6107c4"
+    "80420881745e26e0dabfe098918774430a6da71736fb2169701080d31a6107c4",
+    "ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
+    "a653e8f5d852eb30f0d0471956384bc96adc37e652c12df35851ebc63abcceba"
   ],
   "titles": [
-    "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
     "WWE Founder Vince McMahon’s Sex-Trafficking Accuser Comes Forward in New Docuseries ‘Ringleader: Vince McMahon and the Dark World of Wrestling’ (EXCLUSIVE)",
     "Saros' Rahul Kohli May Quit Video Games: 'The Audience Already Has Knives Out'",
     "US space, energy and patent agencies hit by new AI hacking wave, data shows",
@@ -5037,12 +5038,13 @@
     "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
     "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
     "SC issues show-cause order to government",
-    "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company"
+    "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company",
+    "Gemini Titanium"
   ],
   "daily": {
     "2026-12-16": {
       "entertainment": 16,
-      "tech": 16,
+      "tech": 17,
       "nepal": 16,
       "music": 16,
       "gaming": 16,
@@ -5053,6 +5055,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 154
+    "calls": 155
   }
 }

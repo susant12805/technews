@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-16T17:05:27.671312+00:00",
+  "updated": "2026-12-16T17:30:58.828660+00:00",
   "posts": [
+    {
+      "id": "ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
+      "created_at": "2026-12-16T17:30:58.828660+00:00",
+      "category": "tech",
+      "headline": "Google Announces Gemini Titanium for Frontier Cyber Defense",
+      "summary": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ https://news.ycombinator.com/item?id=50921547",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
+      "source_title": "Gemini Titanium",
+      "trend": 8,
+      "hot": true,
+      "hot_since": "2026-12-16T17:30:58.828660+00:00"
+    },
     {
       "id": "b7f10fc5bfc7855735144d8c61ec6e89ed2ad7ef79fa31375d99c46e6096aea5",
       "created_at": "2026-12-16T17:05:27.671312+00:00",
@@ -2415,23 +2430,6 @@
       "hot": false,
       "headline_ne": "नेपथ्यले मेलबर्नका दर्शकलाई नेपाली लोक-रक सङ्गीतमार्फत झुझायो",
       "summary_ne": "गत डिसेम्बर १४ मा भएको ब्यान्डको कन्सर्टमा ठूलो सङ्ख्यामा दर्शकहरूको उपस्थिति रहेको थियो। यस दौरान टाढा रहेका प्रशंसकहरूले नेपाली सङ्गीत, भाषा र सांस्कृतिक पहिचानप्रति आफ्नो गहिरो अपनापन देखाए।"
-    },
-    {
-      "id": "580461ec3559dcc2e8d7f94a6c3a04d64e8305ddeef6c24326c7102119477c78",
-      "created_at": "2026-12-15T17:05:24.348148+00:00",
-      "category": "gaming",
-      "headline": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
-      "summary": "World of Warcraft's new executive producer Ion Hazzikostas has announced an end to the 8-week update cadence that has been in place for Blizzard's popular MMO. This comes following consecutive updates plagued with frustrating gameplay and graphical bugs. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
-      "image": "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=580461ec3559dcc2e8d7f94a6c3a04d64e8305ddeef6c24326c7102119477c78",
-      "source_title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T17:05:24.348148+00:00",
-      "headline_ne": "वर्ल्ड अफ वार्क्राफ्टले पायो नयाँ कार्यकारी निर्माता, पहिलो ठूलो परिवर्तनस्वरूप आठ हप्ते प्याच चक्र खारेज",
-      "summary_ne": "ब्लिजार्डको लोकप्रिय एमएमओमा लागु गरिएको ८ हप्ते अपडेटको नियम अन्त्य भएको घोषणा वर्ल्ड अफ वार्क्राफ्टका नयाँ कार्यकारी निर्माता इयान हाज्बिकोस्टासले गरेका छन्। निराशाजनक गेमप्ले र ग्राफिक्ससम्बन्धी बगहरूले ग्रसित लगातारका अपडेटहरू आएपछि यो निर्णय गरिएको हो। थप पढ्नुहोस्"
     }
   ]
 }
