@@ -4643,12 +4643,15 @@
     "491a89751353ce3cc0f0faf4f9bf05eaa80a98fd024a095e1a4793b3b448fd4c",
     "bcc6d708a481007e9280fec76b12d7e9761135496128b88d75539e92628290bb",
     "cbbf866eb2a3edf0a8eb29405bdd1e3f0e40e5840839ba1f60452156e85ec040",
-    "ce4137e8368564f3882c33550cfbf80470e8c356efba7a3a6695abd67052b52e"
+    "ce4137e8368564f3882c33550cfbf80470e8c356efba7a3a6695abd67052b52e",
+    "0f84b47c577a66b83b98abb27b1d9ed5752c83942ebb3bbec7284e8153250605",
+    "c32ec5327de2985583bda70d3f5acf191c286417cdfa5444c30ad2b208149ede",
+    "8e378da8355ba20b887453c6dedc7ed74a8cd963e17637af3cbb0efa0d1c9d36",
+    "5471c8ddc4c701f95df6258fad67343d478523754f0314bc73ce6f36905d373c",
+    "ba0a7a2758d96e5f746b8891a04cc83576cc4a17e74414a4d0401e5169bbb1bc",
+    "8580244f018556a0f5f8add68d18fd00136b7bf5da4434eb6467aa3ab5c08648"
   ],
   "titles": [
-    "‘Capturing Bigfoot’ Film Getting UK Release With Sky",
-    "3 Incredible Series to Binge Watch on Netflix This Week (December 14 - 18)",
-    "Australia’s week of cyber chaos is a taste of things to come",
     "Kim Stanley Robinson imagines Antarctica in 2033",
     "Kim Stanley Robinson on Antarctica’s crucial role this century",
     "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video",
@@ -4945,15 +4948,18 @@
     "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’",
     "AI shopping is glitchy, messy, and maybe great for business",
     "Detroit can’t hide from Chinese cars forever",
-    "The most amazing fossil discoveries of 2026"
+    "The most amazing fossil discoveries of 2026",
+    "Hikmat Karki re-elected as UML Koshi Parliamentary Party leader",
+    "Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: ‘This Year Has Been Extremely Difficult’",
+    "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 11,
+      "entertainment": 12,
       "tech": 9,
-      "nepal": 11,
+      "nepal": 12,
       "music": 11,
-      "gaming": 11,
+      "gaming": 12,
       "science": 8,
       "business": 6,
       "ai": 2
@@ -4961,6 +4967,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 110
+    "calls": 111
   }
 }
