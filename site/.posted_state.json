@@ -4656,11 +4656,13 @@
     "2deb09f6f652d747dbf26828ab44e6de8c6f1347b93ddb73ef23dc23865c09ae",
     "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
     "93fac2a058330107811eb9a6084eb3348331bb0a79fa142f789a099909e5c786",
-    "cf3eca0fdb76fedbe5e594807de688811463f763cfbda1f38e78a85df0e40ceb"
+    "cf3eca0fdb76fedbe5e594807de688811463f763cfbda1f38e78a85df0e40ceb",
+    "7adbe2dfab60caeeac83e81637d450e8e6b20720c1fe886135bb8c0dd35645f5",
+    "28f9474698b0d9df748805d542e40a85b7c4e8b359bb384f23ff2ad57b3dcc0c",
+    "ed6bc0196a06807a8f11f1ed67d2452f5215365a1a7addaf1cf5e68d93213461",
+    "3fce5f4bf46a5d054205bb38064f6305b3dc4cfd8caed727ae23dcc6b4497a58"
   ],
   "titles": [
-    "President Paudel issues Ordinance to Amend Forest and Environment Laws",
-    "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
     "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)",
     "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
     "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
@@ -4958,14 +4960,16 @@
     "His lawyer is ChatGPT. When can he show it confidential evidence?",
     "What is happening to UK prices?",
     "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "Why cyber hacking is helping revive technology many thought obsolete"
+    "Why cyber hacking is helping revive technology many thought obsolete",
+    "A New Sphere May Be Coming to Orlando",
+    "Siri AI makes the HomePod Mini 2 smarter but slower"
   ],
   "daily": {
     "2026-12-16": {
       "entertainment": 12,
-      "tech": 11,
+      "tech": 12,
       "nepal": 12,
-      "music": 11,
+      "music": 12,
       "gaming": 12,
       "science": 8,
       "business": 8,
@@ -4974,6 +4978,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 116
+    "calls": 117
   }
 }

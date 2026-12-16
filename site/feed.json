@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-16T12:50:38.660843+00:00",
+  "updated": "2026-12-16T13:01:42.494976+00:00",
   "posts": [
+    {
+      "id": "ed6bc0196a06807a8f11f1ed67d2452f5215365a1a7addaf1cf5e68d93213461",
+      "created_at": "2026-12-16T13:01:42.494976+00:00",
+      "category": "tech",
+      "headline": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "summary": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial tagline of Apple's smart speaker may be […]",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ed6bc0196a06807a8f11f1ed67d2452f5215365a1a7addaf1cf5e68d93213461",
+      "source_title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "7adbe2dfab60caeeac83e81637d450e8e6b20720c1fe886135bb8c0dd35645f5",
+      "created_at": "2026-12-16T13:01:42.483869+00:00",
+      "category": "music",
+      "headline": "A New Sphere May Be Coming to Orlando",
+      "summary": "The proposed venue would be located at Universal Orlando Resort.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/pro/sphere-concert-venue-coming-orlando-florida/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7adbe2dfab60caeeac83e81637d450e8e6b20720c1fe886135bb8c0dd35645f5",
+      "source_title": "A New Sphere May Be Coming to Orlando",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-16T13:01:42.483869+00:00"
+    },
     {
       "id": "cf3eca0fdb76fedbe5e594807de688811463f763cfbda1f38e78a85df0e40ceb",
       "created_at": "2026-12-16T12:50:38.660843+00:00",
@@ -2419,38 +2448,6 @@
       "hot_since": "2026-12-15T13:25:29.867050+00:00",
       "headline_ne": "फ्रेन्की भल्ली हालैको अस्पताल भर्नापछि आईसीयूमा सारिए: 'उनको स्वास्थ्य आवश्यकतालाई गहन हेरचाहको खाँचो छ'",
       "summary_ne": "९२ वर्षीय गायकलाई डिसेम्बर १० मा लस एन्जलसस्थित सिडार्स-साइनाई मेडिकल सेन्टरमा भर्ना गरिएको थियो।"
-    },
-    {
-      "id": "df28ddf8c49da8729d977ea2677587055d71b77a25766551dabc63bbe4f8030f",
-      "created_at": "2026-12-15T13:00:54.140626+00:00",
-      "category": "science",
-      "headline": "Charles Darwin’s Soho Christmas",
-      "summary": "It is the festive season of 1837. The father of evolution finds himself in Soho and sets out to find a wife, carouse with intellectuals and develop his famous theory",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2588586-charles-darwins-soho-christmas/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320413538.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=df28ddf8c49da8729d977ea2677587055d71b77a25766551dabc63bbe4f8030f",
-      "source_title": "Charles Darwin’s Soho Christmas",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "चार्ल्स डार्भिन्स सोहो क्रिस्मस",
-      "summary_ne": "सन् १८३७ को पर्वको मौसम चलिरहेको छ। विकासवादका प्रतिपादक सोहोमा पुग्छन् र पत्नी खोजी गर्ने, बौद्धिक व्यक्तिहरूसँग रमाइलो गर्ने तथा आफ्नो प्रसिद्ध सिद्धान्तको विकास गर्ने काममा लाग्छन्।"
-    },
-    {
-      "id": "fff3f760bad965f66c6157dc0a721c82132662431e9c8f9d72addcc14e941d0f",
-      "created_at": "2026-12-15T13:00:54.139274+00:00",
-      "category": "science",
-      "headline": "Intense heat and rolling catastrophes became increasingly normal in 2026",
-      "summary": "Earth's superheated climate was made even more extreme by the arrival of a monster El Niño this year, resulting in record temperatures, thousands of deaths and rising seas",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323875711.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fff3f760bad965f66c6157dc0a721c82132662431e9c8f9d72addcc14e941d0f",
-      "source_title": "Intense heat and rolling catastrophes became increasingly normal in 2026",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२६ मा प्रचण्ड गर्मी र निरन्तरका विपद्हरू थप सामान्य बन्दै गए",
-      "summary_ne": "यस वर्ष एक शक्तिशाली एल निनोको आगमनले पृथ्वीको अत्यधिक तात्नुपर्ने जलवायुलाई अझै चरम बनायो, जसको परिणामस्वरुप कीर्तिमानी तापक्रम, हजारौँको मृत्यु र समुद्रको सतहमा वृद्धि भयो।"
     }
   ]
 }
