@@ -4665,14 +4665,15 @@
     "13e3896a74458cd29bad658df396a68a2ba2b189f8ce98a0bcdf317405bae417",
     "a4d975fde00e33794b033470c91537689a8c13d953db86dac77d25975dfc3806",
     "b252a38a2ae5174ed055770171351cc466c7062cbb78c2fe5a0c505461edf15a",
-    "19092bd4351b0c70eadac8ed5c8a93bf4365d9add9d548fa8d716a73188f551f"
+    "19092bd4351b0c70eadac8ed5c8a93bf4365d9add9d548fa8d716a73188f551f",
+    "956274c34d94081ef4e65d833b12b09357e868e32cb431e04631f488dd9aa88b",
+    "ed4abdc116ba3b222f1ca84e40b887c95d16e28e593f6b893a7e7f011963d5ee",
+    "03b7fb044f90f131924dc9c79d74167fdd4c6899dc9fe497282d97ee50188a88",
+    "550f084d636b64cfef0148b042ac3d497cb841d8b031160bd0601a07a595f2d2",
+    "7cbe778296143b402597e28a331327410b6b0c6a6d191258e72aa09572a01614",
+    "a54ad5c841e0af279add8055276dc45d150d336075ae9574f16e477d1fbd692b"
   ],
   "titles": [
-    "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
-    "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
-    "AJ Bell latest firm hit by suspected cyber attack",
-    "NEPSE sheds 14.21 points as market turnover reaches Rs 3.53 billion",
-    "Path of Exile 2 Sees Nearly a Million Players Online After 1.0 Launch",
     "‘Slow Horses’ Producer, BBC Film Chief and Neon Executive Among Speakers at European Film Market Conference",
     "Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’",
     "In the lost world of Zealandia, dinosaurs thrived long after the asteroid impact",
@@ -4967,15 +4968,20 @@
     "Why cyber hacking is helping revive technology many thought obsolete",
     "A New Sphere May Be Coming to Orlando",
     "Siri AI makes the HomePod Mini 2 smarter but slower",
-    "Making data security an advantage in the AI era"
+    "Making data security an advantage in the AI era",
+    "Broadway’s Controversial ‘Downstate’ To Close A Month Early In January",
+    "Govt decides to recommend ambassadors for nine countries",
+    "Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027",
+    "States sue AI giants to halt ‘ultrahazardous’ AI development",
+    "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 12,
-      "tech": 12,
-      "nepal": 12,
-      "music": 12,
-      "gaming": 12,
+      "entertainment": 13,
+      "tech": 13,
+      "nepal": 13,
+      "music": 13,
+      "gaming": 13,
       "science": 8,
       "business": 8,
       "ai": 3
@@ -4983,6 +4989,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 120
+    "calls": 121
   }
 }
