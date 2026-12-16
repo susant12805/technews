@@ -240,10 +240,11 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2025/04/weather-2-400x220.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=74bbd978820b6fca9ea4b9a12d0b0a2bbfb46078ec432d66132b277cbf209cd7",
       "source_title": "Rain and snowfall likely in Himalayan regions today",
-      "trend": 0,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "आज हिमाली क्षेत्रमा वर्षा र हिमपातको सम्भावना",
-      "summary_ne": "काठमाडौँ: पश्चिमी वायुको आंशिक प्रभावका कारण आज देशका हिमाली क्षेत्रहरूमा हल्का वर्षा र हिमपातको सम्भावना रहेको छ भने उच्च पहाडी भूभागमा आंशिकदेखि सामान्य बदली रहने अपेक्षा गरिएको छ। जल तथा मौसम विज्ञान विभागका अनुसार…"
+      "summary_ne": "काठमाडौँ: पश्चिमी वायुको आंशिक प्रभावका कारण आज देशका हिमाली क्षेत्रहरूमा हल्का वर्षा र हिमपातको सम्भावना रहेको छ भने उच्च पहाडी भूभागमा आंशिकदेखि सामान्य बदली रहने अपेक्षा गरिएको छ। जल तथा मौसम विज्ञान विभागका अनुसार…",
+      "hot_since": "2026-12-16T04:40:20.855462+00:00"
     },
     {
       "id": "ecc92d5b640529be3ea73cc933c33b0eb9eea4570eb909db9a02d025df5c7c97",
@@ -1031,7 +1032,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=3a4549cb4b49b4b75d03cd8dc9bc3a9af5957da5f8a3f9ce5f203cd8e3a8e461",
       "source_title": "Cleaning up ships’ pollution caused even more warming than we thought",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "जहाजहरूको प्रदूषण सफा गर्दा सोचेभन्दा बढी तापक्रम वृद्धि",
+      "summary_ne": "जलवायु नमुनाहरूले जहाजका फ्लीटहरूले आफ्नो सल्फर उत्सर्जन ८० प्रतिशतले घटाउँदा कति मात्रामा तापक्रम बाहिर आएको थियो भन्ने कुरालाई गम्भीर रूपमा कम आँकेको हुन सक्छ।"
     },
     {
       "id": "4e8d7ac29fe69b03c9dcc68b0be44b51fb9700b8a8bc000be8e2aa223bf27a5c",
