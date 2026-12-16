@@ -4682,14 +4682,19 @@
     "22171ce007e44ec9c3289c7c057c4c79f198425347360408dab18f7ccba1668b",
     "7ab54a461168ded830e9b7b30f6b1ac3c3d184c067f9946824122e49fd6c4689",
     "3eb1c1f315e3e746ac20312cd5d8f1f96fd8d331b1b28bcdbb30dc6347ebd648",
-    "56c315c80ae55cfafa41ade0acebf981530c5e9228f82f6ce9f3f6b040e3fd17"
+    "56c315c80ae55cfafa41ade0acebf981530c5e9228f82f6ce9f3f6b040e3fd17",
+    "20ed2f8c55aa66e17ec1081133ece05878f5a21e2b677c00697cb643668c7aa9",
+    "c9cb3d37cf1b06e3b595ce5561f2a43d8b6ac057e554b4a4c43f9b1eb8cbaf5d",
+    "6f4984687c4a88b4416a69f98cf986b10c08fddd892e16e18f7789e64a8e7d0c",
+    "b3e5a8d5451904ef2952ab48de96ddb7ed038fb522ab23e76a4bcc5e0dfeba50",
+    "5845f718d145f791133071758b83e02fa24c53a44aa3cf2ed959f1c9fc73fc6c",
+    "aee78a7f3426cb346de704d01c990ef5b5d53300dfdd052092cbf163b8cc0a4f",
+    "11a94563aec9dbf180cf5b0338493a1a4afa4c71c757720c92f4e6c9f4c765aa",
+    "c3120cc2f73bd4aee28d4eba0e2459388ad5d11b8517d7732a3f41e074bd00fd",
+    "ab9a96b2e5c5628460108d55ed3bcd5717d330e3b2afbd2118705bfe0e21c824",
+    "9641165125bd7a62c0b62aba4ccac57b4dc53f122560b54f0d1c6ca151dcd3fd"
   ],
   "titles": [
-    "Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration",
-    "There's a reason Remedy's games all seem so different, and there's also more of a throughline between Control and Control Resonant than you may think",
-    "Biggest Music Business Stories of 2026: AI, Live Nation, Labels | Billboard On the Record",
-    "NASA Data to Discovery Challenge",
-    "Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6?",
     "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
     "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
     "Stack Overflow’s boss insists it isn’t dying",
@@ -4984,15 +4989,20 @@
     "NASA’s Hubble Catches an Exploding Star",
     "Hannah Fry: There are 3,628,800 possible cooking orders for Christmas dinner. Where to start?",
     "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "Bots have taken over the internet. The data confirms it"
+    "Bots have taken over the internet. The data confirms it",
+    "Electronic Arts Merging With Saudi Arabia’s Savvy Games",
+    "Nepali Congress Joint General Secretary Ramhari Khatiwada arrested on fraud charges",
+    "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
+    "Judas Priest Announce Dates For 2027 Only the Strong Survive North American Tour"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 13,
-      "tech": 13,
-      "nepal": 13,
-      "music": 13,
-      "gaming": 13,
+      "entertainment": 14,
+      "tech": 14,
+      "nepal": 14,
+      "music": 14,
+      "gaming": 14,
       "science": 11,
       "business": 9,
       "ai": 6
@@ -5000,6 +5010,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 130
+    "calls": 131
   }
 }
