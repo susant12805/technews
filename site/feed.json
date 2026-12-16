@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T12:15:30.427546+00:00",
+  "updated": "2026-12-16T12:25:22.644312+00:00",
   "posts": [
+    {
+      "id": "4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
+      "created_at": "2026-12-16T12:25:22.644312+00:00",
+      "category": "tech",
+      "headline": "His lawyer is ChatGPT. When can he show it confidential evidence?",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
+      "source_title": "His lawyer is ChatGPT. When can he show it confidential evidence?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8580244f018556a0f5f8add68d18fd00136b7bf5da4434eb6467aa3ab5c08648",
       "created_at": "2026-12-16T12:15:30.427546+00:00",
@@ -2436,23 +2450,6 @@
       "hot": false,
       "headline_ne": "नयाँ ऊर्जा संयन्त्रबिना नै इन्फरेन्स क्षमता दोब्बर गर्न सकिने न्यूरलवाटको दाबी — कसरी सम्भव छ त?",
       "summary_ne": "न्यूरलवाटले एउटा यस्तो सफ्टवेयर निर्माण गरेको छ, जसले आजका डेटा सेन्टरहरूलाई अतिरिक्त शक्तिको आवश्यकताबिना नै दोब्बर इन्फरेन्स क्षमता ह्यान्डल गर्न अनुमति दिने कम्पनीको दाबी छ।"
-    },
-    {
-      "id": "b9a90148188fac143f35c97210938932b434ce1e527dfbcddbb777b359f80547",
-      "created_at": "2026-12-15T12:25:20.358890+00:00",
-      "category": "ai",
-      "headline": "Claude now lets you create widgets on iOS and Android",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b9a90148188fac143f35c97210938932b434ce1e527dfbcddbb777b359f80547",
-      "source_title": "Claude now lets you create widgets on iOS and Android",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "क्लाउडले अब आईओएस र एन्ड्रोइडमा विजेटहरू बनाउन दिने",
-      "summary_ne": "क्लाउडले अब तपाइँलाई तपाइँको आईओएस र एन्ड्रोइड उपकरणहरूका लागि कस्टम विजेटहरू बनाउन अनुमति दिन्छ — जुन मूल रूपमा तपाइँको यन्त्रमा चल्ने मिनी-एपहरू हुन् जसलाई एप स्टोरमा पेश गर्नु पर्दैन।",
-      "hot_since": "2026-12-15T15:50:24.917930+00:00"
     }
   ]
 }
