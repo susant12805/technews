@@ -45,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=c493ceb3c8f92aa2d9bc71074748d6da184adbe06ac0c10667d6d78b34d1cb83",
       "source_title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "UC बर्कलेका प्राध्यापकले एआईको युगमा प्राज्ञिक व्यक्तिहरूलाई आफ्नो काम सुरक्षित गर्न र प्रकाशित गर्न मद्दत गर्न प्लेटफर्म सुरु गरे",
+      "summary_ne": "खगोलशास्त्रका प्राध्यापक जोस ब्लूमले एआई ल्याबहरूले आफ्नो काम चोर्छन् कि भन्ने चिन्ता नगरі प्राज्ञिक व्यक्तिहरूलाई छिटो र धेरै कार्यपत्रहरू प्रकाशित गर्न अनुमति दिने एआई-मैत्री प्लेटफर्म बनाएका छन्।"
     },
     {
       "id": "96a239baf184c8b88bea5551ec66b76f7e09cda49de0406cccf02521c8f3ab3d",
@@ -179,10 +181,11 @@
       "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324403294.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=196b1c6fcc9495a846110e401aa2fac73b1a406da383462f183ad33f08f23d37",
       "source_title": "Neanderthals removed the flesh of their dead – but probably not for food",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "नियनडर्टलहरूले आफ्ना मृत व्यक्तिको मासु निकाल्थे– तर सम्भवतः खानाका लागि होइन",
-      "summary_ne": "प्राचीन नियनडर्टलहरूको हड्डीमा भेटिएका काटिएका निशानहरूलाई नरभक्षीपनको प्रमाणको रूपमा लिइएको छ, तर फ्रान्समा फेला परेका हड्डीहरूको विशाल सङ्ग्रहको विश्लेषणले मानव अवशेषहरूको यो किसिमको प्रशोधन पोषणसम्बन्धी आवश्यकताले नभएको देखाएको छ।"
+      "summary_ne": "प्राचीन नियनडर्टलहरूको हड्डीमा भेटिएका काटिएका निशानहरूलाई नरभक्षीपनको प्रमाणको रूपमा लिइएको छ, तर फ्रान्समा फेला परेका हड्डीहरूको विशाल सङ्ग्रहको विश्लेषणले मानव अवशेषहरूको यो किसिमको प्रशोधन पोषणसम्बन्धी आवश्यकताले नभएको देखाएको छ।",
+      "hot_since": "2026-12-16T21:05:19.638757+00:00"
     },
     {
       "id": "fcfdef4f8655619038dba7d67c1fbe3c1a4c3f7faa14656bed8f9c5a04c19fc9",
@@ -1175,10 +1178,11 @@
       "image": null,
       "post_url": "https://tech.susantgyawali.com.np/?slug=67def46da1fa216e729654b76a06b5a57170ee0279f0819dc76969356e3e6d78",
       "source_title": "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "‘द भ्वाइस’ का विजेता जो हेन्ली र कोच राइली ग्रिनले सुनाए आफ्नो भविष्यको योजना — किन ग्रिनले दिएका थिए ‘किक इन द बट’",
-      "summary_ne": "अन्तर्वार्ताको क्रममा एक विशेष आइकनले हेन्लीलाई छक्क पार्छन् भने ग्रिनले आफू र केली क्लार्कसनले युगल गीत गाउने योजना बनाएको बारे जवाफ दिन्छन्।"
+      "summary_ne": "अन्तर्वार्ताको क्रममा एक विशेष आइकनले हेन्लीलाई छक्क पार्छन् भने ग्रिनले आफू र केली क्लार्कसनले युगल गीत गाउने योजना बनाएको बारे जवाफ दिन्छन्।",
+      "hot_since": "2026-12-16T21:05:19.638757+00:00"
     },
     {
       "id": "047dc878317aa3c7b3a6b5f39f57b25353c4d86e450fb660aaf23aabf87e9065",
