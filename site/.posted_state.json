@@ -4762,14 +4762,15 @@
     "f72cd8667601944211534df4b1096a49c7e1e189d4e81b73e255e2f591f825e6",
     "ecaf9f63114a560f8406c4fd59e2c420951d3e57aeafc2ca80e23fad0ecf4845",
     "ff03bce5c615cadc3484278af85dae137f23b3a993f4b954e3c14d4f118f89a7",
-    "c0a2bc366fa1e4fb419648bfb254e06c6f9a46e0dd3bd91e4466f05dcb970493"
+    "c0a2bc366fa1e4fb419648bfb254e06c6f9a46e0dd3bd91e4466f05dcb970493",
+    "0e5cab94a8240f3f097b475f2177146132fbd8248017cbf379b68484208c0917",
+    "2eaa97ffe992dab2ba8ac7f26cab8a1f74bc823c3856ee765eb7f9cda22e060c",
+    "557e3fbac279c59ed9b0d85a0b720c6da5f2a9ff7b58e589e376f7d972b79ee0",
+    "fcfdef4f8655619038dba7d67c1fbe3c1a4c3f7faa14656bed8f9c5a04c19fc9",
+    "196b1c6fcc9495a846110e401aa2fac73b1a406da383462f183ad33f08f23d37",
+    "ff90406f71e53650f56a5a677787dd08c4f11416862fa977684bebb4f5977f29"
   ],
   "titles": [
-    "Case filed against 28, including former minister, over alleged fraud involving Malaysia-bound workers",
-    "Will new incentives finally force oil and gas producers to plug methane leaks?",
-    "Apple’s iOS 27.3 update expands Siri AI",
-    "The AI clone economy",
-    "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
     "Cyclones Spinning in Opposite Directions",
     "Meet Skydive",
     "Universal Names Chelsey Summey SVP of Global Communications",
@@ -5064,22 +5065,27 @@
     "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "New BBC licence fee plan for every household set out by Nandy",
     "Two arrested in fraud investigation at Evri",
-    "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
+    "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "Kit Harington Says It’s “Demeaning” To Call Men “Heartthrob” & Feels Some Sex Scenes Are Just “Getting My Arse Out For No Reason”",
+    "Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames Capitol Records",
+    "One Video Game Console Actually Got A Price Cut In 2026",
+    "Neanderthals removed the flesh of their dead – but probably not for food",
+    "NC calls special Parliamentary Party meeting for December 21"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 17,
+      "entertainment": 18,
       "tech": 18,
-      "nepal": 17,
-      "music": 17,
-      "gaming": 17,
-      "science": 17,
+      "nepal": 18,
+      "music": 18,
+      "gaming": 18,
+      "science": 18,
       "business": 12,
       "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 170
+    "calls": 171
   }
 }
