@@ -4582,10 +4582,10 @@
     "0fc3a1fa2cbcfea61dbfe9e7f489b91ab6708f0732d65ab78e47edc7551dff6d",
     "df495634250bbec6ec1bbec031bf215542ef17ffe8215d143fe113126e96b454",
     "f2da720c16792c756f76d9e9070d39ceca09f0ab15edf7c54c59b7531511e6a2",
-    "04dcf8b26623cf675188623f610a9b5bc8b9c0ca38e5a6f21fdcd858fd79aa62"
+    "04dcf8b26623cf675188623f610a9b5bc8b9c0ca38e5a6f21fdcd858fd79aa62",
+    "3db735e6f1174b6bf7fd7c4ac184d9fcf9e2e3a0b795764ef51e17a68366dc04"
   ],
   "titles": [
-    "Young viewers are losing interest in AI-made content",
     "Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music",
     "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
     "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
@@ -4884,7 +4884,8 @@
     "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
     "Deputy Speaker Thakur pledges dowry-free wedding at Janakpur’s Bibaha Mandap",
     "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
-    "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart"
+    "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
+    "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew"
   ],
   "daily": {
     "2026-12-16": {
@@ -4894,12 +4895,12 @@
       "music": 7,
       "gaming": 7,
       "science": 4,
-      "business": 3,
+      "business": 4,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 65
+    "calls": 66
   }
 }

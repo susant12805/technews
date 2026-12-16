@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T06:15:27.477249+00:00",
+  "updated": "2026-12-16T06:50:40.111776+00:00",
   "posts": [
+    {
+      "id": "3db735e6f1174b6bf7fd7c4ac184d9fcf9e2e3a0b795764ef51e17a68366dc04",
+      "created_at": "2026-12-16T06:50:40.111776+00:00",
+      "category": "business",
+      "headline": "Vanta Lays Off 16% of Staff Amid Slower Revenue Growth",
+      "summary": "Vanta has laid off 16% of its staff after the company's revenue growth did not keep pace with its doubling headcount. The CEO stated that the company became more sluggish as it grew.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/06/christina-cacioppo-disrupt-2181147432.jpg?resize=1200,844",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3db735e6f1174b6bf7fd7c4ac184d9fcf9e2e3a0b795764ef51e17a68366dc04",
+      "headline_ne": "भान्ताले १६ प्रतिशत कर्मचारी घटायो, आम्दानी सुस्त भएको सीईओको भनाइ",
+      "summary_ne": "कर्मचारी संख्या दोब्बर हुँदा पनि अपेक्षा अनुसार आम्दानी नबढेपछि भान्ताले १६ प्रतिशत कर्मचारी कटौती गरेको छ। कम्पनी बढ्दै जाँदा सुस्त बन्दै गएको सीईओले बताएका छन्।",
+      "source_title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a76975cf3e89d9c2c04f1d0d8fbac6952c09aad7b1ef87a1e3a265a3ded556a2",
       "created_at": "2026-12-16T06:15:27.477249+00:00",
@@ -2419,22 +2435,6 @@
       "source_title": "UK electric vehicle sales target to be cut by government",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "264405511be825b80bdb3ac0b21eb08273e768e3fbd11b096ea565e11a120bf8",
-      "created_at": "2026-12-15T06:15:35.652292+00:00",
-      "category": "nepal",
-      "headline": "Opposition petition to summon Parliament sets up constitutional showdown",
-      "summary": "A petition signed by 76 lawmakers challenges the government’s reliance on ordinances, raising questions over the President’s role and the possibility of parallel parliamentary sessions.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/politics/2026/12/15/opposition-petition-to-summon-parliament-sets-up-constitutional-showdown",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb-1797296045.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=264405511be825b80bdb3ac0b21eb08273e768e3fbd11b096ea565e11a120bf8",
-      "source_title": "Opposition petition to summon Parliament sets up constitutional showdown",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "संसद बोलाउन माग गर्दै विपक्षीद्वारा दायर रिटले संवैधानिक द्वन्द्वको खतरा बढाए",
-      "summary_ne": "७६ जना सांसदद्वारा हस्ताक्षर गरिएको रिट निवेदनले सरकारको अध्यादेशमाथिको निर्भरतालाई चुनौती दिएको छ, जसले राष्ट्रपतिको भूमिका र समानान्तर रूपमा संसद अधिवेशन आह्वान हुन सक्ने सम्भावनाबारे प्रश्न उठाएको छ।"
     }
   ]
 }
