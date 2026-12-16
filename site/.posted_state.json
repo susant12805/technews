@@ -4804,15 +4804,16 @@
     "27e88fcdd4c756038bd3fc0658bc7ce04d37bb4edc993f57a722adde6cf99b6b",
     "343a7cb44636ddbdbbd756280e14c2491d8a7172397986da80d841fb82dafe03",
     "d5e791625a2b5e2f3f027faf3747c333590de219273380baa5d51464ba6f8015",
-    "3cebb543f62ecf8df5f1688e2e2c0712de66546be6cf6789b3b5600827071683"
+    "3cebb543f62ecf8df5f1688e2e2c0712de66546be6cf6789b3b5600827071683",
+    "593eef8d12aa38c363c31940357f554b80553bb43a604251c15e9ca375455307",
+    "e71df40796725ca7011be2436598a21e59b186516f299e9f298dca17a50575eb",
+    "7e37ae6093cfbd1199cf079508d3163195d15ebe8f537d28f5dc14d61cd33ad4",
+    "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
+    "3927149c5f3fecca1b0a7443c04fcda1a1443676004d14ed9e8da67df65539d7",
+    "615d95367b5cddac52f3d9ce5f00294fba126457610918bc6d104c2602733f98",
+    "e9f7138490c58c052f86bd88e21ebfe8d96a6240cedc3f4117f787ded87f78b9"
   ],
   "titles": [
-    "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
-    "Service Degradation on Microsoft 365",
-    "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
-    "Silksong’s DLC Feels Underwhelming So Far, But Its First Boss Is A Welcome Punch In The Face",
-    "Bhotekoshi flood causes Rs 472.66 billion in damages",
-    "Wham!’s ‘Last Christmas’ Leads All-Holiday Top 10 on Billboard Global 200",
     "Perplexity raises at $35 billion valuation with participation from Nvidia",
     "Apple’s messy compliance with Russia sanctions hits developers who left country",
     "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
@@ -5106,22 +5107,28 @@
     "Government divides diplomatic missions into four categories",
     "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
     "State AGs say they don’t need new laws to rein in frontier AI",
-    "The unfolding Jensen Huang scandal: a timeline"
+    "The unfolding Jensen Huang scandal: a timeline",
+    "Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary",
+    "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut",
+    "Allstate has been attacked almost continuously by AI tools",
+    "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+    "Jimmy Kimmel Live Renewed for Another Year, With Cuts",
+    "Government raises raw milk purchase price to Rs72 per litre"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 19,
-      "tech": 19,
-      "nepal": 19,
-      "music": 19,
-      "gaming": 19,
-      "science": 19,
+      "entertainment": 20,
+      "tech": 20,
+      "nepal": 20,
+      "music": 20,
+      "gaming": 20,
+      "science": 20,
       "business": 13,
       "ai": 13
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 190
+    "calls": 191
   }
 }
