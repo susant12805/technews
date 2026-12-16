@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-16T17:30:58.828660+00:00",
+  "updated": "2026-12-16T17:35:32.971369+00:00",
   "posts": [
+    {
+      "id": "aaa6c19cded243139c682d3503c29ae7c0898416425c05a0121212ea8d87b963",
+      "created_at": "2026-12-16T17:35:32.971369+00:00",
+      "category": "tech",
+      "headline": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "summary": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ https://news.ycombinator.com/item?id=50921426",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aaa6c19cded243139c682d3503c29ae7c0898416425c05a0121212ea8d87b963",
+      "source_title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-16T17:35:32.971369+00:00"
+    },
     {
       "id": "ebba7d7b1d91adf38a1cb81d7f4fd381ac80f9c71bfb4b75a558f99068055a9f",
       "created_at": "2026-12-16T17:30:58.828660+00:00",
@@ -2414,22 +2429,6 @@
       "hot": false,
       "headline_ne": "मोडेस्ट माउसका मिस्टर ब्रोकले केविन मोर्बीसँग एकल टुरको घोषणा गरे",
       "summary_ne": "मिस्टर ब्रोकले मार्च महिनामा अमेरिकाभरका थिएटरहरूमा प्रस्तुति दिनेछन्।"
-    },
-    {
-      "id": "fa7a32e5f7b4dc78303d18c1228f889ea3ecadf521906a138095244e3c0002df",
-      "created_at": "2026-12-15T17:05:25.376861+00:00",
-      "category": "nepal",
-      "headline": "Nepathya brings Nepali folk-rock to life for Melbourne audience",
-      "summary": "The band’s December 14 concert drew a large crowd, with fans embracing Nepali music, language and cultural identity far from home.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/art-culture/2026/12/15/nepathya-brings-nepali-folk-rock-to-life-for-melbourne-audience",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/03NepathyaconcertattheFestivalHallinMelbourne-1797348251.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fa7a32e5f7b4dc78303d18c1228f889ea3ecadf521906a138095244e3c0002df",
-      "source_title": "Nepathya brings Nepali folk-rock to life for Melbourne audience",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "नेपथ्यले मेलबर्नका दर्शकलाई नेपाली लोक-रक सङ्गीतमार्फत झुझायो",
-      "summary_ne": "गत डिसेम्बर १४ मा भएको ब्यान्डको कन्सर्टमा ठूलो सङ्ख्यामा दर्शकहरूको उपस्थिति रहेको थियो। यस दौरान टाढा रहेका प्रशंसकहरूले नेपाली सङ्गीत, भाषा र सांस्कृतिक पहिचानप्रति आफ्नो गहिरो अपनापन देखाए।"
     }
   ]
 }
