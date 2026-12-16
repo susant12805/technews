@@ -4701,14 +4701,20 @@
     "7e5015ce1ec6d5c80a0f73faef9101dfd1ec099dcca5c0dc8c6e0301dc61e6ac",
     "afeb294182790e15d2336e7e347d45156a3adbc3e9e0e49ef0d430b6fb65e5df",
     "d03961aee73e1cc716d3bb4a270bfcdb6faef5b764720ddf38b96ac10061a45a",
-    "3221f5af06220d0bc1e0f9d808960281f3e579aeb8249921ab197cf21e6ebaf5"
+    "3221f5af06220d0bc1e0f9d808960281f3e579aeb8249921ab197cf21e6ebaf5",
+    "4838cdddacea809de495732393f0cec5306810107d2708ab0c71af72527f6d10",
+    "1bb8084a73a1f6618711c47ab2840e2bd90a3494862b541fa23058c13ca41e30",
+    "ecb34bbe59a07fa6895f3d3d06e2b20b7ee8549f59ccb24b8bcf26c25b49449f",
+    "5cbc04cd8a5251e20e16455864d96f0fcdaafbd69fc18879bd7cb714f1186b5a",
+    "b15b969e2a1cf9e5d1fc0650668083d9d2fea9d6f8c628cd5f821634597566f1",
+    "24d5d5aa72de5a605f055fb81f9e8598d9fae2a79e77106e6809e7bcb293991d",
+    "aef5335eb7a175c95ce9fce7643d3da7117abe796b36a73675d9f0ed48f25e71",
+    "7461a607f6722ecc7f3675284f5ca645475e25183a8124d4b6bfee7096b736d0",
+    "4d963f64247b8e4ac2da1fc1690e124ce0ccb8a42e749d1d7ddb0c1d1e8ae4e6",
+    "70d72e1642df5c81128c4a79af6ae03d46c0e3744db27bb718d76b3ae08d9627",
+    "a59815570c10145905c9f4a37bb33c9b6b452fbd9d3e459add3c5d118b166c73"
   ],
   "titles": [
-    "Camilo on Coffee Rituals, Family & Touring | Cafecito Con",
-    "Stack Overflow’s boss insists it isn’t dying",
-    "Ed Maverick Announces Biggest Tour of His Career, Including Landmark US Dates",
-    "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-    "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
     "Deuba faction moves to update party committee with Election Commission",
     "Rosie O’Donnell Returns to U.S. After Ireland Move Over Trump’s Election: ‘I’m Back and I’m Staying’",
     "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
@@ -5003,15 +5009,20 @@
     "Volumetric clouds in WebGL 2, rendered in real time in the browser",
     "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
     "Judas Priest Announce Dates For 2027 Only the Strong Survive North American Tour",
-    "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
+    "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "Sex Pistols Cancel Concerts After Guitarist Steve Jones Is Rushed to Hospital",
+    "Everyone's pivoting to military space—except this deep space startup",
+    "007 First Light Is Now Free For Amazon Prime Users, If You Can Remember Luna Exists",
+    "Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid",
+    "Government recommends career diplomats as ambassadors to nine countries"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 14,
-      "tech": 14,
-      "nepal": 14,
-      "music": 14,
-      "gaming": 14,
+      "entertainment": 15,
+      "tech": 15,
+      "nepal": 15,
+      "music": 15,
+      "gaming": 15,
       "science": 11,
       "business": 9,
       "ai": 7
@@ -5019,6 +5030,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 140
+    "calls": 141
   }
 }
