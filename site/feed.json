@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T14:05:42.041501+00:00",
+  "updated": "2026-12-16T14:20:32.157971+00:00",
   "posts": [
+    {
+      "id": "7ab54a461168ded830e9b7b30f6b1ac3c3d184c067f9946824122e49fd6c4689",
+      "created_at": "2026-12-16T14:20:32.157971+00:00",
+      "category": "ai",
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7ab54a461168ded830e9b7b30f6b1ac3c3d184c067f9946824122e49fd6c4689",
+      "source_title": "Bots have taken over the internet. The data confirms it",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "22171ce007e44ec9c3289c7c057c4c79f198425347360408dab18f7ccba1668b",
       "created_at": "2026-12-16T14:05:42.041501+00:00",
@@ -2423,22 +2437,6 @@
       "hot": false,
       "headline_ne": "खराब कार्यसम्पादनका कारण जल कम्पनीहरूले बिलमा २० करोड ९० लाख पाउन्ड कटौती गर्ने अफवाट्सले जनाएको छ",
       "summary_ne": "नियामक निकाय अफवाट्सको प्रतिवेदनपछि इङ्गल्याण्ड र वेल्सभरका लाखौं मानिसले कम बिल तिर्न पाउने भएका छन्।"
-    },
-    {
-      "id": "cf1d7a1e8b8448a8c774ca0974439abc491503d02d1a3e49810a4a9bbde546dd",
-      "created_at": "2026-12-15T14:40:27.983848+00:00",
-      "category": "nepal",
-      "headline": "Inter-Parliamentary Forum can make parliamentary practices more effective: President Paudel",
-      "summary": "KATHMANDU: President Ram Chandra Paudel has described the Inter-Parliamentary Forum as an important platform for exchanging experiences between the Federal Parliament and provincial assemblies. Addressing a programme held at Rastrapati Bhawan, Sheetal Niwas, on Tuesday to…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/15/579502/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Dol-Prasad-aryal-Ram-Chandra-Paudel--e1797340976183-400x220.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cf1d7a1e8b8448a8c774ca0974439abc491503d02d1a3e49810a4a9bbde546dd",
-      "source_title": "Inter-Parliamentary Forum can make parliamentary practices more effective: President Paudel",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अन्तरव्यवस्थापकीय मञ्चले संसदीय अभ्यासलाई थप प्रभावकारी बनाउन सक्छ: राष्ट्रपति पौडेल",
-      "summary_ne": "काठमाडौं: राष्ट्रपति रामचन्द्र पौडेलले अन्तरव्यवस्थापकीय मञ्चलाई संघीय संसद् र प्रदेश सभाहरूबीच अनुभव आदानप्रदान गर्ने एي महत्वपूर्ण चौतारीको रूपमा वर्णन गर्नुभएको છે। मंगलबार राष्ट्रपति भवन, शीतल निवासमा आयोजित एक कार्यक्रमलाई सम्बोधन गर्दै उहाँले..."
     }
   ]
 }
