@@ -4539,7 +4539,8 @@
     "6e8fc5e1d3afff6df15613cf7f712d258e2bdd402bf38fb965512773f4bcff5a",
     "5963510250120f673c1eb38aa093d05aa2203947ec34562ae060a70e258c3eee",
     "e76a8dd793ac2ea527a222a88fdc34cefc1537f34c3ce16815aee1348fcba8d5",
-    "60c37cab3a560cf4c4262cabc1c81359b23b8dadb22afc38510a1b367eddce22"
+    "60c37cab3a560cf4c4262cabc1c81359b23b8dadb22afc38510a1b367eddce22",
+    "c3dd8ce72952255b530c4eb01139a17b588a3df8f818c75a6434653cd350093a"
   ],
   "titles": [
     "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
@@ -4856,6 +4857,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 27
+    "calls": 28
   }
 }
