@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T15:50:33.585732+00:00",
+  "updated": "2026-12-16T15:55:41.099137+00:00",
   "posts": [
+    {
+      "id": "1b15cdfebb47abed1255ccf7502b7f35b3efe12b655d14ac92e1ca13d9bfb3ae",
+      "created_at": "2026-12-16T15:55:41.099137+00:00",
+      "category": "ai",
+      "headline": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1b15cdfebb47abed1255ccf7502b7f35b3efe12b655d14ac92e1ca13d9bfb3ae",
+      "source_title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "70d72e1642df5c81128c4a79af6ae03d46c0e3744db27bb718d76b3ae08d9627",
       "created_at": "2026-12-16T15:50:33.585732+00:00",
@@ -2415,22 +2429,6 @@
       "source_title": "Invisibility fields could make objects disappear without a cloak",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "86dc4ead3a785c19d868f183918c1e42d20b0fa1bbed702c6020516132d49db3",
-      "created_at": "2026-12-15T15:51:03.213239+00:00",
-      "category": "science",
-      "headline": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous…",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&#038;h=150&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=86dc4ead3a785c19d868f183918c1e42d20b0fa1bbed702c6020516132d49db3",
-      "source_title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मल्टिमिडिया: NASA द्वारा सौर्यमण्डलको छेउमा नयाँ संरचना फेला",
-      "summary_ne": "NASA को IMAP (इन्टरस्टेलर म्यापिङ एण्ड एक्सीलेरेशन प्रोब) ले आफ्नो मिसनको पहिलो छ महिनामा हेलियोस्फियरको आकारबारे नयाँ संरचना र विवरणहरू फेला पारेको छ। हेलियोस्फियर सूर्यद्वारा निर्मित विशाल, विन्डसक-आकारको बुलबुला हो जसले हाम्रो सौर्यमण्डललाई खतरनाक… बाट बचाउँछ।"
     }
   ]
 }
