@@ -4814,10 +4814,10 @@
     "e9f7138490c58c052f86bd88e21ebfe8d96a6240cedc3f4117f787ded87f78b9",
     "6e68675eb90e6328dd5a4a591bebd079647b3088d9ab4a35698f888f4a5663f5",
     "eb1bb2ceb1f4ed38b2e59198c43fe6fbb87e4da421565791be837c9b65f7719e",
-    "b5c9dc9507bf4732cf81636a31f9684306050a8d3b36ff265805c37021a3d7a0"
+    "b5c9dc9507bf4732cf81636a31f9684306050a8d3b36ff265805c37021a3d7a0",
+    "3c21eefd68205009f49cf14dfea544f5a73b906959f1c7115c0f7da2f3e7e197"
   ],
   "titles": [
-    "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
     "‘Star Trek’ Captain Alex Kurtzman Leaving CBS Studios After 15 Years",
     "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
     "Police send 25 seized phones for forensic examination",
@@ -5116,7 +5116,8 @@
     "Jimmy Kimmel Live Renewed for Another Year, With Cuts",
     "Government raises raw milk purchase price to Rs72 per litre",
     "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-    "Google to pay record $1bn over 'pushing' AI tools on children and schools"
+    "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "Google launches Titanium, its first dedicated frontier cyber model"
   ],
   "daily": {
     "2026-12-16": {
@@ -5127,11 +5128,11 @@
       "gaming": 20,
       "science": 20,
       "business": 15,
-      "ai": 13
+      "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 192
+    "calls": 193
   }
 }
