@@ -598,10 +598,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
       "post_url": "https://tech.susantgyawali.com.np/?slug=559b11a7864c08811fde41e65706795e7215b25aa56d1cee79cca04b36df6da1",
       "source_title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "ह्वाट्सएपबाट इन्स्टिङ्टलाई हटाएपछि मेटाले भारतमा ल्यायोर म्युज",
-      "summary_ne": "लञ्चको समयमा म्युज एप भारतमा आईओएसमा मात्र उपलब्ध हुनेछ।"
+      "summary_ne": "लञ्चको समयमा म्युज एप भारतमा आईओएसमा मात्र उपलब्ध हुनेछ।",
+      "hot_since": "2026-12-16T11:40:21.350997+00:00"
     },
     {
       "id": "a08510871282e9d7386efb795c85fff0927c3b5539d9c007bc34f93791a40777",
@@ -2425,7 +2426,9 @@
       "source_title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
       "trend": 3,
       "hot": true,
-      "hot_since": "2026-12-15T12:15:39.766274+00:00"
+      "hot_since": "2026-12-15T12:15:39.766274+00:00",
+      "headline_ne": "फाइनल फेन्टासी ७ रिभेलेसनलाई २५० जीबीभन्दा बढी एसएसडी स्पेस आवश्यक",
+      "summary_ne": "फाइनल फेन्टासी ७ रिमेक ट्रिलोजीको अन्तिम भाग ठूलो हुनेछ भन्ने हामीले जानेका थियौँ, तर यो त हद नै भयो।"
     },
     {
       "id": "26b95f4dad397c21d6ec6c8db7e8c62ef594115e4cb186a43c0781fbc9489e5d",
