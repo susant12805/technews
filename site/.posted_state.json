@@ -4618,10 +4618,10 @@
     "ecc0e025380da422ffaf5df318714829abcd368ba81ee8200ec200214431dc71",
     "7547c98c353e2eda3a12b8d3663a87d30e9ba36226304509905aa4d0d4ffcf41",
     "21c69ca7b9603a13a47dd56f9a095e9392af6982f468ae5e324e0cbf3d94f178",
-    "61a35b1a58a22e0684ff73cfd4808b2360bf58d266f22ff7438d65b622246a4a"
+    "61a35b1a58a22e0684ff73cfd4808b2360bf58d266f22ff7438d65b622246a4a",
+    "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98"
   ],
   "titles": [
-    "Could liquid flow batteries solve the energy storage crunch?",
     "Deuba faction to pursue legal and political battle for Nepali Congress’ official status",
     "BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham",
     "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
@@ -4920,12 +4920,13 @@
     "IPPAN welcomes government decision to extend RCOD for under-construction projects",
     "‘Harry Potter’ Star Lox Pratt On Draco Malfoy’s Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World",
     "The State Of Xbox And Game Pass In 2026",
-    "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’"
+    "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
+    "AI attack tools are making margin calls on tech debt"
   ],
   "daily": {
     "2026-12-16": {
       "entertainment": 9,
-      "tech": 6,
+      "tech": 7,
       "nepal": 9,
       "music": 9,
       "gaming": 9,
@@ -4936,6 +4937,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 87
+    "calls": 88
   }
 }

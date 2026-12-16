@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-16T08:40:31.659340+00:00",
+  "updated": "2026-12-16T09:30:40.256549+00:00",
   "posts": [
+    {
+      "id": "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98",
+      "created_at": "2026-12-16T09:30:40.256549+00:00",
+      "category": "tech",
+      "headline": "AI Attack Tools Exploiting Tech Debt",
+      "summary": "हालैका रिपोर्टहरूले स्वचालित कृत्रिम बुद्धिमत्ता आक्रमण उपकरणहरूले सफ्टवेयर प्रणालीहरूमा रहेको प्राविधिक ऋण (टेक डेप्ट) को बढ्दो फाइदा उठाइरहेको देखाएका छन्। ह्याकर न्युजमा भएका सुरक्षा छलफलले यी उपकरणहरूले कसरी त्रुटिहरूलाई निशाना बनाउँछन् भन्नेबारे चिन्ता बढ्दै गएको औँल्याएका छन्।",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98",
+      "source_title": "AI attack tools are making margin calls on tech debt",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-16T09:30:40.256549+00:00"
+    },
     {
       "id": "df7535d3313f4ed38afaa5c67bdf5f32d9aa809c82d6474be81eb74c59511941",
       "created_at": "2026-12-16T08:40:31.659340+00:00",
@@ -2435,22 +2450,6 @@
       "hot": false,
       "headline_ne": "डान्स फेस्टिभल एन्ड इन्टरटेनमेन्ट कम्पनी ब्रेकअवेले पाइपर हाइट्ज्लरलाई मुख्य राजस्व अधिकृतमा नियुक्त गर्‍यो",
       "summary_ne": "हाइट्ज्लरको यो नियुक्ति मार्चमा ब्रेकअवेले जुटाएको ३० मिलियन डलरको सिरिज बी कोषको राउन्डलगत्तै भएको हो।"
-    },
-    {
-      "id": "a41fd42b690a1d3c0aa5e2051675f6ca997fca9db2e853e13376846430631d06",
-      "created_at": "2026-12-15T08:42:39.160252+00:00",
-      "category": "gaming",
-      "headline": "The Witcher 4 Devs Wanted To Ensure That ‘Every Ending Of The Witcher 3 Can Be Honored’",
-      "summary": "'It was very important for us to really say that we make role-playing games about choice and consequence'",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/the-witcher-4-devs-wanted-to-ensure-that-every-ending-of-the-witcher-3-can-be-honored-2001008629",
-      "image": "https://kotaku.com/app/uploads/2026/12/geralt-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a41fd42b690a1d3c0aa5e2051675f6ca997fca9db2e853e13376846430631d06",
-      "source_title": "The Witcher 4 Devs Wanted To Ensure That ‘Every Ending Of The Witcher 3 Can Be Honored’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "द विचर ४ का विकासकर्ताहरू ‘द विचर ३ का प्रत्येक अन्त्यलाई सम्मान गर्न सकियोस्’ भन्ने सुनिश्चित गर्न चाहन्थे",
-      "summary_ne": "हामी छनोट र परिणाममा आधारित रोल-प्लेइङ गेमहरू बनाउँछौँ भनेर प्रष्ट पार्नु हाम्रो लागि अति महत्त्वपूर्ण थियो।"
     }
   ]
 }
