@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-16T21:50:45.718142+00:00",
+  "updated": "2026-12-16T21:55:27.122133+00:00",
   "posts": [
+    {
+      "id": "eb1bb2ceb1f4ed38b2e59198c43fe6fbb87e4da421565791be837c9b65f7719e",
+      "created_at": "2026-12-16T21:55:27.122133+00:00",
+      "category": "business",
+      "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=eb1bb2ceb1f4ed38b2e59198c43fe6fbb87e4da421565791be837c9b65f7719e",
+      "source_title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "6e68675eb90e6328dd5a4a591bebd079647b3088d9ab4a35698f888f4a5663f5",
+      "created_at": "2026-12-16T21:55:27.114238+00:00",
+      "category": "business",
+      "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6e68675eb90e6328dd5a4a591bebd079647b3088d9ab4a35698f888f4a5663f5",
+      "source_title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e9f7138490c58c052f86bd88e21ebfe8d96a6240cedc3f4117f787ded87f78b9",
       "created_at": "2026-12-16T21:50:45.718142+00:00",
@@ -2383,39 +2411,6 @@
       "hot": false,
       "headline_ne": "ओपनएआईका सुरक्षा अडिटर्समध्ये एक गुडफायरले २.१ अर्ब डलरको मूल्यांकनमा २० करोड डलर जुटायो",
       "summary_ne": "सन् २०२४ मा स्थापित गुडफायरले यसले सिर्जना गरेका शक्तिशाली मोडलहरूलाई अझ राम्रोसँग बुझ्न (र नियन्त्रण गर्न) मद्दत गर्न ओपनएआईद्वारा भर्खरै नियुक्त गरिएका थोरै संख्याका कम्पनीहरूमध्ये एक हो।"
-    },
-    {
-      "id": "2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
-      "created_at": "2026-12-15T21:55:25.847315+00:00",
-      "category": "tech",
-      "headline": "OpenPilot 1.0",
-      "summary": "https://blog.comma.ai/openpilot1.0/ https://news.ycombinator.com/item?id=50909348",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://blog.comma.ai/openpilot1.0/",
-      "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2a0063895b87f7fcff501b386c5d4e41c5569bf7c1ac8005263186cdb3bc1f90",
-      "source_title": "OpenPilot 1.0",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T21:55:25.847315+00:00",
-      "headline_ne": "ओपनपाइलट १.०",
-      "summary_ne": "https://blog.comma.ai/openpilot1.0/ र https://news.ycombinator.com/item?id=50909348"
-    },
-    {
-      "id": "f6d9d133b7c79ce34eee7d2f1b83252de1143a8050bf9e1ab9482f0ea5b0e424",
-      "created_at": "2026-12-15T21:52:37.240545+00:00",
-      "category": "nepal",
-      "headline": "Shivnath and Thori top provincial local governance rankings",
-      "summary": "Shivnath leads among rural municipalities in Sudurpashchim, while Thori ranks first in Madhesh in the government’s latest performance assessment.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/15/shivnath-and-thori-top-provincial-local-governance-rankings",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/sibnathgapa1151220260824321000x0-1797326008.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f6d9d133b7c79ce34eee7d2f1b83252de1143a8050bf9e1ab9482f0ea5b0e424",
-      "source_title": "Shivnath and Thori top provincial local governance rankings",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "शिवनाथ र ठोरी प्रादेशिक स्थानीय शासन मूल्याङ्कनमा शीर्ष स्थानमा",
-      "summary_ne": "सरकारको पछिल्लो कार्यसम्पादन मूल्याङ्कनमा सुदूरपश्चिमका गाउँपालिकातर्फ शिवनाथ पहिलो स्थानमा रहेको छ भने मधेश प्रदेशमा ठोरीले पहिलो स्थान हासिल गरेको छ।"
     }
   ]
 }
