@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T10:20:27.837302+00:00",
+  "updated": "2026-12-16T10:30:32.297211+00:00",
   "posts": [
+    {
+      "id": "22acd1c47e7cb3842dd305ab81d880266d742e2e70dedb0d97de7144672caf1b",
+      "created_at": "2026-12-16T10:30:32.297211+00:00",
+      "category": "science",
+      "headline": "The real reason you argue with the people you love the most",
+      "summary": "Psychologist Yael Schonbrun reveals the unconscious assumptions that cause you to argue with those you love the most, and how to stop it happening",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2591748-the-real-reason-you-argue-with-the-people-you-love-the-most/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322546139.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=22acd1c47e7cb3842dd305ab81d880266d742e2e70dedb0d97de7144672caf1b",
+      "source_title": "The real reason you argue with the people you love the most",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
       "created_at": "2026-12-16T10:20:27.837302+00:00",
@@ -2434,23 +2448,6 @@
       "hot": false,
       "headline_ne": "पहिलो 'एभेन्जर्स: डुम्सडे' को प्रतिक्रिया बाहिरियो, मिश्रित प्रतिक्रिया प्राप्त",
       "summary_ne": "पहिलो प्रतिक्रियाहरूका आधारमा मार्भलको पछिल्लो ब्लकबस्टर फिल्मले समीक्षकहरूलाई पूर्ण रूपमा प्रभावित पार्न सकेको छैन।"
-    },
-    {
-      "id": "628a3de3ba0eafd1fd3caeaa1b9915494ca0305ca581149d43aab281386c9660",
-      "created_at": "2026-12-15T11:05:31.061019+00:00",
-      "category": "entertainment",
-      "headline": "‘Line of Duty’ Will End With Season 7",
-      "summary": "Creator Jed Mercurio confirmed that the upcoming seventh season of the BBC police procedural \"Line of Duty\" will be its last. The final season will feature anticorruption unit members Steve Arnott, Kate Fleming, and Ted Hastings.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/global/line-of-duty-end-season-7-1236974992/",
-      "image": "https://variety.com/wp-content/uploads/2025/11/LoD-Announcement-Image.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=628a3de3ba0eafd1fd3caeaa1b9915494ca0305ca581149d43aab281386c9660",
-      "headline_ne": "‘लाइन अफ ड्युटी’ सिजन ७ पछि समाप्त हुने",
-      "summary_ne": "सृष्टिकर्ता जेड मर्कुरियोले बिबिसीको पुलिस प्रोसिडरल सिरिज ‘लाइन अफ ड्युटी’ को आगामी सातौं सिजन नै अन्तिम हुने पुष्टि गरेका छन्। अन्तिम सिजनमा भ्रष्टाचारविरोधी युनिटका सदस्यहरू स्टेभ आर्नोट, केट फ्लेमिङ र टेड हेस्टिंग्स देखिनेछन्।",
-      "source_title": "‘Line of Duty’ to End With Season 7",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-15T11:05:31.061019+00:00"
     }
   ]
 }
