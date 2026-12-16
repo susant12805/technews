@@ -4746,14 +4746,16 @@
     "6cb439645477d8e78a43fdeb8efbf83e07ee9f0a01fc3e3c87f0e7c47fc1661c",
     "c032af68a03992029fd4b8cfeced9c8fbe4e599fe98c2f62c46b4e1d847928a6",
     "65813f76416602504bc872e1db0845b6b30594a3a7d797b9937578553c9436f8",
-    "cf427f988965fe4f79ceb5f148a4e994c4e9a9f06b4c089f6f1292e0849f3acb"
+    "cf427f988965fe4f79ceb5f148a4e994c4e9a9f06b4c089f6f1292e0849f3acb",
+    "98fec12de1ba09db1af715eea4453e6b6dfb5a534f59e96ce0a8e31ff7fa4a35",
+    "2ae4b033b05bd9567c56d60ef443b7ad233fac71623e4d670c1e74f43b044dc4",
+    "79a29629989fe1abf592c3150ee2e5e6db77a640b4e74c3db65a99400c4cc948",
+    "159b41b7aff1454ff3f4a0cb97528d257652a22426c032ba4c5d2cbc023141ad",
+    "f6302b4557bd5f57ec5da2654afbe549209c62255b13ce8d238d7ac9037999a0",
+    "fd7b6c4fe476906fd0ea1f70c04f3801eac8994bc0f53e52c52666f89ae9f023",
+    "b24f169b62ce012dcd114dde45f1a63e9137ea8aa07552779abbb966e7a2accc"
   ],
   "titles": [
-    "‘The Voice: Celebrity’ Reveals Eclectic Cast Featuring Influencers, Banana Ballers, Super Bowl Champs, Drag Racers and Models",
-    "The free Gemini Agent begins rolling out in Gemini app today",
-    "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-    "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
-    "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
     "The Lord of the Rings: The Hunt for Gollum First Trailer: Back to Middle-earth We Go",
     "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
     "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
@@ -5048,22 +5050,27 @@
     "Gemini Titanium",
     "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
     "Tom Gauld on the allure of the astrobiology department’s Christmas drinks",
-    "Cognition acquires Zellic, its second cyber acquisition in as many months"
+    "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "New Spinal Tap-Inspired Study Reveals Metal Vocalists Die at Higher Rate Than Drummers",
+    "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+    "Prime Minister Shah appeals to register public grievances though Hello Sarkar",
+    "Parker Posey On ‘Wild Horse Nine’s Wit And Chemistry, Her Next Dream Role, A Soapy Start & Who’d Play Her In Her Biopic",
+    "Twisteddoodles: Why is Santa like the head of a research group?"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 16,
+      "entertainment": 17,
       "tech": 18,
-      "nepal": 16,
-      "music": 16,
-      "gaming": 16,
-      "science": 16,
+      "nepal": 17,
+      "music": 17,
+      "gaming": 17,
+      "science": 17,
       "business": 9,
       "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 160
+    "calls": 161
   }
 }
