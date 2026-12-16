@@ -4551,15 +4551,15 @@
     "1331141b491dc77296cd713446c88877ae2fa232f6ebd03dadb8ba7fd29f8192",
     "1dd205f2c2ce17d81ccf892e46f9719c6a05ffe9c964795be3da4c2a1a22070a",
     "9bf63546aae244e27285982444133c3eecedb009d4b7b632b145cd880d9c3cad",
-    "7455813d9ccdf2c59b7d95b5174c3886b5e34351890f04527e10901b3e562909"
+    "7455813d9ccdf2c59b7d95b5174c3886b5e34351890f04527e10901b3e562909",
+    "98a5531a741c3b812997ca55b39517f1984c614dedf48d855933e355e8704854",
+    "f70170ffef3af7d16d44651f19ea142a0bdd21de0c45e3928567c7d8be087169",
+    "65720a434934509b8c28e95c189685c094e3bad2eef3992d37d3545c36c59aa1",
+    "94dd23e2a496c359512798b2b2ad39d76460798e724dff84707ab570a98b5e0d",
+    "a08510871282e9d7386efb795c85fff0927c3b5539d9c007bc34f93791a40777",
+    "559b11a7864c08811fde41e65706795e7215b25aa56d1cee79cca04b36df6da1"
   ],
   "titles": [
-    "Conservationists warn fish farming could threaten birdlife at Badhaiya Lake",
-    "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-    "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’",
-    "Western disturbance brings cloudy skies, chances of rain",
-    "Should India's bank customers be worried about their money?",
-    "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
     "World Cup Qualifier Playoff: Nepal eye fourth consecutive victory",
     "‘Book of Mormon’ Broadway Crew Member Dies From Heart Attack Before Saturday Matinee",
     "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
@@ -4853,21 +4853,28 @@
     "Nepali 'A' Cricket Team returns home with trophy",
     "‘Ramayana’ Heroine Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE)",
     "OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’",
-    "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row"
+    "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row",
+    "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
+    "Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken",
+    "Ask HN: Is Hacker News getting slower?",
+    "12-year-old girl gives birth, raising serious child protection concerns",
+    "Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’",
+    "Meta brings Muse to India after forcing Instinct off WhatsApp"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 4,
-      "tech": 4,
-      "nepal": 4,
-      "music": 4,
-      "gaming": 4,
+      "entertainment": 5,
+      "tech": 5,
+      "nepal": 5,
+      "music": 5,
+      "gaming": 5,
       "science": 3,
-      "business": 1
+      "business": 1,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 40
+    "calls": 41
   }
 }
