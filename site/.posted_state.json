@@ -4781,15 +4781,17 @@
     "c353a60a717296696569ff1f538b52e03dbdf46f5f9202ab65456f4b55944d60",
     "292e72fd23dac297c66fbd81c9d10f40f5c47aa20502938a87ba2f39d659d32b",
     "9b3a007e391caf6a4026a99068d79bf5f2a233cd79b9ff6144c7a3e58b2447de",
-    "4d34b8268708d9a5aad154d756b23403af953fb65f0365390ad06696d51b4ee5"
+    "4d34b8268708d9a5aad154d756b23403af953fb65f0365390ad06696d51b4ee5",
+    "6e4765da42bdf6835e56be6222c12e468540699dea26d25168449df9ad1bc1c4",
+    "cdf2ba0c461de0d270d3b68e0321b3289eb5b09252091a5004674f736b19aa20",
+    "79a1514780dec55088b738b71cd2b1dd4cb4e60179d77d4a610a1944bf2351e1",
+    "87bd8e49f4bcd6c210f43f02b5fe2af791b68a37f43220fd31a6785c85e16a75",
+    "76b5e6c25a21ec2bba334e2021226afaa1257dfd4250c92d14a5ab17c5ea93c0",
+    "0ad3c50397eced3159720662e4c133dd74079bc22da2f6ba5b54efb90bc6db79",
+    "abdeffae154513250327bf5e22b9c79fb7af1ba6a37c9039dd55e4d0a0d63303",
+    "8e848783af9968bbba14f25c0bc78e1284a7d384897428105c48ee227a50e96a"
   ],
   "titles": [
-    "Cyclones Spinning in Opposite Directions",
-    "Meet Skydive",
-    "Universal Names Chelsey Summey SVP of Global Communications",
-    "How A Lightsaber Got Smashed During A Knights Of The Old Republic Recording Session",
-    "Gulmi produces oranges worth over Rs 308 million",
-    "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
     "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
     "OpenAI’s Skydive offers high-speed voice-controlled computer use",
     "Microsoft cloud reliability woes continue with 11-hour Azure outage",
@@ -5083,22 +5085,28 @@
     "Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames Capitol Records",
     "One Video Game Console Actually Got A Price Cut In 2026",
     "Neanderthals removed the flesh of their dead – but probably not for food",
-    "NC calls special Parliamentary Party meeting for December 21"
+    "NC calls special Parliamentary Party meeting for December 21",
+    "Universal Television Alternative Studio President Toby Gorman Departs After Seven Years",
+    "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
+    "AI undermines decades of research on effective problem solving",
+    "Muse arrives on Meta AI glasses in the US",
+    "Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’",
+    "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 18,
-      "tech": 18,
+      "entertainment": 19,
+      "tech": 19,
       "nepal": 18,
-      "music": 18,
-      "gaming": 18,
-      "science": 18,
+      "music": 19,
+      "gaming": 19,
+      "science": 19,
       "business": 12,
-      "ai": 10
+      "ai": 11
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 180
+    "calls": 181
   }
 }
