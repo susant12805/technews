@@ -4792,11 +4792,13 @@
     "8e848783af9968bbba14f25c0bc78e1284a7d384897428105c48ee227a50e96a",
     "a34afa437a6d9b46b67b3858676eb150d822e92cd7e14d5c2727f32c0cdc12f9",
     "96a239baf184c8b88bea5551ec66b76f7e09cda49de0406cccf02521c8f3ab3d",
-    "c493ceb3c8f92aa2d9bc71074748d6da184adbe06ac0c10667d6d78b34d1cb83"
+    "c493ceb3c8f92aa2d9bc71074748d6da184adbe06ac0c10667d6d78b34d1cb83",
+    "fbae1bb278ce51c48b0b81267f21438f7cd2ac943af1891ea600c9464877e117",
+    "9957365ae537ca5b1ee2803c5c0968ef72f50ac7814e67a870fd5aa814007bfe",
+    "021ea967d0cb623ba3a45ea19987ad1305989a3bab109bb98f1274817c3135fc",
+    "93a71b450a723b7d8e1ea66bdd9c3e538ce2dd7ced30d251eebce7bb4bf0705f"
   ],
   "titles": [
-    "Microsoft cloud reliability woes continue with 11-hour Azure outage",
-    "Skydive",
     "Ancient predator with tiny arms tears up the rules of dinosaur evolution",
     "Service Degradation on Microsoft 365",
     "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’",
@@ -5094,7 +5096,9 @@
     "Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’",
     "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
     "Government divides diplomatic missions into four categories",
-    "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age"
+    "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+    "State AGs say they don’t need new laws to rein in frontier AI",
+    "The unfolding Jensen Huang scandal: a timeline"
   ],
   "daily": {
     "2026-12-16": {
@@ -5105,7 +5109,7 @@
       "gaming": 19,
       "science": 19,
       "business": 13,
-      "ai": 11
+      "ai": 13
     }
   },
   "llm": {
