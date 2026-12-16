@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T14:40:43.523924+00:00",
+  "updated": "2026-12-16T15:35:26.235564+00:00",
   "posts": [
+    {
+      "id": "d03961aee73e1cc716d3bb4a270bfcdb6faef5b764720ddf38b96ac10061a45a",
+      "created_at": "2026-12-16T15:35:26.235564+00:00",
+      "category": "ai",
+      "headline": "Meta Introduces Teen Safety Features Including Usage Limits",
+      "summary": "Meta is adding teen safety features, such as 15-minute break reminders. Starting next year, the company will also limit teenagers to two hours of total usage across Facebook and Instagram.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d03961aee73e1cc716d3bb4a270bfcdb6faef5b764720ddf38b96ac10061a45a",
+      "headline_ne": "मेटाले प्रयोग सीमासहित किशोर सुरक्षा सुविधाहरू ल्याउँदै",
+      "summary_ne": "मेटाले १५ मिनेटको विश्राम सम्झाउनेजस्ता किशोर सुरक्षा सुविधाहरू थप्दैछ। आगामी वर्षदेखि कम्पनीले इन्स्टाग्राम र फेसबुकमा किशोरहरूको कुल प्रयोगलाई दुई घण्टामा सीमित गर्नेछ।",
+      "source_title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9641165125bd7a62c0b62aba4ccac57b4dc53f122560b54f0d1c6ca151dcd3fd",
       "created_at": "2026-12-16T14:40:43.523924+00:00",
@@ -2423,22 +2439,6 @@
       "hot": false,
       "headline_ne": "कार फाइनान्स क्षतिपूर्ति योजनाको विवरण र प्रभावको विश्लेषण",
       "summary_ne": "ऋणदाता र डिलरहरूबीचको कमिसन व्यवस्थाका कारण लाखौं मानिसहरू क्षतिपूर्ति पाउन योग्य हुन सक्छन्। सम्भावित भुक्तानीहरू यी वित्तीय सम्झौताहरू कसरी गरिएका थिए भन्ने कुरामा आधारित छन्।"
-    },
-    {
-      "id": "6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
-      "created_at": "2026-12-15T15:40:50.390727+00:00",
-      "category": "science",
-      "headline": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "summary": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6cde74a891c5335252c67369dfd13618e93a50ae9c3d43f05d69d216150ec3ce",
-      "source_title": "Arctic saw record greening, worsening ocean acidification in 2026",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२६ मा आर्कटिकमा कीर्तिमानी हरियाली र महासागरीय अम्लीयकरणमा वृद्धि",
-      "summary_ne": "आर्कटिकको प्रशान्त महासागर बेसिन व्यापक संक्षारक अवस्था देखा पर्ने पहिलो महासागरीय बेसिन बनेको छ।"
     }
   ]
 }
