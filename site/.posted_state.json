@@ -4640,12 +4640,12 @@
     "605795f1155874e2f0a47d19d7977af363496d042cefccd0f3c21b714a1bce73",
     "047dc878317aa3c7b3a6b5f39f57b25353c4d86e450fb660aaf23aabf87e9065",
     "67def46da1fa216e729654b76a06b5a57170ee0279f0819dc76969356e3e6d78",
-    "491a89751353ce3cc0f0faf4f9bf05eaa80a98fd024a095e1a4793b3b448fd4c"
+    "491a89751353ce3cc0f0faf4f9bf05eaa80a98fd024a095e1a4793b3b448fd4c",
+    "bcc6d708a481007e9280fec76b12d7e9761135496128b88d75539e92628290bb",
+    "cbbf866eb2a3edf0a8eb29405bdd1e3f0e40e5840839ba1f60452156e85ec040",
+    "ce4137e8368564f3882c33550cfbf80470e8c356efba7a3a6695abd67052b52e"
   ],
   "titles": [
-    "What the maths problems AI can’t solve reveal about the limits of knowledge",
-    "Xbox walks back profanity suspensions over GTA 6 achievement",
-    "Tanahun bus accident death toll rises to five",
     "‘Capturing Bigfoot’ Film Getting UK Release With Sky",
     "3 Incredible Series to Binge Watch on Netflix This Week (December 14 - 18)",
     "Australia’s week of cyber chaos is a taste of things to come",
@@ -4942,22 +4942,25 @@
     "Berlin Film Festival To Fete Gus Van Sant With Honorary Golden Bear",
     "Government increases sugarcane and milk prices",
     "How Magic: The Gathering's Mirage Block Tutors Changed the Game Forever",
-    "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’"
+    "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’",
+    "AI shopping is glitchy, messy, and maybe great for business",
+    "Detroit can’t hide from Chinese cars forever",
+    "The most amazing fossil discoveries of 2026"
   ],
   "daily": {
     "2026-12-16": {
       "entertainment": 11,
-      "tech": 7,
+      "tech": 9,
       "nepal": 11,
       "music": 11,
       "gaming": 11,
-      "science": 7,
+      "science": 8,
       "business": 6,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 108
+    "calls": 109
   }
 }
