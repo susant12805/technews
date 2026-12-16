@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=047dc878317aa3c7b3a6b5f39f57b25353c4d86e450fb660aaf23aabf87e9065",
       "source_title": "How Magic: The Gathering's Mirage Block Tutors Changed the Game Forever",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "म्याजिक: द ग्यादरिङको मिरेज ब्लक ट्युटर्सले कसरी खेललाई सधैँका लागि बदल्यो",
+      "summary_ne": "मिस्टिकल, वल्र्डली, इनलाइटेन्ड र भ्याम्पिरिक: चार वटा मन्त्र, ३० वर्षका परिणामहरू।"
     },
     {
       "id": "aa617e6660807202a8d37a46ad8ae98dc9e4b348e0228c0aa466ed022008e16c",
@@ -693,10 +695,11 @@
       "image": "https://kotaku.com/app/uploads/2026/12/steam-down-1280x720.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=5b4f3a5ba75352f3019ebaf6a77be1e77977061cf7219dcb885b7734179e4d91",
       "source_title": "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "स्टीममा नयाँ खेलहरू खेल्ने समय लगातार तेस्रो वर्ष पनि घट्यो",
-      "summary_ne": "धेरैजसो खेलाडीहरूले आफ्नो अधिकांश समय ८ वर्षभन्दा पुराना खेलहरूमा बिताइरहेको देखिएको छ।"
+      "summary_ne": "धेरैजसो खेलाडीहरूले आफ्नो अधिकांश समय ८ वर्षभन्दा पुराना खेलहरूमा बिताइरहेको देखिएको छ।",
+      "hot_since": "2026-12-16T11:15:23.554959+00:00"
     },
     {
       "id": "3fca42d73878e264e6dcf19c6397822eb34745e5b2acabd80b1ad12958b307b7",
