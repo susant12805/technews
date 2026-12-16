@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-16T12:30:37.823416+00:00",
+  "updated": "2026-12-16T12:40:26.936464+00:00",
   "posts": [
+    {
+      "id": "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
+      "created_at": "2026-12-16T12:40:26.936464+00:00",
+      "category": "tech",
+      "headline": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "summary": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ https://news.ycombinator.com/item?id=50917761",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "image": "https://radaibench.org/og-card.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
+      "source_title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-16T12:40:26.936464+00:00"
+    },
     {
       "id": "428c317337fd4a773c4bb0e68ba27cc5fa01e9510285aef039533d1f3633645b",
       "created_at": "2026-12-16T12:30:37.823416+00:00",
@@ -2436,22 +2451,6 @@
       "hot": false,
       "headline_ne": "इन्स्टिन्क्टलाई ब्लक गरेपछि ह्वाट्सएपमा अन्य एआई एजेन्टहरूलाई अनुमति दिन बेलायतको सीएमएद्वारा निर्देशन",
       "summary_ne": "अनुसन्धान जारी रहेका बेला मेटाले ह्वाट्सएपमा प्रतिस्पर्धी एजेन्टहरूलाई अनुमति दिनुपर्ने सीएमएले बताएको छ।"
-    },
-    {
-      "id": "f73a09f09b473c1adf6ae7e1b0078bdf6062deae13dcecd05b8752b25c99994e",
-      "created_at": "2026-12-15T12:45:29.023626+00:00",
-      "category": "business",
-      "headline": "Sainsbury's Food to Order website hit by data breach",
-      "summary": "Criminals have targeted Sainsbury's Food to Order website in a data breach. Names, phone numbers, email addresses, and home addresses are believed to have been compromised.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06af/live/654d6050-f883-11f1-9aef-8f395e25563d.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f73a09f09b473c1adf6ae7e1b0078bdf6062deae13dcecd05b8752b25c99994e",
-      "headline_ne": "सेन्सबरीको फूड टु अर्डर वेबसाइट डेटा उल्लङ्घनबाट प्रभावित",
-      "summary_ne": "अपराधीहरूले सेन्सबरीको फूड टु अर्डर वेबसाइटलाई लक्षित गरी डेटा उल्लङ्घन गरेका छन्। यस घटनामा नाम, फोन नम्बर, इमेल र घरको ठेगानाहरू प्रभावित भएको आशङ्का गरिएको छ।",
-      "source_title": "Sainsbury's latest business to be hit by data breach",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
