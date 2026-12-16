@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T07:55:25.563452+00:00",
+  "updated": "2026-12-16T08:00:43.468893+00:00",
   "posts": [
+    {
+      "id": "86cbd3c567bc0643131f571fb5c822ea50125a28ec0d7ef0ee2112279e06af2a",
+      "created_at": "2026-12-16T08:00:43.468893+00:00",
+      "category": "science",
+      "headline": "AI has completely turned mathematics on its head",
+      "summary": "Mathematical problems of increasing difficulty fell to AI during 2026, with the pace picking up until the field was overwhelmed – and even more upheaval may be on the way",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_317700114.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=86cbd3c567bc0643131f571fb5c822ea50125a28ec0d7ef0ee2112279e06af2a",
+      "source_title": "AI has completely turned mathematics on its head",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9089fde58a2ad38123c8ca6c313736429b204206fea8695987313148412c964f",
       "created_at": "2026-12-16T07:55:25.563452+00:00",
@@ -2422,22 +2436,6 @@
       "hot": false,
       "headline_ne": "ओक्लु, माइक र अन्य कलाकारहरू: यो साताको पिचर्स सेलेक्ट्स प्लेलिस्ट",
       "summary_ne": "हाम्रो साप्ताहिक प्लेलिस्टमा हाम्रा लेखकहरू, सम्पादकहरू र योगदानकर्ताहरूले बारम्बार सुगिरहेका गीतहरू समेटिएका छन्।"
-    },
-    {
-      "id": "1bc39af56f7c74e8bfe478eff925b525a0193d627d6bc39c5bfa7498fadefc6d",
-      "created_at": "2026-12-15T07:25:25.505389+00:00",
-      "category": "gaming",
-      "headline": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
-      "summary": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/kotor-remake-bastila-shan.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1bc39af56f7c74e8bfe478eff925b525a0193d627d6bc39c5bfa7498fadefc6d",
-      "source_title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘केटोर रिमेक’ का कलाकारलाई नतिजाको दबाብ: ‘दबाब अत्यधिक छ’",
-      "summary_ne": "‘स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेक’ का कलाकारले यो भावनात्मक रूपमा संवेदनशील परियोजना उनीहरूका लागि किन महत्त्वपूर्ण छ भनेर स्पष्ट पारेका छन्।"
     }
   ]
 }

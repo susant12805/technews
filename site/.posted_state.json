@@ -4600,10 +4600,12 @@
     "01b428a56f9c16a35baf660feab794579f151afa9a1c7e5f256c31501a0d6e76",
     "af8f0868d7dfefe8d0d53ab255656b57cc0185b51bc71d30b3e584e5289b6b51",
     "9089fde58a2ad38123c8ca6c313736429b204206fea8695987313148412c964f",
-    "a2bdad94eaaa06e5eb28a362c91221e50cd86de2de87f9a1f38adcbfec1828c2"
+    "a2bdad94eaaa06e5eb28a362c91221e50cd86de2de87f9a1f38adcbfec1828c2",
+    "86cbd3c567bc0643131f571fb5c822ea50125a28ec0d7ef0ee2112279e06af2a",
+    "34a3f01b38595e2710f253c5bae910bdb079ea797fda213f6490033824dcba70",
+    "84ae6ac9d4f2e396b8b0bb930aeb65ffa7bd0ee265945e93a856937b80166455"
   ],
   "titles": [
-    "Anthropic boss says 'we don't know how' AI models work",
     "Record Heat in California’s Coastal Waters",
     "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
     "Meta’s Instagram, Facebook, WhatsApp down for thousands of users",
@@ -4902,7 +4904,8 @@
     "Former CNN Anchor Dating Freed Hamas Hostage After Meeting During Interview",
     "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
     "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux",
-    "AI was cheap until we couldn't work without it"
+    "AI was cheap until we couldn't work without it",
+    "AI has completely turned mathematics on its head"
   ],
   "daily": {
     "2026-12-16": {
@@ -4911,7 +4914,7 @@
       "nepal": 8,
       "music": 8,
       "gaming": 8,
-      "science": 4,
+      "science": 5,
       "business": 4,
       "ai": 1
     }
