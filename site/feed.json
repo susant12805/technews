@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T05:05:35.824810+00:00",
+  "updated": "2026-12-16T05:45:30.496193+00:00",
   "posts": [
+    {
+      "id": "999a3134b779590dab62b89fa4b5282862f804ff6ba972ba1fe24ee5a838cc0a",
+      "created_at": "2026-12-16T05:45:30.496193+00:00",
+      "category": "science",
+      "headline": "NASA's Aqua Satellite Captures Crop Fires in Northern India",
+      "summary": "A changing orbit of NASA's aging Aqua satellite provided an unusual late-afternoon glimpse of crop fires burning in northern India's Punjab region.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&#038;h=1600&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=999a3134b779590dab62b89fa4b5282862f804ff6ba972ba1fe24ee5a838cc0a",
+      "headline_ne": "नासाको एक्वा उपग्रहले उत्तर भारतमा बालीमा लागेको आगो कैद गर्‍यो",
+      "summary_ne": "उमेर ढल्केको नासाको उपग्रहको बदलिँदो कक्षले उत्तर भारतको पञ्जाब क्षेत्रमा लागेको बालीको आगोको असामान्य रूपमा साँझको समयको दृश्य प्रदान गरेको छ।",
+      "source_title": "Aqua Satellite Eyes Punjab Fires",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "17c8070fe539abbc6d7f65f7f872001094a46b162978707b7f4d700fbcc0202a",
       "created_at": "2026-12-16T05:05:35.824810+00:00",
@@ -2418,23 +2434,6 @@
       "hot": false,
       "headline_ne": "विश्वकप छनोट प्लेअफको उपाधिका लागि नेपाल र नामिबियाबीच प्रतिस्पर्धा",
       "summary_ne": "काठमाडौँ: नेपालमा जारी आइसिसी पुरुष क्रिकेट विश्वकप लिग टू अन्तर्गतको एकदिवसीय छनोट प्लेअफ प्रतियोगिता रोमाञ्चक मोडमा पुगेको छ, जसको उपाधि दौड आयोजक नेपाल र नामिबियाबीच सीमित बनेको छ। १७ खेल सम्पन्न हुँदा नेपाल र नामिबिया अग्रस्थानमा देखिएका छन्..."
-    },
-    {
-      "id": "4150c1813b99185f4292f1bee6ce2e7185981629b81bfa970421c2cb612f4305",
-      "created_at": "2026-12-15T05:05:35.011840+00:00",
-      "category": "entertainment",
-      "headline": "Warner Bros. Warns ‘The Pitt’ Lawsuit Could Chill Hollywood’s Creative Process",
-      "summary": "In an appeal to California Supreme Court, the company argues that letting the lawsuit to proceed could expose studios and creators to costly litigation.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4150c1813b99185f4292f1bee6ce2e7185981629b81bfa970421c2cb612f4305",
-      "source_title": "Warner Bros. Warns ‘The Pitt’ Lawsuit Could Chill Hollywood’s Creative Process",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T05:05:35.011840+00:00",
-      "headline_ne": "‘द पिट’ विरुद्धको मुद्दाले हलिउडको रचनात्मक प्रक्रियालाई निरुत्साहित गर्न सक्ने वार्नर ब्रदर्सको चेतावनी",
-      "summary_ne": "क्यालिफोर्नियाको सर्वोच्च अदालतमा दिएको अपिलमा कम्पनीले उक्त मुद्दालाई अगाडि बढ्न दिनुले स्टुडियो र सर्जकहरूलाई महँगो कानुनी झमेलामा पार्न सक्ने तर्क गरेको छ।"
     }
   ]
 }
