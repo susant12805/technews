@@ -4627,10 +4627,10 @@
     "03e91806a79e3338a6fd34dcd7a08860a8f4de68b84ab4c17336f19cdf7d5e81",
     "05aa17b811cccda7f46507c97ffe8df33db14149f42281d2aeceec00a066c71d",
     "d41bc4eb546543d73098f3d01fb90fad0998af6646941dccbeff34e37fb5c7f0",
-    "a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a"
+    "a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a",
+    "0a60c9a8ded3292018bfc872db3d0451c7927294038f2b8ea6e09494bf715616"
   ],
   "titles": [
-    "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
     "The brain’s cleaning system is being boosted in innovative – and risky – ways",
     "Will Titan be the first place humans dive in the ocean of another world?",
     "Nepal beats Canada by five wickets",
@@ -4929,7 +4929,8 @@
     "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return",
     "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
     "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
-    "Heat therapy has become the hot new thing for a healthy life"
+    "Heat therapy has become the hot new thing for a healthy life",
+    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach"
   ],
   "daily": {
     "2026-12-16": {
@@ -4939,12 +4940,12 @@
       "music": 10,
       "gaming": 10,
       "science": 6,
-      "business": 5,
+      "business": 6,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 93
+    "calls": 94
   }
 }
