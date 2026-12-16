@@ -4619,13 +4619,15 @@
     "7547c98c353e2eda3a12b8d3663a87d30e9ba36226304509905aa4d0d4ffcf41",
     "21c69ca7b9603a13a47dd56f9a095e9392af6982f468ae5e324e0cbf3d94f178",
     "61a35b1a58a22e0684ff73cfd4808b2360bf58d266f22ff7438d65b622246a4a",
-    "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98"
+    "9f8fa196a1f04f688b7eec8eb5372f76b289a0e3a752f729626f284a2e678c98",
+    "d235b3e230b4e5db7db199970f60800ed9ee1a1e800f8d6e280a1d5f75d1ba56",
+    "02ac314c1fa8d47bc6322a5ab70aa7d46fe897bc3e68793a29361c7c86e795ce",
+    "89f204346b84e08470e56435cb2473a9c5fe10a7d980d75411db2a82f417e904",
+    "9c920e67ec782bc32f4f4bbfa9f2bf9ed7fed3fac486a83689a0b90dae97692c",
+    "03e91806a79e3338a6fd34dcd7a08860a8f4de68b84ab4c17336f19cdf7d5e81",
+    "05aa17b811cccda7f46507c97ffe8df33db14149f42281d2aeceec00a066c71d"
   ],
   "titles": [
-    "Deuba faction to pursue legal and political battle for Nepali Congress’ official status",
-    "BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham",
-    "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
-    "Bodies of two men found in Khumbu region",
     "Korea Box Office: Mystery Thriller ‘White Blast’ Holds Off ‘Crayon Shin-chan’ for Fourth Straight Weekend Crown",
     "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
     "The brain’s cleaning system is being boosted in innovative – and risky – ways",
@@ -4921,15 +4923,19 @@
     "‘Harry Potter’ Star Lox Pratt On Draco Malfoy’s Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World",
     "The State Of Xbox And Game Pass In 2026",
     "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
-    "AI attack tools are making margin calls on tech debt"
+    "AI attack tools are making margin calls on tech debt",
+    "Govt exempts household electricity consumption up to 150 units from VAT",
+    "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return",
+    "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
+    "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 9,
+      "entertainment": 10,
       "tech": 7,
-      "nepal": 9,
-      "music": 9,
-      "gaming": 9,
+      "nepal": 10,
+      "music": 10,
+      "gaming": 10,
       "science": 5,
       "business": 5,
       "ai": 1
@@ -4937,6 +4943,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 90
+    "calls": 91
   }
 }
