@@ -4603,7 +4603,9 @@
     "a2bdad94eaaa06e5eb28a362c91221e50cd86de2de87f9a1f38adcbfec1828c2",
     "86cbd3c567bc0643131f571fb5c822ea50125a28ec0d7ef0ee2112279e06af2a",
     "34a3f01b38595e2710f253c5bae910bdb079ea797fda213f6490033824dcba70",
-    "84ae6ac9d4f2e396b8b0bb930aeb65ffa7bd0ee265945e93a856937b80166455"
+    "84ae6ac9d4f2e396b8b0bb930aeb65ffa7bd0ee265945e93a856937b80166455",
+    "bfe25d87498a05b9c6ce61410e724b6c75d00070ae5fa890269ad89dc38a49ff",
+    "5269d56524d05f868653fd121b46cedd5334e317c54fe99c8ec878d41129ae42"
   ],
   "titles": [
     "Record Heat in California’s Coastal Waters",
@@ -4921,6 +4923,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 75
+    "calls": 76
   }
 }
