@@ -3,7 +3,7 @@
   "created_at": "2026-12-04T00:00:52.166303+00:00",
   "category": "tech",
   "headline": "Tailscale v1.106 Introduces Post-Quantum Key Exchange",
-  "summary": "टेलस्केलले आफ्नो संस्करण १.१०६ सार्वजनिक गरेको छ, जसले पोस्ट-क्वान्टम की एक्सचेन्जका लागि समर्थन थपेको छ। यो अपडेटको उद्देश्य भविष्यका क्वान्टम कम्प्युटिङ खतराहरू विरुद्ध जडानहरू सुरक्षित गर्नु हो।",
+  "summary": "Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.",
   "source_name": "Hacker News: Front Page",
   "source_url": "https://tailscale.com/blog/pqc-key-exchange",
   "image": "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe",
