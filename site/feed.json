@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T18:35:37.272396+00:00",
+  "updated": "2026-12-16T18:40:27.178791+00:00",
   "posts": [
+    {
+      "id": "21816e2f9b1ea1c943e04855adc08f6da3bfdeee12b3d945ce41429417337e22",
+      "created_at": "2026-12-16T18:40:27.178791+00:00",
+      "category": "business",
+      "headline": "Two arrested in fraud investigation at Evri",
+      "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f37/live/ca31aa70-f4b0-11f1-9c42-6d6f284401b6.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=21816e2f9b1ea1c943e04855adc08f6da3bfdeee12b3d945ce41429417337e22",
+      "source_title": "Two arrested in fraud investigation at Evri",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1cc6b8a7e0722bb45cb376627dc131ee9879d37a8a657bab373415a63f75b0b2",
       "created_at": "2026-12-16T18:35:37.272396+00:00",
@@ -2400,22 +2414,6 @@
       "hot": false,
       "headline_ne": "अर्याल नागरिक लगानी कोषको अध्यक्षमा नियुक्त",
       "summary_ne": "काठमाडौँ: महालेखा नियन्त्रक बैकुण्ठप्रसाद अर्याल नागरिक लगानी कोष (सीआईटी) को सञ्चालक समितिमा अध्यक्ष नियुक्त हुनुभएको छ। नियुक्तिपश्चात् अर्यालले आज अर्थमन्त्री डा. स्वर्णिम वाग्लेसमक्ष पद तथा गोपनियताको शपथ लिनुभएको छ। उहाँ..."
-    },
-    {
-      "id": "17ed63382734bfc3ef5cccb42808afc4ed6a0425a8a7dbdec11df7c84a41a439",
-      "created_at": "2026-12-15T18:15:26.087562+00:00",
-      "category": "tech",
-      "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=17ed63382734bfc3ef5cccb42808afc4ed6a0425a8a7dbdec11df7c84a41a439",
-      "source_title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गुगलको 'लिरिया ४' ले गीत बनाउनुअघि यसको संरचना तयार गर्ने",
-      "summary_ne": "गुगलको संगीत बनाउने एआईको पछिल्लो संस्करण 'लिरिया ४' ले गीत उत्पादन गर्नुअघि एउटा खाका तयार गर्नेछ, जसले 'इन्ट्रो र विल्ड-अपदेखि भर्स, कोरस, ब्रिज, आउट्रोसम्मका खण्डहरू, साथै बीपीएम, बाद्यवादन, शैली र शब्दहरू' समावेश गर्नेछ। यी खण्डहरूमा समयको संकेत (टाइमस्ट्याम्प) दिइएको हुनेछ, त्यसैले..."
     }
   ]
 }
