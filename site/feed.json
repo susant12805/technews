@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T13:01:42.494976+00:00",
+  "updated": "2026-12-16T13:15:28.426177+00:00",
   "posts": [
+    {
+      "id": "b252a38a2ae5174ed055770171351cc466c7062cbb78c2fe5a0c505461edf15a",
+      "created_at": "2026-12-16T13:15:28.426177+00:00",
+      "category": "ai",
+      "headline": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b252a38a2ae5174ed055770171351cc466c7062cbb78c2fe5a0c505461edf15a",
+      "source_title": "Making data security an advantage in the AI era",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ed6bc0196a06807a8f11f1ed67d2452f5215365a1a7addaf1cf5e68d93213461",
       "created_at": "2026-12-16T13:01:42.494976+00:00",
@@ -410,10 +424,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Phoebe-Bridgers-lost-demos.jpg?w=1600&h=900&crop=1",
       "post_url": "https://tech.susantgyawali.com.np/?slug=df7535d3313f4ed38afaa5c67bdf5f32d9aa809c82d6474be81eb74c59511941",
       "source_title": "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’",
-      "trend": 0,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "फोबी ब्रिजर्सले सार्वजनिक गरिन् ५७ मिनेट लामो ‘लटेड डेमो’",
-      "summary_ne": "गायिकाले यसअघि बर्लिनमा फ्यानहरूलाई युएसबी स्टिकमार्फत यो एल्बम बाँडेकी थिइन्।"
+      "summary_ne": "गायिकाले यसअघि बर्लिनमा फ्यानहरूलाई युएसबी स्टिकमार्फत यो एल्बम बाँडेकी थिइन्।",
+      "hot_since": "2026-12-16T13:15:22.233647+00:00"
     },
     {
       "id": "f7dee8adbd319b06660ac7d711d20cf62dbd2bb689307a241b1c7fd89a78875f",
@@ -2435,23 +2450,6 @@
       "hot_since": "2026-12-15T14:05:18.098350+00:00",
       "headline_ne": "राष्ट्रपतिद्वारा मंसिर २३ गतेका लागि प्रतिनिधिसभाको अधिवेशन आह्वान",
       "summary_ne": "सरकारको अध्यादेश मोह र अन्य विषयमा संसद्मा छलफलको माग गर्दै ७६ जना विपक्षी सांसदले दिएको निवेदनपछि संविधानको धारा ९३ (३) बमोजिम अधिवेशन आह्वान गरिएको हो।"
-    },
-    {
-      "id": "b9aac1a9bb64dd3b3e651426573fff5d18abd77f070bab5498737ff52193b146",
-      "created_at": "2026-12-15T13:25:29.867050+00:00",
-      "category": "music",
-      "headline": "Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’",
-      "summary": "The 92-year-old singer was admitted to Cedars-Sinai Medical Center in Los Angeles on Dec. 10.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/frankie-valli-moved-to-icu-1236406781/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b9aac1a9bb64dd3b3e651426573fff5d18abd77f070bab5498737ff52193b146",
-      "source_title": "Frankie Valli Moved to ICU After Recent Hospitalization: ‘His Medical Needs Require Intensive Care’",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-15T13:25:29.867050+00:00",
-      "headline_ne": "फ्रेन्की भल्ली हालैको अस्पताल भर्नापछि आईसीयूमा सारिए: 'उनको स्वास्थ्य आवश्यकतालाई गहन हेरचाहको खाँचो छ'",
-      "summary_ne": "९२ वर्षीय गायकलाई डिसेम्बर १० मा लस एन्जलसस्थित सिडार्स-साइनाई मेडिकल सेन्टरमा भर्ना गरिएको थियो।"
     }
   ]
 }
