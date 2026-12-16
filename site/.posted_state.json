@@ -4590,13 +4590,15 @@
     "7a0a744c631ae530a164bfa9c68367a1b1c02cd0e41b604aee88bae58f191d8b",
     "8b78d2271d5993a37e67d823e5d3fbca77e03567cff7c2634ef0bc314d23d860",
     "0627c2fff408c5db8b9a1870496d46bf962ad9af2ece7d23041e886b830d2cb6",
-    "c1c910f0fa77ff747e020a1a269e5495fafd8c9e6e5b8ee969a297ac5ed00256"
+    "c1c910f0fa77ff747e020a1a269e5495fafd8c9e6e5b8ee969a297ac5ed00256",
+    "f94c1847b4e43c023ec8b4a18acc80e5e49a9ac8866c2bda4ad6f336a928aa37",
+    "a00e099246cd68b6668a2fe1009e0a109e3d00237858033e32de7628f45300d8",
+    "0459b034c212f4947ebdfac7dca67c2bc26989f7d5f497a28b845879f8815f98",
+    "857df37abd4f5c5afe97593ca6005112afd6a7cc5442a672802861a134ef5b93",
+    "083d54ff854193c342fc84e2ae31f954d45e0a322c206ed8d810875e256eea29",
+    "d26eec38fe1be2ba54086f64f191d103f48ee0b954ebabc6ffa54b9f0beaaf1d"
   ],
   "titles": [
-    "Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music",
-    "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
-    "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
-    "Speaker Aryal calls for review of Nepal-Qatar labour agreement",
     "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
     "Anthropic boss says 'we don't know how' AI models work",
     "Record Heat in California’s Coastal Waters",
@@ -4892,15 +4894,19 @@
     "Deputy Speaker Thakur pledges dowry-free wedding at Janakpur’s Bibaha Mandap",
     "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
     "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
-    "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew"
+    "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+    "Two Koshi ministers announce resignations at UML meeting",
+    "Former CNN Anchor Dating Freed Hamas Hostage After Meeting During Interview",
+    "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
+    "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 7,
+      "entertainment": 8,
       "tech": 5,
-      "nepal": 7,
-      "music": 7,
-      "gaming": 7,
+      "nepal": 8,
+      "music": 8,
+      "gaming": 8,
       "science": 4,
       "business": 4,
       "ai": 1
@@ -4908,6 +4914,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 70
+    "calls": 71
   }
 }
