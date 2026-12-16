@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T12:40:26.936464+00:00",
+  "updated": "2026-12-16T12:50:38.660843+00:00",
   "posts": [
+    {
+      "id": "cf3eca0fdb76fedbe5e594807de688811463f763cfbda1f38e78a85df0e40ceb",
+      "created_at": "2026-12-16T12:50:38.660843+00:00",
+      "category": "business",
+      "headline": "Family Business Helps Kodak Return to Microfilm Market",
+      "summary": "A family business is assisting Kodak with its return to the international microfilm market. Cyber hacking concerns are helping to revive this technology that many previously thought was obsolete.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d103/live/024a47a0-f948-11f1-91f0-89536d3253f4.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cf3eca0fdb76fedbe5e594807de688811463f763cfbda1f38e78a85df0e40ceb",
+      "headline_ne": "पारिवारिक व्यवसायले माइक्रोफिल्म बजारमा कोडाकको पुनरागमनमा सहयोग गर्दै",
+      "summary_ne": "साइबर ह्याकिङका कारण पुराना ठानिएका प्रविधिहरू पुनर्जीवित हुँदै जाँदा, एक पारिवारिक व्यवसायले अन्तर्राष्ट्रिय माइक्रोफिल्म बजारमा कोडाकको पुनरागमनमा सहयोग गरिरहेको छ।",
+      "source_title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
       "created_at": "2026-12-16T12:40:26.936464+00:00",
@@ -2435,22 +2451,6 @@
       "hot": false,
       "headline_ne": "सन् २०२६ मा प्रचण्ड गर्मी र निरन्तरका विपद्हरू थप सामान्य बन्दै गए",
       "summary_ne": "यस वर्ष एक शक्तिशाली एल निनोको आगमनले पृथ्वीको अत्यधिक तात्नुपर्ने जलवायुलाई अझै चरम बनायो, जसको परिणामस्वरुप कीर्तिमानी तापक्रम, हजारौँको मृत्यु र समुद्रको सतहमा वृद्धि भयो।"
-    },
-    {
-      "id": "e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880",
-      "created_at": "2026-12-15T12:45:29.123818+00:00",
-      "category": "ai",
-      "headline": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/02/whatsapp-iphone-icon.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e719e468787fec3b4e65e6c249ef85d2e37a38babf0d31f6a3e2221d8d02c880",
-      "source_title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "इन्स्टिन्क्टलाई ब्लक गरेपछि ह्वाट्सएपमा अन्य एआई एजेन्टहरूलाई अनुमति दिन बेलायतको सीएमएद्वारा निर्देशन",
-      "summary_ne": "अनुसन्धान जारी रहेका बेला मेटाले ह्वाट्सएपमा प्रतिस्पर्धी एजेन्टहरूलाई अनुमति दिनुपर्ने सीएमएले बताएको छ।"
     }
   ]
 }

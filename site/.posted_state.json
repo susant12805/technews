@@ -4654,10 +4654,11 @@
     "4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
     "428c317337fd4a773c4bb0e68ba27cc5fa01e9510285aef039533d1f3633645b",
     "2deb09f6f652d747dbf26828ab44e6de8c6f1347b93ddb73ef23dc23865c09ae",
-    "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6"
+    "f9eb557b5387b5cda400289b35fc2b48f4cc707423051bbe27eada5e654205c6",
+    "93fac2a058330107811eb9a6084eb3348331bb0a79fa142f789a099909e5c786",
+    "cf3eca0fdb76fedbe5e594807de688811463f763cfbda1f38e78a85df0e40ceb"
   ],
   "titles": [
-    "AI vultures devour remains of bankrupt companies and feast on employee data",
     "President Paudel issues Ordinance to Amend Forest and Environment Laws",
     "Armored Core: Prisoner’s Vigil’s Director Shares More About FromSoftware’s New Mecha Game",
     "Berlin-Bound ‘Husks’ Unveiled by ‘Harpoon’ Director Rob Grant and Producer Michael Peterson (EXCLUSIVE)",
@@ -4956,7 +4957,8 @@
     "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
     "His lawyer is ChatGPT. When can he show it confidential evidence?",
     "What is happening to UK prices?",
-    "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
+    "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "Why cyber hacking is helping revive technology many thought obsolete"
   ],
   "daily": {
     "2026-12-16": {
@@ -4966,12 +4968,12 @@
       "music": 11,
       "gaming": 12,
       "science": 8,
-      "business": 7,
+      "business": 8,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 115
+    "calls": 116
   }
 }
