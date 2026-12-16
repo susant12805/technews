@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T13:55:28.151815+00:00",
+  "updated": "2026-12-16T14:00:40.817940+00:00",
   "posts": [
+    {
+      "id": "8be87d6b6518af8b291002c4eaf2b981380ff5ec824fb33805235e808a18824c",
+      "created_at": "2026-12-16T14:00:40.817940+00:00",
+      "category": "science",
+      "headline": "Hannah Fry: There are 3,628,800 possible cooking orders for Christmas dinner. Where to start?",
+      "summary": "There are immense amounts of fun to be had in columnist Hannah Fry’s house on Christmas day, as she whips out her annual mathematically optimised plan to manage cooking Christmas dinner",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604775-hannah-fry-there-are-3628800-possible-cooking-orders-for-christmas-dinner-where-to-start/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324337265.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8be87d6b6518af8b291002c4eaf2b981380ff5ec824fb33805235e808a18824c",
+      "source_title": "Hannah Fry: There are 3,628,800 possible cooking orders for Christmas dinner. Where to start?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5c54b31f9f315e5a1f4d000e822bd0db469867d1c5fd27f5e7ddd6eba3f814d1",
       "created_at": "2026-12-16T13:55:28.151815+00:00",
@@ -2423,23 +2437,6 @@
       "hot_since": "2026-12-15T14:40:27.965136+00:00",
       "headline_ne": "चोरबाट बच्न श्रीमतीले बच्चासहित झ्यालबाट छलाङ मारेपछि द किलरका डेभ क्युनिङले भिडियो सार्वजनिक गरे",
       "summary_ne": "एमिली क्युनिङ ३ महिनाको बच्चालाई च्यापेर दोस्रो तलाको बार्दलीबाट भागेकी थिइन्, जसको खसाइमा बच्चालाई कुनै चोट लागेको छैन।"
-    },
-    {
-      "id": "6514a26272ece208b992173a40258d20714bcd2acfddcf602b6c07e5421c1536",
-      "created_at": "2026-12-15T14:40:27.908669+00:00",
-      "category": "gaming",
-      "headline": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
-      "summary": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
-      "image": "https://assetsio.gnwcdn.com/kotor-remake-hk-47-screen-1.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6514a26272ece208b992173a40258d20714bcd2acfddcf602b6c07e5421c1536",
-      "source_title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-15T14:40:27.908669+00:00",
-      "headline_ne": "स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेकले एआई प्रयोग गर्दैन, 'केवल मानिसहरू' प्रयोग गर्छन्: विकासकर्ता",
-      "summary_ne": "आगामी स्टार वार्स: नाइट्स अफ द ओल्ड रिपब्लिक रिमेकका विकासकर्ताहरूले खेल बनाउँदा, जस अन्तर्गत कला, सम्पत्ति सिर्जना र कोड समेत पर्दछ, जेनेरेटिभ एआई प्रयोग नगरिएको बताएका छन्। थप पढ्नुहोस्"
     }
   ]
 }
