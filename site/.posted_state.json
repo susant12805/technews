@@ -4541,14 +4541,14 @@
     "e76a8dd793ac2ea527a222a88fdc34cefc1537f34c3ce16815aee1348fcba8d5",
     "60c37cab3a560cf4c4262cabc1c81359b23b8dadb22afc38510a1b367eddce22",
     "c3dd8ce72952255b530c4eb01139a17b588a3df8f818c75a6434653cd350093a",
-    "b8dd23da416c099b55da012e9aba4d58a9e7433cc8a024bcacd50808a67dba0c"
+    "b8dd23da416c099b55da012e9aba4d58a9e7433cc8a024bcacd50808a67dba0c",
+    "9c626afa46de07342fead8e364d9c23104a4e24b819b7fd9936d9a8bad10dafd",
+    "725c600109dcde851203048cda38e9c038c8ce78e7f21ac6f9dff0e52d1521d4",
+    "9c87cdb245bf12b2fce9dd84ea2178fb89ba230118aaf995d31e084bd30642b5",
+    "3fca42d73878e264e6dcf19c6397822eb34745e5b2acabd80b1ad12958b307b7",
+    "5b4f3a5ba75352f3019ebaf6a77be1e77977061cf7219dcb885b7734179e4d91"
   ],
   "titles": [
-    "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
-    "Dr Shashank assumes leadership of Deuba faction of NC",
-    "Next year, Apple could launch smart glasses and so many iPhones",
-    "‘Book of Mormon’ Crew Member Dies Following Medical Emergency at Theater",
-    "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
     "Conservationists warn fish farming could threaten birdlife at Badhaiya Lake",
     "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
     "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’",
@@ -4843,21 +4843,26 @@
     "Rain and snowfall likely in Himalayan regions today",
     "Avengers: Doomsday Post-Credits Scene Is Exclusive To Certain Theaters",
     "Sky blue is the future of LG’s RGB LED TVs",
-    "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors"
+    "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+    "Gemini Decision 2",
+    "Nepali 'A' Cricket Team returns home with trophy",
+    "‘Ramayana’ Heroine Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE)",
+    "OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’",
+    "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 3,
-      "tech": 3,
-      "nepal": 3,
-      "music": 3,
-      "gaming": 3,
+      "entertainment": 4,
+      "tech": 4,
+      "nepal": 4,
+      "music": 4,
+      "gaming": 4,
       "science": 3,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 30
+    "calls": 31
   }
 }
