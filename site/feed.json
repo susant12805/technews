@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T13:30:40.719307+00:00",
+  "updated": "2026-12-16T13:46:01.850365+00:00",
   "posts": [
+    {
+      "id": "c53bd663f882149e5ced2f26ffbf92e8dda6202de64dc2a07f884738509b4be9",
+      "created_at": "2026-12-16T13:46:01.850365+00:00",
+      "category": "ai",
+      "headline": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR_Hitachi-_coverv3-1.jpg?w=840",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c53bd663f882149e5ced2f26ffbf92e8dda6202de64dc2a07f884738509b4be9",
+      "source_title": "Modernizing enterprise infrastructure for AI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e337042c10ce8f8494a81f66023cdfba9154cafe1ef985bf757e34f41e406d80",
       "created_at": "2026-12-16T13:30:40.719307+00:00",
@@ -2425,22 +2439,6 @@
       "hot_since": "2026-12-15T14:40:27.906512+00:00",
       "headline_ne": "‘नार्निया: द म्याजिसियन्स नेफ्यू’ को ट्रेलर सार्वजनिक: मेरिल स्ट्रिपको स्वर र असलानको पूर्ण रूप देखाइयो",
       "summary_ne": "नेटफ्लिक्सले ग्रेटा गेर्विगको फिल्म ‘नार्निया: द म्याजिसियन्स नेफ्यू’ को आधिकारिक ट्रेलर सार्वजनिक गरेसँगै नार्निया फर्किने समय नजिकिँदै आएको छ। यसअघि यो वर्षको सुरुमा आएको टिजरमा यो प्रतिष्ठित सिंहको केवल छाया मात्र देखाइएकोमा, यस नयाँ फुटेजले अन्ततः मेरिल स्ट्रिपको स्वर रहेको असलान पात्रलाई पूर्ण रूपमा देखाएको छ।"
-    },
-    {
-      "id": "297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
-      "created_at": "2026-12-15T14:35:22.949494+00:00",
-      "category": "ai",
-      "headline": "AI use is accelerating. So is the gap between companies.",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/enterprise-ai-in-2027",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=297804c941d40c1c012f72d70b2a5da4ea9afbf66e2acce5afbdc0f93fcf8ee8",
-      "source_title": "AI use is accelerating. So is the gap between companies.",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआईको प्रयोग तीव्र गतिमा बढ्दै, कम्पनीहरूबीचको दूरी पनि बढ्यो",
-      "summary_ne": "सन् २०२६ मा कर्पोरेट क्षेत्रमा एआईको प्रयोग दोब्बरभन्दा बढीले वृद्धि भएको छ र एजेन्टहरू विभिन्न उद्योगहरूमा फैलिएका छन्। अग्रगामी फर्महरूले एआईसँग कसरी काम गर्छन् र सन् २०२७ मा एजेन्टिक इन्टरप्राइजका लागि कसरी तयारी गर्ने भन्ने बारेमा हेर्नुहोस्।"
     }
   ]
 }
