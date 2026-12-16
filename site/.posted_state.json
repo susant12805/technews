@@ -4649,7 +4649,8 @@
     "8e378da8355ba20b887453c6dedc7ed74a8cd963e17637af3cbb0efa0d1c9d36",
     "5471c8ddc4c701f95df6258fad67343d478523754f0314bc73ce6f36905d373c",
     "ba0a7a2758d96e5f746b8891a04cc83576cc4a17e74414a4d0401e5169bbb1bc",
-    "8580244f018556a0f5f8add68d18fd00136b7bf5da4434eb6467aa3ab5c08648"
+    "8580244f018556a0f5f8add68d18fd00136b7bf5da4434eb6467aa3ab5c08648",
+    "3de60aa67342b415dad27f372b9405ae39155480903146252481e2c413c820b9"
   ],
   "titles": [
     "Kim Stanley Robinson imagines Antarctica in 2033",
@@ -4967,6 +4968,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 111
+    "calls": 112
   }
 }
