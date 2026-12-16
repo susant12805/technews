@@ -4697,7 +4697,9 @@
     "c278140bd8c1088c535075b417a3871b33d8df6e81ed9e31a73dc5afba0126fb",
     "0201eae1511fd79a20ad510c09896e8e1cd33936ff430630f976936cb68b971d",
     "4176c3605cfb29d83db5bbf7667f06b6d51ae8bf93d8ef3b1f335c0d48a60167",
-    "5cb656fe90490b668641dfad0b5fc8e6b25e5d5118274c7705252299bc5e1587"
+    "5cb656fe90490b668641dfad0b5fc8e6b25e5d5118274c7705252299bc5e1587",
+    "7e5015ce1ec6d5c80a0f73faef9101dfd1ec099dcca5c0dc8c6e0301dc61e6ac",
+    "afeb294182790e15d2336e7e347d45156a3adbc3e9e0e49ef0d430b6fb65e5df"
   ],
   "titles": [
     "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
@@ -5015,6 +5017,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 137
+    "calls": 138
   }
 }
