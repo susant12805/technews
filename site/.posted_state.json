@@ -4571,10 +4571,10 @@
     "02b589e44350dd09c0a8f3f7d2c2a39633f0b771f6f01e2768f91c5c2a8297b3",
     "999a3134b779590dab62b89fa4b5282862f804ff6ba972ba1fe24ee5a838cc0a",
     "e019a1706f018b48a6b820419fd151aca655dee7d49c88232fc1355fc976498b",
-    "646976d188be3a592cad4280a9329f5e748463a32dac77a91cfeffdd33cac9ec"
+    "646976d188be3a592cad4280a9329f5e748463a32dac77a91cfeffdd33cac9ec",
+    "995c0b925577e57216f7016c9e54a81c7ebef8fb57e4185806d08b39d616a8fe"
   ],
   "titles": [
-    "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
     "Google Fi adds Verizon as a second 5G network",
     "I’m leaving Canonical and planning to support open source software in Namibia",
     "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
@@ -4873,7 +4873,8 @@
     "‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’",
     "Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums",
     "Avengers: Doomsday Is The Worst-Reviewed Avengers Movie By A Lot",
-    "Aqua Satellite Eyes Punjab Fires"
+    "Aqua Satellite Eyes Punjab Fires",
+    "The key questions Lutnick could face over Nvidia scandal"
   ],
   "daily": {
     "2026-12-16": {
@@ -4883,12 +4884,12 @@
       "music": 6,
       "gaming": 6,
       "science": 4,
-      "business": 1,
+      "business": 2,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 58
+    "calls": 59
   }
 }

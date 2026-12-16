@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T05:45:30.496193+00:00",
+  "updated": "2026-12-16T06:00:54.985224+00:00",
   "posts": [
+    {
+      "id": "995c0b925577e57216f7016c9e54a81c7ebef8fb57e4185806d08b39d616a8fe",
+      "created_at": "2026-12-16T06:00:54.985224+00:00",
+      "category": "business",
+      "headline": "Commerce Secretary Howard Lutnick Faces Senate Committee Over Nvidia Scandal",
+      "summary": "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee. He is expected to face questions regarding Nvidia chips and China.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=995c0b925577e57216f7016c9e54a81c7ebef8fb57e4185806d08b39d616a8fe",
+      "headline_ne": "कमर्श सेक्रेटरी हावार्ड लटनिक एनभिडिया प्रकरणमा सिनेट समितिको समक्ष उपस्थित हुँदै",
+      "summary_ne": "कमर्श सेक्रेटरी हावार्ड लटनिकले सेनेट बैंकिङ समितिको समक्ष बयान दिनेछन्। उनले एनभिडियाका चिप्स र चीनसँग सम्बन्धित प्रश्नहरूको सामना गर्नुपर्ने अपेक्षा गरिएको छ।",
+      "source_title": "The key questions Lutnick could face over Nvidia scandal",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "999a3134b779590dab62b89fa4b5282862f804ff6ba972ba1fe24ee5a838cc0a",
       "created_at": "2026-12-16T05:45:30.496193+00:00",
@@ -2421,22 +2437,6 @@
       "hot": false,
       "headline_ne": "कङ्ग्रेसको बजेट विधेयकबाट ट्रम्पले पाए शीर्ष अमेरिकी प्रतिलिपि अधिकार अधिकारी नियुक्त गर्ने अधिकार",
       "summary_ne": "आर्टिफिसियल इन्टेलिजेन्स (AI) प्रशिक्षणका लागि सामग्री लाइसेन्स दिने पक्षमा प्रतिलिपि अधिकार रजिष्ट्रार शिरा पर्लमटरले रिपोर्ट जारी गरेदेखि नै राष्ट्रपतिले उनलाई बर्खास्त गर्ने प्रयास गर्दै आएका थिए।"
-    },
-    {
-      "id": "e8ac441cdf809a4b3e3082e3ee05652528e087b860e25df93cecfc39115cc2d1",
-      "created_at": "2026-12-15T05:05:35.013225+00:00",
-      "category": "nepal",
-      "headline": "Nepal and Namibia in race for World Cup Qualifier Playoff title",
-      "summary": "KATHMANDU: The ICC Men’s Cricket World Cup Qualifier Playoff One-Day Tournament underway in Nepal is heading towards an exciting finish, with the title race narrowing down to hosts Nepal and Namibia. With 17 matches completed, Nepal and Namibia have emerged as the leading…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/15/579388/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket-Nepal-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e8ac441cdf809a4b3e3082e3ee05652528e087b860e25df93cecfc39115cc2d1",
-      "source_title": "Nepal and Namibia in race for World Cup Qualifier Playoff title",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "विश्वकप छनोट प्लेअफको उपाधिका लागि नेपाल र नामिबियाबीच प्रतिस्पर्धा",
-      "summary_ne": "काठमाडौँ: नेपालमा जारी आइसिसी पुरुष क्रिकेट विश्वकप लिग टू अन्तर्गतको एकदिवसीय छनोट प्लेअफ प्रतियोगिता रोमाञ्चक मोडमा पुगेको छ, जसको उपाधि दौड आयोजक नेपाल र नामिबियाबीच सीमित बनेको छ। १७ खेल सम्पन्न हुँदा नेपाल र नामिबिया अग्रस्थानमा देखिएका छन्..."
     }
   ]
 }
