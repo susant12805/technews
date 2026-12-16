@@ -4572,10 +4572,11 @@
     "999a3134b779590dab62b89fa4b5282862f804ff6ba972ba1fe24ee5a838cc0a",
     "e019a1706f018b48a6b820419fd151aca655dee7d49c88232fc1355fc976498b",
     "646976d188be3a592cad4280a9329f5e748463a32dac77a91cfeffdd33cac9ec",
-    "995c0b925577e57216f7016c9e54a81c7ebef8fb57e4185806d08b39d616a8fe"
+    "995c0b925577e57216f7016c9e54a81c7ebef8fb57e4185806d08b39d616a8fe",
+    "02afdb071a1b5c61217e8f8ae9423df407544f3a62b2348e4451acf7ff6fd59c",
+    "0cb8eb9acf1bd6538dc1911abd472c9e2468524d1f1e622e23e96ea1a3920bb0"
   ],
   "titles": [
-    "Google Fi adds Verizon as a second 5G network",
     "I’m leaving Canonical and planning to support open source software in Namibia",
     "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
     "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional”",
@@ -4874,7 +4875,8 @@
     "Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums",
     "Avengers: Doomsday Is The Worst-Reviewed Avengers Movie By A Lot",
     "Aqua Satellite Eyes Punjab Fires",
-    "The key questions Lutnick could face over Nvidia scandal"
+    "The key questions Lutnick could face over Nvidia scandal",
+    "Government to propose mandatory £150 fee on all households to fund BBC"
   ],
   "daily": {
     "2026-12-16": {
@@ -4884,12 +4886,12 @@
       "music": 6,
       "gaming": 6,
       "science": 4,
-      "business": 2,
+      "business": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 59
+    "calls": 60
   }
 }

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T06:00:54.985224+00:00",
+  "updated": "2026-12-16T06:05:33.107150+00:00",
   "posts": [
+    {
+      "id": "02afdb071a1b5c61217e8f8ae9423df407544f3a62b2348e4451acf7ff6fd59c",
+      "created_at": "2026-12-16T06:05:33.107150+00:00",
+      "category": "business",
+      "headline": "Government Proposes Mandatory £150 Household Fee to Fund BBC",
+      "summary": "प्रधानमन्त्रीले नयाँ मोडेलअन्तर्गत प्रत्येक परिवारले योगदान गर्नुपर्ने बताएका छन्। यस नयाँ योजनामा लाइसेन्स शुल्क १८० पाउण्डबाट घटाएर १५० पाउण्ड कायम गरिनेछ।",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7613/live/c686d6b0-f8e9-11f1-a11e-7d1d67700488.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=02afdb071a1b5c61217e8f8ae9423df407544f3a62b2348e4451acf7ff6fd59c",
+      "source_title": "Government to propose mandatory £150 fee on all households to fund BBC",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "995c0b925577e57216f7016c9e54a81c7ebef8fb57e4185806d08b39d616a8fe",
       "created_at": "2026-12-16T06:00:54.985224+00:00",
@@ -2421,22 +2435,6 @@
       "hot": false,
       "headline_ne": "लेक मगाडीका अनेक रङहरू",
       "summary_ne": "दक्षिण केन्यामा रहेको यो अत्यधिक नुनयुक्त तालमा विभिन्न प्रकारका गुलाबी, हरियो र राता रङहरू देखिएका छन्।"
-    },
-    {
-      "id": "912840326aeee50202df6a363a1216fcf24fd05cf117374966f0720f555c2a83",
-      "created_at": "2026-12-15T05:05:35.035027+00:00",
-      "category": "music",
-      "headline": "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
-      "summary": "The president has been trying to fire Register of Copyrights Shira Perlmutter ever since she released a report that supported licensing works for AI training.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/trump-power-name-top-copyright-official-funding-bill/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=912840326aeee50202df6a363a1216fcf24fd05cf117374966f0720f555c2a83",
-      "source_title": "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कङ्ग्रेसको बजेट विधेयकबाट ट्रम्पले पाए शीर्ष अमेरिकी प्रतिलिपि अधिकार अधिकारी नियुक्त गर्ने अधिकार",
-      "summary_ne": "आर्टिफिसियल इन्टेलिजेन्स (AI) प्रशिक्षणका लागि सामग्री लाइसेन्स दिने पक्षमा प्रतिलिपि अधिकार रजिष्ट्रार शिरा पर्लमटरले रिपोर्ट जारी गरेदेखि नै राष्ट्रपतिले उनलाई बर्खास्त गर्ने प्रयास गर्दै आएका थिए।"
     }
   ]
 }
