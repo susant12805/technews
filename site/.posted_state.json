@@ -4518,10 +4518,10 @@
     "dfdc94c1143b225da380569fb3bb1a0a03ae6c21b51027fcd368351c3165e9c7",
     "daa70d208a1cc1636020b50afc4db4908006777820807f71776195489b4e1f57",
     "bf9aa7545996088c7af2e8d54b2ae0a7aecf7f5e8036b7ade5798948c67271c4",
-    "2a5162d426a95f20ff7a830e0b2aee3347ed3a0ad9a538c6a3ea0d38b974dc37"
+    "2a5162d426a95f20ff7a830e0b2aee3347ed3a0ad9a538c6a3ea0d38b974dc37",
+    "4c6f6af70b5ac954e6332ebff2aa07d10bcf79d5f266650c86a0653701272a25"
   ],
   "titles": [
-    "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
     "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
     "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
     "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right Now’",
@@ -4820,7 +4820,8 @@
     "Charli XCX Shortlisted for 2027 Oscars",
     "Naked mole rats can breathe through their skin",
     "Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start",
-    "Snow and ice disrupt air and road links to Humla"
+    "Snow and ice disrupt air and road links to Humla",
+    "Tesco plans grocery deliveries by drone"
   ],
   "daily": {
     "2026-12-16": {
@@ -4829,11 +4830,12 @@
       "nepal": 2,
       "music": 2,
       "gaming": 2,
-      "science": 2
+      "science": 2,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 11
+    "calls": 12
   }
 }

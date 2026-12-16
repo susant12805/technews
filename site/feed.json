@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T00:15:31.200272+00:00",
+  "updated": "2026-12-16T00:20:28.625647+00:00",
   "posts": [
+    {
+      "id": "4c6f6af70b5ac954e6332ebff2aa07d10bcf79d5f266650c86a0653701272a25",
+      "created_at": "2026-12-16T00:20:28.625647+00:00",
+      "category": "business",
+      "headline": "Tesco plans grocery deliveries by drone",
+      "summary": "Supermarket chain Tesco is planning a trial for grocery deliveries using drones. If approved, the trial could become an important step toward the wider use of delivery drones.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4c6f6af70b5ac954e6332ebff2aa07d10bcf79d5f266650c86a0653701272a25",
+      "headline_ne": "टेस्कोले ड्रोनबाट किराना सामान डेलिभरी गर्ने योजना बनाउँदै",
+      "summary_ne": "सुपरमार्केट चेन टेस्कोले ड्रोन प्रयोग गरेर किराना सामान डेलिभरी गर्ने परीक्षणको योजना बनाएको छ। यदि यो स्वीकृत भएमा, परीक्षण डेलिभरी ड्रोनहरूको फराकिलो प्रयोग तर्फको एउटा महत्वपूर्ण कदम बन्न सक्नेछ।",
+      "source_title": "Tesco plans grocery deliveries by drone",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2a5162d426a95f20ff7a830e0b2aee3347ed3a0ad9a538c6a3ea0d38b974dc37",
       "created_at": "2026-12-16T00:15:31.200272+00:00",
@@ -2392,23 +2408,6 @@
       "source_title": "Will the Nvidia scandal help rival chip makers?",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "6737eea7c6306320be507fabb41543afaeee7b9d0fdca2ea61085c13ef75ca7a",
-      "created_at": "2026-12-15T00:00:58.363738+00:00",
-      "category": "gaming",
-      "headline": "The Witcher 4 Fandom Divides Over Rumored Lady Gaga Casting",
-      "summary": "द विचर ४ मा लेडी गागाको सम्भावित आबद्धताको अफवाहलाई लिएर फ्यानहरूबीच अनलाइनमा तीव्र बहस भइरहेको छ। यस विषयले गेमिङ समुदायमा विभिन्न किसिमका प्रतिक्रियाहरू उत्पन्न गराएको छ।",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/the-witcher-4-fandom-is-eating-itself-alive-over-lady-gagas-casting-2001008610",
-      "image": "https://kotaku.com/app/uploads/2026/12/gagaaurelia-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6737eea7c6306320be507fabb41543afaeee7b9d0fdca2ea61085c13ef75ca7a",
-      "source_title": "The Witcher 4 Fandom Is Eating Itself Alive Over Lady Gaga’s Casting",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "द विचर ४ मा लेडी गागाको सम्भावित आबद्धताको अफवाहलाई लिएर फ्यानहरू विभाजित",
-      "summary_ne": "द विचर ४ मा लेडी गागाको सम्भावित आबद्धताको अफवाहलाई लिएर फ्यानहरूबीच अनलाइनमा तीव्र बहस भइरहेको छ। यस विषयले गेमिङ समुदायमा विभिन्न किसिमका प्रतिक्रियाहरू उत्पन्न गराएको छ।",
-      "hot_since": "2026-12-15T09:55:17.734540+00:00"
     }
   ]
 }
