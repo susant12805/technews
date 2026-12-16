@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-16T15:55:41.099137+00:00",
+  "updated": "2026-12-16T16:00:47.538150+00:00",
   "posts": [
+    {
+      "id": "d4f373042a91f24507fa09fefb0d7129719515d54a3ec78e4a40ed177e83d762",
+      "created_at": "2026-12-16T16:00:47.538150+00:00",
+      "category": "science",
+      "headline": "The bold sex experiments that could save blue cheese from oblivion",
+      "summary": "The future of Roquefort, Stilton and similar cheeses is in doubt because their trademark fungus is reluctant to breed. Can fungi sex experiments save the day – and create wonderful new varieties?",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2595796-the-bold-sex-experiments-that-could-save-blue-cheese-from-oblivion/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322667365.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d4f373042a91f24507fa09fefb0d7129719515d54a3ec78e4a40ed177e83d762",
+      "source_title": "The bold sex experiments that could save blue cheese from oblivion",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "87b929cf4c3fc993643a852e28596a3335feabdf796f5a799ec90aa6081343c6",
+      "created_at": "2026-12-16T16:00:47.536712+00:00",
+      "category": "science",
+      "headline": "Superconductor discovered that works at highest temperature yet",
+      "summary": "A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324407163.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=87b929cf4c3fc993643a852e28596a3335feabdf796f5a799ec90aa6081343c6",
+      "source_title": "Superconductor discovered that works at highest temperature yet",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1b15cdfebb47abed1255ccf7502b7f35b3efe12b655d14ac92e1ca13d9bfb3ae",
       "created_at": "2026-12-16T15:55:41.099137+00:00",
@@ -366,8 +394,9 @@
       "headline_ne": "ब्रडवे नाटक 'डाउनस्टेट' जनवरीमा एक महिना अगावै बन्द हुने",
       "summary_ne": "ब्रूस नोरिसको विवादास्पद नाटक 'डाउनस्टेट' निर्धारित मितिभन्दा एक महिनाभन्दा बढी समय अगावै सन् २०२७ जनवरी १० मा अन्तिम मञ्चन हुने भएको छ। नाबालिकहरूविरुद्ध यौन अपराधमा दोषी ठहरिएका पुरुषहरूको समूह गृहसम्बन्धी यस नाटकको अन्तिम प्रदर्शन मिति निर्माताहरू स्कट रुडिन र ब्यारी डिलरले घोषणा गरेका हुन्।",
       "source_title": "Broadway’s Controversial ‘Downstate’ To Close A Month Early In January",
-      "trend": 2,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-16T16:00:35.103388+00:00"
     },
     {
       "id": "b252a38a2ae5174ed055770171351cc466c7062cbb78c2fe5a0c505461edf15a",
@@ -2397,38 +2426,6 @@
       "hot": false,
       "headline_ne": "पब्लिकको नयाँ ट्रेडिङ प्लेटफर्म आर्टिफिसियल इन्टेलिजेन्स (AI) मा आधारित",
       "summary_ne": "डिजिटल ब्रोकर पब्लिकले एआई क्षमताहरू समेटिएको नयाँ ट्रेडिङ प्लेटफर्मका लागि प्रतीक्षा सूची (वेटलिस्ट) खुलाएको छ। पब्लिक प्रो नाम दिइएको यस प्लेटफर्मले व्यापारीहरूलाई सेयर सूचीहरू निकाल्न, ट्रेन्ड सूचकहरू देखाउन र कस्टम ट्रेडिङ तयार गर्न एआई सहायकसँग कुराकानी गर्न अनुमति दिन्छ।"
-    },
-    {
-      "id": "f4b8a89ba0f0bfc532d3ab883e4613a6293d78c5facb5e7b0c1b68ca50f002ff",
-      "created_at": "2026-12-15T16:00:50.648550+00:00",
-      "category": "science",
-      "headline": "How I created a winter feast using the foraging techniques of ancient humans",
-      "summary": "Our ancient ancestors had sophisticated ways of making plants into surprisingly tasty snacks. Benjamin Taub set out to follow in their footsteps",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2599289-how-i-created-a-winter-feast-using-the-foraging-techniques-of-ancient-humans/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/11/SEI_320876444.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f4b8a89ba0f0bfc532d3ab883e4613a6293d78c5facb5e7b0c1b68ca50f002ff",
-      "source_title": "How I created a winter feast using the foraging techniques of ancient humans",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मैले प्राचीन मानवहरूको खोजतलास प्रविधि प्रयोग गरेर कसरी जाडो मौसमको भोज तयार गरें",
-      "summary_ne": "हाम्रा प्राचीन पुर्खाहरूले बिरुवाहरूलाई अचम्म लाग्दो किसिमले स्वादिष्ट खाजा बनाउने जटिल तरिकाहरू जानेका थिए। बेन्जामिन टोब उनीहरूको पदचि पछ्याउन निस्किए।"
-    },
-    {
-      "id": "cd69f02b97fe27c4870b13fb96b5545f1bd505728d77d783b53951c858660b77",
-      "created_at": "2026-12-15T16:00:50.646604+00:00",
-      "category": "science",
-      "headline": "Engineered electromagnetic fields could make objects disappear without a cloak",
-      "summary": "Researchers have found that carefully engineered electromagnetic fields can manipulate light to make objects completely vanish. This approach could potentially make items disappear without the need for a physical cloak.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323528119.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cd69f02b97fe27c4870b13fb96b5545f1bd505728d77d783b53951c858660b77",
-      "headline_ne": "इन्जिनियर गरिएको इलेक्ट्रोम्याग्नेटिक क्षेत्रले वस्तुहरूलाई लुगा विना गायब बनाउन सक्ने",
-      "summary_ne": "शोधकर्ताहरूले सावधानीपूर्वक इन्जिनियर गरिएको इलेक्ट्रोम्याग्नेटिक क्षेत्रले प्रकाशलाई नियन्त्रण गरेर वस्तुहरूलाई पूर्ण रूपमा गायब बनाउन सक्ने पत्ता लगाएका छन्। यस दृष्टिकोणले भौतिक खोल (Cloak) को आवश्यकता बिना वस्तुहरूलाई गायब बनाउन सम्भव बनाउन सक्छ।",
-      "source_title": "Invisibility fields could make objects disappear without a cloak",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

@@ -4713,11 +4713,13 @@
     "4d963f64247b8e4ac2da1fc1690e124ce0ccb8a42e749d1d7ddb0c1d1e8ae4e6",
     "70d72e1642df5c81128c4a79af6ae03d46c0e3744db27bb718d76b3ae08d9627",
     "a59815570c10145905c9f4a37bb33c9b6b452fbd9d3e459add3c5d118b166c73",
-    "1b15cdfebb47abed1255ccf7502b7f35b3efe12b655d14ac92e1ca13d9bfb3ae"
+    "1b15cdfebb47abed1255ccf7502b7f35b3efe12b655d14ac92e1ca13d9bfb3ae",
+    "acb9b6339557151685e163d49b6bfd65d4a647a2d174ea340a74b964ade29a4d",
+    "87b929cf4c3fc993643a852e28596a3335feabdf796f5a799ec90aa6081343c6",
+    "d4f373042a91f24507fa09fefb0d7129719515d54a3ec78e4a40ed177e83d762",
+    "b3a0b9145b14cc87536a218f2c328030d89f3b00e7cdff0a9cc38f3413b5ec86"
   ],
   "titles": [
-    "Rosie O’Donnell Returns to U.S. After Ireland Move Over Trump’s Election: ‘I’m Back and I’m Staying’",
-    "Star Wars: KOTOR Remake ‘Adding a Little Bit’ That Fans Have Been ‘Speculating’ Over for Years",
     "OpenAI reveals mathematical proof that was thought to be decades away",
     "Earth, Wind & Fire Announce Summer 2027 US Tour",
     "Trade wars, real wars and the economics of the G20",
@@ -5015,7 +5017,9 @@
     "007 First Light Is Now Free For Amazon Prime Users, If You Can Remember Luna Exists",
     "Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid",
     "Government recommends career diplomats as ambassadors to nine countries",
-    "Ramp’s valuation nearly doubles in six months with $3B raise"
+    "Ramp’s valuation nearly doubles in six months with $3B raise",
+    "Superconductor discovered that works at highest temperature yet",
+    "The bold sex experiments that could save blue cheese from oblivion"
   ],
   "daily": {
     "2026-12-16": {
@@ -5024,13 +5028,13 @@
       "nepal": 15,
       "music": 15,
       "gaming": 15,
-      "science": 11,
+      "science": 13,
       "business": 9,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 141
+    "calls": 142
   }
 }
