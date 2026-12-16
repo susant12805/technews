@@ -125,7 +125,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=a54ad5c841e0af279add8055276dc45d150d336075ae9574f16e477d1fbd692b",
       "source_title": "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "जेनसेन हुआङका थप प्रेमसम्बन्ध बाहिरिएपछि एनभिडियाको सेयर मूल्यमा थप भारी गिरावट",
+      "summary_ne": "चिप निर्माता कम्पनीको सेयर १८ महिनायताकै सबैभन्दा низ low (तल्लो) बिन्दुमा पुगेको छ र यसमा थप गिरावट आउने अपेक्षा गरिएको छ।"
     },
     {
       "id": "7cbe778296143b402597e28a331327410b6b0c6a6d191258e72aa09572a01614",
@@ -527,10 +529,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Sara-Bareilles-donates-mental-health-orgs.jpg?w=1600&h=900&crop=1",
       "post_url": "https://tech.susantgyawali.com.np/?slug=05aa17b811cccda7f46507c97ffe8df33db14149f42281d2aeceec00a066c71d",
       "source_title": "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
-      "trend": 0,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "गायिका सारा ब्यारेलिसले आफ्नो टुरबाट १० लाख डलर मानसिक स्वास्थ्य संस्थालाई सहयोग गरिन्",
-      "summary_ne": "युवाहरूमा मानसिक स्वास्थ्यसम्बन्धी स्रोत र साधन पुर्‍याउन सहयोग गर्ने उद्देश्यले गायिकाको 'गुड ग्रिफ' टुरले नेसनल एलायन्स अन मेन्टल इलनेस र द जेड फाउन्डेसनसँग सहकार्य गरेको थियो।"
+      "summary_ne": "युवाहरूमा मानसिक स्वास्थ्यसम्बन्धी स्रोत र साधन पुर्‍याउन सहयोग गर्ने उद्देश्यले गायिकाको 'गुड ग्रिफ' टुरले नेसनल एलायन्स अन मेन्टल इलनेस र द जेड फाउन्डेसनसँग सहकार्य गरेको थियो।",
+      "hot_since": "2026-12-16T14:30:36.671600+00:00"
     },
     {
       "id": "03e91806a79e3338a6fd34dcd7a08860a8f4de68b84ab4c17336f19cdf7d5e81",
