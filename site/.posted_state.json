@@ -4574,13 +4574,13 @@
     "646976d188be3a592cad4280a9329f5e748463a32dac77a91cfeffdd33cac9ec",
     "995c0b925577e57216f7016c9e54a81c7ebef8fb57e4185806d08b39d616a8fe",
     "02afdb071a1b5c61217e8f8ae9423df407544f3a62b2348e4451acf7ff6fd59c",
-    "0cb8eb9acf1bd6538dc1911abd472c9e2468524d1f1e622e23e96ea1a3920bb0"
+    "0cb8eb9acf1bd6538dc1911abd472c9e2468524d1f1e622e23e96ea1a3920bb0",
+    "8ab516f96116d6c5c829b54f6f16dac4e0216770bffc47d1040fc4334553f10a",
+    "b7e89015a21fcb563d53f3541614ae1512e1dfbb79f59183e575eab6d3961e7e",
+    "26fc1360b64a46b4713085740d6e79cf2d3a5e563de6b64bd1a7893256e528b9",
+    "a76975cf3e89d9c2c04f1d0d8fbac6952c09aad7b1ef87a1e3a265a3ded556a2"
   ],
   "titles": [
-    "I’m leaving Canonical and planning to support open source software in Namibia",
-    "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
-    "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional”",
-    "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
     "Young viewers are losing interest in AI-made content",
     "Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music",
     "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
@@ -4876,15 +4876,19 @@
     "Avengers: Doomsday Is The Worst-Reviewed Avengers Movie By A Lot",
     "Aqua Satellite Eyes Punjab Fires",
     "The key questions Lutnick could face over Nvidia scandal",
-    "Government to propose mandatory £150 fee on all households to fund BBC"
+    "Government to propose mandatory £150 fee on all households to fund BBC",
+    "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
+    "Deputy Speaker Thakur pledges dowry-free wedding at Janakpur’s Bibaha Mandap",
+    "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
+    "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 6,
+      "entertainment": 7,
       "tech": 5,
-      "nepal": 6,
-      "music": 6,
-      "gaming": 6,
+      "nepal": 7,
+      "music": 7,
+      "gaming": 7,
       "science": 4,
       "business": 3,
       "ai": 1
@@ -4892,6 +4896,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 60
+    "calls": 61
   }
 }
