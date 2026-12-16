@@ -4630,13 +4630,18 @@
     "a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a",
     "0a60c9a8ded3292018bfc872db3d0451c7927294038f2b8ea6e09494bf715616",
     "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
-    "22acd1c47e7cb3842dd305ab81d880266d742e2e70dedb0d97de7144672caf1b"
+    "22acd1c47e7cb3842dd305ab81d880266d742e2e70dedb0d97de7144672caf1b",
+    "44f7f77c2591f35bed97f7898c100b7f66624f1f040cdcd8e04fceddd72692f1",
+    "aa617e6660807202a8d37a46ad8ae98dc9e4b348e0228c0aa466ed022008e16c",
+    "e167205185ed5c839d21f28583a82d7eb8ea69e4b80eb2ab1f214ccae8d0aa5e",
+    "cb0b27d38bb0da40867290d916f199eb29f3e9ce6e57650d1863413b46667423",
+    "09426bfcd9d1eb15a6d3b082c858693b64cfe036e26e1c29268002f85900a1a0",
+    "6afb84f4b97af19395248d7c26b825023ec33fda1211ec58d413b9921676df14",
+    "605795f1155874e2f0a47d19d7977af363496d042cefccd0f3c21b714a1bce73",
+    "047dc878317aa3c7b3a6b5f39f57b25353c4d86e450fb660aaf23aabf87e9065",
+    "67def46da1fa216e729654b76a06b5a57170ee0279f0819dc76969356e3e6d78"
   ],
   "titles": [
-    "Nepal beats Canada by five wickets",
-    "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history",
-    "Bel Powley: HBO’s ‘Harry Potter’ Series Shows Petunia Dursley’s Secret Love For Young Wizard",
-    "Doctors are getting paid $500 an hour to create AI clones of themselves",
     "What the maths problems AI can’t solve reveal about the limits of knowledge",
     "Xbox walks back profanity suspensions over GTA 6 achievement",
     "Tanahun bus accident death toll rises to five",
@@ -4932,15 +4937,19 @@
     "Heat therapy has become the hot new thing for a healthy life",
     "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
     "How Deutsche Telekom turns conversation into connection",
-    "The real reason you argue with the people you love the most"
+    "The real reason you argue with the people you love the most",
+    "Berlin Film Festival To Fete Gus Van Sant With Honorary Golden Bear",
+    "Government increases sugarcane and milk prices",
+    "How Magic: The Gathering's Mirage Block Tutors Changed the Game Forever",
+    "‘The Voice’ Winner Joe Henley & Coach Riley Green Share Their Future Plans — Plus Why Green Had to Give Him a ‘Kick in the Butt’"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 10,
+      "entertainment": 11,
       "tech": 7,
-      "nepal": 10,
-      "music": 10,
-      "gaming": 10,
+      "nepal": 11,
+      "music": 11,
+      "gaming": 11,
       "science": 7,
       "business": 6,
       "ai": 2
@@ -4948,6 +4957,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 100
+    "calls": 101
   }
 }
