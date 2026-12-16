@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-16T08:00:43.468893+00:00",
+  "updated": "2026-12-16T08:15:29.693558+00:00",
   "posts": [
+    {
+      "id": "bd9ab6075ca301a7f07302b61c45a62ca950db7c3b947db4dd1df4202535b338",
+      "created_at": "2026-12-16T08:15:29.693558+00:00",
+      "category": "business",
+      "headline": "UK Inflation Rate Holds Steady at 3.6%",
+      "summary": "The UK inflation rate remains at 3.6%. Rising oil prices driven by the conflict in the Middle East have contributed to these higher prices.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bd9ab6075ca301a7f07302b61c45a62ca950db7c3b947db4dd1df4202535b338",
+      "headline_ne": "बेलायतको मुद्रास्फीति दर ३.६ प्रतिशतमा स्थिर",
+      "summary_ne": "बेलायतको मुद्रास्फीति दर ३.६ प्रतिशत कायम रहेको छ। मध्यपूर्वको द्वन्द्वका कारण यस वर्ष तेलको मूल्यमा वृद्धि भएको छ, जसले गर्दा मूल्यवृद्धि हुन पुगेको हो।",
+      "source_title": "UK inflation rate remains at 3.6%",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-16T08:15:29.693558+00:00"
+    },
     {
       "id": "86cbd3c567bc0643131f571fb5c822ea50125a28ec0d7ef0ee2112279e06af2a",
       "created_at": "2026-12-16T08:00:43.468893+00:00",
@@ -2424,22 +2441,6 @@
       "hot": false,
       "headline_ne": "तीन वर्षभन्दा बढी समयमा पहिलो पटक तलब वृद्धिको तुलनामा मूल्यवृद्धि बढी",
       "summary_ne": "अक्टोबरसम्मको तीन महिनामा नियमित आम्दानीको वृद्धिदर घटेर ३.४ प्रतिशतमा सीमित भएको छ र मुद्रास्फीतिलाई ध्यानमा राख्दा यसमा कुनै परिवर्तन आएको छैन।"
-    },
-    {
-      "id": "87baf7cebfb8c8e18a0ea43c6a14c32d7f85bedf2ac1c3fb80d3ab30c79bacf1",
-      "created_at": "2026-12-15T07:25:25.508518+00:00",
-      "category": "music",
-      "headline": "Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist",
-      "summary": "Our weekly playlist highlights songs that our writers, editors, and contributors are listening to on repeat",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/oklou-mike-and-more-this-weeks-pitchfork-selects-playlist/",
-      "image": "https://media.pitchfork.com/photos/6b2028b32a044feee2cc3592/master/pass/P4K26-1214_Selects_2x1.gif",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=87baf7cebfb8c8e18a0ea43c6a14c32d7f85bedf2ac1c3fb80d3ab30c79bacf1",
-      "source_title": "Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ओक्लु, माइक र अन्य कलाकारहरू: यो साताको पिचर्स सेलेक्ट्स प्लेलिस्ट",
-      "summary_ne": "हाम्रो साप्ताहिक प्लेलिस्टमा हाम्रा लेखकहरू, सम्पादकहरू र योगदानकर्ताहरूले बारम्बार सुगिरहेका गीतहरू समेटिएका छन्।"
     }
   ]
 }

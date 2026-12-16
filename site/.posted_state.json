@@ -4605,10 +4605,11 @@
     "34a3f01b38595e2710f253c5bae910bdb079ea797fda213f6490033824dcba70",
     "84ae6ac9d4f2e396b8b0bb930aeb65ffa7bd0ee265945e93a856937b80166455",
     "bfe25d87498a05b9c6ce61410e724b6c75d00070ae5fa890269ad89dc38a49ff",
-    "5269d56524d05f868653fd121b46cedd5334e317c54fe99c8ec878d41129ae42"
+    "5269d56524d05f868653fd121b46cedd5334e317c54fe99c8ec878d41129ae42",
+    "bd9ab6075ca301a7f07302b61c45a62ca950db7c3b947db4dd1df4202535b338",
+    "1339d007df05eab4dbf223177cd40760b88dd3f1c6802918dea9c08932504b98"
   ],
   "titles": [
-    "Record Heat in California’s Coastal Waters",
     "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
     "Meta’s Instagram, Facebook, WhatsApp down for thousands of users",
     "Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month",
@@ -4907,7 +4908,8 @@
     "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
     "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux",
     "AI was cheap until we couldn't work without it",
-    "AI has completely turned mathematics on its head"
+    "AI has completely turned mathematics on its head",
+    "UK inflation rate remains at 3.6%"
   ],
   "daily": {
     "2026-12-16": {
@@ -4917,12 +4919,12 @@
       "music": 8,
       "gaming": 8,
       "science": 5,
-      "business": 4,
+      "business": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 77
+    "calls": 78
   }
 }
