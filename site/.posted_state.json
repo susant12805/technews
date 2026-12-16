@@ -4502,14 +4502,17 @@
     "6afd54ea32123c1403cf7c21e95f8bd2b61d7d138a7e32fc1c37844803e35923",
     "10e5102cbbcce1bf147849325db67bf129e38410eef5ae0301ce0f0f17627db0",
     "806193fe1593be8790f2c270d65d8a55deb3dcfeace3996600502072face6007",
-    "210921403214c304211690420adda20d180ce86efd664a3cf4d14fd2d6951666"
+    "210921403214c304211690420adda20d180ce86efd664a3cf4d14fd2d6951666",
+    "8b26c106bb87844cfabee5218860c734a1501255fe08f7ef705ebeef4c10d884",
+    "8d1fed3932c9ecf6a18b4c395f01b42e6a52c455ddadadd600651d7e75dd4b43",
+    "aac0e6565cdfb04ab0860617c0fe7e73f653291589967b25235b0a0c2adbdd28",
+    "556618741fa346a573fa64b2f793a95f5070e84541dc436bec3d9e3044b0b5d9",
+    "a5aaa3e03fcc468302557abf5d1b3abaddaaf5b3a897d32f43206b6bf15eed0b",
+    "3c9b8932ceaf9875723639f5eb9853e304c6f8e221890e76b4a445289a200906",
+    "90264d8b01216c79ec94045e0d0b4d7c0197cde6a9b8afc476a5f80aa377721b",
+    "e44f70779c516bd0a00438aa0c5f267334f5eb5727ee750adace6127ec5b953f"
   ],
   "titles": [
-    "NEA extends 33 kV transmission line in Upper Mustang",
-    "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
-    "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-    "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
-    "Post Malone's Weird Card Game Announcement Actually Makes A Lot Of Sense",
     "22 arrested with drugs across the country",
     "Gerry Roslie, Singer of Garage Rock Dynamos and Punk Forebears The Sonics, Dies at 82",
     "The Killers Guitarist’s Wife Details Jumping From Window to Escape Burglars With Baby: ‘Our Little Girl Is Safe’",
@@ -4804,22 +4807,24 @@
     "Shivnath and Thori top provincial local governance rankings",
     "OpenPilot 1.0",
     "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-    "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+    "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "‘Galileo’ Musical to Close After Five Weeks on Broadway",
+    "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+    "Nepal receives Rs 847.55 billion in remittances in four months",
+    "Avengers: Doomsday Is an Epic Bummer: Review",
+    "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty"
   ],
   "daily": {
-    "2026-12-15": {
-      "entertainment": 20,
-      "music": 20,
-      "nepal": 20,
-      "gaming": 20,
-      "business": 10,
-      "ai": 17,
-      "tech": 20,
-      "science": 14
+    "2026-12-16": {
+      "entertainment": 1,
+      "tech": 1,
+      "nepal": 1,
+      "music": 1,
+      "gaming": 1
     }
   },
   "llm": {
-    "date": "2026-12-15",
-    "calls": 200
+    "date": "2026-12-16",
+    "calls": 8
   }
 }
