@@ -4609,13 +4609,14 @@
     "bd9ab6075ca301a7f07302b61c45a62ca950db7c3b947db4dd1df4202535b338",
     "1339d007df05eab4dbf223177cd40760b88dd3f1c6802918dea9c08932504b98",
     "d4234c86c503b0a2b5df6e874b8f3bc6cef80c6dd354d890f19bde3efb6b6018",
-    "3d0167bbff2c8ad5b339b6b0a06a0602d73873bf2bf824649bef7dbaf61bb05c"
+    "3d0167bbff2c8ad5b339b6b0a06a0602d73873bf2bf824649bef7dbaf61bb05c",
+    "48c139a6cb5f0d7173e64d5c982c079e0e02cfc0e59066457d173d0bc625c8be",
+    "622a56d7e6a327668713163d2a2c873b2274a4bdd2bd4fe39407ff943101913e",
+    "3556559756d46d550940759193db5f96032a065e1e8ae3c5702590f5fb82b011",
+    "f7dee8adbd319b06660ac7d711d20cf62dbd2bb689307a241b1c7fd89a78875f",
+    "df7535d3313f4ed38afaa5c67bdf5f32d9aa809c82d6474be81eb74c59511941"
   ],
   "titles": [
-    "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
-    "Meta’s Instagram, Facebook, WhatsApp down for thousands of users",
-    "Joe Carnahan Used AI to Help Him Write ‘Bad Boys 5’ in Less Than a Month",
-    "Pokémon Horizons Officially Returns to Netflix in 2027",
     "Could liquid flow batteries solve the energy storage crunch?",
     "Deuba faction to pursue legal and political battle for Nepali Congress’ official status",
     "BBC Won’t Be Funded By “Netflix Tax,” Says Andy Burnham",
@@ -4911,15 +4912,19 @@
     "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux",
     "AI was cheap until we couldn't work without it",
     "AI has completely turned mathematics on its head",
-    "UK inflation rate remains at 3.6%"
+    "UK inflation rate remains at 3.6%",
+    "IPPAN welcomes government decision to extend RCOD for under-construction projects",
+    "‘Harry Potter’ Star Lox Pratt On Draco Malfoy’s Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World",
+    "The State Of Xbox And Game Pass In 2026",
+    "Phoebe Bridgers Releases 57 Minutes of ‘Lost Demos’"
   ],
   "daily": {
     "2026-12-16": {
-      "entertainment": 8,
+      "entertainment": 9,
       "tech": 6,
-      "nepal": 8,
-      "music": 8,
-      "gaming": 8,
+      "nepal": 9,
+      "music": 9,
+      "gaming": 9,
       "science": 5,
       "business": 5,
       "ai": 1
@@ -4927,6 +4932,6 @@
   },
   "llm": {
     "date": "2026-12-16",
-    "calls": 80
+    "calls": 81
   }
 }
