@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T22:05:28.470529+00:00",
+  "updated": "2026-12-16T23:35:23.951402+00:00",
   "posts": [
+    {
+      "id": "c9101f850368567872bb3ceafeeb3f1dc666ae33302b2a738dfd3f9b8174af50",
+      "created_at": "2026-12-16T23:35:23.951402+00:00",
+      "category": "business",
+      "headline": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/088e/live/22f01170-f97e-11f1-be5f-ddde268a644a.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c9101f850368567872bb3ceafeeb3f1dc666ae33302b2a738dfd3f9b8174af50",
+      "source_title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3c21eefd68205009f49cf14dfea544f5a73b906959f1c7115c0f7da2f3e7e197",
       "created_at": "2026-12-16T22:05:28.470529+00:00",
@@ -2407,23 +2421,6 @@
       "hot_since": "2026-12-16T00:01:01.140494+00:00",
       "headline_ne": "ब्रोडवे रक म्युजिकल 'गालिलियो' पाँच हप्तामै बन्द हुँदै",
       "summary_ne": "खगोलविद्‌बारेको रक म्युजिकल नाटक 'गालिलियो' ब्रोडवेमा छोटो अवधिमै बन्द हुने भएको छ। नोभेम्बर १० मा पूर्वावलोकन सुरु भएको र डिसेम्बर ६ मा मञ्चन खुलाइएको यो शो जनवरी १० मा शुबर्ट थिएटरमा २६ वटा पूर्वावलोकन र ४१ नियमित प्रदर्शनपछि बन्द हुनेछ।"
-    },
-    {
-      "id": "210921403214c304211690420adda20d180ce86efd664a3cf4d14fd2d6951666",
-      "created_at": "2026-12-15T23:50:24.517882+00:00",
-      "category": "ai",
-      "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=210921403214c304211690420adda20d180ce86efd664a3cf4d14fd2d6951666",
-      "source_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "अलस्टेटले अन्ततः स्वीकार गर्‍यो— ठूलो प्राविधिक अवरोध एआई-संचालित साइबर आक्रमणका कारण भएको हो",
-      "summary_ne": "बीमा क्षेत्रको यो दिग्गज कम्पनीले घटनाको दायरा र प्रभावबारे अझै अनुसन्धान भइरहेको बताएको छ, तर यसबाट ठूलो वित्तीय असर नपर्ने दाबी गरेको छ।",
-      "hot_since": "2026-12-16T01:45:25.730951+00:00"
     }
   ]
 }
