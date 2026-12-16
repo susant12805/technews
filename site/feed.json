@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T16:45:30.213215+00:00",
+  "updated": "2026-12-16T17:01:26.288493+00:00",
   "posts": [
+    {
+      "id": "7e1ae5dbca1fab4131be6798b8bfb552d79249b980934d51ac2d6335db1f028f",
+      "created_at": "2026-12-16T17:01:26.288493+00:00",
+      "category": "science",
+      "headline": "OSIRIS-APEX Sees Earth from a Distance",
+      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7e1ae5dbca1fab4131be6798b8bfb552d79249b980934d51ac2d6335db1f028f",
+      "source_title": "OSIRIS-APEX Sees Earth from a Distance",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e69c37f4571d6d6210a610f9b75b0b051f7365e1f51c6e48de9f2dc129c68811",
       "created_at": "2026-12-16T16:45:30.213215+00:00",
@@ -2421,23 +2435,6 @@
       "source_title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "22162d103fd5b520d582fe3ec7088876b7ebfe74ffbde9d42b8ecb10f5241b5f",
-      "created_at": "2026-12-15T16:30:47.894780+00:00",
-      "category": "tech",
-      "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=22162d103fd5b520d582fe3ec7088876b7ebfe74ffbde9d42b8ecb10f5241b5f",
-      "source_title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "माइक्रोसफ्टका पूर्व कार्यकारी जो बेल्चियोर नयाँ एआई एपसहित फिर्ता",
-      "summary_ne": "बजारमा नयाँ एआई च्याट एप आएको छ — तर यसले च्याटजीपीटी, क्लाउड, कोपाइलट वा जेमिनीलाई पूर्ण रूपमा विस्थापित गर्ने प्रयास गरिरहेको छैन। यसको सट्टा, माइक्रोसफ्टका पूर्व कार्यकारी जो बेल्चियोर र उनका छोरा अलेक्जेन्डरद्वारा विकसित गरिएको 'गालिलियो' नामक प्रयोगात्मक एपले विभिन्न प्लेटफर्महरूमा छरिएका च्याटहरूलाई जोड्ने लक्ष्य राखेको छ।",
-      "hot_since": "2026-12-15T18:15:20.911938+00:00"
     }
   ]
 }
