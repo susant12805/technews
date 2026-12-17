@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T15:50:37.234597+00:00",
+  "updated": "2026-12-17T16:35:32.289499+00:00",
   "posts": [
+    {
+      "id": "70d5ea88ccbce60799ac677f22ca743b9c4c1962c8eed2944841265d0ff7df38",
+      "created_at": "2026-12-17T16:35:32.289499+00:00",
+      "category": "business",
+      "headline": "US Lawmakers Vote to Ban Chinese EV Sales Until 2042",
+      "summary": "US lawmakers have voted to ban the sale of Chinese electric vehicles until 2042. The measure is largely symbolic because Chinese cars are already effectively blocked in the US by high tariffs.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=70d5ea88ccbce60799ac677f22ca743b9c4c1962c8eed2944841265d0ff7df38",
+      "headline_ne": "अमेरिकी सांसदहरूद्वारा सन् २०४२ सम्म चिनियाँ इभी बिक्रीमा प्रतिबन्ध लगाउने पक्षमा मतदान",
+      "summary_ne": "अमेरिकी सांसदहरूले सन् २०४२ सम्म चिनियाँ इलेक्ट्रिक सवारी साधनको बिक्रीमा प्रतिबन्ध लगाउने पक्षमा मतदान गरेका छन्। उच्च भन्सार शुल्कका कारण अमेरिकामा चिनियाँ कारहरू पहिले नै प्रतिबन्धित रहेकाले यो कदम धेरै हदसम्म प्रतीकात्मक मात्र रहेको छ।",
+      "source_title": "US lawmakers vote to ban Chinese EV sales until 2042",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5fecc9d7a6dd8665369bab5976cda8bf285195ed3e5436c28facdb8d4261b3a2",
       "created_at": "2026-12-17T15:50:37.234597+00:00",
@@ -2418,23 +2434,6 @@
       "hot_since": "2026-12-16T16:20:22.111252+00:00",
       "headline_ne": "सरकारले नौ देशका लागि करिअर डिप्लोम्याटहरूलाई राजदूतमा सिफारिस गर्यो",
       "summary_ne": "रिक्त रहेका १२ वटा कूटनीतिक पदहरू पूर्ति गर्ने क्रममा सरकारले परराष्ट्र मन्त्रालयका कार्यरत सहसचिवहरूलाई नै नौ जना राजदूतको रूपमा सिफारिस गरेको छ।"
-    },
-    {
-      "id": "7461a607f6722ecc7f3675284f5ca645475e25183a8124d4b6bfee7096b736d0",
-      "created_at": "2026-12-16T15:50:32.571077+00:00",
-      "category": "music",
-      "headline": "Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid",
-      "summary": "The star's reps say she believed the sample was fully cleared and that she is now \"urging all parties to resolve the matter promptly.\"",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/doechii-managers-respond-gotye-anxiety-sample-lawsuit/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7461a607f6722ecc7f3675284f5ca645475e25183a8124d4b6bfee7096b736d0",
-      "source_title": "Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "डोइचीका म्यानेजरहरूको ‘एन्जाइटी’ को स्याम्पल मुद्दामा प्रतिक्रिया: उनले गोन्टिएले पैसा पाइसकेका छन् भन्ने सोचेकी थिइन्",
-      "summary_ne": "गायिकाका प्रतिनिधिहरूले उनले स्याम्पलको अनुमति पूर्ण रूपमा लिइएको ठानेको र हाल उनी \"सबै पक्षलाई यो विषय तुरुन्तै हल गर्न आग्रह गरिरहेकी\" बताएका छन्।",
-      "hot_since": "2026-12-16T17:20:22.626948+00:00"
     }
   ]
 }

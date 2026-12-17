@@ -1,7 +1,5 @@
 {
   "seen": [
-    "ba1c103ca835489ec427bf2ab3a8f841856253852fbffdb2aa0f38ada44f7c29",
-    "803caca24be411c4bc4227c66620a23108f1168d9889f7de2d5a194d8591d052",
     "b105a0ab179842e2f9a4a884b9a2d9241d9c72f61944e93d1bbc70cd47641691",
     "39e6d222855e39199045f5b2ed537d29159c32f0f6c29bb841fb52211e3c98fd",
     "e21241e915158416f6a8cac315584b020169de9c0446c5e0be25732862b2502c",
@@ -4999,10 +4997,11 @@
     "4406455244c248dcd2821cb0922636bab0eb8a6bea21cc6bf0be9a6b6902b0c9",
     "078939afa87c1f7d8d2d3d8e0ec8b6ddfd74e21c2c066c81f98cd8f29469832d",
     "543535fb873975566e5fc49ac60f13fdc4ca7d25fc70cf46b81a68ad1c48937d",
-    "a2827feb926015b2b95bc270b667404024b4a74c351f8c7eeee62a0ed831e2f5"
+    "a2827feb926015b2b95bc270b667404024b4a74c351f8c7eeee62a0ed831e2f5",
+    "056f1a8dee784f4b7709a0524540d54d7fe9d232fbef643ab12ae910cf20e20c",
+    "70d5ea88ccbce60799ac677f22ca743b9c4c1962c8eed2944841265d0ff7df38"
   ],
   "titles": [
-    "\"It won't be the last we hear of this\" - As we await a verdict in Rockstar's landmark employment tribunal, we ask what happens next",
     "PM Balen calls Cabinet meeting for Wednesday",
     "Multimedia: NASA Finds New Structures at Solar System’s Edge",
     "Invisibility fields could make objects disappear without a cloak",
@@ -5301,7 +5300,8 @@
     "‘Nocturne’ Renewed for Season 2 at Apple TV",
     "RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards",
     "Court refuses to remand Congress leader Khatiwada",
-    "Signal’s Meredith Whittaker warns AI could end private messaging within two years"
+    "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "US lawmakers vote to ban Chinese EV sales until 2042"
   ],
   "daily": {
     "2026-12-17": {
@@ -5311,12 +5311,12 @@
       "gaming": 15,
       "music": 15,
       "science": 11,
-      "business": 7,
+      "business": 8,
       "ai": 7
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 146
+    "calls": 147
   }
 }
