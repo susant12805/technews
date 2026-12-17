@@ -1,8 +1,5 @@
 {
   "seen": [
-    "e16e713610f424c8a4a50c3c5eb9f39c255f4c1279b7d46fc17458d1fc33d229",
-    "84120723f1ed7c327820b0e33023d17df04bb68d84ec0a31a8f552332cc1389d",
-    "5e246c9f10a09020c5d643f4e2f2bf0889c3658049df812929c0794aa712ba86",
     "4dd76c423be826d892e213d2ad00514f6a798311b77a6471231b270b070c43ac",
     "ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a",
     "d86ce54d3e7ddeb8dd3a9e56a4391c7828eba21fe0897e3989b63c413b0b8f43",
@@ -4999,10 +4996,12 @@
     "4aaed8eb8a9ab407acebe964476b1567bf5c60a91e36fb57e80c22da7c8fe4c6",
     "fd7558825f9c0b5c8ba3ff97eef8e02fa075621516382cf20739d234fb018763",
     "63d8af9cb5af2e2712dac40142ad89032eb245e3bd9f13577c85184236ced2dc",
-    "8b76c9ab02743720f7e0536c9bce46e5125797b7194237afef5b140eccb8a652"
+    "8b76c9ab02743720f7e0536c9bce46e5125797b7194237afef5b140eccb8a652",
+    "711b25c9a04c07f186ac564b98a247b7817554acc382ba7dff328c4105ffcf4b",
+    "bf306c7db5eef4ee4999633f90dc2c34f1a4a7cf057b78efc9891e22b9a2fea2",
+    "dd38816902b8d637c512b683f20182a0b748426b2e35b07eea24379047cf6ed3"
   ],
   "titles": [
-    "GTA 6's Out of Control Mods Have Pirates Feeling Smug",
     "“We Cannot Say Goodbye to Each Other”: Casey McQuiston Returns to ‘Red, White & Royal Blue’ With a Novella and Sequel Film",
     "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
     "AI is getting smarter — and better at hiding what it’s up to",
@@ -5301,12 +5300,13 @@
     "Nepali peacekeepers in the line of fire",
     "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
     "Small pipes could be a big business—if Autofac can automate it",
-    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break"
   ],
   "daily": {
     "2026-12-17": {
       "nepal": 18,
-      "entertainment": 18,
+      "entertainment": 19,
       "tech": 18,
       "gaming": 18,
       "music": 18,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 173
+    "calls": 174
   }
 }
