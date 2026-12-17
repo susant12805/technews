@@ -4968,14 +4968,15 @@
     "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
     "71d8d5b82cf1fe5518c299bfae030043512c15f4be182c1b895e32fb991b36bf",
     "fd09d9929472d770fb3d738c479010d2e603aeba887a2adae61321b822d1cf4f",
-    "ceeb92ba7d29ac1236686ecf519bd493d238101f863a0c203f221a66ca1b6416"
+    "ceeb92ba7d29ac1236686ecf519bd493d238101f863a0c203f221a66ca1b6416",
+    "c37429b532240ed4a0d5ef2d42c1f47c49446b242dcade0c52b9b3274e4ee5e1",
+    "b12f00ad872fe6896d3640b2625bf7db70804d7efb7e87f9b3444576b0e207ec",
+    "ec59c0057aa1fbebcdf8fe333c6cf3305dc582432729cf3a0dc1109af8105b92",
+    "eb9f5a6b80b5d8f5163363d5a743900d46d20898ab6158cef1cc49e7a441e0fc",
+    "ae3d9de5f0b57572b28fbd1614ae14076c42969bec3a07103e7601b376d4b378",
+    "e109c121be508c3d66e1fd95b62775aa69546d7df7256c37ff200a1db73a26db"
   ],
   "titles": [
-    "‘Line of Duty’ to End With Season 7",
-    "First Avengers: Doomsday Reactions Are In, and the Verdict Is Mixed",
-    "Finance Committee directs EPF to submit future action plan within a week",
-    "DMA’S Named Most-Played Artist on Australia’s Triple J in 2026",
-    "Fujifilm issues warning as vibe-coded firmware goes viral",
     "First major redesign of euro banknotes revealed",
     "In 2026, AI entertainment was still too sloppy for its own good",
     "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
@@ -5270,22 +5271,27 @@
     "Daddy Yankee Pays Tribute to His Family in ‘Rosa Live’ Music Video",
     "Explosive volcano may have caused ancient AMOC shutdown",
     "PerfectTed is making AI everyone’s advantage",
-    "How Trump's tariffs are reshaping the Irish whiskey sales market"
+    "How Trump's tariffs are reshaping the Irish whiskey sales market",
+    "Nepal’s peacekeepers’ death toll reaches 78 after four soldiers killed in Syria",
+    "Jimmy Kimmel Thanks Trump for ABC Show Renewal: ‘Without You, I Would Be at Home Enjoying My Life’",
+    "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
+    "These 10 charts show what changed in AI in 2026",
+    "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 9,
-      "entertainment": 9,
+      "nepal": 10,
+      "entertainment": 10,
       "tech": 8,
-      "gaming": 9,
-      "music": 9,
+      "gaming": 10,
+      "music": 10,
       "science": 9,
       "business": 4,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 90
+    "calls": 91
   }
 }
