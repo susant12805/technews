@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T00:00:51.935257+00:00",
+  "updated": "2026-12-17T00:10:30.093013+00:00",
   "posts": [
+    {
+      "id": "4f21fcb6ccbf1a8d4dbce380ab920cb6652855ceaaaee1df869a7cfc09261159",
+      "created_at": "2026-12-17T00:10:30.093013+00:00",
+      "category": "business",
+      "headline": "Interest rate vote on knife-edge ahead of decision",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48d9/live/09b95f80-f966-11f1-aa4a-73337801dd7a.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4f21fcb6ccbf1a8d4dbce380ab920cb6652855ceaaaee1df869a7cfc09261159",
+      "source_title": "Interest rate vote on knife-edge ahead of decision",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a285b101b45ed7b0474f3b311eaef8f37f6d2599483a929c4a5c050004950187",
       "created_at": "2026-12-17T00:00:51.935257+00:00",
@@ -2409,23 +2423,6 @@
       "hot_since": "2026-12-16T00:15:30.040734+00:00",
       "headline_ne": "एलएलएम युगमा गो (Go) का योगदानहरू",
       "summary_ne": "https://go.dev/blog/llm-era र https://news.ycombinator.com/item?id=50905666"
-    },
-    {
-      "id": "5bded3cfbffa0975192061d301d656ee5f892229c599fb319ce13e8fa75d31cb",
-      "created_at": "2026-12-16T00:15:29.928958+00:00",
-      "category": "gaming",
-      "headline": "The Legend Of Zelda: Ocarina Of Time Remake One Month Later",
-      "summary": "Read the full story at Kotaku.",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432",
-      "image": "https://kotaku.com/app/uploads/2026/10/NS2_TheLegendofZeldaOcarinaofTime_scrn_02-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5bded3cfbffa0975192061d301d656ee5f892229c599fb319ce13e8fa75d31cb",
-      "headline_ne": "द लेजेन्ड अफ जेल्डा: ओकारिना अफ टाइम रिमेक आएको एक महिना भयो",
-      "summary_ne": "द लेजेन्ड अफ जेल्डा: ओकारिना अफ टाइम रिमेक आएको एक महिना भयो। समय निरन्तर अगाडि बढिरहेको छ।",
-      "source_title": "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-16T00:15:29.928958+00:00"
     }
   ]
 }
