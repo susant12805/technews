@@ -1,14 +1,5 @@
 {
   "seen": [
-    "25f7eb02da8367dac0946d9b5248354ea77d310c2c3dc9f28c52cd787748fb14",
-    "c9098ac47ad213215e8148ac573b09e0a665cb75e5b37d90f62ea6c7c6ed01f5",
-    "c13f7e55aa568d5095b9d7fbec04c2be1dd3ad9c95a1f13147f85daf994ef6e9",
-    "5f19a01659d1b1942c70b809d4f6c0cf3081284ef8a339d5702ce13854f60a8d",
-    "2fc848859302827a7027b1c5f3e44e84b76f3e39769420194177fd94f9bd54f1",
-    "36851f2d40cfce2234250f16b8a5ab0ccae78fa3471d66586feb74383c3c0a7c",
-    "cd1893605682687f627cc5c5a8102f1f2886475300124763ee165d0f7dcaf08f",
-    "6e17570d85bf2989a2f35a05a12eeea43f9f6a028081c927495a44b7a19c977d",
-    "bb047c710046aaa9e14514161ac46c0e5b5d42018dddd39b5b5e5f94fadbd715",
     "4cd1ca8cd7fb802ddc55d2bc91231c95a8645c4099df769e0091176b84280476",
     "2dd0f97e4b53a97c11a7a9d892bd242587b5afbd23a6391da3766946a9be0c67",
     "a82a7314e1a44f2e144f0179efc6dc509451293103abdb9d17c82f59fdf13370",
@@ -4999,14 +4990,18 @@
     "a0ef9e4204b5c945105386ab4c43ecfd9964f943c4ff28caf76c366fa25094e6",
     "0ef50927254c66b427cb6ae0edce922146688f1ed3ecd38f01b88292b72e84c7",
     "66a7447e9d8bc4a3e0cf678a5629079dfba7c7fc769d4a3ed8a21f0a45888c9e",
-    "1469eee7245802b591ffa85424916ee4817ecc227c7e85fc7850ae0f03c0ca8e"
+    "1469eee7245802b591ffa85424916ee4817ecc227c7e85fc7850ae0f03c0ca8e",
+    "7f78146209d7804b79c089f77df651cd634122465485dd14334ec0272d62e880",
+    "6dbd80f388fb6995a017d5b2cb8762144c2fbe69489db865c3f2f97d58c9e4a7",
+    "f1711afeb86af3096aa507f1efd294ad119380d7882293d276c891344eb844c2",
+    "75eba514d14ed428728777e0dc280081eca67091049563a34f22363dc8d2a993",
+    "0cc73d3b53653e7e6dc126cff26a863733bf60ad2c91d0d7532a1b9021d3f8a1",
+    "f61136251e63943b985411108d107d087cb997c3316339844f97f957f336dc91",
+    "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
+    "d09818c17d3ed03c0842212a8cfef378b78a58a80545b4786a0ea0a50bb11c8f",
+    "b2d6770dcc260309cf863c8e02e647dacac3f3afe4208017eb116b39fb987ef2"
   ],
   "titles": [
-    "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-    "Invisibility fields could make objects disappear without a cloak",
-    "How I created a winter feast using the foraging techniques of ancient humans",
-    "Public’s new trading platform is built around AI",
-    "Former Microsoft exec Joe Belfiore is back with a new AI app",
     "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
     "Great Egret at NASA Kennedy",
     "Researcher releases iOS zero-day after no response from Apple",
@@ -5301,15 +5296,20 @@
     "Court refuses to remand Congress leader Khatiwada",
     "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
     "US lawmakers vote to ban Chinese EV sales until 2042",
-    "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
+    "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "‘Chad Powers’ Renewed for Third and Final Season by Hulu",
+    "Indian foreign ministry official calls on Foreign Minister Khanal",
+    "Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs",
+    "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+    "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 15,
-      "entertainment": 15,
-      "tech": 15,
-      "gaming": 15,
-      "music": 15,
+      "nepal": 16,
+      "entertainment": 16,
+      "tech": 16,
+      "gaming": 16,
+      "music": 16,
       "science": 11,
       "business": 8,
       "ai": 8
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 150
+    "calls": 151
   }
 }
