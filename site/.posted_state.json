@@ -4834,15 +4834,17 @@
     "e57e8b40e0e14da138f3a0f8c6d8557ee016cb1fea2bd9fafa074c26ed4ae2a8",
     "a285b101b45ed7b0474f3b311eaef8f37f6d2599483a929c4a5c050004950187",
     "4f21fcb6ccbf1a8d4dbce380ab920cb6652855ceaaaee1df869a7cfc09261159",
-    "17f0d7c2f93b444e5971871edfbed9198701bfb6016580157f9040252de0a8aa"
+    "17f0d7c2f93b444e5971871edfbed9198701bfb6016580157f9040252de0a8aa",
+    "16e5082bc7255e6fe5067cc5bbfa8f5c9eb4d2e8528d012381a0fd13b6eba851",
+    "82c960500bae17b2a702daf8d355269af7cef5e6c90e050ca8584641e8207424",
+    "050295d7172f5a91e3a096eb285d6d8e3c857e9ee1c82acb80675974e3501ebe",
+    "665bcfe43659bd7498ec9945dbf2ebb1e92c4289b35ee85939fcb127cff3ae4c",
+    "1422d5a7ff15202faa6f32878d15066620b73b636f9327443104fd3c09bb3217",
+    "9c3fd5b355d00ce35a08a795e2c4a6acf52b01fa2efaa9f49c5247e34b82ad2d",
+    "8b486c8aa9deba1e866b9fdf3736b02264dfb7a6b583044d37b5b279f54b2df7",
+    "521b66a19b429792bef3de7b350492169f755faa6cbea6c4ccd3b6922e80dd1d"
   ],
   "titles": [
-    "‘Crystal Lake’ Renewed for Season 2 at Peacock",
-    "Billionaire Warren Buffett leaves millions for longtime employees",
-    "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
-    "Dionne Warwick Announces Retirement After 66 Years",
-    "Public offices told to update grievance officers’ contact details within three days",
-    "The Witcher 4 Fandom Is Eating Itself Alive Over Lady Gaga’s Casting",
     "Will the Nvidia scandal help rival chip makers?",
     "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
     "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases",
@@ -5136,21 +5138,27 @@
     "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
     "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
     "Tamiflu may worsen survival among people who are critically ill with flu",
-    "Interest rate vote on knife-edge ahead of decision"
+    "Interest rate vote on knife-edge ahead of decision",
+    "Warner Bros. Sued by Michael Crichton Estate Over ‘ER’ Profits",
+    "Gemini Live 1 and Gemini Live Duplex 1",
+    "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "Mahakali Corridor construction yet to gather momentum",
+    "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
+    "Bungie Veteran Officially Joins New Halo Studio"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 1,
-      "entertainment": 1,
-      "tech": 1,
-      "gaming": 1,
-      "music": 1,
+      "nepal": 2,
+      "entertainment": 2,
+      "tech": 2,
+      "gaming": 2,
+      "music": 2,
       "science": 1,
-      "business": 1
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 10
+    "calls": 11
   }
 }
