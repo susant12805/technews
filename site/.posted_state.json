@@ -1,7 +1,5 @@
 {
   "seen": [
-    "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
-    "d562d4f2254fd843429f18ecd54b4b092f1a4ae3e199b0b50f295c70b6c0d802",
     "ae1e2b094076044ef85ede5df34c9e6b9f6290890249bf715d534db33eb3bfcc",
     "64128572e6d0fe94f94cca8c4fce554bd520d53a5230a57f553114bdd292be68",
     "193535c3d6a203120e7e6767b1bbb7bd1144689306bdb28c2cd73dceaab7cc01",
@@ -4999,11 +4997,11 @@
     "a7698175fa0aa77818f3f35c6c5eef40c8982353e2272dd125e8deaa46765669",
     "f18f30572874b785e44b99f19b87d70998e9cd253fa63409635850780c122005",
     "16b500ce129a703f2b9e8fd5d6cb956543d6f923699cb755356959b21f6135e3",
-    "f22d05d4be80f1e0889a26c1c556ba89506d622ff95e37ce836259f3e4f943b8"
+    "f22d05d4be80f1e0889a26c1c556ba89506d622ff95e37ce836259f3e4f943b8",
+    "702cde4eaf68f1363a2786c671fbd972f733d71fc3b65547847348276918042a",
+    "3bd5c690dd6dfe897415ea2c57c8aeab0f23ca26779fc4710ef38ce0be4cdf41"
   ],
   "titles": [
-    "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
-    "10 Things We Just Learned About The Witcher 4",
     "Billy Joel Plays Classics During Rare Florida Stage Appearance",
     "Google’s Lyria 4 lays out a song’s structure before generating it",
     "Aryal appointed chair of Citizen Investment Trust",
@@ -5301,7 +5299,9 @@
     "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
     "You can use Claude to dictate text in other apps and websites now",
     "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
-    "Mistral takes aim at China’s open AI dominance with two new models"
+    "Mistral takes aim at China’s open AI dominance with two new models",
+    "Early migration out of Africa may have stalled as the climate got drier",
+    "Japan’s moon lander has found a rock from the lunar mantle for the first time"
   ],
   "daily": {
     "2026-12-17": {
@@ -5310,13 +5310,13 @@
       "tech": 17,
       "gaming": 17,
       "music": 17,
-      "science": 13,
+      "science": 15,
       "business": 8,
       "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 166
+    "calls": 167
   }
 }
