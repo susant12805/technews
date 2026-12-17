@@ -1,7 +1,5 @@
 {
   "seen": [
-    "b9f0248a9b5b3b26acdeb981b8512a4840abe53e5580dfa8b401b087280bfe59",
-    "b991b765853a170dcca2c431111dd51488c4c8db6dc097cd6adc38c4dd01deaa",
     "09d28c9c71b398643c189c24c6f77fd08ed44887f7a878891e6a8541048a82f9",
     "c97f1e77f5d35fce033c1c88c683b99db94bf3f9663ef431cbec77564baed361",
     "0693c650c42872497aca2ec525f991f7c671a204fac94a39c4750767e0cccc74",
@@ -4999,11 +4997,11 @@
     "9b550e3fb1ddce7f832ef4986e28ecc0b8e62f5288a5487bba6161f087d519b5",
     "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
     "bd48a4f3622af70dfdce5be66d3e9894f693edc5e7adfa6498bc76a350d1f5b2",
-    "114f877197fa559c2b988cf8a13a521a455712413c921cdf4248feb36ae30c73"
+    "114f877197fa559c2b988cf8a13a521a455712413c921cdf4248feb36ae30c73",
+    "6530a8abc9b34cb57c0d0c4035843c1ded800f5c829509f4094d38438d3cee99",
+    "b3f13afbd37be380a0bab2e482c70f186cca64b13e7b7397f8ed1a628565f02c"
   ],
   "titles": [
-    "10 Incredible Fantasy TV Shows That Are 10/10 Masterpieces",
-    "Hubble Reveals the Darker Side of Star Formation",
     "Tesla's self-driving system approved for whole of EU",
     "Apple begins shipping Mac Minis assembled in Houston",
     "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -5301,22 +5299,24 @@
     "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
     "What's happening to UK interest rates and what does it mean for mortgages?",
     "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-    "A company has been hacked and my data has been stolen - what should I do?"
+    "A company has been hacked and my data has been stolen - what should I do?",
+    "Your Govee smart Christmas lights could have given a hacker your home address",
+    "Covid restrictions caused a major flu strain to go extinct"
   ],
   "daily": {
     "2026-12-17": {
       "nepal": 12,
       "entertainment": 12,
-      "tech": 11,
+      "tech": 12,
       "gaming": 12,
       "music": 12,
-      "science": 10,
+      "science": 11,
       "business": 7,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 116
+    "calls": 117
   }
 }

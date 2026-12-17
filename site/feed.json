@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-17T12:35:26.420482+00:00",
+  "updated": "2026-12-17T13:00:54.364630+00:00",
   "posts": [
+    {
+      "id": "b3f13afbd37be380a0bab2e482c70f186cca64b13e7b7397f8ed1a628565f02c",
+      "created_at": "2026-12-17T13:00:54.364630+00:00",
+      "category": "science",
+      "headline": "Covid restrictions caused a major flu strain to go extinct",
+      "summary": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b3f13afbd37be380a0bab2e482c70f186cca64b13e7b7397f8ed1a628565f02c",
+      "source_title": "Covid restrictions caused a major flu strain to go extinct",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "6530a8abc9b34cb57c0d0c4035843c1ded800f5c829509f4094d38438d3cee99",
+      "created_at": "2026-12-17T13:00:54.362877+00:00",
+      "category": "tech",
+      "headline": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6530a8abc9b34cb57c0d0c4035843c1ded800f5c829509f4094d38438d3cee99",
+      "source_title": "Your Govee smart Christmas lights could have given a hacker your home address",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "114f877197fa559c2b988cf8a13a521a455712413c921cdf4248feb36ae30c73",
       "created_at": "2026-12-17T12:35:26.420482+00:00",
@@ -2387,34 +2415,6 @@
       "headline_ne": "जेनसेन हुआङका थप प्रेमसम्बन्ध बाहिरिएपछि एनभिडियाको सेयर मूल्यमा थप भारी गिरावट",
       "summary_ne": "चिप निर्माता कम्पनीको सेयर १८ महिनायताकै सबैभन्दा низ low (तल्लो) बिन्दुमा पुगेको छ र यसमा थप गिरावट आउने अपेक्षा गरिएको छ।",
       "hot_since": "2026-12-17T00:25:18.695675+00:00"
-    },
-    {
-      "id": "7cbe778296143b402597e28a331327410b6b0c6a6d191258e72aa09572a01614",
-      "created_at": "2026-12-16T13:25:33.199977+00:00",
-      "category": "tech",
-      "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7cbe778296143b402597e28a331327410b6b0c6a6d191258e72aa09572a01614",
-      "source_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "550f084d636b64cfef0148b042ac3d497cb841d8b031160bd0601a07a595f2d2",
-      "created_at": "2026-12-16T13:25:33.198938+00:00",
-      "category": "music",
-      "headline": "Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027",
-      "summary": "The three-day festival will also feature performances by Pitbull and Kany García, alongside a celebration of the 10th anniversary of Luis Fonsi's “Despacito.” Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027 Pedro Camacho",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/granca-live-fest-2027-milo-j-morat-bad-gyal/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/GranCa-Live-Fest-2027-Poster.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=550f084d636b64cfef0148b042ac3d497cb841d8b031160bd0601a07a595f2d2",
-      "source_title": "Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
