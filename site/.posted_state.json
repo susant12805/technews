@@ -1,12 +1,5 @@
 {
   "seen": [
-    "6c049574f2a2bbacb7bbfe673242a91be190ef51d50debe28d5dd9c52fde417d",
-    "29a785b519152177c051168a3e9886eb583fdfd88cca1b181f13b2e3ff0e8c10",
-    "b08748a3382b7592b530ea632ab037dd5b0ae974678e4b3916703483b21438e5",
-    "b7511ee8d3fbc98d40d4cf958cb05b444877681123dbade0415d09962ce5ac14",
-    "fe8d3137b022a2477aa077037836816ecb883c701b9f0abb60300c4fb3659cff",
-    "5b43472e4ef28bd1dec53186450bf1c59c07d6e5913223fc3686398dc9fc624b",
-    "47b335b0ec6b5a994f75cb2763138f15cb52cb0f1396bba5b24c7e04bb591d01",
     "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1",
     "3794ee67f43c9432cde15098377e900a6b6aa3615da9772c766a1a4421eb1b0b",
     "8aa77721f172d35915c6f8a5b2d83f1b9ae59571f4620300ad7399982d49323a",
@@ -4999,14 +4992,16 @@
     "96e93181cf895db75f2453535dbb81dc71c20e2a093a6cf909bec0fe00fd1277",
     "0cdb6ac63772f77f75a71661632aebe73c66abef82d6f93bbdeee13b23249e45",
     "896b2006266f9827b91dd8f33e0c6f1446cc2bc17625ec17112f298454f6e8b2",
-    "e5f0b4156fa3d4def0af07cd33b61becf8b3fcafca430ea161f1a9e770b00a4d"
+    "e5f0b4156fa3d4def0af07cd33b61becf8b3fcafca430ea161f1a9e770b00a4d",
+    "7248e6b4f86b08ecdc42ab346138246cc5697883de2ce8d8cbe60a9a01af52b5",
+    "426aff8e3904d88e71126756da0ea851bef8ebc584331ccfac198bac0988aa04",
+    "0496f1493cef7f6f89320e5d6d80a539c161fd91f5859f43139acdc027ae3385",
+    "580ecf0f8ddac9555c218acf4a8f7524199ab79c283c6b35670153585a714eb6",
+    "98538433fd340d98a188c4bb7f972771a440ab50af6f0c9a4eed9b9cb9f1c899",
+    "26bf876358f1e7adae816e2376bd57db819c9bb36b2d1420d966cf870d4c3af3",
+    "6b6a53d87e82faa08de83ca1d50b323f65a2d6f9cc69589160047163bf8cd55f"
   ],
   "titles": [
-    "Modest Mouse’s Mr. Brock Announces Solo Tour With Kevin Morby",
-    "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-    "How Meesho lets AI clear low-risk pull requests",
-    "Cleaning up ships’ pollution caused even more warming than we thought",
-    "Google announces Lyria 4 music AI with more \"creative control\"",
     "Ask HN: How do I stop getting dumber",
     "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
     "10 Things We Just Learned About The Witcher 4",
@@ -5301,15 +5296,20 @@
     "Nvidia’s board told to testify publicly about chip smuggling next year",
     "Meta’s Muse wants to be the voice of your app",
     "Claude will now let you trigger tasks and write emails by voice",
-    "Lovable now lets you vibe-code native iOS and Android apps"
+    "Lovable now lets you vibe-code native iOS and Android apps",
+    "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
+    "Protest held in Kathmandu against Israel over killing of Nepali peacekeepers",
+    "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
+    "You can use Claude to dictate text in other apps and websites now",
+    "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 16,
-      "entertainment": 16,
-      "tech": 16,
-      "gaming": 16,
-      "music": 16,
+      "nepal": 17,
+      "entertainment": 17,
+      "tech": 17,
+      "gaming": 17,
+      "music": 17,
       "science": 13,
       "business": 8,
       "ai": 13
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 160
+    "calls": 161
   }
 }
