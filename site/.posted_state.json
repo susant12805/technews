@@ -1,9 +1,5 @@
 {
   "seen": [
-    "5ee6ef595a4041b01ebbe393020fbd1175a31c079385b1c5ec0fca97ecf2f8ed",
-    "21f212e5fe7dfee1bfff8fe5906817248511e1355b1c1e4c88c1829a2d62c7ba",
-    "2e90d8a4a2f792a83503870793895e9d12bdbff05ca3308d72fc767ebbf6c638",
-    "d098a28844c1782b518c469136263bfce54f5ccc296dd47775b06cb4e6b87f24",
     "086f822d24ec1c2a3faf1a7091a72373f344762e5fb29356b8399bcd6c95b186",
     "6b6631a01d42f52f1083dcceddb641a50ce6817a0736dcde3cda217352a26895",
     "c9eacd53b12b8d4b50001fe914ade8ea7e0dbe352dc698523cd6d172dd1a7b67",
@@ -4999,13 +4995,13 @@
     "3ccb8fb65c43ecdd00d55c976a28964e4371f4585cd7231b2eab0a6d1c148bd5",
     "10b5460ef58a222ebbd57a18b97a2b8f8b805463bdebd86622d1b66271c39a64",
     "34c1d4de38043393aeaad131d737a3c33e8ccbeb63e2014fcc727b5f4ed25a08",
-    "cdc44a37e54be1e82df49fb2db443b2e7d91e96a4d795c5af808f3655872f001"
+    "cdc44a37e54be1e82df49fb2db443b2e7d91e96a4d795c5af808f3655872f001",
+    "ea46a6670cc52a498bb18b1eedce2d5fcbe87d7de72f565a268fa0649e15f2c2",
+    "47190b620234156d91194c543b50bcd1c930f35b523fcc31e6028851d2680f02",
+    "6f1a41f4aa2db1fb96032d6dfd51b9cadfdd45e8929a3035c689bedae09b33d1",
+    "6edf995d6d19dac53ae96e104afd8ff89c9bdee3ea111b97c71121cd9737c9dc"
   ],
   "titles": [
-    "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
-    "AI is getting smarter — and better at hiding what it’s up to",
-    "Fixed deposit interest rates decline marginally at commercial banks in Poush",
-    "2027 Oscars Shortlists Revealed: ‘The Odyssey’ Leads With Seven Mentions",
     "AI agents are running into a busywork problem",
     "Will a cuter robot get physical AI into homes faster?",
     "Queen Latifah Returns to Host 2027 American Music Awards",
@@ -5301,15 +5297,19 @@
     "Small pipes could be a big business—if Autofac can automate it",
     "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
     "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break",
-    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+    "LG announces \"AI sidekick\" software for its 2027 monitors",
+    "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
+    "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
+    "Man found dead in stream in Lamjung"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 18,
+      "nepal": 19,
       "entertainment": 19,
-      "tech": 18,
-      "gaming": 18,
-      "music": 18,
+      "tech": 19,
+      "gaming": 19,
+      "music": 19,
       "science": 15,
       "business": 9,
       "ai": 16
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 180
+    "calls": 181
   }
 }
