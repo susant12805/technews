@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T11:30:37.478192+00:00",
+  "updated": "2026-12-17T11:40:26.472247+00:00",
   "posts": [
+    {
+      "id": "1f48d1b778860cc75489513cd511dcbb15d2a6c0eb7eb962ae603e2eb5d5ac80",
+      "created_at": "2026-12-17T11:40:26.472247+00:00",
+      "category": "business",
+      "headline": "TikTok fined €1.9bn and ordered to stop addictive features",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1f48d1b778860cc75489513cd511dcbb15d2a6c0eb7eb962ae603e2eb5d5ac80",
+      "source_title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7b1f086d624076a17956ae6a24bd65a037685ca2f0b9a52e2a2232676d9fa563",
       "created_at": "2026-12-17T11:30:37.478192+00:00",
@@ -2401,22 +2415,6 @@
       "source_title": "What is happening to UK prices?",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
-      "created_at": "2026-12-16T12:25:22.644312+00:00",
-      "category": "tech",
-      "headline": "His lawyer is ChatGPT. When can he show it confidential evidence?",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4c0036e1229cb19ff5a8a5c4877225681b8c0af2b52103509c00c97022c8fc28",
-      "source_title": "His lawyer is ChatGPT. When can he show it confidential evidence?",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "उनका वकिल च्याटजीपीटी हुन्: उनले कहिले देखाउन सक्छन् गोपनीय प्रमाण?",
-      "summary_ne": "आफ्नो एआई (AI) प्रयोगलाई लिएर एयरबीएनबीविरुद्ध संघर्षरत क्यान्सासका एक व्यक्तिमाथि प्रतिबन्धको खतरा छ।"
     }
   ]
 }
