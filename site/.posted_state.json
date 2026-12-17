@@ -4903,15 +4903,18 @@
     "528e5ce8dd7701096a030160faced30680a46b1af7acda7b58346f34d4b0a072",
     "5baf8b2b0c93aa8872cc13e4fd787cf406e5407f54aa07e6b5665e27eb46c18e",
     "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e",
-    "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e"
+    "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e",
+    "113fa313f9bdecc1cbb6f899cb8b1faf99d75fb8c00617a996e176359d371405",
+    "e02d0a54a346ef7d69956557db9a4b9d4014492ad7641e3642c39952b7aa405a",
+    "8c3a7538e16c6dcbe012001891846fafef16ac97d57e60af99907a2b63169f5f",
+    "f66c65521be33074112150f164e1aacb1b32678eb8b82f96264164b4349c1784",
+    "bf5a4adc3192609d27e346c5ff656032e7d3f7b9e44be11e399685d82e342a40",
+    "3a6025ca0451e630e1a9d6329eb8f98dd6bc3d68211847ce6ea371e4f6bc2e54",
+    "1842624ba45d81e3bdff88377b7f6b6974f22e44784b59436d39661ac06500ee",
+    "4f754e2a41a9af21f566e5c46043254add9c5418ac1d680c3b05c558f13bab1f",
+    "5d286320a5bed6703e8eeb2a44757f469bec80ba36855d80f0c1af2678e72c66"
   ],
   "titles": [
-    "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
-    "Many Shades of Lake Magadi",
-    "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
-    "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side",
-    "‘The Voice’ Crowns Its Season 30 Winner",
-    "Opposition petition to summon Parliament sets up constitutional showdown",
     "UK electric vehicle sales target to be cut by government",
     "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
     "Quantum computers are now closer than ever to being useful – and dangerous",
@@ -5205,22 +5208,28 @@
     "Tattoo parlor locations and options in GTA 6",
     "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
     "This week’s new questions",
-    "How Higgsfield built a fast-growing business around AI video"
+    "How Higgsfield built a fast-growing business around AI video",
+    "Lamichhane calls for impartial probe into attack on Nepali peacekeepers",
+    "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+    "Best Stocking Stuffers Under $50: Shop Gifts That Will Arrive Before Christmas",
+    "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
+    "Google scraps plan to force schools to allow AI summaries to use search",
+    "If an alien civilisation lived on a nearby planet, how could we tell?"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 5,
-      "entertainment": 5,
-      "tech": 5,
-      "gaming": 5,
-      "music": 5,
-      "science": 5,
+      "nepal": 6,
+      "entertainment": 6,
+      "tech": 6,
+      "gaming": 6,
+      "music": 6,
+      "science": 6,
       "business": 3,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 50
+    "calls": 51
   }
 }
