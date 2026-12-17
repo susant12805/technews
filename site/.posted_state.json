@@ -4861,15 +4861,15 @@
     "7a3a798c989e9c0edc021ca90a4f95e164656b7383afa5f0d7600c159553b096",
     "d6fae9f93459827e7a3a2bb51e05b4f8d7b12b5a71d05fe5c1b9eeff3b9cfa57",
     "09d3e47aceeb4fa227448f50905c75472881171e6c5064943c1aaf2d00b35585",
-    "1f799485aff43d4969e247343a726b3191c5b47e511144f95c78ccae32a532ec"
+    "1f799485aff43d4969e247343a726b3191c5b47e511144f95c78ccae32a532ec",
+    "21ac4ace69eef15e8db185d5db4c7e5e44ab6957dad4d7014e7630c9eca894d4",
+    "b5f1c7f1760d0217476ad58bf45be011b9264433e7baeaea884bdeed7dccea1e",
+    "0b85c6f8fc3347bba36202d85d5275d90f3ec27c0f36f3e1f46679f698a98be6",
+    "bae759d1b1362378c868b122dab07271cf3518453408c230ba0d95fbecceb58a",
+    "649749ac1a44b03f2694971ad982b764d824b4e8ba5ffd35a36e61cd0d1572eb",
+    "08de6e53e19298eff8cac05941beff01f454cd180844bedc52d642e3b2532d79"
   ],
   "titles": [
-    "These New Bass Pro Shop-Branded Cashmere Onesies From Brad Pitt Cost $5,000",
-    "Frankie Valli Moved to ICU After Being Hospitalized for Four Days",
-    "Kathmandu’s minimum temperature drops to 3.7 degrees Celsius",
-    "Usher & Chris Brown Champion Each Other as Kings of R&B at Final Tour Date: ‘Two Kings, One Stage’",
-    "Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming",
-    "GPT-6.3 Astra is a beast at video creation and 3D modeling",
     "I got hacked and now treat local security with more care",
     "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
     "Five parliamentary committees scheduled to meet today",
@@ -5163,22 +5163,28 @@
     "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
     "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
     "Will these two arbitrary thresholds really determine the fate of humanity?",
-    "New ordinance offers no route to reopening Chitwan’s former jungle hotels"
+    "New ordinance offers no route to reopening Chitwan’s former jungle hotels",
+    "Four Nepali UN peacekeepers killed in Israeli strike on UN base in Syria",
+    "The Russo Brothers Are Definitely Not Mad About Avengers: Doomsday Reviews",
+    "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+    "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
+    "Let’s look back at the year’s best and weirdest science stories"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 3,
-      "entertainment": 3,
-      "tech": 3,
-      "gaming": 3,
-      "music": 3,
-      "science": 3,
+      "nepal": 4,
+      "entertainment": 4,
+      "tech": 4,
+      "gaming": 4,
+      "music": 4,
+      "science": 4,
       "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 30
+    "calls": 31
   }
 }
