@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T13:25:30.919988+00:00",
+  "updated": "2026-12-17T13:30:41.213481+00:00",
   "posts": [
+    {
+      "id": "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
+      "created_at": "2026-12-17T13:30:41.213481+00:00",
+      "category": "tech",
+      "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
+      "source_title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4b0059ab481b9b19312f13951d96277f7dce66becb2255dc63d40965343eeaaa",
       "created_at": "2026-12-17T13:25:30.919988+00:00",
@@ -2401,22 +2415,6 @@
       "hot": false,
       "headline_ne": "हन्ना फ्राई: क्रिस्मसको खाना पकाउन ३६ लाख २८ हजार ८०० सम्भावित तरिका छन्, कहाँबाट सुरु गर्ने?",
       "summary_ne": "क्रिसमसको दिन स्तम्भकार हन्ना फ्राईको घरमा निकै रमाइलो हुने गर्छ, किनकि उनले क्रिसमसको खाना पकाउन व्यवस्थापन गर्नका लागि आफ्नो वार्षिक गणितीय रूपमा परिष्कृत योजना बाहिर निकाल्छिन्।"
-    },
-    {
-      "id": "5c54b31f9f315e5a1f4d000e822bd0db469867d1c5fd27f5e7ddd6eba3f814d1",
-      "created_at": "2026-12-16T13:55:28.151815+00:00",
-      "category": "science",
-      "headline": "NASA's Hubble Captures Exploding Star Image",
-      "summary": "NASA's Hubble Space Telescope has captured an image of an exploding star. This visual builds on the mission's defining legacy of measuring the universe's expansion rate, known as the Hubble Constant.",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&#038;h=452&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5c54b31f9f315e5a1f4d000e822bd0db469867d1c5fd27f5e7ddd6eba3f814d1",
-      "headline_ne": "नासाको हबलले खिट्यो विस्फोट भइरहेको ताराको तस्बिर",
-      "summary_ne": "नासाको हबल अन्तरिक्ष टेलिस्कोपले विस्फोट भइरहेको एउटा ताराको तस्बिर खिचेको छ। यो तस्बिर ब्रह्माण्डको विस्तार दर नाप्ने हबल कन्स्टेन्टसम्बन्धी मिसनको ऐतिहासिक विरासतमा आधारित छ।",
-      "source_title": "NASA’s Hubble Catches an Exploding Star",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
