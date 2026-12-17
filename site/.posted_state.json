@@ -4980,13 +4980,14 @@
     "bf2aefdcf85d8a5e74f89b81a0173d411087242da2dfa6fcef8589e0d2fffff8",
     "42a8908f31f8a8453520814cd55b632f4ed83d3e8adc6ead73f7aabaa3bed58c",
     "b2cb2c88e3bb9437573fdbc57b3699b9605bc8c739ebb14f36a7a0f5917565a6",
-    "3f020c9dfd08a074b59abc14557227bc06ab44d8da2235ebc2697f925fa405d7"
+    "3f020c9dfd08a074b59abc14557227bc06ab44d8da2235ebc2697f925fa405d7",
+    "d8fa8baf622b50348f3fe1a7d746bb49c9de4ca04324733cb79aff52b859c8c5",
+    "b969aab58f7223f5683035cb3c9dc11a0847c51193eb9e88ad325e9429036b0e",
+    "69baec491cc66fb398290949aa06b9fb5b51aca8cce42b97e6e857a3185e6eb0",
+    "63719a08b0b4e624bdc92af0c21893c39e49f87454fd814cc97e941604607198",
+    "4fb81ef2a4d39c07d8e0c226770894ab26753586edb06ba2051f97a88e4bea3a"
   ],
   "titles": [
-    "First major redesign of euro banknotes revealed",
-    "In 2026, AI entertainment was still too sloppy for its own good",
-    "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-    "Goya Awards: ‘La Bola Negra’ Dominates With Record-Matching 20 Nominations",
     "Nepali Army helicopter rescues mother and infant in Bajura",
     "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall",
     "Claude now lets you create widgets on iOS and Android",
@@ -5282,15 +5283,19 @@
     "Jimmy Kimmel Thanks Trump for ABC Show Renewal: ‘Without You, I Would Be at Home Enjoying My Life’",
     "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
     "These 10 charts show what changed in AI in 2026",
-    "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club"
+    "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
+    "Nepal-South Korea",
+    "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update",
+    "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
+    "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 10,
-      "entertainment": 10,
+      "nepal": 11,
+      "entertainment": 11,
       "tech": 8,
-      "gaming": 10,
-      "music": 10,
+      "gaming": 11,
+      "music": 11,
       "science": 9,
       "business": 4,
       "ai": 5
@@ -5298,6 +5303,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 100
+    "calls": 101
   }
 }
