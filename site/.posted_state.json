@@ -4959,7 +4959,8 @@
     "5d68dccca5a13ea4f25e11ea3bee412e2553e909ebf13f85f7876b0e19f3443b",
     "c0f91029aaefd2ccf4003167718149f28931691a7634f510a271821d9fe4e4f9",
     "3b57c8fdd2c1313daacb1365682221989d8aec5691990393fe0815e7e86c5978",
-    "58d31b75c1ac0cf5f37a775f01e6b199a22ffc978aee4f489ee471cf78f58ac8"
+    "58d31b75c1ac0cf5f37a775f01e6b199a22ffc978aee4f489ee471cf78f58ac8",
+    "93518cbe19381e529f98f168eaf5df97deb7db64b00954ee8e768bc4d9456529"
   ],
   "titles": [
     "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break",
@@ -5277,6 +5278,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 82
+    "calls": 83
   }
 }
