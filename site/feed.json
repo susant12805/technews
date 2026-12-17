@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T17:05:25.127817+00:00",
+  "updated": "2026-12-17T17:12:49.885849+00:00",
   "posts": [
+    {
+      "id": "8815a4d0bb401a5fd3eac9afc4268d82abb3246bd2cdaabb9e9bd47da7508b59",
+      "created_at": "2026-12-17T17:12:49.885849+00:00",
+      "category": "science",
+      "headline": "NASA Updates Human Exploration Architecture to Match Space Policy",
+      "summary": "NASA has released documents aligning its human exploration architecture with National Space Policy priorities. The update calls on industry, international partners, and academia to invest in research and technology for lunar exploration and future Mars missions.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8815a4d0bb401a5fd3eac9afc4268d82abb3246bd2cdaabb9e9bd47da7508b59",
+      "headline_ne": "नासाले अन्तरिक्ष नीतिसँग मेल खाने गरी मानव अन्वेषण संरचना अपडेट गर्‍यो",
+      "summary_ne": "नासाले आफ्नो मानव अन्वेषण संरचनालाई राष्ट्रिय अन्तरिक्ष नीति प्राथमिकताहरूसँग मिलाउने मुख्य कागजातहरू सार्वजनिक गरेको छ। यो अपडेटले चन्द्रमाको सतहमा दीर्घकालीन मानव उपस्थिति स्थापित गर्न र मंगलग्रहको पहिलो चालक दलसहितको मिशनका लागि अनुसन्धान, प्रविधि र क्षमताहरूमा लगानी गर्न उद्योग, अन्तर्राष्ट्रिय साझेदार र प्राज्ञिक क्षेत्रलाई आह्वान गरेको छ।",
+      "source_title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d09818c17d3ed03c0842212a8cfef378b78a58a80545b4786a0ea0a50bb11c8f",
       "created_at": "2026-12-17T17:05:25.127817+00:00",
@@ -2418,21 +2434,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-16T17:05:27.607647+00:00"
-    },
-    {
-      "id": "f27521e53cd46ecd40584ee49b3c609f20240bef3d24e856082560f238c28a08",
-      "created_at": "2026-12-16T17:05:27.605761+00:00",
-      "category": "gaming",
-      "headline": "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
-      "summary": "TGA 2026 almost proceeded without a highly-anticipated Star Wars RPG remake",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/star-wars-kotor-remake-game-awards-trailer-leak-pull/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knights-of-the-old-republic-remake-walking-through-town.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f27521e53cd46ecd40584ee49b3c609f20240bef3d24e856082560f238c28a08",
-      "source_title": "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-16T17:05:27.605761+00:00"
     }
   ]
 }

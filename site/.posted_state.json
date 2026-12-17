@@ -1,8 +1,5 @@
 {
   "seen": [
-    "4cd1ca8cd7fb802ddc55d2bc91231c95a8645c4099df769e0091176b84280476",
-    "2dd0f97e4b53a97c11a7a9d892bd242587b5afbd23a6391da3766946a9be0c67",
-    "a82a7314e1a44f2e144f0179efc6dc509451293103abdb9d17c82f59fdf13370",
     "c4fa7b577fd78f7099065ed17c9a5e5deba90194cdf314de011a350f8947260f",
     "b45ad0d96d1b17174bedc7ff4ae1502f1c06d5544690a0da9e7ab9473072b212",
     "444789a090962fd4644cbbb5e21d258e9c5e8adfd9813705e3077cc2d1cb82ff",
@@ -4999,10 +4996,12 @@
     "f61136251e63943b985411108d107d087cb997c3316339844f97f957f336dc91",
     "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
     "d09818c17d3ed03c0842212a8cfef378b78a58a80545b4786a0ea0a50bb11c8f",
-    "b2d6770dcc260309cf863c8e02e647dacac3f3afe4208017eb116b39fb987ef2"
+    "b2d6770dcc260309cf863c8e02e647dacac3f3afe4208017eb116b39fb987ef2",
+    "e20c0b17194a128ca6c1e1833180afd63b3388ec72df73aca587aafe409a1ddc",
+    "17c72e9ec794e7ce4548b97b1889f85de72150c26bfc21ca141e3480daacf4aa",
+    "8815a4d0bb401a5fd3eac9afc4268d82abb3246bd2cdaabb9e9bd47da7508b59"
   ],
   "titles": [
-    "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
     "Great Egret at NASA Kennedy",
     "Researcher releases iOS zero-day after no response from Apple",
     "I tried Apple’s new indoor security camera",
@@ -5301,7 +5300,8 @@
     "Indian foreign ministry official calls on Foreign Minister Khanal",
     "Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs",
     "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
+    "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
+    "NASA Updates Exploration Architecture to Align with Space Policy"
   ],
   "daily": {
     "2026-12-17": {
@@ -5310,13 +5310,13 @@
       "tech": 16,
       "gaming": 16,
       "music": 16,
-      "science": 11,
+      "science": 12,
       "business": 8,
       "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 151
+    "calls": 152
   }
 }
