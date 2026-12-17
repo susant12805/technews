@@ -4868,7 +4868,8 @@
     "bae759d1b1362378c868b122dab07271cf3518453408c230ba0d95fbecceb58a",
     "649749ac1a44b03f2694971ad982b764d824b4e8ba5ffd35a36e61cd0d1572eb",
     "08de6e53e19298eff8cac05941beff01f454cd180844bedc52d642e3b2532d79",
-    "b6da5bf4ee30917000b5b830d5a5d6ed8e28f944148850846fed00deba4ded90"
+    "b6da5bf4ee30917000b5b830d5a5d6ed8e28f944148850846fed00deba4ded90",
+    "c5ad0594891130daecaab6418ab727f1194cd21f7a539502430faffa8efc1a65"
   ],
   "titles": [
     "I got hacked and now treat local security with more care",
@@ -5186,6 +5187,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 33
+    "calls": 34
   }
 }
