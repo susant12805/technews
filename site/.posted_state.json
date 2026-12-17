@@ -4991,7 +4991,10 @@
     "7b1f086d624076a17956ae6a24bd65a037685ca2f0b9a52e2a2232676d9fa563",
     "31d16828a826d12e545b0006842b8564ef124cc3ac4802ef1b32a038db02bb29",
     "1f48d1b778860cc75489513cd511dcbb15d2a6c0eb7eb962ae603e2eb5d5ac80",
-    "682bcda8243f9c97a58f519c5b7559e2044d176ac8455d51aa35e18fe2dc10f9"
+    "682bcda8243f9c97a58f519c5b7559e2044d176ac8455d51aa35e18fe2dc10f9",
+    "f0d2485c47b000c3980cae0f9483c0885d4ffe5576a000d2ce53fafdd176b103",
+    "d8901eb3ef37dc96ab0e72bf05d52e1ea9100a9c3c6b3c72b275e25beb8ee5ff",
+    "d29faa657e91bcfdac4d67e7f3f7e8ae08ac0a942a931d510040b08a271b953a"
   ],
   "titles": [
     "Neuralwatt says it can double inference capacity without new power plants — here’s how",
@@ -5309,6 +5312,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 109
+    "calls": 110
   }
 }
