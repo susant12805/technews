@@ -4879,15 +4879,16 @@
     "dbb604a3f3ef3f30eeb3976b960097efa76b7fdd742a31add6b8c2086d3fa723",
     "e39fb8dd3655ff6a345ddad5d9eef392237cc807ea97cf432b01e52c6e8445b3",
     "87d04dae02d36713edad17a7872b5e6db552783d1ec74192cca8c4dba1573ba4",
-    "607c2967f89bdc433a97b3157a0b55c3103cf9f5fddcb476e324a3bec48f3c11"
+    "607c2967f89bdc433a97b3157a0b55c3103cf9f5fddcb476e324a3bec48f3c11",
+    "dd6595ba0112643498cc4aaadcf2cd5b5d831cdb9c0f50308c515909150be93e",
+    "db108b6c7f742a675e855c839d9ba49858d81ed0b2208ecf79915abf6df87469",
+    "758538e7c064b4cf2ac83261a1969475c698e6b9356831b24d0b6c046a4a0a1d",
+    "accd94f7f7228ee7d5db737a08dda97e9552acb47f934b4ba1d12e81321d7d1f",
+    "9f3ba8dadf9f897b51aa820d6bc8c7d00222266a0cea408fb99614609ba45ee3",
+    "57d64e86778ee493779490b66243f177ade37e5f4d0a08fcc91a3f00218b3028",
+    "c4cc91b0a1f34fbb7ce5aa871010ce0bdcec71abfa1549a6e51a2974d54b4138"
   ],
   "titles": [
-    "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
-    "Five parliamentary committees scheduled to meet today",
-    "The Killers’ Dave Keuning Seeks Public’s Help in Identifying Armed Intruders Who Broke Into House",
-    "It’s Officially the End of an Era for Modern Star Trek",
-    "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
-    "Warner Bros. Warns ‘The Pitt’ Lawsuit Could Chill Hollywood’s Creative Process",
     "Nepal and Namibia in race for World Cup Qualifier Playoff title",
     "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
     "Many Shades of Lake Magadi",
@@ -5181,22 +5182,28 @@
     "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
     "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
     "Let’s look back at the year’s best and weirdest science stories",
-    "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks"
+    "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+    "Isa Briones, Chris Perfetti, Susannah Flood to Star in ‘Gloria’ on Broadway",
+    "Two arrested over alleged cryptocurrency transactions worth Rs 145.99 million",
+    "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
+    "Tattoo parlor locations and options in GTA 6",
+    "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "This week’s new questions"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 4,
-      "entertainment": 4,
-      "tech": 4,
-      "gaming": 4,
-      "music": 4,
-      "science": 4,
+      "nepal": 5,
+      "entertainment": 5,
+      "tech": 5,
+      "gaming": 5,
+      "music": 5,
+      "science": 5,
       "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 40
+    "calls": 41
   }
 }
