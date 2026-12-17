@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T20:40:37.022432+00:00",
+  "updated": "2026-12-17T20:55:47.063736+00:00",
   "posts": [
+    {
+      "id": "4a70df600f04035ad9986273243cd5873bbd28019fea1c299b792476ec8a7650",
+      "created_at": "2026-12-17T20:55:47.063736+00:00",
+      "category": "ai",
+      "headline": "Commerce Secretary Howard Lutnick defends Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4a70df600f04035ad9986273243cd5873bbd28019fea1c299b792476ec8a7650",
+      "source_title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6edf995d6d19dac53ae96e104afd8ff89c9bdee3ea111b97c71121cd9737c9dc",
       "created_at": "2026-12-17T20:40:37.022432+00:00",
@@ -2421,22 +2435,6 @@
       "source_title": "Government divides diplomatic missions into four categories",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "8e848783af9968bbba14f25c0bc78e1284a7d384897428105c48ee227a50e96a",
-      "created_at": "2026-12-16T20:40:46.796786+00:00",
-      "category": "science",
-      "headline": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in…",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&#038;h=150&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8e848783af9968bbba14f25c0bc78e1284a7d384897428105c48ee227a50e96a",
-      "source_title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ईआईसी: बायोस्केप – नासाका उपग्रहहरू प्रयोग गरेर जैविक विविधताको ट्र्याकिङ",
-      "summary_ne": "नासाको अर्थ इन्फर्मेसन सेन्टरका लागि फिशवाटर फिल्म्सको 'द स्पेक्ट्रम अफ लाइफ' बाट रूपान्तरण गरिएको यो छोटो वृत्तचित्रमा नासाको 'बायोस्केप' अभियानलाई समेटिएको छ। बायोस्केप दक्षिण अफ्रिकामा स्थानीय जैविक विविधतामा केन्द्रित नासाको पहिलो हवाई जैविक विविधता अभियान हो, जसले स्थानीय जैविक विविधता र यसमा नासाको भूमिकासAbout… बारे प्रकाश पार्छ।"
     }
   ]
 }

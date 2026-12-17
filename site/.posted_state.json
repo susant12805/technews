@@ -1,7 +1,5 @@
 {
   "seen": [
-    "086f822d24ec1c2a3faf1a7091a72373f344762e5fb29356b8399bcd6c95b186",
-    "6b6631a01d42f52f1083dcceddb641a50ce6817a0736dcde3cda217352a26895",
     "c9eacd53b12b8d4b50001fe914ade8ea7e0dbe352dc698523cd6d172dd1a7b67",
     "b4d0c74ffbeb9691f96bb0fb5807e923ca849bbd5e63db7964f2f76e6b7ceacb",
     "cae517938685a9cb19fd9c88fe5b57fa1a7fe08243df7e85901d489b9f2cea34",
@@ -4999,10 +4997,11 @@
     "ea46a6670cc52a498bb18b1eedce2d5fcbe87d7de72f565a268fa0649e15f2c2",
     "47190b620234156d91194c543b50bcd1c930f35b523fcc31e6028851d2680f02",
     "6f1a41f4aa2db1fb96032d6dfd51b9cadfdd45e8929a3035c689bedae09b33d1",
-    "6edf995d6d19dac53ae96e104afd8ff89c9bdee3ea111b97c71121cd9737c9dc"
+    "6edf995d6d19dac53ae96e104afd8ff89c9bdee3ea111b97c71121cd9737c9dc",
+    "d8c95f32a4ac17913c647fa89e0902c9500c6be81c061928bb59585b9875d0e0",
+    "4a70df600f04035ad9986273243cd5873bbd28019fea1c299b792476ec8a7650"
   ],
   "titles": [
-    "AI agents are running into a busywork problem",
     "Will a cuter robot get physical AI into homes faster?",
     "Queen Latifah Returns to Host 2027 American Music Awards",
     "You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It",
@@ -5301,7 +5300,8 @@
     "LG announces \"AI sidekick\" software for its 2027 monitors",
     "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
     "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
-    "Man found dead in stream in Lamjung"
+    "Man found dead in stream in Lamjung",
+    "Lutnick stands by embattled Nvidia CEO Jensen Huang"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,11 +5312,11 @@
       "music": 19,
       "science": 15,
       "business": 9,
-      "ai": 16
+      "ai": 17
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 182
+    "calls": 183
   }
 }
