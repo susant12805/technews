@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T09:25:25.061193+00:00",
+  "updated": "2026-12-17T09:45:41.022279+00:00",
   "posts": [
+    {
+      "id": "ceeb92ba7d29ac1236686ecf519bd493d238101f863a0c203f221a66ca1b6416",
+      "created_at": "2026-12-17T09:45:41.022279+00:00",
+      "category": "business",
+      "headline": "Trump Tariffs Impact the Irish Whiskey Market",
+      "summary": "Irish whiskey has experienced a decade of global success, but the industry is now facing tougher market conditions due to Trump's tariffs.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ceeb92ba7d29ac1236686ecf519bd493d238101f863a0c203f221a66ca1b6416",
+      "headline_ne": "ट्रम्पका टरिफले आयरिश ह्विस्की बजारलाई प्रभावित पार्दै",
+      "summary_ne": "आयरिश ह्विस्कीले विगत १० वर्षमा विश्वव्यापी सफलता हासिल गरेको छ, तर ट्रम्पको टरिफका कारण उद्योगले अहिले कठिन समयको सामना गरिरहेको छ।",
+      "source_title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
       "created_at": "2026-12-17T09:25:25.061193+00:00",
@@ -2395,22 +2411,6 @@
       "hot": false,
       "headline_ne": "तपाईं किन आफ्नाे सबभन्दा बढी माया गर्ने मान्छेसँग नै झगडा गर्नुहुन्छ? बास्तविक कारण बाहिर आयाे",
       "summary_ne": "मनोवैज्ञानिक याएल शोन्ब्रुनले तपाईंले आफन्तहरूसँग झगडा गर्नुको पछाडि रहेका अचेतन मान्यताहरू र यस्तो हुन कसरी रोक्ने भन्ने बारेमा प्रकाश पारेकी छिन्।"
-    },
-    {
-      "id": "b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
-      "created_at": "2026-12-16T10:20:27.837302+00:00",
-      "category": "ai",
-      "headline": "Deutsche Telekom Uses OpenAI Models for Real-Time Phone Call Translation",
-      "summary": "Deutsche Telekom is using OpenAI models and Codex to integrate real-time AI translation into phone calls. The technology aims to break language barriers and speed up innovation.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b9e09e746230010f2793a56022ca4a67674d8a5290fa90343a9b77e1a738c035",
-      "headline_ne": "डच टेलिकमले वास्तविक समयमा फोन कल अनुवाद गर्न ओपनएआई मोडलहरूको प्रयोग गर्दै",
-      "summary_ne": "डच टेलिकमले भाषागत अवरोधहरू हटाउन र नवीनतालाई तीब्र पार्न फोन कलहरूमा वास्तविक समयको एआई अनुवाद निर्माण गर्न ओपनएआई मोडलहरू र कोडेक्सको प्रयोग गरिरहेको छ।",
-      "source_title": "How Deutsche Telekom turns conversation into connection",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
