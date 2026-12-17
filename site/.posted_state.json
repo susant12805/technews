@@ -1,6 +1,5 @@
 {
   "seen": [
-    "a09e71c7be8993faa4fef4d916267d8209c7850e25f27ef3bc54eb141444a56b",
     "44a95506eeddfba68ba1b4bfab013cb99cf58690af9bb72d421e31c65c278c69",
     "4a6a3cd439a533414123805f9705b23010f3f83e7752f77db3b3390a87639d76",
     "f3fa609cd7e136fe14bfa94c63d1ec9b484f9fcdfdb9125af96dc6ede244e66d",
@@ -4999,10 +4998,10 @@
     "47d897b8705d21e1c3678d21c5e259b1b7b41bc11e36e5583ecd451da414cb84",
     "1d165b4f2e85d946bc25bd9fc699e9e0734c6637563125866ccb18acafef698a",
     "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9",
-    "a6535ed1af4eab7678dd7dfaefb3937fa383694e7eb79b3748213c0b1d342a4c"
+    "a6535ed1af4eab7678dd7dfaefb3937fa383694e7eb79b3748213c0b1d342a4c",
+    "aa3ea7c82288f40e244339912818b950fc062b702529ca273e6ab92a878b17c6"
   ],
   "titles": [
-    "I tried Apple’s new indoor security camera",
     "‘Wonka’s The Golden Ticket’ Renewed for Season 2 at Netflix",
     "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
     "Nepathya brings Nepali folk-rock to life for Melbourne audience",
@@ -5301,7 +5300,8 @@
     "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
     "NASA Updates Exploration Architecture to Align with Space Policy",
     "Northern Coalsack Nebula",
-    "Global post-election report"
+    "Global post-election report",
+    "Nvidia’s board told to testify publicly about chip smuggling next year"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,11 +5312,11 @@
       "music": 16,
       "science": 13,
       "business": 8,
-      "ai": 9
+      "ai": 10
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 156
+    "calls": 157
   }
 }

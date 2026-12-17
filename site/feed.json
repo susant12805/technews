@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T17:25:44.138279+00:00",
+  "updated": "2026-12-17T17:45:35.793523+00:00",
   "posts": [
+    {
+      "id": "aa3ea7c82288f40e244339912818b950fc062b702529ca273e6ab92a878b17c6",
+      "created_at": "2026-12-17T17:45:35.793523+00:00",
+      "category": "ai",
+      "headline": "Nvidia Board Ordered to Testify Publicly on China Chip Smuggling",
+      "summary": "Lawmakers have instructed Nvidia's board to testify publicly next year regarding the company's alleged role in AI chip smuggling to China. Officials are seeking further answers about the situation.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aa3ea7c82288f40e244339912818b950fc062b702529ca273e6ab92a878b17c6",
+      "headline_ne": "एनभिडियाका सञ्चालकहरूलाई चीनमा चिप तस्करीसम्बन्धी सार्वजनिक सुनुवाइमा बोलाइने",
+      "summary_ne": "कानुननिर्माताहरूले एनभिडियाको बोर्डलाई चीनतर्फ सम्भावित एआई चिप तस्करीमा कम्पनीको कथित भूमिकाबारे अर्को वर्ष सार्वजनिक रूपमा गवाही दिन निर्देशन दिएका छन्। अधिकारीहरूले यस विषयमा थप जवाफ मागिरहेका छन्।",
+      "source_title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9",
       "created_at": "2026-12-17T17:25:44.138279+00:00",
@@ -2422,22 +2438,6 @@
       "hot": false,
       "headline_ne": "अभेन्ट्रिस इन्टरटेनमेन्टले युट्युब सब्स्क्राइबरमा क्रिटिकल रोललाई पछि पार्‍यो—डिएन्डडीड्-प्रेरित कम्पनीका लागि अब के हुँदैछ?",
       "summary_ne": "गएको महिना अभेन्ट्रिस इन्टरटेनमेन्टले आफ्ना सामाजिक सञ्जाल खाताहरूमा ३० लाखभन्दा बढी फलोअर्स पुर्‍याएको छ। यदि तपाईं क्रिटिकल रोल र ड्रपआउटको “डाइमेन्सन २०” जस्ता मुख्य उत्पादनहरू समावेश गर्ने डन्जन्स एन्ड ड्रग्स वास्तविक-प्ले कन्टेन्ट समुदायसँग परिचित हुनुहुन्न भने पनि..."
-    },
-    {
-      "id": "9ef368cc5218f7f02b0762d02ccfd68b1088604c029130451fe369b6313b01ad",
-      "created_at": "2026-12-16T17:05:27.668192+00:00",
-      "category": "nepal",
-      "headline": "SC issues show-cause order to government",
-      "summary": "KATHMANDU: The Supreme Court (SC) has issued a show-cause order to the government in response to a writ petition challenging the seizure of mobile phones from civil servants. A single bench of Justice Tek Prasad Dhungana issued the order, directing the government to submit a…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/16/579641/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2024/04/supreme-Court-of-Nepal-file-photo-e1749603451448-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9ef368cc5218f7f02b0762d02ccfd68b1088604c029130451fe369b6313b01ad",
-      "source_title": "SC issues show-cause order to government",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "सर्वोच्च अदालतद्वारा सरकारलाई कारण देखाउ आदेश जारी",
-      "summary_ne": "काठमाडौं: निजामती कर्मचारीहरूको मोबाइल फोन जफत गरिएको विषयलाई चुनौती दिँदै दायर गरिएको रिट निवेदनमा सर्वोच्च अदालतले सरकारको नाममा कारण देखाउ आदेश जारी गरेको छ। न्यायाधीश टेकप्रसाद ढुङ्गानाको एकल इजलासले सरकारलाई उक्त आदेश जारी गर्दै..."
     }
   ]
 }
