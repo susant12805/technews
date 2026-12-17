@@ -1,8 +1,5 @@
 {
   "seen": [
-    "c9eacd53b12b8d4b50001fe914ade8ea7e0dbe352dc698523cd6d172dd1a7b67",
-    "b4d0c74ffbeb9691f96bb0fb5807e923ca849bbd5e63db7964f2f76e6b7ceacb",
-    "cae517938685a9cb19fd9c88fe5b57fa1a7fe08243df7e85901d489b9f2cea34",
     "808d044cd0ec345ade72f97a971a247d8e39065297396157d23fcea279bf6056",
     "6065a881a06355cd91a961db17a7edafc0b9a45f0c3e37f261fadcf1e7954eae",
     "32be55bac134380f5080b0d6a627c726b87037bb0e3e2f00b22cc562109e56e9",
@@ -4999,10 +4996,12 @@
     "6f1a41f4aa2db1fb96032d6dfd51b9cadfdd45e8929a3035c689bedae09b33d1",
     "6edf995d6d19dac53ae96e104afd8ff89c9bdee3ea111b97c71121cd9737c9dc",
     "d8c95f32a4ac17913c647fa89e0902c9500c6be81c061928bb59585b9875d0e0",
-    "4a70df600f04035ad9986273243cd5873bbd28019fea1c299b792476ec8a7650"
+    "4a70df600f04035ad9986273243cd5873bbd28019fea1c299b792476ec8a7650",
+    "3bbd711787d42dc071ef67da83f349ebcb00327870b52279e0fe883cd30b73a5",
+    "6336f4b7be6d8b1f50abb06a1eae1281c320e7b87395261528c9c6dab2084838",
+    "6336f4b7be6d8b1f50abb06a1eae1281c320e7b87395261528c9c6dab2084838"
   ],
   "titles": [
-    "Will a cuter robot get physical AI into homes faster?",
     "Queen Latifah Returns to Host 2027 American Music Awards",
     "You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It",
     "Indian envoy pays courtesy call on VP Yadav",
@@ -5301,7 +5300,8 @@
     "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
     "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
     "Man found dead in stream in Lamjung",
-    "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+    "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "Mercor acknowledges customers paused projects after security incident"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,11 +5312,11 @@
       "music": 19,
       "science": 15,
       "business": 9,
-      "ai": 17
+      "ai": 18
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 183
+    "calls": 184
   }
 }
