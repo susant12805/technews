@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T08:40:31.196659+00:00",
+  "updated": "2026-12-17T09:00:46.297508+00:00",
   "posts": [
+    {
+      "id": "b0da32f3c756143cf69ac6391d006880227f7863a7b7e8b07fb3dde94f8ef8e8",
+      "created_at": "2026-12-17T09:00:46.297508+00:00",
+      "category": "science",
+      "headline": "Volcanic Eruption May Have Triggered Ancient AMOC Shutdown",
+      "summary": "New modelling research suggests that a volcanic eruption about 12,900 years ago could have caused an ice sheet to collapse. This event may have led to a major disruption in the global climate system.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324309506.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b0da32f3c756143cf69ac6391d006880227f7863a7b7e8b07fb3dde94f8ef8e8",
+      "headline_ne": "ज्वालामुखी विस्फोटले प्राचीन एएमओसी बन्द गराएको हुन सक्ने अध्ययनले देखाएको छ",
+      "summary_ne": "नयाँ मोडलिंग अनुसन्धानले देखाएको छ कि करिब १२,९०० वर्ष पहिले भएको ज्वालामुखी विस्फोटले बरफको पत्र पतन गराएको हुन सक्छ। यस घटनाले विश्वव्यापी जलवायु प्रणालीमा ठूलो गडबडी ल्याएको हुन सक्छ।",
+      "source_title": "Explosive volcano may have caused ancient AMOC shutdown",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "58d31b75c1ac0cf5f37a775f01e6b199a22ffc978aee4f489ee471cf78f58ac8",
       "created_at": "2026-12-17T08:40:31.196659+00:00",
@@ -2391,22 +2407,6 @@
       "headline_ne": "द रेन्ज, विल्को र होमबेसद्वारा साइबर आक्रमणमा ग्राहकको डेटा पहुँचमा पुगेको चेतावनी",
       "summary_ne": "खुद्रा बिक्रेताहरू द रेन्ज, विल्को र होमबेसको प्यारेन्ट कम्पनीले एक अनाधिकृत तेस्रो पक्षले आफ्नो प्रणालीमा पहुँच पुर्‍याएको चेतावनी दिएको छ। पछिल्लो साइबर आक्रमणमा ग्राहकको डेटामा पहुँच पुगेको हो।",
       "source_title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a",
-      "created_at": "2026-12-16T10:00:50.880383+00:00",
-      "category": "science",
-      "headline": "Heat Therapy May Lower Risks of Heart Attacks and Alzheimer's",
-      "summary": "Getting hot through heat therapy can lower the risk of heart attacks and Alzheimer's disease. It may also help the body prepare for dangerous heatwaves.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2596415-heat-therapy-has-become-the-hot-new-thing-for-a-healthy-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/10/SEI_318482262_81efd2.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a2a46fcdec1b5567a57459af1895c9d19df01873577980083dd9eaad0c6f5f2a",
-      "headline_ne": "heat therapy ले हृदयघात र अल्जाइमरको जोखिम घटाउन सक्ने",
-      "summary_ne": "heat therapy को माध्यमबाट शरीर तातो बनाउँदा हृदयघात र अल्जाइमर रोगको जोखिम कम हुन सक्छ। यसले खतरनाक heatwave हरूका लागि शरीरलाई तयार पार्न पनि मद्दत गर्न सक्छ।",
-      "source_title": "Heat therapy has become the hot new thing for a healthy life",
       "trend": 0,
       "hot": false
     }
