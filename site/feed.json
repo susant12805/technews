@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T14:40:39.427922+00:00",
+  "updated": "2026-12-17T15:25:23.911655+00:00",
   "posts": [
+    {
+      "id": "a12bc9dd0fdde736c93cae2fbfaf1ca07e6d3969a244dc832a120a02319b36c6",
+      "created_at": "2026-12-17T15:25:23.911655+00:00",
+      "category": "ai",
+      "headline": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a12bc9dd0fdde736c93cae2fbfaf1ca07e6d3969a244dc832a120a02319b36c6",
+      "source_title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "98642318c1e7a48a5d9ba941c73b2811d733b61c20004de1763bf833ab63e423",
       "created_at": "2026-12-17T14:40:39.427922+00:00",
@@ -2415,23 +2429,6 @@
       "hot": false,
       "headline_ne": "जुडास प्रिस्टले २०२७ को 'ओन्ली द स्ट्रङ्ग सर्भाइभ' उत्तर अमेरिकी टुरको घोषणा गरे",
       "summary_ne": "रक एन्ड रोल हल अफ फेममा सामेल यो ब्यान्डको १८ वटा कन्सर्ट रहने यो टुर, गत अक्टोबरमा ब्यान्डबाट सेवानिवृत्त भएका बासवादक इयान हिलबिनाको ५० वर्षयताको पहिलो साङ्गीतिक यात्रा हुनेछ।"
-    },
-    {
-      "id": "c3120cc2f73bd4aee28d4eba0e2459388ad5d11b8517d7732a3f41e074bd00fd",
-      "created_at": "2026-12-16T14:40:43.458458+00:00",
-      "category": "gaming",
-      "headline": "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
-      "summary": "EA's Andrew Wilson to stay on as CEO",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907",
-      "image": "https://kotaku.com/app/uploads/2026/08/EA-logo-generic-red-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c3120cc2f73bd4aee28d4eba0e2459388ad5d11b8517d7732a3f41e074bd00fd",
-      "source_title": "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "इलेक्ट्रोनिक आर्ट्स (EA) ले साउदी अरेबियाको PIF समर्थित सेभी गेम्स ग्रुपसँग गाभिएर 'सेभी इन्टरटेन्मेन्ट' बनाउने",
-      "summary_ne": "EA का एन्ड्रयू विल्सन सीईओको रूपमा कायम रहनेछन्।",
-      "hot_since": "2026-12-16T19:30:29.034002+00:00"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5a59f0da1bd720a71fde95ab6456e58380fae60fc4f8d82f3125b6848cd248d1",
     "f3c672645fc422fe336cff9b0ae970f0a5233c646e1f086a25820558d2387c7f",
     "649232d8291769df0983665e8748defe83e1a1da4d025a7395e66555bf3fe76d",
     "83bbf1549451442e253c38c2f1d154e23a989ee8202ee50eb00c9a01b7c233b4",
@@ -4999,10 +4998,10 @@
     "34cd857833b39cd4a3dca7c7f56c88e46ea8f26e41b7ee6cdeed4e81f7e82dde",
     "66f0f646d04b880e098e9368202d9d2541d404ccacbfe00d84bbb71545ead8ff",
     "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc",
-    "358cb3527bbf22ce4ec1bef306856cd54ee796db1f2c2560f8519c1761e2f657"
+    "358cb3527bbf22ce4ec1bef306856cd54ee796db1f2c2560f8519c1761e2f657",
+    "a12bc9dd0fdde736c93cae2fbfaf1ca07e6d3969a244dc832a120a02319b36c6"
   ],
   "titles": [
-    "Nvidia reportedly pauses AI chip shipments to China",
     "The Dia browser is going all in on the split screen",
     "Arctic saw record greening, worsening ocean acidification in 2026",
     "Car finance compensation scheme axed - how does it affect you?",
@@ -5301,7 +5300,8 @@
     "Foreign Minister Khanal plans visits to Israel and Syria after peacekeepers’ deaths",
     "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
     "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-    "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History"
+    "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
+    "Frontier labs aren’t opening up AI chatbots for user safety testing"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,7 +5312,7 @@
       "music": 14,
       "science": 11,
       "business": 7,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {
