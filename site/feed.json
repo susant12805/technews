@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T16:35:32.289499+00:00",
+  "updated": "2026-12-17T17:00:42.459102+00:00",
   "posts": [
+    {
+      "id": "1469eee7245802b591ffa85424916ee4817ecc227c7e85fc7850ae0f03c0ca8e",
+      "created_at": "2026-12-17T17:00:42.459102+00:00",
+      "category": "ai",
+      "headline": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1469eee7245802b591ffa85424916ee4817ecc227c7e85fc7850ae0f03c0ca8e",
+      "source_title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "70d5ea88ccbce60799ac677f22ca743b9c4c1962c8eed2944841265d0ff7df38",
       "created_at": "2026-12-17T16:35:32.289499+00:00",
@@ -1415,10 +1429,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
       "post_url": "https://tech.susantgyawali.com.np/?slug=7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64",
       "source_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "ओपनएआई र एन्थ्रोपिकले प्रतिस्पर्धामा टिकिरहन सुरक्षा मापदण्ड तोडफोड गरेको पूर्व अनुसन्धानकर्ताहरूको आरोप",
-      "summary_ne": "ओपनएआई र एन्थ्रोपिकका पूर्व अनुसन्धानकर्ताहरूको शपथसहितको बयानले व्यावसायिक दबाब, कर्मचारीको आर्थिक प्रेरणा र कडा प्रतिस्पर्धाले यी कम्पनीहरूको आफ्नै एआई सुरक्षा अभ्यासहरू नियमन गर्ने क्षमतालाई कमजोर बनाएको छ कि छैन भन्ने प्रश्न उठाएको छ।"
+      "summary_ne": "ओपनएआई र एन्थ्रोपिकका पूर्व अनुसन्धानकर्ताहरूको शपथसहितको बयानले व्यावसायिक दबाब, कर्मचारीको आर्थिक प्रेरणा र कडा प्रतिस्पर्धाले यी कम्पनीहरूको आफ्नै एआई सुरक्षा अभ्यासहरू नियमन गर्ने क्षमतालाई कमजोर बनाएको छ कि छैन भन्ने प्रश्न उठाएको छ।",
+      "hot_since": "2026-12-17T17:00:35.969653+00:00"
     },
     {
       "id": "cd43f6d8e2cbdc0bd3e22379e7c6ca963ac4c760321fea1594de16b774905cce",
@@ -2420,23 +2435,6 @@
       "hot": false,
       "headline_ne": "३ अर्ब डलरको लगानी जुटाएपछि र्‍याम्पको मूल्याङ्कन छ महिनामै लगभग दोब्बर",
       "summary_ne": "र्याम्पले आफ्नो वित्तीय सञ्चालन प्लेटफर्म र कृत्रिम बुद्धिमत्ता (AI) उपकरणहरूको बढ्दो दायरा विस्तार गर्न ७८ अर्ब डलरको मूल्याङ्कनमा ३ अर्ब डलर लगानी जुटाउँदैछ। यो यस वर्षको उसको तेस्रो कोष संकलन हो।"
-    },
-    {
-      "id": "70d72e1642df5c81128c4a79af6ae03d46c0e3744db27bb718d76b3ae08d9627",
-      "created_at": "2026-12-16T15:50:33.585732+00:00",
-      "category": "nepal",
-      "headline": "Government recommends career diplomats as ambassadors to nine countries",
-      "summary": "All nine nominees are serving joint secretaries at the Ministry of Foreign Affairs, as the government moves to fill 12 diplomatic posts that have remained vacant.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/16/government-recommends-career-diplomats-as-ambassadors-to-nine-countries",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/newcabinetmeeting161220260817511000x0-1797410579.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=70d72e1642df5c81128c4a79af6ae03d46c0e3744db27bb718d76b3ae08d9627",
-      "source_title": "Government recommends career diplomats as ambassadors to nine countries",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-16T16:20:22.111252+00:00",
-      "headline_ne": "सरकारले नौ देशका लागि करिअर डिप्लोम्याटहरूलाई राजदूतमा सिफारिस गर्यो",
-      "summary_ne": "रिक्त रहेका १२ वटा कूटनीतिक पदहरू पूर्ति गर्ने क्रममा सरकारले परराष्ट्र मन्त्रालयका कार्यरत सहसचिवहरूलाई नै नौ जना राजदूतको रूपमा सिफारिस गरेको छ।"
     }
   ]
 }

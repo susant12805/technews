@@ -1,6 +1,5 @@
 {
   "seen": [
-    "43ab6fe77e8e7e0d6dbd48d2db1f1026295d3a655db82681adc9348af22ea266",
     "25f7eb02da8367dac0946d9b5248354ea77d310c2c3dc9f28c52cd787748fb14",
     "c9098ac47ad213215e8148ac573b09e0a665cb75e5b37d90f62ea6c7c6ed01f5",
     "c13f7e55aa568d5095b9d7fbec04c2be1dd3ad9c95a1f13147f85daf994ef6e9",
@@ -4999,10 +4998,10 @@
     "b3c458231f3805a6bb152d96701514910096347e4b354b8d6446093a8aaffd40",
     "a0ef9e4204b5c945105386ab4c43ecfd9964f943c4ff28caf76c366fa25094e6",
     "0ef50927254c66b427cb6ae0edce922146688f1ed3ecd38f01b88292b72e84c7",
-    "66a7447e9d8bc4a3e0cf678a5629079dfba7c7fc769d4a3ed8a21f0a45888c9e"
+    "66a7447e9d8bc4a3e0cf678a5629079dfba7c7fc769d4a3ed8a21f0a45888c9e",
+    "1469eee7245802b591ffa85424916ee4817ecc227c7e85fc7850ae0f03c0ca8e"
   ],
   "titles": [
-    "PM Balen calls Cabinet meeting for Wednesday",
     "Multimedia: NASA Finds New Structures at Solar System’s Edge",
     "Invisibility fields could make objects disappear without a cloak",
     "How I created a winter feast using the foraging techniques of ancient humans",
@@ -5301,7 +5300,8 @@
     "RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards",
     "Court refuses to remand Congress leader Khatiwada",
     "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-    "US lawmakers vote to ban Chinese EV sales until 2042"
+    "US lawmakers vote to ban Chinese EV sales until 2042",
+    "Pocket says it has sold 600k devices as it preps to launch an agent for work automation"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,7 +5312,7 @@
       "music": 15,
       "science": 11,
       "business": 8,
-      "ai": 7
+      "ai": 8
     }
   },
   "llm": {
