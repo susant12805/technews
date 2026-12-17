@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T19:50:27.901831+00:00",
+  "updated": "2026-12-17T20:02:47.669953+00:00",
   "posts": [
+    {
+      "id": "a4b671a4dff51c5c75ce5ac2b9264c3ffcfbdc6e01242e473ff33199a491c81f",
+      "created_at": "2026-12-17T20:02:47.669953+00:00",
+      "category": "ai",
+      "headline": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a4b671a4dff51c5c75ce5ac2b9264c3ffcfbdc6e01242e473ff33199a491c81f",
+      "source_title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "711b25c9a04c07f186ac564b98a247b7817554acc382ba7dff328c4105ffcf4b",
       "created_at": "2026-12-17T19:50:27.901831+00:00",
@@ -1001,10 +1015,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/your-name_-1.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=69baec491cc66fb398290949aa06b9fb5b51aca8cce42b97e6e857a3185e6eb0",
       "source_title": "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "मकोतो शिन्काइका ३ वटा चलचित्र, जो १०/10 एनिमे मास्टरपिस हुन्",
-      "summary_ne": "मकोतो शिन्काइले सुन्दर ढङ्गले हृदयविदारक कथा भन्न कलामा महारत हासिल गरेका छन् र यी तीन एनिमे मास्टरपिसहरूले उनको उत्कृष्ट रूप प्रदर्शन गर्छन्।"
+      "summary_ne": "मकोतो शिन्काइले सुन्दर ढङ्गले हृदयविदारक कथा भन्न कलामा महारत हासिल गरेका छन् र यी तीन एनिमे मास्टरपिसहरूले उनको उत्कृष्ट रूप प्रदर्शन गर्छन्।",
+      "hot_since": "2026-12-17T20:00:32.098431+00:00"
     },
     {
       "id": "b969aab58f7223f5683035cb3c9dc11a0847c51193eb9e88ad325e9429036b0e",
@@ -2420,23 +2435,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-16T20:40:46.585136+00:00"
-    },
-    {
-      "id": "6e4765da42bdf6835e56be6222c12e468540699dea26d25168449df9ad1bc1c4",
-      "created_at": "2026-12-16T20:40:46.580805+00:00",
-      "category": "entertainment",
-      "headline": "Universal Television Alternative Studio President Toby Gorman Departs",
-      "summary": "Toby Gorman is leaving his role as head of Universal Television Alternative Studio after more than seven years. His departure is scheduled for early next year, and NBCUniversal is currently evaluating the leadership transition for the division.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/universal-tv-alternative-studio-president-toby-gorman-leaves-1236977105/",
-      "image": "https://variety.com/wp-content/uploads/2023/04/Toby_Gorman_3_2022_Maarten-de-Boer-Universal-Studio-Group-copy-e1797452073827.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6e4765da42bdf6835e56be6222c12e468540699dea26d25168449df9ad1bc1c4",
-      "headline_ne": "युनिभर्सल टेलिभिजन अल्टरनेटिभ स्टुडियोका अध्यक्ष टोबी गोर्मनले छाडे",
-      "summary_ne": "टोबी गोर्मन सात वर्षभन्दा बढी समयको कार्यकालपछि युनिभर्सल टेलिभिजन अल्टरनेटिभ स्टुडियोको प्रमुख पदबाट बाहिरिनुभएको छ। उहाँको प्रस्थान आगामी वर्षको सुरुमा हुनेछ र एनबिसीयुनिभर्सलले अहिले यस विभागको नेतृत्व हस्तान्तरणको बारेमा मूल्याङ्कन गरिरहेको छ।",
-      "source_title": "Universal Television Alternative Studio President Toby Gorman Departs After Seven Years",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-16T20:40:46.580805+00:00"
     }
   ]
 }

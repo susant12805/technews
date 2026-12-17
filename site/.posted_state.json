@@ -1,7 +1,5 @@
 {
   "seen": [
-    "3256ac0cba533b94e30d610c10fcf091b081995ab3f77ff0f2b850f4bd505020",
-    "0f47546974381e575fd3fc190e898f3777642276e14f0021fb74c20f455ec8dd",
     "bc2cfe2027d34e06e1bbe6f812699e4b6379e1740d31470078ffb834946616f5",
     "bc2cfe2027d34e06e1bbe6f812699e4b6379e1740d31470078ffb834946616f5",
     "330d68318b6db712af22c4a017f1029c72ce4d93b25500325c0f122492dc4429",
@@ -4999,10 +4997,11 @@
     "dd38816902b8d637c512b683f20182a0b748426b2e35b07eea24379047cf6ed3",
     "1adb0cc7c9d3c2e2c6595822ae57452dc644c4507bb380f64efe8dc02fe284f0",
     "88e77a5b382e6e9a2a5a601348de5d630c43fc4578843187e4685090d40686bf",
-    "daecdb2cff8034d35b1978448e76b957dbe95613eab942ef4d75b7fc31737e9d"
+    "daecdb2cff8034d35b1978448e76b957dbe95613eab942ef4d75b7fc31737e9d",
+    "862c94cc51cae5a74c09c29fca304e3eafe4b884e22f814b7fde0f32979353cf",
+    "a4b671a4dff51c5c75ce5ac2b9264c3ffcfbdc6e01242e473ff33199a491c81f"
   ],
   "titles": [
-    "“We Cannot Say Goodbye to Each Other”: Casey McQuiston Returns to ‘Red, White & Royal Blue’ With a Novella and Sequel Film",
     "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
     "AI is getting smarter — and better at hiding what it’s up to",
     "Fixed deposit interest rates decline marginally at commercial banks in Poush",
@@ -5301,7 +5300,8 @@
     "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
     "Small pipes could be a big business—if Autofac can automate it",
     "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break"
+    "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break",
+    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,7 +5312,7 @@
       "music": 18,
       "science": 15,
       "business": 9,
-      "ai": 15
+      "ai": 16
     }
   },
   "llm": {
