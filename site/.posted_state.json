@@ -1,13 +1,5 @@
 {
   "seen": [
-    "0693c650c42872497aca2ec525f991f7c671a204fac94a39c4750767e0cccc74",
-    "59d8992840575935ca1bccaa26cd01d1a784b374c2546e04c0af4a3ebe07e172",
-    "11eef9d34d563ca29e7ee44c2331c7abdf17a5baeeafd66c1e5ef879713fdc3a",
-    "234b70781782687c0c8cf1133744ce10f5e0c70137ee04d52f43852750efb362",
-    "4a3fccec3d40a3f5a940d4cbadba576517e53cbc714d99751957ae6f3549082f",
-    "9cabf9024c2038c9f5db39a18ac4275d012b930ab1f0f3be03f4a90563092540",
-    "2dd70d45ba7e612924ee8d0ddd3a184acf7f1e90295d72063a7bdda5311d6cf3",
-    "fadee34919ec74986e10d5f301d7847a5d25331cddff48990512a66bec8492a3",
     "eae32eb9848ccb295902afaaf2346b3f3cd0c2d5ef156cf901f080c60ac1c576",
     "9d0347110d12c0dcf1845f8b37eb212ed2ddcbd4b6e4f2f5f55966a224c1586b",
     "7597a6bf36f05f67fd0a0e48fd9c527a6e99e7491305fdb5f40870644b65a86c",
@@ -4999,13 +4991,17 @@
     "6530a8abc9b34cb57c0d0c4035843c1ded800f5c829509f4094d38438d3cee99",
     "b3f13afbd37be380a0bab2e482c70f186cca64b13e7b7397f8ed1a628565f02c",
     "01c0ecb41d5f0e6ee71283e423ce063acea8952c61bc964ac17062a68b72070e",
-    "1cf7b9a7516f7be5ac766cd597fdd8089435de041cfb23b898df92d9c1c6c248"
+    "1cf7b9a7516f7be5ac766cd597fdd8089435de041cfb23b898df92d9c1c6c248",
+    "e8372310f47a793f500a8d6f2fe87d1e1b513feaef3dfd095568c3852b09bb4f",
+    "6fcbf7bc41b829455764670be8e18fc35b0d373cb7f0f12b90786cce3c511585",
+    "3826edb9dd8e917344fc00cf874d88894570313e915f5ef81bca3bc5795dcc74",
+    "3b519d30f562903dbbae4dc1ade5e2c6efd9dfc914f546277f15bb435465526e",
+    "55986d5be0018d5a57af1509e7b9df279e10078f3bb16916927cad16376d6457",
+    "7fba9b24c344e464527d98e6bf98aaa50db4a67f3cf6b12c4faef450a08c8bc9",
+    "559e2a9d4bcd922321a49f8122ed77f7581e64300bdeaa80e752cdaecdb3c19a",
+    "4b0059ab481b9b19312f13951d96277f7dce66becb2255dc63d40965343eeaaa"
   ],
   "titles": [
-    "Tesla's self-driving system approved for whole of EU",
-    "Apple begins shipping Mac Minis assembled in Houston",
-    "Freebuff raises $15M as it bets ads can pay for free AI tools",
-    "AI use is accelerating. So is the gap between companies.",
     "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
     "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
     "The Killers’ Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars",
@@ -5301,15 +5297,19 @@
     "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
     "A company has been hacked and my data has been stolen - what should I do?",
     "Your Govee smart Christmas lights could have given a hacker your home address",
-    "Covid restrictions caused a major flu strain to go extinct"
+    "Covid restrictions caused a major flu strain to go extinct",
+    "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
+    "Lalitpur’s heritage conservation and development exemplary, says Vice President Yadav",
+    "Mexican Rock Icons Caifanes and Fobia Among Highlights of Vive Latino Spain’s 2027 Lineup",
+    "Fortnite Winterfest Officially Goes Live with Free Presents for Every Player"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 12,
-      "entertainment": 12,
+      "nepal": 13,
+      "entertainment": 13,
       "tech": 12,
-      "gaming": 12,
-      "music": 12,
+      "gaming": 13,
+      "music": 13,
       "science": 11,
       "business": 7,
       "ai": 5
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 120
+    "calls": 121
   }
 }
