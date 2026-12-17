@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T09:00:46.297508+00:00",
+  "updated": "2026-12-17T09:25:25.061193+00:00",
   "posts": [
+    {
+      "id": "a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
+      "created_at": "2026-12-17T09:25:25.061193+00:00",
+      "category": "ai",
+      "headline": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/business/customer-stories/perfectted",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a9e79e8ade0e86345d99eb7803b195db109bd2bc6d873d25e1fa7caacd4c4258",
+      "source_title": "PerfectTed is making AI everyone’s advantage",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b0da32f3c756143cf69ac6391d006880227f7863a7b7e8b07fb3dde94f8ef8e8",
       "created_at": "2026-12-17T09:00:46.297508+00:00",
@@ -2393,22 +2407,6 @@
       "headline_ne": "डच टेलिकमले वास्तविक समयमा फोन कल अनुवाद गर्न ओपनएआई मोडलहरूको प्रयोग गर्दै",
       "summary_ne": "डच टेलिकमले भाषागत अवरोधहरू हटाउन र नवीनतालाई तीब्र पार्न फोन कलहरूमा वास्तविक समयको एआई अनुवाद निर्माण गर्न ओपनएआई मोडलहरू र कोडेक्सको प्रयोग गरिरहेको छ।",
       "source_title": "How Deutsche Telekom turns conversation into connection",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "0a60c9a8ded3292018bfc872db3d0451c7927294038f2b8ea6e09494bf715616",
-      "created_at": "2026-12-16T10:10:30.058030+00:00",
-      "category": "business",
-      "headline": "Retailers The Range, Wilko and Homebase Warn of Cyber Breach",
-      "summary": "The parent company of high street retailers The Range, Wilko and Homebase has warned that an unauthorised third party accessed its systems. Customer data was accessed in the latest cyber breach.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0a60c9a8ded3292018bfc872db3d0451c7927294038f2b8ea6e09494bf715616",
-      "headline_ne": "द रेन्ज, विल्को र होमबेसद्वारा साइबर आक्रमणमा ग्राहकको डेटा पहुँचमा पुगेको चेतावनी",
-      "summary_ne": "खुद्रा बिक्रेताहरू द रेन्ज, विल्को र होमबेसको प्यारेन्ट कम्पनीले एक अनाधिकृत तेस्रो पक्षले आफ्नो प्रणालीमा पहुँच पुर्‍याएको चेतावनी दिएको छ। पछिल्लो साइबर आक्रमणमा ग्राहकको डेटामा पहुँच पुगेको हो।",
-      "source_title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
       "trend": 0,
       "hot": false
     }
