@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T11:40:26.472247+00:00",
+  "updated": "2026-12-17T12:10:29.140799+00:00",
   "posts": [
+    {
+      "id": "cdd6332d9fef4dced80f572a84540f2171c332d6ea2982d643f8517a16fff08a",
+      "created_at": "2026-12-17T12:10:29.140799+00:00",
+      "category": "tech",
+      "headline": "Open models had a moment this year: Here's what you need to know about them.",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cdd6332d9fef4dced80f572a84540f2171c332d6ea2982d643f8517a16fff08a",
+      "source_title": "Open models had a moment this year: Here's what you need to know about them.",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1f48d1b778860cc75489513cd511dcbb15d2a6c0eb7eb962ae603e2eb5d5ac80",
       "created_at": "2026-12-17T11:40:26.472247+00:00",
@@ -2404,22 +2418,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-16T12:40:26.936464+00:00"
-    },
-    {
-      "id": "428c317337fd4a773c4bb0e68ba27cc5fa01e9510285aef039533d1f3633645b",
-      "created_at": "2026-12-16T12:30:37.823416+00:00",
-      "category": "business",
-      "headline": "UK Inflation Rises in September Due to Fuel Prices",
-      "summary": "UK inflation increased in September. The rise was driven by higher prices for petrol and diesel.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=428c317337fd4a773c4bb0e68ba27cc5fa01e9510285aef039533d1f3633645b",
-      "headline_ne": "ઇન્धनको मूल्य वृद्धिका कारण सेप्टेम्बरमा बेलायतको मुद्रास्फीति बढ्यो",
-      "summary_ne": "सेप्टेम्बरमा बेलायतको मुद्रास्फीति बढेको छ। पेट्रोल र डिजेलको मूल्यमा भएको वृद्धिका कारण यो वृद्धि भएको हो।",
-      "source_title": "What is happening to UK prices?",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
