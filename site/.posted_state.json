@@ -4842,10 +4842,10 @@
     "1422d5a7ff15202faa6f32878d15066620b73b636f9327443104fd3c09bb3217",
     "9c3fd5b355d00ce35a08a795e2c4a6acf52b01fa2efaa9f49c5247e34b82ad2d",
     "8b486c8aa9deba1e866b9fdf3736b02264dfb7a6b583044d37b5b279f54b2df7",
-    "521b66a19b429792bef3de7b350492169f755faa6cbea6c4ccd3b6922e80dd1d"
+    "521b66a19b429792bef3de7b350492169f755faa6cbea6c4ccd3b6922e80dd1d",
+    "cd43f6d8e2cbdc0bd3e22379e7c6ca963ac4c760321fea1594de16b774905cce"
   ],
   "titles": [
-    "Will the Nvidia scandal help rival chip makers?",
     "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
     "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases",
     "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
@@ -5144,7 +5144,8 @@
     "My £83 a year pension forecast was a shock - it's never too late to start saving",
     "Mahakali Corridor construction yet to gather momentum",
     "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
-    "Bungie Veteran Officially Joins New Halo Studio"
+    "Bungie Veteran Officially Joins New Halo Studio",
+    "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim"
   ],
   "daily": {
     "2026-12-17": {
@@ -5153,12 +5154,12 @@
       "tech": 2,
       "gaming": 2,
       "music": 2,
-      "science": 1,
+      "science": 2,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 11
+    "calls": 12
   }
 }

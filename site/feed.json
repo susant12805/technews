@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T00:15:26.990432+00:00",
+  "updated": "2026-12-17T00:20:30.017337+00:00",
   "posts": [
+    {
+      "id": "cd43f6d8e2cbdc0bd3e22379e7c6ca963ac4c760321fea1594de16b774905cce",
+      "created_at": "2026-12-17T00:20:30.017337+00:00",
+      "category": "science",
+      "headline": "NASA's Perseverance Rover Team Prepares Context Maps for Crater Rim",
+      "summary": "In August 2024, NASA's Mars 2020 Perseverance rover began traversing the Jezero crater rim. Before the climb, the team needed a context map to help identify targets of interest for the rover to investigate.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cd43f6d8e2cbdc0bd3e22379e7c6ca963ac4c760321fea1594de16b774905cce",
+      "headline_ne": "नासाको पर्सिभरेन्स रोभर टोलीले क्रेटर रिमका लागि कन्टेक्स्ट म्यापहरू तयार गर्दै",
+      "summary_ne": "अगस्ट २०२४ मा, नासाको मार्स २०२० पर्सिभरेन्स रोभरले जेजेरो क्रेटर रिम पार गर्न थाल्यो। चढ्नु अघि, टोलीलाई रोभरद्वारा अनुसन्धानका लागि चासोका लक्ष्यहरू पहिचान गर्न मद्दत गर्न कन्टेक्स्ट म्यापको आवश्यकता थियो।",
+      "source_title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "521b66a19b429792bef3de7b350492169f755faa6cbea6c4ccd3b6922e80dd1d",
       "created_at": "2026-12-17T00:15:26.990432+00:00",
@@ -2396,23 +2412,6 @@
       "hot_since": "2026-12-16T01:35:22.868519+00:00",
       "headline_ne": "केमियाका संस्थापक सदस्य नाथन लेफ्टेनेन्टको ७३ वर्षको उमेरमा निधन",
       "summary_ne": "फंक संगीतकारको निधनको घोषणा उनका पूर्व ब्याण्डका साथीहरूले फेसबूक मार्फत गरेका छन्।"
-    },
-    {
-      "id": "e99af468e34c158349eac2f196854e5128d260fd571b8bd424ec7ca3e96d49eb",
-      "created_at": "2026-12-16T01:25:38.871287+00:00",
-      "category": "entertainment",
-      "headline": "Timothy Busfield Faces Refiled Child Sex Abuse Charges in Albuquerque",
-      "summary": "Albuquerque prosecutors have refiled child sex abuse charges against Emmy-winning actor and director Timothy Busfield. The charges stem from his time directing episodes of the Fox series The Cleaning Lady, two months after a judge previously tossed out the indictment.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/timothy-busfield-charged-child-sex-abuse-1237251427/",
-      "image": "https://deadline.com/wp-content/uploads/2026/01/timothy-busfield.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e99af468e34c158349eac2f196854e5128d260fd571b8bd424ec7ca3e96d49eb",
-      "headline_ne": "अल्बुकर्कमा टिमथी बसफिल्डविरुद्ध बाल यौन दुर्व्यवहारको मुद्दा फेरि दर्ता",
-      "summary_ne": "अल्बुकर्कका अभियोजनकर्ताहरूले एमी विजेता अभिनेता तथा निर्देशक टिमथी बसफिल्डविरुद्ध बाल यौन दुर्व्यवहारको मुद्दा फेरि दर्ता गरेका छन्। न्यु मेक्सिकोका न्यायधीशले यसअघि अभियोग खारेज गरेको दुई महिनापछि फक्सको शृङ्खला 'द क्लिनिङ लेडी' निर्देशन गर्ने क्रमसँग जोडिएका दाबीहरूमाथि यो मुद्दा फेरि चलाइएको हो।",
-      "source_title": "Timothy Busfield Faces Child Sex Abuse Charges Again After Albuquerque DA Refiles Dismissed Claims; Actor “Disappointed”",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-16T01:25:38.871287+00:00"
     }
   ]
 }
