@@ -4824,15 +4824,17 @@
     "71251e38a799b1461903190665cbd39291c396f0676e6d0fea7b22bb162aab7f",
     "c9101f850368567872bb3ceafeeb3f1dc666ae33302b2a738dfd3f9b8174af50",
     "7f109c617eee8cf05de6ded1a3785fcb518b5246a5019b5ef79f64a2e3d0ef07",
-    "72993108164560433fa80938c0e3813d70f48f1f62b951df7ae1b538c50608d3"
+    "72993108164560433fa80938c0e3813d70f48f1f62b951df7ae1b538c50608d3",
+    "ac20feed714248eba84568ffa6c8a84c84dd3ada886e5ba28d424eeb9a8f6d3f",
+    "966fc1d7ff67552ac27bb14157c231153703455cf2bfb1bdd026eeab887fc597",
+    "7efd3c4843754d58d08ae415ed7c202931c3d90983ace4255acecfe290bad5ef",
+    "fc8580cb143e37f35e0b23d226d1f682fa12c8514194eb32a98e9c9faaf8376f",
+    "0c8696af6c680815bcf0c09955319252721a9d71478831b4a91c45b9f348e9f9",
+    "186f5c48d8d3e6a048a53f7b1703e438ae5980712a9ed96d3b85bd59cf9bdb69",
+    "e57e8b40e0e14da138f3a0f8c6d8557ee016cb1fea2bd9fafa074c26ed4ae2a8",
+    "a285b101b45ed7b0474f3b311eaef8f37f6d2599483a929c4a5c050004950187"
   ],
   "titles": [
-    "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
-    "Police send 25 seized phones for forensic examination",
-    "From Tickets to Tech, Here Are the Best Last-Minute Christmas Gifts for Music Lovers to Shop Online",
-    "Is insurance the answer?",
-    "Kodiak launches daily driverless freight runs in Texas",
-    "NASA Invites Media to Boeing’s Starliner Launch",
     "Preserving human understanding in the age of superintelligence",
     "‘Crystal Lake’ Renewed for Season 2 at Peacock",
     "Billionaire Warren Buffett leaves millions for longtime employees",
@@ -5126,22 +5128,26 @@
     "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
     "Google to pay record $1bn over 'pushing' AI tools on children and schools",
     "Google launches Titanium, its first dedicated frontier cyber model",
-    "Burnham to unveil 10-year plan to 'put power back into people's hands'"
+    "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    "Nepal condemns attack on Nepali UN Peacekeepers in Syria",
+    "Michael McKean Cast In Fox Series ‘Katie Greaves’",
+    "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+    "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
+    "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
+    "Tamiflu may worsen survival among people who are critically ill with flu"
   ],
   "daily": {
-    "2026-12-16": {
-      "entertainment": 20,
-      "tech": 20,
-      "nepal": 20,
-      "music": 20,
-      "gaming": 20,
-      "science": 20,
-      "business": 16,
-      "ai": 14
+    "2026-12-17": {
+      "nepal": 1,
+      "entertainment": 1,
+      "tech": 1,
+      "gaming": 1,
+      "music": 1,
+      "science": 1
     }
   },
   "llm": {
-    "date": "2026-12-16",
-    "calls": 200
+    "date": "2026-12-17",
+    "calls": 8
   }
 }
