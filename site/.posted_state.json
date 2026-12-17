@@ -4954,13 +4954,14 @@
     "220b463477aa4ea42ac54a223f17482966c003002c1e0b2e6a390cf4d0785fbe",
     "c8c26da0c20664a3d7739f281a141d9975b2c82ccdbf79be00f4ff6fa2e4bd4b",
     "90dcac8bb8555867377a81668085fc41951c85745cdcfdef9f123195618c9726",
-    "1ebf7dbc4a676685b85c217a7101d1af787c205de650a9c87050504df14d6599"
+    "1ebf7dbc4a676685b85c217a7101d1af787c205de650a9c87050504df14d6599",
+    "a5771da924678016ca489043fe44a653241a373642ac5c447d6f78be35ed89e6",
+    "5d68dccca5a13ea4f25e11ea3bee412e2553e909ebf13f85f7876b0e19f3443b",
+    "c0f91029aaefd2ccf4003167718149f28931691a7634f510a271821d9fe4e4f9",
+    "3b57c8fdd2c1313daacb1365682221989d8aec5691990393fe0815e7e86c5978",
+    "58d31b75c1ac0cf5f37a775f01e6b199a22ffc978aee4f489ee471cf78f58ac8"
   ],
   "titles": [
-    "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
-    "AI taught robots to think. Now they need to learn to move.",
-    "The smallest thing in the universe could be a black hole",
-    "Seven arrested for harassing passengers in Balkhu",
     "Oscar Predictions via Feinberg Forecast: Scott’s Updated Picks Ahead of Christmas Break",
     "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
     "Rod Stewart to Headline Star-Studded Ukraine Benefit Concert in Manchester",
@@ -5256,15 +5257,19 @@
     "UNSG expresses profound sorrow over death of Nepali peacekeepers",
     "'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
     "The US government released hundreds of documents on UFOs this year",
-    "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary"
+    "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
+    "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
+    "President Paudel appoints ambassadors to four countries",
+    "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
+    "Daddy Yankee Pays Tribute to His Family in ‘Rosa Live’ Music Video"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 8,
-      "entertainment": 8,
+      "nepal": 9,
+      "entertainment": 9,
       "tech": 8,
-      "gaming": 8,
-      "music": 8,
+      "gaming": 9,
+      "music": 9,
       "science": 8,
       "business": 3,
       "ai": 3
@@ -5272,6 +5277,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 80
+    "calls": 81
   }
 }
