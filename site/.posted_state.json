@@ -1,9 +1,5 @@
 {
   "seen": [
-    "cd48f010d557901e798a867411aa23e81e7bb9efda622e4cfd5105b80667dcee",
-    "b6ef1a714dc9891f5ac4753d30ee940ef37a1920fb8f00cd44731ded4457f30c",
-    "010ebc1b7a8d38ed209676468a70c7c7d7c74a056c3207a1ff9d22912fa827bb",
-    "41cdcdbebc0ae3b9cc09d8569ee808249ad72a68dc92d6fd5f4aca507c6eab1b",
     "feae4d1b7af54d2bf4cd81eef21ad041665bf4504ad58d277d7b423c709e4f1b",
     "ec5e67377ccb3a3643e64681842cf376f47cf6794c257cfe5047da8f6b9fa565",
     "6c049574f2a2bbacb7bbfe673242a91be190ef51d50debe28d5dd9c52fde417d",
@@ -4999,11 +4995,13 @@
     "aa3ea7c82288f40e244339912818b950fc062b702529ca273e6ab92a878b17c6",
     "e7870cf95bb79edaa3130850c7e45c63d0dade9c09d981265d50601e433ad860",
     "a87e34ff79feed79fe4dbd74445dd8a0bdb790eb855ace08229f86444b9938bf",
-    "5addac38d158706133f3b65baf3ec477f40d27c34392abfeb65f21da83e48398"
+    "5addac38d158706133f3b65baf3ec477f40d27c34392abfeb65f21da83e48398",
+    "7673050d8f4dd9c02ace619914b526850f3f12dc190f8b79b0de07e723206ba6",
+    "34e1ed75e7e5349f797b548f6584550ab796afc97eac20329349dc6ca181a9ff",
+    "96e93181cf895db75f2453535dbb81dc71c20e2a093a6cf909bec0fe00fd1277",
+    "0cdb6ac63772f77f75a71661632aebe73c66abef82d6f93bbdeee13b23249e45"
   ],
   "titles": [
-    "‘Wonka’s The Golden Ticket’ Renewed for Season 2 at Netflix",
-    "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence",
     "Nepathya brings Nepali folk-rock to life for Melbourne audience",
     "Modest Mouse’s Mr. Brock Announces Solo Tour With Kevin Morby",
     "Neanderthals used ocher to work reindeer hides during the last Ice Age",
@@ -5301,7 +5299,9 @@
     "NASA Updates Exploration Architecture to Align with Space Policy",
     "Northern Coalsack Nebula",
     "Global post-election report",
-    "Nvidia’s board told to testify publicly about chip smuggling next year"
+    "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "Meta’s Muse wants to be the voice of your app",
+    "Claude will now let you trigger tasks and write emails by voice"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,11 +5312,11 @@
       "music": 16,
       "science": 13,
       "business": 8,
-      "ai": 10
+      "ai": 12
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 158
+    "calls": 159
   }
 }
