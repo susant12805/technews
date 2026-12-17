@@ -4849,10 +4849,10 @@
     "5effb9f71ae40e3222c083ffe396ba318f766cd8cc7e28e03d14295542827256",
     "9190086274b432d6b9b38efb1c7f8f7b45a30847aacf64d9e1230965e0af52af",
     "a34b983170b775fee5c0fb6c616822062b1bc1f7a970c64ce5b4ab74b4ccef7f",
-    "61a5dd9afdb855a151e1ea61a50585da1277fe1fc8b029daefbbb21f6ec30bf1"
+    "61a5dd9afdb855a151e1ea61a50585da1277fe1fc8b029daefbbb21f6ec30bf1",
+    "cde4124590239b2ed0556b1d798ac7dbba18e2a18025d7010add9ed1ce16e2bf"
   ],
   "titles": [
-    "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases",
     "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
     "Opposition MPs petition president to summon special parliamentary session",
     "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
@@ -5151,7 +5151,8 @@
     "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
     "Bungie Veteran Officially Joins New Halo Studio",
     "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "Meta’s Muse can now make images and videos, so brace for holiday AI slop"
   ],
   "daily": {
     "2026-12-17": {
@@ -5162,11 +5163,11 @@
       "music": 2,
       "science": 2,
       "business": 2,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 18
+    "calls": 19
   }
 }

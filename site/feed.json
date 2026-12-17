@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T00:25:22.072515+00:00",
+  "updated": "2026-12-17T01:10:26.102506+00:00",
   "posts": [
+    {
+      "id": "cde4124590239b2ed0556b1d798ac7dbba18e2a18025d7010add9ed1ce16e2bf",
+      "created_at": "2026-12-17T01:10:26.102506+00:00",
+      "category": "ai",
+      "headline": "Meta's Muse Agent Now Generates Images and Videos",
+      "summary": "Users of Meta's Muse agent are now able to generate both images and videos. These AI-generated creations can be shared across the company's various social media applications.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cde4124590239b2ed0556b1d798ac7dbba18e2a18025d7010add9ed1ce16e2bf",
+      "headline_ne": "मेटाको म्युज एजेन्टले अब तस्बिर र भिडियोहरू बनाउन सक्ने",
+      "summary_ne": "मेटाको म्युज एजेन्टका प्रयोगकर्ताहरूले अब तस्बिर र भिडियोहरू जेनेरेट गर्न सक्ने भएका छन्। यी सिर्जनाहरू कम्पनीका विभिन्न सामाजिक सञ्जाल एपहरूमा सेयर गर्न सकिन्छ।",
+      "source_title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64",
       "created_at": "2026-12-17T00:25:22.072515+00:00",
@@ -2403,23 +2419,6 @@
       "headline_ne": "एभेन्जर्स: डुम्सडेको पोस्ट-क्रेडिट सिन निश्चित हलहरूमा मात्र देखाइने",
       "summary_ne": "मार्वलको यो निर्णयप्रति दर्शकहरूबाट तीव्र आलोचना भइरहेको छ।",
       "hot_since": "2026-12-16T14:50:24.882477+00:00"
-    },
-    {
-      "id": "74bbd978820b6fca9ea4b9a12d0b0a2bbfb46078ec432d66132b277cbf209cd7",
-      "created_at": "2026-12-16T01:25:38.875783+00:00",
-      "category": "nepal",
-      "headline": "Rain and snowfall likely in Himalayan regions today",
-      "summary": "KATHMANDU: Himalayan regions across the country are likely to receive light rain and snowfall today under the partial influence of westerly winds, while generally cloudy conditions are expected in high-altitude areas. According to the Department of Hydrology and Meteorology, a…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/16/579527/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/04/weather-2-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=74bbd978820b6fca9ea4b9a12d0b0a2bbfb46078ec432d66132b277cbf209cd7",
-      "source_title": "Rain and snowfall likely in Himalayan regions today",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "आज हिमाली क्षेत्रमा वर्षा र हिमपातको सम्भावना",
-      "summary_ne": "काठमाडौँ: पश्चिमी वायुको आंशिक प्रभावका कारण आज देशका हिमाली क्षेत्रहरूमा हल्का वर्षा र हिमपातको सम्भावना रहेको छ भने उच्च पहाडी भूभागमा आंशिकदेखि सामान्य बदली रहने अपेक्षा गरिएको छ। जल तथा मौसम विज्ञान विभागका अनुसार…",
-      "hot_since": "2026-12-16T04:40:20.855462+00:00"
     }
   ]
 }
