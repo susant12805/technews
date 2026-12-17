@@ -1,15 +1,5 @@
 {
   "seen": [
-    "649232d8291769df0983665e8748defe83e1a1da4d025a7395e66555bf3fe76d",
-    "83bbf1549451442e253c38c2f1d154e23a989ee8202ee50eb00c9a01b7c233b4",
-    "ddd992cd573930a08038c5ebcd7cea48fdd5bcac48b6877161b30b237f4076bd",
-    "51f2207efdef0f67f92796e924aed9230425673ff7c6045a552f716f03fea070",
-    "1b51d121d5cce962b374c3a3cfd0b0d40142b07d1a4a1455aa8177daf32c31de",
-    "2f94b2cb785ac75f8ba349fcadcb0496a9af76953b050b2e5d4a0e5c899dbeb4",
-    "90c5c47404c3621c48bda5e6590000bf3d71e04b3c166f3d72ac3851f081a14f",
-    "869fa5709944f22bd646ab62c5a7e1bbea5fb1ce6ceeda463cffae23c1cfcae5",
-    "5b602c4fd77d711d8b37b80cb5befb86cfae0f25d1e8e9c34bf197b6670e1807",
-    "c9f5c0d7dd8fc7a34538d088b61774a9eb2eba85f8e7ae8bae8bc5ac12c508e3",
     "0c597bb3637d70306bc94e6cb71c8a4f0cffc411c2ba30ce1cdbd550bb721904",
     "bd31e26af4de2e84f3e42f315180a9ddc86122dc059282cc47f1ed71f18e5006",
     "c371b54c41d9f95d46252a9fbcf64a1f70ef335e4fa6637e6707c300a861b87c",
@@ -4999,14 +4989,19 @@
     "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc",
     "358cb3527bbf22ce4ec1bef306856cd54ee796db1f2c2560f8519c1761e2f657",
     "a12bc9dd0fdde736c93cae2fbfaf1ca07e6d3969a244dc832a120a02319b36c6",
-    "ddc8408ab836a472eb0c3f4262d6d9d6ac533c389b7daa0202e589b2a2199f76"
+    "ddc8408ab836a472eb0c3f4262d6d9d6ac533c389b7daa0202e589b2a2199f76",
+    "d7e0e904abb3fb3a832067f107cf86517a3092a879daef6779a2899ceb992e81",
+    "b54263d7be81a75de3ff3b1af4adef9ff587024136b14ae1ff69a870fd6bcea2",
+    "c4f0e1b5606d42a0943cff1879b5533e8f1f1887dbf93f395e3d53bc399687dc",
+    "a0a7b5ece047bbeb434e78dd894fa9200f5867bc3c7e5dc7ac07d569fa162e60",
+    "c8b8b9275fe34369bbb49cd55266d1db73a56ace85e62e77e2a49cbddcdfff4e",
+    "69464500e453a41cb5ebb6de32e20350e7a4e7b64024dab4cc22184f5e2cfca6",
+    "0734e1dd9e0bf06df42fcfae35ec6f1d927ec6858e0205223abbfd8635e680fa",
+    "fbe7f8f206fbd07f722f392f05feae156676dc7b3c09336c963772ccb8f7d636",
+    "84fd93b873406f3252e1d06f0edfa0a375dfa01b167f4e3c28c240b5ab82fd02",
+    "5fecc9d7a6dd8665369bab5976cda8bf285195ed3e5436c28facdb8d4261b3a2"
   ],
   "titles": [
-    "The Dia browser is going all in on the split screen",
-    "Arctic saw record greening, worsening ocean acidification in 2026",
-    "Car finance compensation scheme axed - how does it affect you?",
-    "Al Pacino, Carol Burnett & Samuel L. Jackson Among Presenters And Guests For Golden Globes Special Honoring Melissa McCarthy & Sylvester Stallone",
-    "Alabama Shakes Line Up 2027 Tour",
     "\"It won't be the last we hear of this\" - As we await a verdict in Rockstar's landmark employment tribunal, we ask what happens next",
     "PM Balen calls Cabinet meeting for Wednesday",
     "Multimedia: NASA Finds New Structures at Solar System’s Edge",
@@ -5301,15 +5296,20 @@
     "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
     "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
     "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
-    "Frontier labs aren’t opening up AI chatbots for user safety testing"
+    "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "Bungie’s Marathon Officially Gets a Free Edition in 2027",
+    "‘Nocturne’ Renewed for Season 2 at Apple TV",
+    "RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards",
+    "Court refuses to remand Congress leader Khatiwada",
+    "Signal’s Meredith Whittaker warns AI could end private messaging within two years"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 14,
-      "entertainment": 14,
-      "tech": 14,
-      "gaming": 14,
-      "music": 14,
+      "nepal": 15,
+      "entertainment": 15,
+      "tech": 15,
+      "gaming": 15,
+      "music": 15,
       "science": 11,
       "business": 7,
       "ai": 7
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 140
+    "calls": 141
   }
 }
