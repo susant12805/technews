@@ -4850,15 +4850,15 @@
     "9190086274b432d6b9b38efb1c7f8f7b45a30847aacf64d9e1230965e0af52af",
     "a34b983170b775fee5c0fb6c616822062b1bc1f7a970c64ce5b4ab74b4ccef7f",
     "61a5dd9afdb855a151e1ea61a50585da1277fe1fc8b029daefbbb21f6ec30bf1",
-    "cde4124590239b2ed0556b1d798ac7dbba18e2a18025d7010add9ed1ce16e2bf"
+    "cde4124590239b2ed0556b1d798ac7dbba18e2a18025d7010add9ed1ce16e2bf",
+    "10d45a24ca686224a79cbc919e535747c994a0eb8428a1476b7f419498f9e041",
+    "32376f983eb9989b0095c45b4ef4b02a7144d75acdb801b24a3efeb60cf27259",
+    "35258f442616446270e66efe41f12ac725dfb7a1f505b31ef07be8c791d68dab",
+    "af21f96306aea5c2c80c0c261a9fca2c0e42148ad36ab3d3a98af955343622e3",
+    "06033064fbf6b1b67db71f262b9cab4b37a29704ea0c1072c1b46d08a79bb7d5",
+    "d3208c4ad15e213c13aac7d2b955e35da7f320f37e09715a0764fe5daeccaae9"
   ],
   "titles": [
-    "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
-    "Opposition MPs petition president to summon special parliamentary session",
-    "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
-    "Dionne Warwick Retires From Performing at 86 Years Old: ‘My Feet Are Getting a Little Tired’",
-    "NRB fixes foreign exchange rates for today",
-    "Ella Langley’s 2027 Dandelion Tour Sold Out Quickly, But Here’s How You Can Still Buy Tickets Online",
     "These New Bass Pro Shop-Branded Cashmere Onesies From Brad Pitt Cost $5,000",
     "Frankie Valli Moved to ICU After Being Hospitalized for Four Days",
     "Kathmandu’s minimum temperature drops to 3.7 degrees Celsius",
@@ -5152,22 +5152,28 @@
     "Bungie Veteran Officially Joins New Halo Studio",
     "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
     "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "Meta’s Muse can now make images and videos, so brace for holiday AI slop"
+    "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
+    "I don't want your goddamn Claude output",
+    "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
+    "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
+    "Will these two arbitrary thresholds really determine the fate of humanity?",
+    "New ordinance offers no route to reopening Chitwan’s former jungle hotels"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 2,
-      "entertainment": 2,
-      "tech": 2,
-      "gaming": 2,
-      "music": 2,
-      "science": 2,
+      "nepal": 3,
+      "entertainment": 3,
+      "tech": 3,
+      "gaming": 3,
+      "music": 3,
+      "science": 3,
       "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 20
+    "calls": 21
   }
 }
