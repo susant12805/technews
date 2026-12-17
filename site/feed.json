@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T18:00:45.116143+00:00",
+  "updated": "2026-12-17T18:10:31.776282+00:00",
   "posts": [
+    {
+      "id": "e5f0b4156fa3d4def0af07cd33b61becf8b3fcafca430ea161f1a9e770b00a4d",
+      "created_at": "2026-12-17T18:10:31.776282+00:00",
+      "category": "ai",
+      "headline": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e5f0b4156fa3d4def0af07cd33b61becf8b3fcafca430ea161f1a9e770b00a4d",
+      "source_title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0cdb6ac63772f77f75a71661632aebe73c66abef82d6f93bbdeee13b23249e45",
       "created_at": "2026-12-17T18:00:45.116143+00:00",
@@ -2422,23 +2436,6 @@
       "hot": false,
       "headline_ne": "टोम गोल्डा एस्टोबायोलोजी विभागको क्रिसमस ड्रिंक्सको आकर्षणमा",
       "summary_ne": "टोम गोल्डा साप्ताहिक कार्टुन"
-    },
-    {
-      "id": "aaa6c19cded243139c682d3503c29ae7c0898416425c05a0121212ea8d87b963",
-      "created_at": "2026-12-16T17:35:32.971369+00:00",
-      "category": "tech",
-      "headline": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "summary": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ https://news.ycombinator.com/item?id=50921426",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=aaa6c19cded243139c682d3503c29ae7c0898416425c05a0121212ea8d87b963",
-      "source_title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "trend": 6,
-      "hot": true,
-      "hot_since": "2026-12-16T17:35:32.971369+00:00",
-      "headline_ne": "एफटीसीसँगको समझदारीअनुसार गुगलले १ अर्ब डलर तिर्ने, विद्यालयहरूलाई एआई मोडबाट बाहिर बस्न दिइने",
-      "summary_ne": "गुगलले संघीय व्यापार आयोग (FTC) सँगको सम्झौताअनुसार १ अर्ब डलर तिर्ने भएको छ र विद्यालयहरूलाई एआई मोडबाट बाहिर (opt out) रहने अनुमति दिने भएको छ।"
     }
   ]
 }
