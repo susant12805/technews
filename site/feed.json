@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T17:20:35.805410+00:00",
+  "updated": "2026-12-17T17:25:44.138279+00:00",
   "posts": [
+    {
+      "id": "87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9",
+      "created_at": "2026-12-17T17:25:44.138279+00:00",
+      "category": "ai",
+      "headline": "OpenAI Publishes Report on ChatGPT Use in 2026 Elections",
+      "summary": "OpenAI has released a global post-election report detailing how ChatGPT assisted voters in finding reliable information. The document also highlights company efforts to prevent AI misuse and safeguard election systems during the 2026 elections.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/global-post-election-report",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=87588e29dd0215bb95082882e8f8943e5b40f01da21185517c89413cbfd11bd9",
+      "headline_ne": "OpenAI ले सन् २०२६ को निर्वाचनमा ChatGPT को प्रयोगबारे प्रतिवेदन सार्वजनिक गर्‍यो",
+      "summary_ne": "OpenAI ले सन् २०२६ को निर्वाचनमा मतदाताहरूलाई भरपर्दो जानकारी पाउन ChatGPT ले कसरी सहयोग गर्‍यो भन्नेबारे विश्वव्यापी प्रतिवेदन जारी गरेको छ। उक्त प्रतिवेदनमा कृत्रिम बौद्धिकता (AI) को दूरुपयोग रोक्न र निर्वाचन प्रणालीको रक्षा गर्न गरिएका प्रयासहरू पनि समेटिएका छन्।",
+      "source_title": "Global post-election report",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1d165b4f2e85d946bc25bd9fc699e9e0734c6637563125866ccb18acafef698a",
       "created_at": "2026-12-17T17:20:35.805410+00:00",
@@ -2418,23 +2434,6 @@
       "hot": false,
       "headline_ne": "सर्वोच्च अदालतद्वारा सरकारलाई कारण देखाउ आदेश जारी",
       "summary_ne": "काठमाडौं: निजामती कर्मचारीहरूको मोबाइल फोन जफत गरिएको विषयलाई चुनौती दिँदै दायर गरिएको रिट निवेदनमा सर्वोच्च अदालतले सरकारको नाममा कारण देखाउ आदेश जारी गरेको छ। न्यायाधीश टेकप्रसाद ढुङ्गानाको एकल इजलासले सरकारलाई उक्त आदेश जारी गर्दै..."
-    },
-    {
-      "id": "a5a456d982cc5e0eaf1469201791fe4a742bdfd90589839f26be1e5ced6b6464",
-      "created_at": "2026-12-16T17:05:27.663604+00:00",
-      "category": "music",
-      "headline": "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
-      "summary": "Capitol Records has also issued a statement: 'Contrary to some public statements, Capitol is working with the relevant parties to honor the agreed clearance terms'",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Doechii-12-16.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a5a456d982cc5e0eaf1469201791fe4a742bdfd90589839f26be1e5ced6b6464",
-      "source_title": "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-16T17:05:27.663604+00:00",
-      "headline_ne": "डाइचीको लेबलबारे गोटियेको मुद्दामा आयो प्रतिक्रिया, भुक्तानी नभएको बारे जानकारी नभएको दाबी",
-      "summary_ne": "क्यापिटल रेकर्ड्सले पनि एक विज्ञप्ति जारी गर्दै भनेको छ: 'केही सार्वजनिक विज्ञप्तिहरूको विपरीत, क्यापिटल सहमत क्लियरेन्स सर्तहरूको सम्मान गर्न सम्बन्धित पक्षहरूसँग काम गरिरहेको छ।'"
     }
   ]
 }
