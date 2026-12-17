@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3794ee67f43c9432cde15098377e900a6b6aa3615da9772c766a1a4421eb1b0b",
     "8aa77721f172d35915c6f8a5b2d83f1b9ae59571f4620300ad7399982d49323a",
     "54380bf27eeb260f75b5d38d07dfa58f9864fc6571737964a5203b60fed758d3",
     "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
@@ -4999,10 +4998,10 @@
     "98538433fd340d98a188c4bb7f972771a440ab50af6f0c9a4eed9b9cb9f1c899",
     "26bf876358f1e7adae816e2376bd57db819c9bb36b2d1420d966cf870d4c3af3",
     "6b6a53d87e82faa08de83ca1d50b323f65a2d6f9cc69589160047163bf8cd55f",
-    "b8b267658974612a8097f33afa2a5579d5c36f12e80cb5fc5d76f86ac3f79e57"
+    "b8b267658974612a8097f33afa2a5579d5c36f12e80cb5fc5d76f86ac3f79e57",
+    "a7698175fa0aa77818f3f35c6c5eef40c8982353e2272dd125e8deaa46765669"
   ],
   "titles": [
-    "Ask HN: How do I stop getting dumber",
     "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
     "10 Things We Just Learned About The Witcher 4",
     "Billy Joel Plays Classics During Rare Florida Stage Appearance",
@@ -5301,7 +5300,8 @@
     "Protest held in Kathmandu against Israel over killing of Nepali peacekeepers",
     "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
     "You can use Claude to dictate text in other apps and websites now",
-    "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us"
+    "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
+    "Mistral takes aim at China’s open AI dominance with two new models"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,11 +5312,11 @@
       "music": 17,
       "science": 13,
       "business": 8,
-      "ai": 13
+      "ai": 14
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 162
+    "calls": 163
   }
 }
