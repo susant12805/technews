@@ -1,12 +1,5 @@
 {
   "seen": [
-    "53c5b660660e3b26293c4fa5e8759ffcc80dd9394971e1611412a090c415d2df",
-    "fe31cdcbca9f5b4015d5fa1b4b1721b2ee90e46c34ec5b61168257c62b33379d",
-    "9c2cfa9b806c65b8a2d3a31015ed356424af22294bfdc36fde82e41077770300",
-    "79a37fa650fa7de2fac97c1e3e90e2f7e8d8f919dd1c5a4c80c37c068e4d59cf",
-    "3691bd7e02f36d126ad4ee07e66f35719a3bdebf31a8a634a67f47bb1ead6dae",
-    "94090180c74ae83d6c361914075880acc390358760eb6c1855dec083897289b2",
-    "94090180c74ae83d6c361914075880acc390358760eb6c1855dec083897289b2",
     "80d45f56748b03f3f3eee223cce95d9d8ac8dd7f6855d5ac490852ef9cb838b4",
     "80d45f56748b03f3f3eee223cce95d9d8ac8dd7f6855d5ac490852ef9cb838b4",
     "fa68750eab711b50862ac0f1c212611e2aa9179d245a8a2d6ff77b77752ce79e",
@@ -4999,15 +4992,16 @@
     "8ac6571ffae100955e58b40d7b0a484d06b31171b9c417423de05dbabcfa6636",
     "e7c8f359cd9985e8d2d7b9a42d4bceb3a6e23419f2c96a388f1c4cdaaf86441d",
     "1562478d0af338d46dabd74715e1f4f2100bd43e903ea92f493d7ace2ba4dc84",
-    "251459c295c0657d71ecbf5e4247af48816c80bd240e723ff144b51939b376fb"
+    "251459c295c0657d71ecbf5e4247af48816c80bd240e723ff144b51939b376fb",
+    "e6c4abe6bd4ee85b1d034c3e28a94cfd48c5948b309741f65f4389f1aa35851b",
+    "d2c5683a0005f2549e5fdba8f255d8894d2ddf995ec7ab9d553f3866298675aa",
+    "e5a88d1661922f6c0f50a5d93cd255a3c256e31eff2d2308d6e7db1344362098",
+    "10ed73c6848eff9abe92b57ae5e6d2d52cc307cd0ee9f03016dae390a841c18e",
+    "1e06c5df2d7f2b8e7da2f2ee272d3ca27a83eb7171ac2ccc7aeae709ca15976e",
+    "8c0946fc64702dfba91b85f2c5232764e975304a78fbb09c0972646744601e62",
+    "564842a5091a9dcd093c5be505a7359f410c256277a12bd9f32dc965b84e89b8"
   ],
   "titles": [
-    "Queen Latifah Returns to Host 2027 American Music Awards",
-    "You Gotta Get Through The First Two Hours Of Queen’s Domain, It’ll Be Worth It",
-    "Indian envoy pays courtesy call on VP Yadav",
-    "Muse AI now has a Windows app",
-    "A new kind of cyberattack is targeting coding agents",
-    "Johnny Depp Gets Four-Part Netflix Documentary Where ‘Nothing Was Off Limits’",
     "Nvidia is latest to challenge Jev with its first open weight decision model",
     "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
     "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
@@ -5301,22 +5295,28 @@
     "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
     "Man found dead in stream in Lamjung",
     "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "Mercor acknowledges customers paused projects after security incident"
+    "Mercor acknowledges customers paused projects after security incident",
+    "‘Paradise’ Confirms Release Date For Third & Final Season",
+    "Mistral 5 Nano and Flash",
+    "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
+    "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
+    "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
+    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 19,
-      "entertainment": 19,
-      "tech": 19,
-      "gaming": 19,
-      "music": 19,
+      "nepal": 20,
+      "entertainment": 20,
+      "tech": 20,
+      "gaming": 20,
+      "music": 20,
       "science": 15,
-      "business": 9,
+      "business": 10,
       "ai": 18
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 190
+    "calls": 191
   }
 }
