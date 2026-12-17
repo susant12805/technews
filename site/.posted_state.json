@@ -4869,10 +4869,12 @@
     "649749ac1a44b03f2694971ad982b764d824b4e8ba5ffd35a36e61cd0d1572eb",
     "08de6e53e19298eff8cac05941beff01f454cd180844bedc52d642e3b2532d79",
     "b6da5bf4ee30917000b5b830d5a5d6ed8e28f944148850846fed00deba4ded90",
-    "c5ad0594891130daecaab6418ab727f1194cd21f7a539502430faffa8efc1a65"
+    "c5ad0594891130daecaab6418ab727f1194cd21f7a539502430faffa8efc1a65",
+    "21204de39c0113cb4d3b73acebb5cf1606bb564dd12dfc18c865bfdc4366093d",
+    "c123b6bcf7af034090d41688e0e00822078866f65b36a500a7c4249aa20ef44b",
+    "f0b05badb548d6f7fcf4f59fe1e7a1dec034507544ce9e74dd6e1e4177ce8895"
   ],
   "titles": [
-    "I got hacked and now treat local security with more care",
     "‘Avengers: Doomsday’ Premiere Photos: Robert Downey Jr., Chris Evans and More Assemble",
     "Five parliamentary committees scheduled to meet today",
     "The Killers’ Dave Keuning Seeks Public’s Help in Identifying Armed Intruders Who Broke Into House",
@@ -5171,7 +5173,8 @@
     "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
     "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
     "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
-    "Let’s look back at the year’s best and weirdest science stories"
+    "Let’s look back at the year’s best and weirdest science stories",
+    "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks"
   ],
   "daily": {
     "2026-12-17": {
@@ -5181,12 +5184,12 @@
       "gaming": 4,
       "music": 4,
       "science": 4,
-      "business": 2,
+      "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 34
+    "calls": 35
   }
 }

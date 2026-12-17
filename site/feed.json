@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T02:40:28.472585+00:00",
+  "updated": "2026-12-17T03:05:25.405879+00:00",
   "posts": [
+    {
+      "id": "c123b6bcf7af034090d41688e0e00822078866f65b36a500a7c4249aa20ef44b",
+      "created_at": "2026-12-17T03:05:25.405879+00:00",
+      "category": "business",
+      "headline": "Microsoft and Amazon Join Trump AI Accord Amid Rising Cyber Threats",
+      "summary": "Microsoft and Amazon have joined Donald Trump's AI accord. Meanwhile, Microsoft executive Brad Smith warned that the technology sector is currently struggling with increasing cyber-attacks.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c123b6bcf7af034090d41688e0e00822078866f65b36a500a7c4249aa20ef44b",
+      "headline_ne": "साइबर आक्रमण बढिरहेका बेला माइक्रोसफ्ट र अमेजन ट्रम्पको एआई सम्झौतामा सामेल",
+      "summary_ne": "माइक्रोसफ्ट र अमेजन डोनाल्ड ट्रम्पको एआई सम्झौतामा सामेल भएका छन्। यसैबीच, माइक्रोसफ्टका अधिकारी ब्राड स्मिथले प्राविधिक क्षेत्रले बढ्दो साइबर आक्रमणसँग संघर्ष गरिरहेको चेतावनी दिएका छन्।",
+      "source_title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "08de6e53e19298eff8cac05941beff01f454cd180844bedc52d642e3b2532d79",
       "created_at": "2026-12-17T02:40:28.472585+00:00",
@@ -2398,22 +2414,6 @@
       "headline_ne": "ह्वाट्सएपबाट इन्स्टिङ्टलाई हटाएपछि मेटाले भारतमा ल्यायोर म्युज",
       "summary_ne": "लञ्चको समयमा म्युज एप भारतमा आईओएसमा मात्र उपलब्ध हुनेछ।",
       "hot_since": "2026-12-16T11:40:21.350997+00:00"
-    },
-    {
-      "id": "a08510871282e9d7386efb795c85fff0927c3b5539d9c007bc34f93791a40777",
-      "created_at": "2026-12-16T03:50:28.564135+00:00",
-      "category": "music",
-      "headline": "Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’",
-      "summary": "The lineup change was announced on Instagram following an apparent medical emergency at a reunion show in Nashville.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rock/superdrag-drummer-don-coffey-jr-exit-1236407683/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a08510871282e9d7386efb795c85fff0927c3b5539d9c007bc34f93791a40777",
-      "source_title": "Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सुपरड्रागले संस्थापक ड्रमवादक डोन कफी जुनियरसँग बाटो अलग गर्‍यौं: 'यो हामी कसैले चाहेको कुरा थिएन'",
-      "summary_ne": "न्यास्भिलमा भएको पुनर्मिलन कन्सर्टमा देखिएको स्वास्थ्य आपत्कालीन स्थितिको केही समयपछि इन्स्टाग्राममार्फत ब्यान्डको यो फेरबदलको घोषणा गरिएको हो।"
     }
   ]
 }
