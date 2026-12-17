@@ -1,7 +1,5 @@
 {
   "seen": [
-    "05a5237a285770a06db63dfc2731949951190325aa0c7abbf5f70e82b2592262",
-    "57708b6a3dfc74464fe198c7eaca64eefe02c4e81f4898faf9e4157a2cac0bba",
     "2a1462ab0119c8fbcc1e5c6d662eb6cbc8af9f195effaa7a6ff4cb49afc1d004",
     "08bf064b1b5b41bb752c743380cfa9bb44009dcb5b23cf4fcf2108f4e3fbc5ac",
     "f7b72fdc559fb7776b2f503f19d6d9e670227d4679c1fb77c2a7824c119f1042",
@@ -4999,10 +4997,11 @@
     "5c78bf6b9a1549f115ced50564dfa49e16b3e100da20bea63aea8e536148c490",
     "c57c8fafd0de3acd060da8880e7512a9c075dbbef6208b9eb9a9f84d6e3828b6",
     "595917643e19c373ae1c1d3fb8ef732a931f9526768f143128829392185e4058",
-    "196d926af7a05a700dfc4f8b97b758a05b8b00926cf71a89e87e06e2585602fc"
+    "196d926af7a05a700dfc4f8b97b758a05b8b00926cf71a89e87e06e2585602fc",
+    "b8ae3c6443cd7f9477ecfd112830e3dc4b7c2c332426cb8c1c4cba506e9855f4",
+    "e8802cddc07290ff57f8c889118e1b69bdb462fed5a7a118e9a24000f056a52b"
   ],
   "titles": [
-    "The Killers’ Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars",
     "Inter-Parliamentary Forum can make parliamentary practices more effective: President Paudel",
     "Water firms to cut bills by £209m over poor performance, Ofwat says",
     "Tesla gets the green light for FSD rollout in Europe",
@@ -5301,7 +5300,8 @@
     "Mexican Rock Icons Caifanes and Fobia Among Highlights of Vive Latino Spain’s 2027 Lineup",
     "Fortnite Winterfest Officially Goes Live with Free Presents for Every Player",
     "Who’s responsible for what an AI agent does with your money? No one’s sure",
-    "TikTok Hit With Record $2B-Plus EU Fine, Must Scrap “Addictive” Features: “The App Functions Like a Slot Machine”"
+    "TikTok Hit With Record $2B-Plus EU Fine, Must Scrap “Addictive” Features: “The App Functions Like a Slot Machine”",
+    "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,11 +5312,11 @@
       "music": 13,
       "science": 11,
       "business": 7,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 129
+    "calls": 130
   }
 }
