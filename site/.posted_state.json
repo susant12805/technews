@@ -4924,15 +4924,15 @@
     "c6ad03ef183d58b6ba7bcacfc11b2f5741c1f72693b20214b778b82e92a365e4",
     "5ff646a66f0a1af1270dc10d6bfe3d5578f6166557efaa9b29bc66b3155b4deb",
     "4422de9b509218ec2c51b563f201a97e13a2fd60121cd13da5ede951bc822cc9",
-    "4413a72ab5bea5cc1c77825df77aee67f5f6221820d6e489ec06050cdafad192"
+    "4413a72ab5bea5cc1c77825df77aee67f5f6221820d6e489ec06050cdafad192",
+    "0b5a3721dab7404b496849745340201eb2adf704394ce0428f48932fb30527a1",
+    "c81a3d17ff63a6c8a387b6181ee3619ee0b442915fa23807f226bc9d4b5633ec",
+    "5a82c1f78e118db104d3ef48c2c1e60cbcb82acc1625d7c64f6f964ce0a3be5e",
+    "ca8660b6b6671a12c3c1b56e74523fd1abb321f37d5e8fd90ff4c27ad5429559",
+    "92f23b1105f3f60b237e956c0c276ed711953655f30be33b5a2cf10d8f89b178",
+    "894c6323314accc53d8cac2616cc0dbcd90823291b68ab399d737ccb2af1c876"
   ],
   "titles": [
-    "UK electric vehicle sales target to be cut by government",
-    "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
-    "Quantum computers are now closer than ever to being useful – and dangerous",
-    "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom",
-    "Dhulikhel-Khawa road section to remain closed for upgrading",
-    "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
     "Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist",
     "Pay growth fails to outstrip price rises for first time in more than three years",
     "Car finance compensation scheme abandoned after watchdog errors",
@@ -5226,22 +5226,28 @@
     "Best Stocking Stuffers Under $50: Shop Gifts That Will Arrive Before Christmas",
     "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
     "Google scraps plan to force schools to allow AI summaries to use search",
-    "If an alien civilisation lived on a nearby planet, how could we tell?"
+    "If an alien civilisation lived on a nearby planet, how could we tell?",
+    "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
+    "Show HN: I'm 80 and built a wisdom playground with AI",
+    "UN Chief expresses sorrow over deaths of Nepali peacekeepers",
+    "Terra’s Parting Shot",
+    "Viral Sim Shows What It’s Really Like Living With ADHD",
+    "We May Live to See a Grimes Album Called Easy Listening"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 6,
-      "entertainment": 6,
-      "tech": 6,
-      "gaming": 6,
-      "music": 6,
-      "science": 6,
+      "nepal": 7,
+      "entertainment": 7,
+      "tech": 7,
+      "gaming": 7,
+      "music": 7,
+      "science": 7,
       "business": 3,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 60
+    "calls": 61
   }
 }
