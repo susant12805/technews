@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ef456713788d0169eff581729c45c5315ead8cb7e3c2663ee206863ad7a1b198",
     "e16e713610f424c8a4a50c3c5eb9f39c255f4c1279b7d46fc17458d1fc33d229",
     "84120723f1ed7c327820b0e33023d17df04bb68d84ec0a31a8f552332cc1389d",
     "5e246c9f10a09020c5d643f4e2f2bf0889c3658049df812929c0794aa712ba86",
@@ -4999,10 +4998,10 @@
     "8da0a2c925d1e852eedfedf83a97df4afba2e76b49460493f7fc12e46ff9204c",
     "4aaed8eb8a9ab407acebe964476b1567bf5c60a91e36fb57e80c22da7c8fe4c6",
     "fd7558825f9c0b5c8ba3ff97eef8e02fa075621516382cf20739d234fb018763",
-    "63d8af9cb5af2e2712dac40142ad89032eb245e3bd9f13577c85184236ced2dc"
+    "63d8af9cb5af2e2712dac40142ad89032eb245e3bd9f13577c85184236ced2dc",
+    "8b76c9ab02743720f7e0536c9bce46e5125797b7194237afef5b140eccb8a652"
   ],
   "titles": [
-    "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
     "GTA 6's Out of Control Mods Have Pirates Feeling Smug",
     "“We Cannot Say Goodbye to Each Other”: Casey McQuiston Returns to ‘Red, White & Royal Blue’ With a Novella and Sequel Film",
     "Gorillaz Set Latin American Debut for Immersive House of Kong Exhibition With Two-Month Mexico Residency",
@@ -5301,7 +5300,8 @@
     "Claude Conjectures",
     "Nepali peacekeepers in the line of fire",
     "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
-    "Small pipes could be a big business—if Autofac can automate it"
+    "Small pipes could be a big business—if Autofac can automate it",
+    "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
   ],
   "daily": {
     "2026-12-17": {
@@ -5311,12 +5311,12 @@
       "gaming": 18,
       "music": 18,
       "science": 15,
-      "business": 8,
+      "business": 9,
       "ai": 15
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 172
+    "calls": 173
   }
 }

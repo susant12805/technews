@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T19:35:25.835312+00:00",
+  "updated": "2026-12-17T19:40:41.734785+00:00",
   "posts": [
+    {
+      "id": "8b76c9ab02743720f7e0536c9bce46e5125797b7194237afef5b140eccb8a652",
+      "created_at": "2026-12-17T19:40:41.734785+00:00",
+      "category": "business",
+      "headline": "Lutnick rejects blame for Nvidia chip smuggling amid calls to resign",
+      "summary": "Lutnick faced calls to quit during a fiery committee hearing regarding Nvidia chip smuggling. He appeared agitated and accused senators of quoting fake news.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8b76c9ab02743720f7e0536c9bce46e5125797b7194237afef5b140eccb8a652",
+      "headline_ne": "एनभिडिया चिप तस्करीको आरोप अस्वीकार गर्दै लुटनिकलाई राजीनामा दिन दबाब",
+      "summary_ne": "एनभिडिया चिप तस्करीको विषयमा आयोजित समितिको तातो बहसमा लुटनिकलाई राजीनामा दिन माग गरिएको छ। सुनुवाइको क्रममा उनी आक्रोशित देखिएका थिए र सिनेटरहरूलाई 'फर्जी समाचार' उद्धृत गरेको आरोप लगाएका थिए।",
+      "source_title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "63d8af9cb5af2e2712dac40142ad89032eb245e3bd9f13577c85184236ced2dc",
       "created_at": "2026-12-17T19:35:25.835312+00:00",
@@ -2418,23 +2434,6 @@
       "hot": false,
       "headline_ne": "नेपाली कांग्रेसले पुंस २१ गतेका लागि संसदीय दलको विशेष बैठक आह्वान गर्यो",
       "summary_ne": "काठमाडौं: नेपाली कांग्रेसले राष्ट्रपति रामचन्द्र पौडेलद्वारा आह्वान गरिएको प्रतिनिधिसभाको अधिवेशनबारे छलफल गर्न पुस २१ गतेका लागि संसदीय दलको विशेष बैठक बोलाएको छ। नेपाली कांग्रेसका संसदीय दलका मुख्य सचेतक रमेश लेखकले... [नोट: 'रमेश लेखक' वा 'बासना थापा' लाई मूल अंग्रेजी पाठअनुसार मिलाइएको छ] नेपाली कांग्रेस संसदीय दलकी सचेतक पुष्पा भुसाल/मुख्य सचेतकले सूचना जारी गर्नुभएको हो।"
-    },
-    {
-      "id": "196b1c6fcc9495a846110e401aa2fac73b1a406da383462f183ad33f08f23d37",
-      "created_at": "2026-12-16T19:25:31.928471+00:00",
-      "category": "science",
-      "headline": "Neanderthals removed the flesh of their dead – but probably not for food",
-      "summary": "Cut marks on ancient Neanderthal bones have been interpreted as evidence of cannibalism, but an analysis of a vast collection of bones found in France suggests that the processing of human remains wasn't driven by nutritional need",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604898-neanderthals-removed-the-flesh-of-their-dead-but-probably-not-for-food/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324403294.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=196b1c6fcc9495a846110e401aa2fac73b1a406da383462f183ad33f08f23d37",
-      "source_title": "Neanderthals removed the flesh of their dead – but probably not for food",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "नियनडर्टलहरूले आफ्ना मृत व्यक्तिको मासु निकाल्थे– तर सम्भवतः खानाका लागि होइन",
-      "summary_ne": "प्राचीन नियनडर्टलहरूको हड्डीमा भेटिएका काटिएका निशानहरूलाई नरभक्षीपनको प्रमाणको रूपमा लिइएको छ, तर फ्रान्समा फेला परेका हड्डीहरूको विशाल सङ्ग्रहको विश्लेषणले मानव अवशेषहरूको यो किसिमको प्रशोधन पोषणसम्बन्धी आवश्यकताले नभएको देखाएको छ।",
-      "hot_since": "2026-12-16T21:05:19.638757+00:00"
     }
   ]
 }
