@@ -4961,7 +4961,8 @@
     "3b57c8fdd2c1313daacb1365682221989d8aec5691990393fe0815e7e86c5978",
     "58d31b75c1ac0cf5f37a775f01e6b199a22ffc978aee4f489ee471cf78f58ac8",
     "93518cbe19381e529f98f168eaf5df97deb7db64b00954ee8e768bc4d9456529",
-    "b0da32f3c756143cf69ac6391d006880227f7863a7b7e8b07fb3dde94f8ef8e8"
+    "b0da32f3c756143cf69ac6391d006880227f7863a7b7e8b07fb3dde94f8ef8e8",
+    "f6e859e06de5edf379b1062fefbaf86a3b5a7e5ee55201fc46496efacd6d44d2"
   ],
   "titles": [
     "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
@@ -5279,6 +5280,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 85
+    "calls": 86
   }
 }
