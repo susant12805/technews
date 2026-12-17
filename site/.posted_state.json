@@ -4901,10 +4901,11 @@
     "0a572194eb253719e37e54bb3ef4d3ac3ec2ac6085520a983f773596fbb78013",
     "7d6eb1fe070a1c38d6bae297e74aa07f6a4d88aa8aa872f487b1adc8390b589e",
     "528e5ce8dd7701096a030160faced30680a46b1af7acda7b58346f34d4b0a072",
-    "5baf8b2b0c93aa8872cc13e4fd787cf406e5407f54aa07e6b5665e27eb46c18e"
+    "5baf8b2b0c93aa8872cc13e4fd787cf406e5407f54aa07e6b5665e27eb46c18e",
+    "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e",
+    "c15a5e33bf07a7d9bd87fc4da581d6458af008f9eac356df16c3ff4216871a3e"
   ],
   "titles": [
-    "Nepal and Namibia in race for World Cup Qualifier Playoff title",
     "Trump Gets Power to Name Top U.S. Copyright Official Via Congressional Funding Bill",
     "Many Shades of Lake Magadi",
     "Marvel Shares Heartfelt Patrick Stewart Tribute During ‘Avengers: Doomsday’ World Premiere: ‘We Got to Work With Our Hero’",
@@ -5203,7 +5204,8 @@
     "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
     "Tattoo parlor locations and options in GTA 6",
     "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-    "This week’s new questions"
+    "This week’s new questions",
+    "How Higgsfield built a fast-growing business around AI video"
   ],
   "daily": {
     "2026-12-17": {
@@ -5214,11 +5216,11 @@
       "music": 5,
       "science": 5,
       "business": 3,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 49
+    "calls": 50
   }
 }
