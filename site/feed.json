@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-17T11:05:29.081100+00:00",
+  "updated": "2026-12-17T11:30:37.478192+00:00",
   "posts": [
+    {
+      "id": "7b1f086d624076a17956ae6a24bd65a037685ca2f0b9a52e2a2232676d9fa563",
+      "created_at": "2026-12-17T11:30:37.478192+00:00",
+      "category": "tech",
+      "headline": "Google is limiting Search results for users who aren’t signed in",
+      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7b1f086d624076a17956ae6a24bd65a037685ca2f0b9a52e2a2232676d9fa563",
+      "source_title": "Google is limiting Search results for users who aren’t signed in",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f726cf5fd01d07dfb3caeced230eb405e898f9f3db14125877dc3e586e574f15",
+      "created_at": "2026-12-17T11:30:37.476322+00:00",
+      "category": "science",
+      "headline": "FBI Warns Quantum Computing Researchers of Hacking Risks",
+      "summary": "As the quantum computing industry continues to grow, the FBI is issuing warnings to researchers in the field regarding real hacking risks. The agency advises awareness of these threats as quantum technology develops.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605032-hackers-are-coming-for-quantum-computers-warns-the-fbi/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324212267.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f726cf5fd01d07dfb3caeced230eb405e898f9f3db14125877dc3e586e574f15",
+      "headline_ne": "क्वान्टम कम्प्युटिङका अनुसन्धानकर्ताहरूलाई ह्याकिङको जोखिमबारे एफबीआईको चेतावनी",
+      "summary_ne": "क्वान्टम कम्प्युटिङ उद्योगको विकाससँगै एफबीआईले यस क्षेत्रका अनुसन्धानकर्ताहरूलाई वास्तविक ह्याकिङ जोखिमप्रति सचेत गराएको छ। क्वान्टम प्रविधिको विकास हुँदै जाँदा यस्ता खतराहरूप्रति सचेत रहन एजेन्सीले सुझाव दिएको छ।",
+      "source_title": "Hackers are coming for quantum computers, warns the FBI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "63719a08b0b4e624bdc92af0c21893c39e49f87454fd814cc97e941604607198",
       "created_at": "2026-12-17T11:05:29.081100+00:00",
@@ -2387,36 +2417,6 @@
       "hot": false,
       "headline_ne": "उनका वकिल च्याटजीपीटी हुन्: उनले कहिले देखाउन सक्छन् गोपनीय प्रमाण?",
       "summary_ne": "आफ्नो एआई (AI) प्रयोगलाई लिएर एयरबीएनबीविरुद्ध संघर्षरत क्यान्सासका एक व्यक्तिमाथि प्रतिबन्धको खतरा छ।"
-    },
-    {
-      "id": "8580244f018556a0f5f8add68d18fd00136b7bf5da4434eb6467aa3ab5c08648",
-      "created_at": "2026-12-16T12:15:30.427546+00:00",
-      "category": "gaming",
-      "headline": "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
-      "summary": "Contrary to common belief, women can become witchers, and The Witcher 4 will explain Ciri's choice to undergo the Trial of the Grasses.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/the-witcher-4-ciri-trial-of-the-grasses-women-witchers-explained/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ciri-the-witcher-4-eyes.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8580244f018556a0f5f8add68d18fd00136b7bf5da4434eb6467aa3ab5c08648",
-      "source_title": "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "द विचर ४ का निर्देशकले खेलले सिरीको ठूलो विवादलाई सम्बोधन गर्ने आधिकारिक रूपमा पुष्टि गरे",
-      "summary_ne": "प्रचलित मान्यता विपरीत, महिलाहरू पनि विचर बन्न सक्छन्, र द विचर ४ ले 'ट्रायल अफ द ग्रासेस' बाट गुज्रिने सिरीको छनौटको व्याख्या गर्नेछ।"
-    },
-    {
-      "id": "5471c8ddc4c701f95df6258fad67343d478523754f0314bc73ce6f36905d373c",
-      "created_at": "2026-12-16T12:15:30.418025+00:00",
-      "category": "entertainment",
-      "headline": "Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: ‘This Year Has Been Extremely…",
-      "summary": "Justin Kurzel, the director behind “Snowtown,” “Nitram” and “The Narrow Road to the Deep North,” has been elected to the board of the Australian Film Institute alongside producer Penelope McDonald. The vote caps a year of upheaval at the organization, during which George Miller…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/justin-kurzel-penelope-mcdonald-afi-board-miller-exit-1236976388/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Justin-Kurzel-Penelope-Mcdonald.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5471c8ddc4c701f95df6258fad67343d478523754f0314bc73ce6f36905d373c",
-      "source_title": "Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: ‘This Year Has Been Extremely Difficult’",
-      "trend": 2,
-      "hot": false
     }
   ]
 }

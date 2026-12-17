@@ -4985,11 +4985,12 @@
     "b969aab58f7223f5683035cb3c9dc11a0847c51193eb9e88ad325e9429036b0e",
     "69baec491cc66fb398290949aa06b9fb5b51aca8cce42b97e6e857a3185e6eb0",
     "63719a08b0b4e624bdc92af0c21893c39e49f87454fd814cc97e941604607198",
-    "4fb81ef2a4d39c07d8e0c226770894ab26753586edb06ba2051f97a88e4bea3a"
+    "4fb81ef2a4d39c07d8e0c226770894ab26753586edb06ba2051f97a88e4bea3a",
+    "2786623d50990ac888e57dee18e40ff78e216c101d64b548e9d7bac5ee1aa862",
+    "f726cf5fd01d07dfb3caeced230eb405e898f9f3db14125877dc3e586e574f15",
+    "7b1f086d624076a17956ae6a24bd65a037685ca2f0b9a52e2a2232676d9fa563"
   ],
   "titles": [
-    "Nepali Army helicopter rescues mother and infant in Bajura",
-    "Alanis Morissette Ex-Staffer Denies Airport Drugs Were Hers, Claims Singer ‘Thanked’ Her For Taking Fall",
     "Claude now lets you create widgets on iOS and Android",
     "Neuralwatt says it can double inference capacity without new power plants — here’s how",
     "Sainsbury's latest business to be hit by data breach",
@@ -5287,22 +5288,24 @@
     "Nepal-South Korea",
     "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update",
     "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
-    "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’"
+    "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
+    "Hackers are coming for quantum computers, warns the FBI",
+    "Google is limiting Search results for users who aren’t signed in"
   ],
   "daily": {
     "2026-12-17": {
       "nepal": 11,
       "entertainment": 11,
-      "tech": 8,
+      "tech": 9,
       "gaming": 11,
       "music": 11,
-      "science": 9,
+      "science": 10,
       "business": 4,
       "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 104
+    "calls": 105
   }
 }
