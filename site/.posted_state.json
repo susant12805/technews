@@ -1,6 +1,5 @@
 {
   "seen": [
-    "cc0a8979df2d0d8724e96570dfc7472ef8a70c967bf35ae1c3788052dd5058d9",
     "a6a4259939dacd66d03555efb619a5229a4b610b398941a0778fbc24c44c1414",
     "77321dbcc57609d3052db3cfdbe6df51af525d0b8812fe00ee67d8bea9405a1d",
     "b20d5b05a3b17eff0a8b2ac0142f80216971ac7d93d368c9fd5bce1681375a30",
@@ -4999,10 +4998,10 @@
     "ddd84a515280649b2e06aed690d80ecc9649ebad0a9dfc64341b05b953391184",
     "468a060d061bb864bda6c364382328533468538ab7e30a42e6cc339cdb4a50a6",
     "dd1509c139eb8ef6d7d50aa9e7afbc2f90e8d013866b6d52cbef5219ac361a92",
-    "c6116ec522483c0ca2071a544d93029832627545385d6a0a94bff09b42c50715"
+    "c6116ec522483c0ca2071a544d93029832627545385d6a0a94bff09b42c50715",
+    "eda05bd59225acbd0cf84d6156567b3b8cb16858edd408dca890ce6e4344263b"
   ],
   "titles": [
-    "Shivnath and Thori top provincial local governance rankings",
     "OpenPilot 1.0",
     "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
     "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -5301,7 +5300,8 @@
     "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
     "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
     "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-    "Housing, health and welfare: BBC reporters on what PM's plan means for you"
+    "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+    "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control"
   ],
   "daily": {
     "2026-12-17": {
@@ -5310,7 +5310,7 @@
       "tech": 20,
       "gaming": 20,
       "music": 20,
-      "science": 16,
+      "science": 17,
       "business": 11,
       "ai": 19
     }

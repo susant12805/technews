@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T23:30:48.911861+00:00",
+  "updated": "2026-12-17T23:35:28.924149+00:00",
   "posts": [
+    {
+      "id": "eda05bd59225acbd0cf84d6156567b3b8cb16858edd408dca890ce6e4344263b",
+      "created_at": "2026-12-17T23:35:28.924149+00:00",
+      "category": "science",
+      "headline": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=eda05bd59225acbd0cf84d6156567b3b8cb16858edd408dca890ce6e4344263b",
+      "source_title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c6116ec522483c0ca2071a544d93029832627545385d6a0a94bff09b42c50715",
       "created_at": "2026-12-17T23:30:48.911861+00:00",
@@ -2422,23 +2436,6 @@
       "hot": true,
       "headline_ne": "बालबालिका र विद्यालयहरूमा एआई उपकरण 'लादेको' आरोपमा गुगलले तिर्नुपर्ने भयो कीर्तिमानी १ अर्ब डलर",
       "summary_ne": "गुगलले विद्यालयहरूले एआईमा प्रतिबन्ध लगाए पनि आफ्नो सर्च इन्जिन प्रयोग गर्न अनुमति दिइने बताएको छ — जुन नोभेम्बरमा गरिएको उसको घोषणाबाट ठूलो युटर्ब (पछाडि हट्नु) हो।",
-      "hot_since": "2026-12-17T02:25:24.648862+00:00"
-    },
-    {
-      "id": "6e68675eb90e6328dd5a4a591bebd079647b3088d9ab4a35698f888f4a5663f5",
-      "created_at": "2026-12-16T21:55:27.114238+00:00",
-      "category": "business",
-      "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6e68675eb90e6328dd5a4a591bebd079647b3088d9ab4a35698f888f4a5663f5",
-      "source_title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "एनभिडियाका हाेमले बन्द इजलासमा विदेशीहरूसँग थप यौनसम्पर्क भएको स्वीकार गरे",
-      "summary_ne": "एआई कम्पनीका प्रमुख कार्यकारी अधिकृतमा रूपमा पुनः नियुक्त भएको केही सातामात्रै भएकाले यसले हुमाथि छानबिन थप तीव्र पार्ने सम्भावना छ।",
       "hot_since": "2026-12-17T02:25:24.648862+00:00"
     }
   ]
