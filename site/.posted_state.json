@@ -4940,15 +4940,17 @@
     "a9933a355dc1dd03f0635143709cbb20def11014ad8e1fd02825defbfc9e191e",
     "8b196a5f6e6d3eed4e391864332854e2dda8b21ed5ed42712d0affa2f40e99e9",
     "52668acbec69228cd71c0b0dd594b24ca75354e46be8575a24cde008ca6d4078",
-    "83274b0cfb3c1ca79bfd154f58b94f4caaff23a9bc12507a20851ae3c3503682"
+    "83274b0cfb3c1ca79bfd154f58b94f4caaff23a9bc12507a20851ae3c3503682",
+    "30ef58d800532646cf6863d604f46857fc593fa84c17709d35e4ff1821e6a00c",
+    "e6f19984372f1f0ebe95d56842ad4fb1c275308e1c347fb25e955edbb075c93a",
+    "0c2862f98d805d940e6a693c49737422aaad6baa7eb181e96296d8721a006eb8",
+    "d886b77c9bad9f46bdb15ba3937a856c198b05854a9491d72a2d00c37044fc6e",
+    "04a668fd6ce55248ff1f6dfb15ba1321f6d98e0b683143474ecc9a812f108699",
+    "3f00ad5da6ecc9ff8c15ae83012bbc0a83e1e8abb7faefbe2abd16e98514c2f7",
+    "2f25f5ea22c126613e290d2a38d4674a5f38e50241cbaeed652f72c37333791e",
+    "9f77d11db707a362df65fdfd6679276ea9fb811e4f0bcbc4f7b855ce74130f4a"
   ],
   "titles": [
-    "Oklou, MIKE, and More: This Week’s Pitchfork Selects Playlist",
-    "Pay growth fails to outstrip price rises for first time in more than three years",
-    "Car finance compensation scheme abandoned after watchdog errors",
-    "Free press prerequisite for democracy: Speaker Aryal",
-    "Zendaya Reveals the “Ongoing Battle” Between Her and Tom Holland",
-    "The Witcher 4 Devs Wanted To Ensure That ‘Every Ending Of The Witcher 3 Can Be Honored’",
     "Dance Festival & Entertainment Company Breakaway Names Piper Heitzler Chief Revenue Officer",
     "AI taught robots to think. Now they need to learn to move.",
     "The smallest thing in the universe could be a black hole",
@@ -5242,22 +5244,28 @@
     "UN Chief expresses sorrow over deaths of Nepali peacekeepers",
     "Terra’s Parting Shot",
     "Viral Sim Shows What It’s Really Like Living With ADHD",
-    "We May Live to See a Grimes Album Called Easy Listening"
+    "We May Live to See a Grimes Album Called Easy Listening",
+    "Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
+    "Condemn Alpöge and Anthropic's anti-scientific behavior",
+    "UNSG expresses profound sorrow over death of Nepali peacekeepers",
+    "'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
+    "The US government released hundreds of documents on UFOs this year",
+    "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 7,
-      "entertainment": 7,
-      "tech": 7,
-      "gaming": 7,
-      "music": 7,
-      "science": 7,
+      "nepal": 8,
+      "entertainment": 8,
+      "tech": 8,
+      "gaming": 8,
+      "music": 8,
+      "science": 8,
       "business": 3,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 70
+    "calls": 71
   }
 }
