@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=6530a8abc9b34cb57c0d0c4035843c1ded800f5c829509f4094d38438d3cee99",
       "source_title": "Your Govee smart Christmas lights could have given a hacker your home address",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "तपाईंका गोभी स्मार्ट क्रिसमस लाइटहरूबाट ह्याकरले घरको ठेक्का पत्ता लगाउन सक्ने खतरा",
+      "summary_ne": "यो पर्वको समयमा तपाईं छिमेकीको झिलिमिली घर देखेर ईर्ष्या गर्नुहुन सक्छ। सायद स्मार्ट एलइडी लाइटहरू जोड्ने बेला पनि भयो होला। तर किन्नुअघि, यो वर्गका अग्रणी ब्रान्डमध्ये एक गोभी (Govee) ले एक ठूलो सुरक्षा त्रुटिलाई कसरी सामना गर्‍यो भन्ने कुरा सुन्न चाहनुहोला। अक्टोबरमा, एक..."
     },
     {
       "id": "114f877197fa559c2b988cf8a13a521a455712413c921cdf4248feb36ae30c73",
@@ -704,10 +706,11 @@
       "image": "https://kotaku.com/app/uploads/2026/07/steve-rogers-1280x720.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=1842624ba45d81e3bdff88377b7f6b6974f22e44784b59436d39661ac06500ee",
       "source_title": "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एभेन्जर्सः सिक्रेट वार्ज फिल्म ‘डुम्सडे’ को फ्यान प्रतिक्रियाको आधारमा परिवर्तन हुने छैनः ‘यो सामान्यतया खराब नीति हो’",
-      "summary_ne": "डुम्सडे मार्वलको अहिलेसम्मकै सबैभन्दा नराम्रो समीक्षा प्राप्त गर्ने चलचित्र बन्ने बाटोमा रहेको छ।"
+      "summary_ne": "डुम्सडे मार्वलको अहिलेसम्मकै सबैभन्दा नराम्रो समीक्षा प्राप्त गर्ने चलचित्र बन्ने बाटोमा रहेको छ।",
+      "hot_since": "2026-12-17T13:10:21.850880+00:00"
     },
     {
       "id": "3a6025ca0451e630e1a9d6329eb8f98dd6bc3d68211847ce6ea371e4f6bc2e54",
