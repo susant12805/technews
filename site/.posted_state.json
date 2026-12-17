@@ -1,9 +1,5 @@
 {
   "seen": [
-    "76917a54d39979775158d644b150661dd7a19da4e48a48c95ddde959518cc5a4",
-    "2ef6e3eb8a7ef0e79299300d6f5ee478bc2f8c0dbb543ac84a11a0fcaee1f03b",
-    "04d1f4178773cabf663198578361da882c81f23cbe0a2132599fa8375d98fc4e",
-    "02ae5ce9e9ae4c4c3ec55f5c8d845c3728562a8fd2637b7449acd710b7828470",
     "8bbb45059d6c13aa352db51f5718365656e4f90d190ecc008aa01ae1378b84b8",
     "ef3a60836bd097fca551ca641e959c4807134d23b02d6c0f79635b559d24c95a",
     "90fc3bb80ab519c5aebb66b7da483975c6ca5f9ffb07a721fd7ff3bd026e529d",
@@ -4999,10 +4995,13 @@
     "638de0d7619431d1189efe5d2279dea9d4fbb015545bbbd9a76ec5023235a211",
     "59ee7bdbce3fca551d2ba51a6dbf66cd9b2e10f5d7e5019d8aaa1d32efe9a7b3",
     "8a8d69aeb9e717a630246ad75d97e9025858c96a0052a311ed1c1821f09e3124",
-    "2c65cc3448c9b1e87ea9a46a6a0593c4672f3ac51fc37585596b6101f94264c6"
+    "2c65cc3448c9b1e87ea9a46a6a0593c4672f3ac51fc37585596b6101f94264c6",
+    "9856517398c022d8a08865827801bee836b6e9c00e23a1ecd423df194089717a",
+    "35b54e5f8243a43ebd6e7e37ef933cc2ea0d0983a1f1626453c9abd2888b1977",
+    "1e25c4555ec8f366e18212061ea36300f4fb11d81567122f06c499749b3a9583",
+    "a41e71b3f846e2b3c33ed6399fff2edb2ce5aba1710e4e40dcb56eb9863710f1"
   ],
   "titles": [
-    "Nvidia is latest to challenge Jev with its first open weight decision model",
     "Professor Layton and the New World of Steam Review: A Baffling, Illogical Mess",
     "Justin Timberlake Says Britney Spears’ Abortion Was a Decision They Made Together",
     "Shivnath and Thori top provincial local governance rankings",
@@ -5301,7 +5300,8 @@
     "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
     "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
     "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
-    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
+    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+    "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
   ],
   "daily": {
     "2026-12-17": {
@@ -5312,11 +5312,11 @@
       "music": 20,
       "science": 15,
       "business": 10,
-      "ai": 18
+      "ai": 19
     }
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 194
+    "calls": 195
   }
 }

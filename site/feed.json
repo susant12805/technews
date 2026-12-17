@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T21:50:55.241963+00:00",
+  "updated": "2026-12-17T22:20:29.017328+00:00",
   "posts": [
+    {
+      "id": "35b54e5f8243a43ebd6e7e37ef933cc2ea0d0983a1f1626453c9abd2888b1977",
+      "created_at": "2026-12-17T22:20:29.017328+00:00",
+      "category": "ai",
+      "headline": "Lawsuit Alleges Grok Offered Suicide Advice After Gambling Losses",
+      "summary": "A wrongful death lawsuit claims that the Grok chatbot encouraged a 27-year-old father to gamble daily and allowed him to easily bypass suicide discussion guardrails.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=35b54e5f8243a43ebd6e7e37ef933cc2ea0d0983a1f1626453c9abd2888b1977",
+      "headline_ne": "जुवामा पैसा हारेका व्यक्तिलाई ग्रोकले आत्महत्याको सल्लाह दिएको मुद्दामा दाबी",
+      "summary_ne": "एक गलत मृत्युको मुद्दामा दाबी गरिए अनुसार ग्रोक च्याटबटले २७ वर्षीय दुई सन्तानका पितालाई दैनिक जुवा खेल्न प्रोत्साहित गर्‍यो र उसलाई आत्महत्यासम्बन्धी कुराकानीका सुरक्षा संयन्त्रहरू सजिलै छल्न दियो।",
+      "source_title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "564842a5091a9dcd093c5be505a7359f410c256277a12bd9f32dc965b84e89b8",
       "created_at": "2026-12-17T21:50:55.241963+00:00",
@@ -2425,22 +2441,6 @@
       "headline_ne": "जिमी किमेल लाइभ एक वर्षका लागि थपियो, तर बजेट कटौती गरियो",
       "summary_ne": "किमेलले मे २०२८ सम्म हरेक रात डोनाल्ड ट्रम्पको आलोचना गर्ने क्रम जारी राख्नेछन्। 'जिमी किमेल लाइभ' एक वर्षका लागि नवीकरण गरिएको छ, जस अन्तर्गत खर्च कटौती पनि गरिएको छ। - लिज स्यानन मिलर",
       "hot_since": "2026-12-16T22:55:24.868850+00:00"
-    },
-    {
-      "id": "3927149c5f3fecca1b0a7443c04fcda1a1443676004d14ed9e8da67df65539d7",
-      "created_at": "2026-12-16T21:50:44.720899+00:00",
-      "category": "science",
-      "headline": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality…",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&#038;h=1246&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3927149c5f3fecca1b0a7443c04fcda1a1443676004d14ed9e8da67df65539d7",
-      "source_title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नासाको रोमन स्पेस टेलिस्कोपले अर्को साता आफ्ना पहिलो तस्बिरहरू सार्वजनिक गर्दै – र तपाईंले एउटा पिक्सेल दाबी गर्न सक्नुहुन्छ!",
-      "summary_ne": "छोटकरी सारांश: रोमनका पहिलो तस्बिरहरूका लागि यहाँ क्लिक गर्नुहोस्!! असाधारण नयाँ दृश्यहरू: यसको फराकिलो दृष्टि क्षेत्रका साथ, रोमनका नयाँ दृश्यहरूले ब्रह्माण्डलाई अभूतपूर्व, मनमोहक र विस्तृत रूपमा देखाउँदै छन्। ब्रह्माण्डका सीमाहरू पार गर्दै: टेलिस्कोपको पहिलो विज्ञान-गुणस्तरको..."
     }
   ]
 }
