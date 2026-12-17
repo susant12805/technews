@@ -1,10 +1,5 @@
 {
   "seen": [
-    "85a1920569177742d08a16cd3251f426c86fed0fd1daa4f0bd39eaf34a8be3cc",
-    "131a5534762c7eb512fa33519f512ba28c8e5609ce90bf14aa80c159b359fd25",
-    "ac2f786b30f6d45772c42167559dc1dfd027b2c713b30efaaeedeee5585de3fa",
-    "7758c04a629331bf96383fb7f46e256dce8c50dc19007956b18ca6b429d0aeb8",
-    "ad347817a1433584deb9f79ea6651b5ae75c085fe8789496160eae7ea673327e",
     "2b1c71544370c85ce48ce77425f3512bfc6170fa16b1e8cfdbecdba7fb35120a",
     "31598a6e6627579da0467af670eb86fded77ec169b0715192b0dbe6a20dac1b7",
     "0fd729261598f6f53ade1a4b37f12d3d7376e5a14764913ee83efe56ebec163b",
@@ -4999,13 +4994,14 @@
     "2e9c71637dae82c4b1ef986330225d4c2a5bd465c3234f992aca4aafd29c1a58",
     "51428014c36411088ed353d2b6852bb91568a9cb72f565915a02ae247df98b10",
     "6c191290d73f07ac96cf9a5b759ca8542189196ca2fe2d184f6308f78060498a",
-    "9220b2e589ff86d1931c962be234536f3af228187edf13d2d58ec1562cf5a904"
+    "9220b2e589ff86d1931c962be234536f3af228187edf13d2d58ec1562cf5a904",
+    "fe3c9b7c255b31336399ed8a4003446ea84dbb541dec152cce83d3e40ec129a9",
+    "699859a80f98f8df18d0871c03745804832c967d50ecf70d7d9160cebfca7a1b",
+    "94eace2e1df26d1f1078bafb96ed84221223f28da98ca954f3f4f3f363ae6e5e",
+    "8ad92e954595dadc3c500bd27ad47355f91af8119c34576655da7a86ea493707",
+    "f851227f028949627b1fc4d2e0c7f377c5a2722cf0650faa936ab948a90c8161"
   ],
   "titles": [
-    "Google’s Lyria 4 lays out a song’s structure before generating it",
-    "Aryal appointed chair of Citizen Investment Trust",
-    "The judgement bubble",
-    "Dynamic Weird Machine Programming",
     "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
     "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
     "GTA 6's Out of Control Mods Have Pirates Feeling Smug",
@@ -5301,15 +5297,19 @@
     "Mistral takes aim at China’s open AI dominance with two new models",
     "Early migration out of Africa may have stalled as the climate got drier",
     "Japan’s moon lander has found a rock from the lunar mantle for the first time",
-    "Michael Durrell, ‘Beverly Hills, 90210’ and ‘Matlock’ Actor, Dies at 87"
+    "Michael Durrell, ‘Beverly Hills, 90210’ and ‘Matlock’ Actor, Dies at 87",
+    "Clutch Is Trying To Break The Mold Of Forza Horizon By Focusing On Story And Giving You A Sick Hookshot",
+    "Claude Conjectures",
+    "Nepali peacekeepers in the line of fire",
+    "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War"
   ],
   "daily": {
     "2026-12-17": {
-      "nepal": 17,
+      "nepal": 18,
       "entertainment": 18,
-      "tech": 17,
-      "gaming": 17,
-      "music": 17,
+      "tech": 18,
+      "gaming": 18,
+      "music": 18,
       "science": 15,
       "business": 8,
       "ai": 14
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-17",
-    "calls": 170
+    "calls": 171
   }
 }
