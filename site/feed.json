@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T22:55:30.910064+00:00",
+  "updated": "2026-12-17T23:30:48.911861+00:00",
   "posts": [
+    {
+      "id": "c6116ec522483c0ca2071a544d93029832627545385d6a0a94bff09b42c50715",
+      "created_at": "2026-12-17T23:30:48.911861+00:00",
+      "category": "business",
+      "headline": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b4/live/1214fc30-fa32-11f1-b7e9-fba478f7680d.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c6116ec522483c0ca2071a544d93029832627545385d6a0a94bff09b42c50715",
+      "source_title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1f88abb01cf2a4914d01987130a1c5aac573447d961eb2afef818ec33eaa029a",
       "created_at": "2026-12-17T22:55:30.910064+00:00",
@@ -2426,22 +2440,6 @@
       "headline_ne": "एनभिडियाका हाेमले बन्द इजलासमा विदेशीहरूसँग थप यौनसम्पर्क भएको स्वीकार गरे",
       "summary_ne": "एआई कम्पनीका प्रमुख कार्यकारी अधिकृतमा रूपमा पुनः नियुक्त भएको केही सातामात्रै भएकाले यसले हुमाथि छानबिन थप तीव्र पार्ने सम्भावना छ।",
       "hot_since": "2026-12-17T02:25:24.648862+00:00"
-    },
-    {
-      "id": "e9f7138490c58c052f86bd88e21ebfe8d96a6240cedc3f4117f787ded87f78b9",
-      "created_at": "2026-12-16T21:50:45.718142+00:00",
-      "category": "nepal",
-      "headline": "Government raises raw milk purchase price to Rs72 per litre",
-      "summary": "The minimum price has been increased from Rs65, following weeks of protests by dairy farmers seeking a Rs10 per litre hike.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/money/2026/12/16/government-raises-raw-milk-purchase-price-to-rs72-per-litre",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb-1797412157.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e9f7138490c58c052f86bd88e21ebfe8d96a6240cedc3f4117f787ded87f78b9",
-      "source_title": "Government raises raw milk purchase price to Rs72 per litre",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सरकारले काँचो दूधको खरिद मूल्य प्रतिलिटर ७२ रुपैयाँ पुर्‍यायो",
-      "summary_ne": "प्रतिलिटर १० रुपैयाँ मूल्यवृद्धिको माग गर्दै दुग्ध किसानहरूले हप्तौंसम्म आन्दोलन गरेपछि न्यूनतम मूल्य ६५ रुपैयाँबाट बढाइएको हो।"
     }
   ]
 }
