@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T00:20:30.017337+00:00",
+  "updated": "2026-12-17T00:25:22.072515+00:00",
   "posts": [
+    {
+      "id": "7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64",
+      "created_at": "2026-12-17T00:25:22.072515+00:00",
+      "category": "ai",
+      "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64",
+      "source_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cd43f6d8e2cbdc0bd3e22379e7c6ca963ac4c760321fea1594de16b774905cce",
       "created_at": "2026-12-17T00:20:30.017337+00:00",
@@ -1291,10 +1305,11 @@
       "image": "https://kotaku.com/app/uploads/2026/12/Jensen-Huang-testifying-at-Senate-Banking-Housing-and-Urban-Affairs-Committee-hearing-1280x720.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a54ad5c841e0af279add8055276dc45d150d336075ae9574f16e477d1fbd692b",
       "source_title": "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "जेनसेन हुआङका थप प्रेमसम्बन्ध बाहिरिएपछि एनभिडियाको सेयर मूल्यमा थप भारी गिरावट",
-      "summary_ne": "चिप निर्माता कम्पनीको सेयर १८ महिनायताकै सबैभन्दा низ low (तल्लो) बिन्दुमा पुगेको छ र यसमा थप गिरावट आउने अपेक्षा गरिएको छ।"
+      "summary_ne": "चिप निर्माता कम्पनीको सेयर १८ महिनायताकै सबैभन्दा низ low (तल्लो) बिन्दुमा पुगेको छ र यसमा थप गिरावट आउने अपेक्षा गरिएको छ।",
+      "hot_since": "2026-12-17T00:25:18.695675+00:00"
     },
     {
       "id": "7cbe778296143b402597e28a331327410b6b0c6a6d191258e72aa09572a01614",
@@ -2395,23 +2410,6 @@
       "headline_ne": "आज हिमाली क्षेत्रमा वर्षा र हिमपातको सम्भावना",
       "summary_ne": "काठमाडौँ: पश्चिमी वायुको आंशिक प्रभावका कारण आज देशका हिमाली क्षेत्रहरूमा हल्का वर्षा र हिमपातको सम्भावना रहेको छ भने उच्च पहाडी भूभागमा आंशिकदेखि सामान्य बदली रहने अपेक्षा गरिएको छ। जल तथा मौसम विज्ञान विभागका अनुसार…",
       "hot_since": "2026-12-16T04:40:20.855462+00:00"
-    },
-    {
-      "id": "ecc92d5b640529be3ea73cc933c33b0eb9eea4570eb909db9a02d025df5c7c97",
-      "created_at": "2026-12-16T01:25:38.874681+00:00",
-      "category": "music",
-      "headline": "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
-      "summary": "The funk musician's death was announced on Facebook by his former bandmates.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/nathan-leftenant-dead-cameo-1236407624/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ecc92d5b640529be3ea73cc933c33b0eb9eea4570eb909db9a02d025df5c7c97",
-      "source_title": "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-16T01:35:22.868519+00:00",
-      "headline_ne": "केमियाका संस्थापक सदस्य नाथन लेफ्टेनेन्टको ७३ वर्षको उमेरमा निधन",
-      "summary_ne": "फंक संगीतकारको निधनको घोषणा उनका पूर्व ब्याण्डका साथीहरूले फेसबूक मार्फत गरेका छन्।"
     }
   ]
 }

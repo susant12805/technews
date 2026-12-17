@@ -4843,10 +4843,10 @@
     "9c3fd5b355d00ce35a08a795e2c4a6acf52b01fa2efaa9f49c5247e34b82ad2d",
     "8b486c8aa9deba1e866b9fdf3736b02264dfb7a6b583044d37b5b279f54b2df7",
     "521b66a19b429792bef3de7b350492169f755faa6cbea6c4ccd3b6922e80dd1d",
-    "cd43f6d8e2cbdc0bd3e22379e7c6ca963ac4c760321fea1594de16b774905cce"
+    "cd43f6d8e2cbdc0bd3e22379e7c6ca963ac4c760321fea1594de16b774905cce",
+    "7fbfe78b4ab79ceb5b32dc2ee071a41a8c71cb66dd4ffda68a28f81f19ddbf64"
   ],
   "titles": [
-    "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
     "World Of Warcraft’s Next Major Patch Delayed After Multiple Messy Releases",
     "Phoebe Bridgers Postpones U.K. Shows as She’s ‘Never Been Sicker in My Life’: ‘I Will Make It Up to You’",
     "Opposition MPs petition president to summon special parliamentary session",
@@ -5145,7 +5145,8 @@
     "Mahakali Corridor construction yet to gather momentum",
     "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
     "Bungie Veteran Officially Joins New Halo Studio",
-    "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim"
+    "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
   ],
   "daily": {
     "2026-12-17": {
@@ -5155,7 +5156,8 @@
       "gaming": 2,
       "music": 2,
       "science": 2,
-      "business": 2
+      "business": 2,
+      "ai": 1
     }
   },
   "llm": {
