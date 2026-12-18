@@ -1,6 +1,5 @@
 {
   "seen": [
-    "4527a02554233d783ce4d789e0c04dafc3db2831ea2eddedaad9a1ac7fae4802",
     "7c25bcd9be67385b86484addd3ff57cd0ace0e49f257167cd69ff4a761068c64",
     "6901630ac493320d58a6b2ba1ad363478c91a5dc6abfc03aa27d0b96e2791541",
     "5253b8eadf504f6746552878b7b02c6824076e0fde6fa5687d55de27d96bfbd5",
@@ -4999,7 +4998,8 @@
     "0b36b43c7ba8af461b73893093779afb1f66276fd4a58c83ee8e2d235544d800",
     "d058bb42c864fac169398afadc2f1bf46b05e63ba85ed54797c0357431c9a61e",
     "e87bd7ec1ba7f6dc4b12da07a627976ebbecf41ac99b9fa9f417b809e33d9508",
-    "b0735be739707c5a0de380c43fa65db750186bea00a51ae94457068a9c81b1d2"
+    "b0735be739707c5a0de380c43fa65db750186bea00a51ae94457068a9c81b1d2",
+    "7006916e2d14286c238aae0884699f1214bbfa1653e21028b8dfe78ef7d96854"
   ],
   "titles": [
     "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 158
+    "calls": 159
   }
 }
