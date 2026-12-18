@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T15:33:08.917287+00:00",
+  "updated": "2026-12-18T15:35:37.374011+00:00",
   "posts": [
+    {
+      "id": "2a26ba02543d4e693a403e017f7754279efee5f045876e582bb33022a277db3d",
+      "created_at": "2026-12-18T15:35:37.374011+00:00",
+      "category": "tech",
+      "headline": "New Open-Source Go Alternative to OpenAI Skydive Released",
+      "summary": "A new open-source project written in Go called divemakeup has been released as an alternative to OpenAI Skydive. The software has a file size of approximately 30 MB.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/web-casa/divemakeup",
+      "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2a26ba02543d4e693a403e017f7754279efee5f045876e582bb33022a277db3d",
+      "headline_ne": "ओपन-सोर्स ओपनएआई स्काइडाइभको नयाँ गो विकल्प सार्वजनिक",
+      "summary_ne": "ओपनएआई स्काइडाइभको विकल्पको रूपमा डाइभमेकअप नामक नयाँ गो-आधारित ओपन-सोर्स प्रोजेक्ट सार्वजनिक गरिएको छ। यो सफ्टवेयरको फाइल साइज करिब ३० एमबी रहेको छ।",
+      "source_title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-18T15:35:37.374011+00:00"
+    },
     {
       "id": "6c401c510fa25205bb81ff59a048304148519cc3d774d5c81040406983b3c12f",
       "created_at": "2026-12-18T15:33:08.917287+00:00",
@@ -2414,23 +2431,6 @@
       "hot": false,
       "headline_ne": "अग्रणी ल्याबहरूले प्रयोगकर्ताको सुरक्षा परीक्षणका लागि एआई च्याटबटहरू खुला गरेका छैनन्",
       "summary_ne": "एआई सुरक्षा अनुसन्धानकर्ताहरूका अनुसार अग्रणी ल्याबहरूले थप पहुँच नदिएसम्म च्याटबटहरू प्रयोगकर्ताको मानसिक स्वास्थ्यका लागि सुरक्षित छन् वा छैनन् भनी यकिन गर्न सकिँदैन।"
-    },
-    {
-      "id": "98642318c1e7a48a5d9ba941c73b2811d733b61c20004de1763bf833ab63e423",
-      "created_at": "2026-12-17T14:40:39.427922+00:00",
-      "category": "gaming",
-      "headline": "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
-      "summary": "Read the full story at Kotaku.",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
-      "image": "https://kotaku.com/app/uploads/2026/11/Grand-Theft-Auto-VI_20261109212016-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=98642318c1e7a48a5d9ba941c73b2811d733b61c20004de1763bf833ab63e423",
-      "source_title": "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "ग्रान्ड थेफ्ट अटो ६ अमेरिकाको इतिहासमै सबैभन्दा ठूलो भिडियो गेम लन्च बन्यो",
-      "summary_ne": "कोटाकुमा पूरा समाचार پढ्नुहोस्।",
-      "hot_since": "2026-12-17T15:30:29.057529+00:00"
     }
   ]
 }
