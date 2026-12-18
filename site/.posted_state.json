@@ -1,7 +1,5 @@
 {
   "seen": [
-    "c859bb23bb268be077b9a4e09d8d85e7c37856c77c3e4f194fb2dff55276db9a",
-    "ac884f9161482730e43c487f145848df4ff6ae365dab1639a28b1f0a28bc6029",
     "6ff7b9f457cbee13daff0b7bfcf72b131c5b5663e1e12d9604cacb719fd973c3",
     "86a440ff410756a139d01c9dcdc51e5d7fb296fd3b0955b701b737e16cbb6060",
     "bdc18cf4bb158701cb5cc43cc07761268ed26f4e8644682dc9274f4868ad3f8e",
@@ -4999,10 +4997,11 @@
     "96c8a7b4eaca7c77602d9509aefdf116de0596893395fa975bc16687db60a898",
     "e97ffc582e204d4c2583a5ae342a2c91a5a3e1dec0502b06bac8b990aa952c33",
     "4aba3670cea8e68a12a86b6ed79248099c201644a68c077ca5e29d6dfe7d1486",
-    "69f7f4630855a9d39fbac8cbe29eb80da6e99ccff47da959d5c94a5a87d87149"
+    "69f7f4630855a9d39fbac8cbe29eb80da6e99ccff47da959d5c94a5a87d87149",
+    "01e3cb4434992eb609d1bc965c66f1712bee572bbb48552251d5be35330d39fa",
+    "d065b394290a44da9110d8a8a21b46d95155d8f3026e8c2a3e8d44b506a3a71b"
   ],
   "titles": [
-    "Avengers: Doomsday Is an Epic Bummer: Review",
     "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
     "World’s oldest saltwater crocodile fossil found in Taiwan",
     "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
@@ -5301,7 +5300,8 @@
     "Keycloak authentication bypass/account takeover vulnerability",
     "Olivia Rodrigo Announces Live at Third Man Records Vinyl",
     "Taking quantum computing from lab into industry",
-    "Finance Minister Wagle directs tax office to step up revenue collection"
+    "Finance Minister Wagle directs tax office to step up revenue collection",
+    "Amazon versus Walmart – the race for faster delivery"
   ],
   "daily": {
     "2026-12-18": {
@@ -5310,11 +5310,12 @@
       "tech": 1,
       "music": 1,
       "science": 1,
-      "nepal": 1
+      "nepal": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 8
+    "calls": 10
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T00:00:49.224504+00:00",
+  "updated": "2026-12-18T00:05:23.523596+00:00",
   "posts": [
+    {
+      "id": "01e3cb4434992eb609d1bc965c66f1712bee572bbb48552251d5be35330d39fa",
+      "created_at": "2026-12-18T00:05:23.523596+00:00",
+      "category": "business",
+      "headline": "Amazon and Walmart invest billions in faster delivery race",
+      "summary": "Retail giants Amazon and Walmart are investing billions of dollars to improve their delivery speeds. The companies are currently competing to see who can provide faster delivery services.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c7c/live/7cbb6f40-f250-11f1-a094-5fdc692f3e33.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=01e3cb4434992eb609d1bc965c66f1712bee572bbb48552251d5be35330d39fa",
+      "headline_ne": "छिटो डेलिभरीको दौडमा अमेजन र वालमार्टद्वारा अर्बौं लगानी",
+      "summary_ne": "खुद्रा क्षेत्रका दिग्गज अमेजन र वालमार्टले आफ्नो डेलिभरी गति तीव्र पार्न अर्बौं डलर लगानी गरिरहेका छन्। यी दुई कम्पनीहरूबीच छिटो डेलिभरी सेवा कसले प्रदान गर्न सक्छ भन्ने विषयमा प्रतिस्पर्धा चलिरहेको छ।",
+      "source_title": "Amazon versus Walmart – the race for faster delivery",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "69f7f4630855a9d39fbac8cbe29eb80da6e99ccff47da959d5c94a5a87d87149",
       "created_at": "2026-12-18T00:00:49.224504+00:00",
@@ -128,7 +144,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=c6116ec522483c0ca2071a544d93029832627545385d6a0a94bff09b42c50715",
       "source_title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "आवास, स्वास्थ्य र कल्याण: प्रधानमन्त्रीको योजनाबाट तपाईंलाई के हुन्छ? बिबिसी संवाददाताहरूको विश्लेषण",
+      "summary_ne": "बेलायतका लागि बर्नहमको विस्तृत योजनामा गरिएका केही प्रमुख घोषणाहरूलाई हाम्रा संवाददाताहरूले विश्लेषण गरेका छन्।"
     },
     {
       "id": "1f88abb01cf2a4914d01987130a1c5aac573447d961eb2afef818ec33eaa029a",
@@ -2421,23 +2439,6 @@
       "source_title": "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "186f5c48d8d3e6a048a53f7b1703e438ae5980712a9ed96d3b85bd59cf9bdb69",
-      "created_at": "2026-12-17T00:00:49.093477+00:00",
-      "category": "gaming",
-      "headline": "Sir Ian McKellen Reacts to Avengers: Doomsday Script",
-      "summary": "Are the Russo brothers not embarrassed asking legends to say this nonsense?",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/avengers-doomsday-ian-mckellen-magneto-douchebag-line-2001009982",
-      "image": "https://kotaku.com/app/uploads/2026/12/magneto.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=186f5c48d8d3e6a048a53f7b1703e438ae5980712a9ed96d3b85bd59cf9bdb69",
-      "source_title": "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-17T00:00:49.093477+00:00",
-      "headline_ne": "सर इयान म्याकेलिनले 'एभेन्जर्स: डूम्सडे' को स्क्रिप्टमाथि दिए प्रतिक्रिया",
-      "summary_ne": "के रुसो ब्रदर्सलाई दिग्गज कलाकारहरूलाई यस्तो बकवास बोल्न लगाउन लाज लाग्दैन?"
     }
   ]
 }
