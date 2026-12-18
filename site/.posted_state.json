@@ -1,10 +1,5 @@
 {
   "seen": [
-    "24778b3544eeb3f9b4cdafb000da4d040daf2a59d523583a9500cd44528157d7",
-    "cffd466b68a8be74ba80fc421ae2073f51fdd62360e6a16d28b919c641cc1f2a",
-    "f16e3c38dfc38ebd1901d50d200441b6bdc4d9e65726a2fe2e5415bae6809cc7",
-    "4a5461ba127f89fbfedd7b88d1fd86d8be498ac5d03659a563e9ddbd0f4ae458",
-    "c7aa971cba49f1d392525ebe3b1cc037ea17e05701a4727c48c94ee66fd842f8",
     "1c8a7979f7d76820afc09da9f2d3ac5febac55df606c49a9b9dc3010f4f3da69",
     "7796d838d19118741e8becd45fde3a2678cb0b7fa46d94e010b08db74c9d30a7",
     "fb5458968046ec9ffb1c81ea316179d60eec9581208a97ce337395e306a03bf1",
@@ -4999,13 +4994,14 @@
     "1c776a33c94daff5dc36de546709a64b2e68888dce68b920578621b2314a6c1d",
     "7557d5793c1e18c5134e42b303fce8309667ad1521b582c8e6a2382216e8fb0a",
     "fffab87673621b44bfa447139355ad94b7b0bf81f6781ced8311b88ca5e3f704",
-    "2c86a9a0b6d18a6a3c96123063d6ab52b870586ec2e7ab3fa5217dc2a8beebb6"
+    "2c86a9a0b6d18a6a3c96123063d6ab52b870586ec2e7ab3fa5217dc2a8beebb6",
+    "a9510ea018bca7e89e201f0ec4c1e128f6494c9090a9dbe93ff6d3278ec0021d",
+    "ad94973fb35f403bcbe5b1ed1e445eac3d0a86eba130b65b7aa799ee3cc06304",
+    "09b57c65daf6b0848533209a3728acd8c63ae0f1fb3788ffa5b51710bd41771e",
+    "ce527e59342b5105ddbf6dc8707d78e2b8fb854deb948f9edc0a83b40bb196e0",
+    "12dee5560a34cf2c0e9e8872ae458949eb260b4e1c132433bcc28b01ea46750b"
   ],
   "titles": [
-    "Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken",
-    "Ask HN: Is Hacker News getting slower?",
-    "12-year-old girl gives birth, raising serious child protection concerns",
-    "Superdrag Parts Ways With Founding Drummer Don Coffey Jr.: ‘It’s Not Something Any of Us Wanted’",
     "Meta brings Muse to India after forcing Instinct off WhatsApp",
     "22nd Lekhnath Festival to begin in Pokhara on Thursday",
     "‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’",
@@ -5301,22 +5297,26 @@
     "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
     "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It",
     "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-    "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line"
+    "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+    "World Cup Qualifier Playoff: Nepal face Namibia in title decider today",
+    "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
+    "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
+    "Dreame drops out of CES 2027 amid signs of financial trouble"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 5,
-      "gaming": 4,
-      "tech": 4,
-      "music": 4,
+      "gaming": 5,
+      "tech": 5,
+      "music": 5,
       "science": 2,
-      "nepal": 4,
+      "nepal": 5,
       "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 40
+    "calls": 41
   }
 }
