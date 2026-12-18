@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T17:55:40.510170+00:00",
+  "updated": "2026-12-18T18:05:32.364396+00:00",
   "posts": [
+    {
+      "id": "3b6303e86fdb6ab677f0ad378280f9ea9165ea936ab862fe4976d955af0ae167",
+      "created_at": "2026-12-18T18:05:32.364396+00:00",
+      "category": "entertainment",
+      "headline": "Netflix Cancels 'Leanne' After Two Seasons",
+      "summary": "Netflix has canceled the comedy series 'Leanne' after a two-season run. Producer Warner Bros. TV is reportedly seeking a new outlet for the show, with CBS mentioned as a possible destination.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/leanne-canceled-2-seasons-netflix-1236780152/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3b6303e86fdb6ab677f0ad378280f9ea9165ea936ab862fe4976d955af0ae167",
+      "headline_ne": "नेटफ्लिक्सले दुई सिजनपछि 'लियन' रद्द गर्‍यो",
+      "summary_ne": "नेटफ्लिक्सले दुई सिजन प्रसारण गरेपछि हास्य शृङ्खला 'लियन' रद्द गरेको छ। निर्माता वार्नर ब्रदर्स टिभीले सो कार्यक्रमका लागि सम्भावित रूपमा सीबीएससहित नयाँ प्रसारण माध्यमको खोजी गरिरहेको छ।",
+      "source_title": "‘Leanne’ Canceled at Netflix After Two Seasons",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-18T18:05:32.364396+00:00"
+    },
     {
       "id": "d058bb42c864fac169398afadc2f1bf46b05e63ba85ed54797c0357431c9a61e",
       "created_at": "2026-12-18T17:55:40.510170+00:00",
@@ -2431,22 +2448,6 @@
       "hot": false,
       "headline_ne": "उत्तरी कोलस्याक नेबुला",
       "summary_ne": "नासा तथा इएसए (ESA) को हबल स्पेस टेलिस्कोपबाट लिइएको यो नयाँ तस्बिर, जुन डिसेम्बर १५, २०२६ मा सार्वजनिक गरिएको थियो, तारा बन्ने विरलै देखिने प्रक्रियालाई समेट्छ। हबलका तस्बिरहरूमा पहिलोपटक पहिचान गरिएको यो अँध्यारो र धुलाम्मे दृश्य साइग्नस (हंस) तारामण्डलमा अवस्थित छ र यसमा दुईवटा उल्लेखनीय…"
-    },
-    {
-      "id": "8815a4d0bb401a5fd3eac9afc4268d82abb3246bd2cdaabb9e9bd47da7508b59",
-      "created_at": "2026-12-17T17:12:49.885849+00:00",
-      "category": "science",
-      "headline": "NASA Updates Human Exploration Architecture to Match Space Policy",
-      "summary": "NASA has released documents aligning its human exploration architecture with National Space Policy priorities. The update calls on industry, international partners, and academia to invest in research and technology for lunar exploration and future Mars missions.",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8815a4d0bb401a5fd3eac9afc4268d82abb3246bd2cdaabb9e9bd47da7508b59",
-      "headline_ne": "नासाले अन्तरिक्ष नीतिसँग मेल खाने गरी मानव अन्वेषण संरचना अपडेट गर्‍यो",
-      "summary_ne": "नासाले आफ्नो मानव अन्वेषण संरचनालाई राष्ट्रिय अन्तरिक्ष नीति प्राथमिकताहरूसँग मिलाउने मुख्य कागजातहरू सार्वजनिक गरेको छ। यो अपडेटले चन्द्रमाको सतहमा दीर्घकालीन मानव उपस्थिति स्थापित गर्न र मंगलग्रहको पहिलो चालक दलसहितको मिशनका लागि अनुसन्धान, प्रविधि र क्षमताहरूमा लगानी गर्न उद्योग, अन्तर्राष्ट्रिय साझेदार र प्राज्ञिक क्षेत्रलाई आह्वान गरेको छ।",
-      "source_title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

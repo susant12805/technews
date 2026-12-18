@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7c25bcd9be67385b86484addd3ff57cd0ace0e49f257167cd69ff4a761068c64",
-    "6901630ac493320d58a6b2ba1ad363478c91a5dc6abfc03aa27d0b96e2791541",
-    "5253b8eadf504f6746552878b7b02c6824076e0fde6fa5687d55de27d96bfbd5",
     "fdc01fff9e9fb97cb38defb9c30622ba6c76b3f557e62b4c1ac457fb2a6099d4",
     "5e099a26f059f27991f3c1207918ef7650010218cb1505d6df5144d79c46c439",
     "019b4423fc9b0bdff1bbaf1fa9480d3310df27bf99d8b4817fc35b5fa1716576",
@@ -4999,10 +4996,12 @@
     "d058bb42c864fac169398afadc2f1bf46b05e63ba85ed54797c0357431c9a61e",
     "e87bd7ec1ba7f6dc4b12da07a627976ebbecf41ac99b9fa9f417b809e33d9508",
     "b0735be739707c5a0de380c43fa65db750186bea00a51ae94457068a9c81b1d2",
-    "7006916e2d14286c238aae0884699f1214bbfa1653e21028b8dfe78ef7d96854"
+    "7006916e2d14286c238aae0884699f1214bbfa1653e21028b8dfe78ef7d96854",
+    "3b6303e86fdb6ab677f0ad378280f9ea9165ea936ab862fe4976d955af0ae167",
+    "2fd5624e8cd2fe362269c2140ae6c82f45da5e0f0f1f0d27d6321d0aea9c951e",
+    "a89516c21ac8acbe645701fbc73f08d43b960905038563bc0c8984ddf94d8030"
   ],
   "titles": [
-    "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
     "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
     "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
     "SC issues show-cause order to government",
@@ -5301,11 +5300,12 @@
     "Fcukers Release Deluxe Album Ö.2: Stream",
     "Fungus-infused wood glows in the dark",
     "How we built Intelligent UI in ChatGPT",
-    "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume"
+    "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume",
+    "‘Leanne’ Canceled at Netflix After Two Seasons"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 16,
+      "entertainment": 17,
       "gaming": 16,
       "tech": 16,
       "music": 17,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 159
+    "calls": 160
   }
 }
