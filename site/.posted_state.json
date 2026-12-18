@@ -1,13 +1,5 @@
 {
   "seen": [
-    "9ea51cdc6b607ced7c5a05d5b04a3349e5d5c831c6767e5b5fc5c2035f825187",
-    "5a132e4368908f3ae93be5605dc14ec874b91717d5f95817d445774caf58d1a1",
-    "c3f59d1a4a0c5d8ea1267ca0ad454d645dfcd01b52a179b4300dc5ba84cfa04b",
-    "7eca7ac61d43e29973df4c9a17d25d4a613f4b285129b2806867e461194c5ffe",
-    "c3c83d29486633d48e526b4dcc7eacff8bcafaa5ca281db928f99ca64f867912",
-    "62d791ba5100a0b35205507cde99eeb538e52f504f68ed3f7da36084f54a68ce",
-    "c63d7210cb19837269b9142bc70598cfbb99c9379d7be0cecd8a12f09a272733",
-    "82bb59ba1d9e173acd2c04fa89118bbed900009cfcb4c10af800f562330f3fcb",
     "0f0b6ce9d6cecd4f38c01b07e56dd007b1a727f91d331c2667ecf26d695cb255",
     "fa3f072c4d187611e4085a6a45a6a192fe94a9a45b347db5cb2b73dd1ce6345c",
     "8d53ccc4b6c5cae3bed0d880d441baca9c197a33ffd9fca77cc297aee82a6637",
@@ -4999,14 +4991,17 @@
     "422c14a3f6ccdcf84ae28634f198cfde594f600c4956e107f3a9ca381cd9821d",
     "dd98f7d2b3520d1e16fb9ea476738525cdf703b166543f4ba50992b888f1216c",
     "a1dad43ae63dc35e533c4b35d020c5c50384f71beb002a4d195bb775301ede2e",
-    "adcba0c981358f208f21cb1554eed7598cadd78094b2fe241b00a0b6519e4515"
+    "adcba0c981358f208f21cb1554eed7598cadd78094b2fe241b00a0b6519e4515",
+    "a449259030ebc34c7d199541381c2213423b3bded1833a8e8f9242182935fd89",
+    "2bea28641cd02dcea498af73c7e1e810c9ea2cbfd4fec5cc8887592e7b6f0067",
+    "e367b3232969dbfadfb6b6c1290280bc2f4b0f0de7b56b44ba53e96321f99682",
+    "cc6a3268dbf22ec2b6fdb780a399720ea789391a2ba7a6f4185ccfc51988de2e",
+    "742a545ebc32d344ed1663379a5f7e02f6e478a3593e7fc57a211faaf6b87e50",
+    "19ba5fa14b748d8f7b17eeaeb8946a4a45664f504fcca6c184cb158bc179229a",
+    "030eeebaa1412574b5d08c52541652f7399218a415672d4259dd7e82023a32c6",
+    "52ebae2a3a561380b96a98da903414e51349700d589de5e4927ea087c0e65811"
   ],
   "titles": [
-    "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "Tom Gauld on the allure of the astrobiology department’s Christmas drinks",
-    "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "New Spinal Tap-Inspired Study Reveals Metal Vocalists Die at Higher Rate Than Drummers",
-    "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
     "Prime Minister Shah appeals to register public grievances though Hello Sarkar",
     "Parker Posey On ‘Wild Horse Nine’s Wit And Chemistry, Her Next Dream Role, A Soapy Start & Who’d Play Her In Her Biopic",
     "Twisteddoodles: Why is Santa like the head of a research group?",
@@ -5301,22 +5296,27 @@
     "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
     "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted",
     "Space Station Festivities",
-    "Randy Newman’s Latest Song Is About Taylor Swift"
+    "Randy Newman’s Latest Song Is About Taylor Swift",
+    "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
+    "Nepal wants justice for peacekeepers killed in Israeli attack, Shah tells UN chief",
+    "Ask HN: Should HN have its own /meet page?",
+    "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
+    "NASA Takes Quantum Communications to Skies"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 18,
-      "gaming": 17,
-      "tech": 17,
-      "music": 17,
-      "science": 17,
-      "nepal": 17,
+      "gaming": 18,
+      "tech": 18,
+      "music": 18,
+      "science": 18,
+      "nepal": 18,
       "business": 9,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 170
+    "calls": 171
   }
 }
