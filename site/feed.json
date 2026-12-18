@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T15:50:35.121203+00:00",
+  "updated": "2026-12-18T16:01:06.547172+00:00",
   "posts": [
+    {
+      "id": "89e5ed66400dbe232190aa390e63c5be3a01f94264b1f56e845f36008e7a6581",
+      "created_at": "2026-12-18T16:01:06.547172+00:00",
+      "category": "ai",
+      "headline": "OpenAI Introduces Live Video Chat to ChatGPT",
+      "summary": "OpenAI has added a live video chat feature to ChatGPT. The new capability is powered by a model called GPT-Live-1.2.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=89e5ed66400dbe232190aa390e63c5be3a01f94264b1f56e845f36008e7a6581",
+      "headline_ne": "ओपनएआईले च्याटजीपीटीमा लाइभ भिडियो च्याट थप्यो",
+      "summary_ne": "ओपनएआईले च्याटजीपीटीमा लाइभ भिडियो च्याट फिचर जोडेको छ। यो नयाँ सुविधा जिपिटी-लाइभ-१.२ नामक मोडलद्वारा सञ्चालित छ।",
+      "source_title": "OpenAI adds live video chat to ChatGPT",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "668dc6265a0834e4db4939da86897a013e223e1c1388e145447c85341fc0784f",
       "created_at": "2026-12-18T15:50:35.121203+00:00",
@@ -765,10 +781,11 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/P1092D8Y.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=662ea7b64d4c2f13b22e11ca16f3621097c74e7ff2118f82da4591cd5ffce81a",
       "source_title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "अल पचिनो, क्यारोल बर्नेट र स्यामुएल एल ज्याक्सनले सिल्भेस्टर स्टालोन र मेलिस्सा मकार्थीलाई सम्मान गरेपछि ‘गोल्डेन इभ’ ठूलो हलमा सारियो",
-      "summary_ne": "स्लाइ र मेलिस्साका लागि गोल्डेन ग्लोब्सलाई ठूलो हलको आवश्यकता परेको छ। बेभर्ली हिल्टनमा बिहीबार राti आयोजित दोस्रो वार्षिक ‘गोल्डेन इभ’ समारोहमा अत्यधिक माग भएका कारण आयोजकहरूले कार्यक्रमलाई ठूलो हलमा सारेको भेराइटीले विशेष रूपमा थाहा पाएको छ। त्यसपछि पनि कार्यक्रमका सबै सिटहरू भरिएका थिए।"
+      "summary_ne": "स्लाइ र मेलिस्साका लागि गोल्डेन ग्लोब्सलाई ठूलो हलको आवश्यकता परेको छ। बेभर्ली हिल्टनमा बिहीबार राti आयोजित दोस्रो वार्षिक ‘गोल्डेन इभ’ समारोहमा अत्यधिक माग भएका कारण आयोजकहरूले कार्यक्रमलाई ठूलो हलमा सारेको भेराइटीले विशेष रूपमा थाहा पाएको छ। त्यसपछि पनि कार्यक्रमका सबै सिटहरू भरिएका थिए।",
+      "hot_since": "2026-12-18T16:00:38.880142+00:00"
     },
     {
       "id": "680eb8735285f74c7d2d1284ec2b11bc5eb042bd7d017116697f58358be536aa",
@@ -2411,22 +2428,6 @@
       "hot": false,
       "headline_ne": "आर्टिफिसियल इन्टेलिजेन्स (AI) ले दुई वर्षभित्रै निजी म्यासेजिंग समाप्त पार्न सक्ने सिग्नलकी मेरेडिट ह्वाइटकरको चेतावनी",
       "summary_ne": "आज हामी इन्क्रिप्टेड म्यासेजिंग एप सिग्नलको प्रबन्ध गर्ने गैरनाफामूलक संस्था सिग्नल फाउन्डेसनकी अध्यक्ष मेरेडिट ह्वाइटकरसँग कुराकानी गर्दैछौं। मेरेडिट स्वतन्त्र एआई अनुसन्धान समूह 'एआई नाउ इन्स्टिच्युट' की सह-संस्थापक र प्रमुख सल्लाहकार پनि हुन्। हालैसमम्म उनको…"
-    },
-    {
-      "id": "69464500e453a41cb5ebb6de32e20350e7a4e7b64024dab4cc22184f5e2cfca6",
-      "created_at": "2026-12-17T15:50:37.215340+00:00",
-      "category": "nepal",
-      "headline": "Court refuses to remand Congress leader Khatiwada",
-      "summary": "Complainant tells judge financial dispute has been settled, prompting court to reject police request for detention.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/17/court-refuses-to-remand-congress-leader-khatiwada",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/ramhari171220261205021000x0-1797506661.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=69464500e453a41cb5ebb6de32e20350e7a4e7b64024dab4cc22184f5e2cfca6",
-      "source_title": "Court refuses to remand Congress leader Khatiwada",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "अदालतले कांग्रेस नेता खतिवडालाई हिरासतमा राख्न अस्वीकार गर्‍यो",
-      "summary_ne": "वादीले न्यायाधीशसमक्ष आर्थिक विवाद मिलेको बताएपछि अदालतले प्रहरीको हिरासतमा राख्ने माग अस्वीकार गरेको छ।"
     }
   ]
 }
