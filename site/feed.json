@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T22:05:26.793975+00:00",
+  "updated": "2026-12-18T22:20:47.445841+00:00",
   "posts": [
+    {
+      "id": "5600f3c41c060f453b48dd312c7c3a11de770480a926e6628a4f16bd2352215a",
+      "created_at": "2026-12-18T22:20:47.445841+00:00",
+      "category": "ai",
+      "headline": "EFF urges Google to allow turning off Search AI features",
+      "summary": "Digital rights group EFF is calling on Google to let all users disable AI features in Search. The organization also released a free browser extension that removes AI-generated summaries from both Google and Bing.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5600f3c41c060f453b48dd312c7c3a11de770480a926e6628a4f16bd2352215a",
+      "headline_ne": "ईएफएफले गुगललाई सर्चमा एआई बन्द गर्न दिने सुविधा दिन आग्रह गर्‍यो",
+      "summary_ne": "डिजिटल अधिकार समूह ईएफएफले गुगललाई सबै प्रयोगकर्ताहरूलाई सर्चमा एआई फिचरहरू बन्द गर्न अनुमति दिन आह्वान गरेको छ। उक्त संस्थाले गुगल र बिंग दुवैबाट एआई-उत्पादित सारांशहरू हटाउने नि:शुल्क ब्राउजर एक्सटेन्सन पनि सार्वजनिक गरेको छ।",
+      "source_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "fe4cbae8cf994029532b2becc9443accb4eb4b0c5fba430f2aae3f5957ae2c39",
       "created_at": "2026-12-18T22:05:26.793975+00:00",
@@ -2430,22 +2446,6 @@
       "hot": false,
       "headline_ne": "लमजुङमा खोलामा मृत अवस्थामा भेटिए एक पुरुष",
       "summary_ne": "लमजुङ: लमजुङको राइनास नगरपालिका-६ स्थित धोप्सेखोलामा बिहीबार ५६ वर्षीय पुरुष मृत अवस्थामा फेला परेका छन्। जिल्ला प्रहरी कार्यालय, लमजुङका अनुसार मृतकको पहिचान सोही नगरपालिकाको धामीकुवा निवासी जगत चिलुवालको रूपमा भएको छ। प्रहरी..."
-    },
-    {
-      "id": "6f1a41f4aa2db1fb96032d6dfd51b9cadfdd45e8929a3035c689bedae09b33d1",
-      "created_at": "2026-12-17T20:40:36.971114+00:00",
-      "category": "gaming",
-      "headline": "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
-      "summary": "Bro hasn't even clocked in yet",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/new-twitch-ceo-is-already-getting-pestered-about-banning-certain-streamers-2001010380",
-      "image": "https://kotaku.com/app/uploads/2026/10/hasan-piker-1280x749.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6f1a41f4aa2db1fb96032d6dfd51b9cadfdd45e8929a3035c689bedae09b33d1",
-      "source_title": "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ट्विचका नयाँ सीईओलाई केही स्ट्रिमरहरूलाई प्रतिबन्ध लगाउन आग्रह सुरु",
-      "summary_ne": "भाइले अहिलेसम्म काम सम्हाल्नै पाएका छैनन्"
     }
   ]
 }
