@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9ed6855398029b974237b17710b14124cc3f3a30985555b78da09fcc5e58a73f",
-    "8212f57a3aea35c8a7efef1e3673fdd26ef62f1b2ad0f2228695d122d695a19d",
     "0b3c16b4e903873ee8ef991ef16f52fcaa3e0ec037ca51c65766bcfbf206381f",
     "2611e724b328a815709b1aba3f3f31730d48603afe93ac26965517bd9ba3b457",
     "81a045aabd8e6259707f92f567c623dbe7b7f7dbc63ff9bd870a7fed69ddd94b",
@@ -4999,10 +4997,11 @@
     "6ccbd78e87bbc27d93b7941649f7f267a2e33feb0102656d4e2c6bbaa3fff2ed",
     "384fe2317e1585a49c51542145c90f1108d08e1a52ee3738ab3488b8fcf9990b",
     "35c5d84054491e8beaf682d10e331816eff01051d51ffded6417287a346c792e",
-    "5b790a96d7e3c7ed993208541058091e5c31e69fa1656a0b881ed5c6f1584b24"
+    "5b790a96d7e3c7ed993208541058091e5c31e69fa1656a0b881ed5c6f1584b24",
+    "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+    "d83a856607b58afde171dc2794f487a0af217e3f32f1498bbb5796650755a056"
   ],
   "titles": [
-    "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
     "OSIRIS-APEX Sees Earth from a Distance",
     "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
     "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
@@ -5301,7 +5300,8 @@
     "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
     "Minister Shrestha pledges reliable power supply through distribution system upgrades",
     "Fcukers Release Deluxe Album Ö.2: Stream",
-    "Fungus-infused wood glows in the dark"
+    "Fungus-infused wood glows in the dark",
+    "How we built Intelligent UI in ChatGPT"
   ],
   "daily": {
     "2026-12-18": {
@@ -5312,7 +5312,7 @@
       "science": 16,
       "nepal": 16,
       "business": 9,
-      "ai": 3
+      "ai": 4
     }
   },
   "llm": {

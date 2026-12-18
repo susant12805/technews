@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T17:05:24.411604+00:00",
+  "updated": "2026-12-18T17:20:34.055292+00:00",
   "posts": [
+    {
+      "id": "88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+      "created_at": "2026-12-18T17:20:34.055292+00:00",
+      "category": "ai",
+      "headline": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=88243b2551bd3a7bd598ae39367eb34c85d84f73edfe6f007b0c220e0c760908",
+      "source_title": "How we built Intelligent UI in ChatGPT",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "384fe2317e1585a49c51542145c90f1108d08e1a52ee3738ab3488b8fcf9990b",
       "created_at": "2026-12-18T17:05:24.411604+00:00",
@@ -2424,21 +2438,6 @@
       "headline_ne": "कसैलाई अचम्ममा नपारी ‘GTA 6’ ले रचेको अमेरिकी इतिहासकै सबैभन्दा ठूलो भिडियो गेम लन्चको कीर्तिमान",
       "summary_ne": "ग्रान्ड थेफ्ट अटो ६ (Grand Theft Auto 6) नोभेम्बर २०२६ मा अमेरिकामा सबैभन्दा बढी बिक्री हुने भिडियो गेम मात्र बनेन—जुन २०२६ मा रिलिज भएका सबै शीर्षकहरूमा उत्कृष्ट बिक्री भयो—यसले डलर बिक्रीको आधारमा अमेरिकी इतिहासमै सबैभन्दा ठूलो भिडियो गेम लन्चको कीर्तिमान कायम गर्दै उद्योगका सबै रेकर्डहरू पनि तोड्यो। थप पढ्नुहोस्",
       "hot_since": "2026-12-17T17:40:29.545627+00:00"
-    },
-    {
-      "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
-      "created_at": "2026-12-17T17:05:25.120832+00:00",
-      "category": "tech",
-      "headline": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "summary": "https://opencode.ai/changelog/v2.6.0 https://news.ycombinator.com/item?id=50936753",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://opencode.ai/changelog/v2.6.0",
-      "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
-      "source_title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-17T17:05:25.120832+00:00"
     }
   ]
 }
