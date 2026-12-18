@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8145fefb47ff1ca9fa5560e62b69bf54a222274ffe6f44de71f6b3dfaaa8f955",
     "bf55936ea038f1c94f6e713870f7288b65c647ecf893f62c43d69d6591800858",
     "b053f62a8e79ed7f112fdb035a73a1dbed7bfbc55829bc9869ed86e53acfff10",
     "24778b3544eeb3f9b4cdafb000da4d040daf2a59d523583a9500cd44528157d7",
@@ -4999,7 +4998,8 @@
     "bfd4350cf135f7659ba6fbe254ebc9968a67f527295710fda8c7b08131f931ec",
     "6535a10c68a44e52db0a4ceee2b3c4fce13872d2e3c3ef24927e744b106e67de",
     "25a5d66f2f9802be13e8caa91ca9470bc6cc0e3362311304ac1a72435b771689",
-    "1c776a33c94daff5dc36de546709a64b2e68888dce68b920578621b2314a6c1d"
+    "1c776a33c94daff5dc36de546709a64b2e68888dce68b920578621b2314a6c1d",
+    "7557d5793c1e18c5134e42b303fce8309667ad1521b582c8e6a2382216e8fb0a"
   ],
   "titles": [
     "Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 35
+    "calls": 36
   }
 }
