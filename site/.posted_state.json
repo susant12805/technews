@@ -1,11 +1,5 @@
 {
   "seen": [
-    "6ff7b9f457cbee13daff0b7bfcf72b131c5b5663e1e12d9604cacb719fd973c3",
-    "86a440ff410756a139d01c9dcdc51e5d7fb296fd3b0955b701b737e16cbb6060",
-    "bdc18cf4bb158701cb5cc43cc07761268ed26f4e8644682dc9274f4868ad3f8e",
-    "d976d38e96cf26bc9742360897b3d728e84f714dcc5d0b68c60dadcabc958473",
-    "00e64f237913d12fd55e03717201529fa336e5e31efa10878223ad3bee0228ef",
-    "d35b0aa03478258e6e8a44916baead99a064e178ccfc4be16304e555e1a98418",
     "9491479373814c2c8e37b83f5f035c45ef8ce4d18a1c4e258ec94ed0a5b22aef",
     "ea4a6f618532f78942b9066faaec437098432ea2a8f10fce9c5ac9c81cf5eaf7",
     "76ae344ff2255b8ea08dcc0bfc600ca4ac85e811bc6e9cbc869fa508535bed6a",
@@ -4999,15 +4993,15 @@
     "4aba3670cea8e68a12a86b6ed79248099c201644a68c077ca5e29d6dfe7d1486",
     "69f7f4630855a9d39fbac8cbe29eb80da6e99ccff47da959d5c94a5a87d87149",
     "01e3cb4434992eb609d1bc965c66f1712bee572bbb48552251d5be35330d39fa",
-    "d065b394290a44da9110d8a8a21b46d95155d8f3026e8c2a3e8d44b506a3a71b"
+    "d065b394290a44da9110d8a8a21b46d95155d8f3026e8c2a3e8d44b506a3a71b",
+    "1a979294bdb00b443ce3c23bb886ae699f1a7bb2ed92e582b8d17c2190680e4d",
+    "0ca23ce92d66b281dfc5133588846c359bb0d39282fa84e7800a07af2dffe079",
+    "293e9cf8213772efeeceba0c7ac1c5b28b7452cad6628eef63f351981240a559",
+    "3167d1a476d9e58238485d08d760dfa4cd4136c4c930dc71833c84cb75820e69",
+    "4d8bb0f52ba8242cf826d6539e38fff28cf8d200baa721beb3fa75a255132f00",
+    "6eaa4dd675aec8186b235a476ae20d6d441313eda46112fa8057b38bfc922d06"
   ],
   "titles": [
-    "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
-    "World’s oldest saltwater crocodile fossil found in Taiwan",
-    "The Legend Of Zelda: Ocarina Of Time Remake — One Month Later",
-    "Go Contributions in the LLM Era",
-    "Charli XCX Shortlisted for 2027 Oscars",
-    "Naked mole rats can breathe through their skin",
     "Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start",
     "Snow and ice disrupt air and road links to Humla",
     "Tesco plans grocery deliveries by drone",
@@ -5301,21 +5295,27 @@
     "Olivia Rodrigo Announces Live at Third Man Records Vinyl",
     "Taking quantum computing from lab into industry",
     "Finance Minister Wagle directs tax office to step up revenue collection",
-    "Amazon versus Walmart – the race for faster delivery"
+    "Amazon versus Walmart – the race for faster delivery",
+    "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
+    "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
+    "1Password autofill leaked name, email and partial card numbers",
+    "Four Nepali peacekeepers killed,  11 injured in shell explosion in Syria",
+    "Why some cyclists run red lights - and what could stop them",
+    "Scaling up the UK’s sought-after semiconductor strengths"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 1,
-      "gaming": 1,
-      "tech": 1,
+      "entertainment": 2,
+      "gaming": 2,
+      "tech": 2,
       "music": 1,
-      "science": 1,
-      "nepal": 1,
-      "business": 1
+      "science": 2,
+      "nepal": 2,
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 10
+    "calls": 11
   }
 }
