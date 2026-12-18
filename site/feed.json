@@ -45,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=9754ecd5d3a5ca00a2267863c51c2254918d95802564c8bdf671bcc59f47f734",
       "source_title": "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "‘टिम्बरलेक’ डकुमेन्ट्रीको तेस्रो भागमा जस्टिन टिम्बरलेकले चर्चको डेकेयरमा बाल्यकालमा आफוमाथि भएको दुर्व्यवहारको खुलासा गरे: ‘मलाई त्यो हृदयविदारक पीडा अझै याद छ’",
+      "summary_ne": "एप्पल टिभीमा हालै उपलब्ध सो भागमा गायक र उनकी आमा लिन हार्लेस दुवैले पहिलोपटक यस घटनाको बारेमा कुरा गरेका छन्।"
     },
     {
       "id": "1eabec86987236a53c56767fd2bb6d0daa4f1f2af43a48640926511552711ba8",
@@ -1162,10 +1164,11 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=b39ee072d1a9d529b37c4d31830375df0f1846eaf62be4eebb951625f31fd313",
       "source_title": "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "म्यासाचुसेट्सस्थित घरमा आगलागी भएर नष्ट भएपछि जेम्स टेलरले खोले मुख: ‘विवरणहरू बिस्तारै आउँदैछन्’",
-      "summary_ne": "ग्रामी पुरस्कार विजेता गायकले इन्स्टाग्राममा एक विज्ञप्ति जारी गर्दै बोस्टनमा एउटा छुट्टीको पार्टीमा सरिक भइरहेको बेला आगलागीको खबर कसरी थाहा पाए भन्ने कुरा स्मरण गरेका छन्।"
+      "summary_ne": "ग्रामी पुरस्कार विजेता गायकले इन्स्टाग्राममा एक विज्ञप्ति जारी गर्दै बोस्टनमा एउटा छुट्टीको पार्टीमा सरिक भइरहेको बेला आगलागीको खबर कसरी थाहा पाए भन्ने कुरा स्मरण गरेका छन्।",
+      "hot_since": "2026-12-18T15:00:36.601911+00:00"
     },
     {
       "id": "9be7e0416db5e59c94859e54285915f22f5a558e94e3f06e5c9ba6afbee8ef2a",
@@ -1602,10 +1605,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2226574733.jpg?w=1600&h=900&crop=1",
       "post_url": "https://tech.susantgyawali.com.np/?slug=10ed73c6848eff9abe92b57ae5e6d2d52cc307cd0ee9f03016dae390a841c18e",
       "source_title": "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
-      "trend": 2,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "म्यासाचुसेट्सस्थित घर आगलागीमा परेपछि जेम्स टेलरले भने: ‘सबै नष्ट भयो’",
-      "summary_ne": "“कसैलाई चोट नलागेकोमा हामी अत्यन्तै कृतज्ञ छौं,” गायक तथा गीतकारले बिहीबार लेखे। “जुन कुरा ठूलो क्षतिको रूपमा महसुस भयो, त्यो एउटा उपहार र आशीर्वाद पनि हो।”"
+      "summary_ne": "“कसैलाई चोट नलागेकोमा हामी अत्यन्तै कृतज्ञ छौं,” गायक तथा गीतकारले बिहीबार लेखे। “जुन कुरा ठूलो क्षतिको रूपमा महसुस भयो, त्यो एउटा उपहार र आशीर्वाद पनि हो।”",
+      "hot_since": "2026-12-18T15:00:36.601911+00:00"
     },
     {
       "id": "d2c5683a0005f2549e5fdba8f255d8894d2ddf995ec7ab9d553f3866298675aa",
