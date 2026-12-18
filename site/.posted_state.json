@@ -1,7 +1,5 @@
 {
   "seen": [
-    "7eb04913ba319af691f9f29f397ab31c303085e980f1c5a981b206fd6458890c",
-    "758c8c1810c01ff975e576983808399f68d75d238d082f6a16c409e203ee8ef9",
     "81528bc5fd017f4ca78cd22fc8901aee5a341f4db3a58796efffbb974c89ff21",
     "a65af4d6db9344429529a6a0305dda7d9581d684b7505b63da9e2738036546d4",
     "52f9516406a61f47ce15c2d291cfd153ae06da9ca11e935fe6e47700413e9f00",
@@ -4999,10 +4997,11 @@
     "3802dcf35cbd9c00046b4af6412567303e4b2c04bd7a9e4010cb3f04b716accf",
     "146deaf09a70d9527db96b776f5859ea5145df3319b064934f893dbcd4050980",
     "1b6a70bff54debcb89871d5c3c698556e36e777406e2942a6be4f1b707f73307",
-    "a74f394d5dea8fb768d433092d1db5a9f6704cde8a304581196634406cb7c16b"
+    "a74f394d5dea8fb768d433092d1db5a9f6704cde8a304581196634406cb7c16b",
+    "f25a8e18e1c96522ef719a769a6976107d00a3cb86411a315b8359a23b9db8ad",
+    "c364919bc411d8d87a2403b341398f55e5b5a92d966ec14a11bb125eccb3f82a"
   ],
   "titles": [
-    "UK inflation rate remains at 3.6%",
     "IPPAN welcomes government decision to extend RCOD for under-construction projects",
     "‘Harry Potter’ Star Lox Pratt On Draco Malfoy’s Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World",
     "The State Of Xbox And Game Pass In 2026",
@@ -5301,7 +5300,8 @@
     "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
     "OpenAI reportedly delays smart speaker as it mulls potential business use",
     "A Near-Perfect Zombie Classic Is About to Leave Streaming",
-    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed"
+    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "Grand Theft Auto VI release boosts UK retail sales"
   ],
   "daily": {
     "2026-12-18": {
@@ -5311,7 +5311,7 @@
       "music": 8,
       "science": 4,
       "nepal": 8,
-      "business": 5,
+      "business": 6,
       "ai": 2
     }
   },
