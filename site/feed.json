@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T20:40:35.946396+00:00",
+  "updated": "2026-12-18T20:55:57.484051+00:00",
   "posts": [
+    {
+      "id": "f7a0e2eee2b39cf8f707fb7a5736fb4bcf34bea6ca8c5f84244642e6b43aab93",
+      "created_at": "2026-12-18T20:55:57.484051+00:00",
+      "category": "ai",
+      "headline": "Wall Street Projects Trillion-Dollar Revenues for Anthropic Amid Push for AI Restrictions",
+      "summary": "Wall Street is projecting trillion-dollar revenues for Anthropic. This comes as the AI company, lawmakers, and safety researchers advocate for slowing down the development of powerful AI models.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f7a0e2eee2b39cf8f707fb7a5736fb4bcf34bea6ca8c5f84244642e6b43aab93",
+      "headline_ne": "एन्थ्रूपिकका लागि वाल स्ट्रिटले ट्रिलियन डलर राजस्वको अनुमान गरेको छ",
+      "summary_ne": "वाल स्ट्रिटले एआई कम्पनी एन्थ्रूपिकका लागि ट्रिलियन डलर राजस्वको अनुमान गरेको छ। एआई कम्पनी, कानुन निर्माताहरू र सुरक्षा अनुसन्धानकर्ताहरूले शक्तिशाली एआई मोडलहरूको विकासको गति सीमित गर्न जोड दिइरहेको समयमा यो अनुमान आएको हो।",
+      "source_title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "61bbac2ef998a91d8691418c0412650db796e2b397db88c70a945363209332d3",
       "created_at": "2026-12-18T20:40:35.946396+00:00",
@@ -2427,22 +2443,6 @@
       "source_title": "Small pipes could be a big business—if Autofac can automate it",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "8ad92e954595dadc3c500bd27ad47355f91af8119c34576655da7a86ea493707",
-      "created_at": "2026-12-17T19:25:37.226435+00:00",
-      "category": "music",
-      "headline": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
-      "summary": "\"Tony, you must now stick to your guns!\" Rolling Stones guitarist wrote to then-British prime minister in 2003, hours after band's Tokyo concert. \"Someone has to do it!\"",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/keith-richards-letter-tony-blair-uk-role-iraq-war-1235678318/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/keith-richards-2003-blair-letter.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8ad92e954595dadc3c500bd27ad47355f91af8119c34576655da7a86ea493707",
-      "source_title": "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "टोनी ब्लेयरलाई लेखेको किथ रिचर्ड्सको गोप्य पत्र सार्वजनिक: इराक युद्धमा बेलायतको भूमिकालाई गरेका थिए समर्थन",
-      "summary_ne": "रोलिङ स्टोन्सका गिटारवादकले सन् २००३ मा टोकियो कन्सर्टको केही घण्टा पछि तत्कालीन बेलायती प्रधानमन्त्रीलाई लेखेका थिए, 'टोनी, तपाईंले अब आफ्नो अडान छोड्नु हुँदैन! कसैले त यो गर्नैपर्छ!'"
     }
   ]
 }

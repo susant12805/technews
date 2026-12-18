@@ -1,9 +1,5 @@
 {
   "seen": [
-    "b35faf91bfb77055114cee84135abcd651e1bfa3457862442c64484fc6b88811",
-    "7855cabb1b55087eb6f8a764330500fe0ef664e1e830bb182095e2d1cb7e635e",
-    "fff93322178bf97b647c9c7df4284823c687e71f28510f8e28292041cb64f325",
-    "666946b9463656713d60406425d426812b35c1e82493eb0b339d25cc7fdfc526",
     "bd151f9ef4268311c799ceaef77ea02343c6c2780713804d2b93f4795552b4b0",
     "6d449dc510502c47c2a6d5062e879ed7edf54f69324ad9575b7355eb5d4f0564",
     "50d13a8391150899d827ac81fb0a5bf43547423160114e715ee449b6d14e4e2b",
@@ -4999,10 +4995,13 @@
     "8938ba185c47231cdbddd04455225627e2d94df6fe6e93122e959711ce17db7a",
     "fac4abea06e12d06f2c6206301f9739d7f1548c55ae4d2fea58db613df185eaf",
     "61bbac2ef998a91d8691418c0412650db796e2b397db88c70a945363209332d3",
-    "4150fd0191431bceebd32eca49be4fc36dd5cc01e7bf899e73ea75f5a22b91bc"
+    "4150fd0191431bceebd32eca49be4fc36dd5cc01e7bf899e73ea75f5a22b91bc",
+    "80c776f37e2bf9ee2fa967cf22501b8a33b88d89f0e387e2a6981fa9d213061b",
+    "712927d025db74dd1f1b424a0b7bb528ee777aff6c12c8ba0ab46a6bf7971f26",
+    "f7a0e2eee2b39cf8f707fb7a5736fb4bcf34bea6ca8c5f84244642e6b43aab93",
+    "1723fe0ea83d1b600f00b7d49d97e04ccf4a5cb455e2b102953884a33c2507ad"
   ],
   "titles": [
-    "Doechii Responds to Gotye’s “Anxiety” Sample Lawsuit, Blames Capitol Records",
     "One Video Game Console Actually Got A Price Cut In 2026",
     "Neanderthals removed the flesh of their dead – but probably not for food",
     "NC calls special Parliamentary Party meeting for December 21",
@@ -5301,7 +5300,8 @@
     "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
     "Dozens of ICE critics may be unmasked as judge declines to block data demands",
     "Anthropic wants to solve biology. It needs scientists’ help.",
-    "Land ownership certificates distributed to 11 families in Mechinagar"
+    "Land ownership certificates distributed to 11 families in Mechinagar",
+    "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
   ],
   "daily": {
     "2026-12-18": {
@@ -5312,11 +5312,11 @@
       "science": 19,
       "nepal": 19,
       "business": 10,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 182
+    "calls": 183
   }
 }
