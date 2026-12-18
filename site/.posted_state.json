@@ -1,7 +1,5 @@
 {
   "seen": [
-    "b07c48aa63ddb355810c64ed88c98e141b93ff575ea4171f42a6332cec4cba63",
-    "7feca108a881d617b5e91fce122af2fb41e073f1642be29c0561408785e92652",
     "778fec8f063f029a240bd7cf25ed9884bed038cf712c36cc88732bea84cc80a3",
     "08ac9025b29ceee7be817ecc975c042184aa782681f548704b5e3f06680756b7",
     "8608788bddf028dd0a5b6e54f4951e27cc28d9fb57b92d6740b2ef2f087aa803",
@@ -4999,10 +4997,11 @@
     "848007e322ea62b90e59eba9055d76ed4fe6cd74e2e9e180c73a8f1ae923bcda",
     "511d93bc9fbc57faeaa9920b284589d7a1e965387f29119a011705d2701f850a",
     "6e01eca97d90f02075d298d9afbebc3bd2eb970fa983d3b8828ce1cfbbd02160",
-    "b4522e1feb2ea846b68b0e1a3a9606e42c2cc250d1d939e82904bbe5dc7121db"
+    "b4522e1feb2ea846b68b0e1a3a9606e42c2cc250d1d939e82904bbe5dc7121db",
+    "2085cbf17af42fab3499c0910a0b90d77ad83033036a8946b20f5c66c14b29fe",
+    "2085cbf17af42fab3499c0910a0b90d77ad83033036a8946b20f5c66c14b29fe"
   ],
   "titles": [
-    "Detroit can’t hide from Chinese cars forever",
     "The most amazing fossil discoveries of 2026",
     "Hikmat Karki re-elected as UML Koshi Parliamentary Party leader",
     "Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: ‘This Year Has Been Extremely Difficult’",
@@ -5301,7 +5300,8 @@
     "Nepal defeat Namibia by eight runs",
     "Streaming Ratings: ‘The Hunting Wives’ Gets Back on Top",
     "When to Take a Bathroom Break During 'Dune: Part Three'",
-    "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause"
+    "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
+    "Can the Avengers assemble more job opportunities in the UK's film industry?"
   ],
   "daily": {
     "2026-12-18": {
@@ -5311,7 +5311,7 @@
       "music": 11,
       "science": 8,
       "nepal": 11,
-      "business": 7,
+      "business": 8,
       "ai": 2
     }
   },
