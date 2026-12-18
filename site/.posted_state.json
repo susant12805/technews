@@ -1,9 +1,5 @@
 {
   "seen": [
-    "68a2d18fbae1497b0c09e93d5229adaa35aa1d09a499c68bceff131c4342480d",
-    "87920e65cb3c1bb84f1198442d430d8c9b3cdea1edb21cbd001a36fbd8dc5d2d",
-    "45a15169ea7de86da36e80fb32439852818b2a7dc125abc2ad11082f80290626",
-    "4bd7dfca6e22b293701e094c57cff441c1426cbb330d0f1b0026dba223146497",
     "acc3831f20fdf639fd958d15c6c2e2af5ec1a2e3e7e73688c29a5ca27008a7fb",
     "fdc2c036e4526d9f3f35ff9db5e2c80ecfd33da17837e1c03bafd7df71f1c136",
     "786897585bfe76932101d5ea2c930b291ab593309dfb31ed7d92ffc72f24bf6a",
@@ -4999,13 +4995,13 @@
     "0f6642cfb2455e9c68bf54e95ca4c54455597e96c62a0cb121cb3e915995d9ba",
     "7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222",
     "02b017dd2bc8a385966a1604b7c54951b9448b2435d33647dd08094266646006",
-    "8890329e872ae5cc21d1af3829812f824a0774801e64807a115b4c3c3a5489f3"
+    "8890329e872ae5cc21d1af3829812f824a0774801e64807a115b4c3c3a5489f3",
+    "1729c3ef600d7eeabb9796621b7889ab1e5b80ec52d13bdd56588dbebca3bb28",
+    "41cc34b70c68f3064486b5bd09049332ea43b5f9d76cc39fc231e8e8be2e76b8",
+    "6a0293b0731c526de9e3ec67010ba08b3e9fadc3dc8ce15e7aa051544052b496",
+    "05e2a9fe362289c57a34a1d4273f93a26e50f99cb84462ec2185beee95b3843c"
   ],
   "titles": [
-    "Siri AI makes the HomePod Mini 2 smarter but slower",
-    "Making data security an advantage in the AI era",
-    "Broadway’s Controversial ‘Downstate’ To Close A Month Early In January",
-    "Govt decides to recommend ambassadors for nine countries",
     "Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027",
     "States sue AI giants to halt ‘ultrahazardous’ AI development",
     "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs",
@@ -5301,22 +5297,26 @@
     "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
     "Cartel of building firms overcharged for schools and hospitals, regulator says",
     "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "US-approved nerve stimulator may not actually help children with ADHD"
+    "US-approved nerve stimulator may not actually help children with ADHD",
+    "Protest outside Israeli Embassy over Nepali peacekeepers’ deaths",
+    "Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks",
+    "6 Years Later, Joe Manganiello’s Dark Superhero Movie Still Feels Ahead of Its Time",
+    "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 12,
-      "gaming": 12,
+      "entertainment": 13,
+      "gaming": 13,
       "tech": 12,
-      "music": 12,
+      "music": 13,
       "science": 9,
-      "nepal": 12,
+      "nepal": 13,
       "business": 9,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 120
+    "calls": 121
   }
 }
