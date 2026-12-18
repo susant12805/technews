@@ -1,6 +1,5 @@
 {
   "seen": [
-    "43fe5a33f1d2f033eb9015bb15d5c8bccc7706c8290e13f970567937c0882fe6",
     "da1cd117d2aa9edd570b00d12c3679cfef378a8e931009c5199c17ab4709c17b",
     "002f67a67d9f3eba0929170e1f5a714256f2c3400b62fec16bde5d0d4daf217e",
     "4a0fd1ab16939d32e0e451af698b3fdf95538b3ee4137cb22fbe5e3643b5577f",
@@ -4999,10 +4998,10 @@
     "a7513da33a5cc23bebbdce51cdc658d8d53e7df16337222ac135035ed105ec91",
     "5a121fe77801de88b392f9bb51df0ad8ffbbea547617a6c7e35b2f2a02065863",
     "5f04430cd8b4ef1aa7d9e947c7ce88f7eb994f556be55876a3f53437175ff600",
-    "5a4aabd9d1c060c314d88bd413653228488a79743ca77aca4533379c0831571d"
+    "5a4aabd9d1c060c314d88bd413653228488a79743ca77aca4533379c0831571d",
+    "d28fc1877bc1c49fc87a1a3710cd30fb0fb1479f3105b57e1d85cc865799d6b2"
   ],
   "titles": [
-    "Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’",
     "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
     "Government divides diplomatic missions into four categories",
     "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
@@ -5301,7 +5300,8 @@
     "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
     "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
     "Mom sues Google, says Gemini urged teen daughter to run away",
-    "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+    "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
   ],
   "daily": {
     "2026-12-18": {
@@ -5312,7 +5312,7 @@
       "science": 20,
       "nepal": 20,
       "business": 10,
-      "ai": 7
+      "ai": 8
     }
   },
   "llm": {
