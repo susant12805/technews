@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T01:35:26.757920+00:00",
+  "updated": "2026-12-18T02:35:21.810202+00:00",
   "posts": [
+    {
+      "id": "868651828eac864b4f7513e15678f187d9137ac182c26f562221aa02a665de38",
+      "created_at": "2026-12-18T02:35:21.810202+00:00",
+      "category": "business",
+      "headline": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=868651828eac864b4f7513e15678f187d9137ac182c26f562221aa02a665de38",
+      "source_title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7746de6878ba81a6a938a06eb840b603efde981fa820aa31aa1ba615321c772b",
       "created_at": "2026-12-18T01:35:26.757920+00:00",
@@ -2425,22 +2439,6 @@
       "hot": false,
       "headline_ne": "हलोका पूर्व मुख्य विकासकर्ता अब एक्टिभिजनको नयाँ हलो निर्माणमा सहयोग गर्दै",
       "summary_ne": "यसैबीच, हलो स्टुडियोजमा बाँकी रहेका टिमका लागि दुई नयाँ नेताहरू आएका छन् भने प्रमुख पिएर हिन्ट्जे बाहिरिएका छन्।"
-    },
-    {
-      "id": "35258f442616446270e66efe41f12ac725dfb7a1f505b31ef07be8c791d68dab",
-      "created_at": "2026-12-17T01:25:38.619613+00:00",
-      "category": "music",
-      "headline": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
-      "summary": "The event returns to Los Angeles on April 13.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=35258f442616446270e66efe41f12ac725dfb7a1f505b31ef07be8c791d68dab",
-      "source_title": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "म्युजिक सस्टेनेबिलिटी समिट २०२७ को प्रारम्भिक कार्यक्रम सार्वजनिक: चरम मौसमी घटना, फोहोर न्यूनीकरण र अन्य विषय समेटिने",
-      "summary_ne": "यो कार्यक्रम आगामी अप्रिल १३ मा लस एन्जलसमा फिर्ता हुँदैछ।"
     }
   ]
 }
