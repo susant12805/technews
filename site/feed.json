@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T12:25:30.530992+00:00",
+  "updated": "2026-12-18T13:00:50.789163+00:00",
   "posts": [
+    {
+      "id": "7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222",
+      "created_at": "2026-12-18T13:00:50.789163+00:00",
+      "category": "tech",
+      "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222",
+      "source_title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "16b8e88af6ccf38cc81923a2c4aca349e5e2d5a363a88a2d328ee9a5c69339bb",
       "created_at": "2026-12-18T12:25:30.530992+00:00",
@@ -2420,22 +2434,6 @@
       "headline_ne": "वाउ: फरेभरको पर्माडेथ मोडको रिलिज मिति सार्वजनिक",
       "summary_ne": "ब्लिजार्डले वर्ल्ड अफ वार्क्राफ्ट: फरेभरको हार्डकोर नियमहरू फेब्रुअरीमा लाइभ हुने घोषणा गरेको छ।",
       "hot_since": "2026-12-17T21:40:27.247286+00:00"
-    },
-    {
-      "id": "8c531ef7ba1ff5040f5571f17f35c84f419db5138c5ebd6d3e109722f69cddce",
-      "created_at": "2026-12-17T12:15:28.740377+00:00",
-      "category": "nepal",
-      "headline": "Four newly appointed Ambassadors take oath",
-      "summary": "KATHMANDU: Four newly appointed ambassadors to the United States, South Korea, Spain, and Sri Lanka took the oath of office and secrecy before President Ram Chandra Paudel on Thursday. Chiranjung Thapa, appointed Ambassador to the United States; Prof. Dr. Sangam Shrestha…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/17/579750/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Ambassadors-Oath-e1797505456125-400x220.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8c531ef7ba1ff5040f5571f17f35c84f419db5138c5ebd6d3e109722f69cddce",
-      "source_title": "Four newly appointed Ambassadors take oath",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "चार नवनियुक्त राजदूतद्वारा शपथ ग्रहण",
-      "summary_ne": "काठमाडौँ: संयुक्त राज्य अमेरिका, दक्षिण कोरिया, स्पेन र श्रीलङ्काका लागि नवनियुक्त चार राजदूतले बिहीबार राष्ट्रपति रामचन्द्र पौडेलसमक्ष पद तथा गोपनियताको शपथ लिनुभएको छ। अमेरिकाका लागि राजदूतमा नियुक्त चिराञ्जीवी थापा, प्रा.डा. सङ्गम श्रेष्ठ..."
     }
   ]
 }

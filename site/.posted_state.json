@@ -1,7 +1,5 @@
 {
   "seen": [
-    "cd69874bffab4838c71d5356f8927cdfa57958010a5bf7489e79651914422129",
-    "67bc215e64a045e4a8dfb9866333cdae8810973f3711586b4a5f3ba52a1405e5",
     "d8accaa7fa9dfda73a6dba4cee3128b736027c2ed7f215f0085c500f80751f00",
     "534ae85481ec57159e94e49f8e2a0331ea4c2dd8b79d0f9ad5e6f53cd5ff6c5c",
     "68a2d18fbae1497b0c09e93d5229adaa35aa1d09a499c68bceff131c4342480d",
@@ -4999,10 +4997,11 @@
     "675debe9d90a1f4af2c88b8b698754fa9842799d81061402e347c31e13729d80",
     "16b8e88af6ccf38cc81923a2c4aca349e5e2d5a363a88a2d328ee9a5c69339bb",
     "234294418701ea6b53f2243301ca332cef91eb06c1383837de9ac36f45ea509a",
-    "80596170e0faa215792d75815da321d846b3eabaccecdf8d64d26bfd34a09558"
+    "80596170e0faa215792d75815da321d846b3eabaccecdf8d64d26bfd34a09558",
+    "0f6642cfb2455e9c68bf54e95ca4c54455597e96c62a0cb121cb3e915995d9ba",
+    "7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222"
   ],
   "titles": [
-    "Why cyber hacking is helping revive technology many thought obsolete",
     "A New Sphere May Be Coming to Orlando",
     "Siri AI makes the HomePod Mini 2 smarter but slower",
     "Making data security an advantage in the AI era",
@@ -5301,13 +5300,14 @@
     "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
     "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
     "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
-    "Cartel of building firms overcharged for schools and hospitals, regulator says"
+    "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 12,
       "gaming": 12,
-      "tech": 11,
+      "tech": 12,
       "music": 12,
       "science": 8,
       "nepal": 12,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 116
+    "calls": 117
   }
 }
