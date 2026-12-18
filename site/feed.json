@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-18T13:55:34.324699+00:00",
+  "updated": "2026-12-18T14:00:45.371216+00:00",
   "posts": [
+    {
+      "id": "a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
+      "created_at": "2026-12-18T14:00:45.371216+00:00",
+      "category": "tech",
+      "headline": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "https://hamel.dev/blog/posts/benchmarks/ https://news.ycombinator.com/item?id=50948647",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
+      "source_title": "Lies, Damned Lies, and AI Benchmarks",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-18T14:00:45.371216+00:00"
+    },
     {
       "id": "6fedc4a845bf241125eef913d31c8b2adeeeaac8bec27db2f0831435989dcb95",
       "created_at": "2026-12-18T13:55:34.324699+00:00",
@@ -2419,22 +2434,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-17T13:25:30.905917+00:00"
-    },
-    {
-      "id": "b3f13afbd37be380a0bab2e482c70f186cca64b13e7b7397f8ed1a628565f02c",
-      "created_at": "2026-12-17T13:00:54.364630+00:00",
-      "category": "science",
-      "headline": "Covid restrictions caused a major flu strain to go extinct",
-      "summary": "A strain of flu that previously infected millions of people a year appeared to go extinct during the covid-19 pandemic",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2605114-covid-restrictions-caused-a-major-flu-strain-to-go-extinct/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324504144.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b3f13afbd37be380a0bab2e482c70f186cca64b13e7b7397f8ed1a628565f02c",
-      "source_title": "Covid restrictions caused a major flu strain to go extinct",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कोभिड प्रतिबन्धका कारण इन्फ्लुएन्जाको एक प्रमुख स्टे्रेन लोप भएको दाबी",
-      "summary_ne": "कोभिड-१९ महामारीका समयमा प्रत्येक वर्ष लाखौँ मानिसलाई संक्रमित गर्ने गरेको फ्लुको एक स्टे्रेन लोप भएको पाइएको छ।"
     }
   ]
 }
