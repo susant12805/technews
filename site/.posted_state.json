@@ -1,6 +1,5 @@
 {
   "seen": [
-    "4666e2e5e68f4a957cd03d00c9ed71b4fc7ef8caf3e84eade2f8e610b150857f",
     "907f75251bfffe17046d26c1a8959f3233a27fea7aecba173deb85e9606269f4",
     "fd3d10e538a764fb7016625e24fcc910fa523910dbe95d16a82ffb020e32f85c",
     "7eb04913ba319af691f9f29f397ab31c303085e980f1c5a981b206fd6458890c",
@@ -4999,10 +4998,10 @@
     "45ec9d87d3db4e600161cdcf8160e977f4c208c91aff41770e40ad8b5d082f37",
     "7389fbb44e9e43f3edcb19de28200413f9b2f79f054cbd93edee9fced71083cf",
     "eb570c8874224c4bcb0db2a144726065eb12eb8ea27cf007261b5d5de9887aaf",
-    "3802dcf35cbd9c00046b4af6412567303e4b2c04bd7a9e4010cb3f04b716accf"
+    "3802dcf35cbd9c00046b4af6412567303e4b2c04bd7a9e4010cb3f04b716accf",
+    "146deaf09a70d9527db96b776f5859ea5145df3319b064934f893dbcd4050980"
   ],
   "titles": [
-    "AI has completely turned mathematics on its head",
     "UK inflation rate remains at 3.6%",
     "IPPAN welcomes government decision to extend RCOD for under-construction projects",
     "‘Harry Potter’ Star Lox Pratt On Draco Malfoy’s Daddy Issues, Meeting J.K. Rowling & His Initial Fears About Joining Wizarding World",
@@ -5301,7 +5300,8 @@
     "How Many Post-Credit Scenes Does ‘Avengers: Doomsday’ Have?",
     "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
     "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "A Near-Perfect Zombie Classic Is About to Leave Streaming"
+    "A Near-Perfect Zombie Classic Is About to Leave Streaming",
+    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed"
   ],
   "daily": {
     "2026-12-18": {
@@ -5311,12 +5311,12 @@
       "music": 8,
       "science": 4,
       "nepal": 8,
-      "business": 4,
+      "business": 5,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 76
+    "calls": 77
   }
 }
