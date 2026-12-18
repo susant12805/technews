@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T06:15:46.241001+00:00",
+  "updated": "2026-12-18T06:55:27.374711+00:00",
   "posts": [
+    {
+      "id": "4375aa1ea31a39ed33b1ecc79c3f016bd944e0362f6042663f86f3180e3bc196",
+      "created_at": "2026-12-18T06:55:27.374711+00:00",
+      "category": "science",
+      "headline": "Perseverance Update: The Martian Graffiti Artist",
+      "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future…",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&#038;h=1086&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4375aa1ea31a39ed33b1ecc79c3f016bd944e0362f6042663f86f3180e3bc196",
+      "source_title": "Perseverance Update: The Martian Graffiti Artist",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "67e19ec4d6aafe2d62bbe0a5beb13fe44b7e19ecefbbc80d8164acdf1d7c092c",
       "created_at": "2026-12-18T06:15:46.241001+00:00",
@@ -2429,22 +2443,6 @@
       "hot": false,
       "headline_ne": "नजिकैको ग्रहमा कुनै एलियन सभ्यता बसोबास गर्थ्यो भने, हामी कसरी पत्ता लगाउन सक्थ्यौं?",
       "summary_ne": "न्यु साइन्टिस्टको 'लास्ट वर्ड' शृङ्खलाअन्तर्गत यो प्रश्न सोधिएको थियो, जसमा पाठकहरूले एक-अर्काका प्रश्नहरूको वैज्ञानिक जवाफ दिन्छन्। हाम्रा पाठकहरूले यस विषयमा के भने, यहाँ प्रस्तुत छ।"
-    },
-    {
-      "id": "4f754e2a41a9af21f566e5c46043254add9c5418ac1d680c3b05c558f13bab1f",
-      "created_at": "2026-12-17T05:05:45.623304+00:00",
-      "category": "tech",
-      "headline": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4f754e2a41a9af21f566e5c46043254add9c5418ac1d680c3b05c558f13bab1f",
-      "source_title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गुगलद्वारा विद्यालयहरूमा एआई समरी प्रयोग गर्न बाध्य पार्ने योजना रद्द",
-      "summary_ne": "संघीय व्यापार आयोग (FTC)सँगको सहमतिपछि गुगलले विद्यालय लक्षित उत्पादनहरूमा एआई ओभरभ्यूज र अन्य सुविधाहरू अनिवार्य गर्ने आफ्नो नीति उल्टाएको छ। बुधबार गुगलका उपाध्यक्ष तथा शिक्षासम्बन्धी महाप्रबन्धक क्रिस फिलिप्सले ब्लग पोस्टमार्फत गुगलले छिट्टै..."
     }
   ]
 }
