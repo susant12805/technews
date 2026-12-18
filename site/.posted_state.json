@@ -1,11 +1,5 @@
 {
   "seen": [
-    "305a04186ee9c18a5567b89fc17cfa9ab6f86774d64678e01c7af28ab3dcdf47",
-    "7e0fdeed87bd4d8e03f9ce5b86932822d4053f8e6b880f768edaa0a82cace1c4",
-    "8a1ebb45a227545c991ff3eb78c85bbf6e64ea774b7fdf89529343d133039232",
-    "adebed1ae0187e4971c77dd71067776d84b11dde918cc649b6925ac77d898ae1",
-    "bd64f166b5047aa18f0e9e2963158c9ce46b69192c45a4d5c2caf43509fd6ada",
-    "cdf50ff4149580d9e0f32f65e56f3878c6e18ca568b9a9d0c6f9cd4978e05a77",
     "aad982bd235b1ee83bb111fb0e10483beaf35138696e51efc742584607f74854",
     "fd40bb92ce2a07ae3984df504b2549d7de821344b363768f9cc43b02d9b39db1",
     "31f15ec1251c14d64de532e4eaa891adb954dd79e8f34e43619b757cdf0bfd87",
@@ -4999,14 +4993,15 @@
     "334c386ffce38638caa960e259ba276cb9d48bbbc2681eb39abf0295c8ecc77b",
     "7b7d152b61d75f88985a58011eb6948bf35a0d13816807f8101c9f24984ba375",
     "1e5676f648e2c675bcaf7cbafca3d1ac971cc399b9eab66d74e913d48369e567",
-    "04f549fe64cc944d8aa9c91e837e88ced00e5b2f1f670b14a3da6db6dda62a0e"
+    "04f549fe64cc944d8aa9c91e837e88ced00e5b2f1f670b14a3da6db6dda62a0e",
+    "c046cec1a12a5fd2543318e7d4fb50214b4a7c94c5ec994d51e17bdc47e9fd67",
+    "826d064ce85ff8d28aa144cce1a01b5987cde6408780e709c86cda0f51d6bbec",
+    "0a5e5fb12e6530f3dc96def83cae8628ee07d9ec4bfea009c5d550f92aae497e",
+    "e4cd2ab770b88f67e95bc59b0f16f881b23d8c69e2d32db041d7ccb2a8c78690",
+    "6f4687eb996688edbc24bc6174b1c7437e886bb71097c0229c5f47482acddddb",
+    "95b7ae027a208eb1d15f0a428f1078b69a9764027367c501af272334d5a64b8b"
   ],
   "titles": [
-    "One Video Game Console Actually Got A Price Cut In 2026",
-    "Neanderthals removed the flesh of their dead – but probably not for food",
-    "NC calls special Parliamentary Party meeting for December 21",
-    "Universal Television Alternative Studio President Toby Gorman Departs After Seven Years",
-    "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
     "AI undermines decades of research on effective problem solving",
     "Muse arrives on Meta AI glasses in the US",
     "Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’",
@@ -5301,22 +5296,27 @@
     "Dozens of ICE critics may be unmasked as judge declines to block data demands",
     "Anthropic wants to solve biology. It needs scientists’ help.",
     "Land ownership certificates distributed to 11 families in Mechinagar",
-    "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+    "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone",
+    "Interpol Announce New North American Tour Dates",
+    "Avengers: Doomsday: The Kotaku Review",
+    "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+    "NEPSE edges up marginally as turnover reaches Rs 2.85 billion"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 19,
-      "gaming": 19,
+      "entertainment": 20,
+      "gaming": 20,
       "tech": 19,
-      "music": 19,
-      "science": 19,
-      "nepal": 19,
+      "music": 20,
+      "science": 20,
+      "nepal": 20,
       "business": 10,
       "ai": 6
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 190
+    "calls": 191
   }
 }
