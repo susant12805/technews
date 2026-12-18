@@ -1,6 +1,5 @@
 {
   "seen": [
-    "4eead5ef707ab585a986e044e22f0518c37e6aeee3b0061f342f61a021bff5ce",
     "06efa86357c9adbed71baff8e8e5947e1f0e82507833b4081b242350c88eacbe",
     "66c613e1c807646d53fa6c84aad03d9ae3282a45351a0a633190ec13ce2b28db",
     "e756ca635d5ed79990d8eda92e52e7ee6de054aa1e0e7922acaf79334d8129a3",
@@ -4999,7 +4998,8 @@
     "1882c17225d1b101d8741ff9bbc7c81e5b2469109d049b034bf2f9d839068d85",
     "bb440fa4df3ac7828584a3ec7d8502047e471692c7c9b6e33ba342e83dc4712e",
     "0ddeeddd910a9ef9ef586e4b39f1fa8755a32d28a0a877ce58f0857cb9beaa9d",
-    "bf987f93274d77a727e23864ed602fc3d33b2489279959d19fc8f7c4d339f524"
+    "bf987f93274d77a727e23864ed602fc3d33b2489279959d19fc8f7c4d339f524",
+    "c69863e43db4a1aa017ea34cb8cf7da98fba0d903d5f78f3312efe6bf9f60562"
   ],
   "titles": [
     "The key questions Lutnick could face over Nvidia scandal",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 59
+    "calls": 60
   }
 }
