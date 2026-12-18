@@ -1,7 +1,5 @@
 {
   "seen": [
-    "1bc36a7f35212e369db64a1d2962b1ebc05681da476b9dad14184df0ac5fb8e5",
-    "60eb46be189f059d613244074eb38bf835b15d42ee8c19f0b5738f56ef443c44",
     "54c0abd8cb0068271153d41f66440c542efe7484240e665d5d1e1f36008e366a",
     "03f5a2031dd52d2c1d87537832156c0e6f014bafaff25ba3246d8e10c3f5e049",
     "8c4623b15ddfa23aa2699b83033fe4b1356581b3af7bcb8944dc2c8e929f4f9d",
@@ -4999,10 +4997,11 @@
     "b39ee072d1a9d529b37c4d31830375df0f1846eaf62be4eebb951625f31fd313",
     "dc7b55ac88bc837c69bc458dfa850ff749bbebfd5a17cb95fb8a091a2713fd32",
     "1ef04c5eca684d6265e6ef9e63c9589c92a0efd05d92d412af86df3fff597f30",
-    "2e722e6fff4cd9932d95493a6f50d5969bcdf3f7e824c5bbe18ab3a7f029913b"
+    "2e722e6fff4cd9932d95493a6f50d5969bcdf3f7e824c5bbe18ab3a7f029913b",
+    "109b94fbc521f782d7a9577858cae54cbefea47ece10c8e9bc16b6cbd00f2bae",
+    "7746de6878ba81a6a938a06eb840b603efde981fa820aa31aa1ba615321c772b"
   ],
   "titles": [
-    "Sky blue is the future of LG’s RGB LED TVs",
     "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
     "Gemini Decision 2",
     "Nepali 'A' Cricket Team returns home with trophy",
@@ -5301,7 +5300,8 @@
     "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
     "Ask HN: Google disabled my company's billing mail out of the blue",
     "Nepal Rastra Bank announces foreign exchange rates for Friday",
-    "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’"
+    "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
+    "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
   ],
   "daily": {
     "2026-12-18": {
@@ -5312,11 +5312,11 @@
       "science": 2,
       "nepal": 3,
       "business": 2,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 21
+    "calls": 22
   }
 }
