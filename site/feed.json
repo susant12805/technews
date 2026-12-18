@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-18T15:20:35.054592+00:00",
+  "updated": "2026-12-18T15:25:28.627040+00:00",
   "posts": [
+    {
+      "id": "8b299a6c2de048f1c52ba84197f64d304f4fcad0e979bb3aab026df2830a068c",
+      "created_at": "2026-12-18T15:25:28.627040+00:00",
+      "category": "science",
+      "headline": "LEAP: Legged Exploration Across the Plume",
+      "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8b299a6c2de048f1c52ba84197f64d304f4fcad0e979bb3aab026df2830a068c",
+      "source_title": "LEAP: Legged Exploration Across the Plume",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "eea2c8231eba3bf3da9fe8316f77bddbc88e41c013153984c9f71357c4c4023c",
+      "created_at": "2026-12-18T15:25:28.625255+00:00",
+      "category": "science",
+      "headline": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=eea2c8231eba3bf3da9fe8316f77bddbc88e41c013153984c9f71357c4c4023c",
+      "source_title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "381c0612c3fcf11f484138e902daa8d7d5cf507f54eb8a02d4f75a825b38ff15",
       "created_at": "2026-12-18T15:20:35.054592+00:00",
@@ -2408,39 +2436,6 @@
       "hot": false,
       "headline_ne": "प्रसिद्ध सङ्गीत प्रवर्धक तथा लाइभ एड आयोजक हार्भे गोल्डस्मिथको 'अकस्मात' निधन",
       "summary_ne": "गोल्डस्मिथले सन् १९८५ को लाइभ एडलगायत वर्षौंदेखि धेरै परोपकारी कन्सर्टहरूको प्रवर्द्धन गरेका थिए।"
-    },
-    {
-      "id": "ab7d55ad3c4e732ca279f6d967fb2af92c4b920d7976a20b6cec61f0f958025b",
-      "created_at": "2026-12-17T14:40:39.414552+00:00",
-      "category": "nepal",
-      "headline": "Foreign Minister Khanal to visit Israel and Syria following peacekeepers' deaths",
-      "summary": "Foreign Minister Shisir Khanal is preparing to travel to Israel and Syria after an Israeli artillery strike on a United Nations peacekeeping base in southern Syria killed four Nepali peacekeepers. He is expected to lead a delegation consisting of senior government officials.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/17/579741/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/09/Shisir-Khanal-1-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ab7d55ad3c4e732ca279f6d967fb2af92c4b920d7976a20b6cec61f0f958025b",
-      "headline_ne": "शान्ति सैनिकको मृत्युपछि परराष्ट्र मन्त्री खनालले इजरायल र सिरियाको भ्रमण गर्ने",
-      "summary_ne": "दक्षिण सिरियास्थित संयुक्त राष्ट्रसंघीय शान्ति सैनिक शिविरमा इजरायली तोला प्रहारबाट चार नेपाली शान्ति सैनिकको मृत्यु भएपछि परराष्ट्र मन्त्री शिशिर खनाल इजरायल र सिरियाको भ्रमणको तयारी गर्दै हुनुहुन्छ। सरकारी स्रोतका अनुसार मन्त्री खनालले वरिष्ठ अधिकारीहरू सम्मिलित प्रतिनिधिमण्डलको नेतृत्व गर्ने अपेक्षा गरिएको छ।",
-      "source_title": "Foreign Minister Khanal plans visits to Israel and Syria after peacekeepers’ deaths",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-17T14:40:39.414552+00:00"
-    },
-    {
-      "id": "e8802cddc07290ff57f8c889118e1b69bdb462fed5a7a118e9a24000f056a52b",
-      "created_at": "2026-12-17T14:30:49.194101+00:00",
-      "category": "ai",
-      "headline": "Howard Lutnick Testifies Before Senate Over Megaspeed Blacklist Delay",
-      "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding the Nvidia scandal. Senators pressed him on why the Commerce Department delayed blacklisting Megaspeed despite four agencies urging action.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e8802cddc07290ff57f8c889118e1b69bdb462fed5a7a118e9a24000f056a52b",
-      "headline_ne": "मेगास्पिड कालोसूचीमा राख्न ढिलाइ भएको विषयमा मन्त्री लुटनिकले सेनेटसमक्ष दिए बयान",
-      "summary_ne": "कमर्स सेक्रेटरी होवार्ड लुटनिकले एनभिडिया काण्डका सम्बन्धमा सेनेट बैंकिङ समितिसमक्ष बयान दिनुभएको छ। चारवटा निकायले आग्रह गर्दागर्दै पनि कमर्स विभागले मेगास्पिडलाई कालोसूचीमा राख्न किन ढिलाइ गर्यो भन्दै सेनेटरहरूले उहाँलाई प्रश्न गरेका छन्।",
-      "source_title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

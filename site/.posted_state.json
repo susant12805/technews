@@ -1,9 +1,5 @@
 {
   "seen": [
-    "b1359ed6f105f35200610c7f0ceae3fd323ec38e2e376c2f2eebd472caf33408",
-    "6f3f17015fefbd3aa118cf2968178c2fb2c3edbf3953be72f73cfb4d7cef78cc",
-    "692d5bc72ce95a974237896c603a216446079b182ca839a5dc7d2aebb8d1345b",
-    "f29a722657896c7476d997fda9c54a520b5cdb21da002424c928a285a9170a85",
     "eb823236ef880364a4448696049f78988af4cd1ae6bc767e61a227a3813e7915",
     "4ee9e8c0629d488911074295b444beb4325b467f74f2c1b1569f442bff732522",
     "22702167e70fcf5a6eb2a39695b3ae6e25d3f45d7b9888079423e0cc1d914a9b",
@@ -4999,11 +4995,13 @@
     "381c0612c3fcf11f484138e902daa8d7d5cf507f54eb8a02d4f75a825b38ff15",
     "e24f6c2b48d33a036c10b5ba9ea4a78bdcf9811646a3f3e250378e324cabfbb9",
     "5bb17b8428f3161a701377692b3957a9dc3a0e96f05cacacaebfd5f0fa20223e",
-    "bba3ea2187784fa1d16353a70a0f8a1fa83771ee03c2dc30111dc2eb3a632965"
+    "bba3ea2187784fa1d16353a70a0f8a1fa83771ee03c2dc30111dc2eb3a632965",
+    "78a985cb4048d1083dc3d03669d2ebe883934dfd3d8bbb9d0d405e69d3ff97d8",
+    "eea2c8231eba3bf3da9fe8316f77bddbc88e41c013153984c9f71357c4c4023c",
+    "8b299a6c2de048f1c52ba84197f64d304f4fcad0e979bb3aab026df2830a068c",
+    "92bf8ea1facb9747b4885726f051469fbc06b9b764562e4c05e888feb784edd1"
   ],
   "titles": [
-    "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "Bots have taken over the internet. The data confirms it",
     "Electronic Arts Merging With Saudi Arabia’s Savvy Games",
     "Nepali Congress Joint General Secretary Ramhari Khatiwada arrested on fraud charges",
     "Volumetric clouds in WebGL 2, rendered in real time in the browser",
@@ -5301,7 +5299,9 @@
     "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
     "There’s A Good Chance We Get A Trailer For The Legend Of Zelda Movie Next Week",
     "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-    "007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies"
+    "007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies",
+    "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "LEAP: Legged Exploration Across the Plume"
   ],
   "daily": {
     "2026-12-18": {
@@ -5309,7 +5309,7 @@
       "gaming": 15,
       "tech": 14,
       "music": 14,
-      "science": 10,
+      "science": 12,
       "nepal": 14,
       "business": 9,
       "ai": 2
