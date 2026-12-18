@@ -1,10 +1,5 @@
 {
   "seen": [
-    "06efa86357c9adbed71baff8e8e5947e1f0e82507833b4081b242350c88eacbe",
-    "66c613e1c807646d53fa6c84aad03d9ae3282a45351a0a633190ec13ce2b28db",
-    "e756ca635d5ed79990d8eda92e52e7ee6de054aa1e0e7922acaf79334d8129a3",
-    "18c106cc15f0924551c77d29f80f1adc667e74c525142d3ecf39e54823154760",
-    "8b69a66e1c0096914cdf2e2b4b4273b73d3458b0518a43c5f5bfcbf4fc5db27e",
     "00dd6ece769ebb4b7f8e335491b4d752500c21c87e6658ec7d89d5efbde0eb45",
     "fd303788f0cf1e0311f6191bd534ce1938f63dc93f3611f3ba3cde8dc865a045",
     "1edf49e5dd7784d5451ada2dae4460359613c436ece555ee5ae7cb577212a8c1",
@@ -4999,14 +4994,14 @@
     "bb440fa4df3ac7828584a3ec7d8502047e471692c7c9b6e33ba342e83dc4712e",
     "0ddeeddd910a9ef9ef586e4b39f1fa8755a32d28a0a877ce58f0857cb9beaa9d",
     "bf987f93274d77a727e23864ed602fc3d33b2489279959d19fc8f7c4d339f524",
-    "c69863e43db4a1aa017ea34cb8cf7da98fba0d903d5f78f3312efe6bf9f60562"
+    "c69863e43db4a1aa017ea34cb8cf7da98fba0d903d5f78f3312efe6bf9f60562",
+    "03a121db49d730e6738a55f4a030fd1135f333b816048764186d448eba73fa95",
+    "b5b4692b2af2dc78b747ee2217a498591050e0cb7821c1a537779dfbf1ca7e70",
+    "101ae7707323db4c2e5dd0a58bb1137a4b04cb5a281e530501a44a96a001a146",
+    "a13629df9cb69c2167109d1e800dd98efd9549babb07f825ba87e0d7a421210b",
+    "67e19ec4d6aafe2d62bbe0a5beb13fe44b7e19ecefbbc80d8164acdf1d7c092c"
   ],
   "titles": [
-    "The key questions Lutnick could face over Nvidia scandal",
-    "Government to propose mandatory £150 fee on all households to fund BBC",
-    "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
-    "Deputy Speaker Thakur pledges dowry-free wedding at Janakpur’s Bibaha Mandap",
-    "Signed: Ellie Goulding Jumps to New Label After 17 Years; Lindsey Buckingham Is Secretly Canadian",
     "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
     "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
     "Two Koshi ministers announce resignations at UML meeting",
@@ -5301,22 +5296,27 @@
     "Magnolia, a free post-quantum CA operated in Europe",
     "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
     "Jurassic World Director Officially Tackles Attack on Titan Movie",
-    "A Gold View of the Blue Planet"
+    "A Gold View of the Blue Planet",
+    "Foreign Minister Khanal-led team to visit Israel to take stock of attack on Nepali peacekeepers",
+    "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
+    "7 Biggest Revelations From ‘Timberlake’ Episode 3",
+    "Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over",
+    "Congress found a guy they’re madder at than Jensen Huang"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 6,
-      "gaming": 6,
-      "tech": 6,
-      "music": 6,
+      "entertainment": 7,
+      "gaming": 7,
+      "tech": 7,
+      "music": 7,
       "science": 3,
-      "nepal": 6,
+      "nepal": 7,
       "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 60
+    "calls": 61
   }
 }
