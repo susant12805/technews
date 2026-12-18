@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=2bdd30e207dadcda098f425294203e34a8004c272ccb437471a884971b5746e0",
       "source_title": "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "डेटा सुरक्षा कानुन नबनुन्जेल बैंकिङ सेवाका लागि राष्ट्रिय परिचयपत्र अनिवार्य गर्न नपाइने सर्वोच्च अदालतको आदेश",
+      "summary_ne": "नागरिकहरूको व्यक्तिगत र जैविक (बायोमेट्रिक) डेटाको सुरक्षाका लागि कानुनी खाका तयार नभएसम्म बैंकहरूले नागरिकता प्रमाणपत्र र चालक अनुमतिपत्रलगायतका वैकल्पिक कागजातहरू स्वीकार गर्नुपर्नेछ।"
     },
     {
       "id": "18d993409f4191cc26fdc0607de529f35d2ed3372dfbb7ce4798ffbc0865cf18",
@@ -224,8 +226,9 @@
       "headline_ne": "ओपनएआईले च्याटजीपीटीमा लाइभ भिडियो च्याट थप्यो",
       "summary_ne": "ओपनएआईले च्याटजीपीटीमा लाइभ भिडियो च्याट फिचर जोडेको छ। यो नयाँ सुविधा जिपिटी-लाइभ-१.२ नामक मोडलद्वारा सञ्चालित छ।",
       "source_title": "OpenAI adds live video chat to ChatGPT",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-18T18:45:28.535085+00:00"
     },
     {
       "id": "668dc6265a0834e4db4939da86897a013e223e1c1388e145447c85341fc0784f",
