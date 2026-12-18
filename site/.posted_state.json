@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8f6b6d2b44099032793a3bf263ef73736937fa96089cbfc8e4adbb607f5d812b",
     "9b8681924b3df28cd08f96bc0d16e790327c01ca1b826c4e370338f1a8febb17",
     "7f799b54f29e93be29088ef8aa0386d0317ad9ca01478c83762e786e56eb3852",
     "551c14c19c8e27ad1afa0e3cd7cccecb1b19418faaf436f0bf448e751e8c6f53",
@@ -4999,7 +4998,8 @@
     "0f7701fc504f69782daeb6beeb8b2e6cd041adc31c0923df8faa7acf2b96450f",
     "70281f6c731defac62219d3c95cd8b16531ab53e4b1b79b8bad45741d69812f3",
     "7861a2e65be39e795e7fdd0d942d64ea882be5592f174c5df30820add7effc20",
-    "e35d818f3e37efe3e0df1667d8099856194b0a66abfb7016e2762ae954d0c5f1"
+    "e35d818f3e37efe3e0df1667d8099856194b0a66abfb7016e2762ae954d0c5f1",
+    "429ec4048ba46dc2f784abf1a4f9f3c7b492bea95311e0eac769d39bd2ab9c26"
   ],
   "titles": [
     "AI has completely turned mathematics on its head",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 71
+    "calls": 72
   }
 }
