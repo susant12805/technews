@@ -1,8 +1,5 @@
 {
   "seen": [
-    "9491479373814c2c8e37b83f5f035c45ef8ce4d18a1c4e258ec94ed0a5b22aef",
-    "ea4a6f618532f78942b9066faaec437098432ea2a8f10fce9c5ac9c81cf5eaf7",
-    "76ae344ff2255b8ea08dcc0bfc600ca4ac85e811bc6e9cbc869fa508535bed6a",
     "171888ebee3fcfe7de78dadb7c48ee7089fa9b481147384d25eca2e7abd0e43f",
     "4eb533d5e5267c01b79c40963d0e733861e8618d4febb2f624c3a5680b98bbc5",
     "2ebc18f56ead699c1a939dbfe8089bbf67389b5197445f991ec864456418ec78",
@@ -4999,10 +4996,12 @@
     "293e9cf8213772efeeceba0c7ac1c5b28b7452cad6628eef63f351981240a559",
     "3167d1a476d9e58238485d08d760dfa4cd4136c4c930dc71833c84cb75820e69",
     "4d8bb0f52ba8242cf826d6539e38fff28cf8d200baa721beb3fa75a255132f00",
-    "6eaa4dd675aec8186b235a476ae20d6d441313eda46112fa8057b38bfc922d06"
+    "6eaa4dd675aec8186b235a476ae20d6d441313eda46112fa8057b38bfc922d06",
+    "e3b86bbfa9b552f0a20d05825ea4e7597064abd2cbbac1ddac9aefbaf7445594",
+    "cda62cbeab304a41897f6572f2a4a85a118987421f00de64a6396e6bf52753ee",
+    "94cded2247459d2a17f662a35b7608e350dae15299a067025a0166a8c7b610b5"
   ],
   "titles": [
-    "Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start",
     "Snow and ice disrupt air and road links to Humla",
     "Tesco plans grocery deliveries by drone",
     "Timothy Busfield Faces Child Sex Abuse Charges Again After Albuquerque DA Refiles Dismissed Claims; Actor “Disappointed”",
@@ -5301,14 +5300,15 @@
     "1Password autofill leaked name, email and partial card numbers",
     "Four Nepali peacekeepers killed,  11 injured in shell explosion in Syria",
     "Why some cyclists run red lights - and what could stop them",
-    "Scaling up the UK’s sought-after semiconductor strengths"
+    "Scaling up the UK’s sought-after semiconductor strengths",
+    "Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 2,
       "gaming": 2,
       "tech": 2,
-      "music": 1,
+      "music": 2,
       "science": 2,
       "nepal": 2,
       "business": 2
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 11
+    "calls": 12
   }
 }
