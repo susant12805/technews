@@ -1,7 +1,5 @@
 {
   "seen": [
-    "128aadcd241311f8aa06eb4a6f0e6a4a651aff1c2278644691d1914610fb9c90",
-    "72dcd8e1b3f1d40cd0e1302eead9499e08f8573890052e5a7055068f1a796c69",
     "3d4eed9d2daa4e99568e02a9f2b885c7e3e089eda0e26f0e192754112dc07524",
     "6ba36c29aec955b8ca91fb0f3b584f2268f1e7b2364731cd44dd4fbf46c093b4",
     "25cf0d5af39ca40e1ad24573c64f7e10eb642c44bb31224cfad00b1b434e70e4",
@@ -4999,10 +4997,11 @@
     "034f944f8c9e0abf5b07d670b61bbf8cee49209af68cf9ed2d50f2fe2be5eeab",
     "41b346dd92ea075bcc036150c99031ef47852525f9e963d7076e953030ffef7e",
     "4375aa1ea31a39ed33b1ecc79c3f016bd944e0362f6042663f86f3180e3bc196",
-    "5b22c120811876226d9e1e6fc2af477ca3eed4031acd0250038d2adfe491aa05"
+    "5b22c120811876226d9e1e6fc2af477ca3eed4031acd0250038d2adfe491aa05",
+    "e53cf84bf1adf7cdec04c24eb2fb0c408eb5b747386b23b96985fa6bf1a4baee",
+    "a17f9c305754581bf94fa77a64870cb2147e7b5b5fb71b9b2328efab06958ef3"
   ],
   "titles": [
-    "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
     "Two Koshi ministers announce resignations at UML meeting",
     "Former CNN Anchor Dating Freed Hamas Hostage After Meeting During Interview",
     "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
@@ -5301,7 +5300,8 @@
     "7 Biggest Revelations From ‘Timberlake’ Episode 3",
     "Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over",
     "Congress found a guy they’re madder at than Jensen Huang",
-    "Perseverance Update: The Martian Graffiti Artist"
+    "Perseverance Update: The Martian Graffiti Artist",
+    "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking"
   ],
   "daily": {
     "2026-12-18": {
@@ -5311,12 +5311,12 @@
       "music": 7,
       "science": 4,
       "nepal": 7,
-      "business": 3,
+      "business": 4,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 66
+    "calls": 67
   }
 }
