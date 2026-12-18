@@ -1,10 +1,5 @@
 {
   "seen": [
-    "ea03362c1dc1e93660996b7e8ffdfa83f53a9d877624ee8f30933d61c7a19d69",
-    "07f12cb937b11a775b567862ea274c10b4c86a68bf6e8c8986805a2165f421fa",
-    "0a4b900d9397bff61ef3f0b7fd86dc2a84fff92182d598ca0083c097c851d5de",
-    "80014a1ad43ca2c6e41d3a2cd74612678d1646de905f837c6ff5759d3069c8d5",
-    "dadeae11be2c4e138b13f8c1d5bcd11811847714fba45a4dcdda80797753efdc",
     "0cc8ad6c16bce6743ae8b079c47f04349979f1233b212e2354f1148f9557ef17",
     "be91896f26e194735576add4f5869a39527d76148b0aea62314db577942cad8f",
     "c60c69f046acbf78747976f1139ddf6a49c1d5eedcb1782ebd722cca6cc61ea3",
@@ -4999,13 +4994,14 @@
     "cc98d2e97275d629f8febc12de8dc4008a5d14f9c2a0d6288afb8057a65b7a9b",
     "854a8b28742d9fd1cff0cac61d0638d559726636908f70e87e79277bd4b52235",
     "b461306a3ddf3fd1f0a7a79698f43fdf34f1bcbb4beda11e574de8265a01b939",
-    "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400"
+    "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400",
+    "3457ab16a9a4ad9a052b22e7c188e570d1a8fae47ab3554d4927a8b8559d9355",
+    "1b715ad6e071a0755763bd1be6598581e27871b38b0eb80c3e51262ab79da65d",
+    "fd45acec26b1478b891fb51735a7903a8ad5f9124d1529a035f11d1e3d529fae",
+    "8525dd0c1a63e1f7d397edd7f2c3336bba8bb14f335aee7b1401605835ca8e45",
+    "5ae669a5de377f0daae06179d8a1e433f705f55b3bb33d6920ad0b92b93dd029"
   ],
   "titles": [
-    "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
-    "Heat therapy has become the hot new thing for a healthy life",
-    "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-    "How Deutsche Telekom turns conversation into connection",
     "The real reason you argue with the people you love the most",
     "Berlin Film Festival To Fete Gus Van Sant With Honorary Golden Bear",
     "Government increases sugarcane and milk prices",
@@ -5301,22 +5297,26 @@
     "Mathematicians once dreamed of mechanised maths – it’s here as a nightmare",
     "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
     "Japan lifts interest rate again, ending the year with most hikes since 1989",
-    "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card"
+    "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "Nepali Army initiates process to repatriate bodies of four peacekeepers",
+    "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
+    "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
+    "Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 9,
-      "gaming": 9,
+      "entertainment": 10,
+      "gaming": 10,
       "tech": 9,
-      "music": 9,
+      "music": 10,
       "science": 6,
-      "nepal": 9,
+      "nepal": 10,
       "business": 7,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 90
+    "calls": 91
   }
 }
