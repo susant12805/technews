@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T05:05:32.112958+00:00",
+  "updated": "2026-12-18T05:55:25.888437+00:00",
   "posts": [
+    {
+      "id": "bf987f93274d77a727e23864ed602fc3d33b2489279959d19fc8f7c4d339f524",
+      "created_at": "2026-12-18T05:55:25.888437+00:00",
+      "category": "science",
+      "headline": "NASA Spacecraft Captures Earth Photos Before Heading to Mars",
+      "summary": "An ESCAPADE spacecraft photographed Earth as it used a gravitational slingshot to propel itself toward Mars. The farewell images were captured before the spacecraft continued its journey to the Red Planet.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&#038;h=1998&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bf987f93274d77a727e23864ed602fc3d33b2489279959d19fc8f7c4d339f524",
+      "headline_ne": "मंगोल ग्रहतिर लाग्नुअघि नासाको अन्तरिक्षयानले खिଚ्यो पृथ्वीको तस्बिर",
+      "summary_ne": "एएससीएपीएडीई (ESCAPADE) अन्तरिक्षयानले मंगोल ग्रहतिरको यात्रामा निस्कने क्रममा पृथ्वीको परिक्रमा गर्दै बिदाइ तस्बिरहरू खिचेको छ। रातो ग्रहतिर अघि बढ्नुअघि सो अन्तरिक्षयानले पृथ्वीको तस्बिर लिएको हो।",
+      "source_title": "A Gold View of the Blue Planet",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "85bd2f03341eb4bf7b8173bb6701ab41c10607700e29e270264d0c69c1ba54bd",
       "created_at": "2026-12-18T05:05:32.112958+00:00",
@@ -2430,22 +2446,6 @@
       "source_title": "How Higgsfield built a fast-growing business around AI video",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "c4cc91b0a1f34fbb7ce5aa871010ce0bdcec71abfa1549a6e51a2974d54b4138",
-      "created_at": "2026-12-17T03:50:29.211472+00:00",
-      "category": "science",
-      "headline": "This week’s new questions",
-      "summary": "Would dogs enjoy a Christmas dinner enough to justify cooking them one? Why do we look up when we are thinking during a conversation?",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604221-this-weeks-new-questions-376/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323531815.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c4cc91b0a1f34fbb7ce5aa871010ce0bdcec71abfa1549a6e51a2974d54b4138",
-      "source_title": "This week’s new questions",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "यस साताका नयाँ प्रश्नहरू",
-      "summary_ne": "के कुकुरहरूलाई क्रिसमसको खाना बनाएर खुवाउनु उनीहरूका लागि त्यति नै रमाइलो हुन्छ, जति यसको लागि पकाउनु मेहनत गर्नु पर्छ? हामी कुराकानीका क्रममा सोच्दा किन माथितर्फ हेर्छौं?"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "seen": [
-    "6e7cd5c5b79bab49f33fb9bd1fcef4735b57e3711b8d7ae02b15c087e3b88976",
-    "a965597207b9f64e3d095fe6721f8164159049be3ba7911f1b5d65c75314ebe9",
     "4eead5ef707ab585a986e044e22f0518c37e6aeee3b0061f342f61a021bff5ce",
     "06efa86357c9adbed71baff8e8e5947e1f0e82507833b4081b242350c88eacbe",
     "66c613e1c807646d53fa6c84aad03d9ae3282a45351a0a633190ec13ce2b28db",
@@ -4999,10 +4997,11 @@
     "17e111be0d6dbb1f90fc131aa8f820881e1fc94c6b8c147592bb562096c99d9a",
     "aaacc809ba42bac1967262b36753fd2a015fb3eee351b187ebb0efb847ef1d1b",
     "1882c17225d1b101d8741ff9bbc7c81e5b2469109d049b034bf2f9d839068d85",
-    "bb440fa4df3ac7828584a3ec7d8502047e471692c7c9b6e33ba342e83dc4712e"
+    "bb440fa4df3ac7828584a3ec7d8502047e471692c7c9b6e33ba342e83dc4712e",
+    "0ddeeddd910a9ef9ef586e4b39f1fa8755a32d28a0a877ce58f0857cb9beaa9d",
+    "bf987f93274d77a727e23864ed602fc3d33b2489279959d19fc8f7c4d339f524"
   ],
   "titles": [
-    "Aqua Satellite Eyes Punjab Fires",
     "The key questions Lutnick could face over Nvidia scandal",
     "Government to propose mandatory £150 fee on all households to fund BBC",
     "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
@@ -5301,7 +5300,8 @@
     "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
     "Magnolia, a free post-quantum CA operated in Europe",
     "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
-    "Jurassic World Director Officially Tackles Attack on Titan Movie"
+    "Jurassic World Director Officially Tackles Attack on Titan Movie",
+    "A Gold View of the Blue Planet"
   ],
   "daily": {
     "2026-12-18": {
@@ -5309,7 +5309,7 @@
       "gaming": 6,
       "tech": 6,
       "music": 6,
-      "science": 2,
+      "science": 3,
       "nepal": 6,
       "business": 3,
       "ai": 2
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 57
+    "calls": 58
   }
 }
