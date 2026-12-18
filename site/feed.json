@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T14:40:33.684128+00:00",
+  "updated": "2026-12-18T14:45:53.829788+00:00",
   "posts": [
+    {
+      "id": "3bbb431df6768a53f9ecac998a284d2a75531ad1709afeb0002062bfff8eff65",
+      "created_at": "2026-12-18T14:45:53.829788+00:00",
+      "category": "tech",
+      "headline": "Leaked retailer display reveals Google Pixel 11a processor and battery upgrades",
+      "summary": "An Australian electronics retailer has seemingly leaked details about the unannounced Google Pixel 11a. A photo of a display at a JB Hi-Fi store shared on Reddit reveals improvements to the phone's processor and battery life.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/pixel11a.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3bbb431df6768a53f9ecac998a284d2a75531ad1709afeb0002062bfff8eff65",
+      "headline_ne": "लーク गरिएको विवरणबाट गुगल पिक्सेल ११ए को प्रोसेसर र ब्याट्रीमा सुधार हुने खुलासा",
+      "summary_ne": "अष्ट्रेलियाको एक इलेक्ट्रोनिक्स खुद्रा बिक्रेताले गुगलको आगामी पिक्सेल ११ए फोनको बारेमा विवरणहरू सार्वजनिक गरेको देखिन्छ। जेबी हाइ-फाई स्टोरमा देखिएको प्रदर्शनको तस्बिर रेडिटमा सेयर गरिएको छ, जसले फोनको प्रोसेसर र ब्याट्री लाइफमा सुधार हुने कुरा देखाउँछ।",
+      "source_title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8b4885abe1c04f495a3fb5089276cb53c568831759f3fc31811134f5e907606d",
       "created_at": "2026-12-18T14:40:33.684128+00:00",
@@ -2416,22 +2432,6 @@
       "hot_since": "2026-12-17T14:00:45.279940+00:00",
       "headline_ne": "टिकटोकलाई युरोपेली संघद्वारा २ अर्ब डलरभन्दा बढीको कीर्तिमानी जरिवाना, 'तथ्यहीन' फिचरहरू हटाउन आदेश: 'एप स्लट मेसिनजस्तै काम गर्छ'",
       "summary_ne": "२७ राष्ट्रहरूको कार्यकारी निकाय युरोपेली आयोगले आफ्नो अनुसन्धानमा टिकटोकले आफ्ना प्लेटफर्मको डिजाइनले विशेष गरी बालबालिका र जोखिममा रहेका वयस्कहरूमा पार्ने 'गम्भीर जोखिमहरू' लाई बेवास्ता गरेको फेला पारेको जनाएको छ।"
-    },
-    {
-      "id": "40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
-      "created_at": "2026-12-17T13:30:41.213481+00:00",
-      "category": "tech",
-      "headline": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=40dbfac25aab41f7b3a42e2a62c75c0f7f91ff7d13dec3c888fe40d9e65dfd24",
-      "source_title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआई एजेन्टले तपाईँको पैसासँग जे गर्छ, त्यसको जिम्मेवार को हो? कसैलाई निश्चित छैन",
-      "summary_ne": "गएको केही महिनायता सिटिबैंक, बैंक अफ अमेरिका र जेपी مورगन चेससहितका वित्तीय संस्थाहरूले आफ्ना ग्राहकहरूलाई चेतावती दिएका छन्: यदि तपाईँले एआई एजेन्टलाई आफ्नो खातामा पहुँच दिनुभयो भने, हामीकहाँ गुनासो बोकेर नआउनुहोस्। प्रयोगकर्ताहरूले एजेन्टहरूलाई लगभग सबै कुरामा पहुँच दिन थालेपछि..."
     }
   ]
 }

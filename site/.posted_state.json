@@ -1,8 +1,5 @@
 {
   "seen": [
-    "a96a14d63efb92f067b30d048601df24f781cb47bbb9c2079c39129cfc288235",
-    "cc56e5d7a973e2a2b231ae4a08343341464c1ce3b039568aef5ba59e071fe3af",
-    "0bc80fc27d58b94e4598d43e9c50001464848d2cac0b6f25cade70f5cae87906",
     "6bdd4f31bad2f0bea92ea4cc56f5d0c2646f7d64a0dcdcd887c9654f16978b3e",
     "93e5a319d5efa451a4e2e8262fa183a2a1fe98c82bbb2b473e12b1e37fde4ee0",
     "8a7c0c84b2e709aab1b677b076fe1168aff50ac2403339616e8eef4f8050e923",
@@ -4999,10 +4996,12 @@
     "1eabec86987236a53c56767fd2bb6d0daa4f1f2af43a48640926511552711ba8",
     "32525a5efa22718664c6902370af7b96e30916a3feecef0566a6b140f8d58669",
     "9754ecd5d3a5ca00a2267863c51c2254918d95802564c8bdf671bcc59f47f734",
-    "8b4885abe1c04f495a3fb5089276cb53c568831759f3fc31811134f5e907606d"
+    "8b4885abe1c04f495a3fb5089276cb53c568831759f3fc31811134f5e907606d",
+    "d2998be2b517b3404a60ba850061adde961fda9b99f1f3c5c40823d77e7cd26b",
+    "3bbb431df6768a53f9ecac998a284d2a75531ad1709afeb0002062bfff8eff65",
+    "88c906f4b12ff5f1482193ecb63cdef2e08a649cf05ffaf19f03ee3ab055ac21"
   ],
   "titles": [
-    "NASA’s Hubble Catches an Exploding Star",
     "Hannah Fry: There are 3,628,800 possible cooking orders for Christmas dinner. Where to start?",
     "Adobe will let Photoshop and Lightroom users turn off generative AI",
     "Bots have taken over the internet. The data confirms it",
@@ -5301,13 +5300,14 @@
     "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction",
     "Indian External Affairs Minister Jaishankar condoles Mahantha Thakur’s death",
     "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
-    "There’s A Good Chance We Get A Trailer For The Legend Of Zelda Movie Next Week"
+    "There’s A Good Chance We Get A Trailer For The Legend Of Zelda Movie Next Week",
+    "Leaked specs reveal a better processor and battery life for the Google Pixel 11a"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 14,
       "gaming": 14,
-      "tech": 13,
+      "tech": 14,
       "music": 14,
       "science": 10,
       "nepal": 14,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 131
+    "calls": 132
   }
 }
