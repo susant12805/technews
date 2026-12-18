@@ -1,6 +1,5 @@
 {
   "seen": [
-    "0cb8c98b0e269ed7ed8911c86ba0c22e3e5862914b323022e8c6922d0e3144dc",
     "f1795270a1b5ec189a8b29f7365acd7dd00f29a1e6118e54c53259b39b998355",
     "e7213c66c05072219f1fb28bde0cbe4bb785551f80768957bc1e7dd8239e814f",
     "cd69874bffab4838c71d5356f8927cdfa57958010a5bf7489e79651914422129",
@@ -4999,10 +4998,10 @@
     "f26a71434c41fabf93768c101530ecfe293f45efe978efa1049266ec08d2a682",
     "5be24c68d56c80df6ea5f7d922e331672f208e500048df6f187b023347b91775",
     "e297fc9192f6624ce7909ff1aa5b928cfa9fa082328237edfa63aa4f5082e2e6",
-    "675debe9d90a1f4af2c88b8b698754fa9842799d81061402e347c31e13729d80"
+    "675debe9d90a1f4af2c88b8b698754fa9842799d81061402e347c31e13729d80",
+    "16b8e88af6ccf38cc81923a2c4aca349e5e2d5a363a88a2d328ee9a5c69339bb"
   ],
   "titles": [
-    "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
     "Why cyber hacking is helping revive technology many thought obsolete",
     "A New Sphere May Be Coming to Orlando",
     "Siri AI makes the HomePod Mini 2 smarter but slower",
@@ -5301,7 +5300,8 @@
     "Nepal beat Namibia to secure World Cup qualifier berth",
     "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
     "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
-    "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide"
+    "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
+    "Cartel of building firms overcharged for schools and hospitals, regulator says"
   ],
   "daily": {
     "2026-12-18": {
@@ -5311,7 +5311,7 @@
       "music": 12,
       "science": 8,
       "nepal": 12,
-      "business": 8,
+      "business": 9,
       "ai": 2
     }
   },
