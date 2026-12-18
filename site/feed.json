@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T09:40:32.161811+00:00",
+  "updated": "2026-12-18T09:46:59.808844+00:00",
   "posts": [
+    {
+      "id": "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400",
+      "created_at": "2026-12-18T09:46:59.808844+00:00",
+      "category": "tech",
+      "headline": "NoModem Enables LTE on Cheap ESP32-S3 Without Modem Chip",
+      "summary": "A new open-source project called NoModem allows an ESP32-S3 microcontroller to achieve LTE connectivity without requiring a separate modem chip or SIM card. The system leverages the $5 hardware to handle cellular communication directly.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/jonathanmuller/NoModem",
+      "image": "https://opengraph.githubassets.com/fae0ba2cb846e03e7edd974f792b7246b6ed88030e38ee5ccf7104d3ac6d0c37/jonathanmuller/NoModem",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400",
+      "headline_ne": "मोडिम चिप बिना नै सस्तो ESP32-S3 मा NoModem ले LTE सक्षम बनाउँछ",
+      "summary_ne": "NoModem नामक नयाँ खुला स्रोत परियोजनाले छुट्टै मोडिम चिप वा सिम कार्डको आवश्यकता बिना नै ESP32-S3 माइक्रोकन्ट्रोलरलाई LTE कनेक्टिभिटी प्राप्त गर्न अनुमति दिन्छ। यस प्रणालीले सेलुलर संचारलाई प्रत्यक्ष रूपमा ह्यान्डल गर्न ५ डलरको हार्डवेयरको प्रयोग गर्दछ।",
+      "source_title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-18T09:46:59.808844+00:00"
+    },
     {
       "id": "b461306a3ddf3fd1f0a7a79698f43fdf34f1bcbb4beda11e574de8265a01b939",
       "created_at": "2026-12-18T09:40:32.161811+00:00",
@@ -2422,22 +2439,6 @@
       "hot": false,
       "headline_ne": "डडी याङ्कीले ‘रोसा लाइभ’ म्युजिक भिडियोमा परिवारप्रति श्रद्धाञ्जली अर्पण गरे",
       "summary_ne": "मार्लोन पेन्या द्वारा निर्देशित उक्त भिडियो क्लिपमा सङ्गीतकारकी आमा, बुबा र बहिनी सबैको उपस्थिति रहेको छ।"
-    },
-    {
-      "id": "3b57c8fdd2c1313daacb1365682221989d8aec5691990393fe0815e7e86c5978",
-      "created_at": "2026-12-17T08:40:31.116086+00:00",
-      "category": "gaming",
-      "headline": "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
-      "summary": "In an exclusive reveal to Polygon, Critical Role's Aabria Iyengar unveils beautiful concept art for Campaign 4.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/critical-role-campaign-4-exclusive-concept-art-spoilers/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/critical-role-campaign-4-cast-picture.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3b57c8fdd2c1313daacb1365682221989d8aec5691990393fe0815e7e86c5978",
-      "source_title": "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "विशेष: क्रिटिकल रोल अभियान ४ ले सार्वजनिक गर्‍यो अनदेखा कन्सेप्ट आर्ट",
-      "summary_ne": "पोलिgonलाई गरिएको एक विशेष खुलासामा, क्रिटिकल रोलकी आब्रिया आयेंगेरले अभियान ४ का लागि सुन्दर कन्सेप्ट आर्ट सार्वजनिक गरेकी छन्।"
     }
   ]
 }
