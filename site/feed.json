@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T19:25:29.932108+00:00",
+  "updated": "2026-12-18T19:30:56.352072+00:00",
   "posts": [
+    {
+      "id": "badbccc828437647c40015b097eb778fb9bf6c77c7372b65ddcfd1f6559439fc",
+      "created_at": "2026-12-18T19:30:56.352072+00:00",
+      "category": "business",
+      "headline": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=badbccc828437647c40015b097eb778fb9bf6c77c7372b65ddcfd1f6559439fc",
+      "source_title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "52ebae2a3a561380b96a98da903414e51349700d589de5e4927ea087c0e65811",
       "created_at": "2026-12-18T19:25:29.932108+00:00",
@@ -2429,23 +2443,6 @@
       "source_title": "Mistral takes aim at China’s open AI dominance with two new models",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "6b6a53d87e82faa08de83ca1d50b323f65a2d6f9cc69589160047163bf8cd55f",
-      "created_at": "2026-12-17T18:17:43.132219+00:00",
-      "category": "gaming",
-      "headline": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
-      "summary": "That's decidedly not rad",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367",
-      "image": "https://kotaku.com/app/uploads/2024/11/hbk29wjanytbaokwre7x-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6b6a53d87e82faa08de83ca1d50b323f65a2d6f9cc69589160047163bf8cd55f",
-      "source_title": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "ल्राइभ लाइक ए ड्रागन सिरिजका प्रमुख यदि सबै महिला फ्यानहरूले छाडेर गए र पुरुषहरूले ठाउँ लिए भने पनि पूर्ण रूपमा खुसी छन्",
-      "summary_ne": "यो कुरा निश्चय पनि राम्रो छैन।",
-      "hot_since": "2026-12-17T18:55:43.762202+00:00"
     }
   ]
 }

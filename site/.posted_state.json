@@ -1,6 +1,5 @@
 {
   "seen": [
-    "0f0b6ce9d6cecd4f38c01b07e56dd007b1a727f91d331c2667ecf26d695cb255",
     "fa3f072c4d187611e4085a6a45a6a192fe94a9a45b347db5cb2b73dd1ce6345c",
     "8d53ccc4b6c5cae3bed0d880d441baca9c197a33ffd9fca77cc297aee82a6637",
     "2556994469f6562661d0e3534f8b18ea8f67bb4f183924f8a75bfd48fd5bda43",
@@ -4999,10 +4998,10 @@
     "742a545ebc32d344ed1663379a5f7e02f6e478a3593e7fc57a211faaf6b87e50",
     "19ba5fa14b748d8f7b17eeaeb8946a4a45664f504fcca6c184cb158bc179229a",
     "030eeebaa1412574b5d08c52541652f7399218a415672d4259dd7e82023a32c6",
-    "52ebae2a3a561380b96a98da903414e51349700d589de5e4927ea087c0e65811"
+    "52ebae2a3a561380b96a98da903414e51349700d589de5e4927ea087c0e65811",
+    "badbccc828437647c40015b097eb778fb9bf6c77c7372b65ddcfd1f6559439fc"
   ],
   "titles": [
-    "Prime Minister Shah appeals to register public grievances though Hello Sarkar",
     "Parker Posey On ‘Wild Horse Nine’s Wit And Chemistry, Her Next Dream Role, A Soapy Start & Who’d Play Her In Her Biopic",
     "Twisteddoodles: Why is Santa like the head of a research group?",
     "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
@@ -5301,7 +5300,8 @@
     "Nepal wants justice for peacekeepers killed in Israeli attack, Shah tells UN chief",
     "Ask HN: Should HN have its own /meet page?",
     "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
-    "NASA Takes Quantum Communications to Skies"
+    "NASA Takes Quantum Communications to Skies",
+    "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt"
   ],
   "daily": {
     "2026-12-18": {
@@ -5311,7 +5311,7 @@
       "music": 18,
       "science": 18,
       "nepal": 18,
-      "business": 9,
+      "business": 10,
       "ai": 4
     }
   },
