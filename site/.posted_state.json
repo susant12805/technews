@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3d4eed9d2daa4e99568e02a9f2b885c7e3e089eda0e26f0e192754112dc07524",
     "6ba36c29aec955b8ca91fb0f3b584f2268f1e7b2364731cd44dd4fbf46c093b4",
     "25cf0d5af39ca40e1ad24573c64f7e10eb642c44bb31224cfad00b1b434e70e4",
     "0c3d488698036a3dddc4e439ad2d7e52b9cc6c9e0d3be325eb09dc7778757a09",
@@ -4999,7 +4998,8 @@
     "4375aa1ea31a39ed33b1ecc79c3f016bd944e0362f6042663f86f3180e3bc196",
     "5b22c120811876226d9e1e6fc2af477ca3eed4031acd0250038d2adfe491aa05",
     "e53cf84bf1adf7cdec04c24eb2fb0c408eb5b747386b23b96985fa6bf1a4baee",
-    "a17f9c305754581bf94fa77a64870cb2147e7b5b5fb71b9b2328efab06958ef3"
+    "a17f9c305754581bf94fa77a64870cb2147e7b5b5fb71b9b2328efab06958ef3",
+    "f47487201df3c198740f80ea592b5a1afc0339a3925505506b8b62fe05f570cd"
   ],
   "titles": [
     "Two Koshi ministers announce resignations at UML meeting",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 67
+    "calls": 68
   }
 }
