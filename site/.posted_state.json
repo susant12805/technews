@@ -1,13 +1,5 @@
 {
   "seen": [
-    "edbec8b17dc96c0b5d2b8f9302815d72c7d8a8f997201e9b421412ed9951c9ac",
-    "8b5e5c90fed6a947099ab0957d858cc496ce0d4756e03d9b17fb2d3ce05af6f9",
-    "e2a1783b9312cc5e0979804df9c804f70999cd4ec467cb53f2bc1e6ec63e1bcb",
-    "b2cd4570aac58cb50a24965b47004d120c2bb00d224dc70f1e7c1aec55d4f203",
-    "ba05f87a622f32cc3a303c28db7133b51dc317065e096b916fd09c4b05477c89",
-    "c9a3cc4e729c8ef54143d584cc91afbdfa9af3af14c1096a08832624c7f56360",
-    "67b60bbed5c578f62134dc74cd764869d7fb22b30405843c312af79ca1e40278",
-    "fae3286672050f04d9a2696d8d81dd28d234f3fab372d043f8da42c8843fe95f",
     "512560c206da738d2f72ddd7c6583dbbf41e67cbdef54e4fba96a4372e236f1a",
     "f5a333e25f8d6d87788cb2199a33f5f6e6f1e4bafe6fda702cc3958f5d96fab3",
     "9ed6855398029b974237b17710b14124cc3f3a30985555b78da09fcc5e58a73f",
@@ -4999,15 +4991,17 @@
     "39506331e3bcdf7ffa31a35ebf603d858354e40da868b8a00a39c26ad04eccbd",
     "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
     "426733e112435166bd4f696a8e4cde0123e7520cad841855e8fd8737d15173db",
-    "eaae048aa12d6f6a3943c45d8c17907e09044b12d794e16430f25f47745f9590"
+    "eaae048aa12d6f6a3943c45d8c17907e09044b12d794e16430f25f47745f9590",
+    "079f19b76519cc9c95f132f1f0a0bb16e29c154e85a76bfd60b59661f771fc08",
+    "73014a2ddad5f635d96fcedfc95af63a2e262ba802d0a0eb94452af34682f61b",
+    "1a96fadbd34d86aed3a52a292a9eeac1023a5749461e92993264dc24be222f4e",
+    "1e45b6e3b5a2b031a5441425e54afa5a0173fefa4eb3919bd149bb033deee005",
+    "bbd8f7b0a32b64b7631af0c1c2f90ed38626451219ed4ef3d558a7b591af7f6e",
+    "429d9162d38f9607947902c56a2c7589e524db211ccc6c316228e0e6724ea07e",
+    "6ccbd78e87bbc27d93b7941649f7f267a2e33feb0102656d4e2c6bbaa3fff2ed",
+    "384fe2317e1585a49c51542145c90f1108d08e1a52ee3738ab3488b8fcf9990b"
   ],
   "titles": [
-    "007 First Light Is Now Free For Amazon Prime Users, If You Can Remember Luna Exists",
-    "Doechii Managers Respond to ‘Anxiety’ Sample Lawsuit: She Thought Gotye Got Paid",
-    "Government recommends career diplomats as ambassadors to nine countries",
-    "Ramp’s valuation nearly doubles in six months with $3B raise",
-    "Superconductor discovered that works at highest temperature yet",
-    "The bold sex experiments that could save blue cheese from oblivion",
     "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
     "OSIRIS-APEX Sees Earth from a Distance",
     "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
@@ -5301,22 +5295,28 @@
     "India and Nepal hold 17th bilateral meeting on security issues in Kathmandu",
     "Sex Pistols Featuring Frank Carter Cancel Final Shows as Steve Jones Ordered to Rest",
     "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-    "OpenAI adds live video chat to ChatGPT"
+    "OpenAI adds live video chat to ChatGPT",
+    "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+    "Costume Designers Guild Sews Up Its 2027 CDGA Nominees: ‘Odyssey,’ ‘Dune 3,’ ‘Michael,’ ‘La Bola Negra’ & More",
+    "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
+    "Minister Shrestha pledges reliable power supply through distribution system upgrades",
+    "Fcukers Release Deluxe Album Ö.2: Stream",
+    "Fungus-infused wood glows in the dark"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 15,
-      "gaming": 15,
-      "tech": 15,
-      "music": 15,
-      "science": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "tech": 16,
+      "music": 16,
+      "science": 16,
+      "nepal": 16,
       "business": 9,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 150
+    "calls": 151
   }
 }
