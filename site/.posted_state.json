@@ -1,11 +1,5 @@
 {
   "seen": [
-    "6ba36c29aec955b8ca91fb0f3b584f2268f1e7b2364731cd44dd4fbf46c093b4",
-    "25cf0d5af39ca40e1ad24573c64f7e10eb642c44bb31224cfad00b1b434e70e4",
-    "0c3d488698036a3dddc4e439ad2d7e52b9cc6c9e0d3be325eb09dc7778757a09",
-    "e060747e2dbb87ccf5c4316aefa9e0e18ca221e97ae003d40e00f9476b8e4517",
-    "a8f9ee5b11c741098b9f6fc4d35d86a19ca0abca46052cbfef01531f263a0cf4",
-    "51fc0d65b317233805c046be2a5675a725a54ade751c8c842c40417c359e46a3",
     "8f6b6d2b44099032793a3bf263ef73736937fa96089cbfc8e4adbb607f5d812b",
     "9b8681924b3df28cd08f96bc0d16e790327c01ca1b826c4e370338f1a8febb17",
     "7f799b54f29e93be29088ef8aa0386d0317ad9ca01478c83762e786e56eb3852",
@@ -4999,14 +4993,15 @@
     "5b22c120811876226d9e1e6fc2af477ca3eed4031acd0250038d2adfe491aa05",
     "e53cf84bf1adf7cdec04c24eb2fb0c408eb5b747386b23b96985fa6bf1a4baee",
     "a17f9c305754581bf94fa77a64870cb2147e7b5b5fb71b9b2328efab06958ef3",
-    "f47487201df3c198740f80ea592b5a1afc0339a3925505506b8b62fe05f570cd"
+    "f47487201df3c198740f80ea592b5a1afc0339a3925505506b8b62fe05f570cd",
+    "2f03c47dd71fb3dcfe7f38a80f3eebccc45aa4ac563b485d692c15b2ca4c9397",
+    "0a035ae5d13a9964485a343863ebff296d0a6bd0a97b6fd3dea21715cc141d5f",
+    "0f7701fc504f69782daeb6beeb8b2e6cd041adc31c0923df8faa7acf2b96450f",
+    "70281f6c731defac62219d3c95cd8b16531ab53e4b1b79b8bad45741d69812f3",
+    "7861a2e65be39e795e7fdd0d942d64ea882be5592f174c5df30820add7effc20",
+    "e35d818f3e37efe3e0df1667d8099856194b0a66abfb7016e2762ae954d0c5f1"
   ],
   "titles": [
-    "Two Koshi ministers announce resignations at UML meeting",
-    "Former CNN Anchor Dating Freed Hamas Hostage After Meeting During Interview",
-    "Justin Timberlake Documentary Reignites Three of the Biggest Pop Culture Debates of the Early 2000s for the Social Media Era",
-    "Someone Had To Go Through A Lot Of Pain To Make Drunken Goddess Reflux",
-    "AI was cheap until we couldn't work without it",
     "AI has completely turned mathematics on its head",
     "UK inflation rate remains at 3.6%",
     "IPPAN welcomes government decision to extend RCOD for under-construction projects",
@@ -5301,22 +5296,27 @@
     "Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over",
     "Congress found a guy they’re madder at than Jensen Huang",
     "Perseverance Update: The Martian Graffiti Artist",
-    "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking"
+    "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+    "Gold and silver prices decline in domestic market",
+    "How Many Post-Credit Scenes Does ‘Avengers: Doomsday’ Have?",
+    "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
+    "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "A Near-Perfect Zombie Classic Is About to Leave Streaming"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 7,
-      "gaming": 7,
-      "tech": 7,
-      "music": 7,
+      "entertainment": 8,
+      "gaming": 8,
+      "tech": 8,
+      "music": 8,
       "science": 4,
-      "nepal": 7,
+      "nepal": 8,
       "business": 4,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 70
+    "calls": 71
   }
 }
