@@ -1,10 +1,5 @@
 {
   "seen": [
-    "ed7a4a3adc75c9107e868764aea871344783d04afdda17cde6933d4265ae38d2",
-    "1ccd3c503ed5988c1c94d64d4b23bc30365a8fc997eb8e42592dd03c63ffb80b",
-    "61753e61e84b907c748222da3449a246a93d66efbc2cd77e892142caba6b7644",
-    "5485f95e9963682aee215f4839e33832e4b138377b5b105dbbad7864ed22e59b",
-    "67b0d08fee228be2db421d5a88c1506ec1e1a8d0bbde8bc59682263257f7da87",
     "a96a14d63efb92f067b30d048601df24f781cb47bbb9c2079c39129cfc288235",
     "cc56e5d7a973e2a2b231ae4a08343341464c1ce3b039568aef5ba59e071fe3af",
     "0bc80fc27d58b94e4598d43e9c50001464848d2cac0b6f25cade70f5cae87906",
@@ -4999,13 +4994,14 @@
     "a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
     "68a4127689e19081c6a4daf0fdc90097f910a2896a50f5b70416d1c70aec6bcb",
     "d72bb18ae8d1b708bddece5dbbd4a6b8329d8077917f5dd3e1409baa7b6f06cd",
-    "ecface114b8dc26f237b90d5c6bb63d88a8d8613c06052b26de237d420eb7f97"
+    "ecface114b8dc26f237b90d5c6bb63d88a8d8613c06052b26de237d420eb7f97",
+    "ca6f30cbae5b794583041d371b24f99b5217154410b27426f5b6603e4e6d02fa",
+    "1eabec86987236a53c56767fd2bb6d0daa4f1f2af43a48640926511552711ba8",
+    "32525a5efa22718664c6902370af7b96e30916a3feecef0566a6b140f8d58669",
+    "9754ecd5d3a5ca00a2267863c51c2254918d95802564c8bdf671bcc59f47f734",
+    "8b4885abe1c04f495a3fb5089276cb53c568831759f3fc31811134f5e907606d"
   ],
   "titles": [
-    "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs",
-    "Travelodge criticised for axing bookings for rough sleepers",
-    "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-    "Modernizing enterprise infrastructure for AI",
     "NASA’s Hubble Catches an Exploding Star",
     "Hannah Fry: There are 3,628,800 possible cooking orders for Christmas dinner. Where to start?",
     "Adobe will let Photoshop and Lightroom users turn off generative AI",
@@ -5301,22 +5297,26 @@
     "6 Years Later, Joe Manganiello’s Dark Superhero Movie Still Feels Ahead of Its Time",
     "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary",
     "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-    "Lies, Damned Lies, and AI Benchmarks"
+    "Lies, Damned Lies, and AI Benchmarks",
+    "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction",
+    "Indian External Affairs Minister Jaishankar condoles Mahantha Thakur’s death",
+    "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
+    "There’s A Good Chance We Get A Trailer For The Legend Of Zelda Movie Next Week"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 13,
-      "gaming": 13,
+      "entertainment": 14,
+      "gaming": 14,
       "tech": 13,
-      "music": 13,
+      "music": 14,
       "science": 10,
-      "nepal": 13,
+      "nepal": 14,
       "business": 9,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 130
+    "calls": 131
   }
 }
