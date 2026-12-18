@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-18T15:25:28.627040+00:00",
+  "updated": "2026-12-18T15:33:08.917287+00:00",
   "posts": [
+    {
+      "id": "6c401c510fa25205bb81ff59a048304148519cc3d774d5c81040406983b3c12f",
+      "created_at": "2026-12-18T15:33:08.917287+00:00",
+      "category": "science",
+      "headline": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6c401c510fa25205bb81ff59a048304148519cc3d774d5c81040406983b3c12f",
+      "source_title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "c80a0de01974fadd9e5001223cea6bcd7f718fd0710783bb0b84ce5097d323d7",
+      "created_at": "2026-12-18T15:33:08.915810+00:00",
+      "category": "science",
+      "headline": "NASA Funded Project Explores Animal Torpor for Space Travel Health",
+      "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c80a0de01974fadd9e5001223cea6bcd7f718fd0710783bb0b84ce5097d323d7",
+      "source_title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8b299a6c2de048f1c52ba84197f64d304f4fcad0e979bb3aab026df2830a068c",
       "created_at": "2026-12-18T15:25:28.627040+00:00",
@@ -2403,39 +2431,6 @@
       "headline_ne": "ग्रान्ड थेफ्ट अटो ६ अमेरिकाको इतिहासमै सबैभन्दा ठूलो भिडियो गेम लन्च बन्यो",
       "summary_ne": "कोटाकुमा पूरा समाचार پढ्नुहोस्।",
       "hot_since": "2026-12-17T15:30:29.057529+00:00"
-    },
-    {
-      "id": "eb0c327905af5daddeb76f966d69d8d8510bf72b5305f9a7d1cc4dfffbdcd393",
-      "created_at": "2026-12-17T14:40:39.425758+00:00",
-      "category": "tech",
-      "headline": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=eb0c327905af5daddeb76f966d69d8d8510bf72b5305f9a7d1cc4dfffbdcd393",
-      "source_title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "माइक्रोसफ्टको छिटो, हलुका र ‘रस्ट’मा आधारित एक्सबक्स पीसी एपको अनुभव",
-      "summary_ne": "हाम्रो परीक्षणमा माइक्रोसफ्टको ‘रस्ट’मा आधारित एक्सबक्स एपले सुरु हुने समय करिब ८० प्रतिशतले घटाएको छ।",
-      "hot_since": "2026-12-17T15:05:18.500728+00:00"
-    },
-    {
-      "id": "7e5b3602720c16bb44b0d931fbc654b7f7b2eead20a7db9e832726dcfde6a23a",
-      "created_at": "2026-12-17T14:40:39.419798+00:00",
-      "category": "music",
-      "headline": "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
-      "summary": "Goldsmith promoted a number of benefit concerts over the years including Live Aid in 1985.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/harvey-goldsmith-obituary-live-aid/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7e5b3602720c16bb44b0d931fbc654b7f7b2eead20a7db9e832726dcfde6a23a",
-      "source_title": "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "प्रसिद्ध सङ्गीत प्रवर्धक तथा लाइभ एड आयोजक हार्भे गोल्डस्मिथको 'अकस्मात' निधन",
-      "summary_ne": "गोल्डस्मिथले सन् १९८५ को लाइभ एडलगायत वर्षौंदेखि धेरै परोपकारी कन्सर्टहरूको प्रवर्द्धन गरेका थिए।"
     }
   ]
 }

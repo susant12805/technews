@@ -1,7 +1,5 @@
 {
   "seen": [
-    "eb823236ef880364a4448696049f78988af4cd1ae6bc767e61a227a3813e7915",
-    "4ee9e8c0629d488911074295b444beb4325b467f74f2c1b1569f442bff732522",
     "22702167e70fcf5a6eb2a39695b3ae6e25d3f45d7b9888079423e0cc1d914a9b",
     "952e6773a27e9434cf0942c174c64a17742db492d1815689f7cc91baaf0c3525",
     "bc73e59683bb1c6f496b8f4c72a58ca8090ba112e54d5c3a96ff6e2cab1a4b73",
@@ -4999,11 +4997,11 @@
     "78a985cb4048d1083dc3d03669d2ebe883934dfd3d8bbb9d0d405e69d3ff97d8",
     "eea2c8231eba3bf3da9fe8316f77bddbc88e41c013153984c9f71357c4c4023c",
     "8b299a6c2de048f1c52ba84197f64d304f4fcad0e979bb3aab026df2830a068c",
-    "92bf8ea1facb9747b4885726f051469fbc06b9b764562e4c05e888feb784edd1"
+    "92bf8ea1facb9747b4885726f051469fbc06b9b764562e4c05e888feb784edd1",
+    "c80a0de01974fadd9e5001223cea6bcd7f718fd0710783bb0b84ce5097d323d7",
+    "6c401c510fa25205bb81ff59a048304148519cc3d774d5c81040406983b3c12f"
   ],
   "titles": [
-    "Electronic Arts Merging With Saudi Arabia’s Savvy Games",
-    "Nepali Congress Joint General Secretary Ramhari Khatiwada arrested on fraud charges",
     "Volumetric clouds in WebGL 2, rendered in real time in the browser",
     "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
     "Judas Priest Announce Dates For 2027 Only the Strong Survive North American Tour",
@@ -5301,7 +5299,9 @@
     "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
     "007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies",
     "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-    "LEAP: Legged Exploration Across the Plume"
+    "LEAP: Legged Exploration Across the Plume",
+    "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+    "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice"
   ],
   "daily": {
     "2026-12-18": {
@@ -5309,7 +5309,7 @@
       "gaming": 15,
       "tech": 14,
       "music": 14,
-      "science": 12,
+      "science": 14,
       "nepal": 14,
       "business": 9,
       "ai": 2
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 137
+    "calls": 138
   }
 }
