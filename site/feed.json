@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T00:20:40.040490+00:00",
+  "updated": "2026-12-18T01:06:02.646839+00:00",
   "posts": [
+    {
+      "id": "19a6b5fb8cba925f38d18a9a28e36694e792c85a71afd90f6338d3177b2b79b2",
+      "created_at": "2026-12-18T01:06:02.646839+00:00",
+      "category": "ai",
+      "headline": "Indian Deep Tech Startups Face Declining Venture Capital Investment",
+      "summary": "Copperhead's fundraising struggles highlight a broader trend in India, where the number of deep tech startups securing their first investment dropped by 53% in 2026. This decline reflects a collision between India's deep tech ambitions and the risk appetite of local venture capitalists.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=19a6b5fb8cba925f38d18a9a28e36694e792c85a71afd90f6338d3177b2b79b2",
+      "headline_ne": "भारतीय डिप टेक स्टार्टअपहरूले भेन्चर क्यापिटल लगानीमा गिरावटको सामना गर्दै",
+      "summary_ne": "कपरहेडको कोष जुटाउने सङ्घर्षले भारतमा देखिएको एउटा ठूलो प्रवृत्तिको उजागर गरेको छ, जहाँ सन् २०२६ मा पहिलो लगानी सुरक्षित गर्ने डिप टेक स्टार्टअपहरूको सङ्ख्या ५३ प्रतिशतले घटेको छ। यो गिरावटले भारतको डिप टेक महत्वाकांक्षा र स्थानीय भेन्चर क्यापिटलहरूको जोखिम बहन क्षमताबीचको तालमेलको अभावलाई झल्काउँछ।",
+      "source_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e3b86bbfa9b552f0a20d05825ea4e7597064abd2cbbac1ddac9aefbaf7445594",
       "created_at": "2026-12-18T00:20:40.040490+00:00",
@@ -2424,23 +2440,6 @@
       "hot": false,
       "headline_ne": "बन्जीका अनुभवी आधिकारिक रूपमा नयाँ हेलो स्टुडियोमा आबद्ध",
       "summary_ne": "हेलो २, हेलो ३ र डेस्टिनीमा काम गरेका बन्जीका एक अनुभवीले अर्को हेलो गेमका लागि सहयोग गर्ने भएका छन्। सीजे काउवान मेथोडिकल गेम्समा आबद्ध भएका छन्।"
-    },
-    {
-      "id": "8b486c8aa9deba1e866b9fdf3736b02264dfb7a6b583044d37b5b279f54b2df7",
-      "created_at": "2026-12-17T00:15:26.985413+00:00",
-      "category": "music",
-      "headline": "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
-      "summary": "The two are looking to end 2026 with a blizzard.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8b486c8aa9deba1e866b9fdf3736b02264dfb7a6b583044d37b5b279f54b2df7",
-      "source_title": "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "जिजी र मेट्रो बुमिनले घोषणा गरे ‘अबोमिनेबल’ मिक्स्टपको रिलिज मिति र ट्र्याक लिस्ट",
-      "summary_ne": "यी दुई कलाकार २०२६ को अन्त्यलाई सनसनीपूर्ण रूपमा समाप्त गर्ने तयारीमा छन्।",
-      "hot_since": "2026-12-17T21:40:27.247286+00:00"
     }
   ]
 }

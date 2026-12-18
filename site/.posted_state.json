@@ -1,8 +1,5 @@
 {
   "seen": [
-    "bcce95d0a6925ae858ccd4171559d84cf9854b214de9a7d903e9708deccf9b3a",
-    "091d0898bf879ad9e761f99eb820e4096b45148eaed08ab64e79155766fabe7d",
-    "e13f5afa621c3607b4ba537b26993356e890c5436554a4606135047d822f0647",
     "3a64b4fb4d2cd563f56ea61896a09302ab8056e57c08156394b570f1e3e79f4b",
     "f3c935b96425939e12d3f605673a24c5bea17104dad721b38ccc481d80b637c5",
     "b85dae3c62e3ff895697b06d584e24469582dfad2e2af348b21c65c504f7369a",
@@ -4999,10 +4996,12 @@
     "f7bb2a6f1d1bb69291494e539f2db1feb9f554a1c95aa24a5a0615fdae5e82f6",
     "400f7f80498a4b3189e6c2388afd4b49f8dc64d8325e7a6cc45f462e4e911701",
     "7545854d63ab084860c7a86375bf0a94f3c26b6a09ab741bfef9596cf85e081b",
-    "edf7760b91a3254ca4b1273cb1447e0e77ac873319db6d0e4588b718ee1decc5"
+    "edf7760b91a3254ca4b1273cb1447e0e77ac873319db6d0e4588b718ee1decc5",
+    "2c8568d1b5966ea0319214913aa8837970a129ede0df52de0fb4048c95aad9a9",
+    "19a6b5fb8cba925f38d18a9a28e36694e792c85a71afd90f6338d3177b2b79b2",
+    "19a6b5fb8cba925f38d18a9a28e36694e792c85a71afd90f6338d3177b2b79b2"
   ],
   "titles": [
-    "Snow and ice disrupt air and road links to Humla",
     "Tesco plans grocery deliveries by drone",
     "Timothy Busfield Faces Child Sex Abuse Charges Again After Albuquerque DA Refiles Dismissed Claims; Actor “Disappointed”",
     "Nathan Leftenant, Founding Member of Cameo, Dies at 73",
@@ -5301,7 +5300,8 @@
     "Four Nepali peacekeepers killed,  11 injured in shell explosion in Syria",
     "Why some cyclists run red lights - and what could stop them",
     "Scaling up the UK’s sought-after semiconductor strengths",
-    "Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’"
+    "Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’",
+    "India’s deep tech ambitions collide with its VCs’ risk appetite"
   ],
   "daily": {
     "2026-12-18": {
@@ -5311,11 +5311,12 @@
       "music": 2,
       "science": 2,
       "nepal": 2,
-      "business": 2
+      "business": 2,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 17
+    "calls": 18
   }
 }
