@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-18T08:40:49.083777+00:00",
+  "updated": "2026-12-18T09:00:46.413523+00:00",
   "posts": [
+    {
+      "id": "59a8cb82f9cad45728169a1b8c19847d67d99b07eb7933bc3a8dcf19e1428b48",
+      "created_at": "2026-12-18T09:00:46.413523+00:00",
+      "category": "science",
+      "headline": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
+      "summary": "Ecology detection dogs may offer a faster and more accurate way to map and track invasive marine species, such as carpet sea squirts, at aquaculture and restoration sites",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416800.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=59a8cb82f9cad45728169a1b8c19847d67d99b07eb7933bc3a8dcf19e1428b48",
+      "source_title": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "4508c2510372dffd9e1b38480599a216eef889acbd1120685b5c419a3baaaa6f",
+      "created_at": "2026-12-18T09:00:46.411636+00:00",
+      "category": "science",
+      "headline": "AI has realized David Hilbert's dream of mechanised mathematics",
+      "summary": "Mathematician David Hilbert once envisioned a process to mechanically verify any proof. A century later, artificial intelligence has made that dream a reality.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605427-mathematicians-once-dreamed-of-mechanised-maths-its-here-as-a-nightmare/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324396079.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4508c2510372dffd9e1b38480599a216eef889acbd1120685b5c419a3baaaa6f",
+      "headline_ne": "कृत्रिम बौद्धिकताले गणितलाई स्वचालित बनाउने डेभिड हिल्बर्टको सपना साकार पार्‍यो",
+      "summary_ne": "गणितज्ञ डेभिड हिल्बर्टले एकچोटि कुनै पनि प्रमाणलाई स्वचालित रूपमा प्रमाणीकरण गर्ने प्रक्रियाको कल्पना गरेका थिए। एक शताब्दी पछि, कृत्रिम बौद्धिकताले त्यो सपनालाई वास्तविकतामा परिणत गरेको छ।",
+      "source_title": "Mathematicians once dreamed of mechanised maths – it’s here as a nightmare",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5b1b024f662c96f14b0e8d78931da17b3bef3a5062b315e827a730049e11b1f5",
       "created_at": "2026-12-18T08:40:49.083777+00:00",
@@ -2404,39 +2434,6 @@
       "headline_ne": "राष्ट्रपति पौडेलद्वारा चार देशका लागि राजदूत नियुक्त",
       "summary_ne": "काठमाडौं: राष्ट्रपति रामचन्द्र पौडेलले संयुक्त राज्य अमेरिकालगायत चार देशका लागि राजदूत नियुक्त गर्नुभएको छ। बिहीबार राष्ट्रपति पौडेलले अमेरिकाका लागि नेपालका राजदूतमा चिरञ्जीवी थापा, दक्षिण कोरियाका लागि प्रा.डा. संगम श्रेष्ठ र प्रति शेरचनलाई...",
       "hot_since": "2026-12-17T10:35:19.352020+00:00"
-    },
-    {
-      "id": "a5771da924678016ca489043fe44a653241a373642ac5c447d6f78be35ed89e6",
-      "created_at": "2026-12-17T08:40:31.094260+00:00",
-      "category": "entertainment",
-      "headline": "Warner Bros. Prepares for 'Dune: Part Three' Theatrical Release",
-      "summary": "Warner Bros. is releasing 'Dune: Part Three' in theaters. The industry is preparing for a record-setting weekend.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a5771da924678016ca489043fe44a653241a373642ac5c447d6f78be35ed89e6",
-      "headline_ne": "वार्नर ब्रदर्सले 'ड्युन: पार्ट थ्री' प्रदर्शन गर्ने तयारी गर्दै",
-      "summary_ne": "वार्नर ब्रदर्सको 'ड्युन: पार्ट थ्री' हलमा प्रदर्शनमा आउँदैछ। चलचित्र उद्योग रेकर्ड कायम गर्ने सप्ताहन्तको तयारीमा जुटेको छ।",
-      "source_title": "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-17T08:40:31.094260+00:00"
-    },
-    {
-      "id": "9f77d11db707a362df65fdfd6679276ea9fb811e4f0bcbc4f7b855ce74130f4a",
-      "created_at": "2026-12-17T07:25:30.698509+00:00",
-      "category": "music",
-      "headline": "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
-      "summary": "The 37-track deluxe edition includes every song from the film, Ira Newborn’s complete score, and seven previously unreleased cues. Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary Alex Krinsky",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/ferris-buellers-day-off-complete-soundtrack-40th-anniversary/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/ferris-day-off-40th-soundtrack.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9f77d11db707a362df65fdfd6679276ea9fb811e4f0bcbc4f7b855ce74130f4a",
-      "source_title": "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फेरिस बुलर्र्ज डे अफले ४०औँ वार्षिकोत्सवमा पायो पूर्ण साउन्डट्र्याक",
-      "summary_ne": "३७ ट्र्याकहरूको यो डिलक्स संस्करणमा फिल्मका सबै गीतहरू, इरा न्युबर्नको पूर्ण स्कोर र यसअघि कहिल्यै रिलिज नभएका सातवटा सांगीतिक अंशहरू समावेश छन्। फेरिस बुलर्र्ज डे अफले अन्ततः ४०औँ वार्षिकोत्सवमा पूर्ण साउन्डट्र्याक प्राप्त गरेको छ (लेखक: एलेक्स क्रिन्स्की)।"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "seen": [
-    "aa889a3a162e8db4890dfbe87f647bb70bf956e3304f70baf290c7ce4fca9a82",
-    "aa3a4b63344ace2664e4896388f9398a4680229639ea77d2f56aff7e758d91b3",
     "41b73c708de24762a1dc9b39fb771dfd2fb4a5f60669819f423303246c91a9d0",
     "4c479d2495df79173d8bedc061c98e0f678196aef342bd2bed8fcca32220b6d1",
     "caa4a2eed88f1a3e282665e950da6e4f1d9ebb093b97c7c44ae367561d6f23f8",
@@ -4999,11 +4997,11 @@
     "662ea7b64d4c2f13b22e11ca16f3621097c74e7ff2118f82da4591cd5ffce81a",
     "1d2005324e937f0c17dd8e982917e5380548e6a7bbdbf073e21ec41b3a783357",
     "5b1b024f662c96f14b0e8d78931da17b3bef3a5062b315e827a730049e11b1f5",
-    "65a08ffe2499292a876a2bb27302b3c13654cfb2b666fde9079b00d0fc7d2f4e"
+    "65a08ffe2499292a876a2bb27302b3c13654cfb2b666fde9079b00d0fc7d2f4e",
+    "4508c2510372dffd9e1b38480599a216eef889acbd1120685b5c419a3baaaa6f",
+    "59a8cb82f9cad45728169a1b8c19847d67d99b07eb7933bc3a8dcf19e1428b48"
   ],
   "titles": [
-    "AI attack tools are making margin calls on tech debt",
-    "Govt exempts household electricity consumption up to 150 units from VAT",
     "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return",
     "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", but there's a catch",
     "Sara Bareilles Donates $1 Million From Tour to Mental Health Organizations",
@@ -5301,7 +5299,9 @@
     "Nepal and Indonesia discuss expanding health cooperation",
     "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
     "Memo Rex Revisitado Takes Zoé’s Seminal Album Into New Orbits 20 Years Later: Review",
-    "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’"
+    "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’",
+    "Mathematicians once dreamed of mechanised maths – it’s here as a nightmare",
+    "Sniffer dogs trained to hunt down invasive species ravaging UK coasts"
   ],
   "daily": {
     "2026-12-18": {
@@ -5309,7 +5309,7 @@
       "gaming": 9,
       "tech": 8,
       "music": 9,
-      "science": 4,
+      "science": 6,
       "nepal": 9,
       "business": 6,
       "ai": 2
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 83
+    "calls": 84
   }
 }
