@@ -1,6 +1,5 @@
 {
   "seen": [
-    "fd303788f0cf1e0311f6191bd534ce1938f63dc93f3611f3ba3cde8dc865a045",
     "1edf49e5dd7784d5451ada2dae4460359613c436ece555ee5ae7cb577212a8c1",
     "933bbcaacd93f4976daec78279fac3670141ce7c4aa21bac674de6f8e81aae78",
     "4973240b87328ab7422ff42efa4ca646b11045bc39c71d080e640dcb8e49d928",
@@ -4999,7 +4998,8 @@
     "101ae7707323db4c2e5dd0a58bb1137a4b04cb5a281e530501a44a96a001a146",
     "a13629df9cb69c2167109d1e800dd98efd9549babb07f825ba87e0d7a421210b",
     "67e19ec4d6aafe2d62bbe0a5beb13fe44b7e19ecefbbc80d8164acdf1d7c092c",
-    "ff5abac2887fdba5336fde3122625c8b3fa032a9f4355acce30ccc9bb3f6773f"
+    "ff5abac2887fdba5336fde3122625c8b3fa032a9f4355acce30ccc9bb3f6773f",
+    "192a49ec172e7ceca0bced621b2d3d1e7e3cec81ed3d02cbbb60ec64d46171da"
   ],
   "titles": [
     "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 63
+    "calls": 64
   }
 }
