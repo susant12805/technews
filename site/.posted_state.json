@@ -1,11 +1,5 @@
 {
   "seen": [
-    "fd47ba8c8f65f4cd2f92f8054c580d876e04f9fa8279dcdeb0f0de2c44b5cb83",
-    "54a1400c437eb10f16be9202473176b4f853293c162a040e959de6a194a6e80e",
-    "6803b65ffc2dac4ecbc670404fcfb0e3b8c6211d81f096b820f78714ede7e4e9",
-    "77efa79654d881ca3c96fc524ba41348bd4e5caec124b468fe377870507be513",
-    "47fa9bc97bc269241ea09db6f2bb7cf67502281e4ba7307be3e40ed55350b842",
-    "c847f1edd883b34428773c23d72b34c1846a04bdb5888bdd7f5c4ba7639731eb",
     "57b5c08a0920a75735ac31b67729ab343669e354f6d2cb3d5f9464d02f0ffa72",
     "adf718c8f53951c2b07cc1a80f9a390e7b91c6ff121c84b351ffc92712f369b5",
     "82d5503cfa3164b7e878c7b9d238d59492f629d234fae902e0609a1fd36e3efb",
@@ -4999,14 +4993,15 @@
     "076a31435fcbbde25ed7fd3a694544af10c676f9a8eebb8928fe238f07565e72",
     "661158201c4d2e2748fb437834809174fba693ef14755b2371ab982af9155e26",
     "f9519bed6417cde002b288002a96e3607086849d92941a1bb7f421d6a1310092",
-    "6c6aa481a5cced018d8abbde934dcf9e2a26e5586273426deafd58155d9d24a6"
+    "6c6aa481a5cced018d8abbde934dcf9e2a26e5586273426deafd58155d9d24a6",
+    "3b2496513febfcd4c65d1d7fd22a709f709978f4d8cbd07945fe108a37fbf1b4",
+    "ded8519f791e2d4f3671fa531ea4a80e1434356767e5bd1ac7249ec65cc9046a",
+    "d144393c5f0ecad6994688e7e815ff013e95a9a791978c4b2c7b67d9bbc9b909",
+    "5363b9dbdc69706009592a8e28062ca4db79777d495c20ff9fe250974ef84704",
+    "85bd2f03341eb4bf7b8173bb6701ab41c10607700e29e270264d0c69c1ba54bd",
+    "7f4e3e9e0232ee63813a00df0e37ef2669be0009c2f1e9e18fa90a57d63e76b3"
   ],
   "titles": [
-    "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "22nd Lekhnath Festival to begin in Pokhara on Thursday",
-    "‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’",
-    "Fuerza Regida ‘Pisteando Con la Regida, Vol. 4’ Debuts at No. 1 on Top Regional Mexican Albums",
-    "Avengers: Doomsday Is The Worst-Reviewed Avengers Movie By A Lot",
     "Aqua Satellite Eyes Punjab Fires",
     "The key questions Lutnick could face over Nvidia scandal",
     "Government to propose mandatory £150 fee on all households to fund BBC",
@@ -5301,22 +5296,27 @@
     "World Cup Qualifier Playoff: Nepal face Namibia in title decider today",
     "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
     "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
-    "Dreame drops out of CES 2027 amid signs of financial trouble"
+    "Dreame drops out of CES 2027 amid signs of financial trouble",
+    "Foreign minister to visit Israel on Friday to assess deadly strike on Nepali peacekeepers",
+    "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+    "Magnolia, a free post-quantum CA operated in Europe",
+    "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
+    "Jurassic World Director Officially Tackles Attack on Titan Movie"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 5,
-      "gaming": 5,
-      "tech": 5,
-      "music": 5,
+      "entertainment": 6,
+      "gaming": 6,
+      "tech": 6,
+      "music": 6,
       "science": 2,
-      "nepal": 5,
+      "nepal": 6,
       "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 50
+    "calls": 51
   }
 }
