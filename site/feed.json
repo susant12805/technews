@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T13:00:50.789163+00:00",
+  "updated": "2026-12-18T13:07:42.860635+00:00",
   "posts": [
+    {
+      "id": "02b017dd2bc8a385966a1604b7c54951b9448b2435d33647dd08094266646006",
+      "created_at": "2026-12-18T13:07:42.860635+00:00",
+      "category": "science",
+      "headline": "US-approved nerve stimulator may lack benefits for children with ADHD",
+      "summary": "A medical device initially approved in the US for children with ADHD is increasingly shown to have no benefits. Despite this, some researchers continue to stand by the potential of the device.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605444-us-approved-nerve-stimulator-may-not-actually-help-children-with-adhd/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324512047.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=02b017dd2bc8a385966a1604b7c54951b9448b2435d33647dd08094266646006",
+      "headline_ne": "एडीएचडीका बालबालिकालाई अमेरिकामा स्वीकृत नर्भ स्टिम्युलेटरले फाइदा नगर्न सक्ने",
+      "summary_ne": "अमेरिकामा एडीएचडी भएका बालबालिकाका लागि पहिलो पटक स्वीकृत गरिएको एक चिकित्सा उपकरणले वास्तवमा कुनै फाइदा नपुर्याउने देखिएको छ। यद्यपि, केही अनुसन्धानकर्ताहरूले अझै पनि यसको सम्भावनालाई समर्थन गरिरहेका छन्।",
+      "source_title": "US-approved nerve stimulator may not actually help children with ADHD",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222",
       "created_at": "2026-12-18T13:00:50.789163+00:00",
@@ -2417,23 +2433,6 @@
       "hot": false,
       "headline_ne": "द टेम्पपर ट्र्यापले आफ्नो गीतको ‘संवेदनहीन’ प्रयोग गरेको भन्दै अष्ट्रेलियाका प्रधानमन्त्रीको आलोचना गर्‍यो",
       "summary_ne": "टीटीटीले सरकारको भिडियोको दृश्यलाई ‘अत्यंत निराशाजनक’, ‘संवेदनहीन’ र सृजनात्मक उद्योगहरूका लागि चिन्ताजनक भनेर वर्णन गरेका छन्।"
-    },
-    {
-      "id": "9f240ebc2b8f47587476f30dcc0af1c1d93b332e806bcfb59f5c711120759b1a",
-      "created_at": "2026-12-17T12:15:28.746993+00:00",
-      "category": "gaming",
-      "headline": "WoW: Forever's Permadeath Mode Gets a Release Date",
-      "summary": "Blizzard announced that World of Warcraft: Forever's Hardcore Ruleset will go live in February",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/wow-forever-hardcore-release-date/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/wow_forever_forsaken_paladin_launchart.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9f240ebc2b8f47587476f30dcc0af1c1d93b332e806bcfb59f5c711120759b1a",
-      "source_title": "WoW: Forever's Permadeath Mode Gets a Release Date",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "वाउ: फरेभरको पर्माडेथ मोडको रिलिज मिति सार्वजनिक",
-      "summary_ne": "ब्लिजार्डले वर्ल्ड अफ वार्क्राफ्ट: फरेभरको हार्डकोर नियमहरू फेब्रुअरीमा लाइभ हुने घोषणा गरेको छ।",
-      "hot_since": "2026-12-17T21:40:27.247286+00:00"
     }
   ]
 }
