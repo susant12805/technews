@@ -1,8 +1,5 @@
 {
   "seen": [
-    "f45b9257de8eeda2d447d29b65aa9b8d9beb279de92d533e7581fa0498f5cc5f",
-    "a2e0a0b784b9c28badfac29ddd2819d0dbf521595458aec015bc578cc295510d",
-    "a943a656f9b20078f192101bca335856a2a83f361bd2d7ef07c1459861aa12e8",
     "4527a02554233d783ce4d789e0c04dafc3db2831ea2eddedaad9a1ac7fae4802",
     "7c25bcd9be67385b86484addd3ff57cd0ace0e49f257167cd69ff4a761068c64",
     "6901630ac493320d58a6b2ba1ad363478c91a5dc6abfc03aa27d0b96e2791541",
@@ -4999,10 +4996,12 @@
     "d5f66f509930544b5d8f0171ff4f6709e88387e43446b19f1ded24840fa4d245",
     "ace30183eba7961e485fb888c3988502bf3c1a6e681bde9120d5ea6adf902da9",
     "81d13c3e834abd652205d72a973288d0e051082b6f16a5005ba8e011c312dea5",
-    "0b36b43c7ba8af461b73893093779afb1f66276fd4a58c83ee8e2d235544d800"
+    "0b36b43c7ba8af461b73893093779afb1f66276fd4a58c83ee8e2d235544d800",
+    "d058bb42c864fac169398afadc2f1bf46b05e63ba85ed54797c0357431c9a61e",
+    "e87bd7ec1ba7f6dc4b12da07a627976ebbecf41ac99b9fa9f417b809e33d9508",
+    "b0735be739707c5a0de380c43fa65db750186bea00a51ae94457068a9c81b1d2"
   ],
   "titles": [
-    "OSIRIS-APEX Sees Earth from a Distance",
     "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
     "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
     "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
@@ -5301,14 +5300,15 @@
     "Minister Shrestha pledges reliable power supply through distribution system upgrades",
     "Fcukers Release Deluxe Album Ö.2: Stream",
     "Fungus-infused wood glows in the dark",
-    "How we built Intelligent UI in ChatGPT"
+    "How we built Intelligent UI in ChatGPT",
+    "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 16,
       "gaming": 16,
       "tech": 16,
-      "music": 16,
+      "music": 17,
       "science": 16,
       "nepal": 16,
       "business": 9,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 157
+    "calls": 158
   }
 }
