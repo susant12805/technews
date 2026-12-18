@@ -1,10 +1,5 @@
 {
   "seen": [
-    "7a2132c5ead1b3dcf29b08393a9b7bc7937317ae432ac5acde8f6a46651605af",
-    "773151630d2812edbf57dd1879decfbe9ccde8ef99b92d5fec277a9e1e14cb28",
-    "23fb316f568b9eed69cd092f7a0ed5de2931aaef1843cc7b8342e01d5c90ce8e",
-    "cbc2c755c53ff06a54b812230ca8ec894c7a8206e821f3a3ddf71a66702f8184",
-    "2535927d844f7d0a0dc5f0c5b946f74e14aafcfadddd8d4ecaf140d13301ba07",
     "d14b20c7af53ad46412efd96831f7f73aeb2e3ee0282df001bd1312c6c76bf05",
     "626a4bcc12cf950a9fbd0704dcd0a598db3747a47385a60e659a3e8da3431499",
     "9fc1a91b02fe043cf6dca07220eeb7dc94dc8d01a00c3b4c644bd91293392d77",
@@ -4999,13 +4994,14 @@
     "a89516c21ac8acbe645701fbc73f08d43b960905038563bc0c8984ddf94d8030",
     "54074e258ff9ea75eec31b18a4b428f876e06a20eb078cf5749b9d71e445e139",
     "cec52d565f9c898eff66e994f628caf78ce5d2b2310f058bdcfd75b4a89bcc26",
-    "543004628c5e3a226fd4259026c180721c5417bb6f00f79dc31597a0fb1ecc2c"
+    "543004628c5e3a226fd4259026c180721c5417bb6f00f79dc31597a0fb1ecc2c",
+    "496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95",
+    "18d993409f4191cc26fdc0607de529f35d2ed3372dfbb7ce4798ffbc0865cf18",
+    "2bdd30e207dadcda098f425294203e34a8004c272ccb437471a884971b5746e0",
+    "6611a54bd406fdc515cfb926dfa59fd2bf0800b993a097bbe6f02037144b0844",
+    "280f9e69dd10cc38d7b904ab882247ec0edfa115197b0ec7f6b7d761c2d7efe9"
   ],
   "titles": [
-    "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-    "Doechii’s Label TDE Responds to Gotye Lawsuit, Says They Didn’t Know Payments Weren’t Made",
-    "SC issues show-cause order to government",
-    "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company",
     "Gemini Titanium",
     "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
     "Tom Gauld on the allure of the astrobiology department’s Christmas drinks",
@@ -5301,22 +5297,26 @@
     "Fungus-infused wood glows in the dark",
     "How we built Intelligent UI in ChatGPT",
     "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume",
-    "‘Leanne’ Canceled at Netflix After Two Seasons"
+    "‘Leanne’ Canceled at Netflix After Two Seasons",
+    "Anthropic's Rattle Language",
+    "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+    "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted",
+    "Space Station Festivities"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 17,
-      "gaming": 16,
-      "tech": 16,
+      "gaming": 17,
+      "tech": 17,
       "music": 17,
-      "science": 16,
-      "nepal": 16,
+      "science": 17,
+      "nepal": 17,
       "business": 9,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 160
+    "calls": 161
   }
 }
