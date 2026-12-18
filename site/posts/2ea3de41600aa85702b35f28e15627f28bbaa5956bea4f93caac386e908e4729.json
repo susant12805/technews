@@ -1,0 +1,17 @@
+{
+  "id": "2ea3de41600aa85702b35f28e15627f28bbaa5956bea4f93caac386e908e4729",
+  "created_at": "2026-12-18T00:00:46.358184+00:00",
+  "category": "tech",
+  "headline": "Keycloak Security Advisory Released for Authentication Vulnerability",
+  "summary": "A security vulnerability affecting Keycloak has been disclosed, involving an authentication bypass and account takeover risk. CERT-EU published a security advisory regarding the issue.",
+  "source_name": "Hacker News: Front Page",
+  "source_url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+  "image": null,
+  "post_url": "https://tech.susantgyawali.com.np/?slug=2ea3de41600aa85702b35f28e15627f28bbaa5956bea4f93caac386e908e4729",
+  "headline_ne": "कीक्लोक प्रमाणीकरण त्रुटि र खाता कब्जाको जोखिमबारे सुरक्षा सल्लाहकार जारी",
+  "summary_ne": "कीक्लोकलाई असर गर्ने एउटा सुरक्षा कमजोरी सार्वजनिक गरिएको छ, जसमा प्रमाणीकरण बाइपास र खाता कब्जाको जोखिम समावेश छ। CERT-EU ले यस समस्यासम्बन्धी सुरक्षा सल्लाहकार प्रकाशित गरेको छ।",
+  "source_title": "Keycloak authentication bypass/account takeover vulnerability",
+  "trend": 3,
+  "hot": true,
+  "hot_since": "2026-12-18T00:00:46.358184+00:00"
+}
