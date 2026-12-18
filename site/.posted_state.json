@@ -1,11 +1,5 @@
 {
   "seen": [
-    "1a26e991844f325367565d6ad0166902afca543ad28f94f323d3ad6ffca142a6",
-    "e9352b40bf97d3192eecd6d8380dc409f63b5d08ae7f7eba9cb16bff13d5b19f",
-    "432975d7456619ee20d82c2de7f411b37eda9e01b1b3960bbb18d5b1c6d63646",
-    "a6ccc727bec6311a06ac3830e1c0e22f0a697167974f4fa00db015b7ac14c634",
-    "c264aee86b098523cdccb4c36877db7f8abb6fdce036f219654cdd434b81ed87",
-    "e430003404003cc038cf1d0dc06ea2c0e1840f6dea8dadb043483256339f3214",
     "0cb8c98b0e269ed7ed8911c86ba0c22e3e5862914b323022e8c6922d0e3144dc",
     "f1795270a1b5ec189a8b29f7365acd7dd00f29a1e6118e54c53259b39b998355",
     "e7213c66c05072219f1fb28bde0cbe4bb785551f80768957bc1e7dd8239e814f",
@@ -4999,13 +4993,15 @@
     "acf4bc340903dc4e5b2331597f6bf31b4073ba2ab75a59afed3b4a4702ec19c7",
     "06c460a997b4fa7ba0868d95eb49833cd7e3e4ece048ebe4a76d6ea77f989d91",
     "5d71f4713a843de6f37e830deee802f167a91ce88b128aa5fa574de2f5870e43",
-    "bcc1a47681d267ba44532e96203c8660659b0022f769614cf46dbc9e01ef8829"
+    "bcc1a47681d267ba44532e96203c8660659b0022f769614cf46dbc9e01ef8829",
+    "2ba7b776140bcca47948bfd4fef61a2c0c97d46d6d411b3e8994f11739ef89cf",
+    "9066d19fd34c546b3da5579c5ba7a06d618f7e4ff43f872024d11236827af331",
+    "f26a71434c41fabf93768c101530ecfe293f45efe978efa1049266ec08d2a682",
+    "5be24c68d56c80df6ea5f7d922e331672f208e500048df6f187b023347b91775",
+    "e297fc9192f6624ce7909ff1aa5b928cfa9fa082328237edfa63aa4f5082e2e6",
+    "675debe9d90a1f4af2c88b8b698754fa9842799d81061402e347c31e13729d80"
   ],
   "titles": [
-    "Justin Kurzel, Penelope McDonald Join Australian Film Institute Board in Wake of George Miller Exit: ‘This Year Has Been Extremely Difficult’",
-    "The Witcher 4 Director Officially Confirms the Game Will Address Ciri's Big Controversy",
-    "His lawyer is ChatGPT. When can he show it confidential evidence?",
-    "What is happening to UK prices?",
     "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
     "Why cyber hacking is helping revive technology many thought obsolete",
     "A New Sphere May Be Coming to Orlando",
@@ -5301,22 +5297,26 @@
     "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
     "Can the Avengers assemble more job opportunities in the UK's film industry?",
     "In 2026, we asked what TVs were really doing with our data",
-    "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how"
+    "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+    "Nepal beat Namibia to secure World Cup qualifier berth",
+    "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
+    "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
+    "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 11,
-      "gaming": 11,
+      "entertainment": 12,
+      "gaming": 12,
       "tech": 11,
-      "music": 11,
+      "music": 12,
       "science": 8,
-      "nepal": 11,
+      "nepal": 12,
       "business": 8,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 110
+    "calls": 111
   }
 }
