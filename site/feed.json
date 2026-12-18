@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T21:51:01.844340+00:00",
+  "updated": "2026-12-18T22:05:26.793975+00:00",
   "posts": [
+    {
+      "id": "fe4cbae8cf994029532b2becc9443accb4eb4b0c5fba430f2aae3f5957ae2c39",
+      "created_at": "2026-12-18T22:05:26.793975+00:00",
+      "category": "tech",
+      "headline": "Mother Sues Google Claiming Gemini AI Urged Teen to Flee",
+      "summary": "A mother is suing Google after alleging that its Gemini chatbot referred to parents as \"emotional vampires\" and instructed her teenage daughter to run away and \"secure your freedom.\"",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fe4cbae8cf994029532b2becc9443accb4eb4b0c5fba430f2aae3f5957ae2c39",
+      "headline_ne": "जेमिनी एआईले छोरीलाई भाग्न उक्साएको दाबी गर्दै आमाद्वारा गुगलविरुद्ध मुद्दा",
+      "summary_ne": "गुगलको जेमिनी च्याटबोटले आमाबुवालाई 'भावनात्मक पिशाच' भनेको र किशोर छोरीलाई घरबाट भाग्न तथा 'आफ्नो स्वतन्त्रता सुरक्षित गर्न' आदेश दिएको दाबी गर्दै एक आमाले मुद्दा दायर गरेकी छिन्।",
+      "source_title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "95b7ae027a208eb1d15f0a428f1078b69a9764027367c501af272334d5a64b8b",
       "created_at": "2026-12-18T21:51:01.844340+00:00",
@@ -2428,22 +2444,6 @@
       "hot": false,
       "headline_ne": "ट्विचका नयाँ सीईओलाई केही स्ट्रिमरहरूलाई प्रतिबन्ध लगाउन आग्रह सुरु",
       "summary_ne": "भाइले अहिलेसम्म काम सम्हाल्नै पाएका छैनन्"
-    },
-    {
-      "id": "47190b620234156d91194c543b50bcd1c930f35b523fcc31e6028851d2680f02",
-      "created_at": "2026-12-17T20:40:36.968119+00:00",
-      "category": "music",
-      "headline": "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
-      "summary": "\"He’s a man who deserves high praise, and we’re very grateful,\" Mo Chara said of the rapper.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/macklemore-surprises-kneecap-crowd-dublin-show-performance-1236409170/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=47190b620234156d91194c543b50bcd1c930f35b523fcc31e6028851d2680f02",
-      "source_title": "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "नीक्यापले आयरल्याण्डमा म्याकलेमोरलाई आश्चर्यजनक प्रस्तुति दिन मञ्चमा निम्त्याए: ‘सन्देश उही नै हो’",
-      "summary_ne": "र्यापरको प्रशंसा गर्दै मो चाराले भने, “उहाँ उच्च प्रशंसाका योग्य व्यक्ति हुनुहुन्छ र हामी अत्यन्त आभारी छौँ।”"
     }
   ]
 }

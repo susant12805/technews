@@ -1,7 +1,5 @@
 {
   "seen": [
-    "31f15ec1251c14d64de532e4eaa891adb954dd79e8f34e43619b757cdf0bfd87",
-    "94ef928362d93c602069d698386bb9e04f9eeeaf48fe9c68410d6865c550d5ad",
     "fdd779614d21662ab09439f7b7c06b30837eef92cf9617a2cfd3c23d287a8196",
     "b1b53bc4d48631db09e22642fa7a5a93fa4176706012a018da78f812f691893a",
     "dd05f6b63cb654859afd28303c40982726d9342603a9ae68bbfe306c5573651a",
@@ -4999,10 +4997,11 @@
     "6f4687eb996688edbc24bc6174b1c7437e886bb71097c0229c5f47482acddddb",
     "95b7ae027a208eb1d15f0a428f1078b69a9764027367c501af272334d5a64b8b",
     "eef91de5165a29864574a75ffc4d672bdc440b1868ceccbfa3936a67cfb1f321",
-    "012dd1ec4f848f1027cd9555368051d9ebde460c9cdcfd74afa74c5af3b92aed"
+    "012dd1ec4f848f1027cd9555368051d9ebde460c9cdcfd74afa74c5af3b92aed",
+    "fe4cbae8cf994029532b2becc9443accb4eb4b0c5fba430f2aae3f5957ae2c39",
+    "84d693385fedec9165bd9dbdb4aeef1d57d918e37b981c6249fdbb059beb4fb8"
   ],
   "titles": [
-    "AI undermines decades of research on effective problem solving",
     "Muse arrives on Meta AI glasses in the US",
     "Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’",
     "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
@@ -5301,13 +5300,14 @@
     "Interpol Announce New North American Tour Dates",
     "Avengers: Doomsday: The Kotaku Review",
     "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-    "NEPSE edges up marginally as turnover reaches Rs 2.85 billion"
+    "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
+    "Mom sues Google, says Gemini urged teen daughter to run away"
   ],
   "daily": {
     "2026-12-18": {
       "entertainment": 20,
       "gaming": 20,
-      "tech": 19,
+      "tech": 20,
       "music": 20,
       "science": 20,
       "nepal": 20,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 192
+    "calls": 193
   }
 }
