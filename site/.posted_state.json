@@ -1,12 +1,5 @@
 {
   "seen": [
-    "7a2c40201f8e7eeaf409f3009093dbd668160ad12841309a3472c2ca7ae5a9c1",
-    "6b99468b971a3e02dec1ed0e7d64de097891e2dbcd7154ab55e6eab1639bddbb",
-    "61ee60a9181a882f7878c160fc3e21b7b99ea8d8876a2a47b1954e67e5d3d978",
-    "cbbf6c49de6b56b5efeba8fc01e3c6b2845363d774afefc55f5c868078b6a8fd",
-    "86dc88a31c8f86eeefb956f0824e6a02146502a3826cd346f0c01e3f7890b022",
-    "5b2e3451b1a570f55bbadfb6f39b68ad9b480b8e387190aeab473b984cfedf19",
-    "aa2815536f14a5a8498bff2d15649c2f304e273525f84e0e08ca7c250576b27e",
     "7e14b56be674430859075a7f0bce62ec43b4bbfbd056d91f846c666ac01fbfaf",
     "a3c9028eefd69cfd15ff27f48e02556532b9ed7a8c483b2a5ba430ca611a8783",
     "89a905d5eae9fa3ef5a8af6c1b3d6471a3626169568a0058a355675d3a41557f",
@@ -4999,14 +4992,16 @@
     "9c0bd821a7c52b271c4a7c9f1ff1ecaab6bd578ffb606609a0ad34ddd155e799",
     "a532d5a5ae5a7464de161b112cdbf5fe907c31cc2d1427b4fc4b8e5b79d11452",
     "8cb6b6a4d1d1c7e3368350ab604c8ca4a4121ca0d877a17ccdd8ada8a9045b9b",
-    "868651828eac864b4f7513e15678f187d9137ac182c26f562221aa02a665de38"
+    "868651828eac864b4f7513e15678f187d9137ac182c26f562221aa02a665de38",
+    "91567b70410d53ce6ed6e73877c12a7b00f13c6c5df30040a489dfa14e432f19",
+    "797432c6d0433b8dc500271bd9e2a60f3d089f0f12463537d400c12e0ae88b7d",
+    "babb4ceffd3a9821688cdb570ccf054ad8c124a37cde35f8664810020f85fd5c",
+    "a53360cb76d7820d6eaedaa55f365b7e0141836bf7e21991030f898ee71a257a",
+    "0f17fd3eb104360b37724f20ee425e2d4fee5d4ce814c62b5a92b4804d549ef5",
+    "39bdedcdfc3a3c30ea79622ff776b59356ec915ca1886dea560b8e7edbca0901",
+    "9f85da13e9371d8e1530c39da6fd764b10c9358ad47bfdc58e48654ee8572683"
   ],
   "titles": [
-    "Gemini Decision 2",
-    "Nepali 'A' Cricket Team returns home with trophy",
-    "‘Ramayana’ Heroine Sita Gets Feature Film From ‘Neerja,’ ‘Aarya’ Director Ram Madhvani and Collective Historyverse (EXCLUSIVE)",
-    "OFFICIAL HIGE DANDISM Talk Creative Process of Pokémon 30th Collab ‘Evergreen,’ Depicting Growth and ‘Updating the Present’",
-    "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row",
     "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
     "Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken",
     "Ask HN: Is Hacker News getting slower?",
@@ -5301,22 +5296,27 @@
     "Nepal Rastra Bank announces foreign exchange rates for Friday",
     "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
     "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-    "Crypto thefts soar past $9bn to new high, researchers say"
+    "Crypto thefts soar past $9bn to new high, researchers say",
+    "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
+    "Nepal presses Israel for answers over peacekeepers’ deaths",
+    "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
+    "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It",
+    "Meta’s massive AI data center is putting Congress’ new permitting law to the test"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 3,
-      "gaming": 3,
-      "tech": 3,
-      "music": 3,
+      "entertainment": 4,
+      "gaming": 4,
+      "tech": 4,
+      "music": 4,
       "science": 2,
-      "nepal": 3,
+      "nepal": 4,
       "business": 3,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 30
+    "calls": 31
   }
 }
