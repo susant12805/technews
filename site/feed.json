@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-18T11:50:29.811343+00:00",
+  "updated": "2026-12-18T12:10:30.300826+00:00",
   "posts": [
+    {
+      "id": "bcc1a47681d267ba44532e96203c8660659b0022f769614cf46dbc9e01ef8829",
+      "created_at": "2026-12-18T12:10:30.300826+00:00",
+      "category": "tech",
+      "headline": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bcc1a47681d267ba44532e96203c8660659b0022f769614cf46dbc9e01ef8829",
+      "source_title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "5d71f4713a843de6f37e830deee802f167a91ce88b128aa5fa574de2f5870e43",
+      "created_at": "2026-12-18T12:10:30.298912+00:00",
+      "category": "tech",
+      "headline": "In 2026, we asked what TVs were really doing with our data",
+      "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data.…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5d71f4713a843de6f37e830deee802f167a91ce88b128aa5fa574de2f5870e43",
+      "source_title": "In 2026, we asked what TVs were really doing with our data",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2085cbf17af42fab3499c0910a0b90d77ad83033036a8946b20f5c66c14b29fe",
       "created_at": "2026-12-18T11:50:29.811343+00:00",
@@ -2407,39 +2435,6 @@
       "source_title": "Hackers are coming for quantum computers, warns the FBI",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "63719a08b0b4e624bdc92af0c21893c39e49f87454fd814cc97e941604607198",
-      "created_at": "2026-12-17T11:05:29.081100+00:00",
-      "category": "music",
-      "headline": "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
-      "summary": "The former Canadian prime minister said he and the pop star texted for days before meeting at her Lifetimes Tour",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/justin-trudeau-katy-perry-dating-1235677915/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Justin-Trudeau-and-Katy-Perry.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=63719a08b0b4e624bdc92af0c21893c39e49f87454fd814cc97e941604607198",
-      "source_title": "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "केटी पेरी र जीवनको उत्तरार्धमा डेटिङका बारेमा खुलेर कुरा गर्दै जस्टिन ट्रुडोले भने: ‘यो मुक्तरूपमा जिउने र अर्थपूर्ण अनुभव हो’",
-      "summary_ne": "क्यानडाका पूर्वप्रधानमन्त्रीले पपस्टारसँग 'लाइफटाइम टुर'मा भेट हुनुअघि दिनभर टेक्स्ट मसेजमार्फत कुराकानी भएको बताएका छन्।"
-    },
-    {
-      "id": "69baec491cc66fb398290949aa06b9fb5b51aca8cce42b97e6e857a3185e6eb0",
-      "created_at": "2026-12-17T11:05:28.910515+00:00",
-      "category": "gaming",
-      "headline": "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
-      "summary": "Makoto Shinkai has mastered the art of beautiful heartbreak, and these three anime masterpieces show him at his absolute best.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/makoto-shinkai-best-anime-movies/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/your-name_-1.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=69baec491cc66fb398290949aa06b9fb5b51aca8cce42b97e6e857a3185e6eb0",
-      "source_title": "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "मकोतो शिन्काइका ३ वटा चलचित्र, जो १०/10 एनिमे मास्टरपिस हुन्",
-      "summary_ne": "मकोतो शिन्काइले सुन्दर ढङ्गले हृदयविदारक कथा भन्न कलामा महारत हासिल गरेका छन् र यी तीन एनिमे मास्टरपिसहरूले उनको उत्कृष्ट रूप प्रदर्शन गर्छन्।",
-      "hot_since": "2026-12-17T20:00:32.098431+00:00"
     }
   ]
 }
