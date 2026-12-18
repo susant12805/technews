@@ -1,6 +1,5 @@
 {
   "seen": [
-    "41b73c708de24762a1dc9b39fb771dfd2fb4a5f60669819f423303246c91a9d0",
     "4c479d2495df79173d8bedc061c98e0f678196aef342bd2bed8fcca32220b6d1",
     "caa4a2eed88f1a3e282665e950da6e4f1d9ebb093b97c7c44ae367561d6f23f8",
     "e6d1531b4070463b3cd2493ce0468b374a400e383111ec736aa64d2cad5448a8",
@@ -4999,7 +4998,8 @@
     "5b1b024f662c96f14b0e8d78931da17b3bef3a5062b315e827a730049e11b1f5",
     "65a08ffe2499292a876a2bb27302b3c13654cfb2b666fde9079b00d0fc7d2f4e",
     "4508c2510372dffd9e1b38480599a216eef889acbd1120685b5c419a3baaaa6f",
-    "59a8cb82f9cad45728169a1b8c19847d67d99b07eb7933bc3a8dcf19e1428b48"
+    "59a8cb82f9cad45728169a1b8c19847d67d99b07eb7933bc3a8dcf19e1428b48",
+    "24681141999803b32cddfc381ba7aace4fe68a2b464b48f534c41a9176b9c9be"
   ],
   "titles": [
     "‘Avengers: Doomsday’: What The Critics Are Saying About Marvel’s Multiverse Return",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 86
+    "calls": 87
   }
 }
