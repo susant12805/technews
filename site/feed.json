@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-18T19:30:56.352072+00:00",
+  "updated": "2026-12-18T20:10:54.892138+00:00",
   "posts": [
+    {
+      "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
+      "created_at": "2026-12-18T20:10:54.892138+00:00",
+      "category": "ai",
+      "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
+      "source_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "badbccc828437647c40015b097eb778fb9bf6c77c7372b65ddcfd1f6559439fc",
       "created_at": "2026-12-18T19:30:56.352072+00:00",
@@ -2433,22 +2447,6 @@
       "headline_ne": "सुक्खा मौसमका कारण अफ्रिका बाहिरको प्रारम्भिक मानव बसाइँसराइ रोकिएको हुन सक्छ",
       "summary_ne": "ओमानमा फेला परेका ढुङ्गाका औजारहरूले लगभग १ लाख वर्ष अगाडि होमो सेपियन्स समूहहरू अफ्रिकाबाट बाहिर फैलिएको देखाउँछन्। तर, जलवायु सुक्खा हुँदै गएपछि यी प्रारम्भिक आप्रवासीहरूले कुनै वंश नछोडेको र बसाइँसराइ रोकिएको हुन सक्छ।",
       "source_title": "Early migration out of Africa may have stalled as the climate got drier",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "a7698175fa0aa77818f3f35c6c5eef40c8982353e2272dd125e8deaa46765669",
-      "created_at": "2026-12-17T18:30:37.749602+00:00",
-      "category": "ai",
-      "headline": "Mistral launches two new open-weight AI models to rival competitors",
-      "summary": "French AI startup Mistral has released two smaller, open-weight models designed to rival Chinese competitors in performance and efficiency. The launch marks the company's latest effort to lead the artificial intelligence frontier.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a7698175fa0aa77818f3f35c6c5eef40c8982353e2272dd125e8deaa46765669",
-      "headline_ne": "मिस्ट्रलले प्रतिस्पर्धीहरूसँग प्रतिस्पर्धा गर्न दुई नयाँ ओपन-वेट एआई मोडलहरू सार्वजनिक गर्‍यो",
-      "summary_ne": "फ्रान्सेली एआई स्टार्टअप मिस्ट्रलले प्रदर्शन र दक्षतामा चिनियाँ प्रतिस्पर्धीहरूसँग टक्कर दिने दुई साना, अत्यधिक सक्षम ओपन-वेट मोडलहरू सार्वजनिक गरेको छ। यो लञ्च कृत्रिम बौद्धिकताको क्षेत्रमा नेतृत्व गर्ने कम्पनीको पछिल्लो प्रयास हो।",
-      "source_title": "Mistral takes aim at China’s open AI dominance with two new models",
       "trend": 0,
       "hot": false
     }

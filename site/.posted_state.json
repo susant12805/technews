@@ -1,6 +1,5 @@
 {
   "seen": [
-    "be931e1eb3da3f9bff08d1fbb4431f8f77102bda671b671d45b0dd184aa84319",
     "0511c4cb92c635dabdbb5a5a403300307d9514531a8d969c11f1170e1ea8805b",
     "f366c98e1143a42ed7d4135164a2844c46c65276b6942370738e5f52f1f916ca",
     "561fd473f8f1dba6c810d356619caf5d7d6cff0168d625d820a5005d9ed051ff",
@@ -4999,10 +4998,10 @@
     "4a51b4dfc6221a98a2f673f22fa18da68024cedd7af8f07eac9fedb7abe60880",
     "9c2a764d9281c8a0b330f874ce04f9877f63cdd9823cd0eb8d9ef6d57cf6c29d",
     "e84f3ecfeec459ef6e41ce584377e72bfa5a611f54acfb369938a836e98a9ecd",
-    "5146860796dc604bbba4764f6562c5887da833b3deb8a548c95f9b1ede746578"
+    "5146860796dc604bbba4764f6562c5887da833b3deb8a548c95f9b1ede746578",
+    "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b"
   ],
   "titles": [
-    "Parker Posey On ‘Wild Horse Nine’s Wit And Chemistry, Her Next Dream Role, A Soapy Start & Who’d Play Her In Her Biopic",
     "Twisteddoodles: Why is Santa like the head of a research group?",
     "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "New BBC licence fee plan for every household set out by Nandy",
@@ -5301,7 +5300,8 @@
     "Ask HN: Should HN have its own /meet page?",
     "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
     "NASA Takes Quantum Communications to Skies",
-    "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt"
+    "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+    "Staying in the loop: Measuring human oversight of agent-mediated AI research"
   ],
   "daily": {
     "2026-12-18": {
@@ -5312,11 +5312,11 @@
       "science": 18,
       "nepal": 18,
       "business": 10,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 176
+    "calls": 177
   }
 }
