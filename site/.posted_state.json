@@ -1,8 +1,5 @@
 {
   "seen": [
-    "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c",
-    "1259b534687dd8b3171199ff6c1e4d274ef5d072ac6513620703d8171072ee72",
-    "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c",
     "7ad44f990f0c53ef2e2a537716dcd0f4d19ea5c4fbcd3c1cf3877b1b8eae8965",
     "8145fefb47ff1ca9fa5560e62b69bf54a222274ffe6f44de71f6b3dfaaa8f955",
     "bf55936ea038f1c94f6e713870f7288b65c647ecf893f62c43d69d6591800858",
@@ -4999,10 +4996,12 @@
     "d91c1d7ab671d56675f8df78be6e2ae89effbeac34844ee9bfabbdc7d9b9168a",
     "5445424a79e3453f333ba3dc1252baed701a2704f61f65850e75746dd7175179",
     "8805c07659d75a502040107a459d894116a8b3b6d981a336d76d06b48cdceb05",
-    "5fd1345de837cf17ad6d4284f08dcde282aedeeffe576806524ddd7515d5838c"
+    "5fd1345de837cf17ad6d4284f08dcde282aedeeffe576806524ddd7515d5838c",
+    "bfd4350cf135f7659ba6fbe254ebc9968a67f527295710fda8c7b08131f931ec",
+    "6535a10c68a44e52db0a4ceee2b3c4fce13872d2e3c3ef24927e744b106e67de",
+    "25a5d66f2f9802be13e8caa91ca9470bc6cc0e3362311304ac1a72435b771689"
   ],
   "titles": [
-    "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
     "Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken",
     "Ask HN: Is Hacker News getting slower?",
     "12-year-old girl gives birth, raising serious child protection concerns",
@@ -5301,11 +5300,12 @@
     "Nepal presses Israel for answers over peacekeepers’ deaths",
     "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
     "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It",
-    "Meta’s massive AI data center is putting Congress’ new permitting law to the test"
+    "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 4,
+      "entertainment": 5,
       "gaming": 4,
       "tech": 4,
       "music": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 33
+    "calls": 34
   }
 }
