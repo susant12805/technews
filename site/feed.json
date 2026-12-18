@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T13:25:35.887978+00:00",
+  "updated": "2026-12-18T13:55:34.324699+00:00",
   "posts": [
+    {
+      "id": "6fedc4a845bf241125eef913d31c8b2adeeeaac8bec27db2f0831435989dcb95",
+      "created_at": "2026-12-18T13:55:34.324699+00:00",
+      "category": "science",
+      "headline": "NASA's Webb Telescope Details Potential First Generation Stars",
+      "summary": "NASA's James Webb Space Telescope may have captured the first look at some of the universe's earliest stars. Researchers have long sought direct evidence of these pristine stars, which formed without elements heavier than hydrogen and helium.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&#038;h=620&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6fedc4a845bf241125eef913d31c8b2adeeeaac8bec27db2f0831435989dcb95",
+      "headline_ne": "नासाको वेब टेलिस्कोपले ब्रह्माण्डका पहिलो ताराहरूको सम्भावित विवरण प्रस्तुत गर्‍यो",
+      "summary_ne": "नासाको जेम्स वेब स्पेस टेलिस्कोपले ब्रह्माण्डमा बनेका केही प्रारम्भिक ताराहरूको पहिलो झलक प्रदान गरेको हुन सक्छ। हाइड्रोजन र हिलियमभन्दा भारी तत्वहरू बिना बनेका यी प्राचीन ताराहरूको प्रत्यक्ष प्रमाणका लागि अनुसन्धानकर्ताहरूले लामो समयदेखि प्रतीक्षा गरिरहेका थिए।",
+      "source_title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "05e2a9fe362289c57a34a1d4273f93a26e50f99cb84462ec2185beee95b3843c",
       "created_at": "2026-12-18T13:25:35.887978+00:00",
@@ -2419,23 +2435,6 @@
       "hot": false,
       "headline_ne": "कोभिड प्रतिबन्धका कारण इन्फ्लुएन्जाको एक प्रमुख स्टे्रेन लोप भएको दाबी",
       "summary_ne": "कोभिड-१९ महामारीका समयमा प्रत्येक वर्ष लाखौँ मानिसलाई संक्रमित गर्ने गरेको फ्लुको एक स्टे्रेन लोप भएको पाइएको छ।"
-    },
-    {
-      "id": "6530a8abc9b34cb57c0d0c4035843c1ded800f5c829509f4094d38438d3cee99",
-      "created_at": "2026-12-17T13:00:54.362877+00:00",
-      "category": "tech",
-      "headline": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "summary": "'Tis the season you might be jealous of your neighbor's house, all lit up in festive color. Perhaps it's time to add a string of smart LEDs? But before you buy, you might want to hear how Govee, one of the leaders in the category, handled a massive security snafu. In October, a…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/govee-xmas-lights-render.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6530a8abc9b34cb57c0d0c4035843c1ded800f5c829509f4094d38438d3cee99",
-      "source_title": "Your Govee smart Christmas lights could have given a hacker your home address",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "तपाईंका गोभी स्मार्ट क्रिसमस लाइटहरूबाट ह्याकरले घरको ठेक्का पत्ता लगाउन सक्ने खतरा",
-      "summary_ne": "यो पर्वको समयमा तपाईं छिमेकीको झिलिमिली घर देखेर ईर्ष्या गर्नुहुन सक्छ। सायद स्मार्ट एलइडी लाइटहरू जोड्ने बेला पनि भयो होला। तर किन्नुअघि, यो वर्गका अग्रणी ब्रान्डमध्ये एक गोभी (Govee) ले एक ठूलो सुरक्षा त्रुटिलाई कसरी सामना गर्‍यो भन्ने कुरा सुन्न चाहनुहोला। अक्टोबरमा, एक...",
-      "hot_since": "2026-12-17T17:35:20.820992+00:00"
     }
   ]
 }

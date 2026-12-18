@@ -1,6 +1,5 @@
 {
   "seen": [
-    "6ec58cdef104aceaadbc93efaf0aead78506543240cd04317d8fc25309482664",
     "4ee18b47f793377466bfa575da04bc65ab4e84ca0f95c1d24d195e0f49d28e23",
     "094c8697a10b0e7897aaecb6c6b9ca1c4e7a6525b023bd93f0bdd34886bfaa5c",
     "38cd022b3ae62a2939387e722f57c9f8aff944d285bc17ccf854e3c985822bd2",
@@ -4999,10 +4998,10 @@
     "13548aa24064fad82637a6b6bea53c06b954a7cbf391f745cd99f022f9b6bd05",
     "0be6e21ab9878e0bc8359b82c2c84111b56e784471d4f71461da87c37f44483a",
     "d480d4f675d2ff3fd053f988070670926f5aa55a22b7dc43277911c149227124",
-    "6dc0332d3927a34430307aece78c4c1c032836a82d4eed9c8aa973f45a872602"
+    "6dc0332d3927a34430307aece78c4c1c032836a82d4eed9c8aa973f45a872602",
+    "6fedc4a845bf241125eef913d31c8b2adeeeaac8bec27db2f0831435989dcb95"
   ],
   "titles": [
-    "Milo J, Morat, and Bad Gyal Among First Acts Announced for Spain’s GranCa Live Fest 2027",
     "States sue AI giants to halt ‘ultrahazardous’ AI development",
     "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs",
     "Travelodge criticised for axing bookings for rough sleepers",
@@ -5301,7 +5300,8 @@
     "Protest outside Israeli Embassy over Nepali peacekeepers’ deaths",
     "Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks",
     "6 Years Later, Joe Manganiello’s Dark Superhero Movie Still Feels Ahead of Its Time",
-    "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary"
+    "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary",
+    "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form"
   ],
   "daily": {
     "2026-12-18": {
@@ -5309,7 +5309,7 @@
       "gaming": 13,
       "tech": 12,
       "music": 13,
-      "science": 9,
+      "science": 10,
       "nepal": 13,
       "business": 9,
       "ai": 2
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 124
+    "calls": 125
   }
 }
