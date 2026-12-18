@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-18T18:15:36.279938+00:00",
+  "updated": "2026-12-18T19:20:34.777431+00:00",
   "posts": [
+    {
+      "id": "dd98f7d2b3520d1e16fb9ea476738525cdf703b166543f4ba50992b888f1216c",
+      "created_at": "2026-12-18T19:20:34.777431+00:00",
+      "category": "entertainment",
+      "headline": "Randy Newman Releases First Non-Soundtrack Single in Six Years",
+      "summary": "Randy Newman has released \"Take Me Back (My Night of Glory),\" which is his first non-soundtrack single in six years. The song was dropped on Friday and is about Taylor Swift.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/music/music-news/randy-newman-releases-taylor-swift-inspired-single-1236780189/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dd98f7d2b3520d1e16fb9ea476738525cdf703b166543f4ba50992b888f1216c",
+      "headline_ne": "रेन्डी न्यूम्यानले छ वर्षमा पहिलो गैर-साउन्डट्र्याक एकल गीत सार्वजनिक गरे",
+      "summary_ne": "रेन्डी न्यूम्यानले \"टेक मी ब्याक (माई नाइट अफ ग्लोरी)\" सार्वजनिक गरेका छन्, जो उनको छ वर्षयताको पहिलो गैर-साउन्डट्र्याक एकल गीत हो। यो शुक्रबार सार्वजनिक गरिएको हो र यो गीत टेलर स्विफ्टबारे छ।",
+      "source_title": "Randy Newman’s Latest Song Is About Taylor Swift",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-18T19:20:34.777431+00:00"
+    },
     {
       "id": "280f9e69dd10cc38d7b904ab882247ec0edfa115197b0ec7f6b7d761c2d7efe9",
       "created_at": "2026-12-18T18:15:36.279938+00:00",
@@ -2436,22 +2453,6 @@
       "hot": false,
       "headline_ne": "लभेवलले अब नेटिभ आईओएस र एन्ड्रोइड एपहरू बनाउन दिने",
       "summary_ne": "एआई एप बिल्डर वेब एपहरूभन्दा बाहिर विस्तार हुँदैछ, जसले प्रयोगकर्ताहरूलाई एप्पल र गुगलका एप स्टोरहरूमा नेटिभ मोबाइल एपहरू सिर्जना गर्न, परीक्षण गर्न र पेस गर्न मद्दत गर्दछ।"
-    },
-    {
-      "id": "0cdb6ac63772f77f75a71661632aebe73c66abef82d6f93bbdeee13b23249e45",
-      "created_at": "2026-12-17T18:00:45.116143+00:00",
-      "category": "ai",
-      "headline": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0cdb6ac63772f77f75a71661632aebe73c66abef82d6f93bbdeee13b23249e45",
-      "source_title": "Claude will now let you trigger tasks and write emails by voice",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अब क्लाउड (Claude) ले आवाजको भरमा कामहरू ट्रिगर गर्न र इमेल लेख्न दिने",
-      "summary_ne": "क्लाउडले अब अर्को व्यक्तिसँगको कुराकानीलाई प्रत्यक्ष (लाइभ) अनुवाद गर्न पनि सक्नेछ।"
     }
   ]
 }

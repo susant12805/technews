@@ -1,8 +1,5 @@
 {
   "seen": [
-    "9fc1a91b02fe043cf6dca07220eeb7dc94dc8d01a00c3b4c644bd91293392d77",
-    "9dd96e6a3e8f59d7ef32fb4ac3bc16ed94a900ab11f9ad404b9d4656511866ec",
-    "08cc99b0f1f11d1934bd19e600b7bea6d57a198e2035a74c26a2b8586118fd40",
     "9ea51cdc6b607ced7c5a05d5b04a3349e5d5c831c6767e5b5fc5c2035f825187",
     "5a132e4368908f3ae93be5605dc14ec874b91717d5f95817d445774caf58d1a1",
     "c3f59d1a4a0c5d8ea1267ca0ad454d645dfcd01b52a179b4300dc5ba84cfa04b",
@@ -4999,10 +4996,12 @@
     "6611a54bd406fdc515cfb926dfa59fd2bf0800b993a097bbe6f02037144b0844",
     "280f9e69dd10cc38d7b904ab882247ec0edfa115197b0ec7f6b7d761c2d7efe9",
     "667e456de529f2908b55cf75ab4af5146b3f696e6c2170b5dc2a18c99168bb5e",
-    "422c14a3f6ccdcf84ae28634f198cfde594f600c4956e107f3a9ca381cd9821d"
+    "422c14a3f6ccdcf84ae28634f198cfde594f600c4956e107f3a9ca381cd9821d",
+    "dd98f7d2b3520d1e16fb9ea476738525cdf703b166543f4ba50992b888f1216c",
+    "a1dad43ae63dc35e533c4b35d020c5c50384f71beb002a4d195bb775301ede2e",
+    "adcba0c981358f208f21cb1554eed7598cadd78094b2fe241b00a0b6519e4515"
   ],
   "titles": [
-    "Gemini Titanium",
     "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
     "Tom Gauld on the allure of the astrobiology department’s Christmas drinks",
     "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -5301,11 +5300,12 @@
     "Anthropic's Rattle Language",
     "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
     "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted",
-    "Space Station Festivities"
+    "Space Station Festivities",
+    "Randy Newman’s Latest Song Is About Taylor Swift"
   ],
   "daily": {
     "2026-12-18": {
-      "entertainment": 17,
+      "entertainment": 18,
       "gaming": 17,
       "tech": 17,
       "music": 17,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-18",
-    "calls": 169
+    "calls": 170
   }
 }
