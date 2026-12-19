@@ -1,10 +1,5 @@
 {
   "seen": [
-    "eb890834b9db8071e77c42b31dfd439751c7d9c4a03092395012c3d13938e790",
-    "155d82526fe9c0d3458940f1b361f5afc0f0c941f3082893d87f8044e3e234f2",
-    "9fb8f0178e89ab522678c4b9b54ed00a04e0aa5085d0640854feb27ed1728f75",
-    "50927a770eb83096052002d73519dd1ca1e66cc0d6743da7cb15277b3bdecee4",
-    "a175a45f2ee36ad94b8121e5ff0b52267cb051319fe82fafc3a2688691e89c1c",
     "80b6fb885b12ef18c2d89f838f686851e0d26fc306830a13c33e53a08d288b66",
     "3d6782f9e1ba78f2c44fa467fd176a5bd17f5b8ec3b3d5c8ac200b878fc2a1f3",
     "3a4c714c32fc1fd455d41bb12939204440c614cbdf94d16ebe6e42a52d737206",
@@ -4999,14 +4994,14 @@
     "e3ed9661d598b25aa3989701d2d9f38d4518dc70057cf3a93111f0267da3772f",
     "364b0a20892b25ab099c000bcc01f4d82f52db076fbc2b6a4497789da08f60ac",
     "5980ec875d0912707fb0ab94c55065259d9b26bb78cf3edf747eec8f1cf8b24f",
-    "b0052ea5bff50a3828e07e38ed2b51a18c8da6008f9f65d8b93fbc7f8bcb3501"
+    "b0052ea5bff50a3828e07e38ed2b51a18c8da6008f9f65d8b93fbc7f8bcb3501",
+    "735cbf5cc8343ea7df99bb99137d1de7a11199ad177d6c902490ca1a3ac34670",
+    "3820c498d62e16a5bb1ff20cc89425240b12652f069cd8b428669c5d89c774a6",
+    "674ea1160a6ba5c70e38a6950bed45374ac3460ba201a5b2f3dfb43d3c6441b1",
+    "35bfbbdf37ac4d105caf975f9550b6753d61bdbae04bf9f4b63f842227a21881",
+    "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee"
   ],
   "titles": [
-    "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-    "Google launches Titanium, its first dedicated frontier cyber model",
-    "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-    "Nepal condemns attack on Nepali UN Peacekeepers in Syria",
-    "Michael McKean Cast In Fox Series ‘Katie Greaves’",
     "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
     "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
     "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
@@ -5301,20 +5296,25 @@
     "ChatGPT’s Skydive voice control is now on Windows",
     "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
     "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-    "Kathmandu authorities urge drivers to stop unnecessary honking"
+    "Kathmandu authorities urge drivers to stop unnecessary honking",
+    "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+    "Kathmandu Valley records minimum temperature of 4 degrees Celsius",
+    "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
+    "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
+    "PBS station learned “important lessons” after losing access to 50TB of data"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 2,
-      "gaming": 2,
-      "tech": 2,
+      "entertainment": 3,
+      "gaming": 3,
+      "tech": 3,
       "science": 2,
-      "music": 2,
-      "nepal": 2
+      "music": 3,
+      "nepal": 3
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 20
+    "calls": 21
   }
 }
