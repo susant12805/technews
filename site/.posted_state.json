@@ -1,10 +1,5 @@
 {
   "seen": [
-    "9332dde5987f832fb269ac566603874705d3334ee4ade2bad4178acf08ff0253",
-    "83f5d3a71c067a01ba7607695b84a472af87863330166d75fee9d95b3d31dbd2",
-    "f171c9b3b361ab4d511f718529ef1f522b8d80841a80d36a76d7d4ed7d33771c",
-    "86c83bbc1fba2978b9697cf07775707c1b73daac1108832e2f9f9cf4f4322793",
-    "e14fba2de45453b6582ece7dd5ea10cfa2b288603d1e590de94176b417e084d2",
     "b78ec074fd9fab165d9d64c49e536aee2e9b01fa00d24aa57ffc1a33669b75a4",
     "3b0dc022fce776796b63b02de36877d2276d21c70741e1e290fef781fb38653e",
     "8067c1397002815780e01b3d4b64e14e23c07715c527303ec389671778fea76e",
@@ -4999,14 +4994,14 @@
     "54f2463f8804e278b270851d6aeee31e96ae7b69d63e9f167ecc8eb901cbba6a",
     "8752a9626bb9f6f14cf3b13b5961b4ae32aa84290439ed982e7ce8b97239fa82",
     "f6b07e1851abdfee6b07f83ce2cfc9b27d414c537ec3dab2ad15e6f518f7abe8",
-    "fe598532846908203458ad1f9156b46487aabd2740b7fe0b75d27b93102b240a"
+    "fe598532846908203458ad1f9156b46487aabd2740b7fe0b75d27b93102b240a",
+    "28ad7a37396cc2eade8a3df17ecf36ded06cf6313258b6eda1ac7696e0c23572",
+    "2e0e6cd5b45f677c1d4b0a97ac6a085da1f1e3c5896facef00eeb7586a8cbf8d",
+    "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
+    "49800bf3d5c7f37f64cc8e9f9a3f484c39417d5f4581e2f0b36c458b24da7bf3",
+    "518989dcdedf656d01e4b339077012a60a8e348693924fc6e95929d1408c3291"
   ],
   "titles": [
-    "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
-    "I don't want your goddamn Claude output",
-    "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
     "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
     "Will these two arbitrary thresholds really determine the fate of humanity?",
     "New ordinance offers no route to reopening Chitwan’s former jungle hotels",
@@ -5301,20 +5296,25 @@
     "Siddhartha Highway to remain closed for seven hours nightly for a month",
     "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
     "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-    "26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines"
+    "26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines",
+    "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+    "PM Shah urges UN chief to ensure justice over death of Nepali peacekeepers in Syria",
+    "Expanding our safeguards on AI research",
+    "‘Timberlake’: Where Was JC Chasez? Was Britney Spears Ever Contacted? Docuseries Director Responds to Burning Questions",
+    "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 5,
-      "gaming": 5,
-      "tech": 4,
+      "entertainment": 6,
+      "gaming": 6,
+      "tech": 5,
       "science": 5,
-      "music": 5,
-      "nepal": 5
+      "music": 6,
+      "nepal": 6
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 50
+    "calls": 51
   }
 }
