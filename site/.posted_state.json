@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7dff61bc444051e3ea59dd703a3352a523ab176a792002cde5d64fdde18c8791",
-    "d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
-    "141b1ad12a716ceeaf7cea7f3626cd07e6782395c46a1c427dd947d22ef26f9c",
     "0cf6ad0d8f69882f8727e4c8ff0b3be6f72b053d92f54d9d4436cb6b77bc874b",
     "1fc9d902cc71bf03503c4a7da3449ceaaff02d5dcf13da59479b8e2e5eecb307",
     "a91aa822ba0abd1df7239cfa782abb48c8436b4377063f2ef31d15ae096e6db7",
@@ -4999,10 +4996,12 @@
     "ff184182c7d64d5a9925f479c8d5ca0c99ce27a1c00c1a0b378b8c425aeed484",
     "459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74",
     "657c5aabdd0e1f0646a40c80945832f5508616c9d2c868e1f4ec3d48e35d6166",
-    "28258ea1a4cd261b5ff4d002c1a9035ab6205bc7e4f448cc2fa6d64dbe66ccf1"
+    "28258ea1a4cd261b5ff4d002c1a9035ab6205bc7e4f448cc2fa6d64dbe66ccf1",
+    "2cb67b0a91963c08885f0133c49745d34b458948d1a4a188ae92b5f7d4b06552",
+    "86b973a314ebdaa7b1ef9212bbc983561c9b1218e2520d0e0e22ec8aac2ce188",
+    "aa6b53b672365ef5565f5ce49e9df3a93b109e72741f0beae55baca0b7c6f48d"
   ],
   "titles": [
-    "My £83 a year pension forecast was a shock - it's never too late to start saving",
     "Mahakali Corridor construction yet to gather momentum",
     "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
     "Bungie Veteran Officially Joins New Halo Studio",
@@ -5301,11 +5300,12 @@
     "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
     "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
     "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "NASA Announces New Awards for 11 Innovative Aerospace Concepts"
+    "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+    "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 4,
+      "entertainment": 5,
       "gaming": 4,
       "tech": 4,
       "science": 4,
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 35
+    "calls": 36
   }
 }

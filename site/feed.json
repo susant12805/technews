@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-19T02:46:09.197793+00:00",
+  "updated": "2026-12-19T03:15:29.943472+00:00",
   "posts": [
+    {
+      "id": "2cb67b0a91963c08885f0133c49745d34b458948d1a4a188ae92b5f7d4b06552",
+      "created_at": "2026-12-19T03:15:29.943472+00:00",
+      "category": "entertainment",
+      "headline": "Skydance Developing Halo Movie and Warcraft TV Series",
+      "summary": "Skydance is set to produce a Halo film and a Warcraft television series. Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham will executive produce Warcraft, while the Halo movie currently lacks a creative team.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2cb67b0a91963c08885f0133c49745d34b458948d1a4a188ae92b5f7d4b06552",
+      "headline_ne": "स्काइडांसले 'हलो' चलचित्र र 'वार्टक्राफ्ट' टिभी शृङ्खला बनाउने",
+      "summary_ne": "स्काइडांसले एउटा 'हलो' चलचित्र र एउटा 'वार्टक्राफ्ट' टेलिभिजन शृङ्खला निर्माण गर्ने भएको छ। 'वार्टक्राफ्ट' को कार्यकारी निर्माण किल्टर फिल्म्सका जोनाथन नोलन, लिसा जोय र एथेना विकहमले गर्नेछन् भने 'हलो' चलचित्रको लागि हाल कुनै सृजनात्मक टोली छैन।",
+      "source_title": "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-19T03:15:29.943472+00:00"
+    },
     {
       "id": "657c5aabdd0e1f0646a40c80945832f5508616c9d2c868e1f4ec3d48e35d6166",
       "created_at": "2026-12-19T02:46:09.197793+00:00",
@@ -2433,22 +2450,6 @@
       "source_title": "Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "6eaa4dd675aec8186b235a476ae20d6d441313eda46112fa8057b38bfc922d06",
-      "created_at": "2026-12-18T00:15:37.298093+00:00",
-      "category": "science",
-      "headline": "Scaling up the UK’s sought-after semiconductor strengths",
-      "summary": "The UK semiconductor sector is an attractive investment opportunity, built on world-leading innovation, growing commercial momentum and strong, long-term global demand.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603562-scaling-up-the-uks-sought-after-semiconductor-strengths/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/UKSC-Chip-image.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6eaa4dd675aec8186b235a476ae20d6d441313eda46112fa8057b38bfc922d06",
-      "source_title": "Scaling up the UK’s sought-after semiconductor strengths",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बेलायतको अर्धचालक (सेमीकन्डक्टर) क्षेत्रको क्षमता विस्तार गरिँदै",
-      "summary_ne": "विश्वस्तरीय नवप्रवर्तन, बढ्दो व्यावसायिक गति र बलियो तथा दीर्घकालीन वैश्विक मागमा आधारित बेलायती सेमीकन्डक्टर क्षेत्र एउटा आकर्षक लगानीको अवसर हो।"
     }
   ]
 }
