@@ -1,11 +1,5 @@
 {
   "seen": [
-    "80b6fb885b12ef18c2d89f838f686851e0d26fc306830a13c33e53a08d288b66",
-    "3d6782f9e1ba78f2c44fa467fd176a5bd17f5b8ec3b3d5c8ac200b878fc2a1f3",
-    "3a4c714c32fc1fd455d41bb12939204440c614cbdf94d16ebe6e42a52d737206",
-    "01eb3acc5f952dbae3e86113e4adc46f19a51dddd33296770a00f73eabb8cdc8",
-    "f7ac2ac52f6ec61d6ccb6c07f39d1cff213dae97740c3d8fe80776bf49158d3e",
-    "484e4b7f9cf2a478f06e7c528a503493b62b4d1e0ab8b1b7b24dba63a74c2f5f",
     "6c120223d771b73fa4e000095ce1ea32093688449b707c9ed3fd847e85e93e90",
     "5c4671c5bbeb539cfc0c8a8961250384099c012f250d34f3b3513d24b470587e",
     "c50385de4d96e5bab0df3c583739862006f1bfbeaa676c700485e38216e69efe",
@@ -4999,10 +4993,15 @@
     "3820c498d62e16a5bb1ff20cc89425240b12652f069cd8b428669c5d89c774a6",
     "674ea1160a6ba5c70e38a6950bed45374ac3460ba201a5b2f3dfb43d3c6441b1",
     "35bfbbdf37ac4d105caf975f9550b6753d61bdbae04bf9f4b63f842227a21881",
-    "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee"
+    "a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
+    "b57b68ee5697aa9b19bb75e9d57b66f694d368d94a48b5ba387a4e9df308beb6",
+    "b2d1bae88ddc464505f3d0f9cb70c9e561d26617d3da6a23a767393f957d2562",
+    "7f0fda0ac2ec3e9e13b835245a72bc38999780bb05dd7ef7ec60d73cefe912ae",
+    "f6de8fae77277eeded1f943c51a40faa9f8fcdf6406bb617423875b71601aa9b",
+    "bcd83a8c656f002ac6e73d956d818ed134c2f74ea0ff15cdb2bcf8150f8e0ea7",
+    "605d7ccd3ae8cc67e29391c6d07307ca6654f7e469a85d37956510540a72053c"
   ],
   "titles": [
-    "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
     "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
     "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
     "Tamiflu may worsen survival among people who are critically ill with flu",
@@ -5301,14 +5300,15 @@
     "Kathmandu Valley records minimum temperature of 4 degrees Celsius",
     "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
     "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
-    "PBS station learned “important lessons” after losing access to 50TB of data"
+    "PBS station learned “important lessons” after losing access to 50TB of data",
+    "EIC: Earth Science Technology Office"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 3,
       "gaming": 3,
       "tech": 3,
-      "science": 2,
+      "science": 3,
       "music": 3,
       "nepal": 3
     }
