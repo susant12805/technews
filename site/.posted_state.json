@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0e69dad5849833375961dff2903a9ce955779d79b681152e5c149120afd1da00",
-    "83d6579c234aa1f8608bc260fa6238913139002b183d8abeaa16d78f7daa875e",
-    "6befcc288af5aad25ec0cf6a35cdd466bed511e1d935d9dcfb592de05cfa2ec7",
     "62042fa1de3b13000139152f0daedcdff60d7beb84bce4197bae33c27f83e7e1",
     "873fa9a5a2665fcf0176cba56430fddf6cbd905fd4537c7b036e075c733a35f7",
     "9ec91eb6bc839ef4e85da8954143c3e5bf9ed1c96011e201752157f4a6d314ba",
@@ -4999,12 +4996,12 @@
     "a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065",
     "5e63ddd64ea6a6dd7f0b0cce0c5fe1528e939dd0c5f16abce64695bad99ef745",
     "2af6da72d3be3e6f703eafdefa864657639014b17b332c00cb79fdfdf50d566b",
-    "de97530dfb0dbe39cd670d796412731830e732290eeac44af59a8f908c23e788"
+    "de97530dfb0dbe39cd670d796412731830e732290eeac44af59a8f908c23e788",
+    "f7fd2ec7333980750c40c0af6ecf78bfcfd24f339316631b35a20cac826ed717",
+    "6cb8e9d41b972114b308576c4a18aedb683122f4d643931fa5fe879d87b7517d",
+    "d93d71698ec60b6ee6b8f919e4cf491425879755a880ab9c7e462775014ab540"
   ],
   "titles": [
-    "Explosive volcano may have caused ancient AMOC shutdown",
-    "PerfectTed is making AI everyone’s advantage",
-    "How Trump's tariffs are reshaping the Irish whiskey sales market",
     "Nepal’s peacekeepers’ death toll reaches 78 after four soldiers killed in Syria",
     "Jimmy Kimmel Thanks Trump for ABC Show Renewal: ‘Without You, I Would Be at Home Enjoying My Life’",
     "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
@@ -5301,20 +5298,23 @@
     "Nepal, Syria seek UN probe into strike on Nepali peacekeepers",
     "Naruto Officially Returns With New Manga Release In 2027",
     "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
-    "Anthropic is becoming one of the greatest threats to scientific freedom"
+    "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "Nepal urges Syria to cooperate in UN-led investigation",
+    "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
+    "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 15,
-      "gaming": 15,
+      "entertainment": 16,
+      "gaming": 16,
       "tech": 9,
       "science": 6,
       "music": 13,
-      "nepal": 15
+      "nepal": 16
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 150
+    "calls": 151
   }
 }
