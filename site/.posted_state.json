@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c557f9efe51158772d7c33d9f0a0073ddb8169350175d14b2dd93e1efe5ae126",
     "c69551d7fd4e208e3654c1f8d5dd63e13289304a90d1fa013d984e847574048b",
     "7a855a768ae00d4f14be3cae4af2471b5f1fba58eef65542371ab380f5d73f2e",
     "cd011d3acc716c85c849d5f05d9cd2f38e50980b6e71ff4fa34a65c428a014bd",
@@ -4999,7 +4998,8 @@
     "c3fb19964abda8a78bcf405178570d05a57bd5800e2bd28861c89eb153720725",
     "1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e",
     "e0f78de9278684abd25d00720a2e7600867e628d1e89904dae63b6e6a782c7bd",
-    "c4b8f14adde04738348cd83b08febbcf89ee9b0383bd3c9d024396c885940a4e"
+    "c4b8f14adde04738348cd83b08febbcf89ee9b0383bd3c9d024396c885940a4e",
+    "5d480eadbbeddd86bd6548a53d1d6c9c1e412fe504b64e8976bc609dbbdf54e4"
   ],
   "titles": [
     "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 84
+    "calls": 85
   }
 }
