@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a375849f9e9dde378183da6109d906c48707f84255c239c5a9085857d7e80466",
-    "4d1f2f9d30bd79b91c974bf71263e8df92e34431bf7176775451b1fa489dd84e",
-    "81c361bd8be7f6f2b61b07382a57b02773181d84260e7bb0c2591c4b8b35f05d",
-    "b36a3e58dc23c1cec14c2fa2436f926eb32f6aed2b0c2ff29f43c3e6bfc224b0",
     "de152c50eb3fe3f5e0c3448b117d8bdf3c2f58878e0cb457f1dc8b1132d2b3e0",
     "80b27bc8a8a7251d4ca65c2399b567eacb5fbe735dd8f7c3453ed4080dab2df9",
     "679e4bcc40aad5e53e4d69dfd3e87080e787cf4db3ab8a0a5b7c71d5f3d7ec48",
@@ -4999,13 +4995,13 @@
     "ded90c072072fd764eaa1fc4c7a363d0765bdea6d7edd14eb289e7a83877c14f",
     "f3dd0dcda63504531fd367709f68d799221619e2c3315a51332236b56204a01d",
     "366e647eb4ad9d878e2117e85b663130a98de33c8488b3ce8bf99344ef8da8db",
-    "69815555705a7e74ede445a1eea15628972b34a1e332e8c5ef304284561aa846"
+    "69815555705a7e74ede445a1eea15628972b34a1e332e8c5ef304284561aa846",
+    "87467b15a7c786c85f3d855ec02229454ed2cdd4eb2a70538d9f49da4427d1ef",
+    "3715fb472d01c08dd8c5d5e409bc147d9d375f2d9ad784cd83e047c7de054409",
+    "9221ae2c3c768e942d4d7c093ddac1b930c09abb1dc24bbc964b367abcd183bd",
+    "c3fb19964abda8a78bcf405178570d05a57bd5800e2bd28861c89eb153720725"
   ],
   "titles": [
-    "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
-    "Isa Briones, Chris Perfetti, Susannah Flood to Star in ‘Gloria’ on Broadway",
-    "Two arrested over alleged cryptocurrency transactions worth Rs 145.99 million",
-    "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
     "Tattoo parlor locations and options in GTA 6",
     "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
     "This week’s new questions",
@@ -5301,20 +5297,24 @@
     "Nepal should lead global peace efforts: President Paudel",
     "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
     "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)",
-    "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order"
+    "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
+    "PM Shah holds telephonic conversation with UN Secretary-General about death of Nepali peacekeepers",
+    "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
+    "Chinese premiere of Dune: Part Three cancelled",
+    "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 8,
-      "gaming": 8,
+      "entertainment": 9,
+      "gaming": 9,
       "tech": 5,
       "science": 6,
-      "music": 8,
-      "nepal": 8
+      "music": 9,
+      "nepal": 9
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 80
+    "calls": 81
   }
 }
