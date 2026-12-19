@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f42a61d2e5988b74671b965f9c3fbc239deba8bc24edbd72a5612cde2765a165",
     "f32192fe608296d2fe71a2c64b860d151251c4284665f1a0a82d1639275176a5",
     "2836d2eb420d8f5a7100d15d102a595bde4e6f5316db5de8667ad2cab96e3a04",
     "b594a07a6dff7d2df0e261d63a2689d064f85693cd9a15937ac5ca847e5bb568",
@@ -4999,7 +4998,8 @@
     "811480119eea72ff737ced3e49a4c1ceb5c848ca354706f060f00a939b7420cc",
     "5259b2f72bd3db7b5372c26e393e9becb2e182aea31c9ed5035d3c1b64bf6e23",
     "5104062475481f62b16ca3cd2eec1ea2e076beaf00ae76382b46f2140c144496",
-    "94e931d624d51f3b9a2ad6ac58a79ce11bda51632f37a4e97152fec3de4becee"
+    "94e931d624d51f3b9a2ad6ac58a79ce11bda51632f37a4e97152fec3de4becee",
+    "27e7ee67d165c6e8c8f1e00ec3dd63cc5e7144c0c056085945417c998864b2e8"
   ],
   "titles": [
     "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 62
+    "calls": 63
   }
 }
