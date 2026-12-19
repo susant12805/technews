@@ -1,11 +1,5 @@
 {
   "seen": [
-    "0a21c9c08ca7a2be44bd0039e5afba1cef347e07b51008c09a374e776baa87ad",
-    "731707b9a398e77ef103b873408757850738891ef1390554ffdb22761bf8ec52",
-    "866c0e108fe17e9235fef70046ffd3b2c2ff7c6ee1625d081f543c4d5aba68ba",
-    "a5fa209b849453edeba47a79f44fad45948123ff99d1fe05a8cff700f270f06e",
-    "f6f6e1fca5807d643f76f46b5bd4401200b17eb751e6860d6081d8ea54873bd9",
-    "829eedf9260ce8c8436186259176cd7e74034edd27c57363efde219e068a2b7b",
     "160c5a7d6418cfbf161c888bc6a76d76a0ff9f210248431942440d10955db16e",
     "37f9dc7d072a1114414b5cf06fd5a940b899b6520976f389e50ea91fad390338",
     "d94ed2518c62e2d5b2848c6c1475f17dd5f0744483f5ed0aaf2126c1feb96d07",
@@ -4999,15 +4993,15 @@
     "c0b5ee9963400281b6aedb97348931c72815db968e4d3568bfebb487de17192c",
     "500083849b9770baf93ca010dd033cb8360311ab003d9bf4d77533bbfb0f889c",
     "08aada128004cb6869168ece8272ee6cb66acc3d9b7d028dc519df17265ac59f",
-    "32e5e24fa3a674e550fd94a8b8e0c109ef12eb79e34cd74d976ccaa8db51df77"
+    "32e5e24fa3a674e550fd94a8b8e0c109ef12eb79e34cd74d976ccaa8db51df77",
+    "ad1e8f289ade54deb95f9a5a2cbb08b1485e1ec506e82b21b84c25b6b50c9581",
+    "58ad4d17fe917d0b90c6625376b8b4577740b0934942d69743bb90c702ee28d7",
+    "a6e5a764e5dc6f4a235d5d4dbebae3e57ecc7f450ebd4b5b9fadad5d27fcd3fe",
+    "ded2e95d6648c75a9bd0a0e41ca1b966d65e682a2798c70091291a2b3199b95e",
+    "f0fc7e3dd2a16d8298b314d507e90701ffcae25452d8d5c02bd3aca5787b841d",
+    "2965517a7445e259086ad037fa8a3e23b84a6ca0725688d244301244822f541a"
   ],
   "titles": [
-    "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut",
-    "Allstate has been attacked almost continuously by AI tools",
-    "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-    "Jimmy Kimmel Live Renewed for Another Year, With Cuts",
-    "Government raises raw milk purchase price to Rs72 per litre",
-    "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
     "Google to pay record $1bn over 'pushing' AI tools on children and schools",
     "Google launches Titanium, its first dedicated frontier cyber model",
     "Burnham to unveil 10-year plan to 'put power back into people's hands'",
@@ -5301,20 +5295,26 @@
     "Muse Glimmer 1.5",
     "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
     "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
-    "Bangladeshi parliamentary delegation pays courtesy call on Speaker Aryal"
+    "Bangladeshi parliamentary delegation pays courtesy call on Speaker Aryal",
+    "‘Emily In Paris’ Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report",
+    "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
+    "ChatGPT’s Skydive voice control is now on Windows",
+    "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
+    "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+    "Kathmandu authorities urge drivers to stop unnecessary honking"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 1,
-      "gaming": 1,
-      "tech": 1,
-      "science": 1,
-      "music": 1,
-      "nepal": 1
+      "entertainment": 2,
+      "gaming": 2,
+      "tech": 2,
+      "science": 2,
+      "music": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 10
+    "calls": 11
   }
 }
