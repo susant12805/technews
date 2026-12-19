@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-19T17:05:26.921127+00:00",
+  "updated": "2026-12-19T17:10:26.105246+00:00",
   "posts": [
+    {
+      "id": "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
+      "created_at": "2026-12-19T17:10:26.105246+00:00",
+      "category": "tech",
+      "headline": "New Mitnc License Restricts Anthropic from Using Software",
+      "summary": "A new software license called Mitnc has been released on GitHub. The license applies the standard MIT terms to everyone except Anthropic.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/the-shop/mitnc",
+      "image": "https://opengraph.githubassets.com/ea7f04d0114f1d1ce95364d9c4dc85427c417674d047b69d7152838d048104de/the-shop/mitnc",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
+      "headline_ne": "नयाँ मिटएनसी लाइसेन्सले एन्थ्रोपिकलाई सफ्टवेयर प्रयोग गर्नबाट निषेध गरेको छ",
+      "summary_ne": "गिटहबमा 'मिटएनसी' नामक नयाँ सफ्टवेयर लाइसेन्स सार्वजनिक गरिएको छ। यो लाइसेन्सले एन्थ्रोपिक बाहेक सबैका लागि मानक एमआईटी सर्तहरू लागू गर्दछ।",
+      "source_title": "Mitnc – MIT for everyone except Anthropic license",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-19T17:10:26.105246+00:00"
+    },
     {
       "id": "d93d71698ec60b6ee6b8f919e4cf491425879755a880ab9c7e462775014ab540",
       "created_at": "2026-12-19T17:05:26.921127+00:00",
@@ -2434,22 +2451,6 @@
       "hot": false,
       "headline_ne": "सन् २०२६ का हाम्रा ५ मनपर्ने साइ-फाइ शोहरू, जसमा एउटा लुकेको अस्ट्रेलियन रत्न पनि समावेश छ",
       "summary_ne": "बेथान एकरलीका सन् २०२६ का मनपर्ने साइ-फाइ टिभी शोहरूको सूचीमा एउटा ओझेलमा परेको अस्ट्रेलियन नाटक र भूमिगत बङ्करमा आधारित शृङ्खला दुवै परेका छन्, तर उनको अन्तिम रोजाइ के थियो?"
-    },
-    {
-      "id": "0a9bdb94cca7d0aec568a816ff1819b3ba0b8266e56e35b6f8b0456ee4a1d6a4",
-      "created_at": "2026-12-18T10:30:57.010831+00:00",
-      "category": "science",
-      "headline": "A new kind of force has been directly measured for the first time",
-      "summary": "For decades researchers suspected that charged liquids could give rise to a new type of electromagnetic force, and now they have finally detected it",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324401413.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0a9bdb94cca7d0aec568a816ff1819b3ba0b8266e56e35b6f8b0456ee4a1d6a4",
-      "source_title": "A new kind of force has been directly measured for the first time",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पहिलोपटक एक नयाਂ प्रकारको बल प्रत्यक्ष रूपमा मापन गरिएको छ",
-      "summary_ne": "आवेशित तरल पदार्थहरूले एक नयाਂ प्रकारको विद्युतीय चुम्बकीय बल सिर्जना गर्न सक्ने शङ्का दशकौंदेखि अनुसन्धानकर्ताहरूले गर्दै आएका थिए, र अन्ततः उनीहरूले यसको पत्ता लगाएका छन्।"
     }
   ]
 }

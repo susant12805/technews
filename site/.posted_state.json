@@ -1,6 +1,5 @@
 {
   "seen": [
-    "62042fa1de3b13000139152f0daedcdff60d7beb84bce4197bae33c27f83e7e1",
     "873fa9a5a2665fcf0176cba56430fddf6cbd905fd4537c7b036e075c733a35f7",
     "9ec91eb6bc839ef4e85da8954143c3e5bf9ed1c96011e201752157f4a6d314ba",
     "4b3b78bd29bf4a8a7604a5f0465eb1868f3a526e6ee9ccceea4665cabcef13dc",
@@ -4999,10 +4998,10 @@
     "de97530dfb0dbe39cd670d796412731830e732290eeac44af59a8f908c23e788",
     "f7fd2ec7333980750c40c0af6ecf78bfcfd24f339316631b35a20cac826ed717",
     "6cb8e9d41b972114b308576c4a18aedb683122f4d643931fa5fe879d87b7517d",
-    "d93d71698ec60b6ee6b8f919e4cf491425879755a880ab9c7e462775014ab540"
+    "d93d71698ec60b6ee6b8f919e4cf491425879755a880ab9c7e462775014ab540",
+    "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8"
   ],
   "titles": [
-    "Nepal’s peacekeepers’ death toll reaches 78 after four soldiers killed in Syria",
     "Jimmy Kimmel Thanks Trump for ABC Show Renewal: ‘Without You, I Would Be at Home Enjoying My Life’",
     "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
     "These 10 charts show what changed in AI in 2026",
@@ -5301,13 +5300,14 @@
     "Anthropic is becoming one of the greatest threats to scientific freedom",
     "Nepal urges Syria to cooperate in UN-led investigation",
     "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
-    "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal"
+    "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+    "Mitnc – MIT for everyone except Anthropic license"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 16,
       "gaming": 16,
-      "tech": 9,
+      "tech": 10,
       "science": 6,
       "music": 13,
       "nepal": 16
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 151
+    "calls": 152
   }
 }
