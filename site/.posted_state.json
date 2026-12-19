@@ -1,9 +1,5 @@
 {
   "seen": [
-    "1bf9e53c9b93f322b67bad44dd7bc503da25fa0b309912472e2140cbda9f45aa",
-    "4f4a14ce32591f0ac6c4e9edaba73fc7949dca762c118b558bbae5eaa0172dc5",
-    "adb57ec5418ab79979c5606fe4af777f11c10a0ef49362052555e3adbb27e153",
-    "97ca317b211b77f01799b5ef04d694948dae9af97fd17bc52a2bfa7ff2b6b90a",
     "73a4fb4a8abcb7f31b92946d496cf953e73bb919594074490d3ecf1c7b817558",
     "88eddf976d2276338fbaa740be6401aff8a6258538e4d446d0872cd5e12c0fbd",
     "634b84fb2918497830014a80ae03713d7883ee35bd4eed347a34a4349187fef1",
@@ -4999,12 +4995,13 @@
     "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
     "dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd",
     "bb07ac3fc64ecc6c2efb9cc58c282deda9fd17f71b62209eeba7073c2dd5bf22",
-    "888599b02907f615728026d9b7c7c86156b73807a06f537436b95f2ad0fcbad9"
+    "888599b02907f615728026d9b7c7c86156b73807a06f537436b95f2ad0fcbad9",
+    "a4552d725079443a263524caf8866d58f8aa69322a0240e14c14d3b89fb947d2",
+    "88186ed6f3d0aee625105e9cf028d7e4d36015ec87fe73c5746ca154a509e8eb",
+    "a68c06cade1dc4123e8819fb7fc30369fc5d4df952f71eadd43e9aff33d3347a",
+    "83da261d37b7c78c64bd3978c6bfbabbdf12ca4326ecfd36892063dcc884cd13"
   ],
   "titles": [
-    "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "Open models had a moment this year: Here's what you need to know about them.",
-    "Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
     "Four newly appointed Ambassadors take oath",
     "WoW: Forever's Permadeath Mode Gets a Release Date",
     "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
@@ -5301,21 +5298,24 @@
     "Security Council members urge probe into deaths of four Nepali peacekeepers",
     "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
     "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
+    "Nepal requests India for arms, ammunition and combat vehicles",
+    "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 18,
-      "gaming": 18,
+      "entertainment": 19,
+      "gaming": 19,
       "tech": 12,
       "science": 6,
       "music": 14,
-      "nepal": 18,
+      "nepal": 19,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 180
+    "calls": 181
   }
 }
