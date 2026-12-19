@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9ec91eb6bc839ef4e85da8954143c3e5bf9ed1c96011e201752157f4a6d314ba",
     "4b3b78bd29bf4a8a7604a5f0465eb1868f3a526e6ee9ccceea4665cabcef13dc",
     "d61c5c98da7f9af65d7af8a20ae59d652f6eae1ce39350714ca8cfd6da187b80",
     "fd3d7f01dd9c7c7572947c32d09b82392d511511ab7c8466d98ab99436bbdf0e",
@@ -4999,10 +4998,10 @@
     "6cb8e9d41b972114b308576c4a18aedb683122f4d643931fa5fe879d87b7517d",
     "d93d71698ec60b6ee6b8f919e4cf491425879755a880ab9c7e462775014ab540",
     "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
-    "af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024"
+    "af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
+    "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66"
   ],
   "titles": [
-    "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
     "These 10 charts show what changed in AI in 2026",
     "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
     "Nepal-South Korea",
@@ -5301,13 +5300,14 @@
     "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
     "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
     "Mitnc – MIT for everyone except Anthropic license",
-    "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice"
+    "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
+    "Former employees say OpenAI and Anthropic prioritized winning over safety"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 16,
       "gaming": 16,
-      "tech": 10,
+      "tech": 11,
       "science": 6,
       "music": 14,
       "nepal": 16
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 153
+    "calls": 154
   }
 }

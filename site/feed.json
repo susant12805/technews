@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-19T17:15:58.631148+00:00",
+  "updated": "2026-12-19T17:25:43.958462+00:00",
   "posts": [
+    {
+      "id": "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
+      "created_at": "2026-12-19T17:25:43.958462+00:00",
+      "category": "tech",
+      "headline": "Former Employees Claim OpenAI and Anthropic Prioritized Winning Over Safety",
+      "summary": "Former employees state that artificial intelligence companies OpenAI and Anthropic prioritized winning over safety. The report highlights concerns regarding the development practices of major AI firms.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
+      "headline_ne": "ओपनएआई र एन्थ्रोपिकले सुरक्षाभन्दा जितलाई प्राथमिकता दिएको पूर्वकर्मचारीहरूको दाबी",
+      "summary_ne": "पूर्वकर्मचारीहरूका अनुसार कृत्रिम बौद्धिकता कम्पनीहरू ओपनएआई र एन्थ्रोपिकले सुरक्षाभन्दा जितलाई प्राथमिकता दिएका थिए। यो रिपोर्टले प्रमुख एआई फर्महरूको विकास अभ्यासहरूमाथि चिन्ता व्यक्त गरेको छ।",
+      "source_title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-19T17:25:43.958462+00:00"
+    },
     {
       "id": "af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
       "created_at": "2026-12-19T17:15:58.631148+00:00",
@@ -1653,10 +1670,11 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
       "post_url": "https://tech.susantgyawali.com.np/?slug=280f9e69dd10cc38d7b904ab882247ec0edfa115197b0ec7f6b7d761c2d7efe9",
       "source_title": "Space Station Festivities",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "अन्तरिक्ष स्टेसनमा उत्सव",
-      "summary_ne": "नासाका अन्तरिक्षयात्रीहरू जेसिका वाट्किन्स र लुक डेलेनी, सीसा (क्यानाडाली अन्तरिक्ष निकाय) का अन्तरिक्षयात्री जोशुआ कुट्रिक र नासाका अन्तरिक्षयात्री अनिल मेननले सन् २०२६ डिसेम्बर १४ मा अन्तर्राष्ट्रिय अन्तरिक्ष स्टेसनको युनिटी मोड्युलमा पर्वको अवसरमा तस्बिर खिचाएका छन्। तस्बिर साभार: नासा"
+      "summary_ne": "नासाका अन्तरिक्षयात्रीहरू जेसिका वाट्किन्स र लुक डेलेनी, सीसा (क्यानाडाली अन्तरिक्ष निकाय) का अन्तरिक्षयात्री जोशुआ कुट्रिक र नासाका अन्तरिक्षयात्री अनिल मेननले सन् २०२६ डिसेम्बर १४ मा अन्तर्राष्ट्रिय अन्तरिक्ष स्टेसनको युनिटी मोड्युलमा पर्वको अवसरमा तस्बिर खिचाएका छन्। तस्बिर साभार: नासा",
+      "hot_since": "2026-12-19T17:25:20.408270+00:00"
     },
     {
       "id": "2bdd30e207dadcda098f425294203e34a8004c272ccb437471a884971b5746e0",
@@ -2432,23 +2450,6 @@
       "hot_since": "2026-12-18T11:05:33.123389+00:00",
       "headline_ne": "स्ट्रिमिंग रेटिङ: 'द हन्टिङ वाइभ्स' फेरि शीर्ष स्थानमा",
       "summary_ne": "'्रम' को छ सातादेखिको लगातार विजयको शृङ्खला डिसेम्बरको पहिलो सातामा आएर अन्त्य भएको छ।"
-    },
-    {
-      "id": "a54cfefe7baf007493f0a60419baacd7d098168bf8d3726adfbb3a66e480612a",
-      "created_at": "2026-12-18T11:05:33.060102+00:00",
-      "category": "nepal",
-      "headline": "Nepal defeat Namibia by eight runs to become champions",
-      "summary": "The Rhinos have now not only booked their seats to Namibia and South Africa, but are also the champions of the Playoff with a match in hand.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/sports/2026/12/18/nepal-defeat-namibia-by-eight-runs",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/93617317216670428387854235940833696493240440n1-1797591286.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a54cfefe7baf007493f0a60419baacd7d098168bf8d3726adfbb3a66e480612a",
-      "source_title": "Nepal defeat Namibia by eight runs",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-18T11:05:33.060102+00:00",
-      "headline_ne": "नेपालले नामिबियालाई आठ रनले पराजित गर्दै बन्यो च्याम्पियन",
-      "summary_ne": "राइनोजले अब नामिबिया र दक्षिण अफ्रिकाको यात्रा तय गर्नुका साथै एक खेल बाँकी छँदै प्लेअफको च्याम्पियनसमेत बनेको छ।"
     }
   ]
 }
