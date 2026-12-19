@@ -1,11 +1,5 @@
 {
   "seen": [
-    "3b33b779bfb5bf7bdea3b5a5010c59227153d28a941b473c3c3ad7183ef38ccb",
-    "c4ec751dfdb0cbd1cbe7d07a39dea50be7a156803bf545faa8f529a4966c066f",
-    "d8a1c48d4e52898cc9290d1770914349e935cb6b728f8af7ab21e47a524cdcca",
-    "81c230f26e8e7b9e1bb9a799c7107217017d5928ba7fd78069cb06896fedec48",
-    "5762194d649b70c25753c535474a3bd18e442753edfb1efb9f97a75c802956f4",
-    "58ada1cfb2f9ce9f5882f7c76f6b3ea758618be65a7a662e0543ee92159b86bb",
     "ace6b6732f4a34e3a1c69d9cb27a477905cf5630be35e71f1f9603fbda19e5f8",
     "3cdbce69301193d32e28723fffecebb87e108c1dc15debeb197bc5d5918b6e51",
     "d2fdc11d0eb5e02527fe616b9925e3a29569e1ffd6fa359ae5887d2326fe9b6c",
@@ -4999,13 +4993,15 @@
     "9d0df99ba8609d1f2f84ee51de3fed805e179b12c977be6db59746eff95f6dbf",
     "5703cf958be954b05083f25da3529686c4644cafdd5033f7023a9d83301b09d1",
     "1e453245026e26d485541027ef8f674fa8b277e2750a7add49ef62c4512a25d6",
-    "ad0a36d5decae8688afdfb2ded15557c5b1518bd3ae87748cc9dc8fa690527d0"
+    "ad0a36d5decae8688afdfb2ded15557c5b1518bd3ae87748cc9dc8fa690527d0",
+    "eb5a13f1ffb35e2d419d08b440af3928891ecab4fbf75d8bafe117912a409803",
+    "724dde71503c8a87a6e8335ed978aa9912a6f1539277272ad1085de6dae122e0",
+    "e4c6923a67b8f9e2b29e0308ad0e576a577b32b2eb1411895608a49643ef80df",
+    "7875db86391ae406f23a143628bc489c9ad6d7571e44f4b40bcf0b18d2baaed1",
+    "57fd5a6b22215c707f084f7c807894e799a93d36ffa789cd1aebcc4e18de1c2c",
+    "04c0c92ec50e3f9080ccc66224b745951e047cacfa8d8d25f8a0effaa86e7a16"
   ],
   "titles": [
-    "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
-    "Best Stocking Stuffers Under $50: Shop Gifts That Will Arrive Before Christmas",
-    "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
-    "Google scraps plan to force schools to allow AI summaries to use search",
     "If an alien civilisation lived on a nearby planet, how could we tell?",
     "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
     "Show HN: I'm 80 and built a wisdom playground with AI",
@@ -5301,20 +5297,24 @@
     "Dhulikhel-Khawa road to remain closed for construction",
     "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
     "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
-    "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video"
+    "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
+    "Nepal improves in ICC ODI rankings",
+    "What we've been playing - \"I liked the talking frogs\"",
+    "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+    "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 10,
-      "gaming": 10,
+      "entertainment": 11,
+      "gaming": 11,
       "tech": 6,
       "science": 6,
-      "music": 10,
-      "nepal": 10
+      "music": 11,
+      "nepal": 11
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 100
+    "calls": 101
   }
 }
