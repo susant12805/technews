@@ -78,7 +78,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=58ad4d17fe917d0b90c6625376b8b4577740b0934942d69743bb90c702ee28d7",
       "source_title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "स्पोटिफाइका पूर्व संगीत प्रमुख जेरेमी इर्लिचले अल्टा म्युजिक ग्रुप, जेनीलाई एकल स्टारडममा पुर्‍याउनेलगायतका विषयमा गरे कुराकानी",
+      "summary_ne": "विगत दुई वर्षमा इन्टरस्कोपमा पनि काम गरेका यो अनुभवी कार्यकारीले ‘अल्टा’मा १९ जना कलाकारको रोस्टर तयार गरेका छन् र एउटा पब्लिशिङ डिभिजन पनि सुरु गरेका छन्।"
     },
     {
       "id": "ad1e8f289ade54deb95f9a5a2cbb08b1485e1ec506e82b21b84c25b6b50c9581",
@@ -225,8 +227,9 @@
       "headline_ne": "ईएफएफले गुगललाई सर्चमा एआई बन्द गर्न दिने सुविधा दिन आग्रह गर्‍यो",
       "summary_ne": "डिजिटल अधिकार समूह ईएफएफले गुगललाई सबै प्रयोगकर्ताहरूलाई सर्चमा एआई फिचरहरू बन्द गर्न अनुमति दिन आह्वान गरेको छ। उक्त संस्थाले गुगल र बिंग दुवैबाट एआई-उत्पादित सारांशहरू हटाउने नि:शुल्क ब्राउजर एक्सटेन्सन पनि सार्वजनिक गरेको छ।",
       "source_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-19T00:50:34.669223+00:00"
     },
     {
       "id": "fe4cbae8cf994029532b2becc9443accb4eb4b0c5fba430f2aae3f5957ae2c39",
