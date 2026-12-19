@@ -1,11 +1,5 @@
 {
   "seen": [
-    "056fa1be8b007179adb80b90d1ac4c47958496298b5db7dd0a8bae4003335278",
-    "b2e297b851d6969d2b018c9b550bd0fefcd03851841e2c4512f79a49d0414d59",
-    "d46a9c04264ec4aebdb82890934b20a6d1fd804b410c22582b5b878d29e379bd",
-    "b9330803fb323c5de25474c35f4dc30e89b1893d01590ec84409fe97f56fa8bc",
-    "37317d75b1dc896740b5823e17e05b1974ae74b3c2db606a9bfb3413a80975f6",
-    "02aec8b53abe4b2322f6e84cf3beb16ab4a8484d81fea958fd4b652c70698d3b",
     "bdd2d3c2f2f80acfdfe7804235d14b3406681365acc6a2f9f0d786fb502afb36",
     "1617da4041a36ee684f25d75f9c1afa06f289190a9a3bc2b59a6d022b2dfa11d",
     "7dff61bc444051e3ea59dd703a3352a523ab176a792002cde5d64fdde18c8791",
@@ -4999,14 +4993,15 @@
     "0c2e43ea2ed2cc76345545b517d58a528aea6b0bc4987dc6f8d15e3455ee9ccc",
     "86b57ea83d71b75fe91c4713cbab686a21d920560c8179c4183fe653835c571a",
     "154755f1a7fcde5a35d4ecd0c8d1ac0aa1271df5f4eb5e943998e632b22fb317",
-    "63b195ec733b9c8ce813e5cd65fc14b77551458a53f2591ba76d5a1504b151b5"
+    "63b195ec733b9c8ce813e5cd65fc14b77551458a53f2591ba76d5a1504b151b5",
+    "c768861ae57565706307d8836476d06574bc5d3dad46a20299a6e5f2712989d0",
+    "d1b3863142ab32808ce67c100ba5228920dc73d9789e50efdc4fd966f62b9227",
+    "a062488918b340ece8a3e99bc0356ec78c8fd9e79b8484b92235ced4c9d911a0",
+    "65d594303af7c7741a7718b41dbdb37de214b6c51e76531ad442fd78877e5940",
+    "ff184182c7d64d5a9925f479c8d5ca0c99ce27a1c00c1a0b378b8c425aeed484",
+    "459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74"
   ],
   "titles": [
-    "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
-    "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
-    "Tamiflu may worsen survival among people who are critically ill with flu",
-    "Interest rate vote on knife-edge ahead of decision",
-    "Warner Bros. Sued by Michael Crichton Estate Over ‘ER’ Profits",
     "Gemini Live 1 and Gemini Live Duplex 1",
     "My £83 a year pension forecast was a shock - it's never too late to start saving",
     "Mahakali Corridor construction yet to gather momentum",
@@ -5301,20 +5296,25 @@
     "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
     "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
     "PBS station learned “important lessons” after losing access to 50TB of data",
-    "EIC: Earth Science Technology Office"
+    "EIC: Earth Science Technology Office",
+    "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+    "Partly cloudy conditions expected in three provinces",
+    "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
+    "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
+    "FTC and DOJ say that reverse acquihires need to go through antitrust review"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 3,
-      "gaming": 3,
-      "tech": 3,
+      "entertainment": 4,
+      "gaming": 4,
+      "tech": 4,
       "science": 3,
-      "music": 3,
-      "nepal": 3
+      "music": 4,
+      "nepal": 4
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 30
+    "calls": 31
   }
 }
