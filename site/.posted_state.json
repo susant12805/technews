@@ -1,10 +1,5 @@
 {
   "seen": [
-    "77bb2a391de8856fd4e565f144b5e4ea88ba0b252b6ff6fcbb340363acbc476b",
-    "6cd1c827e41617db4f8cb1672528a3ec3854a5c8c8fee0796abf5bf3d4f38706",
-    "10b8883bd3eb23a11f127784b6bbb72b4b1fed44e1380839436662ced7ddd476",
-    "13f5ca7e8ee84f2635e58a8fbc213bca931c1df998d99f1ab855714c83015b21",
-    "7a270544353a8f78afa6ecb26c6fd30908c06d8c7efd9eef7dfa64c2f9dda984",
     "d1d50e5e4aa1c30a933c2f90517ba7866e06ee8a0cd0334dd98168590ce7b4cf",
     "c0a1b8da853d06c6b5d0d98db7d0a34597c3ef63a1411201b3f4f750611d589c",
     "3c4b808791fec0bf1ec8cc9ce78d02e503028d8458aedd79d17bb990187d78e8",
@@ -4999,13 +4994,14 @@
     "3a13c726594b47fffc8ca6765a25ad450af4905779ad2d62e3a23b1d9541e01e",
     "1065216e5c453cb9efd8661adabc9b1b1b3b4b2acc19d62d4eda6f1ae2f26e71",
     "1e9636a221def8ba50ff057d3a4b36bff46ab03a918dbd5336895d855927f305",
-    "2921ef2dc02d9129b7d5c74a105b4fb222c1308f3729885e9d225ddad3f2fb7f"
+    "2921ef2dc02d9129b7d5c74a105b4fb222c1308f3729885e9d225ddad3f2fb7f",
+    "5115c26cc9b7189b47760afebc32b244d7ab82ba99720717b8dc0ef2369b224f",
+    "f90f1e3c0ca42117f1be13b6fe389de23ebf8126eec21cf535806751409cd5a0",
+    "f9c4d423470815951bdfb302de66ed091b840334e1cda147e8d9f68169ea3644",
+    "a18056ca46e47de905aecf4e4c2f87b88eff8ae75ebe4d19be54e2cec80b20f5",
+    "67ba5d90bdd141d1b2c3b773dfc92bb40e14c46cfbf7c55da17fcc962378f9d1"
   ],
   "titles": [
-    "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
-    "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-    "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
-    "Let’s look back at the year’s best and weirdest science stories",
     "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
     "Isa Briones, Chris Perfetti, Susannah Flood to Star in ‘Gloria’ on Broadway",
     "Two arrested over alleged cryptocurrency transactions worth Rs 145.99 million",
@@ -5301,20 +5297,24 @@
     "Dragon boat race begins in Pokhara today",
     "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
     "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
-    "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now"
+    "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
+    "Nepal should lead global peace efforts: President Paudel",
+    "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
+    "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)",
+    "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 7,
-      "gaming": 7,
+      "entertainment": 8,
+      "gaming": 8,
       "tech": 5,
       "science": 6,
-      "music": 7,
-      "nepal": 7
+      "music": 8,
+      "nepal": 8
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 70
+    "calls": 71
   }
 }
