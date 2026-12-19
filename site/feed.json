@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-19T19:50:36.519669+00:00",
+  "updated": "2026-12-19T20:10:31.915293+00:00",
   "posts": [
+    {
+      "id": "dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd",
+      "created_at": "2026-12-19T20:10:31.915293+00:00",
+      "category": "ai",
+      "headline": "Anthropic Acknowledges Safety Approach Will Be Unpopular",
+      "summary": "Anthropic has stated that it expects its approach to restricting AI research to be unpopular. The company addressed questions regarding whether these measures are for safety or to impact competitors.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd",
+      "headline_ne": "एन्थ्रविकको सुरक्षा दृष्टिकोण अलोकप्रिय हुने अपेक्षा",
+      "summary_ne": "एन्थ्रविकले कृत्रिम बौद्धिकता अनुसन्धान सीमित गर्ने आफ्नो दृष्टिकोण अलोकप्रिय हुने अपेक्षा गरिएको बताएको छ। कम्पनीले यी उपायहरू सुरक्षाका लागि हुन् वा प्रतिस्पर्धीहरूलाई असर पार्नका लागि भन्ने प्रश्नहरूको जवाफ दिएको छ।",
+      "source_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
       "created_at": "2026-12-19T19:50:36.519669+00:00",
@@ -2440,22 +2456,6 @@
       "hot": false,
       "headline_ne": "क्रुसेडर किंग्स स्टुडियोले आफ्ना कर्मचारीहरूका लागि कृत्रिम बौद्धिकता (AI) को प्रयोग अनिवार्य गरेको रिपोर्ट",
       "summary_ne": "एक भित्री रिपोर्टअनुसार, प्याराडक्स इन्टरएक्टिभले आफ्ना कर्मचारीहरूलाई आर्टिफिसियल इन्टेलिजेन्स (AI) प्रयोग गर्नबाट छाड्ने सुविधा दिन अब बन्द गरेको छ।"
-    },
-    {
-      "id": "f26a71434c41fabf93768c101530ecfe293f45efe978efa1049266ec08d2a682",
-      "created_at": "2026-12-18T12:15:51.357793+00:00",
-      "category": "entertainment",
-      "headline": "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
-      "summary": "Quentin Tarantino has shared the first behind-the-scenes rehearsal footage from his upcoming West End play “The Popinjay Cavalier.” Starring Sacha Baron Cohen in the title role, the swashbuckling comedy is set in 1830s Europe and described as “a sweeping celebration of theatre…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/theater/global/quentin-tarantino-sacha-baron-cohen-popinjay-cavalier-1236978702/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Popinjay-Cavalier-Cast-Photo.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f26a71434c41fabf93768c101530ecfe293f45efe978efa1049266ec08d2a682",
-      "source_title": "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "क्भेन्टिन टारेन्टिनो र साचा बारोन कोहेन ‘द पपिन्जे क्याभेलियर’ को रिहर्सल फुटेजमा कम्पनी पोट्रेटका लागि देखिए",
-      "summary_ne": "क्भेन्टिन टारेन्टिनोले आफ्नो आगामी वेस्ट एन्ड नाटक ‘द पपिन्जे क्याभेलियर’ को पहिलो ब्यान्ड-द-सिन रिहर्सल फुटेज सार्वजनिक गरेका छन्। साचा बारोन कोहेनको मुख्य भूमिका रहेको यो तरबारबाजीयुक्त कमेडी १८३० को दशकको युरोपमा आधारित छ र यसलाई \"रंगमञ्चको एक बृहत् उत्सव…\" भनेर वर्णन गरिएको छ।"
     }
   ]
 }

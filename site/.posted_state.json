@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c12d8d75a8c709b432ea8dcb94ebffb961e303e5ceca1268bf2b54466b12d0dd",
     "63b3d823c912e07cb120b94f66ce0029559c269c05f242869f757b7df2df3731",
     "a0a17f5f2f38e5f62cf828f45036d96ff228bee73eadfc10d76da012aa97f775",
     "1bf9e53c9b93f322b67bad44dd7bc503da25fa0b309912472e2140cbda9f45aa",
@@ -4999,10 +4998,10 @@
     "3d049a9df60ea992bfa2217854cb8ba26a5ac79be9477585a283de1f581887c8",
     "56d34c9c75c68f972b37546f7e588517054fb87dcb3eb9d20ac2bd66116febb9",
     "a7d439b41b1bdf3c40a9783549a0c950068cf98cb2e9882bf09e0f8eb14653d7",
-    "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b"
+    "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+    "dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd"
   ],
   "titles": [
-    "Google is limiting Search results for users who aren’t signed in",
     "TikTok fined €1.9bn and told to stop 'addictive features'",
     "Open models had a moment this year: Here's what you need to know about them.",
     "Denis Villeneuve Says Robert Pattinson Will Bring “Inner Darkness And Ambiguity” To James Bond",
@@ -5301,7 +5300,8 @@
     "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
     "Security Council members urge probe into deaths of four Nepali peacekeepers",
     "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
-    "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
+    "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
   ],
   "daily": {
     "2026-12-19": {
@@ -5310,11 +5310,12 @@
       "tech": 12,
       "science": 6,
       "music": 14,
-      "nepal": 18
+      "nepal": 18,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 176
+    "calls": 177
   }
 }
