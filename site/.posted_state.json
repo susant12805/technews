@@ -1,9 +1,5 @@
 {
   "seen": [
-    "ab8aa3015f9c7a10eb0cdcc27f4167ad8856e62bcb9006d62808ee735180d57a",
-    "9eb7396f448f455ef9906c0a80ec8b198522eb1dbec86d60850d6fd7a7df48f5",
-    "a31c43fc76fa27e571c4a41e276d528124336ea9bba2f146f4c8086fa746ec0b",
-    "56afe1f3602affce2f42f58dbe570f0972e8cd9858d2735344d4984ec0b3bb0d",
     "3b849f5844b9605127a68f678f7f3d00ce6fe3235fe18922f96e3ad74af2cf39",
     "3454aad188ff2fa4d9f42cd421ae45150fb668129de69a8a5082f05231e09e01",
     "06a301303b3f522d5e664c4548a8f9f343c14a117a59ca778a5dd1184b5983fc",
@@ -4999,13 +4995,13 @@
     "3a6125e02eac535271a04f571a16e9c6e7959846f6506359a62e77126131d48d",
     "7130fc2768d7a5fb6ee66d0939afa0599716e2a1eae0f9f4c2137390e57bee32",
     "4412bb3a4c6d6a16555ceff9e49cb62e4ed089c3b2845e933707ac853094fcbb",
-    "8d76e4de44fb72688dc7fff65744bc0f6b7d1e5366f9009c8d7ef65687871e7a"
+    "8d76e4de44fb72688dc7fff65744bc0f6b7d1e5366f9009c8d7ef65687871e7a",
+    "6462281a86ae90a4d4ea133312b15c42640b437a31ad8d3033656a8261018d1d",
+    "578d573fc5aad4328dcf3db8348e9079655dc9d39966ee42eccfd3a3914f35f5",
+    "aaa89ff3fa6c399b6a92af8ac6aa4236e30cf2e4d893d68df315eeadbb0ec5a3",
+    "fd49c3a0a82f3e8117d40d3ed4bd020d9791f173fc845486049ddf28128a9bb3"
   ],
   "titles": [
-    "Mahakali Corridor construction yet to gather momentum",
-    "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
-    "Bungie Veteran Officially Joins New Halo Studio",
-    "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
     "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "Sex Pistols’ Steve Jones Hospitalized With Heart Issues Moments Before Scheduled Show",
@@ -5301,20 +5297,24 @@
     "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
     "FTC and DOJ say that reverse acquihires need to go through antitrust review",
     "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-    "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series"
+    "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
+    "Siddhartha Highway to remain closed for seven hours nightly for a month",
+    "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+    "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
+    "26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 5,
-      "gaming": 4,
+      "gaming": 5,
       "tech": 4,
-      "science": 4,
-      "music": 4,
-      "nepal": 4
+      "science": 5,
+      "music": 5,
+      "nepal": 5
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 40
+    "calls": 41
   }
 }
