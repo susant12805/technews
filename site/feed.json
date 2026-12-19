@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-19T21:50:29.623250+00:00",
+  "updated": "2026-12-19T22:30:40.089635+00:00",
   "posts": [
+    {
+      "id": "2134ee52dfd1c03feb96bae59d95ebbba2e0acd6e829b14048c56ba1c9becfc8",
+      "created_at": "2026-12-19T22:30:40.089635+00:00",
+      "category": "tech",
+      "headline": "1Password to stop using Linux devices after fake job interview led to breach",
+      "summary": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 https://news.ycombinator.com/item?id=50965782",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2134ee52dfd1c03feb96bae59d95ebbba2e0acd6e829b14048c56ba1c9becfc8",
+      "source_title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-19T22:30:40.089635+00:00"
+    },
     {
       "id": "cbdc37b60309a36491b0265777d20bc0ec2cf01ca72b6be6a38766ff16e31678",
       "created_at": "2026-12-19T21:50:29.623250+00:00",
@@ -2440,22 +2455,6 @@
       "source_title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "05e2a9fe362289c57a34a1d4273f93a26e50f99cb84462ec2185beee95b3843c",
-      "created_at": "2026-12-18T13:25:35.887978+00:00",
-      "category": "music",
-      "headline": "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary",
-      "summary": "The film due out on Jan. 11 will trace Wonder's part in helping to make Martin Luther King Jr.'s birthday a national holiday.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/tv-film/stevie-wonder-hulu-making-of-mlk-day-documentary-1236409977/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=05e2a9fe362289c57a34a1d4273f93a26e50f99cb84462ec2185beee95b3843c",
-      "source_title": "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्टीवी वन्डरले ‘स्टीवी वन्डर एन्ड ए ड्रिम: द मेकिङ अफ एमएलके डे’ डकुमेन्ट्रीका लागि हुलुसँग गरे सहकार्य",
-      "summary_ne": "जनवरी ११ मा रिलीज हुने यो चलचित्रले मार्टिन लुथर किङ जुनियरको जन्मदिनलाई राष्ट्रिय पर्व बनाउन वन्डरले खेलेको भूमिकाको बारेमा देखाउनेछ।"
     }
   ]
 }

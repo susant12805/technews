@@ -1,6 +1,5 @@
 {
   "seen": [
-    "0497ee4ffb01c38f0d90e290f01dbbd04fc87363bac67fd43eb15878f26f62e3",
     "cb268dfcb2ffdabc133d69ee29f2a7d3edab069083c25f7f1d095719ebf8d1f6",
     "f000f720da4cec46c568733c5a63cbc0e1afd4cf6cad44506a51f91f5d5120ac",
     "1538b60c307e334b9ab74d2447f695fb72a3770a05d5a361f31fd305919b0729",
@@ -4999,10 +4998,10 @@
     "cbdc37b60309a36491b0265777d20bc0ec2cf01ca72b6be6a38766ff16e31678",
     "db679f147341e51785c741858a431839ab2321513faf114437b4d7ef404631fc",
     "b70a9a530fb50b2e72ee0552dc8ed4b27d1da52660e7557180997a63694713d3",
-    "2c716078fc5cb7c5896bd907a4f4eb677bc8e5446fe702446da63341b1fc9d24"
+    "2c716078fc5cb7c5896bd907a4f4eb677bc8e5446fe702446da63341b1fc9d24",
+    "2134ee52dfd1c03feb96bae59d95ebbba2e0acd6e829b14048c56ba1c9becfc8"
   ],
   "titles": [
-    "A company has been hacked and my data has been stolen - what should I do?",
     "Your Govee smart Christmas lights could have given a hacker your home address",
     "Covid restrictions caused a major flu strain to go extinct",
     "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
@@ -5301,13 +5300,14 @@
     "Strictly Come Dancing crowns its latest winner",
     "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
     "Reconstruction of  BP Highway gains momentum",
-    "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’"
+    "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
+    "1Password to stop using Linux devices after fake job interview led to breach"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 20,
       "gaming": 20,
-      "tech": 12,
+      "tech": 13,
       "science": 6,
       "music": 15,
       "nepal": 20,
