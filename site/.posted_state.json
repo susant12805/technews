@@ -1,10 +1,5 @@
 {
   "seen": [
-    "634b84fb2918497830014a80ae03713d7883ee35bd4eed347a34a4349187fef1",
-    "b51943554021ca599ec64f2d1ff2fd5321b7568a4f6f8a3a3051ad2cc9278975",
-    "4731717bf60999266f07701f0d907b062f8aec311dc818346bfc870f9d53eb2e",
-    "bcd6ca91c523971e1dae73a540aec9673817e2cf42be61aa7e7cf5cffcf4e743",
-    "e7398d2446d88f07c83bc277d526ecb80e4b5c233c2d94247bbd8d2c82174077",
     "4a80089923cdaa703532754b1faba7fd5f1beacc535e70bbdbbe91f97b9a6067",
     "78a83ab7c37e593d6790f0b17e1dc486b152fabeb977b0c06b50cfab534b9805",
     "e8e679ef89a883b32474445a38460a4aaf19f0beeba60d893d718d22d9aee42a",
@@ -4999,13 +4994,14 @@
     "a68c06cade1dc4123e8819fb7fc30369fc5d4df952f71eadd43e9aff33d3347a",
     "83da261d37b7c78c64bd3978c6bfbabbdf12ca4326ecfd36892063dcc884cd13",
     "eea2e5520836a5ecc388f611ead74973268885b2cb27ca5b9f1279001dc6c86f",
-    "44c46fdd7f3d48969fc8fd4073f810af63e3488fcb307257a02d476948d54078"
+    "44c46fdd7f3d48969fc8fd4073f810af63e3488fcb307257a02d476948d54078",
+    "d327b6b9d2acff15d42452b631ab7f040686d59ef73f995e9230c1c0118ac9b2",
+    "0c3f8b3731467d2c4d15265c1f13e613bc3ed6f68bd97d9d9236d43b30900e91",
+    "fc1c3dd785ea2518e32836401fcc686a698efb683647c34d547a50b2e499a2e9",
+    "2a10666254f4007c4aa30f7e7725410c445ce5eb8062573038706d7cf5261c36",
+    "cbdc37b60309a36491b0265777d20bc0ec2cf01ca72b6be6a38766ff16e31678"
   ],
   "titles": [
-    "WoW: Forever's Permadeath Mode Gets a Release Date",
-    "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
-    "What's happening to UK interest rates and what does it mean for mortgages?",
-    "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
     "A company has been hacked and my data has been stolen - what should I do?",
     "Your Govee smart Christmas lights could have given a hacker your home address",
     "Covid restrictions caused a major flu strain to go extinct",
@@ -5301,21 +5297,25 @@
     "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
     "Nepal requests India for arms, ammunition and combat vehicles",
     "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-    "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+    "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "Strictly Come Dancing crowns its latest winner",
+    "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+    "Reconstruction of  BP Highway gains momentum",
+    "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 19,
-      "gaming": 19,
+      "entertainment": 20,
+      "gaming": 20,
       "tech": 12,
       "science": 6,
-      "music": 14,
-      "nepal": 19,
+      "music": 15,
+      "nepal": 20,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 190
+    "calls": 191
   }
 }
