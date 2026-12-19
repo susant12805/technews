@@ -1,12 +1,5 @@
 {
   "seen": [
-    "4a0fd1ab16939d32e0e451af698b3fdf95538b3ee4137cb22fbe5e3643b5577f",
-    "11ae82653d9cabdbce6a01e58f46d9ffa5fbc38b1430166be8f0712b74c84329",
-    "f2c92c12a4492c5c23ef74e7558c5f645de4359d324bd21a07fb05b65e89bec9",
-    "bc75cf5a36c9898d754488a127fb1e5e4920f4e9c6a32ae516e208e31cab8b07",
-    "5d2300852ca2d0b1fc30e4329c525dab4014efb71663b1f882425972c5ad4f4f",
-    "0834003b9a9c3910ead5b3a13c2bca700c985de93af94d3ae31c13165ce66f4c",
-    "85d69edc80416622806a03ae0df7e203abf75f29580236180d17169559f60b7a",
     "d832e4bfa4fb1034ee71711339ac3c00d7bcf2dd63b818c7b48afb71cd53c6c7",
     "96fba965dd9d18069988ec01c07983ba89d1e3784ad810c68cfb7fff13c74ee6",
     "0a21c9c08ca7a2be44bd0039e5afba1cef347e07b51008c09a374e776baa87ad",
@@ -4999,15 +4992,16 @@
     "5a4aabd9d1c060c314d88bd413653228488a79743ca77aca4533379c0831571d",
     "d28fc1877bc1c49fc87a1a3710cd30fb0fb1479f3105b57e1d85cc865799d6b2",
     "1169268bea83ed9d7ca3a0cedb489dda7dc6e5bf1e9fbaabb47d4d0d9c30fc35",
-    "cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84"
+    "cafa28babd98a68fd2cb6f83841fc1d7e16563efa689b10a0551cb830f073b84",
+    "f914907fc20d69a96463015e6282adac5110c73089c7ba4ac697eb3aeaf87ddb",
+    "f1e2cdcf09f6b5c9a460ca126ad4f87b3fcecf1c66757dd8dc0fddb5125b628c",
+    "da1b3dce445ee48366156b88451cf068d320ff5ca04cbf287f9082e7e5008f61",
+    "3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546",
+    "f244e535399f8e0301210fc85bbc91db0a8bbf5691479cfbdb57431893e628a9",
+    "c0b5ee9963400281b6aedb97348931c72815db968e4d3568bfebb487de17192c",
+    "500083849b9770baf93ca010dd033cb8360311ab003d9bf4d77533bbfb0f889c"
   ],
   "titles": [
-    "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-    "Government divides diplomatic missions into four categories",
-    "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-    "State AGs say they don’t need new laws to rein in frontier AI",
-    "The unfolding Jensen Huang scandal: a timeline",
-    "Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary",
     "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut",
     "Allstate has been attacked almost continuously by AI tools",
     "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
@@ -5301,22 +5295,26 @@
     "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
     "Mom sues Google, says Gemini urged teen daughter to run away",
     "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+    "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed",
+    "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+    "Muse Glimmer 1.5",
+    "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+    "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
+    "Bangladeshi parliamentary delegation pays courtesy call on Speaker Aryal"
   ],
   "daily": {
-    "2026-12-18": {
-      "entertainment": 20,
-      "gaming": 20,
-      "tech": 20,
-      "music": 20,
-      "science": 20,
-      "nepal": 20,
-      "business": 10,
-      "ai": 8
+    "2026-12-19": {
+      "entertainment": 1,
+      "gaming": 1,
+      "tech": 1,
+      "science": 1,
+      "music": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-18",
-    "calls": 200
+    "date": "2026-12-19",
+    "calls": 8
   }
 }
