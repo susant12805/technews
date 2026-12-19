@@ -45,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=724dde71503c8a87a6e8335ed978aa9912a6f1539277272ad1085de6dae122e0",
       "source_title": "What we've been playing - \"I liked the talking frogs\"",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "हामीले के खेलिरहेका छौँ - \"मलाई बोल्ने भ्यागुतोहरू मन पर्यो\"",
+      "summary_ne": "नमस्ते र हाम्रो नियमित फिचरमा फेरि स्वागत छ, जहाँ हामी यस हप्ता खेलिरहेका खेलहरूका बारेमा कुराकानी गर्न जम्मा हुन्छौँ। थप पढ्नुहोस्"
     },
     {
       "id": "eb5a13f1ffb35e2d419d08b440af3928891ecab4fbf75d8bafe117912a409803",
@@ -172,10 +174,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=9221ae2c3c768e942d4d7c093ddac1b930c09abb1dc24bbc964b367abcd183bd",
       "source_title": "Chinese premiere of Dune: Part Three cancelled",
-      "trend": 0,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "ड्युन: पार्ट थ्री को चीनमा हुने प्रिमियर रद्द",
-      "summary_ne": "चीनका धेरै सहरका चलचित्र घरहरूले अग्रिम स्क्रिनिङ (प्रदर्शनी) पनि हटाएका छन्।"
+      "summary_ne": "चीनका धेरै सहरका चलचित्र घरहरूले अग्रिम स्क्रिनिङ (प्रदर्शनी) पनि हटाएका छन्।",
+      "hot_since": "2026-12-19T11:25:20.501760+00:00"
     },
     {
       "id": "3715fb472d01c08dd8c5d5e409bc147d9d375f2d9ad784cd83e047c7de054409",
