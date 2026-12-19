@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T17:10:26.105246+00:00",
+  "updated": "2026-12-19T17:15:58.631148+00:00",
   "posts": [
+    {
+      "id": "af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
+      "created_at": "2026-12-19T17:15:58.631148+00:00",
+      "category": "music",
+      "headline": "Lawsuit Alleges Lizzo Copied Big Freedia's Song",
+      "summary": "The singer took the hook, melody and lyrics for \"New Mistakes\" from a signature song by the New Orleans bounce artist, the lawsuit claims. Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice Travis Bland",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/big-freedia-sues-lizzo/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Big-Freedia-and-Lizzo-scaled.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
+      "source_title": "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
       "created_at": "2026-12-19T17:10:26.105246+00:00",
@@ -2435,22 +2449,6 @@
       "hot_since": "2026-12-18T11:05:33.060102+00:00",
       "headline_ne": "नेपालले नामिबियालाई आठ रनले पराजित गर्दै बन्यो च्याम्पियन",
       "summary_ne": "राइनोजले अब नामिबिया र दक्षिण अफ्रिकाको यात्रा तय गर्नुका साथै एक खेल बाँकी छँदै प्लेअफको च्याम्पियनसमेत बनेको छ।"
-    },
-    {
-      "id": "c1fb0acf2b077669eb508634cd2c51cd14e9a17ef33762039691ff0be3997547",
-      "created_at": "2026-12-18T10:30:57.012117+00:00",
-      "category": "science",
-      "headline": "The 5 sci-fi shows we loved most in 2026, including a hidden Australian gem",
-      "summary": "An overlooked Australian drama and a series set in an underground bunker both make the list of Bethan Ackerley’s favourite sci-fi TV shows of 2026, but what was her ultimate pick?",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604632-the-5-sci-fi-shows-we-loved-most-in-2026-including-a-hidden-australian-gem/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI324218429.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c1fb0acf2b077669eb508634cd2c51cd14e9a17ef33762039691ff0be3997547",
-      "source_title": "The 5 sci-fi shows we loved most in 2026, including a hidden Australian gem",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२६ का हाम्रा ५ मनपर्ने साइ-फाइ शोहरू, जसमा एउटा लुकेको अस्ट्रेलियन रत्न पनि समावेश छ",
-      "summary_ne": "बेथान एकरलीका सन् २०२६ का मनपर्ने साइ-फाइ टिभी शोहरूको सूचीमा एउटा ओझेलमा परेको अस्ट्रेलियन नाटक र भूमिगत बङ्करमा आधारित शृङ्खला दुवै परेका छन्, तर उनको अन्तिम रोजाइ के थियो?"
     }
   ]
 }
