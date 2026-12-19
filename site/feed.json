@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-19T15:25:41.633156+00:00",
+  "updated": "2026-12-19T15:50:35.946331+00:00",
   "posts": [
+    {
+      "id": "a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065",
+      "created_at": "2026-12-19T15:50:35.946331+00:00",
+      "category": "entertainment",
+      "headline": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
+      "summary": "Channing Wilroy, the Baltimore native who fell in with another son of the so-called Charm City, John Waters, became a part of Waters’ Dreamlanders acting ensemble and appeared in nine of the director’s classic, early films including Pink Flamingos and Female Trouble, died…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/channing-wilroy-dead-1237254944/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/wilroy-e1797692439431.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065",
+      "source_title": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "7634a1fa52ec35a7ee2ccd1f2874bbc461136c84fa63f7371d5342274a208d44",
+      "created_at": "2026-12-19T15:50:35.940298+00:00",
+      "category": "gaming",
+      "headline": "Naruto Officially Returns With New Manga Release In 2027",
+      "summary": "Masashi Kishimoto also revealed what inspired him to write and draw Naruto again",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/naruto-shadow-rising-2027/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/naruto-shadow-rising-sketch.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7634a1fa52ec35a7ee2ccd1f2874bbc461136c84fa63f7371d5342274a208d44",
+      "source_title": "Naruto Officially Returns With New Manga Release In 2027",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "8b2abedb0af8a5ee1d3ead142892e44e53b1ee5bb43dfaf547e98fbe78f83692",
+      "created_at": "2026-12-19T15:50:35.932249+00:00",
+      "category": "nepal",
+      "headline": "Nepal and Syria Call for UN Investigation into Attack on Peacekeepers",
+      "summary": "Nepal and Syria have jointly requested an independent UN-led investigation into an Israeli strike on a UN peacekeeping position in Syria. The attack resulted in the deaths of four Nepali soldiers and injured 11 others.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/19/580051/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Shisir-Khanal-Nepal-Syria-e1797695255607-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8b2abedb0af8a5ee1d3ead142892e44e53b1ee5bb43dfaf547e98fbe78f83692",
+      "headline_ne": "शान्ति सेनामाथिको आक्रमणको संयुक्त राष्ट्रसंघमार्फत छानबिन गर्न नेपाल र सिरियाको माग",
+      "summary_ne": "सिरियामा संयुक्त राष्ट्रसंघको शान्ति सेनाको पोस्टमा भएको इजरायली आक्रमणमा चार जना नेपाली सैनिकको मृत्यु र ११ जना घाइते भएको घटनाको संयुक्त राष्ट्रसंघको नेतृत्वमा स्वतन्त्र छानबिन गर्न नेपाल र सिरियाले संयुक्त रूपमा माग गरेका छन्।",
+      "source_title": "Nepal, Syria seek UN probe into strike on Nepali peacekeepers",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-19T15:50:35.932249+00:00"
+    },
     {
       "id": "c49c3894b766ea0ba4f47e0454b6bd83f50460f0c081a6c3015a2c5f081f07d0",
       "created_at": "2026-12-19T15:25:41.633156+00:00",
@@ -2409,55 +2454,6 @@
       "hot_since": "2026-12-18T09:50:30.747177+00:00",
       "headline_ne": "नेपाली सेनाद्वारा मृत शान्तिसैनिकहरूको शव स्वदेश फर्काउने प्रक्रिया सुरु",
       "summary_ne": "काठमाडौं: सिरियास्थित संयुक्त राष्ट्रसंघीय शान्ति मिसनको पोस्टमा भएको आक्रमणमा परी ज्यान गुमाएका चार जना नेपाली शान्तिसैनिकको शव स्वदेश फर्काउने प्रक्रिया नेपाली सेनाले सुरु गरेको छ। सैनिक मुख्यालयले शोकाकुल परिवारहरूसँग नजिकबाट समन्वय गरिरहेको र आवश्यक सहयोग प्रदान गरिरहेको जनाएको छ।"
-    },
-    {
-      "id": "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400",
-      "created_at": "2026-12-18T09:46:59.808844+00:00",
-      "category": "tech",
-      "headline": "NoModem Enables LTE on Cheap ESP32-S3 Without Modem Chip",
-      "summary": "A new open-source project called NoModem allows an ESP32-S3 microcontroller to achieve LTE connectivity without requiring a separate modem chip or SIM card. The system leverages the $5 hardware to handle cellular communication directly.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://github.com/jonathanmuller/NoModem",
-      "image": "https://opengraph.githubassets.com/fae0ba2cb846e03e7edd974f792b7246b6ed88030e38ee5ccf7104d3ac6d0c37/jonathanmuller/NoModem",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400",
-      "headline_ne": "मोडिम चिप बिना नै सस्तो ESP32-S3 मा NoModem ले LTE सक्षम बनाउँछ",
-      "summary_ne": "NoModem नामक नयाँ खुला स्रोत परियोजनाले छुट्टै मोडिम चिप वा सिम कार्डको आवश्यकता बिना नै ESP32-S3 माइक्रोकन्ट्रोलरलाई LTE कनेक्टिभिटी प्राप्त गर्न अनुमति दिन्छ। यस प्रणालीले सेलुलर संचारलाई प्रत्यक्ष रूपमा ह्यान्डल गर्न ५ डलरको हार्डवेयरको प्रयोग गर्दछ।",
-      "source_title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-18T09:46:59.808844+00:00"
-    },
-    {
-      "id": "b461306a3ddf3fd1f0a7a79698f43fdf34f1bcbb4beda11e574de8265a01b939",
-      "created_at": "2026-12-18T09:40:32.161811+00:00",
-      "category": "business",
-      "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3981/live/a2b240c0-fa98-11f1-b982-b1a5039789b5.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b461306a3ddf3fd1f0a7a79698f43fdf34f1bcbb4beda11e574de8265a01b939",
-      "source_title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जापानले फेरि बढायो ब्याजदर, १९८९ यताकै धेरै वृद्धिसँगै वर्षको अन्त्य",
-      "summary_ne": "मुद्रास्फीति नियन्त्रणको प्रयास स्वरूप बैंक अफ जापान (BoJ) ले यस वर्ष ऋण लागत3th पटक वृद्धि गरेको छ।"
-    },
-    {
-      "id": "59a8cb82f9cad45728169a1b8c19847d67d99b07eb7933bc3a8dcf19e1428b48",
-      "created_at": "2026-12-18T09:00:46.413523+00:00",
-      "category": "science",
-      "headline": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
-      "summary": "Ecology detection dogs may offer a faster and more accurate way to map and track invasive marine species, such as carpet sea squirts, at aquaculture and restoration sites",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416800.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=59a8cb82f9cad45728169a1b8c19847d67d99b07eb7933bc3a8dcf19e1428b48",
-      "source_title": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बेलायतका तटहरूमा क्षति पुऱ्याउने आक्रमणकारी प्रजाति पत्ता लगाउन तालिमप्राप्त कुकुरहरूको प्रयोग",
-      "summary_ne": "सामुद्रिक एक्वाकल्चर र पुनस्र्थापना स्थलहरूमा कार्पेट सी स्क्विर्टजस्ता आक्रमणकारी समुद्री प्रजातिहरूको नक्साङ्कन गर्न र ट्र्याक गर्न पारिस्थितिकी पत्ता लगाउने कुकुरहरूले छिटो र बढी सही तरिका प्रदान गर्न सक्छन्।"
     }
   ]
 }

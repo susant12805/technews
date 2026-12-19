@@ -1,9 +1,5 @@
 {
   "seen": [
-    "d67d6b0ca268bc5356ceb4c69de6c8f9caec93e8f70cc99b56bff01c1fe06d15",
-    "abeba551b6e822c61843807c5ac51f3b23138afa085285daeb4c4661bb5b5230",
-    "555461a249cab6f4f9cf428d719b5e36970ba296d9d45d05b112baf2c8ab55c0",
-    "358e98d3447f0a590e90a8fed0aacf2cc4bff841195404dc9f87903d965cca53",
     "3699e458b840d2f5421d1822ce2c564cd8c4641d73f8a3fed39b23de08801d15",
     "f5770463a0cd313740958e7a3d31188cbe239ae58141f0f4e5dc1c63bbd34c39",
     "cf70d6a92b88dbed84011f2ab1c512ff5343186931d84d5749c25c6a3c33c064",
@@ -4999,12 +4995,13 @@
     "372a038042c80ca17924699ef49727301c77c3c5da726fe2e82a813d64a377a1",
     "25ca8cc582b9536fcce21cad6766204f1a13f6fd4290b51d4fefd8fcfbc65b17",
     "fb5592077282bc9f9024379d038977a426fbbf549a7495b4a11d72ec2ba8feff",
-    "1004ae41a6a28d38857ecba1780ba4da0ec59dba8df5fef7382ff5593a8968f2"
+    "1004ae41a6a28d38857ecba1780ba4da0ec59dba8df5fef7382ff5593a8968f2",
+    "8b2abedb0af8a5ee1d3ead142892e44e53b1ee5bb43dfaf547e98fbe78f83692",
+    "d8c66383ad6ff97d67a0fc17d0c194a376de5506c765836c73c0c979deb8b793",
+    "7634a1fa52ec35a7ee2ccd1f2874bbc461136c84fa63f7371d5342274a208d44",
+    "a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065"
   ],
   "titles": [
-    "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
-    "President Paudel appoints ambassadors to four countries",
-    "Exclusive: Critical Role Campaign 4 Reveals Unseen Concept Art",
     "Daddy Yankee Pays Tribute to His Family in ‘Rosa Live’ Music Video",
     "Explosive volcano may have caused ancient AMOC shutdown",
     "PerfectTed is making AI everyone’s advantage",
@@ -5301,20 +5298,23 @@
     "The Question Marvel Must Ask Itself Now",
     "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
     "The year AI got better, and the backlash got worse",
-    "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill"
+    "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
+    "Nepal, Syria seek UN probe into strike on Nepali peacekeepers",
+    "Naruto Officially Returns With New Manga Release In 2027",
+    "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 14,
-      "gaming": 14,
+      "entertainment": 15,
+      "gaming": 15,
       "tech": 8,
       "science": 6,
       "music": 13,
-      "nepal": 14
+      "nepal": 15
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 140
+    "calls": 141
   }
 }
