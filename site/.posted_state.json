@@ -1,6 +1,5 @@
 {
   "seen": [
-    "46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
     "5a22e38676bc5e85522da16245de025a951943263be2c235f624fc48d0088930",
     "a3d4796b640050ba7fe16dc6c6dc97b4aa14231d1a6ea4c77a72df49b7b4440d",
     "b5d8ab188e06d236875ce964141924e3b805151bc7159efb168d5c32c128db8d",
@@ -4999,7 +4998,8 @@
     "18de05fb2b1ebea4e526ff0d5b53eaa50344818a835174b6511e6a5ce45256b9",
     "42e04fbdf9cd85aed81b7cb66a6263cc8e0180ba27a7845ddd59a58fd6b6f9f2",
     "b17f2fbfd07a386d2c3c70bda298d950ff48127a6972d0a99465aa605e3ae227",
-    "d33c5a1448ac877035e59f093dc7df3655df09c5aedcdc4e2394ac5c08156a97"
+    "d33c5a1448ac877035e59f093dc7df3655df09c5aedcdc4e2394ac5c08156a97",
+    "479effedd35c59958dce1eef36bd19f12c7576ac75798e9b48d39900663ace57"
   ],
   "titles": [
     "Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 127
+    "calls": 128
   }
 }
