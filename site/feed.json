@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-19T12:15:33.047396+00:00",
+  "updated": "2026-12-19T13:25:26.805400+00:00",
   "posts": [
+    {
+      "id": "a1c9ef89c56f5b84847dac1a3c004937a2db7c015f28505b1b9622142d5ce93e",
+      "created_at": "2026-12-19T13:25:26.805400+00:00",
+      "category": "entertainment",
+      "headline": "‘The Circle’ Season 8 Crowns Winner On Hulu",
+      "summary": "SPOILER ALERT: This post contains details on The Circle Season 8 finale, which streamed on Friday, December 18. Hulu’s first season of The Circle (Season 8 overall) has ended, and a winner has been crowned. The competition hosted by Tinx had 15 contestants, a mix of celebrities…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/the-circle-season-8-finalists-hulu.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a1c9ef89c56f5b84847dac1a3c004937a2db7c015f28505b1b9622142d5ce93e",
+      "source_title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "470592b6c640f15295a6695c886cc99d158cdfed9d1a522f3428b262223cae61",
+      "created_at": "2026-12-19T13:25:26.777949+00:00",
+      "category": "nepal",
+      "headline": "Coordination between federal and provincial governments must be strengthened: Speaker Aryal",
+      "summary": "DANG: Speaker of the House of Representatives (HoR) Dol Prasad Aryal has stressed the need to strengthen coordination and cooperation between the federal and provincial governments to make Nepal’s federal system more effective and organised. During a visit to the Lumbini…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/19/580008/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Dol-Prasad-Aryal-e1797319583673-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=470592b6c640f15295a6695c886cc99d158cdfed9d1a522f3428b262223cae61",
+      "source_title": "Coordination between federal and provincial governments must be strengthened: Speaker Aryal",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "6c5b4296be461caf914e7f8020c31c4640741001cfffdb96c604f98438b3f77c",
+      "created_at": "2026-12-19T13:25:26.776126+00:00",
+      "category": "gaming",
+      "headline": "Cinemas Protest Avengers: Doomsday DLC Scene With Cardboard Recreation",
+      "summary": "Movie theaters have responded to the Infinity Vision DLC post-credits scene from Avengers: Doomsday by creating a cardboard cut-out recreation. The protest comes following the release of the downloadable content.",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097",
+      "image": "https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6c5b4296be461caf914e7f8020c31c4640741001cfffdb96c604f98438b3f77c",
+      "headline_ne": "सिनेमाहलहरूले कार्डबोर्डको प्रयोग गरी एभेन्जर्स: डुम्सडेको डी एल सी दृश्य प्रदर्शन गरे",
+      "summary_ne": "चलचित्र घरहरूले एभेन्जर्स: डुम्सडेको इन्फिनिटी भिजन डी एल सी पोस्ट-क्रेडिट्स दृश्यको विरोधमा कार्डबोर्डबाट तयार गरिएको दृश्य प्रस्तुत गरेका छन्। डाउनलोड गर्न मिल्ने सामग्रीको रिलीज पश्चात् यो विरोध आएको हो।",
+      "source_title": "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-19T13:25:26.776126+00:00"
+    },
     {
       "id": "4c5a625fca3ed751ab87d1cb634e100d7d10c6f23dc61c28e175feced59dc798",
       "created_at": "2026-12-19T12:15:33.047396+00:00",
@@ -699,10 +744,11 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a24cd2b82a0086e6cd4019a9fc872a07211d1acc70dfed59003503128aa234ee",
       "source_title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "५० टेराभाइट्स डाटामा पहुँच गुमाएपछि पिबीएस स्टेसनले 'महत्वपूर्ण पाठ' सिक्यो",
-      "summary_ne": "नाइन पिबीएसले आफ्नो क्लाउड सेवा प्रदायक सम्पर्कविहीन भएपछि डाटामा पहुँच गुमाएको थियो।"
+      "summary_ne": "नाइन पिबीएसले आफ्नो क्लाउड सेवा प्रदायक सम्पर्कविहीन भएपछि डाटामा पहुँच गुमाएको थियो।",
+      "hot_since": "2026-12-19T13:25:22.017312+00:00"
     },
     {
       "id": "35bfbbdf37ac4d105caf975f9550b6753d61bdbae04bf9f4b63f842227a21881",
@@ -2411,54 +2457,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-18T08:10:33.343401+00:00"
-    },
-    {
-      "id": "e35d818f3e37efe3e0df1667d8099856194b0a66abfb7016e2762ae954d0c5f1",
-      "created_at": "2026-12-18T07:25:26.885387+00:00",
-      "category": "gaming",
-      "headline": "A Near-Perfect Zombie Classic Is About to Leave Streaming",
-      "summary": "Train to Busan, the acclaimed 2016 South Korean zombie thriller, is set to exit Peacock in December.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/train-to-busan-leaving-peacock-december-2026/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25337606/busan_review_pic.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e35d818f3e37efe3e0df1667d8099856194b0a66abfb7016e2762ae954d0c5f1",
-      "source_title": "A Near-Perfect Zombie Classic Is About to Leave Streaming",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एक उत्कृष्ट जोम्बी चलचित्र स्ट्रिमिङबाट हट्दै",
-      "summary_ne": "सन् २०१६ को प्रशंसित दक्षिण कोरियाली जोम्बी थ्रिलर चलचित्र 'ट्रेन टु बुसान' डिसेम्बरमा पिकक (Peacock) बाट हट्दैछ।"
-    },
-    {
-      "id": "7861a2e65be39e795e7fdd0d942d64ea882be5592f174c5df30820add7effc20",
-      "created_at": "2026-12-18T07:25:26.884358+00:00",
-      "category": "tech",
-      "headline": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7861a2e65be39e795e7fdd0d942d64ea882be5592f174c5df30820add7effc20",
-      "source_title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ओपनएआईले सम्भावित व्यावसायिक प्रयोगको विचार गर्दै स्मार्ट स्पिकरको लन्च स्थगित गरेको रिपोर्ट",
-      "summary_ne": "ओपनएआईले यो वर्ष उक्त ग्याजेट सार्वजनिक गर्ने योजना रद्द गरेको छ।"
-    },
-    {
-      "id": "70281f6c731defac62219d3c95cd8b16531ab53e4b1b79b8bad45741d69812f3",
-      "created_at": "2026-12-18T07:25:26.879129+00:00",
-      "category": "music",
-      "headline": "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
-      "summary": "The intimate Spotify Billions Club Live set at Central Hall Westminster celebrated John's six songs with a billion-plus streams on the platform.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/concerts/elton-john-concert-spotify-billions-club-live-london-review-1236407806/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=70281f6c731defac62219d3c95cd8b16531ab53e4b1b79b8bad45741d69812f3",
-      "source_title": "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "लन्डनको स्पोटिफाइ कन्सर्टमा एल्टन जोनले प्रस्तुत गरे हिट गीतहरूको सङ्गालो: सरप्राइज ड्युएट, सेलिब्रेटीहरूको उपस्थिति र अन्य मुख्य आकर्षणहरू",
-      "summary_ne": "सेन्ट्रल हल वेस्टमिन्स्टरमा भएको इन्टिमेट स्पोटिफाइ बिलियन्स क्लब लाइभ कन्सर्टमा प्लेटफर्ममा एक अर्बभन्दा बढी स्ट्रिम भएका जोनका छ वटा गीतहरूको उत्सव मनाइएको थियो।"
     }
   ]
 }
