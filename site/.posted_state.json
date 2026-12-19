@@ -1,8 +1,5 @@
 {
   "seen": [
-    "8067c1397002815780e01b3d4b64e14e23c07715c527303ec389671778fea76e",
-    "373d6e84be6f0aecafc1a14e6eae8009e2c02d5101f1dba9fb5115c367d89462",
-    "a1cc5f9e7e88deb50fa1451e9ed30d24952ab1492709a345819aeded10234fa2",
     "7d9f122b2a76a504aa9e36231f12e64dd847ca1d73b108b39434f719cd63fa1e",
     "7a6ada97debcfda0be819409c0bded6551bfcd8da9c31d5c6b27b160a8014ca8",
     "6f43d6809548357f87df46456910a097fc9986df8965a2dc20c6a19fcae5e8cb",
@@ -4999,10 +4996,12 @@
     "49800bf3d5c7f37f64cc8e9f9a3f484c39417d5f4581e2f0b36c458b24da7bf3",
     "518989dcdedf656d01e4b339077012a60a8e348693924fc6e95929d1408c3291",
     "9b1ab5423538bec701f7bfdc9beed646ae38e3ea513a1dc946dc8ad72f5d1efd",
-    "ee687c19dd9a5e9b55e1daca9f79c9a6ba1fac865880d66003a1e5480136c9a1"
+    "ee687c19dd9a5e9b55e1daca9f79c9a6ba1fac865880d66003a1e5480136c9a1",
+    "ade0bde300546283276978193135170ffbb72794539948de2cd51df1e9ad5a2a",
+    "721dbb573d6945857aaa204205505dbb45513608f143d0982811c238fae49997",
+    "53123ef746e3865aca5b271499fed9ccde5dad557a549949088f7e082d5acb5c"
   ],
   "titles": [
-    "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
     "Will these two arbitrary thresholds really determine the fate of humanity?",
     "New ordinance offers no route to reopening Chitwan’s former jungle hotels",
     "Four Nepali UN peacekeepers killed in Israeli strike on UN base in Syria",
@@ -5301,20 +5300,21 @@
     "PM Shah urges UN chief to ensure justice over death of Nepali peacekeepers in Syria",
     "Expanding our safeguards on AI research",
     "‘Timberlake’: Where Was JC Chasez? Was Britney Spears Ever Contacted? Docuseries Director Responds to Burning Questions",
-    "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her"
+    "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
+    "The latest mathpocalypse drop is a new low for responsible scientific disclosure"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 6,
       "gaming": 6,
       "tech": 5,
-      "science": 5,
+      "science": 6,
       "music": 6,
       "nepal": 6
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 58
+    "calls": 59
   }
 }

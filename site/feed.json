@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-19T05:05:30.195568+00:00",
+  "updated": "2026-12-19T06:00:44.625532+00:00",
   "posts": [
+    {
+      "id": "ade0bde300546283276978193135170ffbb72794539948de2cd51df1e9ad5a2a",
+      "created_at": "2026-12-19T06:00:44.625532+00:00",
+      "category": "science",
+      "headline": "Social media announcements of mathematical breakthroughs lack necessary detail",
+      "summary": "Major mathematical breakthroughs are increasingly being announced through social media posts that provide very little explanation or detail. A commentator argues that this trend falls short of responsible scientific disclosure standards.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324531623.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ade0bde300546283276978193135170ffbb72794539948de2cd51df1e9ad5a2a",
+      "headline_ne": "गणितीय सफलताहरूको सामाजिक सञ्जाल घोषणाहरूमा आवश्यक विवरणको अभाव",
+      "summary_ne": "प्रमुख गणितीय सफलताहरू बढ्दो रूपमा सामाजिक सञ्जाल पोस्टहरू मार्फत घोषणा भइरहेका छन् जसमा धेरै थोरै स्पष्टीकरण वा विवरण हुन्छ। यो प्रवृत्ति जिम्मेवार वैज्ञानिक खुलासाको मापदण्डभन्दा कम रहेको एक टिप्पणीकारले तर्क गरेका छन्।",
+      "source_title": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "518989dcdedf656d01e4b339077012a60a8e348693924fc6e95929d1408c3291",
       "created_at": "2026-12-19T05:05:30.195568+00:00",
@@ -2436,23 +2452,6 @@
       "hot_since": "2026-12-18T02:40:33.751465+00:00",
       "headline_ne": "शान्ति सैनिकको मृत्युबारे नेपालद्वारा इजरायलसँग जवाफ माग",
       "summary_ne": "लेबनानमा भएको यसअघिको आक्रमणपछि जस्तो गरिएको थियो, त्यसभन्दा कडा रूपमा प्रस्तुत हुन पूर्वअधिकारीहरूले काठमाडौंलाई आग्रह गरेसँगै परराष्ट्रमन्त्री खनालले तेल अभिभको भ्रमण गर्ने विषयमा विचार गरिरहनुभएको छ।"
-    },
-    {
-      "id": "91567b70410d53ce6ed6e73877c12a7b00f13c6c5df30040a489dfa14e432f19",
-      "created_at": "2026-12-18T02:40:32.815774+00:00",
-      "category": "entertainment",
-      "headline": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
-      "summary": "In his Apple TV docuseries 'Timberlake', the artist and his parents discuss a church daycare case from his childhood. He describes the incident as an event that sent a shock wave through his family.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-childhood-sexual-abuse-docuseries-1236776583/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=91567b70410d53ce6ed6e73877c12a7b00f13c6c5df30040a489dfa14e432f19",
-      "headline_ne": "बाल्यकालमा यौन दुर्व्यवहारमा परेको जस्टिन टिम्बरलेकद्वारा खुलासा",
-      "summary_ne": "आफ्नो एप्पल टिभी डकुमेसरिज 'टिम्बरलेक' मा, कलाकार र उनका आमाबुबाले उनको बाल्यकालको चर्च डेकेडसम्बन्धी घटनाको बारेमा कुराकानी गरेका छन्। उनले उक्त घटनालाई आफ्नो परिवारमा ठूलो धक्का पुर्‍याउने घटनाको रूपमा वर्णन गरेका छन्।",
-      "source_title": "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-18T02:40:32.815774+00:00"
     }
   ]
 }
