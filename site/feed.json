@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-19T19:25:28.908120+00:00",
+  "updated": "2026-12-19T19:50:36.519669+00:00",
   "posts": [
+    {
+      "id": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+      "created_at": "2026-12-19T19:50:36.519669+00:00",
+      "category": "tech",
+      "headline": "Researcher Reports Opus 5.5 Refuses to Work on Biology Code",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50968353",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+      "source_title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-19T19:50:36.519669+00:00"
+    },
     {
       "id": "a7d439b41b1bdf3c40a9783549a0c950068cf98cb2e9882bf09e0f8eb14653d7",
       "created_at": "2026-12-19T19:25:28.908120+00:00",
@@ -2437,23 +2452,6 @@
       "hot": false,
       "headline_ne": "क्भेन्टिन टारेन्टिनो र साचा बारोन कोहेन ‘द पपिन्जे क्याभेलियर’ को रिहर्सल फुटेजमा कम्पनी पोट्रेटका लागि देखिए",
       "summary_ne": "क्भेन्टिन टारेन्टिनोले आफ्नो आगामी वेस्ट एन्ड नाटक ‘द पपिन्जे क्याभेलियर’ को पहिलो ब्यान्ड-द-सिन रिहर्सल फुटेज सार्वजनिक गरेका छन्। साचा बारोन कोहेनको मुख्य भूमिका रहेको यो तरबारबाजीयुक्त कमेडी १८३० को दशकको युरोपमा आधारित छ र यसलाई \"रंगमञ्चको एक बृहत् उत्सव…\" भनेर वर्णन गरिएको छ।"
-    },
-    {
-      "id": "2ba7b776140bcca47948bfd4fef61a2c0c97d46d6d411b3e8994f11739ef89cf",
-      "created_at": "2026-12-18T12:15:51.348130+00:00",
-      "category": "nepal",
-      "headline": "Nepal Defeats Namibia to Secure World Cup Qualifier Spot",
-      "summary": "Nepal defeated Namibia by eight runs in the ICC Men's Cricket World Cup Qualifier Play-off match in Kirtipur on Friday. Namibia was bowled out for 232 runs while chasing Nepal's target of 241 runs, securing Nepal's place in next year's qualifiers.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/18/579902/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Cricket-Nepal-2-e1797593246438-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2ba7b776140bcca47948bfd4fef61a2c0c97d46d6d411b3e8994f11739ef89cf",
-      "headline_ne": "विश्वकप छनोटमा स्थान पक्का गर्न नेपालले नामिबियालाई हरायो",
-      "summary_ne": "शुक्रबार कीर्तिपुरस्थित त्रिवि अन्तर्राष्ट्रिय क्रिकेट मैदानमा भएको आईसीसी पुरुष क्रिकेट विश्वकप छनोट प्लेअफ खेलमा नेपालले नामिबियालाई ८ रनले पराजित गरेको छ। नेपालले दिएको २४१ रनको लक्ष्य पछ्याउने क्रममा नामिबिया ५० ओभरमा २३२ रनमा अलआउट भयो, जससँगै नेपालले अर्को वर्ष हुने विश्वकप छनोटमा आफ्नो स्थान सुरक्षित गरेको छ।",
-      "source_title": "Nepal beat Namibia to secure World Cup qualifier berth",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-18T12:15:51.348130+00:00"
     }
   ]
 }
