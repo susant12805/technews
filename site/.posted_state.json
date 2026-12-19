@@ -1,7 +1,5 @@
 {
   "seen": [
-    "615202a0ea8b8d4b894e38604b0bd8a9da4f21b884c6dc116090d59398ae0eef",
-    "508a5fbc365400700d9fd12819880d47d0914bad03f2449e1cd0d9d439fdba08",
     "3507c7dd3cdd2b03e7b4e5e26d78b34fabf90273000df90caba8043fc254a417",
     "8ff195f91ea553517ad047d0ccab200c319b252e2c11fec1816187a9081081ea",
     "1faf5d049cfb00e3fc86baced5f55b7c4869f567522f2d878ebbacf9630b8c7f",
@@ -4999,10 +4997,11 @@
     "f4d23a6d61fbeb35d24b4cdff714c59869383c265df7543e99a60188ba43113b",
     "7c97bceb2c09390b71489dda911a233e7306b642d68edb8d1f8a373f467f5150",
     "8e25e87c308c3cb91c9c3dc94c1f8753e1b56dfc216e5b474431f906d519b5bb",
-    "acc5bf4b62e24f791abf179df287e9b536ca77b99127aceca26fc44031dceef0"
+    "acc5bf4b62e24f791abf179df287e9b536ca77b99127aceca26fc44031dceef0",
+    "6646cf908f01007540e2e2ac8df98f4e67c43a452f9cb62da15bd1c672e453f6",
+    "a077186f78fc98deaefc17c8a767bfc685f6a4e9fbd8ff60dfaebfe57d168db7"
   ],
   "titles": [
-    "The US government released hundreds of documents on UFOs this year",
     "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
     "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
     "President Paudel appoints ambassadors to four countries",
@@ -5301,13 +5300,14 @@
     "Khanal heads to Syria, Israel to seek international probe into killing of four soldiers",
     "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
     "The Question Marvel Must Ask Itself Now",
-    "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music"
+    "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
+    "The year AI got better, and the backlash got worse"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 14,
       "gaming": 14,
-      "tech": 7,
+      "tech": 8,
       "science": 6,
       "music": 12,
       "nepal": 14
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 134
+    "calls": 135
   }
 }
