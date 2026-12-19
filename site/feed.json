@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T13:25:26.805400+00:00",
+  "updated": "2026-12-19T14:00:57.645128+00:00",
   "posts": [
+    {
+      "id": "b17f2fbfd07a386d2c3c70bda298d950ff48127a6972d0a99465aa605e3ae227",
+      "created_at": "2026-12-19T14:00:57.645128+00:00",
+      "category": "tech",
+      "headline": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b17f2fbfd07a386d2c3c70bda298d950ff48127a6972d0a99465aa605e3ae227",
+      "source_title": "Of course AI can’t make GTA VI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a1c9ef89c56f5b84847dac1a3c004937a2db7c015f28505b1b9622142d5ce93e",
       "created_at": "2026-12-19T13:25:26.805400+00:00",
@@ -2444,23 +2458,6 @@
       "hot": false,
       "headline_ne": "ग्र्यान्ड थेफ्ट अटो सिक्सको रिलिजले बेलायतको खुद्रा बिक्रीमा वृद्धि",
       "summary_ne": "ब्ल्याक फराइडेका छुटहरूले पनि माग बढाउन मद्दत गरे, र नोभेम्बरमा बिक्री परिमाण अघिल्लो महिनाको तुलनामा ०.३ प्रतिशतले बढेको छ।"
-    },
-    {
-      "id": "146deaf09a70d9527db96b776f5859ea5145df3319b064934f893dbcd4050980",
-      "created_at": "2026-12-18T08:10:33.343401+00:00",
-      "category": "business",
-      "headline": "Elizabeth Holmes Seeks to Overturn Fraud Conviction Over Suppressed Evidence",
-      "summary": "Lawyers for former Theranos CEO Elizabeth Holmes are attempting to overturn her fraud conviction. They allege that prosecutors suppressed evidence central to her defense.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=146deaf09a70d9527db96b776f5859ea5145df3319b064934f893dbcd4050980",
-      "headline_ne": "एलिजाबेथ होल्म्सले प्रमाण लुकाइएको दाबी गर्दै धोखाधडीको सजाय खारेज गर्न माग गरिन्",
-      "summary_ne": "थेलानोसकी पूर्व सीईओ एलिजाबेथ होल्म्सका वकिलहरूले उनको धोखाधडीको सजाय खारेज गराउन प्रयास गरिरहेका छन्। उनीहरूले अभियोजन पक्षले उनको बचाउका लागि मुख्य प्रमाणहरू लुकाएको आरोप लगाएका छन्।",
-      "source_title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-18T08:10:33.343401+00:00"
     }
   ]
 }

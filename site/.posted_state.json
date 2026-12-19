@@ -1,8 +1,5 @@
 {
   "seen": [
-    "4cbecb657d7b63d77c44aa22eb8ad7505587f31d392d304162d9cb33c19f875f",
-    "2a07659f1e9936a8155b9ea68e36eb208298440df466de46459a8638b270a8a1",
-    "b7e67e15e0577bf26b242bd080e809e608c1771c402036b4e890d71bbf3011f5",
     "46d522bc06ac8acc991cb496a5668b86bbb350318aec80875d9a55d2de191ba9",
     "5a22e38676bc5e85522da16245de025a951943263be2c235f624fc48d0088930",
     "a3d4796b640050ba7fe16dc6c6dc97b4aa14231d1a6ea4c77a72df49b7b4440d",
@@ -4999,10 +4996,12 @@
     "6c5b4296be461caf914e7f8020c31c4640741001cfffdb96c604f98438b3f77c",
     "470592b6c640f15295a6695c886cc99d158cdfed9d1a522f3428b262223cae61",
     "a1c9ef89c56f5b84847dac1a3c004937a2db7c015f28505b1b9622142d5ce93e",
-    "18de05fb2b1ebea4e526ff0d5b53eaa50344818a835174b6511e6a5ce45256b9"
+    "18de05fb2b1ebea4e526ff0d5b53eaa50344818a835174b6511e6a5ce45256b9",
+    "42e04fbdf9cd85aed81b7cb66a6263cc8e0180ba27a7845ddd59a58fd6b6f9f2",
+    "b17f2fbfd07a386d2c3c70bda298d950ff48127a6972d0a99465aa605e3ae227",
+    "d33c5a1448ac877035e59f093dc7df3655df09c5aedcdc4e2394ac5c08156a97"
   ],
   "titles": [
-    "We May Live to See a Grimes Album Called Easy Listening",
     "Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
     "Condemn Alpöge and Anthropic's anti-scientific behavior",
     "UNSG expresses profound sorrow over death of Nepali peacekeepers",
@@ -5301,13 +5300,14 @@
     "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
     "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
     "Coordination between federal and provincial governments must be strengthened: Speaker Aryal",
-    "‘The Circle’ Season 8 Crowns Winner On Hulu"
+    "‘The Circle’ Season 8 Crowns Winner On Hulu",
+    "Of course AI can’t make GTA VI"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 13,
       "gaming": 13,
-      "tech": 6,
+      "tech": 7,
       "science": 6,
       "music": 11,
       "nepal": 13
