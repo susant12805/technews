@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-19T08:40:32.657001+00:00",
+  "updated": "2026-12-19T08:45:32.823682+00:00",
   "posts": [
+    {
+      "id": "1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e",
+      "created_at": "2026-12-19T08:45:32.823682+00:00",
+      "category": "tech",
+      "headline": "Hacker News User Asks How to Help Improve Open Models",
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? https://news.ycombinator.com/item?id=50960937",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50960937",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e",
+      "headline_ne": "ओपन मोडलहरू सुधार गर्न कसरी मद्दत गर्ने भन्नेबारे ह्याकर न्युजमा जिज्ञासा",
+      "summary_ne": "एन्थ्रोपिकको प्रि-ट्रेनिङ अनुसन्धानमाथिको प्रतिबन्धपछि, एक ह्याकर न्युज प्रयोगकर्ताले खुला मोडलहरू सुधार गर्न व्यक्तिहरूले कसरी मद्दत गर्न सक्छन् भनी प्रश्न गरेका छन्।",
+      "source_title": "Ask HN: How can one help improve open models?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-19T08:45:32.823682+00:00"
+    },
     {
       "id": "c3fb19964abda8a78bcf405178570d05a57bd5800e2bd28861c89eb153720725",
       "created_at": "2026-12-19T08:40:32.657001+00:00",
@@ -2438,22 +2455,6 @@
       "hot": false,
       "headline_ne": "‘जुरासिक वर्ल्ड’ का निर्देशकले आधिकारिक रूपमा ‘अट्याक अन टाइटन’ फिल्म निर्देशन गर्ने",
       "summary_ne": "‘जुरासिक वर्ल्ड: फलन किङ्डम’ र ‘सोसाइटी अफ द स्नो’ का निर्देशकले वार्नर ब्रदर्सका लागि लाइभ-एक्शन ‘अट्याक अन टाइटन’ फिल्म निर्देशन गर्दैछन्।"
-    },
-    {
-      "id": "5363b9dbdc69706009592a8e28062ca4db79777d495c20ff9fe250974ef84704",
-      "created_at": "2026-12-18T05:05:32.084837+00:00",
-      "category": "music",
-      "headline": "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a…",
-      "summary": "Jada, Sheek and SP treated guests from The Fortune Society to an afternoon at Sei Less.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/the-lox-sei-less-nyc-holiday-luncheon-2026-1236409761/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5363b9dbdc69706009592a8e28062ca4db79777d495c20ff9fe250974ef84704",
-      "source_title": "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "हिп-हप समूह ‘द लोक्स’ ले ५० पूर्वबन्दीहरूलाई न्यूयोर्कमा दिवाभोज खुवाएर मनायो चाडपर्व",
-      "summary_ne": "जाडा, शिक्स र एसपीले ‘द फर्च्युने सोसाइटी’ का पाहुनाहरूलाई सेइ लेस रेस्टुरेन्टमा दिवाभोज खुवाएका छन्।"
     }
   ]
 }

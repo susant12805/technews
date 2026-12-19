@@ -1,6 +1,5 @@
 {
   "seen": [
-    "de152c50eb3fe3f5e0c3448b117d8bdf3c2f58878e0cb457f1dc8b1132d2b3e0",
     "80b27bc8a8a7251d4ca65c2399b567eacb5fbe735dd8f7c3453ed4080dab2df9",
     "679e4bcc40aad5e53e4d69dfd3e87080e787cf4db3ab8a0a5b7c71d5f3d7ec48",
     "c557f9efe51158772d7c33d9f0a0073ddb8169350175d14b2dd93e1efe5ae126",
@@ -4999,10 +4998,10 @@
     "87467b15a7c786c85f3d855ec02229454ed2cdd4eb2a70538d9f49da4427d1ef",
     "3715fb472d01c08dd8c5d5e409bc147d9d375f2d9ad784cd83e047c7de054409",
     "9221ae2c3c768e942d4d7c093ddac1b930c09abb1dc24bbc964b367abcd183bd",
-    "c3fb19964abda8a78bcf405178570d05a57bd5800e2bd28861c89eb153720725"
+    "c3fb19964abda8a78bcf405178570d05a57bd5800e2bd28861c89eb153720725",
+    "1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e"
   ],
   "titles": [
-    "Tattoo parlor locations and options in GTA 6",
     "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
     "This week’s new questions",
     "How Higgsfield built a fast-growing business around AI video",
@@ -5301,13 +5300,14 @@
     "PM Shah holds telephonic conversation with UN Secretary-General about death of Nepali peacekeepers",
     "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
     "Chinese premiere of Dune: Part Three cancelled",
-    "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney"
+    "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
+    "Ask HN: How can one help improve open models?"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 9,
       "gaming": 9,
-      "tech": 5,
+      "tech": 6,
       "science": 6,
       "music": 9,
       "nepal": 9
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 81
+    "calls": 82
   }
 }
