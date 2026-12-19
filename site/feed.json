@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-19T15:50:35.946331+00:00",
+  "updated": "2026-12-19T15:55:26.712019+00:00",
   "posts": [
+    {
+      "id": "5e63ddd64ea6a6dd7f0b0cce0c5fe1528e939dd0c5f16abce64695bad99ef745",
+      "created_at": "2026-12-19T15:55:26.712019+00:00",
+      "category": "tech",
+      "headline": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "https://twitter.com/mark_k/status/2134189805395120497 https://news.ycombinator.com/item?id=50965083",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5e63ddd64ea6a6dd7f0b0cce0c5fe1528e939dd0c5f16abce64695bad99ef745",
+      "source_title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-19T15:55:26.712019+00:00"
+    },
     {
       "id": "a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065",
       "created_at": "2026-12-19T15:50:35.946331+00:00",
@@ -2437,23 +2452,6 @@
       "hot": false,
       "headline_ne": "गिल्ड वार्स ३ को चौथो तथा अन्तिम खेल्न मिल्ने प्रजातिको खुलासा, यो शृङ्खलामा पूरै नयाँ थप हो",
       "summary_ne": "आगामी एमएमओ (MMO) को तयारी तीव्र बन्दै गएसँगै 'गिल्ड वार्स ३' मा लन्चको समयमा आउने चौथो तथा अन्तिम खेल्न मिल्ने प्रजातिको खुलासा भएको छ। थप पढ्नुहोस्"
-    },
-    {
-      "id": "3457ab16a9a4ad9a052b22e7c188e570d1a8fae47ab3554d4927a8b8559d9355",
-      "created_at": "2026-12-18T09:50:30.747177+00:00",
-      "category": "nepal",
-      "headline": "Nepali Army Begins Repatriation of Slain Peacekeepers' Bodies",
-      "summary": "KATHMANDU: The Nepali Army (NA) has initiated the process of repatriating the bodies of four Nepali peacekeepers killed in an attack on a United Nations peacekeeping post in Syria. The Army Headquarters said it was coordinating closely with the bereaved families and providing…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/18/579889/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Attack-Nepali-Syria-e1797562497719-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3457ab16a9a4ad9a052b22e7c188e570d1a8fae47ab3554d4927a8b8559d9355",
-      "source_title": "Nepali Army initiates process to repatriate bodies of four peacekeepers",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-18T09:50:30.747177+00:00",
-      "headline_ne": "नेपाली सेनाद्वारा मृत शान्तिसैनिकहरूको शव स्वदेश फर्काउने प्रक्रिया सुरु",
-      "summary_ne": "काठमाडौं: सिरियास्थित संयुक्त राष्ट्रसंघीय शान्ति मिसनको पोस्टमा भएको आक्रमणमा परी ज्यान गुमाएका चार जना नेपाली शान्तिसैनिकको शव स्वदेश फर्काउने प्रक्रिया नेपाली सेनाले सुरु गरेको छ। सैनिक मुख्यालयले शोकाकुल परिवारहरूसँग नजिकबाट समन्वय गरिरहेको र आवश्यक सहयोग प्रदान गरिरहेको जनाएको छ।"
     }
   ]
 }
