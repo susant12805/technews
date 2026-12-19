@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a3d4796b640050ba7fe16dc6c6dc97b4aa14231d1a6ea4c77a72df49b7b4440d",
-    "b5d8ab188e06d236875ce964141924e3b805151bc7159efb168d5c32c128db8d",
-    "ae02c2092a05cca4509d475abe62d307f998d794533960a706321bb59b2756fb",
-    "269ef4520bf6cf6e20e5ed1981d969cde70e3a99c5cd5d04a936f7dd5f98693e",
     "151a37d4a947f7b66019c22f0b30ec95a8fad68f28e8704b71f3fdfe4f8285b3",
     "0950c6445212235d1d37654aac1c0dbcb48352579ad538db74c103c205babd33",
     "615202a0ea8b8d4b894e38604b0bd8a9da4f21b884c6dc116090d59398ae0eef",
@@ -4999,12 +4995,13 @@
     "b17f2fbfd07a386d2c3c70bda298d950ff48127a6972d0a99465aa605e3ae227",
     "d33c5a1448ac877035e59f093dc7df3655df09c5aedcdc4e2394ac5c08156a97",
     "479effedd35c59958dce1eef36bd19f12c7576ac75798e9b48d39900663ace57",
-    "b18dd9f56751abf5e3e2294e3e109dcfb7674534612ffa53e08e599c873e0547"
+    "b18dd9f56751abf5e3e2294e3e109dcfb7674534612ffa53e08e599c873e0547",
+    "1d1479c29709d28d463297cca3c7eef8770d259bf0df338041484fbe1d133223",
+    "5c76ca4282b993fbee69641716c3c2aeaae55bac617f689dc7d3c4cf601e3a51",
+    "f4d23a6d61fbeb35d24b4cdff714c59869383c265df7543e99a60188ba43113b",
+    "7c97bceb2c09390b71489dda911a233e7306b642d68edb8d1f8a373f467f5150"
   ],
   "titles": [
-    "Crunchyroll Reveals Makoto Shinkai’s Next Film As ‘Window Between Us’",
-    "Condemn Alpöge and Anthropic's anti-scientific behavior",
-    "UNSG expresses profound sorrow over death of Nepali peacekeepers",
     "'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
     "The US government released hundreds of documents on UFOs this year",
     "Ferris Bueller’s Day Off Finally Gets Complete Soundtrack for 40th Anniversary",
@@ -5301,20 +5298,23 @@
     "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
     "Coordination between federal and provincial governments must be strengthened: Speaker Aryal",
     "‘The Circle’ Season 8 Crowns Winner On Hulu",
-    "Of course AI can’t make GTA VI"
+    "Of course AI can’t make GTA VI",
+    "Khanal heads to Syria, Israel to seek international probe into killing of four soldiers",
+    "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
+    "The Question Marvel Must Ask Itself Now"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 13,
-      "gaming": 13,
+      "entertainment": 14,
+      "gaming": 14,
       "tech": 7,
       "science": 6,
       "music": 11,
-      "nepal": 13
+      "nepal": 14
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 130
+    "calls": 131
   }
 }
