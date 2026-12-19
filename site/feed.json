@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T15:05:30.226173+00:00",
+  "updated": "2026-12-19T15:25:41.633156+00:00",
   "posts": [
+    {
+      "id": "c49c3894b766ea0ba4f47e0454b6bd83f50460f0c081a6c3015a2c5f081f07d0",
+      "created_at": "2026-12-19T15:25:41.633156+00:00",
+      "category": "music",
+      "headline": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
+      "summary": "A film about the New Orleans rapper has been in the early stages of development for nearly two years, Weezy's agent said. A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill Travis Bland",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/lil-wayne-biopic/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Lil-Wayne-and-Jonah-Hill-scaled.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c49c3894b766ea0ba4f47e0454b6bd83f50460f0c081a6c3015a2c5f081f07d0",
+      "source_title": "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a077186f78fc98deaefc17c8a767bfc685f6a4e9fbd8ff60dfaebfe57d168db7",
       "created_at": "2026-12-19T15:05:30.226173+00:00",
@@ -2442,22 +2456,6 @@
       "hot": false,
       "headline_ne": "बेलायतका तटहरूमा क्षति पुऱ्याउने आक्रमणकारी प्रजाति पत्ता लगाउन तालिमप्राप्त कुकुरहरूको प्रयोग",
       "summary_ne": "सामुद्रिक एक्वाकल्चर र पुनस्र्थापना स्थलहरूमा कार्पेट सी स्क्विर्टजस्ता आक्रमणकारी समुद्री प्रजातिहरूको नक्साङ्कन गर्न र ट्र्याक गर्न पारिस्थितिकी पत्ता लगाउने कुकुरहरूले छिटो र बढी सही तरिका प्रदान गर्न सक्छन्।"
-    },
-    {
-      "id": "4508c2510372dffd9e1b38480599a216eef889acbd1120685b5c419a3baaaa6f",
-      "created_at": "2026-12-18T09:00:46.411636+00:00",
-      "category": "science",
-      "headline": "AI has realized David Hilbert's dream of mechanised mathematics",
-      "summary": "Mathematician David Hilbert once envisioned a process to mechanically verify any proof. A century later, artificial intelligence has made that dream a reality.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2605427-mathematicians-once-dreamed-of-mechanised-maths-its-here-as-a-nightmare/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324396079.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4508c2510372dffd9e1b38480599a216eef889acbd1120685b5c419a3baaaa6f",
-      "headline_ne": "कृत्रिम बौद्धिकताले गणितलाई स्वचालित बनाउने डेभिड हिल्बर्टको सपना साकार पार्‍यो",
-      "summary_ne": "गणितज्ञ डेभिड हिल्बर्टले एकچोटि कुनै पनि प्रमाणलाई स्वचालित रूपमा प्रमाणीकरण गर्ने प्रक्रियाको कल्पना गरेका थिए। एक शताब्दी पछि, कृत्रिम बौद्धिकताले त्यो सपनालाई वास्तविकतामा परिणत गरेको छ।",
-      "source_title": "Mathematicians once dreamed of mechanised maths – it’s here as a nightmare",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
