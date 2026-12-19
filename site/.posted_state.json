@@ -1,6 +1,5 @@
 {
   "seen": [
-    "73a4fb4a8abcb7f31b92946d496cf953e73bb919594074490d3ecf1c7b817558",
     "88eddf976d2276338fbaa740be6401aff8a6258538e4d446d0872cd5e12c0fbd",
     "634b84fb2918497830014a80ae03713d7883ee35bd4eed347a34a4349187fef1",
     "b51943554021ca599ec64f2d1ff2fd5321b7568a4f6f8a3a3051ad2cc9278975",
@@ -4999,10 +4998,10 @@
     "a4552d725079443a263524caf8866d58f8aa69322a0240e14c14d3b89fb947d2",
     "88186ed6f3d0aee625105e9cf028d7e4d36015ec87fe73c5746ca154a509e8eb",
     "a68c06cade1dc4123e8819fb7fc30369fc5d4df952f71eadd43e9aff33d3347a",
-    "83da261d37b7c78c64bd3978c6bfbabbdf12ca4326ecfd36892063dcc884cd13"
+    "83da261d37b7c78c64bd3978c6bfbabbdf12ca4326ecfd36892063dcc884cd13",
+    "eea2e5520836a5ecc388f611ead74973268885b2cb27ca5b9f1279001dc6c86f"
   ],
   "titles": [
-    "Four newly appointed Ambassadors take oath",
     "WoW: Forever's Permadeath Mode Gets a Release Date",
     "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
     "What's happening to UK interest rates and what does it mean for mortgages?",
@@ -5301,7 +5300,8 @@
     "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
     "Nepal requests India for arms, ammunition and combat vehicles",
-    "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank"
+    "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+    "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
   ],
   "daily": {
     "2026-12-19": {
@@ -5311,11 +5311,11 @@
       "science": 6,
       "music": 14,
       "nepal": 19,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 181
+    "calls": 182
   }
 }

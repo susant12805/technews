@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-19T20:40:40.682269+00:00",
+  "updated": "2026-12-19T20:45:33.097094+00:00",
   "posts": [
+    {
+      "id": "eea2e5520836a5ecc388f611ead74973268885b2cb27ca5b9f1279001dc6c86f",
+      "created_at": "2026-12-19T20:45:33.097094+00:00",
+      "category": "ai",
+      "headline": "FAA Whistleblower Says AI Tool Leaves Air Traffic Controllers Confused",
+      "summary": "An FAA air traffic controller stated that the rapid integration of an AI tool named the SMART system has left colleagues confused and frustrated.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=eea2e5520836a5ecc388f611ead74973268885b2cb27ca5b9f1279001dc6c86f",
+      "headline_ne": "एफएएका ह्विसलblower को दाबी: एआई उपकरणले एयर ट्राफिक कन्ट्रोलरहरूलाई अन्योलमा पारेको छ",
+      "summary_ne": "फेडरल एभिएसन एड्मिनिस्ट्रेशन (FAA) का एक एयर ट्राफिक कन्ट्रोलरले SMART नामक एआई उपकरणको हतारमा गरिएको एकीकरणले आफ्ना सहकर्मीहरूलाई अन्योल र निराश बनाएको बताएका छन्।",
+      "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "83da261d37b7c78c64bd3978c6bfbabbdf12ca4326ecfd36892063dcc884cd13",
       "created_at": "2026-12-19T20:40:40.682269+00:00",
@@ -2436,22 +2452,6 @@
       "source_title": "US-approved nerve stimulator may not actually help children with ADHD",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222",
-      "created_at": "2026-12-18T13:00:50.789163+00:00",
-      "category": "tech",
-      "headline": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7d4d9ecdf3e686847ec4d8d333e430460c1f67e3641cd817dddd2d6775c25222",
-      "source_title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एन्थ्रोपिकले वैज्ञानिकहरूलाई क्लाउडका हजारौं जैविक ‘आविष्कारहरू’ परीक्षण गर्न आग्रह गर्‍यो",
-      "summary_ne": "एन्थ्रोपिकका अनुसार यसका क्लाउड एआई एजेन्टहरूले जीवविज्ञानमा «हजारौं» सम्भावित आविष्कारहरू उत्पन्न गरेका छन्। अब, कम्पनीलाई क्लाउडका «अनुमानहरू» लाई वास्तविक संसारमा परीक्षण गर्न मद्दत गर्न मानव वैज्ञानिकहरूको आवश्यकता छ र उनीहरूलाई त्यसो गर्न प्रोत्साहित गर्न १०० मिलियन डलरसम्मको अनुदान दिने घोषणा गरेको छ।"
     }
   ]
 }
