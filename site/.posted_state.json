@@ -1,6 +1,5 @@
 {
   "seen": [
-    "4b3b78bd29bf4a8a7604a5f0465eb1868f3a526e6ee9ccceea4665cabcef13dc",
     "d61c5c98da7f9af65d7af8a20ae59d652f6eae1ce39350714ca8cfd6da187b80",
     "fd3d7f01dd9c7c7572947c32d09b82392d511511ab7c8466d98ab99436bbdf0e",
     "711a0fdf1a4586743094fb1514bd3ebb3fcd6d990b3aa016a8e0b9c3f1ac62dd",
@@ -4999,7 +4998,8 @@
     "d93d71698ec60b6ee6b8f919e4cf491425879755a880ab9c7e462775014ab540",
     "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
     "af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
-    "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66"
+    "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
+    "b8b1e2fe702b7178b02ac613afe76143071c91d74b865652a730e7682ccc090c"
   ],
   "titles": [
     "These 10 charts show what changed in AI in 2026",
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 158
+    "calls": 159
   }
 }
