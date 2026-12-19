@@ -1,9 +1,5 @@
 {
   "seen": [
-    "7a855a768ae00d4f14be3cae4af2471b5f1fba58eef65542371ab380f5d73f2e",
-    "cd011d3acc716c85c849d5f05d9cd2f38e50980b6e71ff4fa34a65c428a014bd",
-    "fe5e34562fbcd33d146e6021a5f5eaa16ebb0b2bdf16bdb8eca52d7c920d2a9a",
-    "fc993d8c0709824a67d6ee2914f2cb2411138a62db7fe81ed442df6f15789fc2",
     "d92b88b5b88a442da20630008507b0704c1c718e593213ce0172f1ef251d429b",
     "d7b0730e3e8269f758e2b95e0a91a0eb5317084dd80ffff46f01979c6d9cbba5",
     "ddef38d8ed04279816b7957b7f2f3b533658a01c45dbb35be22ea5836278e904",
@@ -4999,13 +4995,13 @@
     "e0f78de9278684abd25d00720a2e7600867e628d1e89904dae63b6e6a782c7bd",
     "c4b8f14adde04738348cd83b08febbcf89ee9b0383bd3c9d024396c885940a4e",
     "5d480eadbbeddd86bd6548a53d1d6c9c1e412fe504b64e8976bc609dbbdf54e4",
-    "53065ac60e8660285c3fcb08d9f77bcea0278553a0a3d14a8c236644c6cfab2b"
+    "53065ac60e8660285c3fcb08d9f77bcea0278553a0a3d14a8c236644c6cfab2b",
+    "64a3541bb8e735bf7c7af30fcf97b26d36c3dc826989c82ec1cbcfe908c20daa",
+    "b3b59a3a6dd45dd389d14583f6d4dbc47089f2fe61eb454603a803de3e821f2e",
+    "281de630f0c75a6e0623dbd17408b16a618a74f860e91daca94231037bdfcdd7",
+    "ccd1303cc505747f96d77480a8723837ad5ec3dd6413f37f89ae57beaa14d837"
   ],
   "titles": [
-    "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-    "This week’s new questions",
-    "How Higgsfield built a fast-growing business around AI video",
-    "Lamichhane calls for impartial probe into attack on Nepali peacekeepers",
     "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
     "Best Stocking Stuffers Under $50: Shop Gifts That Will Arrive Before Christmas",
     "Avengers: Secret Wars Won’t Change Based On Fan Response To Doomsday: ‘It’s Just Generally Bad Policy’",
@@ -5301,20 +5297,24 @@
     "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
     "Chinese premiere of Dune: Part Three cancelled",
     "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-    "Ask HN: How can one help improve open models?"
+    "Ask HN: How can one help improve open models?",
+    "Dhulikhel-Khawa road to remain closed for construction",
+    "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
+    "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
+    "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 9,
-      "gaming": 9,
+      "entertainment": 10,
+      "gaming": 10,
       "tech": 6,
       "science": 6,
-      "music": 9,
-      "nepal": 9
+      "music": 10,
+      "nepal": 10
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 90
+    "calls": 91
   }
 }
