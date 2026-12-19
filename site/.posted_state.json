@@ -1,9 +1,5 @@
 {
   "seen": [
-    "b1a05fd157fd4cd2ee90d7846af187250688a1f61bd7e3cee9feb3de6ee86b49",
-    "61ca11c9ace2e6b9735d911a1f73b4247b23b6911296418fe0695fdba556cc43",
-    "1518f3446aeb56ac3a663adfcfb265dd3769c6002b8eed3eef215d3cbd635360",
-    "2668c25d9d64faf2b23a9a9f4bfdfc222d78bc60e6fa34bbffbf2f803ee962a6",
     "c04922503c5f1f5af60e43f41db5a392e41f27c76c2cc247e30c8335ecd14ddc",
     "9d8f863aee94bf5bc63e33f55c733b1c0c7b56b3788db7de78e752d82156e52d",
     "6e3abaea826f10368d783ff9462229a2e81fc4ede119e800d326e350f76be191",
@@ -4999,12 +4995,13 @@
     "6a0ffece644964cf40cf32aa84fcbaf3ac332ea62e2d51ca8f6767dab63dc220",
     "a1044d941c3e3830d3fd7c1e6fe8727e92986c264d284420eeae81147da6606d",
     "ac03faf07a9da8900e8bb427c3f06d50e641ae2550405c67942bb606a7d9a200",
-    "740ac23e076234bc56cff87dd56d74699d47572ad4f52b3b71b09b213c9f446f"
+    "740ac23e076234bc56cff87dd56d74699d47572ad4f52b3b71b09b213c9f446f",
+    "d2fbd6c1ea6da779f6a9c2990dd993bfcd82ec3de40c89ca67e22a10966673f2",
+    "ae82656d25382aef7e7dfcd18c7a4f368ca826cac68d8fcc5cbdd6732ecfa23d",
+    "4c5a625fca3ed751ab87d1cb634e100d7d10c6f23dc61c28e175feced59dc798",
+    "3a0c7aa5ba899f1fba9c8b32d2cfd3dc14e20ed7de95946f68a3cbafdf1b87db"
   ],
   "titles": [
-    "If an alien civilisation lived on a nearby planet, how could we tell?",
-    "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
-    "Show HN: I'm 80 and built a wisdom playground with AI",
     "UN Chief expresses sorrow over deaths of Nepali peacekeepers",
     "Terra’s Parting Shot",
     "Viral Sim Shows What It’s Really Like Living With ADHD",
@@ -5301,20 +5298,23 @@
     "Nepal improves in ICC ODI rankings",
     "What we've been playing - \"I liked the talking frogs\"",
     "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
-    "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford"
+    "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
+    "Fire destroys property worth Rs 150 million in Jhapa",
+    "An Outlast movie is once again in the works",
+    "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 11,
-      "gaming": 11,
+      "entertainment": 12,
+      "gaming": 12,
       "tech": 6,
       "science": 6,
       "music": 11,
-      "nepal": 11
+      "nepal": 12
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 110
+    "calls": 111
   }
 }
