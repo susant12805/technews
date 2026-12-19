@@ -1,6 +1,5 @@
 {
   "seen": [
-    "bdd2d3c2f2f80acfdfe7804235d14b3406681365acc6a2f9f0d786fb502afb36",
     "1617da4041a36ee684f25d75f9c1afa06f289190a9a3bc2b59a6d022b2dfa11d",
     "7dff61bc444051e3ea59dd703a3352a523ab176a792002cde5d64fdde18c8791",
     "d54b2f4e046e389dbcd45fb5bc38ab05f17c3d9b60539daa84b8ee1329889a18",
@@ -4999,10 +4998,10 @@
     "a062488918b340ece8a3e99bc0356ec78c8fd9e79b8484b92235ced4c9d911a0",
     "65d594303af7c7741a7718b41dbdb37de214b6c51e76531ad442fd78877e5940",
     "ff184182c7d64d5a9925f479c8d5ca0c99ce27a1c00c1a0b378b8c425aeed484",
-    "459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74"
+    "459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74",
+    "657c5aabdd0e1f0646a40c80945832f5508616c9d2c868e1f4ec3d48e35d6166"
   ],
   "titles": [
-    "Gemini Live 1 and Gemini Live Duplex 1",
     "My £83 a year pension forecast was a shock - it's never too late to start saving",
     "Mahakali Corridor construction yet to gather momentum",
     "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
@@ -5301,20 +5300,21 @@
     "Partly cloudy conditions expected in three provinces",
     "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
     "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
-    "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+    "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "NASA Announces New Awards for 11 Innovative Aerospace Concepts"
   ],
   "daily": {
     "2026-12-19": {
       "entertainment": 4,
       "gaming": 4,
       "tech": 4,
-      "science": 3,
+      "science": 4,
       "music": 4,
       "nepal": 4
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 31
+    "calls": 32
   }
 }

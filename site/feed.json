@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-19T02:40:32.532737+00:00",
+  "updated": "2026-12-19T02:46:09.197793+00:00",
   "posts": [
+    {
+      "id": "657c5aabdd0e1f0646a40c80945832f5508616c9d2c868e1f4ec3d48e35d6166",
+      "created_at": "2026-12-19T02:46:09.197793+00:00",
+      "category": "science",
+      "headline": "NASA Selects 11 Innovative Aerospace Concepts for Further Research",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=657c5aabdd0e1f0646a40c80945832f5508616c9d2c868e1f4ec3d48e35d6166",
+      "source_title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "459b9f1e320ff2ad340c5eb62613d860287b268c6538e685abcfbba74da5da74",
       "created_at": "2026-12-19T02:40:32.532737+00:00",
@@ -2429,22 +2443,6 @@
       "hot": false,
       "headline_ne": "बेलायतको अर्धचालक (सेमीकन्डक्टर) क्षेत्रको क्षमता विस्तार गरिँदै",
       "summary_ne": "विश्वस्तरीय नवप्रवर्तन, बढ्दो व्यावसायिक गति र बलियो तथा दीर्घकालीन वैश्विक मागमा आधारित बेलायती सेमीकन्डक्टर क्षेत्र एउटा आकर्षक लगानीको अवसर हो।"
-    },
-    {
-      "id": "4d8bb0f52ba8242cf826d6539e38fff28cf8d200baa721beb3fa75a255132f00",
-      "created_at": "2026-12-18T00:15:37.296382+00:00",
-      "category": "business",
-      "headline": "Why some cyclists run red lights - and what could stop them",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4d8bb0f52ba8242cf826d6539e38fff28cf8d200baa721beb3fa75a255132f00",
-      "source_title": "Why some cyclists run red lights - and what could stop them",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "किन केही साइकलयात्रुहरू रातो बत्तीमा पनि कुद्छन् - र उनीहरूलाई कसरी रोक्न सकिन्छ",
-      "summary_ne": "यसलाई कसरी राम्रोसँग समाधान गर्ने भन्ने बारे प्रमाणहरूले हामीलाई के बताउँछन् - व्यवहार विज्ञानको सम्भावित भूमिका सहित।"
     }
   ]
 }
