@@ -1,8 +1,5 @@
 {
   "seen": [
-    "8e864123a68821525256a4799d64355339258a0d4f1bbeb59fa940fa68a6e0cd",
-    "abe28714cf62ec72846756da5f789be06e6067d48dec3032880525837ddc077d",
-    "c1246793d50e9168810af592d7609ccb5a275f81947ac124944b79c640a12324",
     "b16c71def89810101e8f98c46a7b20c4ccb549e9e5be8fec78ef05796f07ac4d",
     "c12d8d75a8c709b432ea8dcb94ebffb961e303e5ceca1268bf2b54466b12d0dd",
     "63b3d823c912e07cb120b94f66ce0029559c269c05f242869f757b7df2df3731",
@@ -4999,12 +4996,12 @@
     "06ed17aad94821f266fb5640b92cb809a421afdd3f3529b6ad2962fc2417e43f",
     "1411cebc3090d71aca546cd64c7441c881da696d171eb4a46e07dbd3113101ad",
     "3a37370c5da0743346e7d8d0f9268c893b9ac89c1a3d685f7ae34538681aacb4",
-    "351d802bc72c29acd890e2da979ff845e26060e45b7813e5649b7fb08308af2c"
+    "351d802bc72c29acd890e2da979ff845e26060e45b7813e5649b7fb08308af2c",
+    "3d049a9df60ea992bfa2217854cb8ba26a5ac79be9477585a283de1f581887c8",
+    "56d34c9c75c68f972b37546f7e588517054fb87dcb3eb9d20ac2bd66116febb9",
+    "a7d439b41b1bdf3c40a9783549a0c950068cf98cb2e9882bf09e0f8eb14653d7"
   ],
   "titles": [
-    "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update",
-    "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
-    "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
     "Hackers are coming for quantum computers, warns the FBI",
     "Google is limiting Search results for users who aren’t signed in",
     "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -5301,20 +5298,23 @@
     "Former employees say OpenAI and Anthropic prioritized winning over safety",
     "Minister Mehta inspects GP Koirala Hospital",
     "This is why he sounds so familiar...",
-    "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’"
+    "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
+    "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
+    "Security Council members urge probe into deaths of four Nepali peacekeepers",
+    "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 17,
-      "gaming": 17,
+      "entertainment": 18,
+      "gaming": 18,
       "tech": 11,
       "science": 6,
       "music": 14,
-      "nepal": 17
+      "nepal": 18
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 170
+    "calls": 171
   }
 }
