@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2db142d8280fa13333777dde1194055d3bdf09a1189e7108b313c7179362787a",
     "cc755601990bba4c706c640f09916188ee490ddd71face811c8023d8d61f49c8",
     "9332dde5987f832fb269ac566603874705d3334ee4ade2bad4178acf08ff0253",
     "83f5d3a71c067a01ba7607695b84a472af87863330166d75fee9d95b3d31dbd2",
@@ -4999,7 +4998,8 @@
     "1060ad575238ea6062c7079e93f915542938795e8a6f59b1c13b43db63e1f297",
     "b38d954d2d6ce4ece2e37eb437f3b133e062f0e5f4e7393214f847f4094733ec",
     "54f2463f8804e278b270851d6aeee31e96ae7b69d63e9f167ecc8eb901cbba6a",
-    "8752a9626bb9f6f14cf3b13b5961b4ae32aa84290439ed982e7ce8b97239fa82"
+    "8752a9626bb9f6f14cf3b13b5961b4ae32aa84290439ed982e7ce8b97239fa82",
+    "f6b07e1851abdfee6b07f83ce2cfc9b27d414c537ec3dab2ad15e6f518f7abe8"
   ],
   "titles": [
     "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 49
+    "calls": 50
   }
 }
