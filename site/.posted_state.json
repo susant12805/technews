@@ -1,12 +1,5 @@
 {
   "seen": [
-    "fd3d7f01dd9c7c7572947c32d09b82392d511511ab7c8466d98ab99436bbdf0e",
-    "711a0fdf1a4586743094fb1514bd3ebb3fcd6d990b3aa016a8e0b9c3f1ac62dd",
-    "48d00172344212c33a965a1c988151aa4bdc160fab705ff70efba98d3bec9477",
-    "9e9465e6fbccd3568b8a000f3cc643ff9ac0ebe1b622e2ef840f2c9a895da6ac",
-    "b7c890a44b0443b84524f66fbe64017fc7ab89502a435e8b8e469d23011b716f",
-    "170a6d4375049d1b241f8e4d5e8a1e96f44ac072eddfecf8b7bd360f7b457a3e",
-    "482ba5973853006486a0b762603ae4b8b6653d57720fd85d3c05ef4ab2a8b52d",
     "8e864123a68821525256a4799d64355339258a0d4f1bbeb59fa940fa68a6e0cd",
     "abe28714cf62ec72846756da5f789be06e6067d48dec3032880525837ddc077d",
     "c1246793d50e9168810af592d7609ccb5a275f81947ac124944b79c640a12324",
@@ -4999,12 +4992,16 @@
     "af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
     "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
     "b8b1e2fe702b7178b02ac613afe76143071c91d74b865652a730e7682ccc090c",
-    "3c282715f51055b61838629a328287c6cc16fff34357ea342d1de1257e2b5416"
+    "3c282715f51055b61838629a328287c6cc16fff34357ea342d1de1257e2b5416",
+    "fbdaa9aa8d8fb7c454ee6e3d004ce7f1d6c9adc7210b0f1692ce9ca35ecf3e7a",
+    "d2dbc5c5a0e43d05cd8a51603a0a0368384539f76b85224cb584145adc9b7a52",
+    "606ab8d72dd114f9f85d7e1088983e63330296b176e4c35afee7845dc8f3f117",
+    "06ed17aad94821f266fb5640b92cb809a421afdd3f3529b6ad2962fc2417e43f",
+    "1411cebc3090d71aca546cd64c7441c881da696d171eb4a46e07dbd3113101ad",
+    "3a37370c5da0743346e7d8d0f9268c893b9ac89c1a3d685f7ae34538681aacb4",
+    "351d802bc72c29acd890e2da979ff845e26060e45b7813e5649b7fb08308af2c"
   ],
   "titles": [
-    "These 10 charts show what changed in AI in 2026",
-    "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
-    "Nepal-South Korea",
     "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update",
     "3 Makoto Shinkai Movies That Are 10/10 Anime Masterpieces",
     "Justin Trudeau Opens Up About Katy Perry and Dating Later in Life: ‘It’s Liberating and Validating’",
@@ -5301,20 +5298,23 @@
     "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
     "Mitnc – MIT for everyone except Anthropic license",
     "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
-    "Former employees say OpenAI and Anthropic prioritized winning over safety"
+    "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "Minister Mehta inspects GP Koirala Hospital",
+    "This is why he sounds so familiar...",
+    "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 16,
-      "gaming": 16,
+      "entertainment": 17,
+      "gaming": 17,
       "tech": 11,
       "science": 6,
       "music": 14,
-      "nepal": 16
+      "nepal": 17
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 160
+    "calls": 161
   }
 }
