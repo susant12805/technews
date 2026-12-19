@@ -1,10 +1,5 @@
 {
   "seen": [
-    "cb1045228bcfa3ce05eb4fc7c0c398868175f4994d5fb1be837d6493cdc974de",
-    "0a4c3f0a4a6fbfb1178d3019585f9a208451385ca63605e10863f966f951c199",
-    "11c889721f6161ad869039cf858b6be250aaa3ce2df3b3a94c8a336472b75106",
-    "801645eca5efd8803abb8dc6d9cf48c70356025a3380b301f96f737354118167",
-    "377c3796df862b81756957ce951f8dcc267e703f69886019ee2439da4cca5810",
     "f42a61d2e5988b74671b965f9c3fbc239deba8bc24edbd72a5612cde2765a165",
     "f32192fe608296d2fe71a2c64b860d151251c4284665f1a0a82d1639275176a5",
     "2836d2eb420d8f5a7100d15d102a595bde4e6f5316db5de8667ad2cab96e3a04",
@@ -4999,13 +4994,14 @@
     "53123ef746e3865aca5b271499fed9ccde5dad557a549949088f7e082d5acb5c",
     "47c413459f26dda7302f50bbb80ca718760cdb0cb142c75cf1cc168ae66ecc8e",
     "3508595942ea40ef34d290b526af46c942560f3c7da3867f8753e4ddca330dd0",
-    "ace164b97ed47beb243881e9b7fcbf68366b5eb4f9c53db6d2d36025f9006efb"
+    "ace164b97ed47beb243881e9b7fcbf68366b5eb4f9c53db6d2d36025f9006efb",
+    "ab31795f44caed04c2b612c3e8e06421bdcda8287511bbc976be51e21407c24c",
+    "811480119eea72ff737ced3e49a4c1ceb5c848ca354706f060f00a939b7420cc",
+    "5259b2f72bd3db7b5372c26e393e9becb2e182aea31c9ed5035d3c1b64bf6e23",
+    "5104062475481f62b16ca3cd2eec1ea2e076beaf00ae76382b46f2140c144496",
+    "94e931d624d51f3b9a2ad6ac58a79ce11bda51632f37a4e97152fec3de4becee"
   ],
   "titles": [
-    "Will these two arbitrary thresholds really determine the fate of humanity?",
-    "New ordinance offers no route to reopening Chitwan’s former jungle hotels",
-    "Four Nepali UN peacekeepers killed in Israeli strike on UN base in Syria",
-    "The Russo Brothers Are Definitely Not Mad About Avengers: Doomsday Reviews",
     "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
     "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
     "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
@@ -5301,20 +5297,24 @@
     "Expanding our safeguards on AI research",
     "‘Timberlake’: Where Was JC Chasez? Was Britney Spears Ever Contacted? Docuseries Director Responds to Burning Questions",
     "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
-    "The latest mathpocalypse drop is a new low for responsible scientific disclosure"
+    "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
+    "Dragon boat race begins in Pokhara today",
+    "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
+    "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
+    "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now"
   ],
   "daily": {
     "2026-12-19": {
-      "entertainment": 6,
-      "gaming": 6,
+      "entertainment": 7,
+      "gaming": 7,
       "tech": 5,
       "science": 6,
-      "music": 6,
-      "nepal": 6
+      "music": 7,
+      "nepal": 7
     }
   },
   "llm": {
     "date": "2026-12-19",
-    "calls": 60
+    "calls": 61
   }
 }
