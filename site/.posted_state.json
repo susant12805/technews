@@ -1,8 +1,5 @@
 {
   "seen": [
-    "877d85daaad8994ed6649c9c8c7799a30b4c5fa43313584ccf280d6b2d5e09ff",
-    "8f47249cbefc4a269df47b53c6ae417087427e7d3295fe998112c1a1fa5c0f33",
-    "cab0714be565fa3d00646984adee3394d27bc2be5b4ec0fa7136b82db73552ce",
     "931bd5b229cb4e8589ca5e2f7da9caae99a5f629349bd6ecae190d709cd5ff56",
     "838ba1485103b9ee2d363c3c41ed87741755c1476f54ee34ff68ee814e1cd1c3",
     "9f063432e7db1b39929c7101cd5fb4deccca3d86ed7ce5cc408d446b50e465c5",
@@ -4999,12 +4996,12 @@
     "bc50a72f23ca1c14dd8e48a363302bf88cf3ce4b7060099de3ca2b1d7202b695",
     "e21c06845b257d502c163e468547ec3489bb937be747c4e02d5910915859c09b",
     "abe1efc0d9f714b4ca3b047126bb63bd729e16fd2f059bfc8acedecaac2f21f5",
-    "2e60311280d73b6b344d6cda0dcfbb4a79d90eb8abfa5e9fe83ead09db56ba22"
+    "2e60311280d73b6b344d6cda0dcfbb4a79d90eb8abfa5e9fe83ead09db56ba22",
+    "3a6d0ba35025141f2fb6574b1911304c14598517ab6434aa35913f825deb16f5",
+    "0037fb5067296f0e94bedc16bbcdf6ca202e933206a2bc99a85fa49a797309ef",
+    "933101e3f97e02a93558e32b6f9d81ad427a5f202295fb2a4ba36923cfb363cf"
   ],
   "titles": [
-    "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
-    "Protest held in Kathmandu against Israel over killing of Nepali peacekeepers",
-    "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
     "You can use Claude to dictate text in other apps and websites now",
     "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
     "Mistral takes aim at China’s open AI dominance with two new models",
@@ -5301,13 +5298,16 @@
     "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
     "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties",
     "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-    "I asked an AI bot to make my phone calls. Here's what happened"
+    "I asked an AI bot to make my phone calls. Here's what happened",
+    "Syrian president offers condolences over deaths of Nepali peacekeepers",
+    "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+    "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 9,
-      "gaming": 9,
-      "nepal": 9,
+      "entertainment": 10,
+      "gaming": 10,
+      "nepal": 10,
       "music": 4,
       "tech": 1,
       "business": 1
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 90
+    "calls": 91
   }
 }
