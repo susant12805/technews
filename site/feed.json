@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-20T13:25:26.856480+00:00",
+  "updated": "2026-12-20T13:50:37.083910+00:00",
   "posts": [
+    {
+      "id": "964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
+      "created_at": "2026-12-20T13:50:37.083910+00:00",
+      "category": "tech",
+      "headline": "Tool Released to Block Anthropic Web Traffic",
+      "summary": "A new GitHub repository allows website owners to block traffic from Anthropic. The project was shared on Hacker News for site administrators seeking to restrict AI scrapers.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/LEXUGE/robotic",
+      "image": "https://opengraph.githubassets.com/9112a539a47b981b16490944a5d975961d0ffceeda683bc8833faa58b69533e7/LEXUGE/robotic",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
+      "headline_ne": "एन्थ्रोपिकको वेब ट्रिफी रोक्नका लागि नयाँ टूल सार्वजनिक",
+      "summary_ne": "एउटा नयाँ गिटहब रिपोजिटरीले वेबसाइट मालिकहरूलाई एन्थ्रोपिकबाट आउने ट्रिफिक ब्लक गर्न अनुमति दिन्छ। यो परियोजना एआई स्क्रैपरहरूलाई प्रतिबन्धित गर्न चाहने साइट प्रशासकहरूको लागि ह्याकर न्युजमा साझा गरिएको थियो।",
+      "source_title": "Block Anthropic traffic from your websites",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-20T13:50:37.083910+00:00"
+    },
     {
       "id": "f30cbd34536c11cb71522e78e307787dc78c35d6847abf17938cafba9264ac26",
       "created_at": "2026-12-20T13:25:26.856480+00:00",
@@ -2438,22 +2455,6 @@
       "hot": false,
       "headline_ne": "एभेन्जर्स: डुम्सडे:कोटकुको समीक्षा",
       "summary_ne": "एमसीयूको सबैभन्दा ठूलो क्रसओभरले आफ्नो अस्तित्व प्रमाणित गर्नको लागि लामो समयसम्म प्रयास गर्छ, तर सफल हुँदैन।"
-    },
-    {
-      "id": "0a5e5fb12e6530f3dc96def83cae8628ee07d9ec4bfea009c5d550f92aae497e",
-      "created_at": "2026-12-18T21:51:01.785917+00:00",
-      "category": "music",
-      "headline": "Interpol Announce New North American Tour Dates",
-      "summary": "The alt-rockers have expanded their 2027 North American tour with a run of west coast dates in May 2027. Interpol Announce New North American Tour Dates Alex Young",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/interpol-north-american-tour-dates/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Interpol.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0a5e5fb12e6530f3dc96def83cae8628ee07d9ec4bfea009c5d550f92aae497e",
-      "source_title": "Interpol Announce New North American Tour Dates",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "इन्टरपोलले उत्तर अमेरिकी टुरका लागि नयाँ मितिहरू घोषणा गर्‍यो",
-      "summary_ne": "वैकल्पिक रक ब्यान्डले सन् २०२७ को मे महिनामा पश्चिम तटमा हुने कन्सर्टहरूसँगै आफ्नो सन् २०२७ को उत्तर अमेरिकी टुरलाई विस्तार गरेको छ। इन्टरपोलले उत्तर अमेरिकी टुरका लागि नयाँ मितिहरू घोषणा गर्‍यो — एलेक्स योङ"
     }
   ]
 }
