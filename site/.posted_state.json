@@ -1,8 +1,5 @@
 {
   "seen": [
-    "b26600963a46291eed5c3fdeb8e10e1f0a7cf85de1ceed216d590c1d5a28de77",
-    "fac72307e4b86092fb42af47bfccb8ac26658955a75f305941f3afad6604743c",
-    "29451cfad35c65c6713a33b409421b06941857224277c024a75bdcf8b6cb0593",
     "b0b0d8a03e09294cc39e6c1f7c5ee04a7579bbad3131b10ecbdb5ce99a6814ed",
     "11abfa036c6f70639581981648bc95de24984d46900a115aac365d939b1331b2",
     "013104e1bb712dcebdd31f3e3236bff01eba3a341e2b45b980c933a4e22566fc",
@@ -4999,12 +4996,12 @@
     "a5ad4c1131d041b0c9baf9359ea0af9c7cbe7c410b34bb7cffe2bd40c0c8f00e",
     "ee273e5d34b850533aff65ca620664def9d464b6c26d1cc1167c807ae867e1e3",
     "8543a0b35a6558890d133e5cc38900458d5580fa80b3b1dd98cb7612f10bf08b",
-    "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382"
+    "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382",
+    "04a12db1faf20ea942c7b898b45b8e4c5c5b3f18fb7bfeb28860b4636e8410e1",
+    "d343edd0656caf5ffce84c5a5ea974b8d1600ea934355689cc3f281e0a54afc3",
+    "40d8172504aa3a47555d56d7a9ac642fa5af1bb14cd0c5d43ccc8ce5928710ca"
   ],
   "titles": [
-    "Lalitpur’s heritage conservation and development exemplary, says Vice President Yadav",
-    "Mexican Rock Icons Caifanes and Fobia Among Highlights of Vive Latino Spain’s 2027 Lineup",
-    "Fortnite Winterfest Officially Goes Live with Free Presents for Every Player",
     "Who’s responsible for what an AI agent does with your money? No one’s sure",
     "TikTok Hit With Record $2B-Plus EU Fine, Must Scrap “Addictive” Features: “The App Functions Like a Slot Machine”",
     "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -5301,17 +5298,20 @@
     "1Password to stop using Linux devices after fake job interview led to breach",
     "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
     "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
-    "Nepal’s peak electricity demand hits seasonal high amid cold wave"
+    "Nepal’s peak electricity demand hits seasonal high amid cold wave",
+    "NRB issues foreign currency exchange rates for today",
+    "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
+    "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 1,
-      "gaming": 1,
-      "nepal": 1
+      "entertainment": 2,
+      "gaming": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 10
+    "calls": 11
   }
 }
