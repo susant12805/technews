@@ -1,9 +1,5 @@
 {
   "seen": [
-    "1dff0333c380764a48575da2a3d8520e380b27e3808d9742d048478246cf9b42",
-    "dc589743ac39496863eb666fd9e4ccb6ff7554a3fcd58d0bc8d6c57394fc8d50",
-    "d40814c05e1a47414d4ecdc435cf7b5773294957103025bd8b50d580a50f1f0e",
-    "ef2e1a685c330832d1756e3293cbc1588074e3c1238695f537b2f6d2465839be",
     "83f936945b4b4ef6ae23d61c448c20b5fa1bc8c8e69703b5dc5147f2d191025a",
     "e2f3703f764c11675d9e882b4953abd341c61054083927ffb8cdf5c7f6dff812",
     "e98f2cb0af9f6f9ec19e7a99bde9e2280a9292c3869682246f2860c2c25282d0",
@@ -4999,12 +4995,13 @@
     "18fed786043a137913c99dd8d1f6e2013660bdea5438d278c37cfbce8aef7efc",
     "45c01e825064ed1a7914fc30195d781b12aac3871374c51ff6ae43997c7dcfa0",
     "3b0358697731b1d1a7293e526bdadabb319e75c351fd6d616dd344f3ac4de8b6",
-    "e31198c1f048eeac30e9683c39c33c057fb6b1480c8e8a1bb250133322703716"
+    "e31198c1f048eeac30e9683c39c33c057fb6b1480c8e8a1bb250133322703716",
+    "c254802b7186729a79d6b0e85486fa4b9a59a6726bfa0a19864354d97f91bfa7",
+    "9f42f53c45520d11ce261f7092e700f528ad9580e377bff79e491f08e9e2bc10",
+    "9546be3d0d2bba9a48a3d26c2a8911b2a5971b263e240391c2a55a65bfa1da00",
+    "f346082e5be8dc6dc50513b72b7a45a93d7b1fcb8760fc513bbce8a713e6ce1b"
   ],
   "titles": [
-    "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
-    "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
-    "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
     "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
     "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
     "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
@@ -5301,13 +5298,16 @@
     "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
     "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
     "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
-    "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
+    "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "What free games are on Epic Games Store today (Dec. 20)?",
+    "Foreign Minister Khanal visits UNDOF camp in southern Syria",
+    "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 15,
-      "gaming": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "nepal": 16,
       "music": 7,
       "tech": 3,
       "business": 1,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 150
+    "calls": 151
   }
 }
