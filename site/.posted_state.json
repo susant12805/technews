@@ -1,9 +1,5 @@
 {
   "seen": [
-    "fa9395d4192dec65885c65665fc60722371d069bc74fc2e776024b36716011a9",
-    "abf5de6f80263e02a14ed60e8d264e4d73047d1fe538f1c88f291e0bb42866d9",
-    "e833e37ba32151ac9e6a2a1713e9aa47864198ff07b2d827704a31ecf99c7c72",
-    "4bc0a81032b9e796090b22c4017e954c0bcb4b952f8cd8d9a3be4ae4c8658c12",
     "af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
     "62f4ad1b563bb3bb391b0feeacfd7b610bf45c93578fdaf8f8735d3c1d8affae",
     "4fbc8bf0ed36bee56c975707d17939b626dc10307ff91eaa1a231988debd40c8",
@@ -4999,12 +4995,13 @@
     "c50df3ec948c9e90edf98f85ba6540eac7dc51ab2434f2f64be8ab780064aa5e",
     "dd486823e3c07836cb5d3fd6fd9cfbed5c04dab5046ac92de5bd29fe147982a1",
     "870a537ef40ade3debda824716fe95816739e07c8e168fc951dcbf0c76b87d4d",
-    "f10cdb5d9781640c6011515c6e355f956a8d0b22732a5502d7941fb793455501"
+    "f10cdb5d9781640c6011515c6e355f956a8d0b22732a5502d7941fb793455501",
+    "ad2b2184ad30268d30c2099e6d2169c8a57f292628a949df954a7f055aa4bf13",
+    "7bc1b63989915435971ccf744c4e6498ca5593f8a17232aa57ea9dcd66e238c3",
+    "8cd450a327ea03a29f42ed8d93b78bdec8a4a31683b37952a29997521963aba1",
+    "f30cbd34536c11cb71522e78e307787dc78c35d6847abf17938cafba9264ac26"
   ],
   "titles": [
-    "Nepali peacekeepers in the line of fire",
-    "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
-    "Small pipes could be a big business—if Autofac can automate it",
     "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
     "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break",
     "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -5301,13 +5298,16 @@
     "5 Biggest Changes the Denis Villeneuve Sci-Fi Sequel Makes to Dune Messiah",
     "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
     "Structural reforms essential to boost tourism-led economic growth: Finance Minister Wagle",
-    "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer."
+    "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+    "Labour Minister vows to make foreign employment governance transparent",
+    "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
+    "Joanna Page says festive film and TV roles means 'I am Christmas'"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 12,
-      "gaming": 12,
-      "nepal": 12,
+      "entertainment": 13,
+      "gaming": 13,
+      "nepal": 13,
       "music": 4,
       "tech": 2,
       "business": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 120
+    "calls": 121
   }
 }
