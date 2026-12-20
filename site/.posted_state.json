@@ -1,7 +1,5 @@
 {
   "seen": [
-    "fd693983e96cdd183f622a2c034d72a30a080706f23c122f93262d64760cf07d",
-    "f92075de8e5515e83d2031b61e2447041d8df1d5c57468e25dca86227dfb5579",
     "390b4beb566312d3c6cdb5bc0d6b259739d65b338828a9c152cd0363ed028c2a",
     "07b45413380ff5bf05d9f05195a63929396bd4d20e947f6dcd9ec32c46df4228",
     "919b32a81098c014e6d33b798ea7c49a472cbf7a070f07f882e736644d30f8bd",
@@ -4999,10 +4997,11 @@
     "4ab14ffdc8b7c2c26fb5d1b8b9599648b7a87b614e5236e1a90a25c3787cfcfa",
     "62dbc4a93a25ecfaffba97accad7cb73f55d8da8ced56da0aa1a0fc848fac6e1",
     "e52bfd9be18d63e80c740be3462c33ba30db5f303e4388161821e55dd1881741",
-    "49611ffbc69116670410c0dbeab53d51150cffa34d4315438b0d16498aabd29d"
+    "49611ffbc69116670410c0dbeab53d51150cffa34d4315438b0d16498aabd29d",
+    "db5907517385197da78097cc5774a21f80c4ae631f86378819529383777bacc0",
+    "8eb530568dbecf8eab5cd348184f741e47e1140104e57c84d361bbff801ceffd"
   ],
   "titles": [
-    "Early migration out of Africa may have stalled as the climate got drier",
     "Japan’s moon lander has found a rock from the lunar mantle for the first time",
     "Michael Durrell, ‘Beverly Hills, 90210’ and ‘Matlock’ Actor, Dies at 87",
     "Clutch Is Trying To Break The Mold Of Forza Horizon By Focusing On Story And Giving You A Sick Hookshot",
@@ -5301,7 +5300,8 @@
     "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
     "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
     "Opposition parties to decide House agenda tomorrow",
-    "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four"
+    "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
+    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
   ],
   "daily": {
     "2026-12-20": {
@@ -5309,12 +5309,12 @@
       "gaming": 11,
       "nepal": 11,
       "music": 4,
-      "tech": 1,
+      "tech": 2,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 109
+    "calls": 110
   }
 }
