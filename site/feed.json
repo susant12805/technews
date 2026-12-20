@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T05:05:30.676879+00:00",
+  "updated": "2026-12-20T05:50:46.422989+00:00",
   "posts": [
+    {
+      "id": "e31990e9ad113f65468dc9ce79ee7cd54e5e97113f3fa43f6d7bc3c8c915daad",
+      "created_at": "2026-12-20T05:50:46.422989+00:00",
+      "category": "music",
+      "headline": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+      "summary": "With his new album '45,' the Alabama artist opens up about aging in hip-hop, his creative pursuits beyond music and why he's already finished his next record.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rb-hip-hop/yelawolf-45-album-interview-1236410759/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e31990e9ad113f65468dc9ce79ee7cd54e5e97113f3fa43f6d7bc3c8c915daad",
+      "source_title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "384f29774d777782772d60114ff0a805a9f8c47776117f2c7e3ab47220433ddf",
       "created_at": "2026-12-20T05:05:30.676879+00:00",
@@ -2444,23 +2458,6 @@
       "hot_since": "2026-12-18T17:05:24.372772+00:00",
       "headline_ne": "कस्ट्युम डिजाइनर गिल्डले सार्वजनिक गर्‍यो २०२७ को सीडीजीए मनोनयन: ‘ओडिसी’, ‘ड्युन ३’, ‘माइकल’, ‘ला बोला नेग्रा’ लगायत परे",
       "summary_ne": "कस्ट्युम डिजाइनर गिल्डले शुक्रबार चलचित्र र टेलिभिजन समेट्ने गरी नौ विधामा २०२७ को सीडीजी पुरस्कारका लागि मनोनयनहरू सार्वजनिक गरेको छ। पूर्ण सूची तल हेर्नुहोस्। मनोनयनमा परेका चलचित्रहरूमा ‘द ओडिसी’, ‘माइकल’, ‘द हङ्गर गेम्स: सनराइज अन द रिपिङ’ र ‘प्रोजेक्ट’ जस्ता ठूला हिटहरू समावेश छन्।"
-    },
-    {
-      "id": "079f19b76519cc9c95f132f1f0a0bb16e29c154e85a76bfd60b59661f771fc08",
-      "created_at": "2026-12-18T17:05:24.371167+00:00",
-      "category": "tech",
-      "headline": "Gemini Helium Launches Today to Replace Gemini 4 Hydrogen",
-      "summary": "Gemini Helium is now available, succeeding the month-old Gemini 4 Hydrogen model. The new release outperforms its predecessor while utilizing fewer tokens.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=079f19b76519cc9c95f132f1f0a0bb16e29c154e85a76bfd60b59661f771fc08",
-      "headline_ne": "जेमिनी ४ हाइड्रोजनलाई विस्थापित गर्दै जेमिनी हेलियम आजबाट उपलब्ध",
-      "summary_ne": "जेमिनी हेलियम अब उपलब्ध भएको छ, जसले एक महिना पुरानो जेमिनी ४ हाइड्रोजन मोडललाई प्रतिस्थापन गरेको छ। नयाँ संस्करणले कम टोकन प्रयोग गरेर पनि पूर्ववर्तीभन्दा राम्रो प्रदर्शन गर्छ।",
-      "source_title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-18T17:05:24.371167+00:00"
     }
   ]
 }

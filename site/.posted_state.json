@@ -1,7 +1,5 @@
 {
   "seen": [
-    "7ed064443c9abb50cce7c4b8a329fe9db55b1946dc6de5a1f004e29b832cced1",
-    "700217b16703246dfe3552422b605f9c46fcb01c853402c5bfb25f8aff69b98e",
     "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
     "aa82caeca28250de0c192607fae0fe81d3f1936dcb7cc66681eeaf80bfd656ee",
     "dbb66aaa317e775742a31f0e7c9330ca77fad144ef001ef52bc40c10bceafeae",
@@ -4999,10 +4997,11 @@
     "ffbad20bf7588fa06214e237bcb4cd783ecadbc7affd9c02c01056192046f939",
     "5e95f97e1a2fc60c97bb0c27ce294fec9ede3c51e2ae420e0f60627ecd43a880",
     "a41e053d6ca031619b8ac1ce127ea5dd4a3fce19c7681e3aabc5bc694a90a804",
-    "9ca04581c7860bcc9c0dde106048a29bc1bb6e5a1ef2fa1733484391572cb3ff"
+    "9ca04581c7860bcc9c0dde106048a29bc1bb6e5a1ef2fa1733484391572cb3ff",
+    "991f0da8d55afe81dfbd2a50a405e1f097f33ce93db1727a5f976c4305825daf",
+    "e31990e9ad113f65468dc9ce79ee7cd54e5e97113f3fa43f6d7bc3c8c915daad"
   ],
   "titles": [
-    "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
     "US lawmakers vote to ban Chinese EV sales until 2042",
     "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
     "‘Chad Powers’ Renewed for Third and Final Season by Hulu",
@@ -5301,13 +5300,15 @@
     "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
     "Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria",
     "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
-    "10 Greatest Biographies That Read Like Page-Turning Novels"
+    "10 Greatest Biographies That Read Like Page-Turning Novels",
+    "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 6,
       "gaming": 6,
-      "nepal": 6
+      "nepal": 6,
+      "music": 1
     }
   },
   "llm": {
