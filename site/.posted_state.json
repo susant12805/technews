@@ -1,6 +1,5 @@
 {
   "seen": [
-    "af55a975da928b2d44193f51b1fa090e916b432a6a78dc7bd649d8a1f3a0496b",
     "62f4ad1b563bb3bb391b0feeacfd7b610bf45c93578fdaf8f8735d3c1d8affae",
     "4fbc8bf0ed36bee56c975707d17939b626dc10307ff91eaa1a231988debd40c8",
     "2000c7f7a2eb1d550bc3a5ca3ba776e8c64024fd85321fe2f82bec0531100274",
@@ -4999,7 +4998,8 @@
     "ad2b2184ad30268d30c2099e6d2169c8a57f292628a949df954a7f055aa4bf13",
     "7bc1b63989915435971ccf744c4e6498ca5593f8a17232aa57ea9dcd66e238c3",
     "8cd450a327ea03a29f42ed8d93b78bdec8a4a31683b37952a29997521963aba1",
-    "f30cbd34536c11cb71522e78e307787dc78c35d6847abf17938cafba9264ac26"
+    "f30cbd34536c11cb71522e78e307787dc78c35d6847abf17938cafba9264ac26",
+    "b54e7552ef51c155d56ad6590299cbfb3e7001e448d7a1dd1caa9ea3e564befd"
   ],
   "titles": [
     "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 121
+    "calls": 122
   }
 }
