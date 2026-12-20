@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3c271617871bbfcdeb5a784646aad075bc12493a751090a7d3218ebefc8a0aae",
     "fd693983e96cdd183f622a2c034d72a30a080706f23c122f93262d64760cf07d",
     "f92075de8e5515e83d2031b61e2447041d8df1d5c57468e25dca86227dfb5579",
     "390b4beb566312d3c6cdb5bc0d6b259739d65b338828a9c152cd0363ed028c2a",
@@ -4999,7 +4998,8 @@
     "9ee2af47b0acf58eee540766430724a5ac09efdfabf0aeff1ae27647aee32382",
     "4ab14ffdc8b7c2c26fb5d1b8b9599648b7a87b614e5236e1a90a25c3787cfcfa",
     "62dbc4a93a25ecfaffba97accad7cb73f55d8da8ced56da0aa1a0fc848fac6e1",
-    "e52bfd9be18d63e80c740be3462c33ba30db5f303e4388161821e55dd1881741"
+    "e52bfd9be18d63e80c740be3462c33ba30db5f303e4388161821e55dd1881741",
+    "49611ffbc69116670410c0dbeab53d51150cffa34d4315438b0d16498aabd29d"
   ],
   "titles": [
     "Early migration out of Africa may have stalled as the climate got drier",
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 106
+    "calls": 107
   }
 }
