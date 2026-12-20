@@ -1,11 +1,5 @@
 {
   "seen": [
-    "8b8a78f34e14c114daaf7711da92abbd2cdd3113711e3ff128af2e4a9a774598",
-    "e8ed296c45737d4f629e26acdba9e6b332838a288a61cba5a88e30b9d850d1e0",
-    "969f73a403d6237a74b5062a7788c23bf877804e1efbc51f095030a4f2793af9",
-    "4317164a850b924a35204d140c36317743617ec57b78400f97ef027afdf42393",
-    "94cf7a7715409eeeaea83c9c702e49ac7ce51280bdc2a6e3b5a21e3578c22b5e",
-    "fdeaaf05f277bc0c8d9a89510577a1201a507d290f81ee4ca05201e6aef9f2d0",
     "8e59af09a917ab269e92d222a7228c76e21a78781fcd937e0c648828e30d0f25",
     "7c399cbb552d6a578db7fc5f88d16e26aa200218a6720c622858e7cdd9ea5dfe",
     "bd43e0c450c938e98a9fe9b9629689abd5bb6cd901c2d2e3cbe2627629d9661d",
@@ -4999,13 +4993,15 @@
     "c2a1aec32fcdd285e05c7a86164f5d5a3d70988382e1bd3b65c0a21fd25449b8",
     "881f2e4eec902c0380c68cc25d4a65dc9dc4371c228862e40b582982b3ddddd9",
     "60985b19af6de7c19e67332fc41b1846fa863a12450bd85ef2a2729c1f3565ac",
-    "2fb538e41d0fc7f88472cf27bd14492b190bb1fb7faa9ce44909d5b571998918"
+    "2fb538e41d0fc7f88472cf27bd14492b190bb1fb7faa9ce44909d5b571998918",
+    "ef8b842cfedbf851fd85c5cde163181543875e55987e45339d6e6e8e1e13d5ca",
+    "41256aa1d34ffc6fcf195465ff359fc138c7d214242ef1b428ddecbaaa81b09e",
+    "86958eb99c5c028fbeab406458c8ba41669be90a6beb600bb8911ea279fb8a78",
+    "db1aefdd25cbc3b1341fb63a54452e9142fa65cc078e270ebfb895b8b6daee3f",
+    "28608040ee0a6d5046d2d085ce8adeaa857d6ed7b47851528e32670464337b61",
+    "a6b784fe5949767430d259c678aa239ee561206b5bbfcb701f2d0f4942c64dc9"
   ],
   "titles": [
-    "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
-    "Man found dead in stream in Lamjung",
-    "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "Mercor acknowledges customers paused projects after security incident",
     "‘Paradise’ Confirms Release Date For Third & Final Season",
     "Mistral 5 Nano and Flash",
     "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
@@ -5301,14 +5297,18 @@
     "Charli xcx Gives Saturday Night Live a Gothic Christmas",
     "Chief Minister Yadav fails to secure vote of confidence",
     "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
-    "Marvel Must Bury Steve Rogers"
+    "Marvel Must Bury Steve Rogers",
+    "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
+    "Keshav Pandey elected President of TAAN",
+    "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
+    "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 14,
-      "gaming": 14,
-      "nepal": 14,
-      "music": 5,
+      "entertainment": 15,
+      "gaming": 15,
+      "nepal": 15,
+      "music": 6,
       "tech": 3,
       "business": 1,
       "science": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 140
+    "calls": 141
   }
 }
