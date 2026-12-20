@@ -1,6 +1,5 @@
 {
   "seen": [
-    "32997bbb3c7e5448a514ceaef44c1602d64bcf0a58b5250c57f419ef9211290b",
     "b26600963a46291eed5c3fdeb8e10e1f0a7cf85de1ceed216d590c1d5a28de77",
     "fac72307e4b86092fb42af47bfccb8ac26658955a75f305941f3afad6604743c",
     "29451cfad35c65c6713a33b409421b06941857224277c024a75bdcf8b6cb0593",
@@ -4999,7 +4998,8 @@
     "6018555be96216adef61416cee3c513b74666d97cd0351b51c444a950629c995",
     "a5ad4c1131d041b0c9baf9359ea0af9c7cbe7c410b34bb7cffe2bd40c0c8f00e",
     "ee273e5d34b850533aff65ca620664def9d464b6c26d1cc1167c807ae867e1e3",
-    "8543a0b35a6558890d133e5cc38900458d5580fa80b3b1dd98cb7612f10bf08b"
+    "8543a0b35a6558890d133e5cc38900458d5580fa80b3b1dd98cb7612f10bf08b",
+    "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382"
   ],
   "titles": [
     "Lalitpur’s heritage conservation and development exemplary, says Vice President Yadav",
@@ -5312,6 +5312,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 7
+    "calls": 10
   }
 }
