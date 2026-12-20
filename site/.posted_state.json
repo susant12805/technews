@@ -1,8 +1,5 @@
 {
   "seen": [
-    "03d09c53e47a3e2c7f4231db04c180681f1b703827005ec6c1021c835873a60d",
-    "e12cf51be3e8186eee1bb97efe1c5fe031cd837d6252546dccd2a0fb4ed8ff8a",
-    "dd7d2f81e971360a4d552ffd201454c458a51211f8eb4e1161054e3710d8422e",
     "f9799a351443ca60a32b105d3514cae3376293cca33ba30167f818135ac8590e",
     "1a86dc49dc188e114af2d7799bbee05e5c450e0090248b5433bc6d73558c04c8",
     "2c00dcff40151c419095b0a13247925deb4511c12244673ebe303900782e3ef3",
@@ -4999,12 +4996,12 @@
     "c98798dac129dafffa3e65a993b3b7e973ee071d8ad1d53c981cb4d00b9c8d20",
     "f7835f65d95f51d2bb325f56c8d72d7153eb65b93865d01cbd174f4e742c2949",
     "b5fc77d867cdd842a881284078b077fbb4f0ceaebf8d2bc67d803fd080048819",
-    "ec80adada369207207f92472ffad0bf2ddc3716f411a6b07aec85fa2d756e586"
+    "ec80adada369207207f92472ffad0bf2ddc3716f411a6b07aec85fa2d756e586",
+    "6377c96180b71869a2f14bc678017a10b9f2f4f5b2fbacf78d5a0d6a766f1ca2",
+    "cd1205d327cf72ece602681069bde938554d307e0f0d153d93c3071a004d6a45",
+    "73c8213fefe6c52b738d5ad4bbb20856a5cf9343b854abd544a7c36fe7c44ed6"
   ],
   "titles": [
-    "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-    "Housing, health and welfare: BBC reporters on what PM's plan means for you",
     "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
     "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
     "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
@@ -5301,13 +5298,16 @@
     "What free games are on Epic Games Store today (Dec. 20)?",
     "Foreign Minister Khanal visits UNDOF camp in southern Syria",
     "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
-    "“Dunesday” Makes Box Office History with $443 Million Domestic Haul"
+    "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
+    "Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
+    "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+    "SpaceX to attempt double catch in next Starship test flight"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 16,
-      "gaming": 16,
-      "nepal": 16,
+      "entertainment": 17,
+      "gaming": 17,
+      "nepal": 17,
       "music": 8,
       "tech": 3,
       "business": 1,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 160
+    "calls": 161
   }
 }
