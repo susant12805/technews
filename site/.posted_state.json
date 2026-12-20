@@ -1,9 +1,5 @@
 {
   "seen": [
-    "1a86dc49dc188e114af2d7799bbee05e5c450e0090248b5433bc6d73558c04c8",
-    "2c00dcff40151c419095b0a13247925deb4511c12244673ebe303900782e3ef3",
-    "1ce49a068a3216499e62f5f21f286c40b3db538c157f1a69839553e56d72935b",
-    "d2b520b083d610192b255612b6999e0f78a0825cb6cab5ec19de72d78749b186",
     "1a9955bd3dee1ca1bfdc784cde2dbbc813c316812d20385b18e80aa6bce24894",
     "490867a450197f2b7e85e2def4fddeedc37b9a62b9bfc911e5db27bcca6ec8fc",
     "c9c8e260a1db75d8d0fac3e1d9c93708781e6aeb9dc76cb4fc7f14e816ceb79b",
@@ -4999,12 +4995,13 @@
     "6377c96180b71869a2f14bc678017a10b9f2f4f5b2fbacf78d5a0d6a766f1ca2",
     "cd1205d327cf72ece602681069bde938554d307e0f0d153d93c3071a004d6a45",
     "73c8213fefe6c52b738d5ad4bbb20856a5cf9343b854abd544a7c36fe7c44ed6",
-    "34e0b394b2f0e0c434e412f5e3186b7c7f089bc7a20e7dd7e51f9cb08143533e"
+    "34e0b394b2f0e0c434e412f5e3186b7c7f089bc7a20e7dd7e51f9cb08143533e",
+    "ef8e9b73f41776810e62b6738fda8da8539a710b93da4b5a203109c5716c22c7",
+    "cb8bbd2c6e2d5ca004084851886b14dfbd8902fc565731548937365c101da1fd",
+    "9c6b59b56808bf3e0d2a5e1fe7d40607bfde84ff8aa0f5c5141e3eccc268249a",
+    "a14ac0005e1112c0e2aa2634c57d67cb7e8ce48afdfafc84746a845a8644dc77"
   ],
   "titles": [
-    "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-    "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
-    "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up",
     "Keycloak authentication bypass/account takeover vulnerability",
     "Olivia Rodrigo Announces Live at Third Man Records Vinyl",
     "Taking quantum computing from lab into industry",
@@ -5301,13 +5298,16 @@
     "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
     "Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
     "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-    "SpaceX to attempt double catch in next Starship test flight"
+    "SpaceX to attempt double catch in next Starship test flight",
+    "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
+    "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
+    "NHRC committed to protecting human rights defenders: Chairperson Magar"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 17,
-      "gaming": 17,
-      "nepal": 17,
+      "entertainment": 18,
+      "gaming": 18,
+      "nepal": 18,
       "music": 8,
       "tech": 3,
       "business": 1,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 170
+    "calls": 171
   }
 }
