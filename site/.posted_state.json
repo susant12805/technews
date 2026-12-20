@@ -1,8 +1,5 @@
 {
   "seen": [
-    "b4a35becf8f8471e789fd747e814ddf76298559a6407847907aa9046446cd095",
-    "404c54eae498f18e5011c13c982f87ececb1d6bf6b076a2987cdba1c9430763d",
-    "94a287ab4c92f972a18fbc07a2ceb9ab271182d07799fcdad6dee6d16448fde5",
     "f93bfcaadfcfb76aa0f1fbcb72f0ff2afae189eabb1804248541c495951c17a4",
     "132782fbe5eb89368c902ff379e6d6fcf390e4b2210faae7ba6f7ca18bb63009",
     "e62d9e7b3b3d8dacbe219866c9a60b79c4436e7e1a2078c4b1fbe2c473052456",
@@ -4999,12 +4996,12 @@
     "e50eff2793bfe0b51c8dcfa6e19fff182474ae022e4e1a62816748ea714dfbda",
     "2bb8fcad8e30989ccfd3b71f634eb8c81f6939dd10e4bf5aa1f01a9721551d51",
     "241afd8511cd80590a24d5c7b9d98fbca7e6b263dc8244c1cf6779e4bb79c51c",
-    "fc15a887a1896f25075bb4a8e2a5f3ced437c5b32502f47fdd1ce2c6fd95043e"
+    "fc15a887a1896f25075bb4a8e2a5f3ced437c5b32502f47fdd1ce2c6fd95043e",
+    "5dca12bb1bd4e493a1b2885a52c236c9f9376d5765292ee174db7f23405fcd0b",
+    "d0b91f713abac0f11a9a9810e827e84e76582a97c90dded5d7c4a591a00ea067",
+    "8a7e79e72d12726a11d14e232bf202cca20dca33698d086051648b4ada228713"
   ],
   "titles": [
-    "Taking quantum computing from lab into industry",
-    "Finance Minister Wagle directs tax office to step up revenue collection",
-    "Amazon versus Walmart – the race for faster delivery",
     "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
     "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
     "1Password autofill leaked name, email and partial card numbers",
@@ -5301,13 +5298,16 @@
     "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
     "NHRC committed to protecting human rights defenders: Chairperson Magar",
     "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
-    "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’"
+    "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
+    "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
+    "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
+    "Nepal, Bangladesh discuss trade, energy and parliamentary cooperation"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "gaming": 19,
+      "nepal": 19,
       "music": 10,
       "tech": 3,
       "business": 1,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 180
+    "calls": 181
   }
 }
