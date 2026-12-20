@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3d8f37ec708a74277a834c6a4712c5bb260b0e1d0125f68886e98ebec103859f",
     "4dc88955f3b393e7590e3c34a5d885b7b5eed4c78b760df8bb6d4b59e74fcb2c",
     "b4a35becf8f8471e789fd747e814ddf76298559a6407847907aa9046446cd095",
     "404c54eae498f18e5011c13c982f87ececb1d6bf6b076a2987cdba1c9430763d",
@@ -4999,7 +4998,8 @@
     "cdeeee1bd8f2aa207a97dfd62b02004f52a124b71fe7f91b0f8835938580c230",
     "a8c0c36b203dfbdacf3db92e2dca8330f33f346a5bdbb225ab6c43c4fd08a5d0",
     "e50eff2793bfe0b51c8dcfa6e19fff182474ae022e4e1a62816748ea714dfbda",
-    "2bb8fcad8e30989ccfd3b71f634eb8c81f6939dd10e4bf5aa1f01a9721551d51"
+    "2bb8fcad8e30989ccfd3b71f634eb8c81f6939dd10e4bf5aa1f01a9721551d51",
+    "241afd8511cd80590a24d5c7b9d98fbca7e6b263dc8244c1cf6779e4bb79c51c"
   ],
   "titles": [
     "Taking quantum computing from lab into industry",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 179
+    "calls": 180
   }
 }
