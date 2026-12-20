@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=d343edd0656caf5ffce84c5a5ea974b8d1600ea934355689cc3f281e0a54afc3",
       "source_title": "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "‘डोनी डार्को’ का लेखक/निर्देशकले भने, सिक्वेल पुस्तकमा ‘तीन चलचित्र बराबरको सामग्री’ छ, ‘सम्पूर्ण मूल कलाकार’ लाई फर्काउनेछन्",
+      "summary_ne": "२५ वर्षपछि, ‘डोनी डार्को’ का सर्जक रिचार्ड केली सिक्वेलका लागि प्रलयको घडीलाई पछाडि फर्काउन तयार भएका छन्। सन् २००१ को साइन्स फिक्सन थ्रिलरका लेखक/निर्देशकले सिक्वेलको विकास रोकिएपछि आफूले लेखेको नयाँ फलो-अप उपन्यास ‘द फिलोसोफी अफ टाइम ट्राभल’ बारे यो कुरा बताएका हुन्।"
     },
     {
       "id": "04a12db1faf20ea942c7b898b45b8e4c5c5b3f18fb7bfeb28860b4636e8410e1",
@@ -190,8 +192,9 @@
       "headline_ne": "एफएएका ह्विसलblower को दाबी: एआई उपकरणले एयर ट्राफिक कन्ट्रोलरहरूलाई अन्योलमा पारेको छ",
       "summary_ne": "फेडरल एभिएसन एड्मिनिस्ट्रेशन (FAA) का एक एयर ट्राफिक कन्ट्रोलरले SMART नामक एआई उपकरणको हतारमा गरिएको एकीकरणले आफ्ना सहकर्मीहरूलाई अन्योल र निराश बनाएको बताएका छन्।",
       "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-20T00:30:49.482478+00:00"
     },
     {
       "id": "83da261d37b7c78c64bd3978c6bfbabbdf12ca4326ecfd36892063dcc884cd13",
