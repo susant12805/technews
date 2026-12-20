@@ -1,9 +1,5 @@
 {
   "seen": [
-    "9379e7c132029dbd73aab600d1b6f404e314186be6c5c6d60f7ff163de585442",
-    "4e594df30fd1795f7d706b7ccb82230b3841fa609974170747bb5087320b39f4",
-    "1b679e6e05ea95ad82e838ca9f35c4f19a5d9b2c129faba7b0c6d5ed29c29f6a",
-    "cd47c0b504039c9d6b2244c34b6778edd873ba54f4c141e94a349f21526ddd09",
     "a9437a50ad124cdb7b444bb8e0829fca85e8dcdae03d7476d9342d2567570954",
     "afaf7fe971c72268e660b11c4ff886065b592330678460f3df8fae03f3d79d25",
     "735cbc83cb0e88c29979903794c1cc01a43ce43dc4f2eafaa54a122dd6343b81",
@@ -4999,12 +4995,13 @@
     "32ccf2c64dd2fbde6696d6e7a8ddf0c8296587af788faf182a8a18baba842457",
     "211a39fa17695680aad43859dd056229e355fccdf7f196df7de6e2bc5292fc6b",
     "53dd2707958c4f81413f5ddb793be896fdfd47d50c56ebf7e9689cb0808a7e9c",
-    "919deebf4b90a9411db37ccf1526cbae3fc9b3e8d86c22a270c0de0f377b6c3c"
+    "919deebf4b90a9411db37ccf1526cbae3fc9b3e8d86c22a270c0de0f377b6c3c",
+    "d88435e5af200edfbb4351f3a82c20a5e0d532f9eaa42c8ab821093d14e23558",
+    "e2eb988ce78ad49ba34930aa4858643566bcb5ba909be513da3fc8a8d49a492c",
+    "cf4263538b64fdab80aab35b3151bbe0d0ed01b1e144a291c58b5b739f81882d",
+    "384f29774d777782772d60114ff0a805a9f8c47776117f2c7e3ab47220433ddf"
   ],
   "titles": [
-    "‘Nocturne’ Renewed for Season 2 at Apple TV",
-    "RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards",
-    "Court refuses to remand Congress leader Khatiwada",
     "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
     "US lawmakers vote to ban Chinese EV sales until 2042",
     "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
@@ -5301,17 +5298,20 @@
     "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
     "Madhesh CM Yadav to seek vote of confidence today",
     "Kat Dennings Says ‘Nick and Norah’s Infinite Playlist’ Studio Wanted Her Upper Arms Covered in Costume “To Make Sure I Didn’t Look Too Fat”",
-    "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode"
+    "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+    "Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria",
+    "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
+    "10 Greatest Biographies That Read Like Page-Turning Novels"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 5,
-      "gaming": 5,
-      "nepal": 5
+      "entertainment": 6,
+      "gaming": 6,
+      "nepal": 6
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 50
+    "calls": 51
   }
 }

@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-20T03:50:27.810107+00:00",
+  "updated": "2026-12-20T05:05:30.676879+00:00",
   "posts": [
+    {
+      "id": "384f29774d777782772d60114ff0a805a9f8c47776117f2c7e3ab47220433ddf",
+      "created_at": "2026-12-20T05:05:30.676879+00:00",
+      "category": "gaming",
+      "headline": "10 Greatest Biographies That Read Like Page-Turning Novels",
+      "summary": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/best-biographies-page-turners/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=384f29774d777782772d60114ff0a805a9f8c47776117f2c7e3ab47220433ddf",
+      "source_title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "e2eb988ce78ad49ba34930aa4858643566bcb5ba909be513da3fc8a8d49a492c",
+      "created_at": "2026-12-20T05:05:30.662340+00:00",
+      "category": "entertainment",
+      "headline": "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
+      "summary": "As Saturday Night Live delivered one last show this year, Studio 8H was graced with a myriad of Lorne Michaels’ pals to help ring in 2027. On tonight’s episode of the NBC sketch comedy show, Tina Fey, Jason Momoa and Michael B. Jordan made surprise appearances during host…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/SNL-Chalamet-Cold-Open_31a206.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e2eb988ce78ad49ba34930aa4858643566bcb5ba909be513da3fc8a8d49a492c",
+      "source_title": "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "d88435e5af200edfbb4351f3a82c20a5e0d532f9eaa42c8ab821093d14e23558",
+      "created_at": "2026-12-20T05:05:30.660066+00:00",
+      "category": "nepal",
+      "headline": "Nepal Urges UN-Led Investigation Into Attack Killing Peacekeepers in Syria",
+      "summary": "Foreign Minister Shishir Khanal has requested the Syrian government to fully cooperate with an independent United Nations investigation. The probe follows an attack in Syria that resulted in the deaths of four Nepali peacekeepers. Khanal made the call during separate meetings with Syrian President Ahmed al-Sharaa and Foreign Minister Asaad.",
+      "source_name": "OnlineKhabar English",
+      "source_url": "https://english.onlinekhabar.com/nepal-probe-attack-syria.html",
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Shishir-Khanal-in-Syria-1024x576-1.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d88435e5af200edfbb4351f3a82c20a5e0d532f9eaa42c8ab821093d14e23558",
+      "headline_ne": "सिरियामा शान्ति सेनामाथिको आक्रमणको संयुक्त राष्ट्रसंघीय छानबिन गर्न नेपालको आग्रह",
+      "summary_ne": "परराष्ट्रमन्त्री शिशिर खनालले सिरियाली सरकारलाई संयुक्त राष्ट्रसंघको नेतृत्वमा निष्पक्ष छानबिनका लागि पूर्ण सहयोग गर्न आग्रह गरेका छन्। सिरियामा भएको आक्रमणमा चार नेपाली शान्ति सेनाको मृत्यु भएपछि यो माग गरिएको हो। खनालले सिरियाका राष्ट्रपति अहमद अल-शरा र परराष्ट्रमन्त्री असअदसँगको छुट्टाछुट्टै भेटका क्रममा यो आग्रह गरेका हुन्।",
+      "source_title": "Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-20T05:05:30.660066+00:00"
+    },
     {
       "id": "0e68b01e160e877f6d45adac0cdb34fcfc69965572f326323e99b8df45da151b",
       "created_at": "2026-12-20T03:50:27.810107+00:00",
@@ -2411,55 +2456,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-18T17:05:24.371167+00:00"
-    },
-    {
-      "id": "89e5ed66400dbe232190aa390e63c5be3a01f94264b1f56e845f36008e7a6581",
-      "created_at": "2026-12-18T16:01:06.547172+00:00",
-      "category": "ai",
-      "headline": "OpenAI Introduces Live Video Chat to ChatGPT",
-      "summary": "OpenAI has added a live video chat feature to ChatGPT. The new capability is powered by a model called GPT-Live-1.2.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=89e5ed66400dbe232190aa390e63c5be3a01f94264b1f56e845f36008e7a6581",
-      "headline_ne": "ओपनएआईले च्याटजीपीटीमा लाइभ भिडियो च्याट थप्यो",
-      "summary_ne": "ओपनएआईले च्याटजीपीटीमा लाइभ भिडियो च्याट फिचर जोडेको छ। यो नयाँ सुविधा जिपिटी-लाइभ-१.२ नामक मोडलद्वारा सञ्चालित छ।",
-      "source_title": "OpenAI adds live video chat to ChatGPT",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-18T18:45:28.535085+00:00"
-    },
-    {
-      "id": "668dc6265a0834e4db4939da86897a013e223e1c1388e145447c85341fc0784f",
-      "created_at": "2026-12-18T15:50:35.121203+00:00",
-      "category": "science",
-      "headline": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-      "summary": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=668dc6265a0834e4db4939da86897a013e223e1c1388e145447c85341fc0784f",
-      "source_title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "हाइब्रिड अब्जरभेटरी फर अर्थलाइक एक्सोप्लानेटस् (HOEE)",
-      "summary_ne": "जोन माथेर - नासा गोडार्ड स्पेस फ्लाइट सेन्टर: यस चरण २ अध्ययनको मुख्य उद्देश्य 'हाइब्रिड अब्जरभेटरी फर अर्थलाइक एक्सोप्लानेटस्' (HOEE) को लागि मिसन आर्किटेक्चरलाई अगाडि बढाउनु हो। HOEE ले अन्तरिक्षमा १०० मिटर व्यास भएको तारामंडल (स्टारसेड) लाई विश्वको सबैभन्दा ठूलो आगामी..."
-    },
-    {
-      "id": "0680deee79ac8b03d962c2b47b0d5f4e1f7ee1eb16f007b38b3a69196e313d13",
-      "created_at": "2026-12-18T15:50:35.097291+00:00",
-      "category": "music",
-      "headline": "Sex Pistols Featuring Frank Carter Cancel Final Shows as Steve Jones Ordered to Rest",
-      "summary": "The legendary punk band have nixed their final shows with Frank Carter as frontman due to guitarist Steve Jones' health. Sex Pistols Featuring Frank Carter Cancel Final Shows as Steve Jones Ordered to Rest Spencer Kaufman",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/sex-pistols-featuring-frank-carter-cancel-final-shows/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Sex-Pistols-Featuring-Frank-Carter.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0680deee79ac8b03d962c2b47b0d5f4e1f7ee1eb16f007b38b3a69196e313d13",
-      "source_title": "Sex Pistols Featuring Frank Carter Cancel Final Shows as Steve Jones Ordered to Rest",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "स्टिभ जोन्सलाई आराम गर्न आदेश, सेक्स पिस्टल्सले फ्रान्क कार्टर फिचरिङका अन्तिम कन्सर्टहरू रद्द गरे",
-      "summary_ne": "गीतकार स्टिभ जोन्सको स्वास्थ्यस्थितिका कारण दिग्गज पङ्क ब्यान्डले फ्रान्क कार्टरलाई फ्रन्टम्यानको रूपमा राखिएका आफ्ना अन्तिम कन्सर्टहरू रद्द गरेको छ। स्पेन्सर काउफम्यान"
     }
   ]
 }
