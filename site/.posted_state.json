@@ -1,8 +1,5 @@
 {
   "seen": [
-    "f1ccaeb02855a1e70ce856b2dca40335d42f502be74e0c63b680dbdea3e9654a",
-    "98225834297b63c08789bc9b7047e7f14c693491e29f42c2f0907dc008c93a19",
-    "d4cab157939f44552be35b1702cf1c5fc561f6f7ff1950a7d47ca6785bfa3901",
     "ebbbe7b5a5fd2fd22930ed0045f08c2077b307994647ae5863da3c087d92c25a",
     "09371aa900006e47752b731d3e436b6d154dc9191f6005e682217a538a759807",
     "874f6cd5cc9ac41daddee77d5e640912534fdc032ffada34a539761f0f33e39b",
@@ -4999,12 +4996,12 @@
     "40d8172504aa3a47555d56d7a9ac642fa5af1bb14cd0c5d43ccc8ce5928710ca",
     "40da4bb5acff2c167aecf04c20980e4262d70260cee46664e99f787cbb789ed2",
     "ffb88cced38fa58b12b43c9fccf9c40a12c734884faf1d7fc95395046b880819",
-    "32d6ad8e859b3a743bc1a10ebd9bc8777070ae4d305f8c8fc41975adb4a2bd9d"
+    "32d6ad8e859b3a743bc1a10ebd9bc8777070ae4d305f8c8fc41975adb4a2bd9d",
+    "9a78c124ae498cf64b6d28c02f59bf13555b8f11ae46f1e3db78bb783fad963d",
+    "b218d319b98d21d56c7c33f4b2f23f7e24f6eda9f5293634724d9539944d5f8b",
+    "725276d8e893afd5140cb33fc8d411b73b0e2aad5d62d75f82ce8a94085fba9c"
   ],
   "titles": [
-    "Who’s responsible for what an AI agent does with your money? No one’s sure",
-    "TikTok Hit With Record $2B-Plus EU Fine, Must Scrap “Addictive” Features: “The App Functions Like a Slot Machine”",
-    "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
     "Foreign Minister Khanal plans visits to Israel and Syria after peacekeepers’ deaths",
     "Harvey Goldsmith, Legendary Music Promoter & Live Aid Organizer, Dies ‘Unexpectedly’",
     "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
@@ -5301,17 +5298,20 @@
     "Nepal’s peak electricity demand hits seasonal high amid cold wave",
     "NRB issues foreign currency exchange rates for today",
     "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
-    "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown"
+    "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
+    "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+    "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
+    "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 2,
-      "gaming": 2,
-      "nepal": 2
+      "entertainment": 3,
+      "gaming": 3,
+      "nepal": 3
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 20
+    "calls": 21
   }
 }
