@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9f0742e6cb6007cf71c2d20b795e30aa4e950d90192df702784f32e9f7828d77",
     "ffb001e021861f0cc4c0840c03f9e6585463e44343571f395408f5677dddb557",
     "871679cead2efdb3d178d0d625a053b8dbb9f734f611c39d29108f1bbc82b31b",
     "4c545524bd32de899d7f3149a2280d561c7db2b6c2acea7d1fcadb5ea6280010",
@@ -4999,10 +4998,10 @@
     "d32130502619dccd5b9d55204f80fb5d85ff839090e73ea55af5a201f4b14f5e",
     "addf165532573df7c46f24b851047061c027baf1a0e97733281834e30292dffb",
     "f02d7f6119dbb1496cb6422f23865e995391368c12635c98ea93fad524d6a4dc",
-    "054eae54cee8d465f8793d42806639deb2afd761bbbf56d98974cf704ad52598"
+    "054eae54cee8d465f8793d42806639deb2afd761bbbf56d98974cf704ad52598",
+    "163de0fead7ea70ce327bb8ac65536147c88cce2ca9ac71a0bb8cbc7c5f7572d"
   ],
   "titles": [
-    "Global post-election report",
     "Nvidia’s board told to testify publicly about chip smuggling next year",
     "Meta’s Muse wants to be the voice of your app",
     "Claude will now let you trigger tasks and write emails by voice",
@@ -5301,14 +5300,15 @@
     "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
     "Govt should be allowed to complete five-year term: Ghising",
     "Megabonk Creator Finally Reveals Their Secret Identity",
-    "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’"
+    "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+    "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 8,
       "gaming": 8,
       "nepal": 8,
-      "music": 3,
+      "music": 4,
       "tech": 1
     }
   },

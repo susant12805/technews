@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T07:45:31.211754+00:00",
+  "updated": "2026-12-20T08:20:37.293327+00:00",
   "posts": [
+    {
+      "id": "163de0fead7ea70ce327bb8ac65536147c88cce2ca9ac71a0bb8cbc7c5f7572d",
+      "created_at": "2026-12-20T08:20:37.293327+00:00",
+      "category": "music",
+      "headline": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+      "summary": "The British singer-songwriter, who released two albums in 2026, makes her fourth SNL musical guest appearance",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/snl-watch-charli-xcx-perform-camera-medley-wuthering-heights-1235680102/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-20-at-3.11.55-AM.png?w=1365&h=767&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=163de0fead7ea70ce327bb8ac65536147c88cce2ca9ac71a0bb8cbc7c5f7572d",
+      "source_title": "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "addf165532573df7c46f24b851047061c027baf1a0e97733281834e30292dffb",
       "created_at": "2026-12-20T07:45:31.211754+00:00",
@@ -2440,23 +2454,6 @@
       "headline_ne": "डेटा सुरक्षा कानुन नबनुन्जेल बैंकिङ सेवाका लागि राष्ट्रिय परिचयपत्र अनिवार्य गर्न नपाइने सर्वोच्च अदालतको आदेश",
       "summary_ne": "नागरिकहरूको व्यक्तिगत र जैविक (बायोमेट्रिक) डेटाको सुरक्षाका लागि कानुनी खाका तयार नभएसम्म बैंकहरूले नागरिकता प्रमाणपत्र र चालक अनुमतिपत्रलगायतका वैकल्पिक कागजातहरू स्वीकार गर्नुपर्नेछ।",
       "hot_since": "2026-12-19T00:55:23.577766+00:00"
-    },
-    {
-      "id": "18d993409f4191cc26fdc0607de529f35d2ed3372dfbb7ce4798ffbc0865cf18",
-      "created_at": "2026-12-18T18:15:35.360732+00:00",
-      "category": "gaming",
-      "headline": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
-      "summary": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
-      "image": "https://assetsio.gnwcdn.com/007-secuela.webp?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=18d993409f4191cc26fdc0607de529f35d2ed3372dfbb7ce4798ffbc0865cf18",
-      "source_title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-18T18:25:21.924511+00:00",
-      "headline_ne": "डब्ल्युडब्ल्युडब्ल्यु.आइओआइको विकासमा '००७ फर्सट लाइट' को सिक्वेल आउने पक्का, अमेजनद्वारा स्टुडियोको प्रशंसा",
-      "summary_ne": "जेम्स बन्डको इजाजतपत्र दातृ अमेजन एमजीएम स्टुडियोले 'हिटम्यान' का विकासकर्ता आइओ इन्टरएक्टिभलाई नै निरन्तरता दिने भएपछि '००७ फर्सट लाइट' को आधिकारिक रूपमा सिक्वेल आउने भएको छ। थप पढ्नुहोस्"
     }
   ]
 }
