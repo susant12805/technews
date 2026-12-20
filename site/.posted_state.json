@@ -1,6 +1,5 @@
 {
   "seen": [
-    "da759a9d4128e9c45f853ce34b4f38f58ae45cb95d069a3c7221c6999c2cf5a9",
     "d0c4353f735a14d6f579b767cec122d216f8160fed5ea2e55e5bafb92bb137fb",
     "52993b26dc028f435c54ea40fcca15eb4c95eb70528df740bc75699dfdeb2b4c",
     "93f65eabaa26158f26d27e162d08ef8e432fd91fc36a2a5a91b904de6d86828a",
@@ -4999,10 +4998,10 @@
     "645af50809bccd5c030fb011e32fddfcccc2e0df0091badc040d3b935a19c2c5",
     "032ca1b7be69f5a355cd9da095c272781abafddaae2b979315a672f5e5a139ff",
     "00069cc4578dbd5cb4bc2b315854adc04432ea100e2351df19b9486586ecf4b1",
-    "f4a3e3f1b5a8d539105b7a9012c203f56163bf25a45ae171af25eb5796f01e2b"
+    "f4a3e3f1b5a8d539105b7a9012c203f56163bf25a45ae171af25eb5796f01e2b",
+    "e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8"
   ],
   "titles": [
-    "Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs",
     "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
     "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
     "NASA Updates Exploration Architecture to Align with Space Policy",
@@ -5301,14 +5300,16 @@
     "Four-hour daily traffic restrictions on Prithvi Highway until December 25",
     "Timothée Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna Die”",
     "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
-    "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety"
+    "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety",
+    "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 7,
       "gaming": 7,
       "nepal": 7,
-      "music": 2
+      "music": 2,
+      "tech": 1
     }
   },
   "llm": {

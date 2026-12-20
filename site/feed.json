@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-20T06:35:24.833443+00:00",
+  "updated": "2026-12-20T07:15:34.555208+00:00",
   "posts": [
+    {
+      "id": "e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8",
+      "created_at": "2026-12-20T07:15:34.555208+00:00",
+      "category": "tech",
+      "headline": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... https://news.ycombinator.com/item?id=50972208",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8",
+      "source_title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-20T07:15:34.555208+00:00"
+    },
     {
       "id": "032ca1b7be69f5a355cd9da095c272781abafddaae2b979315a672f5e5a139ff",
       "created_at": "2026-12-20T06:35:24.833443+00:00",
@@ -2442,22 +2457,6 @@
       "hot": false,
       "headline_ne": "हामीले च्याटजीपीटीमा इन्टेलिजेन्ट यूआई कसरी निर्माण गर्यौं",
       "summary_ne": "ओपनएआईले नयाँ प्रतिक्रिया ढाँचा, सर्भर-साइड कम्पाइलर, क्लाइन्ट रनटाइम र प्लेटफर्म-नेटिभ रेन्डररहरूको प्रयोग गरेर च्याटजीपीटीमा इन्टेलिजेन्ट यूआई कसरी निर्माण गर्यो भन्ने बारे जान्नुहोस्।"
-    },
-    {
-      "id": "384fe2317e1585a49c51542145c90f1108d08e1a52ee3738ab3488b8fcf9990b",
-      "created_at": "2026-12-18T17:05:24.411604+00:00",
-      "category": "science",
-      "headline": "Fungus-infused wood glows in the dark",
-      "summary": "Infecting blocks of wood with a bioluminescent fungus made them glow in the dark, which could be useful for eco-friendly lights or jewellery",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324531457.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=384fe2317e1585a49c51542145c90f1108d08e1a52ee3738ab3488b8fcf9990b",
-      "source_title": "Fungus-infused wood glows in the dark",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ढुसीयुक्त काठ अन्धकारमा चम्कियो",
-      "summary_ne": "बायोलुमिससेन्ट (प्रकाश दिने) ढुसीको संक्रमण गराइएका काठका टुक्राहरू अन्धकारमा चम्किए, जुन वातावरणमैत्री बत्ती वा गहनाका लागि उपयोगी हुन सक्छ।"
     }
   ]
 }
