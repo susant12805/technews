@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5bd1befd09e03063d77ca0e1ad7f19077b0e3f78c3957ff50d7bbaa9b7ad3cc4",
     "aa82caeca28250de0c192607fae0fe81d3f1936dcb7cc66681eeaf80bfd656ee",
     "dbb66aaa317e775742a31f0e7c9330ca77fad144ef001ef52bc40c10bceafeae",
     "b26297491dd4778bd5a1ff76b69743c2b430d3be3ac1ce2bba807b8508dae152",
@@ -4999,7 +4998,8 @@
     "a41e053d6ca031619b8ac1ce127ea5dd4a3fce19c7681e3aabc5bc694a90a804",
     "9ca04581c7860bcc9c0dde106048a29bc1bb6e5a1ef2fa1733484391572cb3ff",
     "991f0da8d55afe81dfbd2a50a405e1f097f33ce93db1727a5f976c4305825daf",
-    "e31990e9ad113f65468dc9ce79ee7cd54e5e97113f3fa43f6d7bc3c8c915daad"
+    "e31990e9ad113f65468dc9ce79ee7cd54e5e97113f3fa43f6d7bc3c8c915daad",
+    "491bbdbe130c2b55886a237d7541061a85443394b385090ba566137e887f42c7"
   ],
   "titles": [
     "US lawmakers vote to ban Chinese EV sales until 2042",
@@ -5313,6 +5313,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 58
+    "calls": 59
   }
 }
