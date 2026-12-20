@@ -1,10 +1,5 @@
 {
   "seen": [
-    "5ef85f9c43ddfe6465f90378025c900c6a6a2a01a9563133ba29d2bf57480cdc",
-    "1dd61ed4ce80a5afab038eaf41d9d45b954d124db4125d763c6b1bee66650a37",
-    "ccff3dda6733e6459c1ab2edefc7e834fe927570889b1c37b490f993b7d30e69",
-    "80fae478e4c8d2700d0c0180bd8155d287e8d717b8da4b1a2d4c384d7d185c6b",
-    "ec7310aae10d9a16fd44fcb0c688a9e57066442243eb006c6c4221b6db612075",
     "b315fe1bbd1384932421adbe918434b2285b536c48818a4d8ead36a3e729dab3",
     "1dcbd09a855c17aef5a296e7474791cb89210a8ce9bdfd35a64e2094daa4668f",
     "73b5540fadc2d286a25f98840dfd6fca1040d1f0236b4f7293d9f09dd673482f",
@@ -4999,13 +4994,14 @@
     "b1d52dc1f25fa71daa1bb3e64d33144f04d697d9f966606d8cbd8950921ea87b",
     "407dc6d34dea4730eb1df7540c625d508500def0c2869ac79f813f32f691174f",
     "fdee3fd67833330c2b255a184fa61a31a8899856e8e1b2d9f1e67dd970682327",
-    "bcc43fb0277e2cb044c0588636886711f705f2cd664712c47f120934c4c3d6f8"
+    "bcc43fb0277e2cb044c0588636886711f705f2cd664712c47f120934c4c3d6f8",
+    "eaed17fa9a83250da7ce60ddd66f72b345245775c735cd22c10b834b70a2731d",
+    "5ed53d9074dc1da36db183e8c66d30584fbfd8d7842a040fa8e346028ee45dd4",
+    "38edc0ab9be435ef32da2d143ef6d7e3dc2c555e6dcf42f79cffa14130278e21",
+    "aad823f4ff029b688c05c56ee66b00631ec1e8c101bdb3c1eb83fbea7fc67a56",
+    "3c8ab643b440952f2cf5b969e9264d544bf00323aa432124bc04b809ece4612c"
   ],
   "titles": [
-    "1Password autofill leaked name, email and partial card numbers",
-    "Four Nepali peacekeepers killed,  11 injured in shell explosion in Syria",
-    "Why some cyclists run red lights - and what could stop them",
-    "Scaling up the UK’s sought-after semiconductor strengths",
     "Ye Settles Lawsuit Over Marshall Jefferson Sample on ‘Donda 2’ Song ‘Flowers’",
     "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
@@ -5301,22 +5297,26 @@
     "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
     "Nepal, Bangladesh discuss trade, energy and parliamentary cooperation",
     "US Senate passes new chip export controls",
-    "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music"
+    "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
+    "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
+    "Two women found dead in Bajhang, three-year-old girl still missing",
+    "Physical Disc Sales Are Surging All Over… Except For Gaming",
+    "‘Dune’ director says ‘there’s no AI in the film’"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 19,
-      "gaming": 19,
-      "nepal": 19,
+      "entertainment": 20,
+      "gaming": 20,
+      "nepal": 20,
       "music": 11,
       "tech": 3,
       "business": 1,
       "science": 1,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 190
+    "calls": 191
   }
 }
