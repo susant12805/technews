@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T17:05:28.994262+00:00",
+  "updated": "2026-12-20T17:50:58.783567+00:00",
   "posts": [
+    {
+      "id": "b5fc77d867cdd842a881284078b077fbb4f0ceaebf8d2bc67d803fd080048819",
+      "created_at": "2026-12-20T17:50:58.783567+00:00",
+      "category": "music",
+      "headline": "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
+      "summary": "Avengers: Doomsday and Dune: Part Three combine for $443 million domestically and nearly $1.16 billion worldwide. “Dunesday” Makes Box Office History with $443 Million Domestic Haul Alex Krinsky",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/dunesday-box-office-avengers-doomsday-dune-part-three/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/dunesday-boxoffice.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b5fc77d867cdd842a881284078b077fbb4f0ceaebf8d2bc67d803fd080048819",
+      "source_title": "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9546be3d0d2bba9a48a3d26c2a8911b2a5971b263e240391c2a55a65bfa1da00",
       "created_at": "2026-12-20T17:05:28.994262+00:00",
@@ -2443,22 +2457,6 @@
       "headline_ne": "ChatGPT को स्काइडाइभ भ्वाइस कन्ट्रोल अब विन्डोजमा पनि",
       "summary_ne": "ओपनएआईले यसै साताको सुरुमा म्याकओएस (macOS) का लागि कम्प्युटरमा प्रयोग हुने स्काइडाइभ भ्वाइस कन्ट्रोल मोड सार्वजनिक गरेको थियो भने अब यो विन्डोजका लागि च्याटजीपीटी डेस्कटप एपमा पनि उपलब्ध भएको ओपनएआईले आज घोषणा गरेको छ। कम्पनीले स्काइडाइभको पहुँच अझ सुलभ च्याटजीपीटी योजनाहरूका लागि पनि खुला गर्दैछ, कम्तीमा पनि...",
       "hot_since": "2026-12-19T03:30:49.194787+00:00"
-    },
-    {
-      "id": "58ad4d17fe917d0b90c6625376b8b4577740b0934942d69743bb90c702ee28d7",
-      "created_at": "2026-12-19T00:15:32.675847+00:00",
-      "category": "music",
-      "headline": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
-      "summary": "Over the last two years, the veteran executive — who also worked at Interscope — has built a roster of 19 artists at ALTA and launched a publishing division.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/ex-spotify-music-head-jeremy-erlich-alta-jennie/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=58ad4d17fe917d0b90c6625376b8b4577740b0934942d69743bb90c702ee28d7",
-      "source_title": "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्पोटिफाइका पूर्व संगीत प्रमुख जेरेमी इर्लिचले अल्टा म्युजिक ग्रुप, जेनीलाई एकल स्टारडममा पुर्‍याउनेलगायतका विषयमा गरे कुराकानी",
-      "summary_ne": "विगत दुई वर्षमा इन्टरस्कोपमा पनि काम गरेका यो अनुभवी कार्यकारीले ‘अल्टा’मा १९ जना कलाकारको रोस्टर तयार गरेका छन् र एउटा पब्लिशिङ डिभिजन पनि सुरु गरेका छन्।"
     }
   ]
 }

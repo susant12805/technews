@@ -1,7 +1,5 @@
 {
   "seen": [
-    "950deee023752cb273db1390b2327276187e5952b7389a66eb7f19819061a147",
-    "ecc8c4bb88201e3aaefcc35af6574af265c37e21c0e007e64f085c47b08ca502",
     "03d09c53e47a3e2c7f4231db04c180681f1b703827005ec6c1021c835873a60d",
     "e12cf51be3e8186eee1bb97efe1c5fe031cd837d6252546dccd2a0fb4ed8ff8a",
     "dd7d2f81e971360a4d552ffd201454c458a51211f8eb4e1161054e3710d8422e",
@@ -4999,10 +4997,11 @@
     "13a4a11c167a1cf71ff0fc85158de3f039453cde17e365f5a9ae1e685c27fdbf",
     "3856b089fcb2acaaa86d0d2c21fbeb45410022be2fa1511482f12666292653ab",
     "c98798dac129dafffa3e65a993b3b7e973ee071d8ad1d53c981cb4d00b9c8d20",
-    "f7835f65d95f51d2bb325f56c8d72d7153eb65b93865d01cbd174f4e742c2949"
+    "f7835f65d95f51d2bb325f56c8d72d7153eb65b93865d01cbd174f4e742c2949",
+    "b5fc77d867cdd842a881284078b077fbb4f0ceaebf8d2bc67d803fd080048819",
+    "ec80adada369207207f92472ffad0bf2ddc3716f411a6b07aec85fa2d756e586"
   ],
   "titles": [
-    "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
     "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
     "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
     "Housing, health and welfare: BBC reporters on what PM's plan means for you",
@@ -5301,14 +5300,15 @@
     "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
     "What free games are on Epic Games Store today (Dec. 20)?",
     "Foreign Minister Khanal visits UNDOF camp in southern Syria",
-    "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million"
+    "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
+    "“Dunesday” Makes Box Office History with $443 Million Domestic Haul"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 16,
       "gaming": 16,
       "nepal": 16,
-      "music": 7,
+      "music": 8,
       "tech": 3,
       "business": 1,
       "science": 1,
