@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5e05fc3e16e884bfd93ee36292a2d49328e4134cf3ebf651c6050176a5a9c6ed",
     "94bf32db012eac3cc7a48ec10cda08ce387ee2e9728a074996683f452515c5ef",
     "dc384a35e123d2b0881bdf94be3cef14706662d537928b8ff9caafd417801527",
     "da759a9d4128e9c45f853ce34b4f38f58ae45cb95d069a3c7221c6999c2cf5a9",
@@ -4999,10 +4998,10 @@
     "a13b6a1dfc416e2353f7c7edb01f783464d4a14a02fe3b83c040e6c63fedef2f",
     "c31c60af7f94fe66f8138ef0d176428f4c9afd6fb929caf922c843445e52daf3",
     "7b08faaa2c6d4897710fd635482c15f37ec8c9e0c6a7c61bd45782b5a572c2a4",
-    "645af50809bccd5c030fb011e32fddfcccc2e0df0091badc040d3b935a19c2c5"
+    "645af50809bccd5c030fb011e32fddfcccc2e0df0091badc040d3b935a19c2c5",
+    "032ca1b7be69f5a355cd9da095c272781abafddaae2b979315a672f5e5a139ff"
   ],
   "titles": [
-    "Indian foreign ministry official calls on Foreign Minister Khanal",
     "Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs",
     "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
     "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
@@ -5301,18 +5300,19 @@
     "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
     "Four-hour daily traffic restrictions on Prithvi Highway until December 25",
     "Timothée Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna Die”",
-    "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report"
+    "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
+    "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 7,
       "gaming": 7,
       "nepal": 7,
-      "music": 1
+      "music": 2
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 63
+    "calls": 64
   }
 }
