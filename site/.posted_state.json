@@ -1,7 +1,5 @@
 {
   "seen": [
-    "757371dc4b1d52a332f725bc40764884f99d233d083ea637e5a157017787e28d",
-    "a0f254a01028d7ee92ee9bc1062dee5c43c5e0d48e50655d73cd0c8bac29ecd1",
     "ba9bd8470db3db641106797392610bc67c201f61c82202a087524833fbbf53a2",
     "9b7699f1e42c1bec9e41998524eeb98ea51425e5a10a092f42f73384a3755980",
     "adcf55768b6bdf7ceba61bca3b312a6ab8ccef1fdb2ede40ccbdc1d510aa25ab",
@@ -4999,11 +4997,11 @@
     "163de0fead7ea70ce327bb8ac65536147c88cce2ca9ac71a0bb8cbc7c5f7572d",
     "db7afd2d5adec7864e36f8b89a83e61cc4264bfc2471e067d0f5bdf701f25c79",
     "27b03aa6b3f926f43bd6c5d313a1a9359b45556a3e5d5c205d6d8f80cabf960e",
-    "4c458cedfe80b8f148d86aa7467324b1bd7bd2859db133671b0f170d00fabc00"
+    "4c458cedfe80b8f148d86aa7467324b1bd7bd2859db133671b0f170d00fabc00",
+    "d04aa39f5a10139d04ba9befd07e3aef4f7dcf6ae9be5ec5f41e55203beb5b0a",
+    "bc50a72f23ca1c14dd8e48a363302bf88cf3ce4b7060099de3ca2b1d7202b695"
   ],
   "titles": [
-    "Claude will now let you trigger tasks and write emails by voice",
-    "Lovable now lets you vibe-code native iOS and Android apps",
     "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
     "Protest held in Kathmandu against Israel over killing of Nepali peacekeepers",
     "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
@@ -5301,19 +5299,22 @@
     "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
     "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
     "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-    "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties"
+    "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties",
+    "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+    "I asked an AI bot to make my phone calls. Here's what happened"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 9,
-      "gaming": 8,
+      "gaming": 9,
       "nepal": 9,
       "music": 4,
-      "tech": 1
+      "tech": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 84
+    "calls": 85
   }
 }

@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-20T08:40:35.696148+00:00",
+  "updated": "2026-12-20T09:05:26.427336+00:00",
   "posts": [
+    {
+      "id": "bc50a72f23ca1c14dd8e48a363302bf88cf3ce4b7060099de3ca2b1d7202b695",
+      "created_at": "2026-12-20T09:05:26.427336+00:00",
+      "category": "business",
+      "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bc50a72f23ca1c14dd8e48a363302bf88cf3ce4b7060099de3ca2b1d7202b695",
+      "source_title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "d04aa39f5a10139d04ba9befd07e3aef4f7dcf6ae9be5ec5f41e55203beb5b0a",
+      "created_at": "2026-12-20T09:05:26.414649+00:00",
+      "category": "gaming",
+      "headline": "Review of Brandon Sanderson’s Novel The Fires of December",
+      "summary": "Brandon Sanderson’s new book, The Fires of December, is a second-chance romantasy novel that struggles with being weighed down by Cosmere lore.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fires-of-december.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d04aa39f5a10139d04ba9befd07e3aef4f7dcf6ae9be5ec5f41e55203beb5b0a",
+      "headline_ne": "ब्रान्डन स्याण्डरसनको नयाँ उपन्यास 'द फायर अफ डिसेम्बर' को समीक्षा",
+      "summary_ne": "ब्रान्डन स्याण्डरसनको नयाँ पुस्तक 'द फायर अफ डिसेम्बर' एक रोमान्टेसी उपन्यास हो, जुन कोस्मेर lore का कारण केही भारी भएको छ।",
+      "source_title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "27b03aa6b3f926f43bd6c5d313a1a9359b45556a3e5d5c205d6d8f80cabf960e",
       "created_at": "2026-12-20T08:40:35.696148+00:00",
@@ -2422,40 +2452,6 @@
       "hot_since": "2026-12-18T19:25:29.575855+00:00",
       "headline_ne": "इजरायली आक्रमणमा मारिएका शान्ति सैनिकका लागि नेपालले न्याय खोजेको छ, प्रधानमन्त्री शाहले संयुक्त राष्ट्रसंघका प्रमुखलाई भने",
       "summary_ne": "एन्टोनियो गुटरेससँगको टेलिफोन कुराकानीमा प्रधानमन्त्रीले निष्पक्ष छानबिन र दोषीहरूलाई कारबाहीको दायरामा ल्याउन माग गरेका छन्।"
-    },
-    {
-      "id": "a449259030ebc34c7d199541381c2213423b3bded1833a8e8f9242182935fd89",
-      "created_at": "2026-12-18T19:25:28.655562+00:00",
-      "category": "music",
-      "headline": "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
-      "summary": "The former Velvet Underground frontman will receive the posthumous honor during a ceremony scheduled for early next year.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/lou-reed-posthumously-inducted-into-songwriters-hall-of-fame/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Lou-Reed.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a449259030ebc34c7d199541381c2213423b3bded1833a8e8f9242182935fd89",
-      "headline_ne": "لو ريڊ سङ्गराइटर्स हल अफ फेममा मरणोपरान्त समावेश हुने",
-      "summary_ne": "भेलभेट अन्डरग्राउन्डका पूर्व फ्रन्टम्यानलाई आगामी वर्षको सुरुमा हुने एक समारोहमा मरणोपरान्त सम्मानित गरिनेछ।",
-      "source_title": "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-18T19:25:28.655562+00:00"
-    },
-    {
-      "id": "dd98f7d2b3520d1e16fb9ea476738525cdf703b166543f4ba50992b888f1216c",
-      "created_at": "2026-12-18T19:20:34.777431+00:00",
-      "category": "entertainment",
-      "headline": "Randy Newman Releases First Non-Soundtrack Single in Six Years",
-      "summary": "Randy Newman has released \"Take Me Back (My Night of Glory),\" which is his first non-soundtrack single in six years. The song was dropped on Friday and is about Taylor Swift.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/music/music-news/randy-newman-releases-taylor-swift-inspired-single-1236780189/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=dd98f7d2b3520d1e16fb9ea476738525cdf703b166543f4ba50992b888f1216c",
-      "headline_ne": "रेन्डी न्यूम्यानले छ वर्षमा पहिलो गैर-साउन्डट्र्याक एकल गीत सार्वजनिक गरे",
-      "summary_ne": "रेन्डी न्यूम्यानले \"टेक मी ब्याक (माई नाइट अफ ग्लोरी)\" सार्वजनिक गरेका छन्, जो उनको छ वर्षयताको पहिलो गैर-साउन्डट्र्याक एकल गीत हो। यो शुक्रबार सार्वजनिक गरिएको हो र यो गीत टेलर स्विफ्टबारे छ।",
-      "source_title": "Randy Newman’s Latest Song Is About Taylor Swift",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-18T19:20:34.777431+00:00"
     }
   ]
 }
