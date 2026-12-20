@@ -1,8 +1,5 @@
 {
   "seen": [
-    "d0c4353f735a14d6f579b767cec122d216f8160fed5ea2e55e5bafb92bb137fb",
-    "52993b26dc028f435c54ea40fcca15eb4c95eb70528df740bc75699dfdeb2b4c",
-    "93f65eabaa26158f26d27e162d08ef8e432fd91fc36a2a5a91b904de6d86828a",
     "efc919c3af77a28aeaf2b11a2210776735b63051b1140a9a5a5ddb740fef737e",
     "233f187c3a94da2736403fd92b843d023baa273d81adc22ae84473550d317623",
     "9ad173c3df8f499320f2bdad52d1a01f762e1fca933a6be8aaa8cdae35259af4",
@@ -4999,12 +4996,12 @@
     "032ca1b7be69f5a355cd9da095c272781abafddaae2b979315a672f5e5a139ff",
     "00069cc4578dbd5cb4bc2b315854adc04432ea100e2351df19b9486586ecf4b1",
     "f4a3e3f1b5a8d539105b7a9012c203f56163bf25a45ae171af25eb5796f01e2b",
-    "e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8"
+    "e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8",
+    "042a9974d0733918c9988e55fe55120b311006b09998cc2b2bfcb71bc3829ae9",
+    "b96545eecb97334c4d0bbb4f3896df17ce16e6a9afe71ae5e6c6e4d4c3f011a4",
+    "0fbef97fe0e2485258b4de2dec6f699b2f1451a79815287bf51378dccc6ad715"
   ],
   "titles": [
-    "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-    "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-    "NASA Updates Exploration Architecture to Align with Space Policy",
     "Northern Coalsack Nebula",
     "Global post-election report",
     "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -5301,19 +5298,22 @@
     "Timothée Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna Die”",
     "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
     "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety",
-    "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q"
+    "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+    "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
+    "Govt should be allowed to complete five-year term: Ghising",
+    "Megabonk Creator Finally Reveals Their Secret Identity"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 7,
-      "gaming": 7,
-      "nepal": 7,
+      "entertainment": 8,
+      "gaming": 8,
+      "nepal": 8,
       "music": 2,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 70
+    "calls": 71
   }
 }
