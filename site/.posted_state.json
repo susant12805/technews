@@ -1,9 +1,5 @@
 {
   "seen": [
-    "0657d6285b5714e476c92c0d91792f497b50693e364396a603429e063531b549",
-    "9e7e3312f04d5df885b7895291d18ef568a3eb0e960ff3cd09257246e2eee35b",
-    "3f7b01f35e36daef9804bb1513aceb6ea225160a289f877e6668a369fa61df43",
-    "3d53e8506e743a6f30cf77bca269e26c2c9bcb2d3c323d05bafa387c1243a26e",
     "87e38cf4d0402398a58ee525fa42fcef0b1662909a44f559a70292402eef11bf",
     "8b8a78f34e14c114daaf7711da92abbd2cdd3113711e3ff128af2e4a9a774598",
     "e8ed296c45737d4f629e26acdba9e6b332838a288a61cba5a88e30b9d850d1e0",
@@ -4999,12 +4995,13 @@
     "4e6206119ca855f2fc72df479c752713d274e18e142f5f8832efe312637a325e",
     "459c3f87d9c65cb9cdd72de29a17858d361a51cbd19dde9a9f93427bb197c189",
     "94c2778c67c25f239eb1bf5ea7817cb5e0368771f198c8979ba4efba8a8f502e",
-    "c2bef75d4f1e9e1e12e7e38ff1041959f54e165f97078bc54366c6877dcbd235"
+    "c2bef75d4f1e9e1e12e7e38ff1041959f54e165f97078bc54366c6877dcbd235",
+    "8f996ca23e2556223f8dff98c05240dbfaab67744a00afa81309e8647464b3fd",
+    "c2a1aec32fcdd285e05c7a86164f5d5a3d70988382e1bd3b65c0a21fd25449b8",
+    "881f2e4eec902c0380c68cc25d4a65dc9dc4371c228862e40b582982b3ddddd9",
+    "60985b19af6de7c19e67332fc41b1846fa863a12450bd85ef2a2729c1f3565ac"
   ],
   "titles": [
-    "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-    "LG announces \"AI sidekick\" software for its 2027 monitors",
-    "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
     "New Twitch CEO Is Already Getting Pestered About Banning Certain Streamers",
     "Man found dead in stream in Lamjung",
     "Lutnick stands by embattled Nvidia CEO Jensen Huang",
@@ -5301,13 +5298,16 @@
     "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
     "Joanna Page says festive film and TV roles means 'I am Christmas'",
     "Block Anthropic traffic from your websites",
-    "Charli xcx Gives Saturday Night Live a Gothic Christmas"
+    "Charli xcx Gives Saturday Night Live a Gothic Christmas",
+    "Chief Minister Yadav fails to secure vote of confidence",
+    "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
+    "Marvel Must Bury Steve Rogers"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 13,
-      "gaming": 13,
-      "nepal": 13,
+      "entertainment": 14,
+      "gaming": 14,
+      "nepal": 14,
       "music": 5,
       "tech": 3,
       "business": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 130
+    "calls": 131
   }
 }
