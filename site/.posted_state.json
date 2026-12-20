@@ -1,6 +1,5 @@
 {
   "seen": [
-    "afaf7fe971c72268e660b11c4ff886065b592330678460f3df8fae03f3d79d25",
     "735cbc83cb0e88c29979903794c1cc01a43ce43dc4f2eafaa54a122dd6343b81",
     "c08a26c03491b27279416a24e72b04a561c8327eb455e2b76b5883b0b3e9aa0b",
     "7ed064443c9abb50cce7c4b8a329fe9db55b1946dc6de5a1f004e29b832cced1",
@@ -4999,7 +4998,8 @@
     "e2eb988ce78ad49ba34930aa4858643566bcb5ba909be513da3fc8a8d49a492c",
     "cf4263538b64fdab80aab35b3151bbe0d0ed01b1e144a291c58b5b739f81882d",
     "384f29774d777782772d60114ff0a805a9f8c47776117f2c7e3ab47220433ddf",
-    "ffbad20bf7588fa06214e237bcb4cd783ecadbc7affd9c02c01056192046f939"
+    "ffbad20bf7588fa06214e237bcb4cd783ecadbc7affd9c02c01056192046f939",
+    "5e95f97e1a2fc60c97bb0c27ce294fec9ede3c51e2ae420e0f60627ecd43a880"
   ],
   "titles": [
     "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
@@ -5312,6 +5312,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 52
+    "calls": 53
   }
 }
