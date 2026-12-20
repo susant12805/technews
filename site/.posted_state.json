@@ -1,8 +1,5 @@
 {
   "seen": [
-    "9f063432e7db1b39929c7101cd5fb4deccca3d86ed7ce5cc408d446b50e465c5",
-    "95be51e5180ad1df0014fda7145ce29c9b8d3159eba5022fdbf50e6a379a73cd",
-    "61b628ffeadcf8bc4f045b556ef5cc5dd6314470635678c1dbd404c304adc555",
     "ef34668e442974a3b29c9844541eed7c3ac160e072d05770aa4f049abc6a9223",
     "3c271617871bbfcdeb5a784646aad075bc12493a751090a7d3218ebefc8a0aae",
     "fd693983e96cdd183f622a2c034d72a30a080706f23c122f93262d64760cf07d",
@@ -4999,12 +4996,12 @@
     "0037fb5067296f0e94bedc16bbcdf6ca202e933206a2bc99a85fa49a797309ef",
     "933101e3f97e02a93558e32b6f9d81ad427a5f202295fb2a4ba36923cfb363cf",
     "1af9e985a1ea79840d71255c767b0cb3f2c23a842dbfaa98aec217ff6027f7d5",
-    "1fb0030185548fbfb3cf2dddb31dbbc71d51181d4415ebf3cbf51127d036779d"
+    "1fb0030185548fbfb3cf2dddb31dbbc71d51181d4415ebf3cbf51127d036779d",
+    "9ee2af47b0acf58eee540766430724a5ac09efdfabf0aeff1ae27647aee32382",
+    "4ab14ffdc8b7c2c26fb5d1b8b9599648b7a87b614e5236e1a90a25c3787cfcfa",
+    "62dbc4a93a25ecfaffba97accad7cb73f55d8da8ced56da0aa1a0fc848fac6e1"
   ],
   "titles": [
-    "You can use Claude to dictate text in other apps and websites now",
-    "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
-    "Mistral takes aim at China’s open AI dominance with two new models",
     "Early migration out of Africa may have stalled as the climate got drier",
     "Japan’s moon lander has found a rock from the lunar mantle for the first time",
     "Michael Durrell, ‘Beverly Hills, 90210’ and ‘Matlock’ Actor, Dies at 87",
@@ -5301,13 +5298,16 @@
     "I asked an AI bot to make my phone calls. Here's what happened",
     "Syrian president offers condolences over deaths of Nepali peacekeepers",
     "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-    "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel"
+    "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
+    "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
+    "Opposition parties to decide House agenda tomorrow",
+    "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 10,
-      "gaming": 10,
-      "nepal": 10,
+      "entertainment": 11,
+      "gaming": 11,
+      "nepal": 11,
       "music": 4,
       "tech": 1,
       "business": 1
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 100
+    "calls": 101
   }
 }

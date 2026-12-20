@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-20T09:50:34.103889+00:00",
+  "updated": "2026-12-20T11:05:30.858916+00:00",
   "posts": [
+    {
+      "id": "62dbc4a93a25ecfaffba97accad7cb73f55d8da8ced56da0aa1a0fc848fac6e1",
+      "created_at": "2026-12-20T11:05:30.858916+00:00",
+      "category": "gaming",
+      "headline": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
+      "summary": "The end of Avengers: Doomsday teases a sinister turn for the Fantastic Four in Secret Wars, and it's lifted from a dark comics storyline.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/avengers-doomsday-fantastic-four-malice-explained/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=62dbc4a93a25ecfaffba97accad7cb73f55d8da8ced56da0aa1a0fc848fac6e1",
+      "source_title": "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "4ab14ffdc8b7c2c26fb5d1b8b9599648b7a87b614e5236e1a90a25c3787cfcfa",
+      "created_at": "2026-12-20T11:05:30.857480+00:00",
+      "category": "nepal",
+      "headline": "Opposition parties to decide House agenda tomorrow",
+      "summary": "KATHMANDU: Opposition parties are preparing to raise various issues of public concern, including the situation arising from the Bhote Koshi floods, during the upcoming session of the House of Representatives scheduled for December 23. Speaking after a meeting of opposition…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/20/580167/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/09/Bhisma-Raj-Aandembe-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4ab14ffdc8b7c2c26fb5d1b8b9599648b7a87b614e5236e1a90a25c3787cfcfa",
+      "source_title": "Opposition parties to decide House agenda tomorrow",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "9ee2af47b0acf58eee540766430724a5ac09efdfabf0aeff1ae27647aee32382",
+      "created_at": "2026-12-20T11:05:30.854731+00:00",
+      "category": "entertainment",
+      "headline": "'Dan Da Dan' Getting 'Zuma Arc' Movie in 2028 and Season 3 in 2027",
+      "summary": "The hit anime 'Dan Da Dan' is receiving its first standalone feature film adapting the 'Zuma Arc,' scheduled for theaters in 2028. Additionally, Season 3 of the television series is set to begin airing in July 2027. Both projects were announced at Jump Festa 2027.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Dan-Da-Dan-movie-poster.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9ee2af47b0acf58eee540766430724a5ac09efdfabf0aeff1ae27647aee32382",
+      "headline_ne": "डन डा डन को 'जुमा आर्क' चलचित्र २०२८ मा आउने, तेस्रो सिजन २०२७ मा रिलिज हुने",
+      "summary_ne": "लोकप्रिय एनिमे 'डन डा डन' को पहिलो स्ट्यान्डअलोन फिचर फिल्म 'जुमा आर्क' २०२८ मा हलमा आउने भएको छ। यसका साथै टेलिभिजन शृङ्खलाको तेस्रो सिजन २०२७ को जुलाईदेखि प्रसारण हुनेछ। यी दुवै परियोजनाको घोषणा जम्प फेस्टा २०२७ मा गरिएको हो।",
+      "source_title": "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-20T11:05:30.854731+00:00"
+    },
     {
       "id": "933101e3f97e02a93558e32b6f9d81ad427a5f202295fb2a4ba36923cfb363cf",
       "created_at": "2026-12-20T09:50:34.103889+00:00",
@@ -2406,54 +2451,6 @@
       "trend": 5,
       "hot": true,
       "hot_since": "2026-12-18T20:40:35.876023+00:00"
-    },
-    {
-      "id": "88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
-      "created_at": "2026-12-18T20:10:54.892138+00:00",
-      "category": "ai",
-      "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=88f5bfc0a828ea1a25fbd3dade3d11c31c145a64263a73f382c8a996f73bbf1b",
-      "source_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सम्पर्कमा रहनूस्: एजेन्टद्वारा सञ्चालित एआई अनुसन्धानमा मानवीय निगरानीको मापन",
-      "summary_ne": "ओपनएआईले एआई अनुसन्धानमा मानवीय निगरानीको मापन गरेको छ, जसमा कोडक्सले प्रयोगहरूको रूपरेखा तयार गर्दा गर्ने निर्णयहरू र अन्वेषकहरूले ती निर्णयहरूलाई कति पटक पहिचान गर्न सक्छन् भन्ने कुराको ट्र्याकिङ गरिएको छ।"
-    },
-    {
-      "id": "badbccc828437647c40015b097eb778fb9bf6c77c7372b65ddcfd1f6559439fc",
-      "created_at": "2026-12-18T19:30:56.352072+00:00",
-      "category": "business",
-      "headline": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "source_name": "Startups | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=badbccc828437647c40015b097eb778fb9bf6c77c7372b65ddcfd1f6559439fc",
-      "source_title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "डिसरप्टको यात्रामा टेकक्रन्चको २०२७ इभेन्ट क्यालेन्डरमा अस्टिन, मियामी, न्युयोर्कलगायत सहरहरू समावेश",
-      "summary_ne": "सन् २०२७ मा सबै बाटोहरू डिसरप्टतर्फ जानेछन्, किनकि हामीले संस्थापकहरू, नवप्रवर्तकहरू र लगानीकर्ताहरूलाई विगतका वर्षहरूको तुलनामा धेरै सहरहरूमा जम्मा गर्दैछौं।"
-    },
-    {
-      "id": "52ebae2a3a561380b96a98da903414e51349700d589de5e4927ea087c0e65811",
-      "created_at": "2026-12-18T19:25:29.932108+00:00",
-      "category": "science",
-      "headline": "NASA Takes Quantum Communications to Skies",
-      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=52ebae2a3a561380b96a98da903414e51349700d589de5e4927ea087c0e65811",
-      "source_title": "NASA Takes Quantum Communications to Skies",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नासाले आकाशमा पुर्‍यायो क्वान्टम सञ्चार",
-      "summary_ne": "अमेरिकी अनुसन्धानकर्ताहरूका लागि पहिलो पटक नासाका विज्ञहरूले एउटा विमान र जमिनमा रहेको स्टेसनबीच प्रकाशका एकल कणहरू पठाएका छन्, जसले भविष्यमा सुरक्षित क्वान्टम सञ्चारको सिर्जना गर्ने लक्ष्य राखेको अनुसन्धानलाई अगाडि बढाएको छ। यो अनुसन्धान हालै नासाको ग्लेन रिसर्च सेन्टरमा गरिएको हो।"
     }
   ]
 }
