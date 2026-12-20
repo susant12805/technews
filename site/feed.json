@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-20T20:40:58.560214+00:00",
+  "updated": "2026-12-20T21:05:40.573522+00:00",
   "posts": [
+    {
+      "id": "4792c1bb8f4a321ab4a2cad7ca5c055bc737908533a2d8e50634e182a371ca25",
+      "created_at": "2026-12-20T21:05:40.573522+00:00",
+      "category": "ai",
+      "headline": "US Senate Passes New Chip Export Controls",
+      "summary": "The US Senate has passed new chip export controls. The House of Representatives could take up the bill on Monday.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4792c1bb8f4a321ab4a2cad7ca5c055bc737908533a2d8e50634e182a371ca25",
+      "headline_ne": "अमेरिकी सिनेटद्वारा नयाँ चिप निर्यात नियन्त्रण पारित",
+      "summary_ne": "अमेरिकी सिनेटले नयाँ चिप निर्यात नियन्त्रण पारित गरेको छ। प्रतिनिधि सभाले सोमबार यो विधेयकमाथि विचार गर्न सक्नेछ।",
+      "source_title": "US Senate passes new chip export controls",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8a7e79e72d12726a11d14e232bf202cca20dca33698d086051648b4ada228713",
       "created_at": "2026-12-20T20:40:58.560214+00:00",
@@ -2448,22 +2464,6 @@
       "hot": false,
       "headline_ne": "सावधानीको घण्टी बजाउनुहोस्! बियोन्सेले ९४८ डलर पर्ने ती सङ्कलक बक्सहरू भित्र दुर्लभ भिनिलहरू राखेर फ्यानहरूलाई छक्क पारिन्",
       "summary_ne": "सीमित संस्करणका ती बक्सहरूमा विशेष भिनिल प्रेसिंग र हस्ताक्षर गरिएका रेकर्डहरू समावेश थिए।"
-    },
-    {
-      "id": "a062488918b340ece8a3e99bc0356ec78c8fd9e79b8484b92235ced4c9d911a0",
-      "created_at": "2026-12-19T02:40:32.499355+00:00",
-      "category": "nepal",
-      "headline": "Partly cloudy conditions expected in three provinces",
-      "summary": "KATHMANDU: Partly cloudy weather is expected in Lumbini, Karnali and Sudurpaschim provinces, while most other parts of the country will experience mainly fair weather, according to the Weather Forecasting Division. The Division has also warned of possible gusty winds at a few…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/19/579961/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/11/Kathmandu-weather-1-e1767834063307-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a062488918b340ece8a3e99bc0356ec78c8fd9e79b8484b92235ced4c9d911a0",
-      "source_title": "Partly cloudy conditions expected in three provinces",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "तीन वटा प्रदेशमा आंशिक बदली रहने सम्भावना",
-      "summary_ne": "काठमाडौं: मौसम पूर्वानुमान महाशाखाका अनुसार लुम्बिनी, कर्णाली र सुदूरपश्चिम प्रदेशमा आंशिक बदली रहनेछ भने देशका अधिकांश भूभागमा मौसम मुख्यतया सफा रहनेछ। महाशाखाले केही स्थानमा हावाहुरी चल्न सक्ने चेतावनीसमेत दिएको छ।"
     }
   ]
 }

@@ -1,8 +1,5 @@
 {
   "seen": [
-    "e62d9e7b3b3d8dacbe219866c9a60b79c4436e7e1a2078c4b1fbe2c473052456",
-    "83918992c2025da242c2a41a171b822ca0191c2781171f4c44592439830deacd",
-    "bc499e212893359d1ee591da4b91a6b7b45f27414aa31a5306755bc769a240ac",
     "74482f51809718c09fcf1dbd2d70190e290de8007ca28056c78faf234f4748c8",
     "f719cf34b98d8b122f418a398e9f996b67fa0496533c7c86eebc176db0a6f857",
     "af9c15177a8872e313543ce6f6e5c88aac883aa10f76d979b41355d22f4878b2",
@@ -4999,10 +4996,12 @@
     "d0b91f713abac0f11a9a9810e827e84e76582a97c90dded5d7c4a591a00ea067",
     "8a7e79e72d12726a11d14e232bf202cca20dca33698d086051648b4ada228713",
     "3721f9ed2078c15b823a3ffa1c4a8d9b2c8bc12938416bc8f1d0525430b825e8",
-    "d9eb408f1907c2ef3285f9cd88b745fff23982abd5c958e2813fde02bee21081"
+    "d9eb408f1907c2ef3285f9cd88b745fff23982abd5c958e2813fde02bee21081",
+    "a618081ed92c5b7c498419d82afed4fc752232c33ba653486c960d69d49c118d",
+    "833ce177ae08002e8c4657223cc00f34e456dd496e594916489ec47dcfe16608",
+    "4792c1bb8f4a321ab4a2cad7ca5c055bc737908533a2d8e50634e182a371ca25"
   ],
   "titles": [
-    "‘Avengers: Doomsday’ Cameos: 14 Surprise Heroes From ‘X-Men,’ the MCU and Beyond",
     "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
     "1Password autofill leaked name, email and partial card numbers",
     "Four Nepali peacekeepers killed,  11 injured in shell explosion in Syria",
@@ -5301,7 +5300,8 @@
     "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
     "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
     "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
-    "Nepal, Bangladesh discuss trade, energy and parliamentary cooperation"
+    "Nepal, Bangladesh discuss trade, energy and parliamentary cooperation",
+    "US Senate passes new chip export controls"
   ],
   "daily": {
     "2026-12-20": {
@@ -5312,11 +5312,11 @@
       "tech": 3,
       "business": 1,
       "science": 1,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 184
+    "calls": 185
   }
 }
