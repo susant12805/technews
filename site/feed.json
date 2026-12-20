@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T07:25:30.712726+00:00",
+  "updated": "2026-12-20T07:45:31.211754+00:00",
   "posts": [
+    {
+      "id": "addf165532573df7c46f24b851047061c027baf1a0e97733281834e30292dffb",
+      "created_at": "2026-12-20T07:45:31.211754+00:00",
+      "category": "music",
+      "headline": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+      "summary": "The singer pulled from Music, Fashion, Film and her Wuthering Heights soundtrack for the Dec. 19 episode hosted by Timothée Chalamet.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/pop/charli-xcx-snl-performance-timothee-chalamet-december-2026-1236410883/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=addf165532573df7c46f24b851047061c027baf1a0e97733281834e30292dffb",
+      "source_title": "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0fbef97fe0e2485258b4de2dec6f699b2f1451a79815287bf51378dccc6ad715",
       "created_at": "2026-12-20T07:25:30.712726+00:00",
@@ -28,10 +42,11 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2025/11/Kulman-Ghising-400x220.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=b96545eecb97334c4d0bbb4f3896df17ce16e6a9afe71ae5e6c6e4d4c3f011a4",
       "source_title": "Govt should be allowed to complete five-year term: Ghising",
-      "trend": 2,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "सरकारलाई पाँच वर्षको कार्यकाल पूरा गर्न दिनुपर्छ: घिसिङ",
-      "summary_ne": "चितवन: उज्यालो नेपाल पार्टीका अध्यक्ष कुलमान घिसिङले वर्तमान सरकारलाई आफ्नो पूरा पाँच वर्षको कार्यकाल पूरा गर्न दिनुपर्ने बताएका छन्। भरतपुरमा आयोजित पत्रकार सम्मेलनमा बोल्दै घिसिङले दुई तिहाइ बहुमतको जनादेश प्राप्त सरकारलाई..."
+      "summary_ne": "चितवन: उज्यालो नेपाल पार्टीका अध्यक्ष कुलमान घिसिङले वर्तमान सरकारलाई आफ्नो पूरा पाँच वर्षको कार्यकाल पूरा गर्न दिनुपर्ने बताएका छन्। भरतपुरमा आयोजित पत्रकार सम्मेलनमा बोल्दै घिसिङले दुई तिहाइ बहुमतको जनादेश प्राप्त सरकारलाई...",
+      "hot_since": "2026-12-20T07:45:28.091677+00:00"
     },
     {
       "id": "042a9974d0733918c9988e55fe55120b311006b09998cc2b2bfcb71bc3829ae9",
@@ -2439,23 +2454,6 @@
       "hot_since": "2026-12-18T18:25:21.924511+00:00",
       "headline_ne": "डब्ल्युडब्ल्युडब्ल्यु.आइओआइको विकासमा '००७ फर्सट लाइट' को सिक्वेल आउने पक्का, अमेजनद्वारा स्टुडियोको प्रशंसा",
       "summary_ne": "जेम्स बन्डको इजाजतपत्र दातृ अमेजन एमजीएम स्टुडियोले 'हिटम्यान' का विकासकर्ता आइओ इन्टरएक्टिभलाई नै निरन्तरता दिने भएपछि '००७ फर्सट लाइट' को आधिकारिक रूपमा सिक्वेल आउने भएको छ। थप पढ्नुहोस्"
-    },
-    {
-      "id": "496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95",
-      "created_at": "2026-12-18T18:15:35.358475+00:00",
-      "category": "tech",
-      "headline": "Anthropic Releases Rattle Language",
-      "summary": "Anthropic has released the Rattle language, with its source code and details made available via GitHub. The project was recently shared and discussed on Hacker News.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://github.com/anthropics/rattle",
-      "image": "https://opengraph.githubassets.com/8078daa434b23b760d75034bed707f25d128a8c0d2edb0e1ee2510b3bab7aeb1/anthropics/rattle",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95",
-      "headline_ne": "एन्थ्रोपिकले र्याटल भाषा सार्वजनिक गर्यो",
-      "summary_ne": "एन्थ्रोपिकले र्याटल भाषा सार्वजनिक गरेको छ, जसको स्रोत कोड र विवरणहरू गिटहबमार्फत उपलब्ध गराइएको छ। यो परियोजना हालै ह्याकर न्युजमा शेयर र छलफल गरिएको थियो।",
-      "source_title": "Anthropic's Rattle Language",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-18T18:15:35.358475+00:00"
     }
   ]
 }

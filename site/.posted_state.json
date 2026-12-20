@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9ad173c3df8f499320f2bdad52d1a01f762e1fca933a6be8aaa8cdae35259af4",
-    "1a3d74b9a606d0a5b7302b5328267c8550b07fa2ac1ea4c1e89f67cfdad70fef",
     "9e55abe3e766cce8de59dcb0b290f21640836eed1fa0cf8b49c82a273e9f3413",
     "901f860b0b1eb14aebef5cbb09157d6bd2fb1da61dbfdbfc90a847c85c883db5",
     "9f0742e6cb6007cf71c2d20b795e30aa4e950d90192df702784f32e9f7828d77",
@@ -4999,10 +4997,11 @@
     "b96545eecb97334c4d0bbb4f3896df17ce16e6a9afe71ae5e6c6e4d4c3f011a4",
     "0fbef97fe0e2485258b4de2dec6f699b2f1451a79815287bf51378dccc6ad715",
     "388cc7c85601bd0ac1a0d2c19701512dd435d65f3db9a2c73c57d4dab803cfbc",
-    "74e893ec45dfd69499cfd0f4abf414bbc70b25740111ed63d3a4484ff7a76af8"
+    "74e893ec45dfd69499cfd0f4abf414bbc70b25740111ed63d3a4484ff7a76af8",
+    "d32130502619dccd5b9d55204f80fb5d85ff839090e73ea55af5a201f4b14f5e",
+    "addf165532573df7c46f24b851047061c027baf1a0e97733281834e30292dffb"
   ],
   "titles": [
-    "Northern Coalsack Nebula",
     "Global post-election report",
     "Nvidia’s board told to testify publicly about chip smuggling next year",
     "Meta’s Muse wants to be the voice of your app",
@@ -5301,14 +5300,15 @@
     "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
     "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
     "Govt should be allowed to complete five-year term: Ghising",
-    "Megabonk Creator Finally Reveals Their Secret Identity"
+    "Megabonk Creator Finally Reveals Their Secret Identity",
+    "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 8,
       "gaming": 8,
       "nepal": 8,
-      "music": 2,
+      "music": 3,
       "tech": 1
     }
   },
