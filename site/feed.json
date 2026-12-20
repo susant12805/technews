@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-20T19:25:25.524427+00:00",
+  "updated": "2026-12-20T19:50:27.476547+00:00",
   "posts": [
+    {
+      "id": "cdeeee1bd8f2aa207a97dfd62b02004f52a124b71fe7f91b0f8835938580c230",
+      "created_at": "2026-12-20T19:50:27.476547+00:00",
+      "category": "music",
+      "headline": "Al Jardine Announces Break Following Mike Love's Death",
+      "summary": "After canceling February 2027 shows earlier in the week, Beach Boys member says he will \"pause and reflect\" following death of Mike Love",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/al-jardine-taking-some-time-off-busy-2026-1235680315/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-2299772636.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cdeeee1bd8f2aa207a97dfd62b02004f52a124b71fe7f91b0f8835938580c230",
+      "source_title": "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9c6b59b56808bf3e0d2a5e1fe7d40607bfde84ff8aa0f5c5141e3eccc268249a",
       "created_at": "2026-12-20T19:25:25.524427+00:00",
@@ -2446,22 +2460,6 @@
       "hot": false,
       "headline_ne": "लिजोविरुद्ध ‘माइ फेस हर्ट्स फ्रम स्माइलिङ’ मिक्सटेपमा इन्टरपोलेसनको विषयलाई लिएर बिग फ्रीडियाद्वारा मुद्दा दायर",
       "summary_ne": "न्यु अर्लिन्सकी बाउन्स म्युजिक कलाकारले लिजोले उनको सन् २००३ को गीत 'जिन इन माई सिस्टम' कपी गर्न अनुमति नलिएको दाबी गरेकी छन्।"
-    },
-    {
-      "id": "674ea1160a6ba5c70e38a6950bed45374ac3460ba201a5b2f3dfb43d3c6441b1",
-      "created_at": "2026-12-19T01:25:30.305953+00:00",
-      "category": "gaming",
-      "headline": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
-      "summary": "Marvel Studios full lineup of movies and TV shows coming in 2026 through 2029, as officially confirmed by Marvel.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22688595/LuciaPham_210623_ecl1087_Marvel.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=674ea1160a6ba5c70e38a6950bed45374ac3460ba201a5b2f3dfb43d3c6441b1",
-      "source_title": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२९ सम्म आउने आधिकारिक रूपमा पुष्टि भएका सबै मार्भल चलचित्र र टिभी शोहरू",
-      "summary_ne": "मार्भल स्टुडियोजद्वारा आधिकारिक रूपमा पुष्टि गरिएअनुसार सन् २०२६ देखि २०२९ सम्म आउने चलचित्र र टिभी शोहरूको पूर्ण सूची।"
     }
   ]
 }
