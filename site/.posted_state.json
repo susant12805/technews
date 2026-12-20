@@ -1,6 +1,5 @@
 {
   "seen": [
-    "93332677d5f13a7e1456e24e4179c4f1e190810db6b1fe3328604f82f8d991b7",
     "d9d841f8881f965345585c5898e512542d917a7e6aa3f2cd2592ed018674a3c5",
     "0657d6285b5714e476c92c0d91792f497b50693e364396a603429e063531b549",
     "9e7e3312f04d5df885b7895291d18ef568a3eb0e960ff3cd09257246e2eee35b",
@@ -4999,10 +4998,10 @@
     "b54e7552ef51c155d56ad6590299cbfb3e7001e448d7a1dd1caa9ea3e564befd",
     "964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
     "4e6206119ca855f2fc72df479c752713d274e18e142f5f8832efe312637a325e",
-    "459c3f87d9c65cb9cdd72de29a17858d361a51cbd19dde9a9f93427bb197c189"
+    "459c3f87d9c65cb9cdd72de29a17858d361a51cbd19dde9a9f93427bb197c189",
+    "94c2778c67c25f239eb1bf5ea7817cb5e0368771f198c8979ba4efba8a8f502e"
   ],
   "titles": [
-    "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State’ That Netflix Lands Before The Holiday Break",
     "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
     "LG announces \"AI sidekick\" software for its 2027 monitors",
     "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
@@ -5301,14 +5300,15 @@
     "Labour Minister vows to make foreign employment governance transparent",
     "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
     "Joanna Page says festive film and TV roles means 'I am Christmas'",
-    "Block Anthropic traffic from your websites"
+    "Block Anthropic traffic from your websites",
+    "Charli xcx Gives Saturday Night Live a Gothic Christmas"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 13,
       "gaming": 13,
       "nepal": 13,
-      "music": 4,
+      "music": 5,
       "tech": 3,
       "business": 1,
       "science": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 128
+    "calls": 129
   }
 }
