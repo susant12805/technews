@@ -1,0 +1,17 @@
+{
+  "id": "cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13",
+  "created_at": "2026-12-20T22:55:35.298304+00:00",
+  "category": "tech",
+  "headline": "Researcher discovers live feed vulnerability in Gemini chat titles",
+  "summary": "A security researcher published a writeup detailing how they accessed a live feed of chat titles from Google's Gemini. The vulnerability exposed user chat titles in real time.",
+  "source_name": "Hacker News: Front Page",
+  "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+  "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+  "post_url": "https://tech.susantgyawali.com.np/?slug=cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13",
+  "headline_ne": "अनुसन्धानकर्ताले जेमिनी च्याट शीर्षकहरूमा लाइभ फिड कमजोरी फेला पारे",
+  "summary_ne": "एक सुरक्षा अनुसन्धानकर्ताले गुगलको जेमिनीबाट च्याट शीर्षकहरूको लाइभ फिड कसरी पहुँच गरे भन्ने विवरणसहितको लेख प्रकाशित गरेका छन्। उक्त कमजोरीले वास्तविक समयमा प्रयोगकर्ताका च्याट शीर्षकहरू उजागर गरेको थियो।",
+  "source_title": "I got a live feed of everyone's Gemini chat titles",
+  "trend": 3,
+  "hot": true,
+  "hot_since": "2026-12-20T22:55:35.298304+00:00"
+}

@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-20T22:10:33.015274+00:00",
+  "updated": "2026-12-20T22:55:35.298304+00:00",
   "posts": [
+    {
+      "id": "cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13",
+      "created_at": "2026-12-20T22:55:35.298304+00:00",
+      "category": "tech",
+      "headline": "Researcher discovers live feed vulnerability in Gemini chat titles",
+      "summary": "A security researcher published a writeup detailing how they accessed a live feed of chat titles from Google's Gemini. The vulnerability exposed user chat titles in real time.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13",
+      "headline_ne": "अनुसन्धानकर्ताले जेमिनी च्याट शीर्षकहरूमा लाइभ फिड कमजोरी फेला पारे",
+      "summary_ne": "एक सुरक्षा अनुसन्धानकर्ताले गुगलको जेमिनीबाट च्याट शीर्षकहरूको लाइभ फिड कसरी पहुँच गरे भन्ने विवरणसहितको लेख प्रकाशित गरेका छन्। उक्त कमजोरीले वास्तविक समयमा प्रयोगकर्ताका च्याट शीर्षकहरू उजागर गरेको थियो।",
+      "source_title": "I got a live feed of everyone's Gemini chat titles",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-20T22:55:35.298304+00:00"
+    },
     {
       "id": "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
       "created_at": "2026-12-20T22:10:33.015274+00:00",
@@ -2451,23 +2468,6 @@
       "headline_ne": "‘एभेन्जर्स: डूम्सडे’ मा छुटाइएका २६ मार्वल हिरोहरू",
       "summary_ne": "हाकआई र मुन नाइटदेखि भिजन र इटरनलहरूसम्म; ‘एभेन्जर्स: डूम्सडे’ मा नदेखिएका सबै प्रमुख मार्वल हिरोहरू र उनीहरू किन अनुपस्थित रहे भन्ने बारेको विवरण।",
       "hot_since": "2026-12-19T08:35:20.950002+00:00"
-    },
-    {
-      "id": "aaa89ff3fa6c399b6a92af8ac6aa4236e30cf2e4d893d68df315eeadbb0ec5a3",
-      "created_at": "2026-12-19T03:50:51.713292+00:00",
-      "category": "music",
-      "headline": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-      "summary": "Also this week: an Avril Lavigne \"I'm With You\" trend and brisk sales for Angine de Poitrine's Vol. II .",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/taylor-swift-canada-google-2026-song-searches-news/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=aaa89ff3fa6c399b6a92af8ac6aa4236e30cf2e4d893d68df315eeadbb0ec5a3",
-      "source_title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "कनडामा सन् २०२६ मा गुगलमा टेलर स्विफ्ट, बड बनी र ड्रेकका गीतहरू अत्यधिक खोजी गरिए",
-      "summary_ne": "यस साता यो पनि: एभ्रिल लाभिनको 'आइ एम विथ यु' ट्रेन्ड र एङ्गिन डे पोइट्रिनको 'भोल्युम २' को तीव्र बिक्री।",
-      "hot_since": "2026-12-19T16:25:35.395211+00:00"
     }
   ]
 }
