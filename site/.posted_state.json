@@ -1,9 +1,5 @@
 {
   "seen": [
-    "aa82caeca28250de0c192607fae0fe81d3f1936dcb7cc66681eeaf80bfd656ee",
-    "dbb66aaa317e775742a31f0e7c9330ca77fad144ef001ef52bc40c10bceafeae",
-    "b26297491dd4778bd5a1ff76b69743c2b430d3be3ac1ce2bba807b8508dae152",
-    "2ca3f8676e26f928b2baf08475381ca78059a4dc0298891f064efae16d6c1896",
     "1cd72c5f99306a5007a4323f20d2df3cf4049ae5c1e17aeeafeea8cd2954691e",
     "0f4d334c8ab0e0edc8987a554577bf0fb6a1f8fe0100469518f06c68c3007b3c",
     "5e05fc3e16e884bfd93ee36292a2d49328e4134cf3ebf651c6050176a5a9c6ed",
@@ -4999,12 +4995,13 @@
     "9ca04581c7860bcc9c0dde106048a29bc1bb6e5a1ef2fa1733484391572cb3ff",
     "991f0da8d55afe81dfbd2a50a405e1f097f33ce93db1727a5f976c4305825daf",
     "e31990e9ad113f65468dc9ce79ee7cd54e5e97113f3fa43f6d7bc3c8c915daad",
-    "491bbdbe130c2b55886a237d7541061a85443394b385090ba566137e887f42c7"
+    "491bbdbe130c2b55886a237d7541061a85443394b385090ba566137e887f42c7",
+    "bfc02a0015eb0684c396638679248278103bf1dc1f627bf92f801047f7273859",
+    "ff9710d2ef089d8dfdbe63c328f26e31f46465c9352d273144f59750fcfb3465",
+    "a13b6a1dfc416e2353f7c7edb01f783464d4a14a02fe3b83c040e6c63fedef2f",
+    "c31c60af7f94fe66f8138ef0d176428f4c9afd6fb929caf922c843445e52daf3"
   ],
   "titles": [
-    "US lawmakers vote to ban Chinese EV sales until 2042",
-    "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-    "‘Chad Powers’ Renewed for Third and Final Season by Hulu",
     "Indian foreign ministry official calls on Foreign Minister Khanal",
     "Taylor Swift Sparkles at Brittany Mahomes’ Christmas Party With Other Chiefs WAGs",
     "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
@@ -5301,18 +5298,21 @@
     "Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria",
     "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
     "10 Greatest Biographies That Read Like Page-Turning Novels",
-    "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much"
+    "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+    "Four-hour daily traffic restrictions on Prithvi Highway until December 25",
+    "Timothée Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna Die”",
+    "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 6,
-      "gaming": 6,
-      "nepal": 6,
+      "entertainment": 7,
+      "gaming": 7,
+      "nepal": 7,
       "music": 1
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 60
+    "calls": 61
   }
 }
