@@ -1,7 +1,5 @@
 {
   "seen": [
-    "300d58697b33bf244ae2b10e0a17560a2818eaf9e16b358c890611eafae8aa53",
-    "72e5957c428d5fe86955e05ff391a85db94668a7b925444c078b41f007e2f182",
     "1dff0333c380764a48575da2a3d8520e380b27e3808d9742d048478246cf9b42",
     "dc589743ac39496863eb666fd9e4ccb6ff7554a3fcd58d0bc8d6c57394fc8d50",
     "d40814c05e1a47414d4ecdc435cf7b5773294957103025bd8b50d580a50f1f0e",
@@ -4999,11 +4997,11 @@
     "a6b784fe5949767430d259c678aa239ee561206b5bbfcb701f2d0f4942c64dc9",
     "e0ff94536337fb411f28ee199caac264d53d1e4e2e9c374c8b84ef386b8fd5bc",
     "18fed786043a137913c99dd8d1f6e2013660bdea5438d278c37cfbce8aef7efc",
-    "45c01e825064ed1a7914fc30195d781b12aac3871374c51ff6ae43997c7dcfa0"
+    "45c01e825064ed1a7914fc30195d781b12aac3871374c51ff6ae43997c7dcfa0",
+    "3b0358697731b1d1a7293e526bdadabb319e75c351fd6d616dd344f3ac4de8b6",
+    "e31198c1f048eeac30e9683c39c33c057fb6b1480c8e8a1bb250133322703716"
   ],
   "titles": [
-    "‘Paradise’ Confirms Release Date For Third & Final Season",
-    "Mistral 5 Nano and Flash",
     "James Taylor on Massachusetts Home Burned Down in Fire: ‘A Total Loss’",
     "Crowne Plaza Kathmandu Pulchowk opens in Lalitpur",
     "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
@@ -5301,17 +5299,20 @@
     "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
     "Keshav Pandey elected President of TAAN",
     "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
-    "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
+    "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
+    "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
+    "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
   ],
   "daily": {
     "2026-12-20": {
       "entertainment": 15,
       "gaming": 15,
       "nepal": 15,
-      "music": 6,
+      "music": 7,
       "tech": 3,
       "business": 1,
-      "science": 1
+      "science": 1,
+      "ai": 1
     }
   },
   "llm": {

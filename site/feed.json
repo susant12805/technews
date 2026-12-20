@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-20T15:50:33.256843+00:00",
+  "updated": "2026-12-20T16:15:30.527210+00:00",
   "posts": [
+    {
+      "id": "e31198c1f048eeac30e9683c39c33c057fb6b1480c8e8a1bb250133322703716",
+      "created_at": "2026-12-20T16:15:30.527210+00:00",
+      "category": "ai",
+      "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e31198c1f048eeac30e9683c39c33c057fb6b1480c8e8a1bb250133322703716",
+      "source_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "3b0358697731b1d1a7293e526bdadabb319e75c351fd6d616dd344f3ac4de8b6",
+      "created_at": "2026-12-20T16:15:30.437587+00:00",
+      "category": "music",
+      "headline": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
+      "summary": "\"You guys just flew a drone into my head!\" The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival Alex Young",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Chainsmokers-drone.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3b0358697731b1d1a7293e526bdadabb319e75c351fd6d616dd344f3ac4de8b6",
+      "source_title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a6b784fe5949767430d259c678aa239ee561206b5bbfcb701f2d0f4942c64dc9",
       "created_at": "2026-12-20T15:50:33.256843+00:00",
@@ -2423,39 +2451,6 @@
       "source_title": "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "f244e535399f8e0301210fc85bbc91db0a8bbf5691479cfbdb57431893e628a9",
-      "created_at": "2026-12-19T00:00:51.390531+00:00",
-      "category": "science",
-      "headline": "NASA Releases Early Stage Innovations SmallSat Technology Partnerships Solicitation",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f244e535399f8e0301210fc85bbc91db0a8bbf5691479cfbdb57431893e628a9",
-      "headline_ne": "नासाले अर्ली स्टेज इनोभेसन स्मलस्याट प्रविधि साझेदारी आह्वान सार्वजनिक गर्‍यो",
-      "summary_ne": "नासाले अर्ली स्टेज इनोभेसन–स्मलस्याट टेक्नोलोजी पार्टनरसिप्स (ESI26-STP) सोलिकिटेसन सार्वजनिक गरेको छ। यो स्पेसटेक रेडडी २०२६ अनुसन्धान घोषणा अन्तर्गतको एक परिशिष्ट हो।",
-      "source_title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546",
-      "created_at": "2026-12-19T00:00:50.109653+00:00",
-      "category": "tech",
-      "headline": "Muse Glimmer 1.5 30B Model Released on Hugging Face",
-      "summary": "The Muse Glimmer 1.5 30B model has been published on Hugging Face. The release is currently being discussed on Hacker News.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://dev.meta.ai/models/muse-glimmer",
-      "image": "https://dev.meta.ai/social/og-build-with-muse.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546",
-      "headline_ne": "हगिङ फेसमा म्युज ग्लिमर १.५ ३०बी मोडल सार्वजनिक",
-      "summary_ne": "म्युज ग्लिमर १.५ ३०बी मोडल हगिङ फेसमा प्रकाशित भएको छ। यो सार्वजनिक  विषयमा ह्याकर न्युजमा छलफल भइरहेको छ।",
-      "source_title": "Muse Glimmer 1.5",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-19T00:00:50.109653+00:00"
     }
   ]
 }
