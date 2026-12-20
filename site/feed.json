@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=a8c0c36b203dfbdacf3db92e2dca8330f33f346a5bdbb225ab6c43c4fd08a5d0",
       "source_title": "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "ओलिभिया रोड्रिगोले ‘यू सिम प्रिट्टी स्याड फर ए गर्ल सो इन लभ’ का लागि बिलबोर्ड २०० को शीर्ष स्थानमा छैटौं साता बिताउँदै नयाँ रेकर्ड कायम गरिन्",
+      "summary_ne": "यो एल्बमले सन् २०२१ मा ‘SOUR’ ले बनाएको पाँच साताको रेकर्डलाई पछि पारेको छ।"
     },
     {
       "id": "cdeeee1bd8f2aa207a97dfd62b02004f52a124b71fe7f91b0f8835938580c230",
@@ -981,10 +983,11 @@
       "image": null,
       "post_url": "https://tech.susantgyawali.com.np/?slug=4e16717714c34178646cb2786eb2a3e02801d196694f9591ac90002778bdb615",
       "source_title": "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online",
-      "trend": 2,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "टिमोथी चालमेटको २०२६ को 'एसएनएल' क्रिसमस एपिसोड अनलाइन लाइभ कसरी हेर्ने",
-      "summary_ne": "वर्षको अन्तिम 'सटरडे नाइट लाइभ' एपिसोडमा चौथो पटक होस्ट बन्ने कलाकारसँगै सांगीतिक अतिथि चार्ली एक्ससीएक्स पनि सहभागी हुनेछिन्।"
+      "summary_ne": "वर्षको अन्तिम 'सटरडे नाइट लाइभ' एपिसोडमा चौथो पटक होस्ट बन्ने कलाकारसँगै सांगीतिक अतिथि चार्ली एक्ससीएक्स पनि सहभागी हुनेछिन्।",
+      "hot_since": "2026-12-20T20:05:40.229214+00:00"
     },
     {
       "id": "7027c9884efd86307486ce6c9433faf529847dd305ff646d3fae8ba0573108c1",
