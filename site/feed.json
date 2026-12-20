@@ -1,6 +1,52 @@
 {
-  "updated": "2026-12-20T02:40:30.689720+00:00",
+  "updated": "2026-12-20T03:50:27.810107+00:00",
   "posts": [
+    {
+      "id": "0e68b01e160e877f6d45adac0cdb34fcfc69965572f326323e99b8df45da151b",
+      "created_at": "2026-12-20T03:50:27.810107+00:00",
+      "category": "gaming",
+      "headline": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+      "summary": "From gothic castles to hidden London underworlds, these essential fantasy miniseries cast an instant spell on viewers from episode one.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0e68b01e160e877f6d45adac0cdb34fcfc69965572f326323e99b8df45da151b",
+      "source_title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "2b627bb5e787bfbe61f639d2d63822a66fdb021074670d8b9b3accc269923f6b",
+      "created_at": "2026-12-20T03:50:27.807329+00:00",
+      "category": "entertainment",
+      "headline": "Kat Dennings Says ‘Nick and Norah’s Infinite Playlist’ Studio Wanted Her Upper Arms Covered in Costume “To Make Sure I Didn’t Look Too Fat”",
+      "summary": "The actress said an unnamed woman, who told Dennings she was \"from the studio,\" was present during her fitting and was \"really critiquing my body.\"",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2b627bb5e787bfbe61f639d2d63822a66fdb021074670d8b9b3accc269923f6b",
+      "source_title": "Kat Dennings Says ‘Nick and Norah’s Infinite Playlist’ Studio Wanted Her Upper Arms Covered in Costume “To Make Sure I Didn’t Look Too Fat”",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-20T03:50:27.807329+00:00"
+    },
+    {
+      "id": "46232f982237655b8cd8c2773c54adde526d00b1b90505f85ae133ee61bcd7a2",
+      "created_at": "2026-12-20T03:50:27.748689+00:00",
+      "category": "nepal",
+      "headline": "Madhesh Province CM Saroj Kumar Yadav to seek confidence vote today",
+      "summary": "Madhesh Province Chief Minister Saroj Kumar Yadav is set to seek a vote of confidence in the Provincial Assembly. The confidence motion has been included in the agenda for the assembly meeting scheduled for 1:00 pm today.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/20/580090/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2024/04/Saroj-Kumar-Yadav-1-640x360.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=46232f982237655b8cd8c2773c54adde526d00b1b90505f85ae133ee61bcd7a2",
+      "headline_ne": "मधेश प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले आज विश्वासको मत लिने",
+      "summary_ne": "मधेश प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले आज प्रदेश सभामा विश्वासको मत लिने तय भएको छ। प्रदेश सभा सचिवालयले दिउँसो १ बजे बस्ने बैठकको कार्यसूचीमा विश्वासको मतसम्बन्धी प्रस्ताव समावेश गरेको छ।",
+      "source_title": "Madhesh CM Yadav to seek vote of confidence today",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-20T03:50:27.748689+00:00"
+    },
     {
       "id": "4d465b9155d95804d6addcf3095d13d67856511de003d964280ce336f93cb5ae",
       "created_at": "2026-12-20T02:40:30.689720+00:00",
@@ -46,8 +92,9 @@
       "headline_ne": "काठमाडौं महानगरपालिकाद्वारा सडकबाट २,८७१ जनाको उद्धार",
       "summary_ne": "काठमाडौं महानगरपालिकाले सडक, सडक किनार र मन्दिर परिसरलगायत सार्वजनिक स्थानमा जोखिमपूर्ण अवस्थामा रहेका २,८७१ जनाको उद्धार गरेको छ। कार्यवाहक प्रमुख सुनिता डङ्गोलले समन्वयात्मक रूपमा उद्धार तथा पुनःस्थापना कार्य सञ्चालन गरिएको बताउनुभएको छ।",
       "source_title": "KMC rescues 2,871 people living on streets",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-20T03:50:24.166964+00:00"
     },
     {
       "id": "725276d8e893afd5140cb33fc8d411b73b0e2aad5d62d75f82ce8a94085fba9c",
@@ -2409,57 +2456,6 @@
       "hot": false,
       "headline_ne": "स्टिभ जोन्सलाई आराम गर्न आदेश, सेक्स पिस्टल्सले फ्रान्क कार्टर फिचरिङका अन्तिम कन्सर्टहरू रद्द गरे",
       "summary_ne": "गीतकार स्टिभ जोन्सको स्वास्थ्यस्थितिका कारण दिग्गज पङ्क ब्यान्डले फ्रान्क कार्टरलाई फ्रन्टम्यानको रूपमा राखिएका आफ्ना अन्तिम कन्सर्टहरू रद्द गरेको छ। स्पेन्सर काउफम्यान"
-    },
-    {
-      "id": "ed8584388ffe7a7dc7afb3419f38e00bf99cef7f28eeb84cf6cf8a95a99456d9",
-      "created_at": "2026-12-18T15:50:35.094174+00:00",
-      "category": "nepal",
-      "headline": "India and Nepal hold 17th bilateral meeting on security issues in Kathmandu",
-      "summary": "KATHMANDU: India and Nepal held the 17th meeting of the India-Nepal Bilateral Consultative Group on Security Issues (INBCGSI) in Kathmandu on December 17–18, 2026, to discuss ways to strengthen bilateral security and defence cooperation. The Indian delegation was led by Munu…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/18/579938/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2019/02/Nepal-India-Flag-640x360.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ed8584388ffe7a7dc7afb3419f38e00bf99cef7f28eeb84cf6cf8a95a99456d9",
-      "source_title": "India and Nepal hold 17th bilateral meeting on security issues in Kathmandu",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-18T15:50:35.094174+00:00",
-      "headline_ne": "भारत र नेपालबीच काठमाडौंमा सुरक्षासम्बन्धी १७औँ द्विपक्षीय बैठक सम्पन्न",
-      "summary_ne": "काठमाडौं: द्विपक्षीय सुरक्षा तथा प्रतिरक्षा सहयोगलाई सुदृढ पार्ने उपायहरूबारे छलफल गर्न भारत र नेपालबीच भारत-नेपाल द्विपक्षीय सुरक्षासम्बन्धी परामर्श समूह (INBCGSI) को १७औँ बैठक सन् २०२६ डिसेम्बर १७–१८ मा काठमाडौंमा सम्पन्न भयो। भारतीय प्रतिनिधिमण्डलको नेतृत्व मुनु... गरेका थिए।"
-    },
-    {
-      "id": "ce2f2c76a474593b4bb45c3172bcef7393492d6a040c2fcd40c9c1c1f8be3744",
-      "created_at": "2026-12-18T15:50:35.092180+00:00",
-      "category": "entertainment",
-      "headline": "IO Interactive and Amazon MGM Studios Announce '007 First Light' Sequel",
-      "summary": "IO Interactive and Amazon MGM Studios have confirmed that a sequel to the James Bond game '007 First Light' is currently in active development. IO Interactive CEO Hakan Abrak stated that the team is proud of what they achieved with the 2026 game.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/gaming/news/007-first-light-sequel-storyline-details-1236978766/",
-      "image": "https://variety.com/wp-content/uploads/2026/06/007-First-Light-James-Bond.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ce2f2c76a474593b4bb45c3172bcef7393492d6a040c2fcd40c9c1c1f8be3744",
-      "headline_ne": "आईओ इन्टरएक्टिभ र अमेजन एमजीएम स्टुडियोद्वारा '००७ फर्स्ट लाइट' को सिक्वेल घोषणा",
-      "summary_ne": "आईओ इन्टरएक्टिभ र अमेजन एमजीएम स्टुडियोले जेम्स बन्डको भिडियो गेम '००७ फर्स्ट लाइट' को सिक्वेल हाल सक्रिय रूपमा विकास भइरहेको पुष्टि गरेका छन्। आईओ इन्टरएक्टिभका सीईओ हाकान आब्राकले सन् २०२६ को गेममार्फत हासिल गरेको सफलताप्रति टिम गर्वित रहेको बताएका छन्।",
-      "source_title": "‘007 First Light’ Sequel Announced: Next Bond Video Game Will Have a Storyline ‘Completely Different’ from Robert Pattinson Movie",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-18T15:50:35.092180+00:00"
-    },
-    {
-      "id": "2a26ba02543d4e693a403e017f7754279efee5f045876e582bb33022a277db3d",
-      "created_at": "2026-12-18T15:35:37.374011+00:00",
-      "category": "tech",
-      "headline": "New Open-Source Go Alternative to OpenAI Skydive Released",
-      "summary": "A new open-source project written in Go called divemakeup has been released as an alternative to OpenAI Skydive. The software has a file size of approximately 30 MB.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://github.com/web-casa/divemakeup",
-      "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2a26ba02543d4e693a403e017f7754279efee5f045876e582bb33022a277db3d",
-      "headline_ne": "ओपन-सोर्स ओपनएआई स्काइडाइभको नयाँ गो विकल्प सार्वजनिक",
-      "summary_ne": "ओपनएआई स्काइडाइभको विकल्पको रूपमा डाइभमेकअप नामक नयाँ गो-आधारित ओपन-सोर्स प्रोजेक्ट सार्वजनिक गरिएको छ। यो सफ्टवेयरको फाइल साइज करिब ३० एमबी रहेको छ।",
-      "source_title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "trend": 6,
-      "hot": true,
-      "hot_since": "2026-12-18T15:35:37.374011+00:00"
     }
   ]
 }

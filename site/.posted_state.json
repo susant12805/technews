@@ -1,9 +1,5 @@
 {
   "seen": [
-    "c464999ddb612dac6814d6c6eac13d084b2fbb569a308b838504a13905bfb9d7",
-    "f0e786ca1fafdbdcc156712a97cf1be7b6f2821ca4708fbed55112973920ae87",
-    "c82eaee0aad5a61c234ed9fedce1510fc27cd21c32726dfec1c6689db11aa0fa",
-    "2eda08e3af3d997b677f84273f7fdd782a7348275646e03bfab696bf9a86d99f",
     "ab39b552f5e91d191979838b1b65b207e3d2be439b61833addb02c2c545523e3",
     "25cf5d63fa25d1d608718653314468844cddd2108628eec58b19e491a4393b56",
     "5491f035f2b2bee1f3027459afbbaf33c3c78bfe677554792622ae9331a57e84",
@@ -4999,12 +4995,13 @@
     "7027c9884efd86307486ce6c9433faf529847dd305ff646d3fae8ba0573108c1",
     "4e16717714c34178646cb2786eb2a3e02801d196694f9591ac90002778bdb615",
     "4d465b9155d95804d6addcf3095d13d67856511de003d964280ce336f93cb5ae",
-    "e8a093997a19ac91cb41b181e855623e0a4ba1107047ad999a2555d56adb3d6a"
+    "e8a093997a19ac91cb41b181e855623e0a4ba1107047ad999a2555d56adb3d6a",
+    "46232f982237655b8cd8c2773c54adde526d00b1b90505f85ae133ee61bcd7a2",
+    "3bee0d5ce8fc451eafdd90386a749e5dc7c517bffc63267b48262d18e0934ed9",
+    "2b627bb5e787bfbe61f639d2d63822a66fdb021074670d8b9b3accc269923f6b",
+    "0e68b01e160e877f6d45adac0cdb34fcfc69965572f326323e99b8df45da151b"
   ],
   "titles": [
-    "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
-    "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "Bungie’s Marathon Officially Gets a Free Edition in 2027",
     "‘Nocturne’ Renewed for Season 2 at Apple TV",
     "RAYE, Brandi Carlile, MUNA & More to Be Honored at 2027 Resonator Awards",
     "Court refuses to remand Congress leader Khatiwada",
@@ -5301,17 +5298,20 @@
     "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
     "KMC rescues 2,871 people living on streets",
     "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online",
-    "Pokémon Free-To-Play Game Officially Shutting Down in 2027"
+    "Pokémon Free-To-Play Game Officially Shutting Down in 2027",
+    "Madhesh CM Yadav to seek vote of confidence today",
+    "Kat Dennings Says ‘Nick and Norah’s Infinite Playlist’ Studio Wanted Her Upper Arms Covered in Costume “To Make Sure I Didn’t Look Too Fat”",
+    "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode"
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 4,
-      "gaming": 4,
-      "nepal": 4
+      "entertainment": 5,
+      "gaming": 5,
+      "nepal": 5
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 40
+    "calls": 41
   }
 }
