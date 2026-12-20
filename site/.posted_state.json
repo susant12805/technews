@@ -1,11 +1,5 @@
 {
   "seen": [
-    "390b4beb566312d3c6cdb5bc0d6b259739d65b338828a9c152cd0363ed028c2a",
-    "07b45413380ff5bf05d9f05195a63929396bd4d20e947f6dcd9ec32c46df4228",
-    "919b32a81098c014e6d33b798ea7c49a472cbf7a070f07f882e736644d30f8bd",
-    "56e58ce9494ffab97c288780e61d3a82cfbc08261e5f668c61a880c0495eb9bf",
-    "82198f55572db090a35443bcbd121712cbb23469ad8ab2b17099326cc0d092a2",
-    "d3279353c70e4c4954be8e2305d7fe54b398cb614a9c6cf2a4225ae830928a99",
     "6260f29d9fcd60cd5a1c7033d724b0981c08f6922641cd65e0aedb972e55b98f",
     "ad46b7ee66d60df17650c05ad27964070b7966184545039f8cb7d1162bd53047",
     "c5b79a424eeb6ff05eaf18d6e95e32dcba66e843809e2ca82aa56b53cba5c3d4",
@@ -4999,13 +4993,15 @@
     "e52bfd9be18d63e80c740be3462c33ba30db5f303e4388161821e55dd1881741",
     "49611ffbc69116670410c0dbeab53d51150cffa34d4315438b0d16498aabd29d",
     "db5907517385197da78097cc5774a21f80c4ae631f86378819529383777bacc0",
-    "8eb530568dbecf8eab5cd348184f741e47e1140104e57c84d361bbff801ceffd"
+    "8eb530568dbecf8eab5cd348184f741e47e1140104e57c84d361bbff801ceffd",
+    "5b91049cc15acddc7ef8b36f695193fc4bc497698d0ad194c4870da06f02c206",
+    "13258ba059e98c81453217cd3c4eaf91e59a312bf1f914e668e578644eff0243",
+    "aaca31e5e700a08eeffdc6c9761fcdcd73548bcecdb9b3a57fc6ebada07e578e",
+    "473b20844152c2095077463f3d0d6fc34b4007bed413d5823fe41334f43efdec",
+    "c50df3ec948c9e90edf98f85ba6540eac7dc51ab2434f2f64be8ab780064aa5e",
+    "c50df3ec948c9e90edf98f85ba6540eac7dc51ab2434f2f64be8ab780064aa5e"
   ],
   "titles": [
-    "Japan’s moon lander has found a rock from the lunar mantle for the first time",
-    "Michael Durrell, ‘Beverly Hills, 90210’ and ‘Matlock’ Actor, Dies at 87",
-    "Clutch Is Trying To Break The Mold Of Forza Horizon By Focusing On Story And Giving You A Sick Hookshot",
-    "Claude Conjectures",
     "Nepali peacekeepers in the line of fire",
     "See Keith Richards’ Declassified Letter to Tony Blair Backing U.K. Role in Iraq War",
     "Small pipes could be a big business—if Autofac can automate it",
@@ -5301,20 +5297,25 @@
     "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
     "Opposition parties to decide House agenda tomorrow",
     "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
-    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics"
+    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "5 Biggest Changes the Denis Villeneuve Sci-Fi Sequel Makes to Dune Messiah",
+    "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+    "Structural reforms essential to boost tourism-led economic growth: Finance Minister Wagle",
+    "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer."
   ],
   "daily": {
     "2026-12-20": {
-      "entertainment": 11,
-      "gaming": 11,
-      "nepal": 11,
+      "entertainment": 12,
+      "gaming": 12,
+      "nepal": 12,
       "music": 4,
       "tech": 2,
-      "business": 1
+      "business": 1,
+      "science": 1
     }
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 110
+    "calls": 111
   }
 }
