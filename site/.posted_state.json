@@ -1,6 +1,5 @@
 {
   "seen": [
-    "73b5540fadc2d286a25f98840dfd6fca1040d1f0236b4f7293d9f09dd673482f",
     "ea4fea200131981c1300bd77ff3b93e611760c84d4cf3a413e67e26197b3ed0c",
     "30c810b4a78b9e391f3c8f9b6efee532d04895b8236d1c76920262763104fce6",
     "75746718e51c505f3e6ea19352c8469e59b610dc0a4b72f4e89f61eab579cd20",
@@ -4999,10 +4998,10 @@
     "aad823f4ff029b688c05c56ee66b00631ec1e8c101bdb3c1eb83fbea7fc67a56",
     "3c8ab643b440952f2cf5b969e9264d544bf00323aa432124bc04b809ece4612c",
     "2d58bbae4dc7f71f42ca88b27d4f3131bc1e707928ba3260e15b5fa32dc38eb6",
-    "48f46d07b0401c6f36d00619c97b84f3c8d440563cc9eb1e2efc6ed6cbe96923"
+    "48f46d07b0401c6f36d00619c97b84f3c8d440563cc9eb1e2efc6ed6cbe96923",
+    "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43"
   ],
   "titles": [
-    "India’s deep tech ambitions collide with its VCs’ risk appetite",
     "Letitia Wright Says Marvel Cut “Hella Fight Scenes” From ‘Avengers: Doomsday’",
     "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
     "Ask HN: Google disabled my company's billing mail out of the blue",
@@ -5301,7 +5300,8 @@
     "Two women found dead in Bajhang, three-year-old girl still missing",
     "Physical Disc Sales Are Surging All Over… Except For Gaming",
     "‘Dune’ director says ‘there’s no AI in the film’",
-    "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist"
+    "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
+    "3FS: High Performance Distributed Filesystem"
   ],
   "daily": {
     "2026-12-20": {
@@ -5309,7 +5309,7 @@
       "gaming": 20,
       "nepal": 20,
       "music": 12,
-      "tech": 3,
+      "tech": 4,
       "business": 1,
       "science": 1,
       "ai": 3
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 193
+    "calls": 194
   }
 }

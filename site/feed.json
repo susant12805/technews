@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-20T22:00:42.962772+00:00",
+  "updated": "2026-12-20T22:10:33.015274+00:00",
   "posts": [
+    {
+      "id": "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
+      "created_at": "2026-12-20T22:10:33.015274+00:00",
+      "category": "tech",
+      "headline": "DeepSeek Open-Sources High Performance Distributed Filesystem 3FS",
+      "summary": "https://github.com/deepseek-ai/3fs https://news.ycombinator.com/item?id=50979897",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/deepseek-ai/3fs",
+      "image": "https://opengraph.githubassets.com/604dd52cf843a265f759d9bad9a20e2b2a98003332e6ddb3477de717cf04e866/deepseek-ai/3FS",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
+      "source_title": "3FS: High Performance Distributed Filesystem",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-20T22:10:33.015274+00:00"
+    },
     {
       "id": "48f46d07b0401c6f36d00619c97b84f3c8d440563cc9eb1e2efc6ed6cbe96923",
       "created_at": "2026-12-20T22:00:42.962772+00:00",
@@ -2446,22 +2461,6 @@
       "headline_ne": "कनडामा सन् २०२६ मा गुगलमा टेलर स्विफ्ट, बड बनी र ड्रेकका गीतहरू अत्यधिक खोजी गरिए",
       "summary_ne": "यस साता यो पनि: एभ्रिल लाभिनको 'आइ एम विथ यु' ट्रेन्ड र एङ्गिन डे पोइट्रिनको 'भोल्युम २' को तीव्र बिक्री।",
       "hot_since": "2026-12-19T16:25:35.395211+00:00"
-    },
-    {
-      "id": "578d573fc5aad4328dcf3db8348e9079655dc9d39966ee42eccfd3a3914f35f5",
-      "created_at": "2026-12-19T03:50:51.703573+00:00",
-      "category": "science",
-      "headline": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=578d573fc5aad4328dcf3db8348e9079655dc9d39966ee42eccfd3a3914f35f5",
-      "source_title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "टिल्ट-विङ टेस्ट रिग टेस्ट १ (TWTR1) को कार्यसम्पादन डेटा",
-      "summary_ne": "टिल्ट-विङ टेस्ट रिग टेस्ट १ (TWTR1) को कार्यसम्पादन डेटा: एड्भान्स्ड एयर मोबिलिटी बजारलाई लक्षित गर्ने नयाँ विमानहरूको विकास धेरै दृष्टिकोणबाट चुनौतीपूर्ण छ। यसको एउटा चुनौती के हो भने विद्यमान डिजाइन उपकरणहरू बहु-रोटरका लागि पूर्ण रूपमा प्रमाणित छैनन्..."
     }
   ]
 }
