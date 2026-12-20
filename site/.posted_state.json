@@ -1,9 +1,5 @@
 {
   "seen": [
-    "dc6b9147be4befa052af49ef66d4eccd716f1ba64af5b8668b994afed304d66a",
-    "728081c376f65d632895d214f6fb5a4e1e6dbf2a7aad200c840e575682f7e7e0",
-    "c3bd5fb764bdadc42ca35d76f7ebf432b7561780a53e1a0c45e9c7f5bfa00db1",
-    "ad325e30baaa66864c9baae199a887b34304b4e51d2cda7be3bf887b16f4b546",
     "32997bbb3c7e5448a514ceaef44c1602d64bcf0a58b5250c57f419ef9211290b",
     "b26600963a46291eed5c3fdeb8e10e1f0a7cf85de1ceed216d590c1d5a28de77",
     "fac72307e4b86092fb42af47bfccb8ac26658955a75f305941f3afad6604743c",
@@ -4999,12 +4995,13 @@
     "9e8683d5c9842f0191be1579560aae727077609a5a4d97325d7bea53983b3385",
     "c8187866179e8ac1a48ddb4fff770e648f0ec30637f8f4d0153a60c9f721a87b",
     "fbcf791743c5d6d00d94787ecad3e852554ca9ba036925e92c38e15fa42d2395",
-    "66b638505757aa0a267e787a560675ad45c7a60552a4fe503a90a1517a09add0"
+    "66b638505757aa0a267e787a560675ad45c7a60552a4fe503a90a1517a09add0",
+    "6018555be96216adef61416cee3c513b74666d97cd0351b51c444a950629c995",
+    "a5ad4c1131d041b0c9baf9359ea0af9c7cbe7c410b34bb7cffe2bd40c0c8f00e",
+    "ee273e5d34b850533aff65ca620664def9d464b6c26d1cc1167c807ae867e1e3",
+    "8543a0b35a6558890d133e5cc38900458d5580fa80b3b1dd98cb7612f10bf08b"
   ],
   "titles": [
-    "Your Govee smart Christmas lights could have given a hacker your home address",
-    "Covid restrictions caused a major flu strain to go extinct",
-    "‘The Odyssey’ and ‘The Invite’ Lead London Critics’ Circle Film Awards Nominations",
     "Lalitpur’s heritage conservation and development exemplary, says Vice President Yadav",
     "Mexican Rock Icons Caifanes and Fobia Among Highlights of Vive Latino Spain’s 2027 Lineup",
     "Fortnite Winterfest Officially Goes Live with Free Presents for Every Player",
@@ -5301,21 +5298,20 @@
     "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
     "Reconstruction of  BP Highway gains momentum",
     "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
-    "1Password to stop using Linux devices after fake job interview led to breach"
+    "1Password to stop using Linux devices after fake job interview led to breach",
+    "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+    "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+    "Nepal’s peak electricity demand hits seasonal high amid cold wave"
   ],
   "daily": {
-    "2026-12-19": {
-      "entertainment": 20,
-      "gaming": 20,
-      "tech": 13,
-      "science": 6,
-      "music": 15,
-      "nepal": 20,
-      "ai": 2
+    "2026-12-20": {
+      "entertainment": 1,
+      "gaming": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-19",
-    "calls": 200
+    "date": "2026-12-20",
+    "calls": 7
   }
 }

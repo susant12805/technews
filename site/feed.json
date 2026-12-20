@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-19T22:30:40.089635+00:00",
+  "updated": "2026-12-20T00:02:55.987715+00:00",
   "posts": [
+    {
+      "id": "8543a0b35a6558890d133e5cc38900458d5580fa80b3b1dd98cb7612f10bf08b",
+      "created_at": "2026-12-20T00:02:55.987715+00:00",
+      "category": "nepal",
+      "headline": "Nepal's peak electricity demand reaches seasonal high amid cold wave",
+      "summary": "Nepal's national peak power demand hit its highest level of the current dry season due to a sharp increase in electricity consumption amid falling temperatures. The Nepal Electricity Authority reported that peak demand reached 2,442.5 megawatts on Friday evening.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/19/580028/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2019/02/NEA-khabarhub-Englsih-640x360.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8543a0b35a6558890d133e5cc38900458d5580fa80b3b1dd98cb7612f10bf08b",
+      "headline_ne": "शीतलरहरका कारण नेपालको बिजुलीको माग यसै सिजनकै उच्च बिन्दुमा",
+      "summary_ne": "तापक्रम घटेसँगै बिजुलीको खपत तीव्र रूपमा बढेपछि नेपालको राष्ट्रिय peak विद्युत माग हालको सुक्खायाममै उच्च बिन्दुमा पुगेको छ। नेपाल विद्युत् प्राधिकरणका अनुसार शुक्रबार साँझ peak विद्युत माग २,४४२.५ मेगावाट पुगेको छ।",
+      "source_title": "Nepal’s peak electricity demand hits seasonal high amid cold wave",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "ee273e5d34b850533aff65ca620664def9d464b6c26d1cc1167c807ae867e1e3",
+      "created_at": "2026-12-20T00:02:54.944111+00:00",
+      "category": "gaming",
+      "headline": "Phantom Blade Zero Getting Physical PS5 Release in 2027",
+      "summary": "S-Game has confirmed that Phantom Blade Zero will receive a physical release, including a disc version for the PlayStation 5, in 2027.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ee273e5d34b850533aff65ca620664def9d464b6c26d1cc1167c807ae867e1e3",
+      "source_title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+      "trend": 0,
+      "hot": false,
+      "headline_ne": "फ्यान्टम ब्लेड जिरो सन् २०२७ मा भौतिक रूपमा पीएस फाइभमा आउने",
+      "summary_ne": "एस–गेमले फ्यान्टम ब्लेड जिरो सन् २०२७ मा प्लेस्टेशन ५ का लागि डिस्क संस्करणसहित भौतिक रूपमा बजारमा आउने पुष्टि गरेको छ।"
+    },
+    {
+      "id": "6018555be96216adef61416cee3c513b74666d97cd0351b51c444a950629c995",
+      "created_at": "2026-12-20T00:02:53.894636+00:00",
+      "category": "entertainment",
+      "headline": "Scarlett Johansson Joined 'Batman 2' to Work With Robert Pattinson",
+      "summary": "Scarlett Johansson explained she joined the cast of 'The Batman Part II' because she had wanted to work with Robert Pattinson for a long time, thinking it might finally be their moment. The actress spoke about her casting while being interviewed alongside Adam Driver for Vanity Fair.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Newport-Beach-Film-Festival-Honors-and-Varietys-10-Actors-to-Watch-Dune-Part-Three-UK-Premiere-Arrivals-1000.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6018555be96216adef61416cee3c513b74666d97cd0351b51c444a950629c995",
+      "headline_ne": "रोबर्ट प्याटिन्सनसँग काम गर्न स्कारलेट जोहासनले 'ब्याटम्यान २' साइन गरिन्",
+      "summary_ne": "स्कारलेट जोहासनले रोबर्ट प्याटिन्सनसँग लामो समयदेखि काम गर्न चाहेकोले 'द ब्याटम्यान पार्ट २' मा जोडिएको बताएकी छिन्। भ्यानिटी फेयरसँगको कुराकानीमा अभिनेत्रीले आफूहरूको समय यो हुन सक्छ भन्ने लागेर यो फिल्ममा सामेल भएको स्पष्ट पारिन्।",
+      "source_title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-20T00:02:53.894636+00:00"
+    },
     {
       "id": "2134ee52dfd1c03feb96bae59d95ebbba2e0acd6e829b14048c56ba1c9becfc8",
       "created_at": "2026-12-19T22:30:40.089635+00:00",
@@ -406,7 +455,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065",
       "source_title": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "चनिङ विल्रोयको निधन: जोन वाटरका ‘ड्रिमल्यान्डर’ तथा ‘पिंक फ्लेमिङ्गोस’ र ‘फिमेल ट्रबल’ का अभिनेता ८६ वर्षको उमेरमा बिते",
+      "summary_ne": "बाल्टिमोरमा जन्मिएका र जोन वाटरसँग आबद्ध भई उनको ‘ड्रिमल्यान्डर’ अभिनय टोलीको हिस्सा बनेका चनिङ विल्रोयको निधन भएको छ। उनले ‘पिंक फ्लेमिङ्गोस’ र ‘फिमेल ट्रबल’ लगायत निर्देशक वाटरका नौवटा उत्कृष्ट तथा प्रारम्भिक चलचित्रहरूमा अभिनय गरेका थिए।"
     },
     {
       "id": "7634a1fa52ec35a7ee2ccd1f2874bbc461136c84fa63f7371d5342274a208d44",
@@ -420,7 +471,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=7634a1fa52ec35a7ee2ccd1f2874bbc461136c84fa63f7371d5342274a208d44",
       "source_title": "Naruto Officially Returns With New Manga Release In 2027",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "नारुतो सन् २०२७ मा नयाँ मङ्गा प्रकाशनसहित आधिकारिक रूपमा फर्किंदै",
+      "summary_ne": "मासासी किसिमोतोले आफूलाई फेरि नारुतो लेख्न र चित्र कोर्न केले प्रेरित गर्‍यो भन्ने कुरा पनि खुलाएका छन्।"
     },
     {
       "id": "8b2abedb0af8a5ee1d3ead142892e44e53b1ee5bb43dfaf547e98fbe78f83692",
@@ -2408,56 +2461,6 @@
       "hot": false,
       "headline_ne": "भारतीय विदेशमन्त्री जयशंकरद्वारा महन्थ ठाकुरको निधनप्रति शोक व्यक्त",
       "summary_ne": "काठमाडौं: भारतका विदेशमन्त्री एस जयशंकरले वरिष्ठ राजनीतिज्ञ एवं राष्ट्रियसभा सदस्य महन्थ ठाकुरको निधनप्रति गहिरो दुःख व्यक्त गर्नुभएको छ। बिहीबार सामाजिक सञ्जाल 'एक्स'मा एक शोक सन्देश जारी गर्दै जयशंकरले हार्दिक समवेदना प्रकट गर्नुभएको छ।"
-    },
-    {
-      "id": "ca6f30cbae5b794583041d371b24f99b5217154410b27426f5b6603e4e6d02fa",
-      "created_at": "2026-12-18T14:40:33.677689+00:00",
-      "category": "entertainment",
-      "headline": "Elizabeth Holmes References Documentary in Bid to Repeal Fraud Conviction",
-      "summary": "Elizabeth Holmes has referenced Nathan Fielder and Lance Oppenheim's A24 documentary, You Can See Everything, in her latest attempt to overturn her fraud conviction. The development comes shortly after the release of the crowd-pulling documentary about the convicted Silicon Valley figure.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/elizabeth-holmes-fraud-filing-you-can-see-everything-film-1237254061/",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/MCDYOCA_EC147_52560c.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ca6f30cbae5b794583041d371b24f99b5217154410b27426f5b6603e4e6d02fa",
-      "headline_ne": "ठगीको सजाय खारेज गर्ने प्रयासमा एलिजाबेथ होल्म्सले डकुमेन्ट्रीको सहारा लिइन्",
-      "summary_ne": "एलिजाबेथ होल्म्सले आफ्नो ठगीको सजाय उल्टाउने पछिल्लो प्रयासमा नेथन फिल्डर र लेन्स ओपेनहाइमको डकुमेन्ट्री 'यु क्यान सी एभ्रीथिङ' लाई उल्लेख गरेकी छिन्। सिलिकन भ्यालीकी दोषी होल्म्सबारे बनेको उक्त डकुमेन्ट्री सार्वजनिक भएको थोरै समयमै यो घटना बाहिर आएको हो।",
-      "source_title": "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-18T14:40:33.677689+00:00"
-    },
-    {
-      "id": "a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
-      "created_at": "2026-12-18T14:00:45.371216+00:00",
-      "category": "tech",
-      "headline": "Lies, Damned Lies, and AI Benchmarks",
-      "summary": "https://hamel.dev/blog/posts/benchmarks/ https://news.ycombinator.com/item?id=50948647",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://hamel.dev/blog/posts/benchmarks/",
-      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a42ddbd5edf496d427f5304ba145d02e166390290e940709c4cdfb7545ae4c33",
-      "source_title": "Lies, Damned Lies, and AI Benchmarks",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-18T14:00:45.371216+00:00",
-      "headline_ne": "झूट, सरासर झूट र एआई बेन्चमार्कहरू",
-      "summary_ne": "https://hamel.dev/blog/posts/benchmarks/ र https://news.ycombinator.com/item?id=50948647"
-    },
-    {
-      "id": "6fedc4a845bf241125eef913d31c8b2adeeeaac8bec27db2f0831435989dcb95",
-      "created_at": "2026-12-18T13:55:34.324699+00:00",
-      "category": "science",
-      "headline": "NASA's Webb Telescope Details Potential First Generation Stars",
-      "summary": "NASA's James Webb Space Telescope may have captured the first look at some of the universe's earliest stars. Researchers have long sought direct evidence of these pristine stars, which formed without elements heavier than hydrogen and helium.",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&#038;h=620&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6fedc4a845bf241125eef913d31c8b2adeeeaac8bec27db2f0831435989dcb95",
-      "headline_ne": "नासाको वेब टेलिस्कोपले ब्रह्माण्डका पहिलो ताराहरूको सम्भावित विवरण प्रस्तुत गर्‍यो",
-      "summary_ne": "नासाको जेम्स वेब स्पेस टेलिस्कोपले ब्रह्माण्डमा बनेका केही प्रारम्भिक ताराहरूको पहिलो झलक प्रदान गरेको हुन सक्छ। हाइड्रोजन र हिलियमभन्दा भारी तत्वहरू बिना बनेका यी प्राचीन ताराहरूको प्रत्यक्ष प्रमाणका लागि अनुसन्धानकर्ताहरूले लामो समयदेखि प्रतीक्षा गरिरहेका थिए।",
-      "source_title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
