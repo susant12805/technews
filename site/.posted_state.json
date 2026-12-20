@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f719cf34b98d8b122f418a398e9f996b67fa0496533c7c86eebc176db0a6f857",
     "af9c15177a8872e313543ce6f6e5c88aac883aa10f76d979b41355d22f4878b2",
     "5d06131af2bd0bb8e79bf2e125f3d1badbe596726694fa2e7560c4f038af891a",
     "5ef85f9c43ddfe6465f90378025c900c6a6a2a01a9563133ba29d2bf57480cdc",
@@ -4999,7 +4998,8 @@
     "a618081ed92c5b7c498419d82afed4fc752232c33ba653486c960d69d49c118d",
     "833ce177ae08002e8c4657223cc00f34e456dd496e594916489ec47dcfe16608",
     "4792c1bb8f4a321ab4a2cad7ca5c055bc737908533a2d8e50634e182a371ca25",
-    "b1d52dc1f25fa71daa1bb3e64d33144f04d697d9f966606d8cbd8950921ea87b"
+    "b1d52dc1f25fa71daa1bb3e64d33144f04d697d9f966606d8cbd8950921ea87b",
+    "407dc6d34dea4730eb1df7540c625d508500def0c2869ac79f813f32f691174f"
   ],
   "titles": [
     "Report: Crusader Kings Publisher Tells Employees That Using AI Is No Longer A ‘Personal Choice’ And That ‘Refusing Has Consequences’",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-20",
-    "calls": 185
+    "calls": 186
   }
 }
