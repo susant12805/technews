@@ -1,9 +1,5 @@
 {
   "seen": [
-    "c10eee55d101886f6fccefe089bed9217640218a016e1c154799497b239f8702",
-    "966caf2aae53170e14707e17f89aaa17252f3ead79d3cb51048ea4ae041c449f",
-    "3e0978162dc706be2751c475d2d91c7b4d36924ba2d9d4173bfb9986bddbd740",
-    "f39693ea4e46f1c60067ddd4399b7dcbb92ce0f4ead3ff09725a86219eb01828",
     "193e870a803f1e663f91fc879952619eb57cff355710d315415fc2fa9700be39",
     "4643588bf6868d3337d0ed7c4adf298712b67e926cfb4cbc0eb93030f3eb1ec7",
     "302721d0b0614541a374dac171437804c34e52ea8bd7db643365779c2e204b35",
@@ -4999,11 +4995,13 @@
     "572de8f05e945085d01b0912093e8b7f8e7690f8b2cbb7886ebbad036de350e8",
     "acff6a7ea56ea1d1db1568507d1c4a638402513898b1a63323ef2b183596a716",
     "ddb4203de6116453855530d63ccd85f93a3c5bf6dc0a286513d85f1e22976498",
-    "ceb881cb3e2d8f0e001632857303bbe0fb45348ffc0a9bc202261276bc3f4e24"
+    "ceb881cb3e2d8f0e001632857303bbe0fb45348ffc0a9bc202261276bc3f4e24",
+    "913f5d71961192dba2f86ee7a2c05529fda7f3e7bc28469208a34e23c4cfbeb1",
+    "fb3ed392f9ffda6902e4b280eab1fd3a0f4c528e1dab2d1e36603c3d5005ff51",
+    "1a99dee2f90cc5381e2aecec5ca9bde3cfe34278964718b4ab66a7973b713c00",
+    "fd887d21229d60bee7d1bf42414fe9256d63ac0726f61df9a82ebdb67cf36330"
   ],
   "titles": [
-    "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
-    "Open-source ~30 MB Go alternative to OpenAI Skydive",
     "‘007 First Light’ Sequel Announced: Next Bond Video Game Will Have a Storyline ‘Completely Different’ from Robert Pattinson Movie",
     "India and Nepal hold 17th bilateral meeting on security issues in Kathmandu",
     "Sex Pistols Featuring Frank Carter Cancel Final Shows as Steve Jones Ordered to Rest",
@@ -5301,7 +5299,9 @@
     "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
     "The US was premature in approving a cancer-detecting blood test",
     "Fievel Is Glauque Break Up",
-    "Intense breathwork causes similar brain changes to psychedelics"
+    "Intense breathwork causes similar brain changes to psychedelics",
+    "How Three Famous Scientists Became Broadway Producers for ‘Galileo’",
+    "Rihanna Spreads Holiday Cheer in Stockton at Annual Toys For Joy Celebration: ‘There’s a Star in Every Community’"
   ],
   "daily": {
     "2026-12-21": {
@@ -5311,12 +5311,12 @@
       "ai": 6,
       "tech": 11,
       "business": 6,
-      "music": 9,
+      "music": 11,
       "science": 5
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 136
+    "calls": 137
   }
 }
