@@ -1,14 +1,5 @@
 {
   "seen": [
-    "c4d8b12cd4dae2c527c92b0f96100bc2e0772c5a0da38b643985081b54e94557",
-    "ee51e06ffb8e4be05888609e460c0b93ff64042f83deb5441a7105e357a84650",
-    "99d0c77b3f5178f4a7de9da8edce7e653e45d7d3a785ce7407ac6c1a55be86c7",
-    "135613b77021a5dfa1ce0f89d47549efb4c8dbe4e8c99eba727de94076b36cef",
-    "ed827a474b900612100d4b1f4081400d8d16ae93c5a93bd1028dbabf88f54cfd",
-    "12c79f0999f421976237414aeb2203fdba591dd0fea84c5b7a73baf0bca528d3",
-    "94bcc8641b1b8f6ddf04f86bb3b3d3d627096b31e88755cba2eb1d700baaf8f8",
-    "d592c6776e6118f2e266468dc256183c9673b1a355d84f64c4338f089436fd6f",
-    "479aad624a0c93775df344964a17a634475ed1ff97360cab49b8bf453acf18b4",
     "5fad11023c32587961e301aded9afc2f63da4608b1a570312d9b6881b5bbdf38",
     "92ff906ea985f02568b3f0e7780e076da14ec8e44edbcd2736849bbbf16a16a9",
     "4248bd61f1379f9fa72b95a7c7cf800dad2ca5093f39de3df1af73744dbcbb8a",
@@ -4999,14 +4990,18 @@
     "bdc176a85355614cab2349ea92a153d7a9a8ceee52ebd7d1fce7ae8b6a81e563",
     "0c0730cd14b6c1c4aba5cf192d206e5f3c2d457af599f5f32ce6f0df0bf80b76",
     "4c8f499c1e356b497ae931c10a0cf2d5485018d000f41cef1c9aea565bd1cd1b",
-    "81af4077ca019f918755461a3bff9ec786ce7f330ac0ec684591507045b71e77"
+    "81af4077ca019f918755461a3bff9ec786ce7f330ac0ec684591507045b71e77",
+    "5a01c0cf1497792b558858dc9a2d0fc555840654485619f2205626689777c891",
+    "7c69588f9744e497edb003d0a2cda395c5d800bb88c4e63fbda0a2c30f36c77e",
+    "c62f7efc1861ae63bb2ae36e00a08d7a85c7e839a4c7597f202c409ad0f71d08",
+    "cf8e851b35bc7839697a0c863ed36eaf981d93f8412ce9316604ca91cef0bc32",
+    "14a5cce41411dd755b9b8ddd44100090b19159d32429f939c8a7cc0f858f1adc",
+    "45684b82c6354038c9ee75b5c00e41b15cad8e7c90bc0d02949b53b3bdd3f508",
+    "35ef6282a7d45752bef52e6c9a5501bd32095769567a94301ad2216d16ffb3c1",
+    "40f7c2c986a0e0f313c737a46f539a9d251db9b6f57f46bb346ec842274a9c0f",
+    "d750636f42c297e10119e297d443830907578f43ed7d787685ae02aabec3af1f"
   ],
   "titles": [
-    "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
-    "NASA Takes Quantum Communications to Skies",
-    "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-    "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "‘Scrubs’ Writer Eric Weinberg Convicted on 11 Felony Counts of Rape and Sex Assault",
     "Shakira Reflects on Launching Her Barefoot Foundation at 18: ‘It Became a Passion Project’",
     "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
     "Dozens of ICE critics may be unmasked as judge declines to block data demands",
@@ -5301,22 +5296,27 @@
     "Earendil releases Pi Roam, an open-source agentic operating system",
     "Coinbase customers’ identity verification data was exposed in a data breach",
     "Proton takes on Google Translate with a privacy-focused translation service",
-    "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
+    "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "Tim Sweeney Digs Himself A Deeper Hole, Attempting To Explain A Hypocritical Stance On AI",
+    "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
+    "Smashing Pumpkins to Play Dick Clark’s New Year’s Rockin’ Eve with My Chemical Romance Guitarist",
+    "How Umesh Shrestha came under scrutiny in the Inam Sapkota case",
+    "Another AI employee leaves Google over frontier pacing concerns"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 16,
-      "gaming": 16,
-      "nepal": 16,
-      "ai": 10,
+      "entertainment": 17,
+      "gaming": 17,
+      "nepal": 17,
+      "ai": 11,
       "tech": 15,
       "business": 6,
-      "music": 16,
+      "music": 17,
       "science": 8
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 160
+    "calls": 161
   }
 }
