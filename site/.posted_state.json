@@ -1,12 +1,5 @@
 {
   "seen": [
-    "46c64a752c9c2e97ac6f80318aab95419c392abd5cea3cfdc2faeeb3eafbfc0a",
-    "be5ee62016a74534815a66c839a3b2b436f168070c873cab5d4fe5022b8b02a4",
-    "900b465420b3d60a205fa693a5274d365872edcee7e2f0c7a7a47948b916ece5",
-    "04ab2239f594daf1d530b0a8eca462e1f2080f5b447c05d41aa85deae069b56b",
-    "0ee167329570a7e37c71678ea85b3c6c0d296a232b45baa2c92d19ab11f9b6dc",
-    "4c4c834d357c65f129e2d98e236170e9725ac77664f6409d7a08ad0afb7354b9",
-    "a16bf4927ed54666acb4af80e9d5722770d38e5690faa4951a6d83d9fcb92d00",
     "e8cc8d69a1654c133c3bf1a50bcf8e7d5fc1dcf1a217a0e0848a6e7f582c0e52",
     "bb357c5c748190f746c0be1be7dd85ff21da59ef6e43d8a21d1e77c220c657b7",
     "de925c1b5117589081fd7e3cd65a655c60a657a299ed6001d28da496c61ca340",
@@ -4999,14 +4992,16 @@
     "a3cb6d6e6b7a9d5723f02ae8af30cd7a5d0484877a2cec3189ea42a367569816",
     "00c7e0a5e20dbfc8c10f0e99ced091559a6745d91d5ccaab7ce45a54efcdeacd",
     "636c3aa6b67593feb655aef7e0e895da5a8b086cbd4757d0064229aa9abd99d0",
-    "9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448"
+    "9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448",
+    "0f09c722e1f112c86f392a07f4fe446fda3f7fcdb5725ea6defcaa62f7323bf3",
+    "0464e2152c996e0ce8b655aa7d93a9764c56a4205e719c328da8988947a9a233",
+    "67e730d5be36d2332fd1e207ee682c99e915acb001f40f4933670a94a7bea3c9",
+    "3bc3b44ba3759637c0f8a4942d14075a102ba7b6709784da3b312499994b9e65",
+    "143ee0f42b9e90298ca4e2382526bb352acdcbb2c94a45a0542aafbffe3ab7f9",
+    "81a5acfd2e13b02488ca8ed0fd74d41cd847638162c084beeb7fe2f5db86ec3f",
+    "6e7e320afeda7dec5b5cc08b456b4dd23c99006d1bf2301ebf9a4d4622b2350a"
   ],
   "titles": [
-    "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-    "Costume Designers Guild Sews Up Its 2027 CDGA Nominees: ‘Odyssey,’ ‘Dune 3,’ ‘Michael,’ ‘La Bola Negra’ & More",
-    "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-    "Minister Shrestha pledges reliable power supply through distribution system upgrades",
-    "Fcukers Release Deluxe Album Ö.2: Stream",
     "Fungus-infused wood glows in the dark",
     "How we built Intelligent UI in ChatGPT",
     "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume",
@@ -5301,22 +5296,27 @@
     "Meta Spies on Muse Conversations",
     "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’",
     "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
-    "The AirPods Max 2 are still down to their lowest price"
+    "The AirPods Max 2 are still down to their lowest price",
+    "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+    "Bhotekoshi flood: Govt steps up rehabilitation, reconstruction efforts",
+    "Mass Effect: Universe Gameplay Footage Leaks Online",
+    "Albums With the Most Weeks at No. 1 on the Billboard 200 in Every Calendar Year 1963-2026: Full List",
+    "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 14,
-      "gaming": 14,
-      "nepal": 14,
+      "entertainment": 15,
+      "gaming": 15,
+      "nepal": 15,
       "ai": 6,
-      "tech": 13,
+      "tech": 14,
       "business": 6,
-      "music": 14,
+      "music": 15,
       "science": 5
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 140
+    "calls": 141
   }
 }
