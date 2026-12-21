@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-21T14:55:30.621158+00:00",
+  "updated": "2026-12-21T15:01:46.377923+00:00",
   "posts": [
+    {
+      "id": "adc8aa4b7143ed5030188317330329f75d36a060b8bdcc6945ecba42577299d8",
+      "created_at": "2026-12-21T15:01:46.377923+00:00",
+      "category": "music",
+      "headline": "Fievel Is Glauque Break Up",
+      "summary": "The jazz pop duo are “extraordinarily sorry to say our large vault of unpublished music cannot be released, at least for now,”",
+      "source_name": "RSS: News",
+      "source_url": "https://pitchfork.com/story/fievel-is-glauque-break-up/",
+      "image": "https://media.pitchfork.com/photos/5c4791006250af5b8085cd2f/master/pass/GenericNewsImage-3.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=adc8aa4b7143ed5030188317330329f75d36a060b8bdcc6945ecba42577299d8",
+      "source_title": "Fievel Is Glauque Break Up",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "ec726c5fc5f51ac47bb2a0e77865a0d3a5d699912760b0971d83abc0a0c6131b",
+      "created_at": "2026-12-21T15:01:46.376170+00:00",
+      "category": "science",
+      "headline": "The US was premature in approving a cancer-detecting blood test",
+      "summary": "Blood tests for detecting cancer shouldn't be rolled out without robust evidence that they save lives – the US's recent approval was premature, says Deborah Cohen",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605582-the-us-was-premature-in-approving-a-cancer-detecting-blood-test/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324602147.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ec726c5fc5f51ac47bb2a0e77865a0d3a5d699912760b0971d83abc0a0c6131b",
+      "source_title": "The US was premature in approving a cancer-detecting blood test",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf",
+      "created_at": "2026-12-21T15:01:46.371916+00:00",
+      "category": "tech",
+      "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf",
+      "source_title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c",
       "created_at": "2026-12-21T14:55:30.621158+00:00",
@@ -786,10 +828,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-072026-c32e54dc0c884527bec953d8a23aaf8d.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=45e8c66ae859517e25a73a7927cd0a8a3107a2c9d07729b1e319c7a1eaae1b9d",
       "source_title": "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "'एभेन्जर्स: डुम्सडे' मा कसको मृत्यु हुन्छ र को जीवितै बस्छन्?",
-      "summary_ne": "डक्टर डूमको विजयले एमसीयूलाई खण्डहरमा परिणत गरेको छ र धेरैजसो पात्रहरूको मृत्यु भएको छ, तर केही नायकहरूका लागि ब्याटलवर्ल्डमा नयाँ घर प्रतीक्षा गरिरहेको छ।"
+      "summary_ne": "डक्टर डूमको विजयले एमसीयूलाई खण्डहरमा परिणत गरेको छ र धेरैजसो पात्रहरूको मृत्यु भएको छ, तर केही नायकहरूका लागि ब्याटलवर्ल्डमा नयाँ घर प्रतीक्षा गरिरहेको छ।",
+      "hot_since": "2026-12-21T15:00:41.922880+00:00"
     },
     {
       "id": "761f11532374408a0e25805fa1ac40dcf28cf6f74df91b7c26f946ef25bf7ce7",
@@ -2413,56 +2456,6 @@
       "headline_ne": "टिमोथी चालमेटको २०२६ को 'एसएनएल' क्रिसमस एपिसोड अनलाइन लाइभ कसरी हेर्ने",
       "summary_ne": "वर्षको अन्तिम 'सटरडे नाइट लाइभ' एपिसोडमा चौथो पटक होस्ट बन्ने कलाकारसँगै सांगीतिक अतिथि चार्ली एक्ससीएक्स पनि सहभागी हुनेछिन्।",
       "hot_since": "2026-12-20T20:05:40.229214+00:00"
-    },
-    {
-      "id": "7027c9884efd86307486ce6c9433faf529847dd305ff646d3fae8ba0573108c1",
-      "created_at": "2026-12-20T02:40:30.666408+00:00",
-      "category": "nepal",
-      "headline": "Kathmandu Metropolitan City rescues 2,871 people from streets",
-      "summary": "Kathmandu Metropolitan City has rescued 2,871 individuals living in vulnerable conditions in public spaces such as streets and temple premises. Acting Mayor Sunita Dangol stated that the city provided care and rehabilitation services through coordinated rescue operations.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/20/580080/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/02/Kathmandu-metropolitan-city-office-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7027c9884efd86307486ce6c9433faf529847dd305ff646d3fae8ba0573108c1",
-      "headline_ne": "काठमाडौं महानगरपालिकाद्वारा सडकबाट २,८७१ जनाको उद्धार",
-      "summary_ne": "काठमाडौं महानगरपालिकाले सडक, सडक किनार र मन्दिर परिसरलगायत सार्वजनिक स्थानमा जोखिमपूर्ण अवस्थामा रहेका २,८७१ जनाको उद्धार गरेको छ। कार्यवाहक प्रमुख सुनिता डङ्गोलले समन्वयात्मक रूपमा उद्धार तथा पुनःस्थापना कार्य सञ्चालन गरिएको बताउनुभएको छ।",
-      "source_title": "KMC rescues 2,871 people living on streets",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-20T03:50:24.166964+00:00"
-    },
-    {
-      "id": "725276d8e893afd5140cb33fc8d411b73b0e2aad5d62d75f82ce8a94085fba9c",
-      "created_at": "2026-12-20T01:25:27.452907+00:00",
-      "category": "nepal",
-      "headline": "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
-      "summary": "PARIS: Police fired tear gas and arrested hundreds as anti-government protests over the rising cost of living swept across France, with an estimated 73,000 people taking to the streets despite protest bans, prompting the deployment of 70,000 police officers, Al Jazeera…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/20/580076/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Paris-demonstration-Reuters-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=725276d8e893afd5140cb33fc8d411b73b0e2aad5d62d75f82ce8a94085fba9c",
-      "source_title": "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "प्यारिसमा ७० हजारभन्दा बढीको प्रदर्शन, प्रहरीद्वारा अश्रुग्यास प्रहार र सयौँ पक्राउ",
-      "summary_ne": "प्यारिस: जीवनयापनको बढ्दो महँगीविरुद्ध फ्रान्सभरि सरकारविरोधी प्रदर्शनहरू फैलँदा प्रहरीले अश्रुग्यास प्रहार गर्नुका साथै सयौँलाई पक्राउ गरेको छ। प्रदर्शनमा प्रतिबन्ध लगाइएको भए पनि अनुमानित ७३ हजार मानिस सडकमा उत्रिएका छन्। यसैबीच, सरकारले ७० हजार प्रहरी परिचालन गरेको अल जजिराले जनाएको छ।"
-    },
-    {
-      "id": "b218d319b98d21d56c7c33f4b2f23f7e24f6eda9f5293634724d9539944d5f8b",
-      "created_at": "2026-12-20T01:25:27.450418+00:00",
-      "category": "entertainment",
-      "headline": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
-      "summary": "Denis Villeneuve is doubling down on his anti-AI stance. In a new interview with the Los Angeles Times, the “Dune: Part Three” director discussed not using the technology for the franchise’s third film, and why it would be counterproductive to his practice as a filmmaker if he…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/denis-villeneuve-dune-3-uses-no-ai-1236980286/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308463175.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b218d319b98d21d56c7c33f4b2f23f7e24f6eda9f5293634724d9539944d5f8b",
-      "source_title": "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "डені भिल्लानेभले भने– ‘ड्युन ३’ मा आर्टिफिसियल इन्टेलिजेन्स (AI) प्रयोग गरिएको छैन, तर यसको प्रयोग गर्ने निर्देशकहरूलाई म आलोचना गर्दिनँ",
-      "summary_ne": "डені भिल्लानेभले एआईप्रतिको आफ्नो कडा विरोधलाई पुनः दोहोर्‍याएका छन्। ‘लस एन्जलस टाइम्स’ सँगको नयाँ अन्तर्वार्तामा ‘ड्युन: पार्ट थ्री’ का निर्देशकले फ्रान्चाइजीको तेस्रो चलचित्रमा यस प्रविधिको प्रयोग नगरिएको बारे कुरा गरे र यदि यो ‘मानव सिर्जनात्मकताको विस्तार’ हो भने यसले एक चलचित्रकर्मीको रूपमा आफ्नो अभ्यासमा किन प्रतिकूल असर पार्छ भन्ने कुरा प्रस्ट्याए।",
-      "hot_since": "2026-12-20T10:55:19.603365+00:00"
     }
   ]
 }

@@ -1,10 +1,5 @@
 {
   "seen": [
-    "36f9425abcc053b9ae76e7945f2241dcec4d57b75077c62910eb73641c64e15e",
-    "33c8d187b8a4740eab769e6108939a0fa238301b9729badafaf6a069b95bdc74",
-    "f2f3b4bc899db361c19ab6491d62fd9f887b6c83869db69b7c17ed78ccf1dfb1",
-    "a8e032e13006425a8beac9e9cee95d555ed567f88556a4266e852d2d32352f59",
-    "d6cdfddf3df8b6d68ee71044f7e2d3e1706f0796649dae1e109412744cc14ecc",
     "7f26471b9232813579579b1419bf5ed302484b75047df0f99c5b308d8f35cd10",
     "9467ccdf1cda9f575f602987c06065960085c82203a0459e5340cc31c8bdf1b6",
     "9b601b3db57de6dc1b4878de81077d8c6a75c5b092b246d0b91ae26c3df5f179",
@@ -4999,12 +4994,14 @@
     "5d5b229ad01fe96a3027688944d4adddb5b165ffd14a77e6b08808e66ca9ded1",
     "e96534bae8f9e2767e01162dc5b20d0c2695b61cbf80e2711d7931539a52fe63",
     "2284c5388eab7a5b64d2c20b3358b4dd194c36c8a5823b85f41c0685067c20d0",
-    "cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c"
+    "cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c",
+    "5cb038a5ae29cb09119656377aa94244eeeea45bc250ec0be65272a4cd1803bb",
+    "50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf",
+    "ec726c5fc5f51ac47bb2a0e77865a0d3a5d699912760b0971d83abc0a0c6131b",
+    "adc8aa4b7143ed5030188317330329f75d36a060b8bdcc6945ecba42577299d8",
+    "572de8f05e945085d01b0912093e8b7f8e7690f8b2cbb7886ebbad036de350e8"
   ],
   "titles": [
-    "007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies",
-    "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-    "LEAP: Legged Exploration Across the Plume",
     "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
     "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
     "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -5301,7 +5298,10 @@
     "Early Mass Effect: Universe Gameplay Animations Show The Next Evolution Of Biotic Abilities",
     "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show",
     "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-    "Gone But Not Forgotten: Musicians We Lost in 2026"
+    "Gone But Not Forgotten: Musicians We Lost in 2026",
+    "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "The US was premature in approving a cancer-detecting blood test",
+    "Fievel Is Glauque Break Up"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,14 +5309,14 @@
       "gaming": 14,
       "nepal": 14,
       "ai": 6,
-      "tech": 10,
+      "tech": 11,
       "business": 6,
-      "music": 8,
-      "science": 3
+      "music": 9,
+      "science": 4
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 133
+    "calls": 134
   }
 }
