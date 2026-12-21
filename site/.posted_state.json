@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8f654bdc343f0f6db83d5b0b1e525f7621493329e6d570bd0a7631494e38dca0",
     "ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9",
     "2b95541b375908ca2c21c565ce96ee740bf866c6c5d42973084dc375a5bec7dd",
     "c3acc5dacdc840ae88a22b130c4b3d5ace4d257670d9305748cf4eb828a80822",
@@ -4999,10 +4998,10 @@
     "c38f869325b5e0020de0b44fbbf5a2923b74d843ed9192a74b1adfe8f3fe61c8",
     "ce44a4a118618ecd6342cbf2865e8fe9a597b430aea3d363895761df02475081",
     "24e344ba664938040d0e1e95714e7321c3515f00637405fbbc530b638586680d",
-    "d1f99a7d7f5d3e191b9c3cb4e39aa4aa82f9b337509b33032ee7e9434fb32aa2"
+    "d1f99a7d7f5d3e191b9c3cb4e39aa4aa82f9b337509b33032ee7e9434fb32aa2",
+    "c4a09bbe00e8fdeefeb1eb6040edcc9d3238445f87202039f6a12d3e54ec5408"
   ],
   "titles": [
-    "Dreame drops out of CES 2027 amid signs of financial trouble",
     "Foreign minister to visit Israel on Friday to assess deadly strike on Nepali peacekeepers",
     "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
     "Magnolia, a free post-quantum CA operated in Europe",
@@ -5301,7 +5300,8 @@
     "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
     "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM",
     "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
-    "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86"
+    "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
+    "Anthropic's developer backlash has officially broken a GitHub record"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,11 +5309,11 @@
       "gaming": 4,
       "nepal": 4,
       "ai": 1,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 37
+    "calls": 38
   }
 }
