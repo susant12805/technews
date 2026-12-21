@@ -1,7 +1,5 @@
 {
   "seen": [
-    "03c203d768855056c4f76ab81ea1be1ae477f3fd2288635625e0cb66a87c4fd7",
-    "c014c19aef2d7077cd17ccfb6dee8dfc3a02d16f00185b76adb9c6c6df6a9214",
     "36f9425abcc053b9ae76e7945f2241dcec4d57b75077c62910eb73641c64e15e",
     "33c8d187b8a4740eab769e6108939a0fa238301b9729badafaf6a069b95bdc74",
     "f2f3b4bc899db361c19ab6491d62fd9f887b6c83869db69b7c17ed78ccf1dfb1",
@@ -4999,11 +4997,11 @@
     "3405443e05cba92c63d0b560d52e89005ac91ff3bc8ecbd77832871eb828f0b3",
     "8e7da778c6611a5b10071d691c6019b9cdff8d46a97149f8348bce0c6b35cfd8",
     "5d5b229ad01fe96a3027688944d4adddb5b165ffd14a77e6b08808e66ca9ded1",
-    "e96534bae8f9e2767e01162dc5b20d0c2695b61cbf80e2711d7931539a52fe63"
+    "e96534bae8f9e2767e01162dc5b20d0c2695b61cbf80e2711d7931539a52fe63",
+    "2284c5388eab7a5b64d2c20b3358b4dd194c36c8a5823b85f41c0685067c20d0",
+    "cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c"
   ],
   "titles": [
-    "There’s A Good Chance We Get A Trailer For The Legend Of Zelda Movie Next Week",
-    "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
     "007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies",
     "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
     "LEAP: Legged Exploration Across the Plume",
@@ -5301,22 +5299,24 @@
     "Hira Bahadur Gharti Magar appointed Chief Information Commissioner",
     "2027 Make-Up Artists and Hair Stylists Guild Awards Nominations: ‘Michael’ Leads Film Nods With Three",
     "Early Mass Effect: Universe Gameplay Animations Show The Next Evolution Of Biotic Abilities",
-    "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show"
+    "Gallows Reunite with Frank Carter, Release Two Songs and Announce Comeback Show",
+    "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "Gone But Not Forgotten: Musicians We Lost in 2026"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 14,
       "gaming": 14,
       "nepal": 14,
-      "ai": 5,
+      "ai": 6,
       "tech": 10,
       "business": 6,
-      "music": 7,
+      "music": 8,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 132
+    "calls": 133
   }
 }

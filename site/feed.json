@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-21T14:50:31.386145+00:00",
+  "updated": "2026-12-21T14:55:30.621158+00:00",
   "posts": [
+    {
+      "id": "cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c",
+      "created_at": "2026-12-21T14:55:30.621158+00:00",
+      "category": "music",
+      "headline": "Gone But Not Forgotten: Musicians We Lost in 2026",
+      "summary": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c",
+      "source_title": "Gone But Not Forgotten: Musicians We Lost in 2026",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "2284c5388eab7a5b64d2c20b3358b4dd194c36c8a5823b85f41c0685067c20d0",
+      "created_at": "2026-12-21T14:55:30.491883+00:00",
+      "category": "ai",
+      "headline": "AI Agent Instinct Integrates Amazon Browsing With Alexa Checkout",
+      "summary": "Amazon and Instinct have partnered on agentic commerce, allowing users to browse Amazon through the Instinct AI agent. However, customers must still use Alexa to complete the checkout process.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2284c5388eab7a5b64d2c20b3358b4dd194c36c8a5823b85f41c0685067c20d0",
+      "headline_ne": "एआई एजेन्ट इन्स्टिंक्टले एलेक्सा चेकआउटसँग अमेजन ब्राउजिङ एकीकृत गर्यो",
+      "summary_ne": "अमेजन र इन्स्टिंक्टले एजेन्टिक कमर्शमा सहकार्य गरेका छन्, जसले प्रयोगकर्ताहरूलाई इन्स्टिंक्ट एआई एजेन्टमार्फत अमेजन ब्राउज गर्न अनुमति दिन्छ। यद्यपि, ग्राहकहरूले चेकआउट प्रक्रिया पूरा गर्न अझै पनि एलेक्सा प्रयोग गर्नुपर्नेछ।",
+      "source_title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e96534bae8f9e2767e01162dc5b20d0c2695b61cbf80e2711d7931539a52fe63",
       "created_at": "2026-12-21T14:50:31.386145+00:00",
@@ -2433,39 +2463,6 @@
       "headline_ne": "डені भिल्लानेभले भने– ‘ड्युन ३’ मा आर्टिफिसियल इन्टेलिजेन्स (AI) प्रयोग गरिएको छैन, तर यसको प्रयोग गर्ने निर्देशकहरूलाई म आलोचना गर्दिनँ",
       "summary_ne": "डені भिल्लानेभले एआईप्रतिको आफ्नो कडा विरोधलाई पुनः दोहोर्‍याएका छन्। ‘लस एन्जलस टाइम्स’ सँगको नयाँ अन्तर्वार्तामा ‘ड्युन: पार्ट थ्री’ का निर्देशकले फ्रान्चाइजीको तेस्रो चलचित्रमा यस प्रविधिको प्रयोग नगरिएको बारे कुरा गरे र यदि यो ‘मानव सिर्जनात्मकताको विस्तार’ हो भने यसले एक चलचित्रकर्मीको रूपमा आफ्नो अभ्यासमा किन प्रतिकूल असर पार्छ भन्ने कुरा प्रस्ट्याए।",
       "hot_since": "2026-12-20T10:55:19.603365+00:00"
-    },
-    {
-      "id": "9a78c124ae498cf64b6d28c02f59bf13555b8f11ae46f1e3db78bb783fad963d",
-      "created_at": "2026-12-20T01:25:27.448759+00:00",
-      "category": "gaming",
-      "headline": "Call of Duty: Modern Warfare 4 Free to Play This Weekend",
-      "summary": "Call of Duty: Modern Warfare 4 is available to play for free until December 21st. The free access period includes the full DMZ mode.",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "image": "https://assetsio.gnwcdn.com/MW4_MP_003_BRANDED.png?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9a78c124ae498cf64b6d28c02f59bf13555b8f11ae46f1e3db78bb783fad963d",
-      "headline_ne": "सकियो कल अफ ड्युटी: मोडर्न वारफेयर ४ यस साताको अन्त्यमा नि:शुल्क खेल्न पाइने",
-      "summary_ne": "कल अफ ड्युटी: मोडर्न वारफेयर ४ डिसेम्बर २१ सम्म नि:शुल्क खेल्न उपलब्ध छ। नि:शुल्क पहुँच अवधिमा पूर्ण डीएमजेड मोड पनि समावेश छ।",
-      "source_title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-20T01:25:27.448759+00:00"
-    },
-    {
-      "id": "40d8172504aa3a47555d56d7a9ac642fa5af1bb14cd0c5d43ccc8ce5928710ca",
-      "created_at": "2026-12-20T00:15:39.526195+00:00",
-      "category": "gaming",
-      "headline": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
-      "summary": "Avengers: Doomsday’s best fights run on decades of character history. Its worst, including the climax, feels like spectacle with nothing at stake.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mystique-edited.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=40d8172504aa3a47555d56d7a9ac642fa5af1bb14cd0c5d43ccc8ce5928710ca",
-      "source_title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘एभेन्जर्स: डुम्सडे’ का ३ उत्कृष्ट लडाइँ उत्कृष्ट छन्, तर ३ खराब निराशाजनक छन्",
-      "summary_ne": "‘एभेन्जर्स: डुम्सडे’ का उत्कृष्ट लडाइँहरू दशकौँ लामो क्यारेक्टरको इतिहासमा आधारित छन्। क्लाइम्याक्सलगायत यसका सबैभन्दा खराब दृश्यहरू भने दाउमा केही नभएको र देखावटी मात्र भएको महसुस हुन्छन्।"
     }
   ]
 }
