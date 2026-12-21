@@ -1,9 +1,5 @@
 {
   "seen": [
-    "ee4eaa0da369251fa6fb8a8e9cdc4fb57f782b4de33c48061b2287c3c1ec931c",
-    "a54bf252eac62eac29ee93b29fb71d00797cdfddc89759ba0951f14aad8ad268",
-    "1e09a476ae1eea9e48c53d91af05c6be78b254be4d1eba9b8a242c3c2b9c6335",
-    "4cc832333fb865229192261b415b378a92565b8524f3b6ba07a544b488ba52e9",
     "8cd4c64517f569e0204fff341c966852e26645b44e231d59dda9877f52992c7c",
     "6fe981d4bdea443c3cf914a1ec14c4700213d831f9635390fb09dfd114ba5b23",
     "078650280e4f91eb1f13ed8c12e7e53fc562889163eb85f741e2f318bc60961b",
@@ -4999,12 +4995,13 @@
     "3bc67569e731b214a4ccb01c432c37c93a67d32f77330fe390b907406287e57d",
     "641023bb4a799534139d0558186b6c634f8c80c6492d64a32fd106962334aac6",
     "62ab172581990581996625faa6b332e10a39265a1206afe08fc989134438bc6c",
-    "1502e7ab6d6947452fcf6f477cc1d8d6979b33349304b3332b0836f2a3129b93"
+    "1502e7ab6d6947452fcf6f477cc1d8d6979b33349304b3332b0836f2a3129b93",
+    "5f98c02e5c72ae8d346665ffc826a79ca1229e88659a12d2f4c23164461d1edc",
+    "44c05b76708395b96026ad71750cb8f9cf0e333362257e23bd2dd9edf52b3f4f",
+    "2efae428f02d3806314708c97e80483e4146af7c2010fdb9920eb577ea2b1a9a",
+    "d923234524bad986a98ed4572619c1daa7e14cf96ad664e74d47d35d0c1e1694"
   ],
   "titles": [
-    "Nepal presses Israel for answers over peacekeepers’ deaths",
-    "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
-    "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It",
     "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
     "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
     "World Cup Qualifier Playoff: Nepal face Namibia in title decider today",
@@ -5301,18 +5298,21 @@
     "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
     "Opposition parties seek ruling bloc’s support for proposals in special House session",
     "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
-    "In India, astrology apps have overtaken dating apps, with a boost from AI"
+    "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
+    "World Meditation Day being observed today",
+    "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 2,
-      "gaming": 2,
-      "nepal": 2,
+      "entertainment": 3,
+      "gaming": 3,
+      "nepal": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 20
+    "calls": 21
   }
 }
