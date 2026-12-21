@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2d1ad1c550dddcd3f7be9a80950fd246a17db58286d523393c2878701f2bc033",
     "56e91ca4e194aadda8c7d812bc88ae1b1d8ffb7053f1e50084c517fb2b3bde93",
     "c96a6662a947822ad8847491c6c1f39f1d63166d91c38a1202b720ecf66e4750",
     "f1318df539535fd6bfd3d43e7bec6eb55dfdceda2c6a92fff357c7c2471f0e3b",
@@ -4999,10 +4998,10 @@
     "e94df34d8fd13670e169d9dc29a5602a9d48c8dccca8e0ba0d0220d8b98e29d5",
     "b9d5c67d973ce1ff3fb4fd3464c871145a10ffb78f998f0433251b786303f9ba",
     "475b3b68d05e3a9e05fc517cc73ace8013482f9047393b72921f153986617e66",
-    "6907129f9106a04347ad156093129cd90585a8464279149681809f00b2fd3aa6"
+    "6907129f9106a04347ad156093129cd90585a8464279149681809f00b2fd3aa6",
+    "d178610147f9e11825865edc68c03fa2ec4d94ee1761b656a96e0fc314b26ec3"
   ],
   "titles": [
-    "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
     "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
     "Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’",
     "A new kind of force has been directly measured for the first time",
@@ -5301,7 +5300,8 @@
     "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
     "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
     "A 70-year-old idea may make cold fusion possible within the next decade",
-    "OpenAI shuts down AI model after it created virtual world for 'wedding'"
+    "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "Adrian Tchaikovsky chooses his favourite science-fiction novel"
   ],
   "daily": {
     "2026-12-21": {
@@ -5312,7 +5312,7 @@
       "tech": 6,
       "business": 5,
       "music": 1,
-      "science": 2
+      "science": 3
     }
   },
   "llm": {
