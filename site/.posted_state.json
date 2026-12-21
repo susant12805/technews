@@ -1,8 +1,5 @@
 {
   "seen": [
-    "457f0ccb68687b7794957996c6130b8f17795fae0b262a817a7c89c84dd01bce",
-    "46660f5fb940ba47ed3a3e3d9a9195735a337290a5d0f4abbe9d65eb5066843a",
-    "99b5421dfae28939efb8007f409c992ced74aba73fb22ec9c3d3296046865567",
     "6f60fb9bd072ceda25c02f903535c18b3f5ddcdc4eea82bfa564bbd7a3f9a79a",
     "1ec849340ce24e62c43076d525c19eb6a55936a65450274f5ab45d43f2742301",
     "cc81c93ee0e11daafa7c40678070a4b725ac0f52e6c6cd1bf1f1247d585d4bc6",
@@ -4999,12 +4996,12 @@
     "7ef6c5a1a4120e2589ae2a01ebd5714c11517ae04211c4232fd063908f15d563",
     "453c2ab3d2c9946ae8aeebc2fcfabe45fed728ea3fee7f52f4247daa4562a00f",
     "2fac37a2dc2a2303c1ea929c0bf9e1f01cd951e25e13e812e71421eb66f22867",
-    "d6410b8705d7aa20c31bd7ee4e11a51b9dc4e513ece07aeb1d4887bcf49d2bab"
+    "d6410b8705d7aa20c31bd7ee4e11a51b9dc4e513ece07aeb1d4887bcf49d2bab",
+    "04847bc1729c9e8dcffe215ce4910eea4094715a26337513e337e078b932c4d5",
+    "c06988ef7beb6f7dc693c5bbcc105c5701508b0ae8445c306b808a634eec0cc2",
+    "e86cf57490c3e46aa3b184cfb69498fed624186f0424c331d028c9eebe7bb9f4"
   ],
   "titles": [
-    "Perseverance Update: The Martian Graffiti Artist",
-    "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
-    "Gold and silver prices decline in domestic market",
     "How Many Post-Credit Scenes Does ‘Avengers: Doomsday’ Have?",
     "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
     "OpenAI reportedly delays smart speaker as it mulls potential business use",
@@ -5301,13 +5298,16 @@
     "Anthropic to block Claude from being used to pretrain new AI models",
     "21 injured as truck rams into college bus in Chitwan",
     "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
-    "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?"
+    "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
+    "Gold price drops by Rs 100 per tola, silver rises",
+    "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
+    "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 6,
-      "gaming": 6,
-      "nepal": 6,
+      "entertainment": 7,
+      "gaming": 7,
+      "nepal": 7,
       "ai": 1,
       "tech": 4,
       "business": 3,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 60
+    "calls": 61
   }
 }
