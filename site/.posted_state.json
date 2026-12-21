@@ -1,7 +1,5 @@
 {
   "seen": [
-    "55030b065ad739598c59a3452301cd883e30c7da20036adc86e1ffec6f88850f",
-    "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
     "601cb41c91f1e2dcaf56ffec2a8c56a4e4f2c39068f4800b2e453b3eabf27b25",
     "39de28f56f1be63ea69fd285b5bc11500869701b33e45d7707241997badff709",
     "80e078d7e4ac237ed4a5a215853e7e49d11d044a7405b918616c2b11c9afb378",
@@ -4999,10 +4997,11 @@
     "1b71905f76fbf598720bac7f48875f878ea04934de74cd308d6da4fd018b02a5",
     "f5b29cf32f13382dca5d80d17c6333a2164bb03bb883715ce8c0b81a4eebc769",
     "579b0814223ad5221f9dadcf225990df7daf2fdd26d64bd9f9df435bcfdca5a5",
-    "4423880371d51090641d6e47bec45f4ee853b86c2b46ffc7d82d024c6bd1e139"
+    "4423880371d51090641d6e47bec45f4ee853b86c2b46ffc7d82d024c6bd1e139",
+    "c19505f10f4c63fc4e6c693a44d4ddd8d38f30787b079ca269d2fea877893aa8",
+    "b07275cbc6f554cb1e5f4d50f1972b236578daf2a55293edeee546bfa64a93fa"
   ],
   "titles": [
-    "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’",
     "Mathematicians once dreamed of mechanised maths – it’s here as a nightmare",
     "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
     "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -5301,7 +5300,8 @@
     "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
     "Kathmandu Valley power upgrade works halted amid outage complaints",
     "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
-    "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote"
+    "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
+    "Controversial park homes fee could be scrapped"
   ],
   "daily": {
     "2026-12-21": {
@@ -5310,13 +5310,13 @@
       "nepal": 9,
       "ai": 1,
       "tech": 6,
-      "business": 3,
+      "business": 4,
       "music": 1,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 83
+    "calls": 84
   }
 }
