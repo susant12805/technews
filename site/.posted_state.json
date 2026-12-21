@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3a6b7829834b780431f9225320042fcf9bd915d54bdeb7c1a9379f9eae9d9c91",
     "ec92aae319f059b0edbe210514947a3e3e9b5f6d5bfc9e3a6eb8e2b906c99521",
     "72d3f0c26e08ad5a5d202cfc6c2b6444cfd5a3e401430836ad9671247ceaab62",
     "c15b9158773a2800a8a4044a6c7bf64d7e7f10f425d29487075911cc3fd0fe71",
@@ -4999,7 +4998,8 @@
     "5685e97eef09b169923c7dd91b70557bc246f9ea3eb0b4e2e927f17abd6bc98e",
     "b9ccceb15a6d9094e80f257a614cf9ce4dc1f8cb475ac0f54dadaa1f203ddef6",
     "ec72f50c0de598244bfef97dee68f7c1654a18c2adbcbfa136b88e1b4c7b052c",
-    "8beb6d76e9cfa41a0f6d548976ae1e9a9c226ac6b3a5cee5f8de8952b3832ded"
+    "8beb6d76e9cfa41a0f6d548976ae1e9a9c226ac6b3a5cee5f8de8952b3832ded",
+    "a530b8a5e17b086792bc89245269b66bf1263c0d3623e60d04508e001f5f26f2"
   ],
   "titles": [
     "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 178
+    "calls": 179
   }
 }
