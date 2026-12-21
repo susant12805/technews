@@ -1,8 +1,5 @@
 {
   "seen": [
-    "9fc51197d021958d0967c92b1b39b1907582b2d6d0105e044dfcc50676b83b19",
-    "b2554afc15fde00eea3417bc794fb7bfbe9edf42553ee9e3bcf5ea159af0942d",
-    "d9f9c1f77d530f18bd1e7c8f0376dae39a28ae31e9608c245b2ac41837c80db4",
     "87128f0f060eae299a8e8c7e47de7eebd85b4e66fcb7808374d639d5a06f527c",
     "eeff9df97bf123d80f4b8a3e573d05a96a833f486e390ecf53e4c6f9248add94",
     "4066a765dda5df282bc5444b9ee0695a4d6452d6cd0f445465ada2a7b7ffbf13",
@@ -4999,11 +4996,12 @@
     "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
     "a54d0b937a6082f37bd1c08ebfdfedf424384336235ab868369b1038d0877987",
     "01930cf5024f24fc1fb21baf4a53f04a6b3be90ff77937a8478215848b46ab03",
-    "5f8784980462413a5a905ab23ea861f39a70c81e868886d4465724a7c766da16"
+    "5f8784980462413a5a905ab23ea861f39a70c81e868886d4465724a7c766da16",
+    "af3ebdc7f40514c2fa3eb77490cd2a9477f22a7f163674dd0db5e34b3f226271",
+    "80b1f8fea3242c344cbac6b1d2cd0e441a8f0b9d63e33410a08fe039e2373272",
+    "1327f64ec70553381afc3f75fbf252e14fa783d344acfd7c177ea1d9959b2027"
   ],
   "titles": [
-    "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
-    "Jurassic World Director Officially Tackles Attack on Titan Movie",
     "A Gold View of the Blue Planet",
     "Foreign Minister Khanal-led team to visit Israel to take stock of attack on Nepali peacekeepers",
     "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
@@ -5301,7 +5299,9 @@
     "Anthropic's developer backlash has officially broken a GitHub record",
     "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
     "Three fires reported in Jhapa within two days",
-    "5 Best Detective TV Shows to Binge This Winter"
+    "5 Best Detective TV Shows to Binge This Winter",
+    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "We're optimistic about the new Spanish government"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,11 +5309,12 @@
       "gaming": 5,
       "nepal": 5,
       "ai": 1,
-      "tech": 3
+      "tech": 3,
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 41
+    "calls": 42
   }
 }
