@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e771b1b19915dad84f87c7a188b3e86529ec37641b30b05616f4bcd7616785b9",
     "ac64ef0f9a4c2d3281e5de662746e719efcb3c78e4a1d18855d6c6f82d24f2cd",
     "81df14ae90eab6727ec1ab8ecb259d19cd6fe1519e873fcb685ae5a4802ef8b8",
     "3c4256a50864bb4b9732aeda024965df98b70563ac9f407582781d0521358345",
@@ -4999,10 +4998,10 @@
     "b556746d105faaa04512e783d2cf8f97b569ef83a558f39a51025103d608d7f7",
     "ffc0746352c3f1befd86e95c3ae717d323bf4344d8e450391c73bac5e6142b10",
     "94e30b55b412fe5a14e5736110b6bbcb166b6a70d7c1ee83b617ac45096a6e13",
-    "ae479f5f071b472ba89b3c631021ea9b0ddb4ed02650b6b80e3a248a80bc471f"
+    "ae479f5f071b472ba89b3c631021ea9b0ddb4ed02650b6b80e3a248a80bc471f",
+    "66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912"
   ],
   "titles": [
-    "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
     "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
     "Kathmandu authorities urge drivers to stop unnecessary honking",
     "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
@@ -5301,14 +5300,15 @@
     "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
     "Darkness shouldn’t be something we have to journey to find",
     "NASA Looks Ahead to Moon Base Mission Control",
-    "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers"
+    "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+    "OpenAI is loosening restrictions on its models for cybersecurity pros"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 19,
       "gaming": 19,
       "nepal": 19,
-      "ai": 14,
+      "ai": 15,
       "tech": 20,
       "business": 7,
       "music": 19,

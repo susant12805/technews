@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T21:32:57.406575+00:00",
+  "updated": "2026-12-21T21:43:02.417398+00:00",
   "posts": [
+    {
+      "id": "66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912",
+      "created_at": "2026-12-21T21:43:02.417398+00:00",
+      "category": "ai",
+      "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912",
+      "source_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ffc0746352c3f1befd86e95c3ae717d323bf4344d8e450391c73bac5e6142b10",
       "created_at": "2026-12-21T21:32:57.406575+00:00",
@@ -2411,23 +2425,6 @@
       "hot_since": "2026-12-20T18:15:36.812857+00:00",
       "headline_ne": "स्पेसएक्सले अर्को स्टारशिप परीक्षण उडानमा दुवै चरण समात्ने प्रयास गर्ने",
       "summary_ne": "काठमाडौँ, डिसेम्बर २०: स्पेसएक्सले आफ्नो अर्को पुस्ताको रकेट प्रक्षेपणपछि यसका दुवै चरणहरू समात्ने लक्ष्यका साथ आइतबार आफ्नो अर्को स्टारशिप परीक्षण उडानको तयारी गरिरहेको छ। गत महिना कम्पनीले यस अन्तरिक्षयानको उपल्लो चरणलाई सफलतापूर्वक समातेर ऐतिहासिक माइलस्टोन पार गरेपछि यो नयाँ प्रयास हुन लागेको हो।"
-    },
-    {
-      "id": "cd1205d327cf72ece602681069bde938554d307e0f0d153d93c3071a004d6a45",
-      "created_at": "2026-12-20T18:15:35.336565+00:00",
-      "category": "gaming",
-      "headline": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-      "summary": "Just 10 percent of all playtime on Steam this year went to games released in 2026. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
-      "image": "https://assetsio.gnwcdn.com/Screenshot-2026-12-20-at-17.04.46.png?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cd1205d327cf72ece602681069bde938554d307e0f0d153d93c3071a004d6a45",
-      "source_title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-20T18:15:35.336565+00:00",
-      "headline_ne": "steam मा खेलाएका कुल खेल समयमध्ये सन् २०२६ मा रिलिज भएका नयाँ गेमहरूको हिस्सा जम्मा १० प्रतिशत मात्र",
-      "summary_ne": "यस वर्ष steam मा भएको कुल खेल समयको केवल १० प्रतिशत मात्र सन् २०२६ मा रिलिज भएका गेमहरूमा खर्च भयो, जसले खेलाडीहरू पुराना गेमहरूमै टिकिरहेको देखाउँछ। थप पढ्नुहोस्"
     }
   ]
 }
