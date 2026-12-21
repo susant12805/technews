@@ -1,10 +1,5 @@
 {
   "seen": [
-    "fbdc7f5c84f2bb7d30fcd72714695c1700e28c09eb5b0daf5ada022d29d6d20a",
-    "eb42f1de36813442179595901f5b45d7d7e3ea51fdd9fd893eecaf437a7bc1b1",
-    "2108053113fff6889b63b8e1da6c79b3e6bb438f7d5f9770e301599f870ec8c2",
-    "e0d38fec211de3b488074265e1794e9b0f35a7cc9314cbb85aeee5cb559f6f05",
-    "94c632481170f1e9097b97ee311840e73bb4c63d18b81822dd1031b7c361b5de",
     "bd93a48eb33667cf39eaaffb32a0c39ea95490d7d57f8139ed130e99ee764b82",
     "8b57568065e1aeef2c39eebec75ab9dae06e82c8bee3dd1375c061984111f004",
     "7831f720c391f1e50f04b09f74f66c560456401ad53da64b95b68b9f9be21cea",
@@ -4999,12 +4994,14 @@
     "1a2cdc4fd7007979b92bad0ef736ae5a57178728c3ff1ce46daa34bd3c09f57e",
     "84595c3ba27fb6e858245e0a62ce963f36fe8c3ce8f7247685a26caf31c9b04b",
     "3dab71cd59219e475be725d95007829423683e5d1a60557522cdfb1ff8a86e96",
-    "93430833c485107b5b039d627028ebac076b24aff9f6a1e54858ebcc4de06cf3"
+    "93430833c485107b5b039d627028ebac076b24aff9f6a1e54858ebcc4de06cf3",
+    "7df7b9a3ba0f784efee6f6505a94d1d9c507a282def63253be1a85f96408b099",
+    "1ef84fbded5a8ef693f910149d9af4623a1a1252561e9891b5a3ddc876869c15",
+    "5e97b2008a894151d5d76bb0449872dcb54c5c48a37f6a465f8d489e5bcf8d08",
+    "ff35e41a9061f7bea10b9211ac3ee56cbe871bf87d64cfc80d4a7aaeb53fa7d0",
+    "eabf675e5c3fb4297aa0493cf665348119bacde31a47d15b93eb9b7b2856c82d"
   ],
   "titles": [
-    "Nepal beat Namibia to secure World Cup qualifier berth",
-    "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
-    "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
     "Stray Kids, Jeezy with Metro Boomin & More: New Music Friday Guide",
     "Cartel of building firms overcharged for schools and hospitals, regulator says",
     "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
@@ -5301,13 +5298,16 @@
     "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
     "Finance Minister Wagle directs reforms at TIA customs within four weeks",
     "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
-    "Wham! & Elton John Battle For Official U.K. Christmas No. 1 Single: Here Are The Contenders"
+    "Wham! & Elton John Battle For Official U.K. Christmas No. 1 Single: Here Are The Contenders",
+    "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+    "Minister Mehta calls for greater focus on preventive healthcare",
+    "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 12,
-      "gaming": 12,
-      "nepal": 12,
+      "entertainment": 13,
+      "gaming": 13,
+      "nepal": 13,
       "ai": 1,
       "tech": 9,
       "business": 6,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 120
+    "calls": 121
   }
 }
