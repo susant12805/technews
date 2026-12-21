@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T15:40:33.267607+00:00",
+  "updated": "2026-12-21T15:45:46.916512+00:00",
   "posts": [
+    {
+      "id": "9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448",
+      "created_at": "2026-12-21T15:45:46.916512+00:00",
+      "category": "tech",
+      "headline": "Apple's AirPods Max 2 remain at their lowest price",
+      "summary": "The AirPods Max 2 are still selling at their lowest price as holiday shopping deals continue. The headphones are targeted at music lovers within the Apple ecosystem.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448",
+      "headline_ne": "एप्पलको एयरपड्स म्याक्स २ अझै पनि न्यूनतम मूल्यमा उपलब्ध",
+      "summary_ne": "छुट्ट, छुटको किनमेल जारी रहँदा एयरपड्स म्याक्स २ अझै पनि आफ्नो न्यूनतम मूल्यमा बिक्री भइरहेको छ। यी हेडफोनहरू एप्पल इकोसिस्टमका संगीतप्रेमीहरूलाई लक्षित गरिएका छन्।",
+      "source_title": "The AirPods Max 2 are still down to their lowest price",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "636c3aa6b67593feb655aef7e0e895da5a8b086cbd4757d0064229aa9abd99d0",
       "created_at": "2026-12-21T15:40:33.267607+00:00",
@@ -2428,22 +2444,6 @@
       "hot": false,
       "headline_ne": "यलवल्फ ‘४५’ एल्बम, सिर्जनात्मक स्वतन्त्रता र धेरै कुरा नबोल्ने कलाको बारेमा",
       "summary_ne": "आफ्नो नयाँ एल्बम '४५' मार्फत अलबामाका कलाकारले हिप-हपमा उमेर ढल्किँदै जाने विषय, संगीतबाहेकका सिर्जनात्मक प्रयासहरू र उनले किन आफ्नो अर्को रेकर्ड यसअघि नै पूरा गरिसकेका छन् भन्ने बारेमा खुलेर कुरा गरेका छन्।"
-    },
-    {
-      "id": "384f29774d777782772d60114ff0a805a9f8c47776117f2c7e3ab47220433ddf",
-      "created_at": "2026-12-20T05:05:30.676879+00:00",
-      "category": "gaming",
-      "headline": "10 Greatest Biographies That Read Like Page-Turning Novels",
-      "summary": "Iconic historical figures like Marilyn Monroe, Frida Kahlo, and Vincent van Gogh had life stories so interesting they read like fiction.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/best-biographies-page-turners/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=384f29774d777782772d60114ff0a805a9f8c47776117f2c7e3ab47220433ddf",
-      "source_title": "10 Greatest Biographies That Read Like Page-Turning Novels",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "उपन्यासझैँ पढ्न सकिने १० उत्कृष्ट जीवनीहरू",
-      "summary_ne": "मेरिलिन मुन्रो, फ्रिडा काह्लो र भिन्सेन्ट भान गग जस्ता प्रतिष्ठित ऐतिहासिक व्यक्तित्वहरूको जीवनकथा यति रोचक छ कि ती उपन्यासझैँ पढ्न सकिन्छ।"
     }
   ]
 }
