@@ -1,9 +1,5 @@
 {
   "seen": [
-    "6a21788efd8db6516a902ad02de214197d922215167634e366b30aa7166b1cd8",
-    "6c54eaa1795d28a12872dfdacb01a2d8357b7e62e29ab6bd989af4aa6ce43d4a",
-    "3e132c1ef0fc036039ff0ebb0abca9352d15ba961cd8858686e0a08e43f3f280",
-    "7ea0c53b09879a1e5f6b5e1620693bc930c56545e8c84f5f80b95703c4e972c0",
     "55030b065ad739598c59a3452301cd883e30c7da20036adc86e1ffec6f88850f",
     "3e66faa090f5761e701ab1de0943cbdccb6b2117982180393f682c6538926cf4",
     "601cb41c91f1e2dcaf56ffec2a8c56a4e4f2c39068f4800b2e453b3eabf27b25",
@@ -4999,12 +4995,13 @@
     "99b4fe875c25f20357a1a9cec72da480727c46a0eba0d8c61531d338e1e56b9e",
     "8aea13bc58ce13adbc0d8266c3b2177e4d79256901d893efbb3b57f6d9a1f6c2",
     "1a3264a21a34cf87e28890f17312f9ab87ecd01f6b6260b511a982a477dd1fa3",
-    "e8f4a35a68e91e087b13ee284cff9e5a7318232990e5fde051d2eed1151b62d7"
+    "e8f4a35a68e91e087b13ee284cff9e5a7318232990e5fde051d2eed1151b62d7",
+    "1b71905f76fbf598720bac7f48875f878ea04934de74cd308d6da4fd018b02a5",
+    "f5b29cf32f13382dca5d80d17c6333a2164bb03bb883715ce8c0b81a4eebc769",
+    "579b0814223ad5221f9dadcf225990df7daf2fdd26d64bd9f9df435bcfdca5a5",
+    "4423880371d51090641d6e47bec45f4ee853b86c2b46ffc7d82d024c6bd1e139"
   ],
   "titles": [
-    "Nepal and Indonesia discuss expanding health cooperation",
-    "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
-    "Memo Rex Revisitado Takes Zoé’s Seminal Album Into New Orbits 20 Years Later: Review",
     "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’",
     "Mathematicians once dreamed of mechanised maths – it’s here as a nightmare",
     "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
@@ -5301,13 +5298,16 @@
     "Police arrest 819 in Kathmandu sweep operation within a week",
     "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4",
     "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
-    "A mysterious octopus explosion is taking the UK coast by storm – will it last?"
+    "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
+    "Kathmandu Valley power upgrade works halted amid outage complaints",
+    "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
+    "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 8,
-      "gaming": 8,
-      "nepal": 8,
+      "entertainment": 9,
+      "gaming": 9,
+      "nepal": 9,
       "ai": 1,
       "tech": 6,
       "business": 3,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 80
+    "calls": 81
   }
 }
