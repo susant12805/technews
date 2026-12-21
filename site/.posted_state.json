@@ -1,6 +1,5 @@
 {
   "seen": [
-    "dea1798412c5a8b2dd3e42de850caec45a16cf5f20b1cc4671a40110726270a4",
     "88766cab8a0555b31b7bd1d02591563609f7d3c6880c3a3bc25263336e1ac7ae",
     "a644c4e08a673cd6018e24b0c60fdeec95e81b9fa56c571f33ef7acc5a18f664",
     "e255a257011638b51bdd722a5c6849669edfce47f004add5137057716d52ff29",
@@ -4999,10 +4998,10 @@
     "fbc3ee06664dc8ec8ab9d9727130669153b38b5703dfb3dbc159b8f055778a92",
     "3a1b6a009ed757520ecef5f3e1b17b222c700db9503bda39ba869c59dc85ff24",
     "09678c69dbdbe07ce98e8e56d14d9672820b042244c5b6b87d6adb4478687ce9",
-    "5f5bfc9b05530abdbdd7c96ac8ffdea166d0050b5284d0169cac0a4f63949df6"
+    "5f5bfc9b05530abdbdd7c96ac8ffdea166d0050b5284d0169cac0a4f63949df6",
+    "bad74d8359e6338c0190480239a4ec70b4a49cf5f682cfa89a9736b43fcab4a3"
   ],
   "titles": [
-    "PBS station learned “important lessons” after losing access to 50TB of data",
     "EIC: Earth Science Technology Office",
     "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
     "Partly cloudy conditions expected in three provinces",
@@ -5301,7 +5300,8 @@
     "All Lombank Ocean Beach safe code locations in GTA 6",
     "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
     "Bagmati Provincial Assembly meeting postponed until further notice",
-    "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it"
+    "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+    "NASA Awards Contracts to Expand Moon Base Development"
   ],
   "daily": {
     "2026-12-21": {
@@ -5312,7 +5312,7 @@
       "tech": 20,
       "business": 8,
       "music": 20,
-      "science": 14
+      "science": 15
     }
   },
   "llm": {
