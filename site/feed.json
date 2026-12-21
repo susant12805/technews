@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T04:20:30.238288+00:00",
+  "updated": "2026-12-21T04:35:26.696785+00:00",
   "posts": [
+    {
+      "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
+      "created_at": "2026-12-21T04:35:26.696785+00:00",
+      "category": "tech",
+      "headline": "Anthropic to Block Claude from Pretraining New AI Models",
+      "summary": "Anthropic is implementing a block to prevent its Claude AI assistant from being utilized to pretrain new artificial intelligence models. The decision restricts how developers can leverage the technology for foundational model training.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
+      "headline_ne": "नयाँ एआई मोडल प्रि-ट्रेन गर्न क्लडको प्रयोगमा एन्थ्रोपिकले प्रतिबन्ध लगाउने",
+      "summary_ne": "एन्थ्रोपिकले आफ्ना कृत्रिम बौद्धिकता सहायक क्लडलाई नयाँ एआई मोडलहरू प्रि-ट्रेन गर्न प्रयोग गर्नबाट रोक्न प्रतिबन्ध लागू गर्दैछ। यो निर्णयले विकासकर्ताहरूले आधारभूत मोडल तालिमका लागि यो प्रविधि कसरी प्रयोग गर्न सक्छन् भन्ने कुरामा सीमितता ल्याउँछ।",
+      "source_title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T04:35:26.696785+00:00"
+    },
     {
       "id": "46cc1158170d381274b723a739ed9c168c1fccf56563e23c77a0bbd4a16841a8",
       "created_at": "2026-12-21T04:20:30.238288+00:00",
@@ -2454,22 +2471,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-19T11:05:28.367219+00:00"
-    },
-    {
-      "id": "ccd1303cc505747f96d77480a8723837ad5ec3dd6413f37f89ae57beaa14d837",
-      "created_at": "2026-12-19T09:51:03.982770+00:00",
-      "category": "music",
-      "headline": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
-      "summary": "The duo played Chuck Berry's \"Beautiful Delilah\" over footage from their nearly eight-decade friendship",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/rolling-stones-celebrate-keith-richards-birthday-mick-jagger-1235680081/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Mick-Jagger-keith-richards-rolling-stones.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ccd1303cc505747f96d77480a8723837ad5ec3dd6413f37f89ae57beaa14d837",
-      "source_title": "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रोलिङ स्टोनले नयाँ भिडियोमा मनाए किथ रिचर्ड्सको जन्मदिन र मिक ज्यागरसँगको घनिष्ठ मित्रता",
-      "summary_ne": "यो जोडीले लगभग आठ दशक लामो मित्रता झल्काउने भिडियो फुटेजका साथ चक बेरीको 'ब्युटिफुल डिलाइला' गीत बजायो।"
     }
   ]
 }
