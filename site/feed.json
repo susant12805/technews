@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T04:05:29.599032+00:00",
+  "updated": "2026-12-21T04:20:30.238288+00:00",
   "posts": [
+    {
+      "id": "46cc1158170d381274b723a739ed9c168c1fccf56563e23c77a0bbd4a16841a8",
+      "created_at": "2026-12-21T04:20:30.238288+00:00",
+      "category": "music",
+      "headline": "The Four Seasons Singer Frankie Valli Dies at 92",
+      "summary": "Frankie Valli, known for his famous falsetto with The Four Seasons, has died at the age of 92. Throughout his career, he earned seven Hot 100 chart-toppers.",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/frankie-valli-dead-at-92/",
+      "image": "https://consequence.net/wp-content/uploads/2026/05/Frankie-Valli.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=46cc1158170d381274b723a739ed9c168c1fccf56563e23c77a0bbd4a16841a8",
+      "headline_ne": "द फोर सिजनका गायक फ््रयाङ्की भल्लीको ९२ वर्षको उमेरमा निधन",
+      "summary_ne": "द फोर सिजनसँगको प्रसिद्ध फल्सेटोका लागि चिनिने फ््रयाङ्की भल्लीको ९२ वर्षको उमेरमा निधन भएको छ। आफ्नो सांगीतिक जीवनमा उनले सातवटा हट १०० चार्ट-टोपरहरू प्राप्त गरेका थिए।",
+      "source_title": "Frankie Valli Dead at 92",
+      "trend": 9,
+      "hot": true,
+      "hot_since": "2026-12-21T04:20:30.238288+00:00"
+    },
     {
       "id": "60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
       "created_at": "2026-12-21T04:05:29.599032+00:00",
@@ -2451,22 +2468,6 @@
       "hot": false,
       "headline_ne": "रोलिङ स्टोनले नयाँ भिडियोमा मनाए किथ रिचर्ड्सको जन्मदिन र मिक ज्यागरसँगको घनिष्ठ मित्रता",
       "summary_ne": "यो जोडीले लगभग आठ दशक लामो मित्रता झल्काउने भिडियो फुटेजका साथ चक बेरीको 'ब्युटिफुल डिलाइला' गीत बजायो।"
-    },
-    {
-      "id": "281de630f0c75a6e0623dbd17408b16a618a74f860e91daca94231037bdfcdd7",
-      "created_at": "2026-12-19T09:51:03.895402+00:00",
-      "category": "gaming",
-      "headline": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
-      "summary": "The 1998 disaster movie Deep Impact is a better movie than Armageddon, check it our for free on Tubi",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/deep-impact-free-streaming-tubi/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/msddeim_ec005.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=281de630f0c75a6e0623dbd17408b16a618a74f860e91daca94231037bdfcdd7",
-      "source_title": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘आर्मागेडन’ भन्दा राम्रो छ ‘डिप इम्प्याक्ट’, ट्युबीमा निःशुल्क हेर्न सकिने",
-      "summary_ne": "सन् १९९८ को प्रकोपसम्बन्धी चलचित्र ‘डिप इम्प्याक्ट’ ‘आर्मागेडन’ भन्दा राम्रो चलचित्र हो, यसलाई ट्युबीमा निःशुल्क हेर्नुहोस्।"
     }
   ]
 }

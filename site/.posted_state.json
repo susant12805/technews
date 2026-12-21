@@ -1,9 +1,5 @@
 {
   "seen": [
-    "199fe7401103284eca9238a22e9d5f0e20936046529e80295c2dd801917e165f",
-    "0d20f141c6b49af01f74fb823da39267bf0ead08d05e869d216a7a9f05ae0844",
-    "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
-    "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
     "815c74b27723682180f990bed48713323eb841c31e76a0a8e0666d06cdb6a579",
     "a874373c84227709238ac2dedd800b975341289bdba9ffd48efefba6c7470be4",
     "ec4720d75273487aed053cebd4e9f2e4631a04fa1984040473a3679db0e40c38",
@@ -4999,10 +4995,13 @@
     "1327f64ec70553381afc3f75fbf252e14fa783d344acfd7c177ea1d9959b2027",
     "60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
     "60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
-    "b3aec788e81fc70afde08ac2ea6283af035225533f332ecf53e78ec4d1c48453"
+    "b3aec788e81fc70afde08ac2ea6283af035225533f332ecf53e78ec4d1c48453",
+    "46cc1158170d381274b723a739ed9c168c1fccf56563e23c77a0bbd4a16841a8",
+    "74635086884e8a5af1be954898e6374b03a6ee4b2747ce97a4d54eee89754a15",
+    "cd0a8591bd7bec16ab9ae19e7eb5abb23eb479df4502cbdfa1f1b92807351400",
+    "a5d6e8ed2956106952d820be111c015a006218b9ebfd529edafcee239f5080fd"
   ],
   "titles": [
-    "Foreign Minister Khanal-led team to visit Israel to take stock of attack on Nepali peacekeepers",
     "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
     "7 Biggest Revelations From ‘Timberlake’ Episode 3",
     "Oh No, After 70 Hours I Think I Have To Start Fire Emblem: Fortune’s Weave Over",
@@ -5301,7 +5300,8 @@
     "5 Best Detective TV Shows to Binge This Winter",
     "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
     "We're optimistic about the new Spanish government",
-    "'Dunesday' helps smash US box office record with $465m weekend"
+    "'Dunesday' helps smash US box office record with $465m weekend",
+    "Frankie Valli Dead at 92"
   ],
   "daily": {
     "2026-12-21": {
@@ -5310,11 +5310,12 @@
       "nepal": 5,
       "ai": 1,
       "tech": 3,
-      "business": 3
+      "business": 3,
+      "music": 1
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 44
+    "calls": 45
   }
 }
