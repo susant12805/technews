@@ -1,12 +1,5 @@
 {
   "seen": [
-    "81df14ae90eab6727ec1ab8ecb259d19cd6fe1519e873fcb685ae5a4802ef8b8",
-    "3c4256a50864bb4b9732aeda024965df98b70563ac9f407582781d0521358345",
-    "ffe875a2c8bae068bea49c13ff44b6faec813494ec1d68db28a705acbdabe4ca",
-    "921e191983c0c0df75394d3132aab064579f24d728655ba366275fbcd37fef25",
-    "22a00b0e02effe197a5286def4318a895da0197f0917104a07b4b464e78f13fd",
-    "89b2595c0567ff38f974a141a6705df7f9a8effcb8e9f9a467254bb5cb242f63",
-    "f0addd1c7f4296c6d30d5d7ad757f936e66bfaf08bdccfd7bbfb875d97f7ae6d",
     "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0",
     "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d",
     "45191a691a8f4a9b1548d062a4aa22d300f50905f26f1b38094991b18ce3baa3",
@@ -4999,13 +4992,16 @@
     "94e30b55b412fe5a14e5736110b6bbcb166b6a70d7c1ee83b617ac45096a6e13",
     "ae479f5f071b472ba89b3c631021ea9b0ddb4ed02650b6b80e3a248a80bc471f",
     "66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912",
-    "8ae9760aafa5f6005645a8672c146283ada5470009c2e41cd6b18fd2b7dde11e"
+    "8ae9760aafa5f6005645a8672c146283ada5470009c2e41cd6b18fd2b7dde11e",
+    "54c8523f315a387e850a8329e0eea870a31d6c60fe03c1b0e2886eab72dc6072",
+    "dce3c12c9b39a129f27ee58c227d096f9b7f5576fef349f1d9978a296a9c00bf",
+    "9d004fe6cb0a3958e0f70416781b00eb27c5fa1f69b8fcfb7615af8f8cc6d670",
+    "cf9de32379f28da7568acaa898de530a8ca332943ead33eed6be3ee49c0e9ecb",
+    "f573211f3950bd36cf46d67ba451a52cd85dc56a01c769e50e4a8236e1f52c30",
+    "ce730275de96a7455d956fc31070fa55c7891b4582bb0853f22551e051dd7e34",
+    "fa4bd148eab30cb1834529abbe6aaca3af622b89a902c3e6a6bd9b7ec2936f3e"
   ],
   "titles": [
-    "Kathmandu authorities urge drivers to stop unnecessary honking",
-    "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
-    "Kathmandu Valley records minimum temperature of 4 degrees Celsius",
-    "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
     "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
     "PBS station learned “important lessons” after losing access to 50TB of data",
     "EIC: Earth Science Technology Office",
@@ -5301,22 +5297,26 @@
     "NASA Looks Ahead to Moon Base Mission Control",
     "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
     "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "US Congress passes export control legislation in wake of Nvidia scandal"
+    "US Congress passes export control legislation in wake of Nvidia scandal",
+    "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
+    "All Lombank Ocean Beach safe code locations in GTA 6",
+    "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
+    "Bagmati Provincial Assembly meeting postponed until further notice"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 19,
-      "gaming": 19,
-      "nepal": 19,
+      "entertainment": 20,
+      "gaming": 20,
+      "nepal": 20,
       "ai": 15,
       "tech": 20,
       "business": 8,
-      "music": 19,
+      "music": 20,
       "science": 14
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 190
+    "calls": 191
   }
 }
