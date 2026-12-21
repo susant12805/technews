@@ -1,6 +1,5 @@
 {
   "seen": [
-    "73b5e80cc6e0056ac376723eb04e83e5d139276b618db76c01b33f96971d24c1",
     "6c5a88c6899269d830ea32d0aaa8f7dc0e51c0b9a01c0992f413dce6a74f3e68",
     "562f2373dd64fd79982747e5956e82b5b67bfdbd8d550c2e008b9d429279626d",
     "20d7a5244d46e95a277a12a43f6bad6da84bfe2dacc8ee97f5aee762fa1ecbc6",
@@ -4999,7 +4998,8 @@
     "f64ce9a333f19b79a4fdfcc3ff5dac456dd0c1f55d8bc22cdcb495f5e9db946a",
     "695dabb79f6b4b5d9e4695a53686d218d4f245c5f65eb9533722c63948d5ff73",
     "02b8b0f4930b0733b3b8c876311d003deb09cbfb995ed5deed8b70936d3d8c53",
-    "60864776a4c1d973c6bd4c6154f2ad181f8d818ded58bdc8881f74cb5a2b1d62"
+    "60864776a4c1d973c6bd4c6154f2ad181f8d818ded58bdc8881f74cb5a2b1d62",
+    "eab8b062f280db10d3dd10880cd3efca3515302eaf66551395801bb24bfb2f18"
   ],
   "titles": [
     "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 114
+    "calls": 115
   }
 }
