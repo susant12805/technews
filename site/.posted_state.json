@@ -1,8 +1,5 @@
 {
   "seen": [
-    "bb357c5c748190f746c0be1be7dd85ff21da59ef6e43d8a21d1e77c220c657b7",
-    "de925c1b5117589081fd7e3cd65a655c60a657a299ed6001d28da496c61ca340",
-    "37bf336a72912ed5911918d4d3ec8cfeb916a65c729db3ed28cb55e9ae128a10",
     "458d16cbba8b2a9d7539fefa720db201b9a1e613049bbe3520707c91bbbc1ace",
     "7610e98fca4d5af6335d846cf440dba6449443a6815dec73f7ec9c18e8b7d1fa",
     "3a20649658208c817bb6d496a863fe0b98706caafb4679d39ab35c99d085d266",
@@ -4999,10 +4996,12 @@
     "143ee0f42b9e90298ca4e2382526bb352acdcbb2c94a45a0542aafbffe3ab7f9",
     "81a5acfd2e13b02488ca8ed0fd74d41cd847638162c084beeb7fe2f5db86ec3f",
     "6e7e320afeda7dec5b5cc08b456b4dd23c99006d1bf2301ebf9a4d4622b2350a",
-    "6324e4460793d32ccef5cdc28fbedf0269c2f816ff324c97c5c01aabc38be165"
+    "6324e4460793d32ccef5cdc28fbedf0269c2f816ff324c97c5c01aabc38be165",
+    "c7b7eb3061170ae95351abaef33fd1a99fc5e62ac5f63f5f1b24416b972d0ba6",
+    "9913a1954fe4b31a6b92c4d0c149b329e6bc6af5cd27506fee68b888d575a94f",
+    "371a2b73802295b7b2e5fd2268d01aaafa5507b4057a2a8fa248aa255eafbbf8"
   ],
   "titles": [
-    "Fungus-infused wood glows in the dark",
     "How we built Intelligent UI in ChatGPT",
     "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume",
     "‘Leanne’ Canceled at Netflix After Two Seasons",
@@ -5301,7 +5300,8 @@
     "Bhotekoshi flood: Govt steps up rehabilitation, reconstruction efforts",
     "Mass Effect: Universe Gameplay Footage Leaks Online",
     "Albums With the Most Weeks at No. 1 on the Billboard 200 in Every Calendar Year 1963-2026: Full List",
-    "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’"
+    "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’",
+    "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior"
   ],
   "daily": {
     "2026-12-21": {
@@ -5312,11 +5312,11 @@
       "tech": 14,
       "business": 6,
       "music": 15,
-      "science": 5
+      "science": 6
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 141
+    "calls": 142
   }
 }
