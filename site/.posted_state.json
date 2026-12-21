@@ -1,6 +1,5 @@
 {
   "seen": [
-    "a3ebe881297c9dfc66ed7cf4dc08cf3c354d21bf385f502a26f7bd06829de144",
     "2c371a013b3be16db7863d493c3a6ac616b5f3dd3b33265dc37c073025410064",
     "832660188153288c1efe683e8bbdd6540923cf635bd5b84ace34adab3f0bccce",
     "dbea3f36c6bf1c428aabcc5654bf9449e778ee210d46d5dafe502d09a311cc04",
@@ -4999,7 +4998,8 @@
     "fb982fa398be1ff479ccfb43aa103b4f8f10f4e8ab652f3f7b56979aa3b20b18",
     "300bfbf6279113fd52dad9029a7371b79238f7195833476a4f45718989c2b921",
     "85a50d8fc4446eacb0f4d11eb5c096aa5911438a7686542c4b248ef16ef27e2e",
-    "062cac4cb7e1f7570f8ae4b9c3adfb565c52264a28604dc9d51a4d3b6ca53385"
+    "062cac4cb7e1f7570f8ae4b9c3adfb565c52264a28604dc9d51a4d3b6ca53385",
+    "e5770c67c646f73e4138ffb0e14313bd9fe3328249a7952ad9d281e851494b36"
   ],
   "titles": [
     "Shakira Reflects on Launching Her Barefoot Foundation at 18: ‘It Became a Passion Project’",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 164
+    "calls": 165
   }
 }
