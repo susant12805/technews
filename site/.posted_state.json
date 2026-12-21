@@ -1,10 +1,5 @@
 {
   "seen": [
-    "37269f5d97852e839af03985044c1410650286b85b62b0d436e253d8d75d43ea",
-    "a30d161117199ce10c2307b0327906031a98a7543954e165da934b3e400f8cf7",
-    "5358c2f31ca44618a4858e9337cdfcb6174869eb892e6d9cbfa3144e25b6f798",
-    "b09b3d9c9b0abf400c1c3a2035a050215f1db41acd246a194ba8bf0583e78ef1",
-    "6a9d0d445530841a32b5fc263a7bd6aba387344ced6b880731e9876834e7f841",
     "e8e9518c5ee50b320dee0f2da0c257103c84def37f9aadd393fe5fc1b75aaead",
     "a483f7684ef257a0ea36eafc247a3b08efe9cb9bd0d4e29b7a423f19e01581ba",
     "104de5e519ae2f593b11cdafd2214ca65f5e95a977d23f48835f30917066678e",
@@ -4999,13 +4994,14 @@
     "48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0",
     "ca91afae2c586c19c11d0fbf63401555624447b25eb62c71e3edf1bed3f60882",
     "90fd8c31edb6d24dfceaf9e5fac8d7428da5f09acef9ee08c7e9466a87a01867",
-    "3949b015f5d0fba3450232e54ed69bf5b3305e4b550acfc32b229acbe1afff60"
+    "3949b015f5d0fba3450232e54ed69bf5b3305e4b550acfc32b229acbe1afff60",
+    "c811eee8e69d53ad2e8b6839741685c19e9b5b25b3b5e1febef1475323c4d6a0",
+    "c01395c6c8dfe4df1d36e7781f2a069974fdd04638678ce0845a778119c4192a",
+    "7cee8a67a79d893084bc48336df58a2d02df5ea6d594ded27250e8a6f41be5cf",
+    "71369be8b188f8a77f79d2271c102638fdc61ba35a19e84f5caabd762a12c6ca",
+    "53b08384a685b2ed672278919fb80c6d0fbb2dfb64c64593cbc305acde4abeee"
   ],
   "titles": [
-    "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
-    "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-    "Anthropic wants to solve biology. It needs scientists’ help.",
-    "Land ownership certificates distributed to 11 families in Mechinagar",
     "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
     "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone",
     "Interpol Announce New North American Tour Dates",
@@ -5301,22 +5297,26 @@
     "Smashing Pumpkins to Play Dick Clark’s New Year’s Rockin’ Eve with My Chemical Romance Guitarist",
     "How Umesh Shrestha came under scrutiny in the Inam Sapkota case",
     "Another AI employee leaves Google over frontier pacing concerns",
-    "Anthropic debuts new models with controversial restrictions on AI research"
+    "Anthropic debuts new models with controversial restrictions on AI research",
+    "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+    "Gacha Spin-Off Destiny: Rising Will Officially Go Offline Less Than Three Years After Launching",
+    "Nepal’s paddy harvest set to hit record 6.07 million tonnes",
+    "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 17,
-      "gaming": 17,
-      "nepal": 17,
+      "entertainment": 18,
+      "gaming": 18,
+      "nepal": 18,
       "ai": 11,
       "tech": 16,
       "business": 6,
-      "music": 17,
+      "music": 18,
       "science": 8
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 170
+    "calls": 171
   }
 }
