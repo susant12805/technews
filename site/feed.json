@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-21T03:45:56.032993+00:00",
+  "updated": "2026-12-21T03:50:33.577404+00:00",
   "posts": [
+    {
+      "id": "5f8784980462413a5a905ab23ea861f39a70c81e868886d4465724a7c766da16",
+      "created_at": "2026-12-21T03:50:33.577404+00:00",
+      "category": "gaming",
+      "headline": "5 Best Detective TV Shows to Binge This Winter",
+      "summary": "Luther, Hannibal, and Mare of Easttown are among the best detective TV series you can binge this winter.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/best-detective-shows-binge-winter/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/opera-snapshot_2026-12-20_014015_www-imdb-com.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5f8784980462413a5a905ab23ea861f39a70c81e868886d4465724a7c766da16",
+      "source_title": "5 Best Detective TV Shows to Binge This Winter",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "01930cf5024f24fc1fb21baf4a53f04a6b3be90ff77937a8478215848b46ab03",
+      "created_at": "2026-12-21T03:50:33.566520+00:00",
+      "category": "nepal",
+      "headline": "Three Fires Reported in Jhapa District Over Two Days",
+      "summary": "Three fire incidents occurred in the Birtamod and Arjundhara municipalities of Jhapa district over the past two days. Preliminary police investigations indicate that electrical short circuits caused the fires, resulting in property damage worth crores of rupees.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/21/580254/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2022/08/FIRE-image-for-Representation-640x360.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=01930cf5024f24fc1fb21baf4a53f04a6b3be90ff77937a8478215848b46ab03",
+      "headline_ne": "झापामा दुई दिनभित्र तीनवटा आगलागीका घटना",
+      "summary_ne": "झापा जिल्लाको बिर्तामोड र अर्जुनधारा नगरपालिकामा गत दुई दिनमा तीनवटा आगलागीका घटना भएका छन्। प्रारम्भिक प्रहरी अनुसन्धान अनुसार विद्युत् सट सर्किट ९सर्ट सर्किट० का कारण यी आगलागीहरू भएका हुन् जसबाट करोडौँ मूल्य बराबरको सम्पत्ति क्षति भएको छ।",
+      "source_title": "Three fires reported in Jhapa within two days",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
       "created_at": "2026-12-21T03:45:56.032993+00:00",
@@ -2438,39 +2468,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-19T08:45:32.823682+00:00"
-    },
-    {
-      "id": "c3fb19964abda8a78bcf405178570d05a57bd5800e2bd28861c89eb153720725",
-      "created_at": "2026-12-19T08:40:32.657001+00:00",
-      "category": "music",
-      "headline": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-      "summary": "A representative for the Guns N' Roses frontman says the fan crossed \"a physical boundary\" before Rose's heated reaction outside a Sydney hotel.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c3fb19964abda8a78bcf405178570d05a57bd5800e2bd28861c89eb153720725",
-      "source_title": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सिड्नीमा फ्यानसँगको कथित विवादपछि एक्सल रोजका प्रतिनिधिसमक्ष स्पष्टीकरण",
-      "summary_ne": "सिड्नीस्थित एक होटल बाहिर रोजले आक्रोश व्यक्त गर्नुअघि ती फ्यानले 'भौतिक सीमा' पार गरेको गन्स एन रोजेजका गायकका प्रतिनिधिले बताएका छन्।"
-    },
-    {
-      "id": "9221ae2c3c768e942d4d7c093ddac1b930c09abb1dc24bbc964b367abcd183bd",
-      "created_at": "2026-12-19T08:40:32.577335+00:00",
-      "category": "entertainment",
-      "headline": "Chinese premiere of Dune: Part Three cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9221ae2c3c768e942d4d7c093ddac1b930c09abb1dc24bbc964b367abcd183bd",
-      "source_title": "Chinese premiere of Dune: Part Three cancelled",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "ड्युन: पार्ट थ्री को चीनमा हुने प्रिमियर रद्द",
-      "summary_ne": "चीनका धेरै सहरका चलचित्र घरहरूले अग्रिम स्क्रिनिङ (प्रदर्शनी) पनि हटाएका छन्।",
-      "hot_since": "2026-12-19T11:25:20.501760+00:00"
     }
   ]
 }
