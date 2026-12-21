@@ -1,8 +1,5 @@
 {
   "seen": [
-    "ac2b9f3f2950b2e07ef5a385f48939e48b2a5f767ef5f67da781dfedcc095f9a",
-    "e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7",
-    "a106f64997c8e8c09ffc7ae05a2d7c80ad17e0b336f5d2312a5e4dc018b4d360",
     "5ff9b05d30471d3300a37d6ffe20f4052b85f817f2254d553dc54a5fe644a6ce",
     "3a6b7829834b780431f9225320042fcf9bd915d54bdeb7c1a9379f9eae9d9c91",
     "ec92aae319f059b0edbe210514947a3e3e9b5f6d5bfc9e3a6eb8e2b906c99521",
@@ -4999,10 +4996,12 @@
     "2cbab1a2f28d82c72111fbbadd8942dfb6f2b3c9bdf4e2e633a453ecb89c9e65",
     "9ac25fc99c0443376c410ea490c698931f51a737b8ccab0af91a6bda05bc39eb",
     "5cebb422ae60115083f0acaba0c59a2ac4ec0b1899aa6639ba03f5f3bbf9e3ab",
-    "aeb6f128bde20867581af4d668f91dabd8a93ff557345a639e1caa0a893d772f"
+    "aeb6f128bde20867581af4d668f91dabd8a93ff557345a639e1caa0a893d772f",
+    "5685e97eef09b169923c7dd91b70557bc246f9ea3eb0b4e2e927f17abd6bc98e",
+    "b9ccceb15a6d9094e80f257a614cf9ce4dc1f8cb475ac0f54dadaa1f203ddef6",
+    "ec72f50c0de598244bfef97dee68f7c1654a18c2adbcbfa136b88e1b4c7b052c"
   ],
   "titles": [
-    "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
     "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
     "Mom sues Google, says Gemini urged teen daughter to run away",
     "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -5301,7 +5300,8 @@
     "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
     "Why biologists sense an AI reckoning ahead",
     "Ask HN: So, where is all the improvement?",
-    "SpaceX Super Heavy Booster Heads to Launch Pad"
+    "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "Claude sabotaged latest Strata 0.2.35 release"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,7 +5309,7 @@
       "gaming": 18,
       "nepal": 18,
       "ai": 13,
-      "tech": 17,
+      "tech": 18,
       "business": 6,
       "music": 18,
       "science": 9
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 176
+    "calls": 177
   }
 }
