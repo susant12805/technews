@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-21T06:15:33.172654+00:00",
+  "updated": "2026-12-21T06:55:29.458706+00:00",
   "posts": [
+    {
+      "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
+      "created_at": "2026-12-21T06:55:29.458706+00:00",
+      "category": "tech",
+      "headline": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "summary": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned https://news.ycombinator.com/item?id=50984235",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
+      "source_title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T06:55:29.458706+00:00"
+    },
     {
       "id": "e86cf57490c3e46aa3b184cfb69498fed624186f0424c331d028c9eebe7bb9f4",
       "created_at": "2026-12-21T06:15:33.172654+00:00",
@@ -2459,22 +2474,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-19T13:25:26.776126+00:00"
-    },
-    {
-      "id": "4c5a625fca3ed751ab87d1cb634e100d7d10c6f23dc61c28e175feced59dc798",
-      "created_at": "2026-12-19T12:15:33.047396+00:00",
-      "category": "entertainment",
-      "headline": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-      "summary": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the cast of supernatural comedy “Phantom Busters.” The “Jujutsu Kaisen” trailer introduces Hana…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Ultimate-Exorcist-Kiyoshi.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4c5a625fca3ed751ab87d1cb634e100d7d10c6f23dc61c28e175feced59dc798",
-      "source_title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘जुजुत्सु काइसेन’ को चौथो सिजनको ट्रेलरसँगै टोहोको जम्प फेस्टा लाइनअप सार्वजनिक, म्याडहाउसको ‘अल्टिमेट एक्सोरसिस्ट कियाेसी’ र ‘फ्यान्टम बास्टर्स’ पनि समावेश",
-      "summary_ne": "जम्प फेस्टामा ‘जुजुत्सु काइसेन’ को चौथो सिजनको नयाँ ट्रेलर सार्वजनिक गरिएको छ। सोही कार्यक्रममा टोहोले म्याडहाउसको ‘अल्टिमेट एक्सोरसिस्ट कियाेसी’ को पहिलो फुटेज पनि ପ୍ରदर्शनी गर्नुका साथै अलौकिक कमेडी ‘फ्यान्टम बास्टर्स’ का कलाकारहरूको आवाज पहिलो पटक सुनाएको छ। ‘जुजुत्सु काइसेन’ को ट्रेलरले हानालाई परिचय गराएको छ..."
     }
   ]
 }
