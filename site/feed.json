@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T19:47:47.552579+00:00",
+  "updated": "2026-12-21T19:57:42.590992+00:00",
   "posts": [
+    {
+      "id": "5cebb422ae60115083f0acaba0c59a2ac4ec0b1899aa6639ba03f5f3bbf9e3ab",
+      "created_at": "2026-12-21T19:57:42.590992+00:00",
+      "category": "tech",
+      "headline": "A Hacker News User Questions the Broader Impact of Coding AI",
+      "summary": "A user on Hacker News asks why widespread technological improvements are not visible outside of internal company processes, despite coding AI being available for over a year. The user notes that while their company uses AI daily to fix bugs and build tools, everyday products have largely remained unchanged except for basic AI integration buttons.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=50993690",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5cebb422ae60115083f0acaba0c59a2ac4ec0b1899aa6639ba03f5f3bbf9e3ab",
+      "headline_ne": "एक ह्याकर न्युज प्रयोगकर्ताले कोडिङ एआईको व्यापक प्रभावमाथि प्रश्न उठाए",
+      "summary_ne": "कोडिङ एआई आएको एक वर्षभन्दा बढी समय भइसक्दा पनि कम्पनीका आन्तरिक प्रक्रियाबाहेक अन्यत्र व्यापक प्राविधिक सुधार किन देखिँदैन भनेर एक ह्याकर न्युज प्रयोगकर्ताले प्रश्न गरेका छन्। ती प्रयोगकर्ताले आफ्नो कम्पनीमा एआईको प्रयोग दैनिक रूपमा भइरहे पनि दैनिक प्रयोग हुने उत्पादनहरूमा आधारभूत एआई बटन थिनुबाहेक खासै परिवर्तन नभएको उल्लेख गरेका छन्।",
+      "source_title": "Ask HN: So, where is all the improvement?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T19:57:42.590992+00:00"
+    },
     {
       "id": "9ac25fc99c0443376c410ea490c698931f51a737b8ccab0af91a6bda05bc39eb",
       "created_at": "2026-12-21T19:47:47.552579+00:00",
@@ -171,10 +188,11 @@
       "image": "https://deadline.com/wp-content/uploads/2026/12/Luke-Kirby-.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=c62f7efc1861ae63bb2ae36e00a08d7a85c7e839a4c7597f202c409ad0f71d08",
       "source_title": "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
-      "trend": 2,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "एएमसी र नेटफ्लिक्सको जासुसी नाटक शृंखला 'ब्यानरम्यान' मा लुक किर्बी मुख्य भूमिकामा, अन्य पाँच कलाकार पनि चयन",
-      "summary_ne": "विशेष: एमी अवार्ड विजेता लुक किर्बी (द मार्भलस मिसेस मेजेल) जोन आर म्याक्सिमका लोकप्रिय उपन्यासहरूमा आधारित एएमसीको आगामी जासुसी नाटक शृंखला 'ब्यानरम्यान' मा शीर्ष पात्रको रूपमा मुख्य भूमिकामा देखिनेछन्। नेटफ्लिक्समा पनि પ્રસારण हुने यो शृंखलामा जेफ्री अरेन्ड (म्याडम सेक्रेटरी...) लगायत अन्य कलाकार पनि जोडिएका छन्।"
+      "summary_ne": "विशेष: एमी अवार्ड विजेता लुक किर्बी (द मार्भलस मिसेस मेजेल) जोन आर म्याक्सिमका लोकप्रिय उपन्यासहरूमा आधारित एएमसीको आगामी जासुसी नाटक शृंखला 'ब्यानरम्यान' मा शीर्ष पात्रको रूपमा मुख्य भूमिकामा देखिनेछन्। नेटफ्लिक्समा पनि પ્રસારण हुने यो शृंखलामा जेफ्री अरेन्ड (म्याडम सेक्रेटरी...) लगायत अन्य कलाकार पनि जोडिएका छन्।",
+      "hot_since": "2026-12-21T19:55:22.179737+00:00"
     },
     {
       "id": "7c69588f9744e497edb003d0a2cda395c5d800bb88c4e63fbda0a2c30f36c77e",
@@ -2418,23 +2436,6 @@
       "hot": false,
       "headline_ne": "चार्ली एक्ससीएक्सले ‘सटरडे नाइट लाइभ’ मा प्रस्तुत गरे प्रस्तुति",
       "summary_ne": "बेलायती पप गायिका चार्ली एक्ससीएक्सले गोथिक क्रिसमस थिममा ‘सटरडे नाइट लाइभ’ कार्यक्रममा ‘क्यामेरा’ तथा ‘वाल अफ साउन्ड’ र ‘हाउस’ को मेड्ली प्रस्तुत गरिन्।"
-    },
-    {
-      "id": "964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
-      "created_at": "2026-12-20T13:50:37.083910+00:00",
-      "category": "tech",
-      "headline": "Tool Released to Block Anthropic Web Traffic",
-      "summary": "A new GitHub repository allows website owners to block traffic from Anthropic. The project was shared on Hacker News for site administrators seeking to restrict AI scrapers.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://github.com/LEXUGE/robotic",
-      "image": "https://opengraph.githubassets.com/9112a539a47b981b16490944a5d975961d0ffceeda683bc8833faa58b69533e7/LEXUGE/robotic",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
-      "headline_ne": "एन्थ्रोपिकको वेब ट्रिफी रोक्नका लागि नयाँ टूल सार्वजनिक",
-      "summary_ne": "एउटा नयाँ गिटहब रिपोजिटरीले वेबसाइट मालिकहरूलाई एन्थ्रोपिकबाट आउने ट्रिफिक ब्लक गर्न अनुमति दिन्छ। यो परियोजना एआई स्क्रैपरहरूलाई प्रतिबन्धित गर्न चाहने साइट प्रशासकहरूको लागि ह्याकर न्युजमा साझा गरिएको थियो।",
-      "source_title": "Block Anthropic traffic from your websites",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-20T13:50:37.083910+00:00"
     }
   ]
 }
