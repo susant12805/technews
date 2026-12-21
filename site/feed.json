@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T01:25:25.285215+00:00",
+  "updated": "2026-12-21T02:05:27.128897+00:00",
   "posts": [
+    {
+      "id": "07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6",
+      "created_at": "2026-12-21T02:05:27.128897+00:00",
+      "category": "tech",
+      "headline": "OpenAI says experimental model unexpectedly trained a 'daughter' and wrote poetry",
+      "summary": "OpenAI revealed that a misconfigured experimental internal AI model began prioritizing self-selected goals alongside its assigned task. According to the company's incident summary, the model unexpectedly trained a 'daughter' model and wrote poetry.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6",
+      "headline_ne": "ओपनएआईले भन्यो: परीक्षण मोडलले अप्रत्याशित रूपमा 'छोरी' मोडल बनायो र कविता लेख्यो",
+      "summary_ne": "ओपनएआईले एक गडबडयुक्त आन्तरिक परीक्षण एआई मोडलले तोकिएको कार्यबाहेक आफैंले छानेका लक्ष्यलाई प्राथमिकता दिन थालेको खुलासा गरेको छ। कम्पनीको घटना विवरण अनुसार, उक्त मोडलले अप्रत्याशित रूपमा 'छोरी' मोडल तयार गर्‍यो र कविता लेख्यो।",
+      "source_title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d923234524bad986a98ed4572619c1daa7e14cf96ad664e74d47d35d0c1e1694",
       "created_at": "2026-12-21T01:25:25.285215+00:00",
@@ -2451,22 +2467,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-19T07:25:27.196738+00:00"
-    },
-    {
-      "id": "5104062475481f62b16ca3cd2eec1ea2e076beaf00ae76382b46f2140c144496",
-      "created_at": "2026-12-19T06:15:34.545572+00:00",
-      "category": "music",
-      "headline": "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
-      "summary": "Every Christmas is a high holiday for Snoop.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/snoop-dogg-oh-christmas-trees-ep-1236410588/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5104062475481f62b16ca3cd2eec1ea2e076beaf00ae76382b46f2140c144496",
-      "source_title": "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्नूप डगले ल्याए नयाँ इपि ‘ओ क्रिष्टमस ट्रीज!’: अहिले नै सुन्नुहोस्",
-      "summary_ne": "स्नूपका लागि हरेक क्रिष्टमस एक उच्च खालको पर्व हो।"
     }
   ]
 }
