@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T21:12:45.626681+00:00",
+  "updated": "2026-12-21T21:17:44.394470+00:00",
   "posts": [
+    {
+      "id": "23ded68d04fc4ae6b5751e802c48970266077493143a530f8ecaea277ee39f72",
+      "created_at": "2026-12-21T21:17:44.394470+00:00",
+      "category": "science",
+      "headline": "NASA Leaders and Gene Kranz Discuss Moon Base Mission Control",
+      "summary": "NASA leaders gathered with Apollo flight director Gene Kranz at the Johnson Space Center. The group met to share the agency's vision for a Moon Base Mission Control.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=23ded68d04fc4ae6b5751e802c48970266077493143a530f8ecaea277ee39f72",
+      "headline_ne": "नासाका नेतृत्व र जीन क्रान्जद्वारा मुन बेस मिसन कन्ट्रोलको बारेमा छलफल",
+      "summary_ne": "नासाका नेताहरूले जोनसन स्पेस सेन्टरमा अपोलो फ्लाइट निर्देशक जीन क्रान्जसँग भेटघाट गरेका छन्। समूहले मुन बेस मिसन कन्ट्रोलका लागि एजेन्सीको दृष्टिकोण साझा गर्न भेटेको हो।",
+      "source_title": "NASA Looks Ahead to Moon Base Mission Control",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8030a956a161cdf789c36e0ef910f4fcd0533514d25188da5c49d24f7a5d2abb",
       "created_at": "2026-12-21T21:12:45.626681+00:00",
@@ -2411,22 +2427,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-20T18:15:35.333765+00:00"
-    },
-    {
-      "id": "b5fc77d867cdd842a881284078b077fbb4f0ceaebf8d2bc67d803fd080048819",
-      "created_at": "2026-12-20T17:50:58.783567+00:00",
-      "category": "music",
-      "headline": "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
-      "summary": "Avengers: Doomsday and Dune: Part Three combine for $443 million domestically and nearly $1.16 billion worldwide. “Dunesday” Makes Box Office History with $443 Million Domestic Haul Alex Krinsky",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/dunesday-box-office-avengers-doomsday-dune-part-three/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/dunesday-boxoffice.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b5fc77d867cdd842a881284078b077fbb4f0ceaebf8d2bc67d803fd080048819",
-      "source_title": "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बक्स अफिसमा ‘ड्युन्सडे’को इतिहास, घरेलु बजारमा ४४३ मिलियन डलर कमाई",
-      "summary_ne": "एभेन्जर्स: डुम्सडे र ड्युन: पार्ट थ्री ले घरेलु बजारमा ४४३ मिलियन डलर र विश्वव्यापी रूपमा लगभग १.१६ अर्ब डलर कमाउन सफल भएका छन्। ‘ड्युन्सडे’ले ४४३ मिलियन डलरको घरेलु कमाईका साथ बक्स अफिसमा इतिहास रचेको छ। - एलेक्स क्रिन्स्की"
     }
   ]
 }
