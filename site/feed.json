@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T19:27:49.774204+00:00",
+  "updated": "2026-12-21T19:37:40.192517+00:00",
   "posts": [
+    {
+      "id": "6838d88b404768ba945fa5b93674ccbfa87c93ca9ca437a2f463ae00e4749d5a",
+      "created_at": "2026-12-21T19:37:40.192517+00:00",
+      "category": "ai",
+      "headline": "Anthropic Releases New Sonnet and Opus Models With Enhanced 3D Skills",
+      "summary": "Anthropic has released new Sonnet and Opus models featuring enhanced 3D skills. Pricing for both models will remain unchanged.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6838d88b404768ba945fa5b93674ccbfa87c93ca9ca437a2f463ae00e4749d5a",
+      "headline_ne": "एन्थ्रोपिकले ३डी क्षमताहरू परिमार्जन गरिएका नयाँ सोनेट र ओपस मोडलहरू सार्वजनिक गर्‍यो",
+      "summary_ne": "एन्थ्रोपिकले परिमार्जन गरिएका ३डी क्षमताहरूसहित नयाँ सोनेट र ओपस मोडलहरू सार्वजनिक गरेको छ। दुवै मोडलको मूल्य भने परिवर्तन नहुने भएको छ।",
+      "source_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "53b08384a685b2ed672278919fb80c6d0fbb2dfb64c64593cbc305acde4abeee",
       "created_at": "2026-12-21T19:27:49.774204+00:00",
@@ -2417,22 +2433,6 @@
       "hot": false,
       "headline_ne": "चाडपर्वका चलचित्र र टिभी भूमिकाहरूले मलाई 'क्रिसमस' नै बनाएको छ: जोआना पेज",
       "summary_ne": "जोआना पेजले क्रिसमस विशेष कार्यक्रमहरू र यस मौसमका केही सर्वाधिक चर्चित चलचित्रहरूमा अभिनय गरेकी छिन्।"
-    },
-    {
-      "id": "8cd450a327ea03a29f42ed8d93b78bdec8a4a31683b37952a29997521963aba1",
-      "created_at": "2026-12-20T13:25:26.839093+00:00",
-      "category": "gaming",
-      "headline": "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
-      "summary": "Team-based TCG Rush of Ikorr is running a closed beta for its digital version starting on January 1, 2027.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/rush-of-ikorr-dxp-beta-january-1-2027/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/new-project-2026-12-20t083409-035.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8cd450a327ea03a29f42ed8d93b78bdec8a4a31683b37952a29997521963aba1",
-      "source_title": "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "Rush Of Ikorr ले सम्पूर्ण रूपमा नयाँ डिजिटल अनुभवका लागि बन्द बिटा (क्लोज्ड बिटा) सँगै २०२७ को सुरुवात गर्दै",
-      "summary_ne": "टिममा आधारित TCG (ट्रेडिङ कार्ड गेम) 'Rush of Ikorr' ले सन् २०२७ जनवरी १ देखि आफ्नो डिजिटल संस्करणका लागि बन्द बिटा परीक्षण सुरु गर्दैछ।"
     }
   ]
 }
