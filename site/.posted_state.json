@@ -1,7 +1,5 @@
 {
   "seen": [
-    "419f1e991c7ed7539a6df34951fb40e651efd2c32d09f6e15826bbccfe8e607a",
-    "b77da2b54c46bc6cc4ec4b9889855219d758c425045b9ad5c6fc04dab637e2b4",
     "6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49",
     "d2473b0fef1d2773184b2148d197b044e5999f94bc8fd214f0baaa71a88de167",
     "2d1ad1c550dddcd3f7be9a80950fd246a17db58286d523393c2878701f2bc033",
@@ -4999,10 +4997,11 @@
     "70f1c7848959f6dd383f842f74a7a4da5d75faae94ea76c7167e8d70b689b2fd",
     "869b9e2a6d2c982d56275f7a4e7b7fdeed9ee44b9df7188c451831734ac8d9c0",
     "6ef090ea0c851934378f81ea500bdfea8dcc16c44edd4dc4395a25727417935c",
-    "2b4bb51184799063cc4be9edaa9922334014f973413e01d013ad83067d47cef6"
+    "2b4bb51184799063cc4be9edaa9922334014f973413e01d013ad83067d47cef6",
+    "e94df34d8fd13670e169d9dc29a5602a9d48c8dccca8e0ba0d0220d8b98e29d5",
+    "b9d5c67d973ce1ff3fb4fd3464c871145a10ffb78f998f0433251b786303f9ba"
   ],
   "titles": [
-    "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
     "Nepali Army initiates process to repatriate bodies of four peacekeepers",
     "Guild Wars 3's fourth and final playable species has been revealed, and it's an entirely new addition to the series",
     "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
@@ -5301,7 +5300,8 @@
     "Controversial park homes fee could be scrapped",
     "Nepal crush Kuwait by 210 runs to end World Cup Qualifier campaign",
     "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-    "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series"
+    "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
+    "A 70-year-old idea may make cold fusion possible within the next decade"
   ],
   "daily": {
     "2026-12-21": {
@@ -5312,7 +5312,7 @@
       "tech": 6,
       "business": 4,
       "music": 1,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {

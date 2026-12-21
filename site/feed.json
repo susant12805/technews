@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T09:50:32.741516+00:00",
+  "updated": "2026-12-21T10:30:50.365006+00:00",
   "posts": [
+    {
+      "id": "b9d5c67d973ce1ff3fb4fd3464c871145a10ffb78f998f0433251b786303f9ba",
+      "created_at": "2026-12-21T10:30:50.365006+00:00",
+      "category": "science",
+      "headline": "A 70-year-old idea may make cold fusion possible within the next decade",
+      "summary": "The idea of generating cheap, abundant energy from cold fusion has been on ice for decades, but the revival of a decades-old speculation may finally make it possible",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323024052.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b9d5c67d973ce1ff3fb4fd3464c871145a10ffb78f998f0433251b786303f9ba",
+      "source_title": "A 70-year-old idea may make cold fusion possible within the next decade",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "869b9e2a6d2c982d56275f7a4e7b7fdeed9ee44b9df7188c451831734ac8d9c0",
       "created_at": "2026-12-21T09:50:32.741516+00:00",
@@ -2466,22 +2480,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-19T15:55:26.712019+00:00"
-    },
-    {
-      "id": "a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065",
-      "created_at": "2026-12-19T15:50:35.946331+00:00",
-      "category": "entertainment",
-      "headline": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
-      "summary": "Channing Wilroy, the Baltimore native who fell in with another son of the so-called Charm City, John Waters, became a part of Waters’ Dreamlanders acting ensemble and appeared in nine of the director’s classic, early films including Pink Flamingos and Female Trouble, died…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/channing-wilroy-dead-1237254944/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/wilroy-e1797692439431.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a519c129e0a8f6f217f8bc1150ed36293f3f7d9d70e14eda2136bffa3d656065",
-      "source_title": "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "चनिङ विल्रोयको निधन: जोन वाटरका ‘ड्रिमल्यान्डर’ तथा ‘पिंक फ्लेमिङ्गोस’ र ‘फिमेल ट्रबल’ का अभिनेता ८६ वर्षको उमेरमा बिते",
-      "summary_ne": "बाल्टिमोरमा जन्मिएका र जोन वाटरसँग आबद्ध भई उनको ‘ड्रिमल्यान्डर’ अभिनय टोलीको हिस्सा बनेका चनिङ विल्रोयको निधन भएको छ। उनले ‘पिंक फ्लेमिङ्गोस’ र ‘फिमेल ट्रबल’ लगायत निर्देशक वाटरका नौवटा उत्कृष्ट तथा प्रारम्भिक चलचित्रहरूमा अभिनय गरेका थिए।"
     }
   ]
 }
