@@ -1,9 +1,5 @@
 {
   "seen": [
-    "63101aa9a73acb3177ccea1b98a7f10bf2e9cf15de653b36be5afa67472adcd0",
-    "f7e2efc0d738059b551582a547fc05acdabbc1fa3080075e4355cce09e69e31d",
-    "45191a691a8f4a9b1548d062a4aa22d300f50905f26f1b38094991b18ce3baa3",
-    "1cbb6eb01dce47c5c58db5c545b3ae151627f7dc10a333688d5d508ab74e9011",
     "805590138d9288975504c92ae22eb3d597f18b4d2d12c731c3f15370adce3d9d",
     "476064f903ae2dc413c7db3726d0c38394e8bbad24f00acb65face290cabaa1f",
     "2f09401594828b69f9eb84ac162c0f2c89ce6b2be9bc211969a422654df6fa7d",
@@ -4999,10 +4995,13 @@
     "cf9de32379f28da7568acaa898de530a8ca332943ead33eed6be3ee49c0e9ecb",
     "f573211f3950bd36cf46d67ba451a52cd85dc56a01c769e50e4a8236e1f52c30",
     "ce730275de96a7455d956fc31070fa55c7891b4582bb0853f22551e051dd7e34",
-    "fa4bd148eab30cb1834529abbe6aaca3af622b89a902c3e6a6bd9b7ec2936f3e"
+    "fa4bd148eab30cb1834529abbe6aaca3af622b89a902c3e6a6bd9b7ec2936f3e",
+    "5a4aa11d0586b9ce9c576dbfde3d77f0fa1028e58f47efab509904627021c90a",
+    "3a1bd3bab4c9e0b281c690fac08fbc8993d995e3c44b26ebbc52960bd651e26a",
+    "191c5f0b2c98c750764aaa40ded6f746b0a6d94244502660f27658b4aad05956",
+    "d6a857fefe9d04c76ddcd1bcb49d0204bbffcbeeb417ae434521f75913b6a0a5"
   ],
   "titles": [
-    "Lizzo Sued by Big Freedia Over Interpolation on ‘My Face Hurts From Smiling’ Mixtape",
     "PBS station learned “important lessons” after losing access to 50TB of data",
     "EIC: Earth Science Technology Office",
     "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
@@ -5301,14 +5300,15 @@
     "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
     "All Lombank Ocean Beach safe code locations in GTA 6",
     "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
-    "Bagmati Provincial Assembly meeting postponed until further notice"
+    "Bagmati Provincial Assembly meeting postponed until further notice",
+    "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 20,
       "gaming": 20,
       "nepal": 20,
-      "ai": 15,
+      "ai": 16,
       "tech": 20,
       "business": 8,
       "music": 20,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 191
+    "calls": 192
   }
 }
