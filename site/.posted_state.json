@@ -1,8 +1,5 @@
 {
   "seen": [
-    "53b7ecd1df683dad4a7aedf0b789128c0f52661b8fda2dc9910cc0023e35ea66",
-    "b1a20e5e8c05cf008e186c9d6c795fafe1a6e6f625aa0cb2351d510e5be359ba",
-    "06ce48c0daf7cfd6c129a5208bd191db852fb4ad9140d9f9db7951383a7c8819",
     "088be41d99e06b8b05880386f51ce7c336baeb048574041648c2c9d0e7f83a10",
     "47d7f1d525613ed0fbd462ef272e84bf76549b05b62b186a7df1d3dae9052768",
     "51890392d81878dbaf09e541b4d524a2b68231515f779161c05068ef2c987808",
@@ -4999,11 +4996,12 @@
     "103d175ecc33b4d177b90f52ea481c1955f1847281d3c1019005564202327f27",
     "aa363f84accc7a33b65ccdc82da1cf1b08b8fd0e2b4703c91235e9c901a7fe8b",
     "1346baf6884bf619acd5cff14619657e5477178d45c796de251257c2435adf82",
-    "c687a7cbbab35119129e569d9b9d7b465b06159bd0f4d0116e449660d13a3932"
+    "c687a7cbbab35119129e569d9b9d7b465b06159bd0f4d0116e449660d13a3932",
+    "97064286adc446e05a87bdc8db29e9b478b95f153547503124f6c4f2602556ac",
+    "5028b7446f974d8e82d4dc18703eb1a41c9f520ec0ae689aac9c010d5ecd4de4",
+    "b7ae0ce2c9fb739e5aa3353f0fee06fc198953a29744a0c1b0a0ea9dd0c7a35d"
   ],
   "titles": [
-    "How we built Intelligent UI in ChatGPT",
-    "Dune: Part Three Screenings in China Canceled Because of Dalai Lama-Inspired Costume",
     "‘Leanne’ Canceled at Netflix After Two Seasons",
     "Anthropic's Rattle Language",
     "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
@@ -5301,18 +5299,20 @@
     "Mass Effect: Universe Gameplay Footage Leaks Online",
     "Albums With the Most Weeks at No. 1 on the Billboard 200 in Every Calendar Year 1963-2026: Full List",
     "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’",
-    "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior"
+    "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+    "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence."
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 15,
       "gaming": 15,
       "nepal": 15,
-      "ai": 6,
+      "ai": 7,
       "tech": 14,
       "business": 6,
       "music": 15,
-      "science": 6
+      "science": 7
     }
   },
   "llm": {
