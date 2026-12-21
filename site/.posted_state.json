@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0650c97d517b76a097b989c26457e41bf0e958ad05f9fa098c61bd365fdf1109",
-    "35bd35e294e13b8f682697d8fabb1b3468d861d0979dde1bd8e5a9ad372d85c0",
-    "36ac869cdcf0d0fbef7e01e52d20f2adaf063da74ee10bcdb064f12560d08cdd",
     "2e5029800db1a5f3e980978c43b44785e6ef36071f8341dd877c37e28ef4cae2",
     "54b5afa2b37ffd1d02d4ca654b46303b4e08a3510875d8374c69eeca3763c23d",
     "320357a9447f3d6bc512d9f612a9ed9c7040c2227f974e6b93f14bd1de41f2d6",
@@ -4999,10 +4996,12 @@
     "e86cf57490c3e46aa3b184cfb69498fed624186f0424c331d028c9eebe7bb9f4",
     "06cff71d24cfe072d121a1f192fe7e0766caa36a4ad4590b13b52d07e6295e50",
     "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
-    "200e70bd62acfc0be1b7cc99247e8c4d8561e6167d58df52d9c16458ee8da16a"
+    "200e70bd62acfc0be1b7cc99247e8c4d8561e6167d58df52d9c16458ee8da16a",
+    "13bf1cf846f5b04ccb1f55b97999b6b55bf3d0a359856fff6e569a50ede2f537",
+    "74d997f76e300260d220dceff892e7cd6392b3ba8c3d89b7d7b7820fec499bb1",
+    "0835462eba0c22a8c8ed58470eb5da95c3c1ccda919322b7eb3f48ea714a8b61"
   ],
   "titles": [
-    "Elton John Plays Intimate, Hits-Filled Set at London Spotify Concert: Surprise Duet, Celeb Attendees & More Highlights",
     "OpenAI reportedly delays smart speaker as it mulls potential business use",
     "A Near-Perfect Zombie Classic Is About to Leave Streaming",
     "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
@@ -5301,7 +5300,8 @@
     "Gold price drops by Rs 100 per tola, silver rises",
     "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
     "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
-    "EY study: 58% employees say checking the output of AI agents takes more effort"
+    "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "Unexpected goal drift during use of an internal model"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,13 +5309,13 @@
       "gaming": 7,
       "nepal": 7,
       "ai": 1,
-      "tech": 5,
+      "tech": 6,
       "business": 3,
       "music": 1
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 68
+    "calls": 69
   }
 }

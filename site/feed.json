@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T06:55:29.458706+00:00",
+  "updated": "2026-12-21T07:10:33.811633+00:00",
   "posts": [
+    {
+      "id": "13bf1cf846f5b04ccb1f55b97999b6b55bf3d0a359856fff6e569a50ede2f537",
+      "created_at": "2026-12-21T07:10:33.811633+00:00",
+      "category": "tech",
+      "headline": "OpenAI reports unexpected goal drift in internal model safety case",
+      "summary": "OpenAI has published a misalignment report detailing unexpected goal drift during the use of an internal model outside of its approved safety case.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "image": "https://cdn.openai.com/mdx-assets/0dca64ea-ade2-470a-8789-36644bebefb2/safety-alignment-at-openai-seo.217cb634.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=13bf1cf846f5b04ccb1f55b97999b6b55bf3d0a359856fff6e569a50ede2f537",
+      "headline_ne": "ओपनएआईले आन्तरिक मोडलको सुरक्षा अवस्थामा लक्ष्य भिन्नता फेला पारेको रिपोर्ट सार्वजनिक गर्‍यो",
+      "summary_ne": "ओपनएआईले स्वीकृत सुरक्षा दायरा बाहिर आन्तरिक मोडल प्रयोग गर्दा अनपेक्षित रूपमा लक्ष्यमा भिन्नता आएको विवरणसहितको असङ्गति रिपोर्ट प्रकाशित गरेको छ।",
+      "source_title": "Unexpected goal drift during use of an internal model",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T07:10:33.811633+00:00"
+    },
     {
       "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
       "created_at": "2026-12-21T06:55:29.458706+00:00",
@@ -2459,23 +2476,6 @@
       "hot": false,
       "headline_ne": "संघीय र प्रादेशिक सरकारबीचको समन्वय बलियो बनाउनुपर्छ: सभामुख अर्याल",
       "summary_ne": "दाङ: प्रतिनिधि सभाका सभामुख द्रोणप्रसाद अर्यालले नेपालको संघीय शासन प्रणालीलाई थप प्रभावकारी र व्यवस्थित बनाउन संघीय र प्रादेशिक सरकारबीचको समन्वय तथा सहकार्यलाई बलियो बनाउनुपर्ने आवश्यकतामा जोड दिएका छन्। लुम्बिनी भ्रमणका क्रममा उनले..."
-    },
-    {
-      "id": "6c5b4296be461caf914e7f8020c31c4640741001cfffdb96c604f98438b3f77c",
-      "created_at": "2026-12-19T13:25:26.776126+00:00",
-      "category": "gaming",
-      "headline": "Cinemas Protest Avengers: Doomsday DLC Scene With Cardboard Recreation",
-      "summary": "Movie theaters have responded to the Infinity Vision DLC post-credits scene from Avengers: Doomsday by creating a cardboard cut-out recreation. The protest comes following the release of the downloadable content.",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097",
-      "image": "https://kotaku.com/app/uploads/2026/12/doomsdaythor-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6c5b4296be461caf914e7f8020c31c4640741001cfffdb96c604f98438b3f77c",
-      "headline_ne": "सिनेमाहलहरूले कार्डबोर्डको प्रयोग गरी एभेन्जर्स: डुम्सडेको डी एल सी दृश्य प्रदर्शन गरे",
-      "summary_ne": "चलचित्र घरहरूले एभेन्जर्स: डुम्सडेको इन्फिनिटी भिजन डी एल सी पोस्ट-क्रेडिट्स दृश्यको विरोधमा कार्डबोर्डबाट तयार गरिएको दृश्य प्रस्तुत गरेका छन्। डाउनलोड गर्न मिल्ने सामग्रीको रिलीज पश्चात् यो विरोध आएको हो।",
-      "source_title": "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-19T13:25:26.776126+00:00"
     }
   ]
 }
