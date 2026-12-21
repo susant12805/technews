@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-21T14:00:44.288054+00:00",
+  "updated": "2026-12-21T14:05:30.541192+00:00",
   "posts": [
+    {
+      "id": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+      "created_at": "2026-12-21T14:05:30.541192+00:00",
+      "category": "ai",
+      "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/gpt-ada-physics",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+      "source_title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
+      "created_at": "2026-12-21T14:05:30.374805+00:00",
+      "category": "ai",
+      "headline": "OpenAI Introduces Voyager to Advance AI Capabilities for Research",
+      "summary": "OpenAI has announced Voyager, a new program designed to provide companies and researchers access to advanced artificial intelligence capabilities. The tool aims to help solve longstanding problems and achieve previously impossible results.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/voyager",
+      "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
+      "headline_ne": "अनुसन्धानका लागि ओपनएआईले भोयजर सार्वजनिक गर्यो",
+      "summary_ne": "ओपनएआईले भोयजर नामक नयाँ कार्यक्रम सार्वजनिक गरेको छ, जसले कम्पनीहरू र अनुसन्धानकर्ताहरूलाई उन्नत कृत्रिम बौद्धिकता क्षमताहरूमा पहुँच प्रदान गर्छ। यस उपकरणले पुराना समस्याहरू समाधान गर्न र यसअघि असम्भव ठानिएका परिणामहरू प्राप्त गर्न मद्दत गर्नेछ।",
+      "source_title": "Introducing OpenAI Voyager",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e47fe61e9c54b681abfffdb8bc44a9acdda1a3b353b01c9365bfc0d3306dc8b4",
       "created_at": "2026-12-21T14:00:44.288054+00:00",
@@ -2438,38 +2468,6 @@
       "hot": false,
       "headline_ne": "आफ्नो छुट्टै बाटो बनाउनुअघि Алек्स इस्लीले पारिवारिक विरासत र ३ वर्षको उमेरमा मारिया केरीको ‘भिजन अफ लभ’ गाएको क्षण सम्झिए",
       "summary_ne": "गायक-गीतकारले 'ह्वेर द सिटी स्लिप्स' एल्बमका लागि उत्कृष्ट आर एन्ड बी एल्बम तर्फ आफ्नो पहिलो एकल ग्रमी मनोनयन प्राप्त गरेकी छिन्।"
-    },
-    {
-      "id": "2a10666254f4007c4aa30f7e7725410c445ce5eb8062573038706d7cf5261c36",
-      "created_at": "2026-12-19T21:50:29.550431+00:00",
-      "category": "nepal",
-      "headline": "Reconstruction of  BP Highway gains momentum",
-      "summary": "KAVRE: Reconstruction of the BP Highway, which suffered extensive damage during devastating floods two years ago, has gained momentum, with 45 per cent of the overall physical work completed so far. The Division Road Office, Bhaktapur, said the 29-kilometre stretch severely…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/19/580033/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/07/bp-rajmarga-pairo-3-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2a10666254f4007c4aa30f7e7725410c445ce5eb8062573038706d7cf5261c36",
-      "source_title": "Reconstruction of  BP Highway gains momentum",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बीपी राजमार्गको पुनर्निर्माण कार्यले गति लियो",
-      "summary_ne": "काभ्रे: दुई वर्षअघिको विनाशकारी बाढीबाट ठूलो क्षति पुगेको बीपी राजमार्गको पुनर्निर्माण कार्यले गति लिएको छ र हालसम्म कुल भौतिक कामको ४५ प्रतिशत सम्पन्न भएको छ। भक्तपुर सडक डिभिजन कार्यालयले २९ किलोमिटर खण्डमा तीव्र रूपमा काम भइरहेको जनाएको छ।।"
-    },
-    {
-      "id": "fc1c3dd785ea2518e32836401fcc686a698efb683647c34d547a50b2e499a2e9",
-      "created_at": "2026-12-19T21:50:29.532824+00:00",
-      "category": "gaming",
-      "headline": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-      "summary": "Now that we know we can have even more pop stars in our CDPR games, it's time to get Chappell Roan on the phone for the Cyberpunk 2077 sequel.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fc1c3dd785ea2518e32836401fcc686a698efb683647c34d547a50b2e499a2e9",
-      "source_title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "प्रिय सीडी प्रजेक्ट रेड: साइबरपंक २०७७ को सिक्वेलमा च्यापेल रोआनलाई राखियोस्",
-      "summary_ne": "अब हामीलाई थाहा भयो कि हामी आफ्ना सीडीपीआर गेमहरूमा अझ धेरै पप स्टारहरू राख्न सक्छौं, त्यसैले साइबरपंक २०७७ को सिक्वेलका लागि च्यापेल रोआनलाई फोन गर्ने समय आएको छ।"
     }
   ]
 }
