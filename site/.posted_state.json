@@ -1,7 +1,5 @@
 {
   "seen": [
-    "80e078d7e4ac237ed4a5a215853e7e49d11d044a7405b918616c2b11c9afb378",
-    "b82ab085c9879b3fb6347a0436b3c0d8db543f72ad29aa83d5c5af6e9e5ac4ee",
     "5e91394e5e1853add675c59ebdad5f178174cfab92f5237d0caaf6dc28d5c665",
     "79fc69a2b85ebff68e0986b8e8f64dfade4fb9a5052a1d6ff5bf7664bbc9ef21",
     "fa2f233726936d330516406b88d3c1d15a33fa88d7a782c0f860f5fdbdb67317",
@@ -4999,7 +4997,9 @@
     "c19505f10f4c63fc4e6c693a44d4ddd8d38f30787b079ca269d2fea877893aa8",
     "b07275cbc6f554cb1e5f4d50f1972b236578daf2a55293edeee546bfa64a93fa",
     "10d573d3927a6ebc8b27f517ef20e1b80f528504ae40b66ffb783776f69d77f6",
-    "6b253fbf4b09c05d988f9908a1624aacb3cd563d2d153e8ff22e438814ed6dc2"
+    "6b253fbf4b09c05d988f9908a1624aacb3cd563d2d153e8ff22e438814ed6dc2",
+    "7140ce13c31d14e9f998e6b7f35347d3b6418b534d4476465a6d3deeba4376cf",
+    "84cfe43ec5c5f2eac5ca805a59ca544891018eacf040bca5d2078912dde0cc43"
   ],
   "titles": [
     "Mathematicians once dreamed of mechanised maths – it’s here as a nightmare",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 89
+    "calls": 90
   }
 }
