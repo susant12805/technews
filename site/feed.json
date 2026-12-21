@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-21T12:10:34.337995+00:00",
+  "updated": "2026-12-21T12:15:39.039290+00:00",
   "posts": [
+    {
+      "id": "02b8b0f4930b0733b3b8c876311d003deb09cbfb995ed5deed8b70936d3d8c53",
+      "created_at": "2026-12-21T12:15:39.039290+00:00",
+      "category": "gaming",
+      "headline": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+      "summary": "Xbox is bringing two of its biggest releases to PlayStation 5 in 2027, and many owners of Sony's console are clearly eager to buy them. Xbox's Fable, and Forza Horizon 6 , both ranked highly on a list of the most pre-ordered games for 2027 on PS5. Read more",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/playstation-ps5-2027-most-pre-ordered-games-xbox",
+      "image": "https://assetsio.gnwcdn.com/forza-horizon-6-steam-headline-4.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=02b8b0f4930b0733b3b8c876311d003deb09cbfb995ed5deed8b70936d3d8c53",
+      "source_title": "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f64ce9a333f19b79a4fdfcc3ff5dac456dd0c1f55d8bc22cdcb495f5e9db946a",
+      "created_at": "2026-12-21T12:15:39.025847+00:00",
+      "category": "nepal",
+      "headline": "Finance Minister Wagle directs reforms at TIA customs within four weeks",
+      "summary": "KATHMANDU: Finance Minister Dr. Swarnim Wagle has directed officials concerned to improve customs services at Tribhuvan International Airport (TIA), emphasising the need to enhance the institution’s image through visible and effective reforms. During a surprise inspection of…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/21/580347/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Swarnim-Wagle-400x220.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f64ce9a333f19b79a4fdfcc3ff5dac456dd0c1f55d8bc22cdcb495f5e9db946a",
+      "source_title": "Finance Minister Wagle directs reforms at TIA customs within four weeks",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "233b9c337a3d5db7751a5fc7b210493031f81d651b4acd8131d450d98faad82c",
+      "created_at": "2026-12-21T12:15:39.024219+00:00",
+      "category": "entertainment",
+      "headline": "Avengers: Doomsday Grosses $119 Million in China Box Office Debut",
+      "summary": "Disney's Marvel film 'Avengers: Doomsday' earned a cumulative $119.6 million in China following its December 16 opening. During the December 18-20 weekend, the movie grossed RMB442.8 million ($66.1 million) to top the mainland box office.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=233b9c337a3d5db7751a5fc7b210493031f81d651b4acd8131d450d98faad82c",
+      "headline_ne": "चिनियाँ बक्स अफिसमा 'एभेन्जर डूम्सडे' को बलियो डेब्यु, ११ करोड ९० लाख डलर कमाइ",
+      "summary_ne": "डिズニーको मार्वल चलचित्र 'एभेन्जर डूम्सडे' ले डिसेम्बर १६ मा प्रदर्शनमा आएपछि चीनमा कुल ११ करोड ९६ लाख डलर कमाइ गरेको छ। डिसेम्बर १८ देखि २० सम्मको सप्ताहन्तमा मात्र यसले ४४ करोड २८ लाख युआन (६ करोड ६१ लाख डलर) कमाउँदै मुख्य भूमि चीनको बक्स अफिसमा शीर्ष स्थान ओगटेको छ।",
+      "source_title": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T12:15:39.024219+00:00"
+    },
     {
       "id": "d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb",
       "created_at": "2026-12-21T12:10:34.337995+00:00",
@@ -172,10 +217,11 @@
       "image": "https://deadline.com/wp-content/uploads/2026/12/janet-mcteer_0_4fa9c5-e1797844106880.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=869b9e2a6d2c982d56275f7a4e7b7fdeed9ee44b9df7188c451831734ac8d9c0",
       "source_title": "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एचबीओ सिरिजअगाडि ह्यारी पोटरकी स्टार जेनेट म्याकटीरद्वारा ट्रान्स समुदायप्रति 'गाढा समर्थन'",
-      "summary_ne": "जे.के. रोलिङको लैङ्गिक विविधतासम्बन्धी विचारलाई लिएर भइरहेको निरन्तर विवादका बीच प्राध्यापक म्याकगोनागलको नयाँ पात्रले ट्रान्सजेन्डर समुदायप्रतिको आफ्नो समर्थन व्यक्त गरेकी छिन्। द गार्डियन अखबारलाई दिएको अन्तर्वार्तामा जेनेट म्याकटीरले ट्रान्सजेन्डर व्यक्तिहरूप्रति आफ्नो 'गाढा समर्थन' रहेको बताइन्।"
+      "summary_ne": "जे.के. रोलिङको लैङ्गिक विविधतासम्बन्धी विचारलाई लिएर भइरहेको निरन्तर विवादका बीच प्राध्यापक म्याकगोनागलको नयाँ पात्रले ट्रान्सजेन्डर समुदायप्रतिको आफ्नो समर्थन व्यक्त गरेकी छिन्। द गार्डियन अखबारलाई दिएको अन्तर्वार्तामा जेनेट म्याकटीरले ट्रान्सजेन्डर व्यक्तिहरूप्रति आफ्नो 'गाढा समर्थन' रहेको बताइन्।",
+      "hot_since": "2026-12-21T12:15:28.290522+00:00"
     },
     {
       "id": "70f1c7848959f6dd383f842f74a7a4da5d75faae94ea76c7167e8d70b689b2fd",
@@ -2428,56 +2474,6 @@
       "hot": false,
       "headline_ne": "‘नारुतो: स्याडो राइजिंग’ को नयाँ ट्रेलर र कथानक सार्वजनिक, लाइभ-एक्शन फिल्मका कारण यो सम्भव भएको खुलासा",
       "summary_ne": "सृष्टिकर्ता मासाशिन किसिमोटोका अनुसार डेस्टिन डैनियल क्रेटनको 'नारुतो' चलचित्रले नै नयाँ मङ्गाको निर्माणका लागि प्रेरित गरेको हो। उठाइएका तथ्यहरू जस्ताको तस्तै राखिएका छन्।"
-    },
-    {
-      "id": "56d34c9c75c68f972b37546f7e588517054fb87dcb3eb9d20ac2bd66116febb9",
-      "created_at": "2026-12-19T19:25:28.905413+00:00",
-      "category": "nepal",
-      "headline": "Security Council members urge probe into deaths of four Nepali peacekeepers",
-      "summary": "Council members called for an end to impunity for attacks on UN personnel, as a briefing highlighted obstacles to investigating and prosecuting those responsible.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/19/security-council-members-urge-probe-into-deaths-of-four-nepali-peacekeepers",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb-1797678233.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=56d34c9c75c68f972b37546f7e588517054fb87dcb3eb9d20ac2bd66116febb9",
-      "source_title": "Security Council members urge probe into deaths of four Nepali peacekeepers",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "सुरक्षा परिषद्का सदस्यहरूद्वारा चार नेपाली शान्ति सैनिकको मृत्युको छानबिन गर्न माग",
-      "summary_ne": "संयुक्त राष्ट्रसंघीय कर्मचारीमाथिको आक्रमणमा दण्डहीनताको अन्त्य गर्न परिषद्का सदस्यहरूले आह्वान गरेका छन्, साथै एक ब्रेफिङमा जिम्मेवार व्यक्तिहरूको अनुसन्धान र अभियोजनमा देखिएका अवरोधहरूबारे प्रकाश पारिएको थियो।"
-    },
-    {
-      "id": "3d049a9df60ea992bfa2217854cb8ba26a5ac79be9477585a283de1f581887c8",
-      "created_at": "2026-12-19T19:25:28.074567+00:00",
-      "category": "entertainment",
-      "headline": "Director Says Justin Timberlake Lacked Final Cut of Documentary",
-      "summary": "Director Fisher Stevens revealed that Justin Timberlake did not have final cut of his new Apple TV docuseries, \"Timberlake,\" and was unhappy upon first watching it. Stevens noted that Timberlake wanted certain things removed from the project, which covers topics like his Super Bowl incident with Janet Jackson and confessions about Britney Spears.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2075760480.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3d049a9df60ea992bfa2217854cb8ba26a5ac79be9477585a283de1f581887c8",
-      "source_title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-19T19:25:28.074567+00:00",
-      "headline_ne": "Justin Timberlake सँग डकुमेन्ट्रीको अन्तिम सम्पादन (फाइनल कट) गर्ने अधिकार थिएन: निर्देशक",
-      "summary_ne": "निर्देशक Fisher Stevens ले खुलासा गरेका छन् कि Justin Timberlake सँग उनको नयाँ Apple TV डकुमेन्ट्री सिरिज 'Timberlake' को अन्तिम सम्पादन (फाइनल कट) गर्ने अधिकार थिएन र उनी पहिलो पटक हेर्दा असन्तुष्ट भएका थिए। Stevens ले उल्लेख गरे कि Timberlake ले जेनेट ज्याक्सनसँगको सुपर बावल घटना र ब्रिटनी स्पीयर्ससँगका खुलासाहरू जस्ता केही विषयहरू परियोजनाबाट हटाइयोस् भन्ने चाहेका थिए।"
-    },
-    {
-      "id": "1411cebc3090d71aca546cd64c7441c881da696d171eb4a46e07dbd3113101ad",
-      "created_at": "2026-12-19T18:15:42.791275+00:00",
-      "category": "entertainment",
-      "headline": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
-      "summary": "“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first time an “Avengers” movie hasn’t earned an “A” rank. In contrast to “Doomsday,” prior entries…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1411cebc3090d71aca546cd64c7441c881da696d171eb4a46e07dbd3113101ad",
-      "source_title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "‘एभेन्जर्स: डूम्सडे’ ले पायो ‘बी’ सिनेमास्कोर, ‘द मार्भल्स’ र ‘एन्ट-म्यान एण्ड द वास्प: क्वान्टोम्यानिया’ सँग बराबरी",
-      "summary_ne": "“एभेन्जर्स: डूम्सडे” ले “बी” सिनेमास्कोर प्राप्त गरेको छ, जससँगै यो “द मार्भल्स”, “इटरनल्स” र “एन्ट-म्यान एण्ड द वास्प: क्वान्टोम्यानिया” जस्तै मार्भलको सबैभन्दा कम स्कोर गर्ने चलचित्र बनेको छ भने पहिलो पटक कुनै “एभेन्जर्स” चलचित्रले “ए” श्रेणी प्राप्त गर्न असफल भएको छ। “डूम्सडे” को विपरीत, यसअघिका चलचित्रहरू...",
-      "hot_since": "2026-12-19T23:00:39.172810+00:00"
     }
   ]
 }

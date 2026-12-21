@@ -1,9 +1,5 @@
 {
   "seen": [
-    "822d6d5344cfd5b5c5b3c330665df2f32bc5d8f5be34a7965d4a7fcd059125a5",
-    "89522b1065d490c791f52f77fc2b569239b555b468093c04a50f48f6a6f86077",
-    "dbefa163226be548a30d941c6a64d24f860c1dd5b2e9ae589ec6950677fc8922",
-    "c079be9c256ccab0cf1d853d943c853df259e098bf1db4a980a7cc831d8712af",
     "76dcca62e18bd7fd9d22b3e24936efc6b3609e17d7429a551039550da3ba54ef",
     "73b5e80cc6e0056ac376723eb04e83e5d139276b618db76c01b33f96971d24c1",
     "6c5a88c6899269d830ea32d0aaa8f7dc0e51c0b9a01c0992f413dce6a74f3e68",
@@ -4999,12 +4995,13 @@
     "e5f8765ed684959f46e51152fb9d6a0878e959325e3f18f24b77cb9cc0c85ccb",
     "75386e6b21d15c31eeb50ebe4282ca1f5b28f1ffc20f39b53cfcc0a37a9d83e7",
     "07551904032323b22f3842b9ca8fdccd2ace2ef3da3e8500fd4d54a5a7ca7518",
-    "d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb"
+    "d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb",
+    "233b9c337a3d5db7751a5fc7b210493031f81d651b4acd8131d450d98faad82c",
+    "f64ce9a333f19b79a4fdfcc3ff5dac456dd0c1f55d8bc22cdcb495f5e9db946a",
+    "695dabb79f6b4b5d9e4695a53686d218d4f245c5f65eb9533722c63948d5ff73",
+    "02b8b0f4930b0733b3b8c876311d003deb09cbfb995ed5deed8b70936d3d8c53"
   ],
   "titles": [
-    "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
-    "Can the Avengers assemble more job opportunities in the UK's film industry?",
-    "In 2026, we asked what TVs were really doing with our data",
     "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
     "Nepal beat Namibia to secure World Cup qualifier berth",
     "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
@@ -5301,13 +5298,16 @@
     "To Anthropic: \"Not a great way for paying back what you learned from others\"",
     "China threatens 'measures' against US laws to restrict AI chip exports",
     "When we look at AI all we see is ourselves",
-    "“The answer is no”: What comes next after Americans voted against data centers?"
+    "“The answer is no”: What comes next after Americans voted against data centers?",
+    "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
+    "Finance Minister Wagle directs reforms at TIA customs within four weeks",
+    "Two of PlayStation's most pre-ordered 2027 games come from Xbox"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 11,
-      "gaming": 11,
-      "nepal": 11,
+      "entertainment": 12,
+      "gaming": 12,
+      "nepal": 12,
       "ai": 1,
       "tech": 9,
       "business": 6,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 110
+    "calls": 111
   }
 }
