@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5ff9b05d30471d3300a37d6ffe20f4052b85f817f2254d553dc54a5fe644a6ce",
     "3a6b7829834b780431f9225320042fcf9bd915d54bdeb7c1a9379f9eae9d9c91",
     "ec92aae319f059b0edbe210514947a3e3e9b5f6d5bfc9e3a6eb8e2b906c99521",
     "72d3f0c26e08ad5a5d202cfc6c2b6444cfd5a3e401430836ad9671247ceaab62",
@@ -4999,10 +4998,10 @@
     "aeb6f128bde20867581af4d668f91dabd8a93ff557345a639e1caa0a893d772f",
     "5685e97eef09b169923c7dd91b70557bc246f9ea3eb0b4e2e927f17abd6bc98e",
     "b9ccceb15a6d9094e80f257a614cf9ce4dc1f8cb475ac0f54dadaa1f203ddef6",
-    "ec72f50c0de598244bfef97dee68f7c1654a18c2adbcbfa136b88e1b4c7b052c"
+    "ec72f50c0de598244bfef97dee68f7c1654a18c2adbcbfa136b88e1b4c7b052c",
+    "8beb6d76e9cfa41a0f6d548976ae1e9a9c226ac6b3a5cee5f8de8952b3832ded"
   ],
   "titles": [
-    "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
     "Mom sues Google, says Gemini urged teen daughter to run away",
     "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -5301,14 +5300,15 @@
     "Why biologists sense an AI reckoning ahead",
     "Ask HN: So, where is all the improvement?",
     "SpaceX Super Heavy Booster Heads to Launch Pad",
-    "Claude sabotaged latest Strata 0.2.35 release"
+    "Claude sabotaged latest Strata 0.2.35 release",
+    "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 18,
       "gaming": 18,
       "nepal": 18,
-      "ai": 13,
+      "ai": 14,
       "tech": 18,
       "business": 6,
       "music": 18,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 177
+    "calls": 178
   }
 }
