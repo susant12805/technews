@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T17:22:42.101546+00:00",
+  "updated": "2026-12-21T17:27:39.369081+00:00",
   "posts": [
+    {
+      "id": "d451c32c28c12e602a5c7cef1cbb03c784cdff25c5612e3dab2416371c23d003",
+      "created_at": "2026-12-21T17:27:39.369081+00:00",
+      "category": "tech",
+      "headline": "Coinbase Customer Identity Verification Data Exposed in Breach",
+      "summary": "Hackers accessed Coinbase customer personal data stored by a third-party identity verification provider. The exposed information includes names, birth dates, and government ID numbers. Coinbase warns that the data could be used for impersonation or convincing phishing messages.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d451c32c28c12e602a5c7cef1cbb03c784cdff25c5612e3dab2416371c23d003",
+      "headline_ne": "कोइन्बेसका ग्राहकको पहिचान प्रमाणीकरण डेटा डेटा उल्लङ्घनमा परेको खुलासा",
+      "summary_ne": "ह्याकरहरूले तेस्रो-पक्षीय पहिचान प्रमाणीकरण प्रदायकद्वारा भण्डारण गरिएका कोइन्बेसका ग्राहकहरूको व्यक्तिगत डेटामा पहुँच प्राप्त गरेका छन्। यसरी बाहिरिएका जानकारीहरूमा नाम, जन्ममिति र सरकारी आईडी नम्बरहरू समावेश छन्। कोइन्बेसले यो डेटा ग्राहकहरूको रूप धारण गर्न वा थप विश्वनीय फिसिङ सन्देशहरू पठाउन प्रयोग हुन सक्ने चेतावनी दिएको छ।",
+      "source_title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8523379bf222734e630c54f653382681564ed771d368ab46524d3d4365ab6246",
       "created_at": "2026-12-21T17:22:42.101546+00:00",
@@ -2413,22 +2429,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-20T09:50:34.087409+00:00"
-    },
-    {
-      "id": "bc50a72f23ca1c14dd8e48a363302bf88cf3ce4b7060099de3ca2b1d7202b695",
-      "created_at": "2026-12-20T09:05:26.427336+00:00",
-      "category": "business",
-      "headline": "I asked an AI bot to make my phone calls. Here's what happened",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bc50a72f23ca1c14dd8e48a363302bf88cf3ce4b7060099de3ca2b1d7202b695",
-      "source_title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मैले एआई बटलाई मेरा फोन कलहरू गर्न लगाएँ। यस्तो भयो",
-      "summary_ne": "लाखौं मानिसहरूका तर्फबाट एआई बटहरूले फोन कल गरिरहेका छन् - तर एउटा चेतावनी पनि आएको छ।"
     }
   ]
 }
