@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T04:01:02.332306+00:00",
+  "updated": "2026-12-21T04:05:29.599032+00:00",
   "posts": [
+    {
+      "id": "60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
+      "created_at": "2026-12-21T04:05:29.599032+00:00",
+      "category": "business",
+      "headline": "Avengers and Dune Crossover Drives Record US Box Office Weekend",
+      "summary": "Avengers: Doomsday and Dune: Part Three combined forces to drive a massive weekend in US and Canada cinema ticket sales. The surge occurred despite poor reviews for the Disney movie.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
+      "headline_ne": "एभेन्जर्स र ड्युनको सहकार्यले अमेरिकी बक्स अफिसमा तोड्यो रेकर्ड",
+      "summary_ne": "एभेन्जर्स: डुम्सडे र ड्युन: पार्ट थ्री मिलेर अमेरिका र क्यानडाको चलचित्र टिकट बिक्रीमा ठूलो सफलता हासिल गरेका छन्। डिजनी चलचित्रको खराब समीक्षा आए पनि यो वृद्धि देखिएको हो।",
+      "source_title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "80b1f8fea3242c344cbac6b1d2cd0e441a8f0b9d63e33410a08fe039e2373272",
       "created_at": "2026-12-21T04:01:02.332306+00:00",
@@ -2449,22 +2465,6 @@
       "hot": false,
       "headline_ne": "‘आर्मागेडन’ भन्दा राम्रो छ ‘डिप इम्प्याक्ट’, ट्युबीमा निःशुल्क हेर्न सकिने",
       "summary_ne": "सन् १९९८ को प्रकोपसम्बन्धी चलचित्र ‘डिप इम्प्याक्ट’ ‘आर्मागेडन’ भन्दा राम्रो चलचित्र हो, यसलाई ट्युबीमा निःशुल्क हेर्नुहोस्।"
-    },
-    {
-      "id": "b3b59a3a6dd45dd389d14583f6d4dbc47089f2fe61eb454603a803de3e821f2e",
-      "created_at": "2026-12-19T09:51:03.894208+00:00",
-      "category": "entertainment",
-      "headline": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-      "summary": "Toho has unveiled a fifth “My Hero Academia” theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief executive producer. The project was unveiled at the “My Hero Academia” Jump Stage at Jump Festa…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
-      "image": "https://variety.com/wp-content/uploads/2026/09/My-Hero-Academia-You-Say-Run.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b3b59a3a6dd45dd389d14583f6d4dbc47089f2fe61eb454603a803de3e821f2e",
-      "source_title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘माई हिरो एकेडेमिया’ को नयाँ चलचित्र घोषणा, सिर्जनाकर्ता कोहेई होरीकोशी मुख्य कार्यकारी निर्माता",
-      "summary_ne": "तोहोले ‘माई हिरो एकेडेमिया’ को पाँचौँ चलचित्र सार्वजनिक गरेको छ। यो सुपरहिरो फ्रान्चाइजीको अन्त्येपछि सेट गरिएको एक मौलिक कथा हो, जसमा मंगा सिर्जनाकर्ता कोहेई होरीकोशी मुख्य कार्यकारी निर्माताको रूपमा रहनेछन्। यो परियोजना जम्प फेस्टाको ‘माई हिरो एकेडेमिया’ जम्प स्टेजमा सार्वजनिक गरिएको हो।"
     }
   ]
 }

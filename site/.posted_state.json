@@ -1,8 +1,5 @@
 {
   "seen": [
-    "87128f0f060eae299a8e8c7e47de7eebd85b4e66fcb7808374d639d5a06f527c",
-    "eeff9df97bf123d80f4b8a3e573d05a96a833f486e390ecf53e4c6f9248add94",
-    "4066a765dda5df282bc5444b9ee0695a4d6452d6cd0f445465ada2a7b7ffbf13",
     "199fe7401103284eca9238a22e9d5f0e20936046529e80295c2dd801917e165f",
     "0d20f141c6b49af01f74fb823da39267bf0ead08d05e869d216a7a9f05ae0844",
     "84c0f1c5bed17988500c405a4a335dab92aaddff7deac7b2f17a281712bee09c",
@@ -4999,10 +4996,12 @@
     "5f8784980462413a5a905ab23ea861f39a70c81e868886d4465724a7c766da16",
     "af3ebdc7f40514c2fa3eb77490cd2a9477f22a7f163674dd0db5e34b3f226271",
     "80b1f8fea3242c344cbac6b1d2cd0e441a8f0b9d63e33410a08fe039e2373272",
-    "1327f64ec70553381afc3f75fbf252e14fa783d344acfd7c177ea1d9959b2027"
+    "1327f64ec70553381afc3f75fbf252e14fa783d344acfd7c177ea1d9959b2027",
+    "60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
+    "60a6b06ae00b2a9f6706136ba6b2118c3ca022df18087d35e6d66a08a29ced9f",
+    "b3aec788e81fc70afde08ac2ea6283af035225533f332ecf53e78ec4d1c48453"
   ],
   "titles": [
-    "A Gold View of the Blue Planet",
     "Foreign Minister Khanal-led team to visit Israel to take stock of attack on Nepali peacekeepers",
     "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
     "7 Biggest Revelations From ‘Timberlake’ Episode 3",
@@ -5301,7 +5300,8 @@
     "Three fires reported in Jhapa within two days",
     "5 Best Detective TV Shows to Binge This Winter",
     "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "We're optimistic about the new Spanish government"
+    "We're optimistic about the new Spanish government",
+    "'Dunesday' helps smash US box office record with $465m weekend"
   ],
   "daily": {
     "2026-12-21": {
@@ -5310,11 +5310,11 @@
       "nepal": 5,
       "ai": 1,
       "tech": 3,
-      "business": 2
+      "business": 3
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 42
+    "calls": 43
   }
 }
