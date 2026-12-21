@@ -1,9 +1,5 @@
 {
   "seen": [
-    "51db50f8f6e08f78c506f5aa07c698e7f82b04bb5d9f56a06f08b20300a0a366",
-    "5c5aa411fb81516be88e9052512f81426f48608a3ba461c4f6821c1288f25de3",
-    "d9f223e22538f7a78e364fc353c6a9cf7a873cbef90c0d25cdc0a20b6f176502",
-    "3d19c4697766cb40ab9f16f2b58dc96af95e0376c2bed2448d4302f7e0685fdf",
     "d84445ff7860f070bd4ab30399b4596a54fbb42610bbbf11377aa3a265a26e7e",
     "9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
     "357fa86dd65488cd9c3f344c54de25f32d87f53f0b2f6523dfaccb9d04aa0d73",
@@ -4999,12 +4995,13 @@
     "3903ba9879385e668be6bda641dcd50b06b0eb0f484604d420f024f4d63d2dfd",
     "d26d0467e655154f9f08e36989e532e83e2a751b6df962cd9723760f9e0492a6",
     "b9f43d55a2cc98666728534ab0b4e3c9003acb3ba503a946f475f9957bb3a238",
-    "9675595e0d83656f6ba46f7b5d997e44c053d306c4a0cf6768c7c367fff61c95"
+    "9675595e0d83656f6ba46f7b5d997e44c053d306c4a0cf6768c7c367fff61c95",
+    "70e54927fe959cf4899d7a0a1e933f601af80d08963c63a71589a5c86cae0ca0",
+    "8fd4b569ac73ea862ec1bffe432b49f5be3a418070d1dbadf2488e0fd23e2645",
+    "7a191a037ba4f34c499cbeb4e73a1b6c262dc560c0f0f11d9a5df57988ae61e5",
+    "a32f8b3e7f211a1fb1dc85744e4218228046428a3bda65c5aa1ba69e65610275"
   ],
   "titles": [
-    "Marvel's Baldur's Gate 3 Alternative Is Basically Free on Steam Right Now",
-    "Ask HN: Google disabled my company's billing mail out of the blue",
-    "Nepal Rastra Bank announces foreign exchange rates for Friday",
     "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
     "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
     "Crypto thefts soar past $9bn to new high, researchers say",
@@ -5301,22 +5298,20 @@
     "‘Dune’ director says ‘there’s no AI in the film’",
     "Six Sex Takes Pleasure Seriously at Her Buenos Aires Homecoming: Review + Setlist",
     "3FS: High Performance Distributed Filesystem",
-    "I got a live feed of everyone's Gemini chat titles"
+    "I got a live feed of everyone's Gemini chat titles",
+    "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
+    "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+    "Madhesh chief minister loses confidence vote, automatically ousted"
   ],
   "daily": {
-    "2026-12-20": {
-      "entertainment": 20,
-      "gaming": 20,
-      "nepal": 20,
-      "music": 12,
-      "tech": 5,
-      "business": 1,
-      "science": 1,
-      "ai": 3
+    "2026-12-21": {
+      "entertainment": 1,
+      "gaming": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-20",
-    "calls": 200
+    "date": "2026-12-21",
+    "calls": 7
   }
 }
