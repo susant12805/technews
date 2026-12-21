@@ -1,12 +1,5 @@
 {
   "seen": [
-    "56e91ca4e194aadda8c7d812bc88ae1b1d8ffb7053f1e50084c517fb2b3bde93",
-    "c96a6662a947822ad8847491c6c1f39f1d63166d91c38a1202b720ecf66e4750",
-    "f1318df539535fd6bfd3d43e7bec6eb55dfdceda2c6a92fff357c7c2471f0e3b",
-    "d2485eae04616677770f4a2cab2cb5c3d089dde602663aff464978776a637dbf",
-    "3f5b74d283ec60a82e7108980018f6ead85f8820b44ed6f7a1ef25de7fb8a92e",
-    "d44ee207c5415fbe8a6ba26dfcf86c701de4bc8624d5930f15ccfe82df7f561d",
-    "174cf03951e4027d731d9691a9e80f5ce2d2abe85c2426577a8d21c5ee7d962c",
     "f853f06a2fedf49332ac2cc253a8caacfdfbb2e77e76b3b4983a08bb0defc956",
     "2175e41c00fcc2f736c1eaf9c1e8e33de4df505fd2a6fb86cc90ba0a5642b333",
     "1adfa5a2543ec9437229aa1ddce96061c08309f549966809883f56595892e957",
@@ -4999,12 +4992,16 @@
     "b9d5c67d973ce1ff3fb4fd3464c871145a10ffb78f998f0433251b786303f9ba",
     "475b3b68d05e3a9e05fc517cc73ace8013482f9047393b72921f153986617e66",
     "6907129f9106a04347ad156093129cd90585a8464279149681809f00b2fd3aa6",
-    "d178610147f9e11825865edc68c03fa2ec4d94ee1761b656a96e0fc314b26ec3"
+    "d178610147f9e11825865edc68c03fa2ec4d94ee1761b656a96e0fc314b26ec3",
+    "b9967894cda18285705b6994fe2024c129d77ca01d76148f0fae101ca6380cc2",
+    "6297f61e9566a5e52eda579f5a4dc25051a02174c97bae7f9ce4c4ee4f2d64eb",
+    "db02062e1dd41a5f3106501107e94cf04832336e57ac3c00ff43ad1c56e61535",
+    "b0d28320c789f6dcbafb2122e6c4a3913cc105cfe25778d770660806238a082c",
+    "1f6b603fe409e3474a414e8fe1c29c7fcfc5fc43e11a61f605eb6d2da61d368c",
+    "191a4bc489d1c66eead97f3ae2330186f5dfb6e4f9fb7ea328571507a2abeb45",
+    "e41a5631e8ee2b0ca0239f87bb415d91c57d301a40f547aad7361a37e1c1a078"
   ],
   "titles": [
-    "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts",
-    "Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’",
-    "A new kind of force has been directly measured for the first time",
     "The 5 sci-fi shows we loved most in 2026, including a hidden Australian gem",
     "Nepal defeat Namibia by eight runs",
     "Streaming Ratings: ‘The Hunting Wives’ Gets Back on Top",
@@ -5301,13 +5298,16 @@
     "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
     "A 70-year-old idea may make cold fusion possible within the next decade",
     "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "Adrian Tchaikovsky chooses his favourite science-fiction novel"
+    "Adrian Tchaikovsky chooses his favourite science-fiction novel",
+    "Arrest warrant issued against NC leader Umesh Shrestha",
+    "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
+    "Tina Daheley named as new BBC Breakfast host"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 10,
-      "gaming": 10,
-      "nepal": 10,
+      "entertainment": 11,
+      "gaming": 11,
+      "nepal": 11,
       "ai": 1,
       "tech": 6,
       "business": 5,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 100
+    "calls": 101
   }
 }
