@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7831f720c391f1e50f04b09f74f66c560456401ad53da64b95b68b9f9be21cea",
-    "b93f9eeb5bbc17f718288b8428613352bffd42871438ff21f65961be73de0aee",
-    "173ca72e92694fe732e1aea51c148e5300efef2771a16116977f73e5a3f49482",
     "0a123112d543b26d25429f81cc5f74f7af5551fc369ab5832e866c7bf49cae48",
     "86e562d96820865018b656a47c39ba32d9d4d4d572334c4f968dae7db3613bb8",
     "c7820b9ae75515198a1ccb16166a0cd2c09d971f88234133a244ed6bea4ca19b",
@@ -4999,12 +4996,12 @@
     "ff35e41a9061f7bea10b9211ac3ee56cbe871bf87d64cfc80d4a7aaeb53fa7d0",
     "eabf675e5c3fb4297aa0493cf665348119bacde31a47d15b93eb9b7b2856c82d",
     "7eac0dec2d2fc9927e714ef7354ce6fe0e2d2f7d9c87f358ecc8ba9d3715b085",
-    "32597749e512183717a5d029f057281edafe07b385849e7bff540ef4d7f9590e"
+    "32597749e512183717a5d029f057281edafe07b385849e7bff540ef4d7f9590e",
+    "330def6cec5a330b5f472c23221c49fd411ead6975061d3b18236525defef57e",
+    "71c4d2ab5f220300bb3fd6c0c87553f49c4eeab55cc9a284a887ac08820cdba6",
+    "e47fe61e9c54b681abfffdb8bc44a9acdda1a3b353b01c9365bfc0d3306dc8b4"
   ],
   "titles": [
-    "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-    "US-approved nerve stimulator may not actually help children with ADHD",
     "Protest outside Israeli Embassy over Nepali peacekeepers’ deaths",
     "Aaron Taylor-Johnson Learned To “Walk On All Fours” For ‘Werwulf’, “Didn’t Speak A Single Word” For Six Weeks",
     "6 Years Later, Joe Manganiello’s Dark Superhero Movie Still Feels Ahead of Its Time",
@@ -5301,7 +5298,10 @@
     "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
     "Minister Mehta calls for greater focus on preventive healthcare",
     "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
-    "Kevin Jonas Serenaded Wife Danielle on Their Anniversary During Jonas Brothers Gig: ‘Seventeen Years and an Eternity Together’"
+    "Kevin Jonas Serenaded Wife Danielle on Their Anniversary During Jonas Brothers Gig: ‘Seventeen Years and an Eternity Together’",
+    "Instinct is the first AI agent given access to Amazon listings",
+    "Artists From Paul McCartney to KATSEYE Donated Items for 2027 MusiCares Charity Relief Auction: How to Bid",
+    "Stevie Wonder Wraps ‘Songs in the Key of Life’ Tour in Los Angeles … And He’s Still Wondrous"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,9 +5309,9 @@
       "gaming": 13,
       "nepal": 13,
       "ai": 1,
-      "tech": 9,
+      "tech": 10,
       "business": 6,
-      "music": 3,
+      "music": 5,
       "science": 3
     }
   },
