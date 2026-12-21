@@ -1,6 +1,5 @@
 {
   "seen": [
-    "00376fe7f7d1e42e5089fe6b3f578fd6cfec90db6580f404c85fe0dde7435072",
     "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
     "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
     "3c957b4b80ed4b88dd491c792aa772bebd8ddc9845430eb9155cd29d81026ab0",
@@ -4999,10 +4998,10 @@
     "3ee0bc20ffb920da4aa4b04c25192d7fc722cd7d137ba8bd8327e3fbafa089fe",
     "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
     "96e6b3f9c1a141431205a4a733aac91138e6bc11d14ae9adb6d60be4ec434084",
-    "82f0f699d119b24ad32e8611e4a41a3e0c58ecabe96aea8d799f3e5571543d23"
+    "82f0f699d119b24ad32e8611e4a41a3e0c58ecabe96aea8d799f3e5571543d23",
+    "5a897c624745392118bd01949cf6611725b24bee3f13336108d9d313d3306793"
   ],
   "titles": [
-    "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
     "Lies, Damned Lies, and AI Benchmarks",
     "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction",
     "Indian External Affairs Minister Jaishankar condoles Mahantha Thakur’s death",
@@ -5301,14 +5300,15 @@
     "Introducing OpenAI Voyager",
     "GPT-Ada helps physicists make progress on decades-old problems",
     "The next generation of game development",
-    "Gavin Adcock Sets Dec. 30 Grand Opening For Adcock’s Honky Tonk in Downtown Nashville: ‘This Place Means A Lot To So Many People’"
+    "Gavin Adcock Sets Dec. 30 Grand Opening For Adcock’s Honky Tonk in Downtown Nashville: ‘This Place Means A Lot To So Many People’",
+    "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 13,
       "gaming": 13,
       "nepal": 13,
-      "ai": 4,
+      "ai": 5,
       "tech": 10,
       "business": 6,
       "music": 6,
