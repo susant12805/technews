@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T14:05:30.541192+00:00",
+  "updated": "2026-12-21T14:10:35.299940+00:00",
   "posts": [
+    {
+      "id": "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
+      "created_at": "2026-12-21T14:10:35.299940+00:00",
+      "category": "ai",
+      "headline": "OpenAI Builds Two Games Using GPT-Ada in Two Weeks",
+      "summary": "OpenAI utilized GPT-Ada to develop two games over a two-week period. The projects included adapting CRITTERZ with filmmakers and creating Bite Size Town completely from scratch.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/next-generation-game-development",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
+      "headline_ne": "ओपनएआईले दुई सातामा जीपीटी-एडा प्रयोग गरी दुई खेलहरू निर्माण गर्‍यो",
+      "summary_ne": "ओपनएआईले दुई साताको अवधिमा दुईवटा खेलहरू विकास गर्न जीपीटी-एडाको प्रयोग गर्‍यो। यी परियोजनाहरूमा चलचित्र निर्माताहरूसँग सहकार्य गरी 'क्रिटर्ज' लाई परिमार्जन गर्नु र शून्यबाट 'बाइट साइज टाउन' निर्माण गर्नु समावेश थियो।",
+      "source_title": "The next generation of game development",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
       "created_at": "2026-12-21T14:05:30.541192+00:00",
@@ -2452,22 +2468,6 @@
       "hot_since": "2026-12-19T22:30:40.089635+00:00",
       "headline_ne": "नक्कली जागिरको अन्तर्वार्ताबाट सुरक्षा उल्लङ्घन भएपछि १पासवर्डले लिनक्स उपकरणहरू प्रयोग बन्द गर्ने",
       "summary_ne": "१पासवर्ड (1Password) ले कर्पोरेट नेटवर्कमा सुरक्षा उल्लङ्घनको घटना घटेपछि आफ्ना कर्मचारीहरूका लागि लिनक्स (Linux) उपकरणहरूको प्रयोग बन्द गर्ने निर्णय गरेको छ। एक नक्कली जागिरको अन्तर्वार्ताका कारण उक्त सुरक्षा कमजोरी सिर्जना भएको थियो।"
-    },
-    {
-      "id": "cbdc37b60309a36491b0265777d20bc0ec2cf01ca72b6be6a38766ff16e31678",
-      "created_at": "2026-12-19T21:50:29.623250+00:00",
-      "category": "music",
-      "headline": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
-      "summary": "The singer-songwriter scored her first solo Grammy nod for best R&B album for When the City Sleeps .",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cbdc37b60309a36491b0265777d20bc0ec2cf01ca72b6be6a38766ff16e31678",
-      "source_title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "आफ्नो छुट्टै बाटो बनाउनुअघि Алек्स इस्लीले पारिवारिक विरासत र ३ वर्षको उमेरमा मारिया केरीको ‘भिजन अफ लभ’ गाएको क्षण सम्झिए",
-      "summary_ne": "गायक-गीतकारले 'ह्वेर द सिटी स्लिप्स' एल्बमका लागि उत्कृष्ट आर एन्ड बी एल्बम तर्फ आफ्नो पहिलो एकल ग्रमी मनोनयन प्राप्त गरेकी छिन्।"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "seen": [
-    "c7820b9ae75515198a1ccb16166a0cd2c09d971f88234133a244ed6bea4ca19b",
-    "48ba03ee7d10bae5d8676feab21110806ed256d95fa52dcc0f0920b8b10e57d9",
     "2d9bb7714bb523064a133b34060856200de55c3724d69b8d7eeeacb6bd66a985",
     "a2c4f8d12d11ba7d1c09881a56b968d72cb49e57850fe67b839206b67aa93438",
     "00376fe7f7d1e42e5089fe6b3f578fd6cfec90db6580f404c85fe0dde7435072",
@@ -4999,10 +4997,11 @@
     "71c4d2ab5f220300bb3fd6c0c87553f49c4eeab55cc9a284a887ac08820cdba6",
     "e47fe61e9c54b681abfffdb8bc44a9acdda1a3b353b01c9365bfc0d3306dc8b4",
     "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
-    "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3"
+    "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+    "3ee0bc20ffb920da4aa4b04c25192d7fc722cd7d137ba8bd8327e3fbafa089fe",
+    "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2"
   ],
   "titles": [
-    "6 Years Later, Joe Manganiello’s Dark Superhero Movie Still Feels Ahead of Its Time",
     "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary",
     "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
     "Lies, Damned Lies, and AI Benchmarks",
@@ -5301,14 +5300,15 @@
     "Artists From Paul McCartney to KATSEYE Donated Items for 2027 MusiCares Charity Relief Auction: How to Bid",
     "Stevie Wonder Wraps ‘Songs in the Key of Life’ Tour in Los Angeles … And He’s Still Wondrous",
     "Introducing OpenAI Voyager",
-    "GPT-Ada helps physicists make progress on decades-old problems"
+    "GPT-Ada helps physicists make progress on decades-old problems",
+    "The next generation of game development"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 13,
       "gaming": 13,
       "nepal": 13,
-      "ai": 3,
+      "ai": 4,
       "tech": 10,
       "business": 6,
       "music": 5,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 126
+    "calls": 127
   }
 }
