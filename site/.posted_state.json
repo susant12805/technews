@@ -1,7 +1,5 @@
 {
   "seen": [
-    "f853f06a2fedf49332ac2cc253a8caacfdfbb2e77e76b3b4983a08bb0defc956",
-    "2175e41c00fcc2f736c1eaf9c1e8e33de4df505fd2a6fb86cc90ba0a5642b333",
     "1adfa5a2543ec9437229aa1ddce96061c08309f549966809883f56595892e957",
     "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930",
     "aa7fb4a0a52b9af47a3c11cc2b7fe73854beb12c1aac75c0561ae6fa24d1d930",
@@ -4999,11 +4997,11 @@
     "b0d28320c789f6dcbafb2122e6c4a3913cc105cfe25778d770660806238a082c",
     "1f6b603fe409e3474a414e8fe1c29c7fcfc5fc43e11a61f605eb6d2da61d368c",
     "191a4bc489d1c66eead97f3ae2330186f5dfb6e4f9fb7ea328571507a2abeb45",
-    "e41a5631e8ee2b0ca0239f87bb415d91c57d301a40f547aad7361a37e1c1a078"
+    "e41a5631e8ee2b0ca0239f87bb415d91c57d301a40f547aad7361a37e1c1a078",
+    "965b4a0a426fcd683ea834b5df5d82f2cb2554ec2c05f2a6ad28cad2a54450a3",
+    "6055157d4cefa543bd6b4f30a68be2874de6ded2e2a99ed519fe9bd949e47b74"
   ],
   "titles": [
-    "The 5 sci-fi shows we loved most in 2026, including a hidden Australian gem",
-    "Nepal defeat Namibia by eight runs",
     "Streaming Ratings: ‘The Hunting Wives’ Gets Back on Top",
     "When to Take a Bathroom Break During 'Dune: Part Three'",
     "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
@@ -5301,7 +5299,9 @@
     "Adrian Tchaikovsky chooses his favourite science-fiction novel",
     "Arrest warrant issued against NC leader Umesh Shrestha",
     "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
-    "Tina Daheley named as new BBC Breakfast host"
+    "Tina Daheley named as new BBC Breakfast host",
+    "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+    "China threatens 'measures' against US laws to restrict AI chip exports"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,14 +5309,14 @@
       "gaming": 11,
       "nepal": 11,
       "ai": 1,
-      "tech": 6,
-      "business": 5,
+      "tech": 7,
+      "business": 6,
       "music": 1,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 104
+    "calls": 105
   }
 }

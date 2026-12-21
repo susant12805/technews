@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-21T11:05:37.015982+00:00",
+  "updated": "2026-12-21T11:30:39.261687+00:00",
   "posts": [
+    {
+      "id": "6055157d4cefa543bd6b4f30a68be2874de6ded2e2a99ed519fe9bd949e47b74",
+      "created_at": "2026-12-21T11:30:39.261687+00:00",
+      "category": "business",
+      "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "summary": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6055157d4cefa543bd6b4f30a68be2874de6ded2e2a99ed519fe9bd949e47b74",
+      "source_title": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "965b4a0a426fcd683ea834b5df5d82f2cb2554ec2c05f2a6ad28cad2a54450a3",
+      "created_at": "2026-12-21T11:30:39.256093+00:00",
+      "category": "tech",
+      "headline": "Arthur Mensch Criticizes Anthropic Over AI Training Methods",
+      "summary": "Arthur Mensch has criticized Anthropic, suggesting that the company is not properly repaying what it learned from others. The remark was shared on social media and discussed on Hacker News.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=965b4a0a426fcd683ea834b5df5d82f2cb2554ec2c05f2a6ad28cad2a54450a3",
+      "headline_ne": "आर्थर मेन्चले एन्थ्रोपिकको एआई प्रशिक्षण विधिको आलोचना गरे",
+      "summary_ne": "आर्थर मेन्चले एन्थ्रोपिकको आलोचना गर्दै कम्पनीले अरूबाट सिकेको कुराको सही तरिकाले बदला नदिएको बताएका छन्। यो टिप्पणी सामाजिक सञ्जालमा साझा गरिएको थियो र ह्याकर न्युजमा यसको चर्चा गरिएको थियो।",
+      "source_title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T11:30:39.256093+00:00"
+    },
     {
       "id": "191a4bc489d1c66eead97f3ae2330186f5dfb6e4f9fb7ea328571507a2abeb45",
       "created_at": "2026-12-21T11:05:37.015982+00:00",
@@ -2447,39 +2478,6 @@
       "source_title": "Minister Mehta inspects GP Koirala Hospital",
       "trend": 2,
       "hot": false
-    },
-    {
-      "id": "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
-      "created_at": "2026-12-19T17:25:43.958462+00:00",
-      "category": "tech",
-      "headline": "Former Employees Claim OpenAI and Anthropic Prioritized Winning Over Safety",
-      "summary": "Former employees state that artificial intelligence companies OpenAI and Anthropic prioritized winning over safety. The report highlights concerns regarding the development practices of major AI firms.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
-      "headline_ne": "ओपनएआई र एन्थ्रोपिकले सुरक्षाभन्दा जितलाई प्राथमिकता दिएको पूर्वकर्मचारीहरूको दाबी",
-      "summary_ne": "पूर्वकर्मचारीहरूका अनुसार कृत्रिम बौद्धिकता कम्पनीहरू ओपनएआई र एन्थ्रोपिकले सुरक्षाभन्दा जितलाई प्राथमिकता दिएका थिए। यो रिपोर्टले प्रमुख एआई फर्महरूको विकास अभ्यासहरूमाथि चिन्ता व्यक्त गरेको छ।",
-      "source_title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "trend": 6,
-      "hot": true,
-      "hot_since": "2026-12-19T17:25:43.958462+00:00"
-    },
-    {
-      "id": "af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
-      "created_at": "2026-12-19T17:15:58.631148+00:00",
-      "category": "music",
-      "headline": "Lawsuit Alleges Lizzo Copied Big Freedia's Song",
-      "summary": "The singer took the hook, melody and lyrics for \"New Mistakes\" from a signature song by the New Orleans bounce artist, the lawsuit claims. Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice Travis Bland",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/big-freedia-sues-lizzo/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Big-Freedia-and-Lizzo-scaled.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=af5974dee7cfe547e97aa426b0c9b45a13ec43805b1e49a30df74231d305d024",
-      "source_title": "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "लिजोमाथि बिग फ्रीडियाको गीत चोरी गरेको आरोपमा मुद्दा दायर",
-      "summary_ne": "न्यु अर्लिन्सका बाउन्स कलाकारको चर्चित गीतबाट 'न्यु मिस्टेकस्' (New Mistakes) को हुक, मेलोडी र शब्दहरू चोरेको दाबी गर्दै ती गायिकाविरुद्ध मुद्दा दायर गरिएको छ। ट्राभिस ब्लान्डका अनुसार मुद्दामा लिजोले बिग फ्रीडियाको सङ्गीत र स्वर नक्कल गरेको आरोप लगाइएको छ।"
     }
   ]
 }
