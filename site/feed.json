@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T18:17:48.613997+00:00",
+  "updated": "2026-12-21T19:03:03.797600+00:00",
   "posts": [
+    {
+      "id": "48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0",
+      "created_at": "2026-12-21T19:03:03.797600+00:00",
+      "category": "tech",
+      "headline": "Anthropic Launches New Models Amid Controversial AI Research Restrictions",
+      "summary": "Anthropic has introduced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, aimed at everyday coding and professional work. Prior to the release, the company announced it is blocking its models from assisting with additional forms of AI research.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0",
+      "headline_ne": "एन्थ्रोपिकले विवादास्पद एआई अनुसन्धान प्रतिबन्धबीच नयाँ मोडलहरू सार्वजनिक गर्‍यो",
+      "summary_ne": "एन्थ्रोपिकले दैनिक कोडिङ र व्यावसायिक कामको लागि लक्षित गर्दै क्लाउड ओपस ५.६ र क्लाउड सनेट ५.६ नामक दुई नयाँ मोडलहरू ल्याएको छ। यो सार्वजनिक हुनुभन्दा केही दिन अघि कम्पनीले आफ्ना मोडलहरूलाई थप प्रकारका एआई अनुसन्धानमा सहयोग गर्नबाट रोक लगाउने घोषणा गरेको थियो।",
+      "source_title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d750636f42c297e10119e297d443830907578f43ed7d787685ae02aabec3af1f",
       "created_at": "2026-12-21T18:17:48.613997+00:00",
@@ -2415,23 +2431,6 @@
       "hot_since": "2026-12-20T12:15:43.262883+00:00",
       "headline_ne": "‘ड्युन’ को अडिसन दिनुअघि जेन्डायाले डेनिस भिल्लनेभलाई ‘युफोरिया’ को एक एपिसोड पठाएकी थिइन्",
       "summary_ne": "आज जेन्डाया जेन जी की प्रमुख अग्रणी अभिनेत्रीहरूमध्ये एक हुन्। तर, डेनिस भिल्लनेभको पहिलो 'ड्युन' चलचित्रका लागि अडिसन दिने बेला उनलाई अझै पनि डिज्नीको स्टारकै रूपमा हेरिने गरिन्थ्यो, जसले परिपक्व भूमिकामा सफलता हात पार्न बाँकी थियो। सौभाग्यवश, एचबीओको 'युफोरिया' ले उनलाई यो पहिचान बदल्न मद्दत गर्‍यो।"
-    },
-    {
-      "id": "5b91049cc15acddc7ef8b36f695193fc4bc497698d0ad194c4870da06f02c206",
-      "created_at": "2026-12-20T12:15:43.260932+00:00",
-      "category": "gaming",
-      "headline": "Denis Villeneuve's Dune: Part Three Makes Major Changes to Messiah",
-      "summary": "Denis Villeneuve's upcoming Dune: Part Three adapts Frank Herbert's Dune Messiah with significant changes. The film introduces major alterations to the source material, including Chani's rebellion and a worm heist.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/dune-part-three-changes-dune-messiah/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/dun3-t2-0007.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5b91049cc15acddc7ef8b36f695193fc4bc497698d0ad194c4870da06f02c206",
-      "headline_ne": "डनको तेस्रो चलचित्रले मूल पुस्तकमा ठूला परिवर्तन गर्ने",
-      "summary_ne": "डेनिस भिल्लेनेभको आगामी चलचित्र डनः पार्ट थ्री ले फ्रेस हर्बर्टको डन मेसियामा महत्त्वपूर्ण परिवर्तनहरू गर्दैछ। चलचित्रले चानीको विद्रोह र वर्म हाइस्टसहितका कथावस्तुमा ठूला फेरबदलहरू ल्याएको छ।",
-      "source_title": "5 Biggest Changes the Denis Villeneuve Sci-Fi Sequel Makes to Dune Messiah",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-20T12:15:43.260932+00:00"
     }
   ]
 }

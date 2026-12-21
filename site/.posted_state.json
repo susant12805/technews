@@ -1,6 +1,5 @@
 {
   "seen": [
-    "832660188153288c1efe683e8bbdd6540923cf635bd5b84ace34adab3f0bccce",
     "dbea3f36c6bf1c428aabcc5654bf9449e778ee210d46d5dafe502d09a311cc04",
     "c3f491c45d5181f47a29e8813b8a0ce3a9586aa35afb46051085c37ab220bfac",
     "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
@@ -4999,10 +4998,10 @@
     "85a50d8fc4446eacb0f4d11eb5c096aa5911438a7686542c4b248ef16ef27e2e",
     "062cac4cb7e1f7570f8ae4b9c3adfb565c52264a28604dc9d51a4d3b6ca53385",
     "e5770c67c646f73e4138ffb0e14313bd9fe3328249a7952ad9d281e851494b36",
-    "cbf7e86777c9e49180f758051e77485f241381effe73d418387d3a5b7df77867"
+    "cbf7e86777c9e49180f758051e77485f241381effe73d418387d3a5b7df77867",
+    "48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0"
   ],
   "titles": [
-    "Shakira Reflects on Launching Her Barefoot Foundation at 18: ‘It Became a Passion Project’",
     "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
     "Dozens of ICE critics may be unmasked as judge declines to block data demands",
     "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -5301,7 +5300,8 @@
     "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
     "Smashing Pumpkins to Play Dick Clark’s New Year’s Rockin’ Eve with My Chemical Romance Guitarist",
     "How Umesh Shrestha came under scrutiny in the Inam Sapkota case",
-    "Another AI employee leaves Google over frontier pacing concerns"
+    "Another AI employee leaves Google over frontier pacing concerns",
+    "Anthropic debuts new models with controversial restrictions on AI research"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,7 +5309,7 @@
       "gaming": 17,
       "nepal": 17,
       "ai": 11,
-      "tech": 15,
+      "tech": 16,
       "business": 6,
       "music": 17,
       "science": 8
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 166
+    "calls": 167
   }
 }
