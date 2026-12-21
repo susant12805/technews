@@ -1,7 +1,5 @@
 {
   "seen": [
-    "43af0f420fb86a84c962f0523cd496d10139d9678d5cdb6931003545eca651bb",
-    "e5f2440055eca3d203efbaeab701c9a4f1258609be3abbf19b4218b6b67773e5",
     "d142ba46dbc32f011e603b403d960937cb815756f1dc88e24fd516a814f8b1c8",
     "d2cae9670a2258aabd65e0cc8af1d4682ad55f02b472cd116a053cd690d44c39",
     "8cff414047f5d96e48d6ea8b62aa39b72eea30085d71494f0f2c8f299ef3640a",
@@ -4999,10 +4997,11 @@
     "bad74d8359e6338c0190480239a4ec70b4a49cf5f682cfa89a9736b43fcab4a3",
     "dc2b0a988cae9d4493f137e17356f670ad22831a935f0183164397a81d94fc0c",
     "8e9a121d2cb8f843fad9344e22cbdb041bffd8a49f85632f202474b6377b7f28",
-    "8befefa1a9ffdf4de1841ecca50c9896ce9ef293efaf95685c96b8d518c93a12"
+    "8befefa1a9ffdf4de1841ecca50c9896ce9ef293efaf95685c96b8d518c93a12",
+    "b3a734d713cbecb9a1dfb445b0d4c813fc9fa7c3130c44c380279ce0ae9938ff",
+    "6670cd05b5c910975ff82523f3232244ae5d43670ea2a5fea554983d5fd99a91"
   ],
   "titles": [
-    "EIC: Earth Science Technology Office",
     "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
     "Partly cloudy conditions expected in three provinces",
     "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
@@ -5301,11 +5300,12 @@
     "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
     "Bagmati Provincial Assembly meeting postponed until further notice",
     "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-    "NASA Awards Contracts to Expand Moon Base Development"
+    "NASA Awards Contracts to Expand Moon Base Development",
+    "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 20,
+      "entertainment": 21,
       "gaming": 20,
       "nepal": 20,
       "ai": 16,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 199
+    "calls": 200
   }
 }
