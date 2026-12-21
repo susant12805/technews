@@ -45,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=cf9de32379f28da7568acaa898de530a8ca332943ead33eed6be3ee49c0e9ecb",
       "source_title": "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "द वेटेसेसका क्रिस बटलरको दाबी: ग्वेन स्टेफनीले ‘क्रिसमस र्यापिङ’ चोरी गरिन्",
+      "summary_ne": "कलाकारहरू हाल स्टेफनीको 'शेक द स्नो ग्लोब' लाई लिएर समझदारीको प्रयासमा जुटेका छन्।"
     },
     {
       "id": "9d004fe6cb0a3958e0f70416781b00eb27c5fa1f69b8fcfb7615af8f8cc6d670",
@@ -90,8 +92,9 @@
       "headline_ne": "चिपसम्बन्धी चिन्ताबीच अमेरिकी कांग्रेसद्वारा निर्यात नियन्त्रण कानुन पारित",
       "summary_ne": "चीनसँगको चिप प्रविधि प्रतिस्पर्धामा अमेरिकाले आफ्नो अग्रता कायम राख्ने विषयमा सांसदहरूमा बढ्दो चिन्ताबीच अमेरिकी कांग्रेसले निर्यात नियन्त्रणसम्बन्धी कानुन पारित गरेको छ।",
       "source_title": "US Congress passes export control legislation in wake of Nvidia scandal",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T22:10:27.535107+00:00"
     },
     {
       "id": "66b63f25964e89ff2227512ec954d44443833a7606ac0bf134b80eab42616912",
