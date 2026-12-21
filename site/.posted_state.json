@@ -1,8 +1,5 @@
 {
   "seen": [
-    "685192ff228bd6a738faf52cd10c2dac6ff0ac36cb696fad5759e96e9ffd28df",
-    "e69e09f1a8003d8905abf903d2328b5616a0bf7b5660d46701a6098d61321b0e",
-    "0caa7e86e9bf10eb9b03c517af051cd83e37b08b676375041bd2d6825999eee7",
     "7e5653f967af80714de70525fd4333879e04a2327629cfd28b529681882ecf4e",
     "f507dd8766dd5dc28a58dd3ba5f2ed4999b5240e59ed87f559f6c92778211b80",
     "6f74fac6791e33bd98753e355624b5e0d09ba5d4e3f9c975dd167fc91563265c",
@@ -4999,10 +4996,12 @@
     "6bd8d134b36516b1a81282bddc5e483ccebfda095530982f9dac6a8313fab80e",
     "90cd00d8154e378b30d675185790a5280aea6c980dbfe3d29d935b1be8021f14",
     "c8068779d253e3f5c591677c5e449265e0a5e06b945b106fc0f558808e2a9b28",
-    "bb9753572b722e640dbc0fffeefebaee379ecdf4cd0e1872759f81d8ed486c64"
+    "bb9753572b722e640dbc0fffeefebaee379ecdf4cd0e1872759f81d8ed486c64",
+    "3fc99634c5c67d06b0521e585d238ea15148d279da2b97fb34ae826121c267c9",
+    "75d5d63c041b7053bfa96b02b42d757cb17c13e32b511674b87751714aa25120",
+    "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf"
   ],
   "titles": [
-    "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
     "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
     "Bangladeshi parliamentary delegation pays courtesy call on Speaker Aryal",
     "‘Emily In Paris’ Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report",
@@ -5301,7 +5300,8 @@
     "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
     "Robots build solar farms as US solar power growth faces labor shortage",
     "NEPSE declines 10.14 points to close at 2,561.23",
-    "Microsoft boss calls out 'ever-increasing tax' created by new AI models"
+    "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "Google Antigravity on Android and iOS"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,7 +5309,7 @@
       "gaming": 19,
       "nepal": 19,
       "ai": 14,
-      "tech": 19,
+      "tech": 20,
       "business": 7,
       "music": 19,
       "science": 9
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 183
+    "calls": 184
   }
 }

@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T20:52:59.131035+00:00",
+  "updated": "2026-12-21T21:02:58.447208+00:00",
   "posts": [
+    {
+      "id": "3fc99634c5c67d06b0521e585d238ea15148d279da2b97fb34ae826121c267c9",
+      "created_at": "2026-12-21T21:02:58.447208+00:00",
+      "category": "tech",
+      "headline": "Google Launches Antigravity for Android and iOS",
+      "summary": "Google has released Antigravity for mobile devices on both Android and iOS platforms. The release was announced via the Google Antigravity official blog.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://antigravity.google/blog/antigravity-mobile/",
+      "image": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3fc99634c5c67d06b0521e585d238ea15148d279da2b97fb34ae826121c267c9",
+      "headline_ne": "गुगलले एन्ड्रोइड र आईओएसका लागि एन्टिग्राभिटी सार्वजनिक गर्‍यो",
+      "summary_ne": "गुगलले एन्ड्रोइड र आईओएस दुवै प्लेटफर्मका मोबाइल उपकरणहरूका लागि एन्टिग्राभिटी सार्वजनिक गरेको छ। यसको घोषणा गुगल एन्टिग्राभिटीको आधिकारिक ब्लग मार्फत गरिएको हो।",
+      "source_title": "Google Antigravity on Android and iOS",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-21T21:02:58.447208+00:00"
+    },
     {
       "id": "c8068779d253e3f5c591677c5e449265e0a5e06b945b106fc0f558808e2a9b28",
       "created_at": "2026-12-21T20:52:59.131035+00:00",
@@ -186,8 +203,9 @@
       "headline_ne": "एन्थ्रोपिकले ३डी क्षमताहरू परिमार्जन गरिएका नयाँ सोनेट र ओपस मोडलहरू सार्वजनिक गर्‍यो",
       "summary_ne": "एन्थ्रोपिकले परिमार्जन गरिएका ३डी क्षमताहरूसहित नयाँ सोनेट र ओपस मोडलहरू सार्वजनिक गरेको छ। दुवै मोडलको मूल्य भने परिवर्तन नहुने भएको छ।",
       "source_title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "trend": 0,
-      "hot": false
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-21T21:00:39.721410+00:00"
     },
     {
       "id": "53b08384a685b2ed672278919fb80c6d0fbb2dfb64c64593cbc305acde4abeee",
@@ -413,10 +431,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
       "post_url": "https://tech.susantgyawali.com.np/?slug=8523379bf222734e630c54f653382681564ed771d368ab46524d3d4365ab6246",
       "source_title": "Earendil releases Pi Roam, an open-source agentic operating system",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "इरेन्डिलले खुला स्रोतको एजेन्टिक अपरेटिङ सिस्टम 'पाई रोम' सार्वजनिक गर्यो",
-      "summary_ne": "कोडिङ हार्नेस 'पाई' का निर्माता इरेन्डिलले २ करोड ५० लाख डलर बीज फन्डिङ जुटाएको छ र खुला स्रोतको एजेन्टिक अपरेटिङ सिस्टम 'पाई रोम' सार्वजनिक गरेको छ।"
+      "summary_ne": "कोडिङ हार्नेस 'पाई' का निर्माता इरेन्डिलले २ करोड ५० लाख डलर बीज फन्डिङ जुटाएको छ र खुला स्रोतको एजेन्टिक अपरेटिङ सिस्टम 'पाई रोम' सार्वजनिक गरेको छ।",
+      "hot_since": "2026-12-21T21:00:39.721410+00:00"
     },
     {
       "id": "371080873bd4912643711297c683b2bd20c976489401c56ce2a08e6388f5cfe5",
@@ -2414,23 +2433,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-20T17:05:28.975654+00:00"
-    },
-    {
-      "id": "e31198c1f048eeac30e9683c39c33c057fb6b1480c8e8a1bb250133322703716",
-      "created_at": "2026-12-20T16:15:30.527210+00:00",
-      "category": "ai",
-      "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e31198c1f048eeac30e9683c39c33c057fb6b1480c8e8a1bb250133322703716",
-      "source_title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "a16z का मार्टिन क्यासाडो एआईमा यति धेरै सफल भएका छन् कि उनी आफ्नै ‘वेस्टवर्ल्ड’ निर्माण गर्दैछन्",
-      "summary_ne": "मार्टिन क्यासाडो एआईमा यति धेरै होमिएका छन् कि उनले 'वेस्टवर्ल्ड'बाट प्रेरित भएर एउटा निरन्तर रहने संसार निर्माण गरिरहेका छन्। उनले आफ्नो घर ग्रोकबटको जिम्मा लगाएका छन् र यसलाई 'वियर्ड साइन्स' शैलीको घर बनाउन अनुमति दिएका छन्।",
-      "hot_since": "2026-12-21T08:30:50.426196+00:00"
     }
   ]
 }
