@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ca552eb61db1724e31e601f947e000e796547de34eda059cd280b7ae556dff64",
     "419f1e991c7ed7539a6df34951fb40e651efd2c32d09f6e15826bbccfe8e607a",
     "b77da2b54c46bc6cc4ec4b9889855219d758c425045b9ad5c6fc04dab637e2b4",
     "6c88cc0705e85188ea43fc17124ce1c917c6a84b16770fbbca4e8514b6c84c49",
@@ -4999,7 +4998,8 @@
     "dcefd5a3b20ef44b41e5399673afdcfc3bb6e5a6c07bdcf61a18ac6a20ede7e6",
     "70f1c7848959f6dd383f842f74a7a4da5d75faae94ea76c7167e8d70b689b2fd",
     "869b9e2a6d2c982d56275f7a4e7b7fdeed9ee44b9df7188c451831734ac8d9c0",
-    "6ef090ea0c851934378f81ea500bdfea8dcc16c44edd4dc4395a25727417935c"
+    "6ef090ea0c851934378f81ea500bdfea8dcc16c44edd4dc4395a25727417935c",
+    "2b4bb51184799063cc4be9edaa9922334014f973413e01d013ad83067d47cef6"
   ],
   "titles": [
     "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 95
+    "calls": 96
   }
 }
