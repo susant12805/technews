@@ -1,9 +1,5 @@
 {
   "seen": [
-    "d84445ff7860f070bd4ab30399b4596a54fbb42610bbbf11377aa3a265a26e7e",
-    "9446726e10d2539d046cd5960868cae625ca5c5b91d6ba6047b3642e973fdd4c",
-    "357fa86dd65488cd9c3f344c54de25f32d87f53f0b2f6523dfaccb9d04aa0d73",
-    "2dea77909b93e76bddc9385e7349630625253acc3ae0e8c87201aae8d1dea0bb",
     "b35e3a363a23f3322280857654125658cea492c5c8ebcc3a348890dc99e928d7",
     "266972063a217de346931b7489a92a5a533dc8930384a727e7522db362502d32",
     "3ae16d9979246cc348f77198ac40d9e0df28e3d4d21d2111532df0b72f85e4c9",
@@ -4999,12 +4995,13 @@
     "70e54927fe959cf4899d7a0a1e933f601af80d08963c63a71589a5c86cae0ca0",
     "8fd4b569ac73ea862ec1bffe432b49f5be3a418070d1dbadf2488e0fd23e2645",
     "7a191a037ba4f34c499cbeb4e73a1b6c262dc560c0f0f11d9a5df57988ae61e5",
-    "a32f8b3e7f211a1fb1dc85744e4218228046428a3bda65c5aa1ba69e65610275"
+    "a32f8b3e7f211a1fb1dc85744e4218228046428a3bda65c5aa1ba69e65610275",
+    "471e0563d306de2db92ad19bc97e8928bb53617186497780af93cf59ee94fb77",
+    "15077c69a83d5e21661da6d9e28ff3ad625b9fca725510772d90e313e4e61630",
+    "37bf51285bec7b0b39f65d14508164d2251f96fa151dc34f232257c1b9069886",
+    "0bf6fe51cd3cf60f598ec86bd396be2e5c6e8312e0c5c62d87038176c27a6a6b"
   ],
   "titles": [
-    "James Taylor Breaks Silence After Fire Destroys His Massachusetts Home: ‘Details Are Slowly Coming Into Focus’",
-    "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-    "Crypto thefts soar past $9bn to new high, researchers say",
     "Justin Timberlake Reveals He Was Sexually Abused as a Toddler",
     "Nepal presses Israel for answers over peacekeepers’ deaths",
     "Justin Timberlake Felt Britney Spears’ Abortion Story Was ‘Weaponized Against’ Him",
@@ -5301,17 +5298,20 @@
     "I got a live feed of everyone's Gemini chat titles",
     "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
     "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
-    "Madhesh chief minister loses confidence vote, automatically ousted"
+    "Madhesh chief minister loses confidence vote, automatically ousted",
+    "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
+    "Opposition parties seek ruling bloc’s support for proposals in special House session",
+    "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 1,
-      "gaming": 1,
-      "nepal": 1
+      "entertainment": 2,
+      "gaming": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 10
+    "calls": 11
   }
 }
