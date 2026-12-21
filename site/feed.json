@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T19:37:40.192517+00:00",
+  "updated": "2026-12-21T19:47:47.552579+00:00",
   "posts": [
+    {
+      "id": "9ac25fc99c0443376c410ea490c698931f51a737b8ccab0af91a6bda05bc39eb",
+      "created_at": "2026-12-21T19:47:47.552579+00:00",
+      "category": "ai",
+      "headline": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9ac25fc99c0443376c410ea490c698931f51a737b8ccab0af91a6bda05bc39eb",
+      "source_title": "Why biologists sense an AI reckoning ahead",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6838d88b404768ba945fa5b93674ccbfa87c93ca9ca437a2f463ae00e4749d5a",
       "created_at": "2026-12-21T19:37:40.192517+00:00",
@@ -2419,22 +2433,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-20T13:50:37.083910+00:00"
-    },
-    {
-      "id": "f30cbd34536c11cb71522e78e307787dc78c35d6847abf17938cafba9264ac26",
-      "created_at": "2026-12-20T13:25:26.856480+00:00",
-      "category": "entertainment",
-      "headline": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-      "summary": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9db/live/52c9ecf0-fad1-11f1-8681-e74b0f3b9c42.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f30cbd34536c11cb71522e78e307787dc78c35d6847abf17938cafba9264ac26",
-      "source_title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "चाडपर्वका चलचित्र र टिभी भूमिकाहरूले मलाई 'क्रिसमस' नै बनाएको छ: जोआना पेज",
-      "summary_ne": "जोआना पेजले क्रिसमस विशेष कार्यक्रमहरू र यस मौसमका केही सर्वाधिक चर्चित चलचित्रहरूमा अभिनय गरेकी छिन्।"
     }
   ]
 }

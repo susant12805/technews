@@ -1,7 +1,5 @@
 {
   "seen": [
-    "4f58a83ea3f26493ca2bc471797dffa964c2cba991332a8f86caae870dcb3b86",
-    "86a16b7fc20d4d700e75629da1b0e0970cbd06549d4769cd1d58366ecdd8603d",
     "5893464f9dbb2b12791f579557a9ad2e509a5ef04c6a76c4c09c19cef94f62de",
     "09af5f2fe7dbc2daed9f8a048908b894075cdf850a0382f2c23190c11e9ef502",
     "ac2b9f3f2950b2e07ef5a385f48939e48b2a5f767ef5f67da781dfedcc095f9a",
@@ -4999,10 +4997,11 @@
     "53b08384a685b2ed672278919fb80c6d0fbb2dfb64c64593cbc305acde4abeee",
     "6838d88b404768ba945fa5b93674ccbfa87c93ca9ca437a2f463ae00e4749d5a",
     "0f02faaab187cd1fa548c3d52f594bfe4af9d2da5308dce366d9d844c9e0b087",
-    "1bcf65b164171f6f9286c01e34fc78deb8561727e66a39680a53fadff528ecb3"
+    "1bcf65b164171f6f9286c01e34fc78deb8561727e66a39680a53fadff528ecb3",
+    "2cbab1a2f28d82c72111fbbadd8942dfb6f2b3c9bdf4e2e633a453ecb89c9e65",
+    "9ac25fc99c0443376c410ea490c698931f51a737b8ccab0af91a6bda05bc39eb"
   ],
   "titles": [
-    "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone",
     "Interpol Announce New North American Tour Dates",
     "Avengers: Doomsday: The Kotaku Review",
     "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
@@ -5301,14 +5300,15 @@
     "Gacha Spin-Off Destiny: Rising Will Officially Go Offline Less Than Three Years After Launching",
     "Nepal’s paddy harvest set to hit record 6.07 million tonnes",
     "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
-    "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+    "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "Why biologists sense an AI reckoning ahead"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 18,
       "gaming": 18,
       "nepal": 18,
-      "ai": 12,
+      "ai": 13,
       "tech": 16,
       "business": 6,
       "music": 18,
