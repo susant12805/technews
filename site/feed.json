@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=ec27e0d3a916bbcb12af115a77c4a213aa88f8d0dda5cf040723bccaa75a9b07",
       "source_title": "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "यो रक्तमिश्रित उत्कृष्ट क्रिसमस हरर चलचित्रमा 'हाई स्कुल म्युजिकल' र 'सोन अफ द डेड' को झल्को",
+      "summary_ne": "चलचित्र 'अन्ना एन्ड द एपोक्यालिप्स' ले क्रिसमसको समयमा फैलिएको जोम्बी प्रकोपलाई हाई स्कुल म्युजिकलमा परिणत गरेको छ। यो हरर-कमेडी प्लुटो टिभीमा निःशुल्क हेर्नुहोस्।"
     },
     {
       "id": "424f9d1f6f616ed9481065b0853be0859589cf89ea5164efffee6b20de82405d",
@@ -287,10 +289,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
       "post_url": "https://tech.susantgyawali.com.np/?slug=3c8ab643b440952f2cf5b969e9264d544bf00323aa432124bc04b809ece4612c",
       "source_title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "‘ड्युन’ निर्देशक भन्छन्, ‘फिल्ममा कुनै एआई प्रयोग गरिएको छैन’",
-      "summary_ne": "“यदि यसले मानवीय सृजनशीलतालाई विस्थापित गर्छ भने, त्यहाँ समस्या हुन्छ।”"
+      "summary_ne": "“यदि यसले मानवीय सृजनशीलतालाई विस्थापित गर्छ भने, त्यहाँ समस्या हुन्छ।”",
+      "hot_since": "2026-12-21T02:50:24.537404+00:00"
     },
     {
       "id": "38edc0ab9be435ef32da2d143ef6d7e3dc2c555e6dcf42f79cffa14130278e21",
