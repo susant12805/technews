@@ -1,6 +1,5 @@
 {
   "seen": [
-    "6f74fac6791e33bd98753e355624b5e0d09ba5d4e3f9c975dd167fc91563265c",
     "82332ee49928998389a27078bd79d07549b403aa295dd54d5c7304ee7d1eaad8",
     "2d88b98453bd5d44494aa4b9394f7812bd5046f0010bd1348e307f61c184f50f",
     "d41c093f52c3a9c46059cec49067c72412288c2777127b4ed7095e1cc0f83b58",
@@ -4999,10 +4998,10 @@
     "75d5d63c041b7053bfa96b02b42d757cb17c13e32b511674b87751714aa25120",
     "7bcfd617ed679f324479c874c8106c8fb58a3e78411c4a1ce2c7e5aeac096ccf",
     "823db97135de9db345af171a3e0248e9ea75a7c9df7bde2c4eca538594683fd0",
-    "8bcbcc29150b9503880c222571473ddbeb4fb4d00a61c5386d1ef5132e889f3f"
+    "8bcbcc29150b9503880c222571473ddbeb4fb4d00a61c5386d1ef5132e889f3f",
+    "8030a956a161cdf789c36e0ef910f4fcd0533514d25188da5c49d24f7a5d2abb"
   ],
   "titles": [
-    "‘Emily In Paris’ Star Lily Collins Dropped Out Of Event Over JD Vance Attendance, Report",
     "Ex-Spotify Music Head Jeremy Erlich Talks ALTA Music Group, Launching JENNIE to Solo Stardom & More",
     "ChatGPT’s Skydive voice control is now on Windows",
     "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
@@ -5301,7 +5300,8 @@
     "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
     "Google Antigravity on Android and iOS",
     "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-    "2026: The Year of Extraordinary Science – Let’s Take a Look Back"
+    "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+    "Darkness shouldn’t be something we have to journey to find"
   ],
   "daily": {
     "2026-12-21": {
@@ -5312,7 +5312,7 @@
       "tech": 20,
       "business": 7,
       "music": 19,
-      "science": 11
+      "science": 12
     }
   },
   "llm": {
