@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T17:48:21.268197+00:00",
+  "updated": "2026-12-21T18:13:06.510800+00:00",
   "posts": [
+    {
+      "id": "81af4077ca019f918755461a3bff9ec786ce7f330ac0ec684591507045b71e77",
+      "created_at": "2026-12-21T18:13:06.510800+00:00",
+      "category": "ai",
+      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=81af4077ca019f918755461a3bff9ec786ce7f330ac0ec684591507045b71e77",
+      "source_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "44145d9c26ab8ecac83fbde994bcf1d538b63e0e250664ac4c86f0fc9f7b5076",
       "created_at": "2026-12-21T17:48:21.268197+00:00",
@@ -2418,23 +2432,6 @@
       "hot": false,
       "headline_ne": "जेसन स्टेथमको १०/१० रेटिङ भएको एक्सन थ्रिलर फिल्मले सिक्वेल आउनुअघि पायो नयाँ स्ट्रिमिङ गन्तव्य",
       "summary_ne": "यो स्टेथमका सबैभन्दा बढी चर्चा कमाएका फिल्महरूमध्ये एक हो।"
-    },
-    {
-      "id": "0037fb5067296f0e94bedc16bbcdf6ca202e933206a2bc99a85fa49a797309ef",
-      "created_at": "2026-12-20T09:50:34.089041+00:00",
-      "category": "entertainment",
-      "headline": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-      "summary": "Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson portrayed United States Secretary of Commerce Howard Lutnick discussing Jensen Huang and Nvidia during Dec. 17’s Senate Banking Committee hearing. “I am…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-Pete-Davidson.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0037fb5067296f0e94bedc16bbcdf6ca202e933206a2bc99a85fa49a797309ef",
-      "source_title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-20T09:50:34.089041+00:00",
-      "headline_ne": "पीट डेभिडसन ‘SNL’ मा हावर्ड लुट्निकको रूपमा फर्किए, ट्रम्पको खिल्ली उडाए: ‘एपस्टाइनका फाइलहरू सार्वजनिक भएपछि, उनका निजी कुराहरू पनि सार्वजनिक हुनेछन्’",
-      "summary_ne": "पीट डेभिडसन स्टुडियो 8H मा फर्किएका छन्। “स्याटरडे नाइट लाइभ” को डिसेम्बर १९ को एपिसोडको सुरुवाती अंशमा, डेभिडसनले डिसेम्बर १७ मा भएको सिनेट बैंकिङ कमिटीको सुनुवाइमा जेन्सेन ह्वाङ र एनभिडियाको बारेमा छलफल गर्ने अमेरिकी वाणिज्य सचिव हावर्ड लुट्निकको भूमिका निभाए। “म हुँ…”"
     }
   ]
 }

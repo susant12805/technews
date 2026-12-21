@@ -1,7 +1,5 @@
 {
   "seen": [
-    "06aa48a94f2e42b7dc2e268f572d327157d9aea6893a848fe6e8deaba1d48e51",
-    "37c539dc8db15ba5bece518b7ec4ed701790c3a73e72bef279d802ddfc3748a2",
     "c4d8b12cd4dae2c527c92b0f96100bc2e0772c5a0da38b643985081b54e94557",
     "ee51e06ffb8e4be05888609e460c0b93ff64042f83deb5441a7105e357a84650",
     "99d0c77b3f5178f4a7de9da8edce7e653e45d7d3a785ce7407ac6c1a55be86c7",
@@ -4999,10 +4997,11 @@
     "5fcfeb6e9f770bf5676f1ee68704dcb152d5b2e0d74507dcf08d0b6190d3c07a",
     "44145d9c26ab8ecac83fbde994bcf1d538b63e0e250664ac4c86f0fc9f7b5076",
     "bdc176a85355614cab2349ea92a153d7a9a8ceee52ebd7d1fce7ae8b6a81e563",
-    "0c0730cd14b6c1c4aba5cf192d206e5f3c2d457af599f5f32ce6f0df0bf80b76"
+    "0c0730cd14b6c1c4aba5cf192d206e5f3c2d457af599f5f32ce6f0df0bf80b76",
+    "4c8f499c1e356b497ae931c10a0cf2d5485018d000f41cef1c9aea565bd1cd1b",
+    "81af4077ca019f918755461a3bff9ec786ce7f330ac0ec684591507045b71e77"
   ],
   "titles": [
-    "Ask HN: Should HN have its own /meet page?",
     "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
     "NASA Takes Quantum Communications to Skies",
     "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
@@ -5301,14 +5300,15 @@
     "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
     "Earendil releases Pi Roam, an open-source agentic operating system",
     "Coinbase customers’ identity verification data was exposed in a data breach",
-    "Proton takes on Google Translate with a privacy-focused translation service"
+    "Proton takes on Google Translate with a privacy-focused translation service",
+    "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 16,
       "gaming": 16,
       "nepal": 16,
-      "ai": 9,
+      "ai": 10,
       "tech": 15,
       "business": 6,
       "music": 16,
