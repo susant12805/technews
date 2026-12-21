@@ -1,6 +1,5 @@
 {
   "seen": [
-    "efa07e2751243044723fe48ef42a9883781623df03fd3277e39e4836af9c83c0",
     "0c2d5c6dd43b9c2e9df5eddb93f8aedd41f523e964974010cc94436fde7283ab",
     "b3fa93fc024885bb592d40cf60d5582889d7a90eaff5d17ee1cf55bcbb8e687e",
     "e771b1b19915dad84f87c7a188b3e86529ec37641b30b05616f4bcd7616785b9",
@@ -4999,10 +4998,10 @@
     "23ded68d04fc4ae6b5751e802c48970266077493143a530f8ecaea277ee39f72",
     "c6213747aca342102189cac9775066eb25e60e75d6136057322d89394507973e",
     "27ddd17e08fd7f76d8c3efbb7ac63a40b277b9a4ddea700cb066d8711360a716",
-    "b556746d105faaa04512e783d2cf8f97b569ef83a558f39a51025103d608d7f7"
+    "b556746d105faaa04512e783d2cf8f97b569ef83a558f39a51025103d608d7f7",
+    "ffc0746352c3f1befd86e95c3ae717d323bf4344d8e450391c73bac5e6142b10"
   ],
   "titles": [
-    "ChatGPT’s Skydive voice control is now on Windows",
     "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
     "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
     "Kathmandu authorities urge drivers to stop unnecessary honking",
@@ -5301,7 +5300,8 @@
     "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
     "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
     "Darkness shouldn’t be something we have to journey to find",
-    "NASA Looks Ahead to Moon Base Mission Control"
+    "NASA Looks Ahead to Moon Base Mission Control",
+    "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers"
   ],
   "daily": {
     "2026-12-21": {
@@ -5312,11 +5312,11 @@
       "tech": 20,
       "business": 7,
       "music": 19,
-      "science": 13
+      "science": 14
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 187
+    "calls": 188
   }
 }

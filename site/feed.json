@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T21:17:44.394470+00:00",
+  "updated": "2026-12-21T21:32:57.406575+00:00",
   "posts": [
+    {
+      "id": "ffc0746352c3f1befd86e95c3ae717d323bf4344d8e450391c73bac5e6142b10",
+      "created_at": "2026-12-21T21:32:57.406575+00:00",
+      "category": "science",
+      "headline": "NASA Launches 'Moon Joy' Exhibit at Orlando International Airport",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ffc0746352c3f1befd86e95c3ae717d323bf4344d8e450391c73bac5e6142b10",
+      "source_title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "23ded68d04fc4ae6b5751e802c48970266077493143a530f8ecaea277ee39f72",
       "created_at": "2026-12-21T21:17:44.394470+00:00",
@@ -2412,23 +2426,6 @@
       "hot_since": "2026-12-20T18:15:35.336565+00:00",
       "headline_ne": "steam मा खेलाएका कुल खेल समयमध्ये सन् २०२६ मा रिलिज भएका नयाँ गेमहरूको हिस्सा जम्मा १० प्रतिशत मात्र",
       "summary_ne": "यस वर्ष steam मा भएको कुल खेल समयको केवल १० प्रतिशत मात्र सन् २०२६ मा रिलिज भएका गेमहरूमा खर्च भयो, जसले खेलाडीहरू पुराना गेमहरूमै टिकिरहेको देखाउँछ। थप पढ्नुहोस्"
-    },
-    {
-      "id": "6377c96180b71869a2f14bc678017a10b9f2f4f5b2fbacf78d5a0d6a766f1ca2",
-      "created_at": "2026-12-20T18:15:35.333765+00:00",
-      "category": "entertainment",
-      "headline": "Denis Villeneuve Used No AI in Making Dune Part Three",
-      "summary": "Director Denis Villeneuve confirmed that his upcoming film Dune: Part Three contains no artificial intelligence. While the concluding installment features computer-generated images, Villeneuve stated that he did not use AI, though he added that he does not judge filmmakers who do.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6377c96180b71869a2f14bc678017a10b9f2f4f5b2fbacf78d5a0d6a766f1ca2",
-      "headline_ne": "डिने भिल्लेउभले 'ड्युन: पार्ट थ्री' मा कृत्रिम बुद्धिमत्ता प्रयोग नगरेको बताए",
-      "summary_ne": "निर्देशक डिने भिल्लेउभले आफ्नो आगामी चलचित्र 'ड्युन: पार्ट थ्री' मा कृत्रिम बुद्धिमत्ता (एआई) प्रयोग नगरिएको पुष्टि गरेका छन्। चलचित्रको अन्तिम भागमा कम्प्युटर-जेनेरेटेड तस्बिरहरू भए पनि एआई प्रयोग नगरिएको उनले बताएका छन्, यद्यपि एआई प्रयोग गर्ने अन्य चलचित्र निर्माताहरूलाई आफूले नजिज्ञासा गर्ने उनले उल्लेख गरे।",
-      "source_title": "Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-20T18:15:35.333765+00:00"
     }
   ]
 }
