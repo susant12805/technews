@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T16:47:49.717494+00:00",
+  "updated": "2026-12-21T17:02:59.052262+00:00",
   "posts": [
+    {
+      "id": "24fe9f488ac417d15e29456d0a957abbfafa31dea54a3bf894c4dbf835bd6cdb",
+      "created_at": "2026-12-21T17:02:59.052262+00:00",
+      "category": "science",
+      "headline": "Mystery MERS cases in China prompt concern over how it is spreading",
+      "summary": "China has revealed that three people have been infected with the camel coronavirus MERS-CoV, with one individual dying, but the source of the virus is unknown",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605768-mystery-mers-cases-in-china-prompt-concern-over-how-it-is-spreading/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324885880_dab78c.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=24fe9f488ac417d15e29456d0a957abbfafa31dea54a3bf894c4dbf835bd6cdb",
+      "source_title": "Mystery MERS cases in China prompt concern over how it is spreading",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b7ae0ce2c9fb739e5aa3353f0fee06fc198953a29744a0c1b0a0ea9dd0c7a35d",
       "created_at": "2026-12-21T16:47:49.717494+00:00",
@@ -2425,22 +2439,6 @@
       "hot": false,
       "headline_ne": "چارلی ایکس سی ایکسले 'SNL' मा 'क्यामेरा', 'वल अफ साउन्ड' र 'हाउस' प्रस्तुत गरिन्",
       "summary_ne": "टिमॉथी चालमेटले होस्ट गरेको डिसेम्बर १९ को एपिसोडका लागि गायिकाले म्युजिक, फेसन, फिल्म र उनको 'Wuthering Heights' साउन्डट्र्याकबाट प्रस्तुति दिएकी थिइन्।"
-    },
-    {
-      "id": "0fbef97fe0e2485258b4de2dec6f699b2f1451a79815287bf51378dccc6ad715",
-      "created_at": "2026-12-20T07:25:30.712726+00:00",
-      "category": "gaming",
-      "headline": "Megabonk Creator Finally Reveals Their Secret Identity",
-      "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/09/knight.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0fbef97fe0e2485258b4de2dec6f699b2f1451a79815287bf51378dccc6ad715",
-      "source_title": "Megabonk Creator Finally Reveals Their Secret Identity",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "megabonk का सर्जकले अन्ततः खोले आफ्नो वास्तविक पहिचान",
-      "summary_ne": "सन् २०२५ को भाइरल रोगलाइक गेम megabonk का सर्जक भेडिनाडले पर्दा पछाडिबाट बाहिर आउँदै आफू लोकप्रिय युट्युबर डानी भएको खुलासा गरेका छन्।"
     }
   ]
 }
