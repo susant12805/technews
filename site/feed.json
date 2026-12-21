@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-21T03:30:38.712009+00:00",
+  "updated": "2026-12-21T03:45:56.032993+00:00",
   "posts": [
+    {
+      "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
+      "created_at": "2026-12-21T03:45:56.032993+00:00",
+      "category": "tech",
+      "headline": "Anthropic Discusses AI Guardrails Enforced by Law and Cryptography",
+      "summary": "A blog post explores Anthropic's approach to artificial intelligence guardrails enforced through legal means and verified by cryptography. The discussion highlights potential methods for securing and regulating advanced AI systems.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
+      "headline_ne": "कानून र क्रिप्टोग्राफीद्वारा लागू हुने एआई सुरक्षा मापदण्डमा एन्थ्रोपिकको जोड",
+      "summary_ne": "एउटा ब्लग पोस्टले कानुनी माध्यमबाट लागू हुने र क्रिप्टोग्राफीद्वारा प्रमाणित गरिने कृत्रिम बुद्धिमत्ता सुरक्षा मापदण्डहरूप्रतिको एन्थ्रोपिकको दृष्टिकोणबारे चर्चा गरेको छ। यस छलफलले उन्नत एआई प्रणालीहरूलाई सुरक्षित र नियमन गर्ने सम्भावित तरिकाहरूलाई प्रकाश पार्छ।",
+      "source_title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T03:45:56.032993+00:00"
+    },
     {
       "id": "c4a09bbe00e8fdeefeb1eb6040edcc9d3238445f87202039f6a12d3e54ec5408",
       "created_at": "2026-12-21T03:30:38.712009+00:00",
@@ -2454,23 +2471,6 @@
       "headline_ne": "ड्युन: पार्ट थ्री को चीनमा हुने प्रिमियर रद्द",
       "summary_ne": "चीनका धेरै सहरका चलचित्र घरहरूले अग्रिम स्क्रिनिङ (प्रदर्शनी) पनि हटाएका छन्।",
       "hot_since": "2026-12-19T11:25:20.501760+00:00"
-    },
-    {
-      "id": "3715fb472d01c08dd8c5d5e409bc147d9d375f2d9ad784cd83e047c7de054409",
-      "created_at": "2026-12-19T08:40:32.565035+00:00",
-      "category": "gaming",
-      "headline": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
-      "summary": "Doom is the flood and the ark",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/shuri-letita-wright-in-avengers-doomsday.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3715fb472d01c08dd8c5d5e409bc147d9d375f2d9ad784cd83e047c7de054409",
-      "source_title": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-19T08:40:32.565035+00:00",
-      "headline_ne": "‘एभेन्जर्स: डुमडे’ मा डाक्टर डुमले कब्जा गर्ने प्रत्येक मार्भल पात्र",
-      "summary_ne": "डुम बाढी पनि हो र डुङ्गा (आर्क) पनि हो"
     }
   ]
 }

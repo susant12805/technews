@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9",
     "2b95541b375908ca2c21c565ce96ee740bf866c6c5d42973084dc375a5bec7dd",
     "c3acc5dacdc840ae88a22b130c4b3d5ace4d257670d9305748cf4eb828a80822",
     "665eccc5347bfde04618e0d6de0aebf1fb57d64353188707884f52c7c316f39a",
@@ -4999,10 +4998,10 @@
     "ce44a4a118618ecd6342cbf2865e8fe9a597b430aea3d363895761df02475081",
     "24e344ba664938040d0e1e95714e7321c3515f00637405fbbc530b638586680d",
     "d1f99a7d7f5d3e191b9c3cb4e39aa4aa82f9b337509b33032ee7e9434fb32aa2",
-    "c4a09bbe00e8fdeefeb1eb6040edcc9d3238445f87202039f6a12d3e54ec5408"
+    "c4a09bbe00e8fdeefeb1eb6040edcc9d3238445f87202039f6a12d3e54ec5408",
+    "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc"
   ],
   "titles": [
-    "Foreign minister to visit Israel on Friday to assess deadly strike on Nepali peacekeepers",
     "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
     "Magnolia, a free post-quantum CA operated in Europe",
     "The LOX Spread Holiday Cheer Hosting NYC Luncheon for 50 Formerly Incarcerated Individuals: ‘There’s Always an Opportunity for a Fresh Start’",
@@ -5301,7 +5300,8 @@
     "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM",
     "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
     "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
-    "Anthropic's developer backlash has officially broken a GitHub record"
+    "Anthropic's developer backlash has officially broken a GitHub record",
+    "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,11 +5309,11 @@
       "gaming": 4,
       "nepal": 4,
       "ai": 1,
-      "tech": 2
+      "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 39
+    "calls": 40
   }
 }
