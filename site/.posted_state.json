@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2d9bb7714bb523064a133b34060856200de55c3724d69b8d7eeeacb6bd66a985",
-    "a2c4f8d12d11ba7d1c09881a56b968d72cb49e57850fe67b839206b67aa93438",
     "00376fe7f7d1e42e5089fe6b3f578fd6cfec90db6580f404c85fe0dde7435072",
     "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
     "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
@@ -4999,10 +4997,11 @@
     "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
     "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
     "3ee0bc20ffb920da4aa4b04c25192d7fc722cd7d137ba8bd8327e3fbafa089fe",
-    "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2"
+    "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
+    "96e6b3f9c1a141431205a4a733aac91138e6bc11d14ae9adb6d60be4ec434084",
+    "82f0f699d119b24ad32e8611e4a41a3e0c58ecabe96aea8d799f3e5571543d23"
   ],
   "titles": [
-    "Stevie Wonder Partners With Hulu for ‘Stevie Wonder & a Dream: The Making of MLK Day’ Documentary",
     "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
     "Lies, Damned Lies, and AI Benchmarks",
     "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction",
@@ -5301,7 +5300,8 @@
     "Stevie Wonder Wraps ‘Songs in the Key of Life’ Tour in Los Angeles … And He’s Still Wondrous",
     "Introducing OpenAI Voyager",
     "GPT-Ada helps physicists make progress on decades-old problems",
-    "The next generation of game development"
+    "The next generation of game development",
+    "Gavin Adcock Sets Dec. 30 Grand Opening For Adcock’s Honky Tonk in Downtown Nashville: ‘This Place Means A Lot To So Many People’"
   ],
   "daily": {
     "2026-12-21": {
@@ -5311,7 +5311,7 @@
       "ai": 4,
       "tech": 10,
       "business": 6,
-      "music": 5,
+      "music": 6,
       "science": 3
     }
   },
