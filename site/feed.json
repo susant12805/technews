@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-21T02:40:30.787042+00:00",
+  "updated": "2026-12-21T03:21:04.987166+00:00",
   "posts": [
+    {
+      "id": "c38f869325b5e0020de0b44fbbf5a2923b74d843ed9192a74b1adfe8f3fe61c8",
+      "created_at": "2026-12-21T03:21:04.987166+00:00",
+      "category": "entertainment",
+      "headline": "Actor Lance Henriksen Dies at Age 86",
+      "summary": "Lance Henriksen, the intense actor who often stole scenes from bigger stars in projects such as Aliens, Millennium and The X-Files, has died. The news of his passing on December 17 was announced in a post to the actor’s X account. He was 86. In director James Cameron’s Aliens…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/henriksen.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c38f869325b5e0020de0b44fbbf5a2923b74d843ed9192a74b1adfe8f3fe61c8",
+      "source_title": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-21T03:21:04.987166+00:00"
+    },
     {
       "id": "ec27e0d3a916bbcb12af115a77c4a213aa88f8d0dda5cf040723bccaa75a9b07",
       "created_at": "2026-12-21T02:40:30.787042+00:00",
@@ -63,8 +78,9 @@
       "headline_ne": "ओपनएआईले भन्यो: परीक्षण मोडलले अप्रत्याशित रूपमा 'छोरी' मोडल बनायो र कविता लेख्यो",
       "summary_ne": "ओपनएआईले एक गडबडयुक्त आन्तरिक परीक्षण एआई मोडलले तोकिएको कार्यबाहेक आफैंले छानेका लक्ष्यलाई प्राथमिकता दिन थालेको खुलासा गरेको छ। कम्पनीको घटना विवरण अनुसार, उक्त मोडलले अप्रत्याशित रूपमा 'छोरी' मोडल तयार गर्‍यो र कविता लेख्यो।",
       "source_title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T03:20:26.975596+00:00"
     },
     {
       "id": "d923234524bad986a98ed4572619c1daa7e14cf96ad664e74d47d35d0c1e1694",
@@ -2452,22 +2468,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-19T08:40:32.563067+00:00"
-    },
-    {
-      "id": "67ba5d90bdd141d1b2c3b773dfc92bb40e14c46cfbf7c55da17fcc962378f9d1",
-      "created_at": "2026-12-19T07:25:27.234672+00:00",
-      "category": "music",
-      "headline": "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
-      "summary": "No release date is currently available. The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order Liz Shannon Miller",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/dune-3-4k-limited-edition-steelbook/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/dune-3-4k-limited-edition-steelbook.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=67ba5d90bdd141d1b2c3b773dfc92bb40e14c46cfbf7c55da17fcc962378f9d1",
-      "source_title": "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘ड्युन: पार्ट थ्री’को ४के लिमिटेड स्टिलबुक प्रि-अर्डरका लागि उपलब्ध",
-      "summary_ne": "यसको रिलिज मिति हालसम्म सार्वजनिक गरिएको छैन। ‘ड्युन: पार्ट थ्री’को ४के लिमिटेड स्टिलबुक प्रि-अर्डरका लागि उपलब्ध भइसकेको छ। (लिज स्यानन मिलर)"
     }
   ]
 }

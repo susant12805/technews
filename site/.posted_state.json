@@ -1,8 +1,5 @@
 {
   "seen": [
-    "a9bebbd2aacb2735cb18ade8ddc1cf3da5a06abd20e421eec9e96a6e4fb52c15",
-    "2a11c8673f7bac98a720412fbf71e0a967c895ababbb4a194e0249ece79e6fef",
-    "11e832a1220d27d186b4e57bbd36db82e6641a8f79af544d8cad25eaa548eb70",
     "af7d87b72a07ad066cee24630e19f8dec1a54b91c42f159b113bf4dbfb74ef01",
     "8f654bdc343f0f6db83d5b0b1e525f7621493329e6d570bd0a7631494e38dca0",
     "ba70fe8a3d568fa4530bbbfd1e193d48116f9e4fcb62b8da6515d09df46801e9",
@@ -4999,10 +4996,12 @@
     "ef2dfe7f9a157159501eda5015c6120202b0cbd3bcccf37ff11c8f3741f0e8c2",
     "424f9d1f6f616ed9481065b0853be0859589cf89ea5164efffee6b20de82405d",
     "ec27e0d3a916bbcb12af115a77c4a213aa88f8d0dda5cf040723bccaa75a9b07",
-    "039676d6b71956bbbba0f9259b088d5f8969650988f434cc9ffa0eba43193d6d"
+    "039676d6b71956bbbba0f9259b088d5f8969650988f434cc9ffa0eba43193d6d",
+    "c38f869325b5e0020de0b44fbbf5a2923b74d843ed9192a74b1adfe8f3fe61c8",
+    "ce44a4a118618ecd6342cbf2865e8fe9a597b430aea3d363895761df02475081",
+    "24e344ba664938040d0e1e95714e7321c3515f00637405fbbc530b638586680d"
   ],
   "titles": [
-    "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
     "Dreame drops out of CES 2027 amid signs of financial trouble",
     "Foreign minister to visit Israel on Friday to assess deadly strike on Nepali peacekeepers",
     "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
@@ -5301,11 +5300,12 @@
     "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
     "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
     "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM",
-    "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie"
+    "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
+    "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 4,
+      "entertainment": 5,
       "gaming": 4,
       "nepal": 4,
       "ai": 1,
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 36
+    "calls": 37
   }
 }
