@@ -1,8 +1,5 @@
 {
   "seen": [
-    "6fe981d4bdea443c3cf914a1ec14c4700213d831f9635390fb09dfd114ba5b23",
-    "078650280e4f91eb1f13ed8c12e7e53fc562889163eb85f741e2f318bc60961b",
-    "fbc3b42ecc06a3c68783074b1e7a1271f7a9f53c9b49d321e51417e219a7b4d2",
     "952293bb883f122cc8371b3771e6111cce07613da23cabe10e623b61015a0eee",
     "a9bebbd2aacb2735cb18ade8ddc1cf3da5a06abd20e421eec9e96a6e4fb52c15",
     "2a11c8673f7bac98a720412fbf71e0a967c895ababbb4a194e0249ece79e6fef",
@@ -4999,12 +4996,12 @@
     "44c05b76708395b96026ad71750cb8f9cf0e333362257e23bd2dd9edf52b3f4f",
     "2efae428f02d3806314708c97e80483e4146af7c2010fdb9920eb577ea2b1a9a",
     "d923234524bad986a98ed4572619c1daa7e14cf96ad664e74d47d35d0c1e1694",
-    "07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6"
+    "07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6",
+    "ef2dfe7f9a157159501eda5015c6120202b0cbd3bcccf37ff11c8f3741f0e8c2",
+    "424f9d1f6f616ed9481065b0853be0859589cf89ea5164efffee6b20de82405d",
+    "ec27e0d3a916bbcb12af115a77c4a213aa88f8d0dda5cf040723bccaa75a9b07"
   ],
   "titles": [
-    "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
-    "World Cup Qualifier Playoff: Nepal face Namibia in title decider today",
-    "Michael Stipe Previews New Song “I’m the Charge,” Launches Website Ahead of Debut Solo Album",
     "The State Of Nintendo Switch 2 (And 1, I Guess) In 2026",
     "Dreame drops out of CES 2027 amid signs of financial trouble",
     "Foreign minister to visit Israel on Friday to assess deadly strike on Nepali peacekeepers",
@@ -5301,19 +5298,22 @@
     "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
     "World Meditation Day being observed today",
     "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
-    "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry"
+    "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
+    "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM",
+    "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 3,
-      "gaming": 3,
-      "nepal": 3,
+      "entertainment": 4,
+      "gaming": 4,
+      "nepal": 4,
       "ai": 1,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 30
+    "calls": 31
   }
 }
