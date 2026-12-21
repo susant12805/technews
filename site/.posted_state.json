@@ -1,6 +1,5 @@
 {
   "seen": [
-    "562f2373dd64fd79982747e5956e82b5b67bfdbd8d550c2e008b9d429279626d",
     "20d7a5244d46e95a277a12a43f6bad6da84bfe2dacc8ee97f5aee762fa1ecbc6",
     "1f5d1b939351be636a5ff2456a3a8eff1d931ede27c60607465dc3af55081870",
     "fbdc7f5c84f2bb7d30fcd72714695c1700e28c09eb5b0daf5ada022d29d6d20a",
@@ -4999,10 +4998,10 @@
     "02b8b0f4930b0733b3b8c876311d003deb09cbfb995ed5deed8b70936d3d8c53",
     "60864776a4c1d973c6bd4c6154f2ad181f8d818ded58bdc8881f74cb5a2b1d62",
     "eab8b062f280db10d3dd10880cd3efca3515302eaf66551395801bb24bfb2f18",
-    "1a2cdc4fd7007979b92bad0ef736ae5a57178728c3ff1ce46daa34bd3c09f57e"
+    "1a2cdc4fd7007979b92bad0ef736ae5a57178728c3ff1ce46daa34bd3c09f57e",
+    "84595c3ba27fb6e858245e0a62ce963f36fe8c3ce8f7247685a26caf31c9b04b"
   ],
   "titles": [
-    "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
     "Nepal beat Namibia to secure World Cup qualifier berth",
     "Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in ‘The Popinjay Cavalier’ Rehearsal Footage (EXCLUSIVE)",
     "Crusader Kings Studio Reportedly Makes AI Use Mandatory for Employees",
@@ -5301,7 +5300,8 @@
     "“The answer is no”: What comes next after Americans voted against data centers?",
     "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
     "Finance Minister Wagle directs reforms at TIA customs within four weeks",
-    "Two of PlayStation's most pre-ordered 2027 games come from Xbox"
+    "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
+    "Wham! & Elton John Battle For Official U.K. Christmas No. 1 Single: Here Are The Contenders"
   ],
   "daily": {
     "2026-12-21": {
@@ -5311,12 +5311,12 @@
       "ai": 1,
       "tech": 9,
       "business": 6,
-      "music": 1,
+      "music": 2,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 116
+    "calls": 117
   }
 }
