@@ -1,11 +1,5 @@
 {
   "seen": [
-    "320357a9447f3d6bc512d9f612a9ed9c7040c2227f974e6b93f14bd1de41f2d6",
-    "a77a33314d7cfd2690295011389f4e45af13f256d25de1ecd3f15550be5bf107",
-    "b55f94ecd9a2d7260eb35368701a4e590429813e7c60b94e56d924074f6c8fdf",
-    "a9750de0aa0a7587f68463b2fefca4bccebb41b0d0c7091689093aa94645d864",
-    "81497f865c0fa69cb893389930125f715deec923d03b68705cf134a2c5deca64",
-    "53d52d403943b58d68f0ff3515a4cb4646ff66fb77f2d81780cfb6669c3ca392",
     "e80007847ac4e2bdf452d533cc824b6a9cd4e28068073bd852dd835b839fcf0a",
     "6f83f93e7875dd8e957d1015783b17839e6ac0faf2aba8d0b3cb0277fec7ac3d",
     "945434b71ed25cba06492454c20a04a83fa5c70b13ea6b04e232aaa014112c2d",
@@ -4999,12 +4993,15 @@
     "74d997f76e300260d220dceff892e7cd6392b3ba8c3d89b7d7b7820fec499bb1",
     "0835462eba0c22a8c8ed58470eb5da95c3c1ccda919322b7eb3f48ea714a8b61",
     "f9c0b678c51a077f927d39e8a63e73bbc1b29c22c743f74788e9fb5955ee61f2",
-    "de924448da01153c714c3b5c7b721161fa0ee1b95f04f2df9f1f9613285cbe26"
+    "de924448da01153c714c3b5c7b721161fa0ee1b95f04f2df9f1f9613285cbe26",
+    "7c3cdcf46a24de3f035be020e602ae6dbf669ec322380964b2ad8d6e6f45d194",
+    "a68c2c1cca158313870fc7b9b6ac5e07814107fd75f38532850f367800cac72a",
+    "95747f9595f339054fb8886cc480d08ae196f057e8af4d5c7986cc4bd104ec73",
+    "064df1c6b74dc3cca22967b738f665279175de9be7a773a8ff0958c91f8680b1",
+    "11fcbd2dcabaadfe0ed4bb8decbefb2457c5ddb075ae9069f0ea0aeefc95691b",
+    "bebb34c690dcce1e79acc8948b9d34cd5c84804ba478d47f44ec9f67ec6ae0dc"
   ],
   "titles": [
-    "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "A Near-Perfect Zombie Classic Is About to Leave Streaming",
-    "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
     "Grand Theft Auto VI release boosts UK retail sales",
     "Nepal and Indonesia discuss expanding health cooperation",
     "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
@@ -5301,13 +5298,16 @@
     "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
     "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
     "EY study: 58% employees say checking the output of AI agents takes more effort",
-    "Unexpected goal drift during use of an internal model"
+    "Unexpected goal drift during use of an internal model",
+    "Police arrest 819 in Kathmandu sweep operation within a week",
+    "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4",
+    "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 7,
-      "gaming": 7,
-      "nepal": 7,
+      "entertainment": 8,
+      "gaming": 8,
+      "nepal": 8,
       "ai": 1,
       "tech": 6,
       "business": 3,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 70
+    "calls": 71
   }
 }
