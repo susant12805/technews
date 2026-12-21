@@ -1,11 +1,5 @@
 {
   "seen": [
-    "72d3f0c26e08ad5a5d202cfc6c2b6444cfd5a3e401430836ad9671247ceaab62",
-    "c15b9158773a2800a8a4044a6c7bf64d7e7f10f425d29487075911cc3fd0fe71",
-    "c51a92da80a9efaa42191799bb7ef04e45a80c49fb222002b7acf3fcd17ac57e",
-    "a5435f24a4aa70998b0bd036f1bdf7e786dafec7fe7397324843b3da3c187114",
-    "f6461996c2c3070badbc22129ec9588b3181dfeb0d85c412f7689e107af20e63",
-    "4a1e42805b1aae48419ee98878e258435a86c42b74e37a2977b21ceab4e48470",
     "c3da36bdc42a198ce9bc0cb3c41204eac3e3b189df1e3acb97531b37eaccb2f7",
     "77533ea5d1c840fb7a1a5e194e510e8de60699ef7818d3dc9228df890a21edb7",
     "685192ff228bd6a738faf52cd10c2dac6ff0ac36cb696fad5759e96e9ffd28df",
@@ -4999,14 +4993,15 @@
     "ec72f50c0de598244bfef97dee68f7c1654a18c2adbcbfa136b88e1b4c7b052c",
     "8beb6d76e9cfa41a0f6d548976ae1e9a9c226ac6b3a5cee5f8de8952b3832ded",
     "a530b8a5e17b086792bc89245269b66bf1263c0d3623e60d04508e001f5f26f2",
-    "2ff4f966ee2263951a226e6f973d31aafb20cea9b21523b34df8fdc2a6bf2d19"
+    "2ff4f966ee2263951a226e6f973d31aafb20cea9b21523b34df8fdc2a6bf2d19",
+    "ca5ade091dd171ffd32bb7d44dc12231adb8aec5f8872cd7d2da51160d53b3bd",
+    "d7d24dfc88dfc6e405d84dfc16ac3cb6432da99b03430a5872f4e75be7f8b861",
+    "fa3db10a9a043b470290557cd98563fad09d41ab94334b9b3ea5646378f74626",
+    "4adf7a5c3ee4002f734b704ebbcfa94437449e50bd24747d5a951ceed43f10a4",
+    "6bd8d134b36516b1a81282bddc5e483ccebfda095530982f9dac6a8313fab80e",
+    "90cd00d8154e378b30d675185790a5280aea6c980dbfe3d29d935b1be8021f14"
   ],
   "titles": [
-    "Mom sues Google, says Gemini urged teen daughter to run away",
-    "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "‘Hawaii Five-O’ Star Chi McBride’s Cause Of Death Revealed",
-    "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
     "Muse Glimmer 1.5",
     "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
     "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
@@ -5301,22 +5296,27 @@
     "Ask HN: So, where is all the improvement?",
     "SpaceX Super Heavy Booster Heads to Launch Pad",
     "Claude sabotaged latest Strata 0.2.35 release",
-    "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
+    "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "Skydance Legal Chief Makan Delrahim Unveils Senior Leadership Team",
+    "Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts",
+    "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
+    "Robots build solar farms as US solar power growth faces labor shortage",
+    "NEPSE declines 10.14 points to close at 2,561.23"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "gaming": 19,
+      "nepal": 19,
       "ai": 14,
-      "tech": 18,
+      "tech": 19,
       "business": 6,
-      "music": 18,
+      "music": 19,
       "science": 9
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 180
+    "calls": 181
   }
 }
