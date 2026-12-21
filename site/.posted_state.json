@@ -1,7 +1,5 @@
 {
   "seen": [
-    "dbea3f36c6bf1c428aabcc5654bf9449e778ee210d46d5dafe502d09a311cc04",
-    "c3f491c45d5181f47a29e8813b8a0ce3a9586aa35afb46051085c37ab220bfac",
     "7e2258c27f963b23ff51067fcbdbc471bfff9c92b4451af5b2ac670260cf9828",
     "37269f5d97852e839af03985044c1410650286b85b62b0d436e253d8d75d43ea",
     "a30d161117199ce10c2307b0327906031a98a7543954e165da934b3e400f8cf7",
@@ -4999,7 +4997,9 @@
     "062cac4cb7e1f7570f8ae4b9c3adfb565c52264a28604dc9d51a4d3b6ca53385",
     "e5770c67c646f73e4138ffb0e14313bd9fe3328249a7952ad9d281e851494b36",
     "cbf7e86777c9e49180f758051e77485f241381effe73d418387d3a5b7df77867",
-    "48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0"
+    "48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0",
+    "ca91afae2c586c19c11d0fbf63401555624447b25eb62c71e3edf1bed3f60882",
+    "90fd8c31edb6d24dfceaf9e5fac8d7428da5f09acef9ee08c7e9466a87a01867"
   ],
   "titles": [
     "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 168
+    "calls": 169
   }
 }
