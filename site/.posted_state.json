@@ -1,6 +1,5 @@
 {
   "seen": [
-    "09af5f2fe7dbc2daed9f8a048908b894075cdf850a0382f2c23190c11e9ef502",
     "ac2b9f3f2950b2e07ef5a385f48939e48b2a5f767ef5f67da781dfedcc095f9a",
     "e187ae8f054ed9d958c806550d1d4c6694541e4056933c9507af2690bf9c4cb7",
     "a106f64997c8e8c09ffc7ae05a2d7c80ad17e0b336f5d2312a5e4dc018b4d360",
@@ -4999,10 +4998,10 @@
     "1bcf65b164171f6f9286c01e34fc78deb8561727e66a39680a53fadff528ecb3",
     "2cbab1a2f28d82c72111fbbadd8942dfb6f2b3c9bdf4e2e633a453ecb89c9e65",
     "9ac25fc99c0443376c410ea490c698931f51a737b8ccab0af91a6bda05bc39eb",
-    "5cebb422ae60115083f0acaba0c59a2ac4ec0b1899aa6639ba03f5f3bbf9e3ab"
+    "5cebb422ae60115083f0acaba0c59a2ac4ec0b1899aa6639ba03f5f3bbf9e3ab",
+    "aeb6f128bde20867581af4d668f91dabd8a93ff557345a639e1caa0a893d772f"
   ],
   "titles": [
-    "Avengers: Doomsday: The Kotaku Review",
     "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
     "NEPSE edges up marginally as turnover reaches Rs 2.85 billion",
     "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -5301,7 +5300,8 @@
     "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
     "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
     "Why biologists sense an AI reckoning ahead",
-    "Ask HN: So, where is all the improvement?"
+    "Ask HN: So, where is all the improvement?",
+    "SpaceX Super Heavy Booster Heads to Launch Pad"
   ],
   "daily": {
     "2026-12-21": {
@@ -5312,7 +5312,7 @@
       "tech": 17,
       "business": 6,
       "music": 18,
-      "science": 8
+      "science": 9
     }
   },
   "llm": {

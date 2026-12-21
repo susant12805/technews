@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T19:57:42.590992+00:00",
+  "updated": "2026-12-21T20:07:41.519915+00:00",
   "posts": [
+    {
+      "id": "aeb6f128bde20867581af4d668f91dabd8a93ff557345a639e1caa0a893d772f",
+      "created_at": "2026-12-21T20:07:41.519915+00:00",
+      "category": "science",
+      "headline": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aeb6f128bde20867581af4d668f91dabd8a93ff557345a639e1caa0a893d772f",
+      "source_title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5cebb422ae60115083f0acaba0c59a2ac4ec0b1899aa6639ba03f5f3bbf9e3ab",
       "created_at": "2026-12-21T19:57:42.590992+00:00",
@@ -2422,22 +2436,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-20T14:40:33.158712+00:00"
-    },
-    {
-      "id": "94c2778c67c25f239eb1bf5ea7817cb5e0368771f198c8979ba4efba8a8f502e",
-      "created_at": "2026-12-20T14:25:50.305259+00:00",
-      "category": "music",
-      "headline": "Charli xcx Performs on Saturday Night Live",
-      "summary": "UK pop star Charli xcx performed 'Camera' along with a medley of 'Wall of Sound' and 'House' on Saturday Night Live with a gothic Christmas theme.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Charli-XCX-on-SNL.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=94c2778c67c25f239eb1bf5ea7817cb5e0368771f198c8979ba4efba8a8f502e",
-      "source_title": "Charli xcx Gives Saturday Night Live a Gothic Christmas",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "चार्ली एक्ससीएक्सले ‘सटरडे नाइट लाइभ’ मा प्रस्तुत गरे प्रस्तुति",
-      "summary_ne": "बेलायती पप गायिका चार्ली एक्ससीएक्सले गोथिक क्रिसमस थिममा ‘सटरडे नाइट लाइभ’ कार्यक्रममा ‘क्यामेरा’ तथा ‘वाल अफ साउन्ड’ र ‘हाउस’ को मेड्ली प्रस्तुत गरिन्।"
     }
   ]
 }
