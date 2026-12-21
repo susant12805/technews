@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T20:42:48.100188+00:00",
+  "updated": "2026-12-21T20:52:59.131035+00:00",
   "posts": [
+    {
+      "id": "c8068779d253e3f5c591677c5e449265e0a5e06b945b106fc0f558808e2a9b28",
+      "created_at": "2026-12-21T20:52:59.131035+00:00",
+      "category": "business",
+      "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c8068779d253e3f5c591677c5e449265e0a5e06b945b106fc0f558808e2a9b28",
+      "source_title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "90cd00d8154e378b30d675185790a5280aea6c980dbfe3d29d935b1be8021f14",
       "created_at": "2026-12-21T20:42:48.100188+00:00",
@@ -2415,23 +2429,6 @@
       "headline_ne": "a16z का मार्टिन क्यासाडो एआईमा यति धेरै सफल भएका छन् कि उनी आफ्नै ‘वेस्टवर्ल्ड’ निर्माण गर्दैछन्",
       "summary_ne": "मार्टिन क्यासाडो एआईमा यति धेरै होमिएका छन् कि उनले 'वेस्टवर्ल्ड'बाट प्रेरित भएर एउटा निरन्तर रहने संसार निर्माण गरिरहेका छन्। उनले आफ्नो घर ग्रोकबटको जिम्मा लगाएका छन् र यसलाई 'वियर्ड साइन्स' शैलीको घर बनाउन अनुमति दिएका छन्।",
       "hot_since": "2026-12-21T08:30:50.426196+00:00"
-    },
-    {
-      "id": "3b0358697731b1d1a7293e526bdadabb319e75c351fd6d616dd344f3ac4de8b6",
-      "created_at": "2026-12-20T16:15:30.437587+00:00",
-      "category": "music",
-      "headline": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
-      "summary": "\"You guys just flew a drone into my head!\" The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival Alex Young",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/the-chainsmokers-guy-hit-by-drone/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Chainsmokers-drone.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3b0358697731b1d1a7293e526bdadabb319e75c351fd6d616dd344f3ac4de8b6",
-      "source_title": "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "भारतीय सांगीतिक महोत्सवमा द चेनस्मोकर्सका ड्रू ट्यागर्टलाई ड्रोनले टाउकोमा हान्यो",
-      "summary_ne": "\"तिमीहरूले मेरो टाउकोमा ड्रोन ठोक्कायौ!\" भारतीय सांगीतिक महोत्सवमा द चेनस्मोकर्सका ड्रू ट्यागर्टलाई ड्रोनले टाउकोमा हान्यो — एलेक्स योङ",
-      "hot_since": "2026-12-20T21:50:25.759058+00:00"
     }
   ]
 }

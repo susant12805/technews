@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c3da36bdc42a198ce9bc0cb3c41204eac3e3b189df1e3acb97531b37eaccb2f7",
     "77533ea5d1c840fb7a1a5e194e510e8de60699ef7818d3dc9228df890a21edb7",
     "685192ff228bd6a738faf52cd10c2dac6ff0ac36cb696fad5759e96e9ffd28df",
     "e69e09f1a8003d8905abf903d2328b5616a0bf7b5660d46701a6098d61321b0e",
@@ -4999,10 +4998,10 @@
     "fa3db10a9a043b470290557cd98563fad09d41ab94334b9b3ea5646378f74626",
     "4adf7a5c3ee4002f734b704ebbcfa94437449e50bd24747d5a951ceed43f10a4",
     "6bd8d134b36516b1a81282bddc5e483ccebfda095530982f9dac6a8313fab80e",
-    "90cd00d8154e378b30d675185790a5280aea6c980dbfe3d29d935b1be8021f14"
+    "90cd00d8154e378b30d675185790a5280aea6c980dbfe3d29d935b1be8021f14",
+    "c8068779d253e3f5c591677c5e449265e0a5e06b945b106fc0f558808e2a9b28"
   ],
   "titles": [
-    "Muse Glimmer 1.5",
     "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
     "Nick Cannon Calls Mariah Carey Divorce ‘The Greatest Sense of Failure I Had Ever Felt’ & Blames His Ego for Split",
     "Bangladeshi parliamentary delegation pays courtesy call on Speaker Aryal",
@@ -5301,7 +5300,8 @@
     "Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts",
     "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
     "Robots build solar farms as US solar power growth faces labor shortage",
-    "NEPSE declines 10.14 points to close at 2,561.23"
+    "NEPSE declines 10.14 points to close at 2,561.23",
+    "Microsoft boss calls out 'ever-increasing tax' created by new AI models"
   ],
   "daily": {
     "2026-12-21": {
@@ -5310,7 +5310,7 @@
       "nepal": 19,
       "ai": 14,
       "tech": 19,
-      "business": 6,
+      "business": 7,
       "music": 19,
       "science": 9
     }
