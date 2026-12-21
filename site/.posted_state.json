@@ -1,10 +1,5 @@
 {
   "seen": [
-    "51890392d81878dbaf09e541b4d524a2b68231515f779161c05068ef2c987808",
-    "1c6f8ebd7a920be919ceb386257c0401294bb46f4c19c3169b3c40a80ce42b2f",
-    "8655e47b3119626a14a19617f56c98786c0a06a422a420ef272604f9aa1d4d1c",
-    "07acc67ccdb246e9784624fc6dc3987e99a2e605db38885de69d7fc5bd1d5d29",
-    "4a2c4a62b60fac1f66e9afd2f671f0c458f7614b341000c7c52719a4cc7296b4",
     "23975f90e8151bd7184b6985f8c11be3ed4dd5dab27a11b0891330e1fd439baf",
     "261021f9dc5d23f8c3da952abd71a15ec9c8f398bcdcc3c052dea8af3ca9f6c6",
     "b33c662a81560b50246166123ef8557126e66fd4754efe8b86cc2f2ea87d7fa1",
@@ -4999,13 +4994,14 @@
     "5028b7446f974d8e82d4dc18703eb1a41c9f520ec0ae689aac9c010d5ecd4de4",
     "b7ae0ce2c9fb739e5aa3353f0fee06fc198953a29744a0c1b0a0ea9dd0c7a35d",
     "24fe9f488ac417d15e29456d0a957abbfafa31dea54a3bf894c4dbf835bd6cdb",
-    "3a291070e2436960064661e0dafd4f38067f3aaadbbd83da3500ce548f33c40b"
+    "3a291070e2436960064661e0dafd4f38067f3aaadbbd83da3500ce548f33c40b",
+    "955d67b69e93c64c9bdedcfee87d2d47c3660a6bb80c553aef097e3ad0256d18",
+    "111360bdaca291fdb70edb7df466682c579e227b1dd9dc13a30b7275e75dfacc",
+    "6966e0b65bcf55ef547f624472cfd48ecd03647370985edbb7d3db50974e5774",
+    "4f04ab158ad224359fdc74e6517decc2c66235f665ac99c588ff6fda5beadd07",
+    "371080873bd4912643711297c683b2bd20c976489401c56ce2a08e6388f5cfe5"
   ],
   "titles": [
-    "Anthropic's Rattle Language",
-    "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
-    "Supreme Court rules national ID cannot be mandatory for banking services until data protection law is enacted",
-    "Space Station Festivities",
     "Randy Newman’s Latest Song Is About Taylor Swift",
     "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
     "Nepal wants justice for peacekeepers killed in Israeli attack, Shah tells UN chief",
@@ -5301,22 +5297,26 @@
     "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
     "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
     "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-    "Mystery MERS cases in China prompt concern over how it is spreading"
+    "Mystery MERS cases in China prompt concern over how it is spreading",
+    "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as MCU Reset and Film Ideas Mapped Out Through 2042",
+    "Two killed, including driver, in EV accident in Siraha",
+    "Top 2026 Music Lawsuits, Doechii’s Gotye Response, Prince Estate Battle & More Legal News",
+    "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 15,
-      "gaming": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "nepal": 16,
       "ai": 7,
       "tech": 14,
       "business": 6,
-      "music": 15,
+      "music": 16,
       "science": 8
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 150
+    "calls": 151
   }
 }
