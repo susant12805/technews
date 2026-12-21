@@ -1,8 +1,5 @@
 {
   "seen": [
-    "261021f9dc5d23f8c3da952abd71a15ec9c8f398bcdcc3c052dea8af3ca9f6c6",
-    "b33c662a81560b50246166123ef8557126e66fd4754efe8b86cc2f2ea87d7fa1",
-    "88211d8a93a1cda27f12f3b76b345128bba0514bcb760c74cbfa26200834526f",
     "094d5cb14035e559752fce3655a8add2bc3fd8debe785ac189f6fcae183fa15b",
     "233efdd7ee0c1d21b715c335f941af625858f61c4b7c8ff586b3054f3b26848e",
     "abe60ff3a834caf0ae0f3516a20fa7390d10ff1e68ef45028adf8de929ec0b4d",
@@ -4999,10 +4996,12 @@
     "6966e0b65bcf55ef547f624472cfd48ecd03647370985edbb7d3db50974e5774",
     "4f04ab158ad224359fdc74e6517decc2c66235f665ac99c588ff6fda5beadd07",
     "371080873bd4912643711297c683b2bd20c976489401c56ce2a08e6388f5cfe5",
-    "955a295a8752f07bf03599f7cf68a76c9f253987febb331e8c3f7799e5a84478"
+    "955a295a8752f07bf03599f7cf68a76c9f253987febb331e8c3f7799e5a84478",
+    "268ed2e6b60f4ecd2dae4d2494e113a40c39481acbe5db0c1aa4c38f8c02896a",
+    "0b17cf713c246d1fe60c5b7a83a180d49371dd48088f8339b94ede3462bba854",
+    "8523379bf222734e630c54f653382681564ed771d368ab46524d3d4365ab6246"
   ],
   "titles": [
-    "Randy Newman’s Latest Song Is About Taylor Swift",
     "Lou Reed to Be Posthumously Inducted Into Songwriters Hall of Fame",
     "Nepal wants justice for peacekeepers killed in Israeli attack, Shah tells UN chief",
     "Ask HN: Should HN have its own /meet page?",
@@ -5301,14 +5300,15 @@
     "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as MCU Reset and Film Ideas Mapped Out Through 2042",
     "Two killed, including driver, in EV accident in Siraha",
     "Top 2026 Music Lawsuits, Doechii’s Gotye Response, Prince Estate Battle & More Legal News",
-    "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea"
+    "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
+    "Earendil releases Pi Roam, an open-source agentic operating system"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 16,
       "gaming": 16,
       "nepal": 16,
-      "ai": 7,
+      "ai": 8,
       "tech": 14,
       "business": 6,
       "music": 16,

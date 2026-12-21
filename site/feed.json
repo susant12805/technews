@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T17:07:48.909861+00:00",
+  "updated": "2026-12-21T17:22:42.101546+00:00",
   "posts": [
+    {
+      "id": "8523379bf222734e630c54f653382681564ed771d368ab46524d3d4365ab6246",
+      "created_at": "2026-12-21T17:22:42.101546+00:00",
+      "category": "ai",
+      "headline": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8523379bf222734e630c54f653382681564ed771d368ab46524d3d4365ab6246",
+      "source_title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "371080873bd4912643711297c683b2bd20c976489401c56ce2a08e6388f5cfe5",
       "created_at": "2026-12-21T17:07:48.909861+00:00",
@@ -2415,22 +2429,6 @@
       "hot": false,
       "headline_ne": "मैले एआई बटलाई मेरा फोन कलहरू गर्न लगाएँ। यस्तो भयो",
       "summary_ne": "लाखौं मानिसहरूका तर्फबाट एआई बटहरूले फोन कल गरिरहेका छन् - तर एउटा चेतावनी पनि आएको छ।"
-    },
-    {
-      "id": "d04aa39f5a10139d04ba9befd07e3aef4f7dcf6ae9be5ec5f41e55203beb5b0a",
-      "created_at": "2026-12-20T09:05:26.414649+00:00",
-      "category": "gaming",
-      "headline": "Review of Brandon Sanderson’s Novel The Fires of December",
-      "summary": "Brandon Sanderson’s new book, The Fires of December, is a second-chance romantasy novel that struggles with being weighed down by Cosmere lore.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/fires-of-december-brandon-sanderson-review/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fires-of-december.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d04aa39f5a10139d04ba9befd07e3aef4f7dcf6ae9be5ec5f41e55203beb5b0a",
-      "headline_ne": "ब्रान्डन स्याण्डरसनको नयाँ उपन्यास 'द फायर अफ डिसेम्बर' को समीक्षा",
-      "summary_ne": "ब्रान्डन स्याण्डरसनको नयाँ पुस्तक 'द फायर अफ डिसेम्बर' एक रोमान्टेसी उपन्यास हो, जुन कोस्मेर lore का कारण केही भारी भएको छ।",
-      "source_title": "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
