@@ -77,7 +77,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=0464e2152c996e0ce8b655aa7d93a9764c56a4205e719c328da8988947a9a233",
       "source_title": "Bhotekoshi flood: Govt steps up rehabilitation, reconstruction efforts",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "भोटेकोशी बाढी: सरकारद्वारा पुनःस्थापना र पुननिर्माणका प्रयास तीव्र",
+      "summary_ne": "काठमाडौँ: सरकारले रसुवा-भोटेकोशी-त्रिशूली क्षेत्रमा बाढीबाट प्रभावित परिवारहरूका लागि विभिन्न राहत तथा पुनःस्थापना कार्यक्रमहरू कार्यान्वयन भइरहेको जनाएको छ। भोटेकोशी बाढीपीडितहरूलाई राहत प्रदान गर्दै आएको सरकारले अब..."
     },
     {
       "id": "0f09c722e1f112c86f392a07f4fe446fda3f7fcdb5725ea6defcaa62f7323bf3",
@@ -123,8 +125,9 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/chainsmokers-drone-festival.jpg?w=1600&h=900&crop=1",
       "post_url": "https://tech.susantgyawali.com.np/?slug=636c3aa6b67593feb655aef7e0e895da5a8b086cbd4757d0064229aa9abd99d0",
       "source_title": "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T16:40:26.643016+00:00"
     },
     {
       "id": "00c7e0a5e20dbfc8c10f0e99ced091559a6745d91d5ccaab7ce45a54efcdeacd",
