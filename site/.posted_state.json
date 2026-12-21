@@ -1,12 +1,5 @@
 {
   "seen": [
-    "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
-    "b13ba83398a69013c2091f02db1b2d3275718eed93b4a41d90759af40730ea71",
-    "3c957b4b80ed4b88dd491c792aa772bebd8ddc9845430eb9155cd29d81026ab0",
-    "d979d5a373702f05a02cbb7ba6fdb643bcf274ceff954db569f473a073c557ec",
-    "d3f2307ddafc899f0d11af8e8f2e9724a7167f6468f6f5b582060742f3e00d22",
-    "015b8e81af06c85c9f6e4c942cc19f3044aaa20a5bea866c07c8eed098489cd9",
-    "e991522cddaa81458669a45443e3556074c20b98acdb95fc4b3141d0e3fdc6a0",
     "59e3c77873a414b20f1e88ecbb4e2b1d7ef46c8e12a294ab952f41c606d3dfa5",
     "f67bf565bb2c5efb6a9160e14e79b04c58f136a88575ff392ac4c80305972343",
     "03c203d768855056c4f76ab81ea1be1ae477f3fd2288635625e0cb66a87c4fd7",
@@ -4999,12 +4992,16 @@
     "7686e777aa8296aa1571d7e93b061b4f5ec97fd32b95b687915d7522fbb78ff2",
     "96e6b3f9c1a141431205a4a733aac91138e6bc11d14ae9adb6d60be4ec434084",
     "82f0f699d119b24ad32e8611e4a41a3e0c58ecabe96aea8d799f3e5571543d23",
-    "5a897c624745392118bd01949cf6611725b24bee3f13336108d9d313d3306793"
+    "5a897c624745392118bd01949cf6611725b24bee3f13336108d9d313d3306793",
+    "e38f52e974158c8297e523cf4a44da946e337fca0c68b70ddd074e9d859bbb2b",
+    "e8a90a6cd6a73d045f1e30be0083902fef6e986c7db640fbbcb93c54b5ed7c31",
+    "a8428c9e1cb343bc30b6cde11e905989e5e60e73ca9863af2e741788b0477868",
+    "56f07adccfec1616ce83d578f6a7a09bc33f27c76e86281c5b6514b3c1a19e8f",
+    "320d7b18a98d9dd79f18f9c90d06e51926b449fb2cf37d6835a80c8eff7b644d",
+    "3405443e05cba92c63d0b560d52e89005ac91ff3bc8ecbd77832871eb828f0b3",
+    "8e7da778c6611a5b10071d691c6019b9cdff8d46a97149f8348bce0c6b35cfd8"
   ],
   "titles": [
-    "Lies, Damned Lies, and AI Benchmarks",
-    "Elizabeth Holmes Vows “Now You Can See Everything” In Latest Bid To Repeal Fraud Conviction",
-    "Indian External Affairs Minister Jaishankar condoles Mahantha Thakur’s death",
     "Justin Timberlake Reveals Childhood Abuse at Church Daycare in Third Episode of ‘Timberlake’ Doc: ‘I Remember This Feeling of Heartbreak’",
     "There’s A Good Chance We Get A Trailer For The Legend Of Zelda Movie Next Week",
     "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
@@ -5301,13 +5298,16 @@
     "GPT-Ada helps physicists make progress on decades-old problems",
     "The next generation of game development",
     "Gavin Adcock Sets Dec. 30 Grand Opening For Adcock’s Honky Tonk in Downtown Nashville: ‘This Place Means A Lot To So Many People’",
-    "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots"
+    "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "Hira Bahadur Gharti Magar appointed Chief Information Commissioner",
+    "2027 Make-Up Artists and Hair Stylists Guild Awards Nominations: ‘Michael’ Leads Film Nods With Three",
+    "Early Mass Effect: Universe Gameplay Animations Show The Next Evolution Of Biotic Abilities"
   ],
   "daily": {
     "2026-12-21": {
-      "entertainment": 13,
-      "gaming": 13,
-      "nepal": 13,
+      "entertainment": 14,
+      "gaming": 14,
+      "nepal": 14,
       "ai": 5,
       "tech": 10,
       "business": 6,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 130
+    "calls": 131
   }
 }
