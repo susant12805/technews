@@ -1,6 +1,5 @@
 {
   "seen": [
-    "abe60ff3a834caf0ae0f3516a20fa7390d10ff1e68ef45028adf8de929ec0b4d",
     "4ac76bebe00713b0d0f08d0e1e284f8ce121360b3e994b79306232d392bc94a1",
     "50afd1cb6f74bb1d00a35c7d98780f57119fb7b3c5f7c787f70c64a5928ca790",
     "06aa48a94f2e42b7dc2e268f572d327157d9aea6893a848fe6e8deaba1d48e51",
@@ -4999,10 +4998,10 @@
     "0b17cf713c246d1fe60c5b7a83a180d49371dd48088f8339b94ede3462bba854",
     "8523379bf222734e630c54f653382681564ed771d368ab46524d3d4365ab6246",
     "d451c32c28c12e602a5c7cef1cbb03c784cdff25c5612e3dab2416371c23d003",
-    "5fcfeb6e9f770bf5676f1ee68704dcb152d5b2e0d74507dcf08d0b6190d3c07a"
+    "5fcfeb6e9f770bf5676f1ee68704dcb152d5b2e0d74507dcf08d0b6190d3c07a",
+    "44145d9c26ab8ecac83fbde994bcf1d538b63e0e250664ac4c86f0fc9f7b5076"
   ],
   "titles": [
-    "Nepal wants justice for peacekeepers killed in Israeli attack, Shah tells UN chief",
     "Ask HN: Should HN have its own /meet page?",
     "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
     "NASA Takes Quantum Communications to Skies",
@@ -5301,14 +5300,15 @@
     "Top 2026 Music Lawsuits, Doechii’s Gotye Response, Prince Estate Battle & More Legal News",
     "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
     "Earendil releases Pi Roam, an open-source agentic operating system",
-    "Coinbase customers’ identity verification data was exposed in a data breach"
+    "Coinbase customers’ identity verification data was exposed in a data breach",
+    "Proton takes on Google Translate with a privacy-focused translation service"
   ],
   "daily": {
     "2026-12-21": {
       "entertainment": 16,
       "gaming": 16,
       "nepal": 16,
-      "ai": 8,
+      "ai": 9,
       "tech": 15,
       "business": 6,
       "music": 16,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 156
+    "calls": 157
   }
 }

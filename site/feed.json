@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T17:27:39.369081+00:00",
+  "updated": "2026-12-21T17:48:21.268197+00:00",
   "posts": [
+    {
+      "id": "44145d9c26ab8ecac83fbde994bcf1d538b63e0e250664ac4c86f0fc9f7b5076",
+      "created_at": "2026-12-21T17:48:21.268197+00:00",
+      "category": "ai",
+      "headline": "Proton Launches Privacy-Focused AI Translation Service",
+      "summary": "Proton has introduced an AI-powered translation service that supports text, images, and documents across 75 languages. The service does not retain user content or use it to train AI models.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=44145d9c26ab8ecac83fbde994bcf1d538b63e0e250664ac4c86f0fc9f7b5076",
+      "headline_ne": "प्रोटोनले गोपनियतामा आधारित एआई अनुवाद सेवा सुरु गर्यो",
+      "summary_ne": "प्रोटोनले ७५ वटा भाषामा पाठ, तस्बिर र कागजातहरू अनुवाद गर्न सक्ने एआई-संचालित सेवा ल्याएको छ। यो सेवाले प्रयोगकर्ताको सामग्री सुरक्षित राख्दैन वा एआई मोडेलहरू तालिम दिन प्रयोग गर्दैन।",
+      "source_title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d451c32c28c12e602a5c7cef1cbb03c784cdff25c5612e3dab2416371c23d003",
       "created_at": "2026-12-21T17:27:39.369081+00:00",
@@ -424,8 +440,9 @@
       "headline_ne": "एआई एजेन्ट इन्स्टिंक्टले एलेक्सा चेकआउटसँग अमेजन ब्राउजिङ एकीकृत गर्यो",
       "summary_ne": "अमेजन र इन्स्टिंक्टले एजेन्टिक कमर्शमा सहकार्य गरेका छन्, जसले प्रयोगकर्ताहरूलाई इन्स्टिंक्ट एआई एजेन्टमार्फत अमेजन ब्राउज गर्न अनुमति दिन्छ। यद्यपि, ग्राहकहरूले चेकआउट प्रक्रिया पूरा गर्न अझै पनि एलेक्सा प्रयोग गर्नुपर्नेछ।",
       "source_title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-21T17:45:46.522013+00:00"
     },
     {
       "id": "e96534bae8f9e2767e01162dc5b20d0c2695b61cbf80e2711d7931539a52fe63",
@@ -2414,23 +2431,6 @@
       "hot_since": "2026-12-20T09:50:34.089041+00:00",
       "headline_ne": "पीट डेभिडसन ‘SNL’ मा हावर्ड लुट्निकको रूपमा फर्किए, ट्रम्पको खिल्ली उडाए: ‘एपस्टाइनका फाइलहरू सार्वजनिक भएपछि, उनका निजी कुराहरू पनि सार्वजनिक हुनेछन्’",
       "summary_ne": "पीट डेभिडसन स्टुडियो 8H मा फर्किएका छन्। “स्याटरडे नाइट लाइभ” को डिसेम्बर १९ को एपिसोडको सुरुवाती अंशमा, डेभिडसनले डिसेम्बर १७ मा भएको सिनेट बैंकिङ कमिटीको सुनुवाइमा जेन्सेन ह्वाङ र एनभिडियाको बारेमा छलफल गर्ने अमेरिकी वाणिज्य सचिव हावर्ड लुट्निकको भूमिका निभाए। “म हुँ…”"
-    },
-    {
-      "id": "3a6d0ba35025141f2fb6574b1911304c14598517ab6434aa35913f825deb16f5",
-      "created_at": "2026-12-20T09:50:34.087409+00:00",
-      "category": "nepal",
-      "headline": "Syrian President Condoles Deaths of Nepali Peacekeepers",
-      "summary": "Syrian president Ahmed al-Sharaa met with Khanal in Damascus and offered condolences following the deaths of four Nepali soldiers in an Israeli strike. Nepal is currently seeking an independent investigation into the strike that also injured 11 other peacekeepers.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/20/syrian-president-offers-condolences-over-deaths-of-nepali-peacekeepers",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/WhatsAppImage20261220at070606-1797733903.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3a6d0ba35025141f2fb6574b1911304c14598517ab6434aa35913f825deb16f5",
-      "headline_ne": "सिरियाली राष्ट्रपतिद्वारा मृत नेपाली शान्ति सैनिकप्रति समवेदना व्यक्त",
-      "summary_ne": "सिरियाली राष्ट्रपति अहमद अल-शराआले दमासकमा खनालसँग भेट गर्दै इजरायली आक्रमणमा परि चार नेपाली सैनिकको मृत्यु भएको घटनामा समवेदना व्यक्त गर्नुभएको छ। नेपालले ११ जना घाइते हुने गरी भएको उक्त आक्रमणको स्वतन्त्र छानबिनको माग गरिरहेको छ।",
-      "source_title": "Syrian president offers condolences over deaths of Nepali peacekeepers",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-20T09:50:34.087409+00:00"
     }
   ]
 }
