@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7fa6b7972ebab4256f1a958bb0a841174a0a4a9a4ea4dfaae3b635578a6efa3b",
-    "5824d0d7dceef5b2b316885946ece400a29e14b3956d06cba02aa17d2283b3ee",
-    "eb23731e6ea8cc71bf0abf674425d4c7f4daecf6c9823b33004485bda68cdd9c",
     "8bde97dc580b035d619246435f7d759a71ea3c5dd320dedba973f778f0c83b8b",
     "8d27edeffc86c44a3a5c4168980601b6b79fd95da5c348fb66bac8eed0b85c98",
     "46c64a752c9c2e97ac6f80318aab95419c392abd5cea3cfdc2faeeb3eafbfc0a",
@@ -4999,10 +4996,12 @@
     "fd887d21229d60bee7d1bf42414fe9256d63ac0726f61df9a82ebdb67cf36330",
     "7dc6c5c1c73369e23cd22da497e5b0aeea0927dd488c31a9fbfbb8578ef60192",
     "b285b7b2d59b1061f852f6d6181f2f221881e1293830820005587e07cae78143",
-    "0e27d9ca77b06f33b2f22f6e8b30bb4c3a6344c308dcbad86e0ff9b2180eb55a"
+    "0e27d9ca77b06f33b2f22f6e8b30bb4c3a6344c308dcbad86e0ff9b2180eb55a",
+    "af635d57f92130056a26dc0e6ffa2913ee9af945be2e3de013f7a74507463235",
+    "a3cb6d6e6b7a9d5723f02ae8af30cd7a5d0484877a2cec3189ea42a367569816",
+    "00c7e0a5e20dbfc8c10f0e99ced091559a6745d91d5ccaab7ce45a54efcdeacd"
   ],
   "titles": [
-    "Sex Pistols Featuring Frank Carter Cancel Final Shows as Steve Jones Ordered to Rest",
     "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
     "OpenAI adds live video chat to ChatGPT",
     "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
@@ -5301,7 +5300,8 @@
     "How Three Famous Scientists Became Broadway Producers for ‘Galileo’",
     "Rihanna Spreads Holiday Cheer in Stockton at Annual Toys For Joy Celebration: ‘There’s a Star in Every Community’",
     "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
-    "Meta Spies on Muse Conversations"
+    "Meta Spies on Muse Conversations",
+    "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’"
   ],
   "daily": {
     "2026-12-21": {
@@ -5311,12 +5311,12 @@
       "ai": 6,
       "tech": 12,
       "business": 6,
-      "music": 12,
+      "music": 13,
       "science": 5
     }
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 138
+    "calls": 139
   }
 }

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T15:30:41.311864+00:00",
+  "updated": "2026-12-21T15:35:47.515049+00:00",
   "posts": [
+    {
+      "id": "00c7e0a5e20dbfc8c10f0e99ced091559a6745d91d5ccaab7ce45a54efcdeacd",
+      "created_at": "2026-12-21T15:35:47.515049+00:00",
+      "category": "music",
+      "headline": "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’",
+      "summary": "The finalist has a history with Billboard the precedes his time on the NBC talent show.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/pop/the-voice-kyle-davis-tears-for-fears-kelly-clarkson-1236410862/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=00c7e0a5e20dbfc8c10f0e99ced091559a6745d91d5ccaab7ce45a54efcdeacd",
+      "source_title": "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0e27d9ca77b06f33b2f22f6e8b30bb4c3a6344c308dcbad86e0ff9b2180eb55a",
       "created_at": "2026-12-21T15:30:41.311864+00:00",
@@ -2433,23 +2447,6 @@
       "hot_since": "2026-12-20T05:15:26.953133+00:00",
       "headline_ne": "टिमथी चालमेटको 'SNL' मोनोलगमा टिना फे, जेसन मोमोआ र माइकल बी जोर्डनको अचानक प्रवेश",
       "summary_ne": "शनिबार नाइट लाइभले यस वर्षको अन्तिम शो प्रस्तुत गर्दा, २०३२ (२०२७) लाई स्वागत गर्न स्टुडियो 8H मा लोर्न माइकल्सका धेरै साथीहरूको उपस्थिति रहेको थियो। एनबीसीको यस स्केच कमेडी शोको आजको एपिसोडमा होस्टको प्रस्तुति चलिरहँदा टिना फे, जेसन मोमोआ र माइकल बी जोर्डनले आश्चर्यजनक रूपमा प्रवेश गरेका थिए।"
-    },
-    {
-      "id": "d88435e5af200edfbb4351f3a82c20a5e0d532f9eaa42c8ab821093d14e23558",
-      "created_at": "2026-12-20T05:05:30.660066+00:00",
-      "category": "nepal",
-      "headline": "Nepal Urges UN-Led Investigation Into Attack Killing Peacekeepers in Syria",
-      "summary": "Foreign Minister Shishir Khanal has requested the Syrian government to fully cooperate with an independent United Nations investigation. The probe follows an attack in Syria that resulted in the deaths of four Nepali peacekeepers. Khanal made the call during separate meetings with Syrian President Ahmed al-Sharaa and Foreign Minister Asaad.",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/nepal-probe-attack-syria.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Shishir-Khanal-in-Syria-1024x576-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d88435e5af200edfbb4351f3a82c20a5e0d532f9eaa42c8ab821093d14e23558",
-      "headline_ne": "सिरियामा शान्ति सेनामाथिको आक्रमणको संयुक्त राष्ट्रसंघीय छानबिन गर्न नेपालको आग्रह",
-      "summary_ne": "परराष्ट्रमन्त्री शिशिर खनालले सिरियाली सरकारलाई संयुक्त राष्ट्रसंघको नेतृत्वमा निष्पक्ष छानबिनका लागि पूर्ण सहयोग गर्न आग्रह गरेका छन्। सिरियामा भएको आक्रमणमा चार नेपाली शान्ति सेनाको मृत्यु भएपछि यो माग गरिएको हो। खनालले सिरियाका राष्ट्रपति अहमद अल-शरा र परराष्ट्रमन्त्री असअदसँगको छुट्टाछुट्टै भेटका क्रममा यो आग्रह गरेका हुन्।",
-      "source_title": "Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-20T05:05:30.660066+00:00"
     }
   ]
 }
