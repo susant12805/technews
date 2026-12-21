@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8b57568065e1aeef2c39eebec75ab9dae06e82c8bee3dd1375c061984111f004",
     "7831f720c391f1e50f04b09f74f66c560456401ad53da64b95b68b9f9be21cea",
     "b93f9eeb5bbc17f718288b8428613352bffd42871438ff21f65961be73de0aee",
     "173ca72e92694fe732e1aea51c148e5300efef2771a16116977f73e5a3f49482",
@@ -4999,7 +4998,8 @@
     "5e97b2008a894151d5d76bb0449872dcb54c5c48a37f6a465f8d489e5bcf8d08",
     "ff35e41a9061f7bea10b9211ac3ee56cbe871bf87d64cfc80d4a7aaeb53fa7d0",
     "eabf675e5c3fb4297aa0493cf665348119bacde31a47d15b93eb9b7b2856c82d",
-    "7eac0dec2d2fc9927e714ef7354ce6fe0e2d2f7d9c87f358ecc8ba9d3715b085"
+    "7eac0dec2d2fc9927e714ef7354ce6fe0e2d2f7d9c87f358ecc8ba9d3715b085",
+    "32597749e512183717a5d029f057281edafe07b385849e7bff540ef4d7f9590e"
   ],
   "titles": [
     "Cartel of building firms overcharged for schools and hospitals, regulator says",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-21",
-    "calls": 122
+    "calls": 123
   }
 }
