@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T07:25:49.249586+00:00",
+  "updated": "2026-12-21T08:00:50.908106+00:00",
   "posts": [
+    {
+      "id": "8aea13bc58ce13adbc0d8266c3b2177e4d79256901d893efbb3b57f6d9a1f6c2",
+      "created_at": "2026-12-21T08:00:50.908106+00:00",
+      "category": "science",
+      "headline": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
+      "summary": "An unprecedented bloom in octopus numbers around south-west England has brought opportunities and challenges for the fishing industry, raising questions about how to handle their impact on other species",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604787-uks-unprecedented-octopus-explosion-set-to-continue-as-seas-heat-up/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323745077.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8aea13bc58ce13adbc0d8266c3b2177e4d79256901d893efbb3b57f6d9a1f6c2",
+      "source_title": "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "bebb34c690dcce1e79acc8948b9d34cd5c84804ba478d47f44ec9f67ec6ae0dc",
       "created_at": "2026-12-21T07:25:49.249586+00:00",
@@ -2463,22 +2477,6 @@
       "hot": false,
       "headline_ne": "फिगर स्केटलर एम्बर ग्लेनलाई 'म्याजिक: द ग्यादरिङ' खेलप्रति गहिरो रुचि",
       "summary_ne": "टिम यूएसएकी फिगर स्केटलर तथा 'डान्सिङ विथ द स्टार्स' की फाइनलिस्ट एम्बर ग्लेनले अन्ततः भिडियो गेम खेल्ने समय पाएकी छिन्। उच्च स्तरमा प्रतिस्पर्धा गर्दै बितेको उनको बाल्यकालपछि, उनले भर्खरै एउटा गेमिङ पिसी खरिद गरेकी छिन् र खेल्नका लागि बस्दैछिन्। ग्लेनलाई नयाँ कुराहरू हेर्न र खेल्न मन पर्छ..."
-    },
-    {
-      "id": "5c76ca4282b993fbee69641716c3c2aeaae55bac617f689dc7d3c4cf601e3a51",
-      "created_at": "2026-12-19T14:40:33.234519+00:00",
-      "category": "nepal",
-      "headline": "Nepali Delegation Visits Syria and Israel Following Deadly Strike",
-      "summary": "A 10-member Nepali delegation is traveling to Syria and Israel to visit the attack site and meet injured Nepali troops. The group will also seek explanations from Israeli leaders regarding the Wednesday strike that killed four soldiers, and will push for an international probe.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/19/khanal-heads-to-syria-israel-to-seek-international-probe-into-killing-of-four-soldiers",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/SishirKhanalTUAirportNepalPhotoLibrary1-1797645429.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5c76ca4282b993fbee69641716c3c2aeaae55bac617f689dc7d3c4cf601e3a51",
-      "headline_ne": "चार सैनिकको मृत्युको घटनामा अन्तर्राष्ट्रिय छानबिनको माग गर्दै नेपाली प्रतिनिधिमण्डल सिरिया र इजरायल जाँदै",
-      "summary_ne": "बुधवार भएको घातक आक्रमणको घटनाबारे इजरायली नेताहरूसँग स्पष्टीकरण माग्न र घाइते नेपाली सैनिकहरूलाई भेट्न १० सदस्यीय नेपाली प्रतिनिधिमण्डलले आक्रमण स्थलको भ्रमण गर्ने भएको छ।",
-      "source_title": "Khanal heads to Syria, Israel to seek international probe into killing of four soldiers",
-      "trend": 2,
-      "hot": false
     }
   ]
 }
