@@ -1,6 +1,5 @@
 {
   "seen": [
-    "45661b8941e1b12706b6f60bddd46add7425ab487d6d873e3e65af51b25bfdd4",
     "822d6d5344cfd5b5c5b3c330665df2f32bc5d8f5be34a7965d4a7fcd059125a5",
     "89522b1065d490c791f52f77fc2b569239b555b468093c04a50f48f6a6f86077",
     "dbefa163226be548a30d941c6a64d24f860c1dd5b2e9ae589ec6950677fc8922",
@@ -4999,10 +4998,10 @@
     "5e640f61dfc6a2edb0cb8b69d4ef023cf643fc51531c1b222db4b24bb3511aaf",
     "e5f8765ed684959f46e51152fb9d6a0878e959325e3f18f24b77cb9cc0c85ccb",
     "75386e6b21d15c31eeb50ebe4282ca1f5b28f1ffc20f39b53cfcc0a37a9d83e7",
-    "07551904032323b22f3842b9ca8fdccd2ace2ef3da3e8500fd4d54a5a7ca7518"
+    "07551904032323b22f3842b9ca8fdccd2ace2ef3da3e8500fd4d54a5a7ca7518",
+    "d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb"
   ],
   "titles": [
-    "When to Take a Bathroom Break During 'Dune: Part Three'",
     "Morgan Wallen and Ashton Kutcher Set a Friendly Wager for a Very Good Cause",
     "Can the Avengers assemble more job opportunities in the UK's film industry?",
     "In 2026, we asked what TVs were really doing with our data",
@@ -5301,7 +5300,8 @@
     "Tina Daheley named as new BBC Breakfast host",
     "To Anthropic: \"Not a great way for paying back what you learned from others\"",
     "China threatens 'measures' against US laws to restrict AI chip exports",
-    "When we look at AI all we see is ourselves"
+    "When we look at AI all we see is ourselves",
+    "“The answer is no”: What comes next after Americans voted against data centers?"
   ],
   "daily": {
     "2026-12-21": {
@@ -5309,7 +5309,7 @@
       "gaming": 11,
       "nepal": 11,
       "ai": 1,
-      "tech": 8,
+      "tech": 9,
       "business": 6,
       "music": 1,
       "science": 3
