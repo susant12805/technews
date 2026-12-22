@@ -1,11 +1,5 @@
 {
   "seen": [
-    "5a1a82ce8d070ac28e7ba5952ef9c99be54210ca5a05e4d8113d4b45064127e8",
-    "d61842fe58236b3feb0c7e744bdb963ab68b3b658cea87ea311ed052819812d5",
-    "94e93806d19ca32f61c69f81fe9bf6af79989465a8fb9a0fc19d0a61553515a5",
-    "7320cfde51c5eed43d5a7163732c7660d09c1b48b45649d2ec18052ea887ef27",
-    "1bfb5667d343aabc63536faa5373d5db0b1c84f30bf95843047a33b9e9d8211e",
-    "577d91c08063c6e7abe3371bb762c35612727e9dbd3470e59a9c14cf3f82bc79",
     "fa1d73bcbb703ebd72f1149c23c58df36c2f4390d10e37c795d666b1d81e06bf",
     "537308e9ed0278b47ee2554fb00d3ddad7a784d0ab58319ed308686c4683c891",
     "755456d50cbdef8419dd01c5baf34ab4f91aca5cb411237c4b3d680a94210b09",
@@ -4999,14 +4993,15 @@
     "ea1ca8cff452be1af560d2e79f7866fd7250a96f0d01fed4ac2f0f9dc46304e4",
     "0ea02f488bab066a8bf9286062c61cba3ed478941f9368975f3975cd93529bb4",
     "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
-    "ab3caff7a0521ab149c37e1edf0086a29296826d3392ab56226a79d0de5e8808"
+    "ab3caff7a0521ab149c37e1edf0086a29296826d3392ab56226a79d0de5e8808",
+    "3165f854e1bd6030cbc500a18afef6278d630b4aab0ae0d8b2c8b47b9e206aa8",
+    "3e5bf4c21d6822ce0689b26bb47528e3b7db55b5fcedcd6bd3f5c111af4e2f7f",
+    "3e9dc3788730c778ba04c66066798f5697961c197f2be577153248f793418ba7",
+    "63e58d05623a7d2b065615a7058ae9a88395bedc1efef0f54fbc046ba3179a88",
+    "9b4cb5edefecf971c4e7843ce43f4d3541c99a6eda8d87a2cd06d7d04ca180b9",
+    "bc86d43a4f59d0bbd832735317c0dca70bb65dc074d57bc893ba29f2eef7a9d0"
   ],
   "titles": [
-    "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-    "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties",
-    "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
-    "I asked an AI bot to make my phone calls. Here's what happened",
-    "Syrian president offers condolences over deaths of Nepali peacekeepers",
     "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
     "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
     "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
@@ -5301,15 +5296,20 @@
     "Claude Opus 5.6 requires data retention by default",
     "House of Representatives meeting scheduled for Wednesday",
     "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
-    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back",
+    "Mistral Discovery: Frontier AI in the hands of scientists",
+    "Govt abolishes Railway Department",
+    "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
+    "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 17,
-      "entertainment": 17,
-      "tech": 17,
-      "music": 17,
-      "nepal": 17,
+      "gaming": 18,
+      "entertainment": 18,
+      "tech": 18,
+      "music": 18,
+      "nepal": 18,
       "business": 7,
       "science": 9,
       "ai": 6
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 170
+    "calls": 171
   }
 }
