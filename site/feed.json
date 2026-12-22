@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T15:00:55.215731+00:00",
+  "updated": "2026-12-22T15:25:31.494130+00:00",
   "posts": [
+    {
+      "id": "b3893484dcf29d44d2e17a10a9dc0e7b04d0daeb25420b4734e73cd33d5e70fd",
+      "created_at": "2026-12-22T15:25:31.494130+00:00",
+      "category": "music",
+      "headline": "Solange Launches A Seat at the Table Archive",
+      "summary": "“Seven States” arrives with never-before-seen performance clips, photos, and rehearsal videos",
+      "source_name": "RSS: News",
+      "source_url": "https://pitchfork.com/story/solange-launches-a-seat-at-the-table-archive/",
+      "image": "https://media.pitchfork.com/photos/6b2a8f6a7e6ad9eef5580be1/master/pass/GettyImages-894715796.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b3893484dcf29d44d2e17a10a9dc0e7b04d0daeb25420b4734e73cd33d5e70fd",
+      "source_title": "Solange Launches A Seat at the Table Archive",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9b477168eaddfa0822e2a0a31f52b91c66900819fd98a7b8032d10ac60756513",
       "created_at": "2026-12-22T15:00:55.215731+00:00",
@@ -2419,20 +2433,6 @@
       "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324602147.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=ec726c5fc5f51ac47bb2a0e77865a0d3a5d699912760b0971d83abc0a0c6131b",
       "source_title": "The US was premature in approving a cancer-detecting blood test",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf",
-      "created_at": "2026-12-21T15:01:46.371916+00:00",
-      "category": "tech",
-      "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf",
-      "source_title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
       "trend": 0,
       "hot": false
     }

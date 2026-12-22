@@ -1,7 +1,5 @@
 {
   "seen": [
-    "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155",
-    "05e38643b3f7afca332c983334cb532ef1a8f9bb544da50d9ef1971802e8447b",
     "805c523ed4bf278e45997c6bf6fd6f255ec01a690a60d2455f6bb3fe62b25ad3",
     "819672baa4b4ca785ef308e633b2b47dcfdd9c48b78540a728fa6270bc316a35",
     "413f42fa955686eadaacada5cf9dbefda3dff21dc4dd6c6df4c54a82354b90f7",
@@ -4999,10 +4997,11 @@
     "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
     "9b477168eaddfa0822e2a0a31f52b91c66900819fd98a7b8032d10ac60756513",
     "27c766ab67cc14cb1907dc7a9968aa86caf7778a1793196458058b253e891146",
-    "ba9cbd0d1dabc4cfcc980f76e97bdba8c9e6abd76d48b3d2cf60f70c46047020"
+    "ba9cbd0d1dabc4cfcc980f76e97bdba8c9e6abd76d48b3d2cf60f70c46047020",
+    "d5fbd19cef1d8536dd9d5e170af80c08909b1875f80285340344d19f21046547",
+    "b3893484dcf29d44d2e17a10a9dc0e7b04d0daeb25420b4734e73cd33d5e70fd"
   ],
   "titles": [
-    "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
     "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
     "KMC rescues 2,871 people living on streets",
     "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online",
@@ -5301,14 +5300,15 @@
     "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
     "Police summon former Chief Justice Rana for questioning",
     "Google admits AI search is making ‘far fewer people’ visit websites",
-    "Are we in the middle of the next crypto war?"
+    "Are we in the middle of the next crypto war?",
+    "Solange Launches A Seat at the Table Archive"
   ],
   "daily": {
     "2026-12-22": {
       "gaming": 14,
       "entertainment": 14,
       "tech": 14,
-      "music": 12,
+      "music": 13,
       "nepal": 14,
       "business": 7,
       "science": 7,
