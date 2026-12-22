@@ -1,6 +1,5 @@
 {
   "seen": [
-    "b98a165271619bd786e86d584f22c868067ea7915345c14ca1bc0a36dab7e698",
     "4c33008ca61c9b92841e03689992679d490ec83d542ffe8a81eebc8b24f1f0f5",
     "4210b44a8796ec11fbf1a5881feadf6ed08281396969bcfe74906f2c92562b19",
     "39548f5e2864cea6e938ec3909d6521ed3f5be63be556400f9c48f977fb41f7f",
@@ -4999,10 +4998,10 @@
     "791421992bce47dfe987ca5947e591b58e1d2a1619ecf330b582d10ded4e4485",
     "aa25643542ff8ed911d2862a0f5e90bb2d13c08db7ccf79cd32361c15ad747ab",
     "17141b41f5fd14cd97e825c93daa47ae6f0b8c27a635ad8d179be773e8d607eb",
-    "ed9be5bb8651fd9b11a8d035f342c49dcddd3010c18462d6a8474a14535c19d7"
+    "ed9be5bb8651fd9b11a8d035f342c49dcddd3010c18462d6a8474a14535c19d7",
+    "23b6d67c74e2bcae57d5b3cbba2780c6b4d27fe55acb76ac0ae9f78d5e13be58"
   ],
   "titles": [
-    "Dragon boat race begins in Pokhara today",
     "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
     "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
     "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
@@ -5301,7 +5300,8 @@
     "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
     "Opus 5.6 can't write a tokenizer",
     "20th Chitwan Elephant and Tourism Festival to begin Saturday",
-    "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online"
+    "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
+    "US passes bill to ban prediction market bets on death and war"
   ],
   "daily": {
     "2026-12-22": {
@@ -5310,7 +5310,7 @@
       "tech": 3,
       "music": 3,
       "nepal": 3,
-      "business": 1,
+      "business": 2,
       "science": 1
     }
   },

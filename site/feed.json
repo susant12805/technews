@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T01:27:49.117507+00:00",
+  "updated": "2026-12-22T02:22:42.923311+00:00",
   "posts": [
+    {
+      "id": "23b6d67c74e2bcae57d5b3cbba2780c6b4d27fe55acb76ac0ae9f78d5e13be58",
+      "created_at": "2026-12-22T02:22:42.923311+00:00",
+      "category": "business",
+      "headline": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e584/live/b7156270-fda1-11f1-83aa-1be806eb3ef7.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=23b6d67c74e2bcae57d5b3cbba2780c6b4d27fe55acb76ac0ae9f78d5e13be58",
+      "source_title": "US passes bill to ban prediction market bets on death and war",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "aa25643542ff8ed911d2862a0f5e90bb2d13c08db7ccf79cd32361c15ad747ab",
       "created_at": "2026-12-22T01:27:49.117507+00:00",
@@ -2413,23 +2427,6 @@
       "hot": false,
       "headline_ne": "आज विश्व ध्यान दिवस मनाइँदै",
       "summary_ne": "काठमाडौँ: संयुक्त राष्ट्रसंघद्वारा घोषित विश्व ध्यान दिवस नेपालमा पनि धार्मिक, आध्यात्मिक, सांस्कृतिक तथा सामाजिक संस्थाहरूले विभिन्न कार्यक्रमहरूको आयोजना गरी मनाइरहेका छन्। सन् २०२४ डिसेम्बर ६ का दिन संयुक्त राष्ट्रसंघीय महासभाले सर्वसम्मतिले एक प्रस्ताव पारित गरेको थियो…"
-    },
-    {
-      "id": "5f98c02e5c72ae8d346665ffc826a79ca1229e88659a12d2f4c23164461d1edc",
-      "created_at": "2026-12-21T01:25:25.262720+00:00",
-      "category": "entertainment",
-      "headline": "Annie Potts Says 'Young Sheldon' Crew Members Face Hardships",
-      "summary": "Annie Potts, who starred as Connie “Meemaw” Tucker on “Young Sheldon,” recently spoke with Entertainment Weekly about Hollywood’s production exodus and how it’s been affecting not only her but also her colleagues from the sitcom since its finale aired in 2024. “I know people…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1386337945.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5f98c02e5c72ae8d346665ffc826a79ca1229e88659a12d2f4c23164461d1edc",
-      "headline_ne": "याङ्ग शेल्डनका कामदारहरूले समस्या भोगिरहेको एमी पोट्सको भनाइ",
-      "summary_ne": "अभिनेत्री एमी पोट्सले हलिउडको उत्पादन पलायनका कारण 'याङ्ग शेल्डन' का पूर्व सहकर्मीहरूले उबर चलाउन बाध्य भएको र बीमा गुमाइरहेको बताएकी छिन्। सन् २०२४ मा सिटकम समाप्त भएपछि उनले यस अवस्थाप्रति चिन्ता व्यक्त गरेकी छिन्।",
-      "source_title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-21T01:25:25.262720+00:00"
     }
   ]
 }
