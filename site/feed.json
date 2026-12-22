@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T20:45:33.085689+00:00",
+  "updated": "2026-12-22T21:15:54.274804+00:00",
   "posts": [
+    {
+      "id": "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
+      "created_at": "2026-12-22T21:15:54.274804+00:00",
+      "category": "ai",
+      "headline": "Friend's AI Pendant Adds Errands and $999 Monthly Plan",
+      "summary": "The AI companion device is introducing web browsing and shopping features. Along with these new capabilities, the startup is shifting to a premium subscription model costing $999 a month.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
+      "headline_ne": "फ्रेन्डको एआई पेन्डेंटले थप्यो काम गर्ने सुविधा र मासिक ९९९ डलरको योजना",
+      "summary_ne": "एआई कम्पेनियन उपकरणमा वेब ब्राउजिङ र किनमेलका सुविधाहरू थपिँदैछन्। यी नयाँ क्षमताहरूसँगै, स्टार्टअपले मासिक ९९९ डलर पर्ने प्रिमियम सदस्यता मोडेलमा परिवर्तन गर्दैछ।",
+      "source_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
       "created_at": "2026-12-22T20:45:33.085689+00:00",
@@ -2424,23 +2440,6 @@
       "hot": false,
       "headline_ne": "नेपालमा धान उत्पादन ६० लाख ७० हजार टन पुग्ने, नयाँ रेकर्ड कायम हुने",
       "summary_ne": "मधेस प्रदेशमा उत्पादनमा आएको सुधार, उन्नत हाइब्रिड बीउको व्यापक प्रयोग र अनुकूल मनसुनी वर्षाका कारण उत्पादन ६.४८ प्रतिशतले बढेको छ भने उत्पादकत्व पनि हालसम्मकै उच्च बिन्दुमा पुगेको छ।"
-    },
-    {
-      "id": "7cee8a67a79d893084bc48336df58a2d02df5ea6d594ded27250e8a6f41be5cf",
-      "created_at": "2026-12-21T19:27:48.546580+00:00",
-      "category": "gaming",
-      "headline": "Gacha Spin-Off Destiny: Rising Will Officially Go Offline Less Than Three Years After Launching",
-      "summary": "The sci-fi looter shooter mobile experiment is over",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651",
-      "image": "https://kotaku.com/app/uploads/2026/12/destiny-rising.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7cee8a67a79d893084bc48336df58a2d02df5ea6d594ded27250e8a6f41be5cf",
-      "source_title": "Gacha Spin-Off Destiny: Rising Will Officially Go Offline Less Than Three Years After Launching",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T19:27:48.546580+00:00",
-      "headline_ne": "गाचा स्पिन-अफ 'डिस्टिनी: राइजिंग' लन्च भएको तीन वर्ष नपुग्दै आधिकारिक रूपमा बन्द हुने",
-      "summary_ne": "साइन्स फिक्सन लुटटर शुटर मोबाइल गेमको प्रयोग समाप्त भएको छ।"
     }
   ]
 }

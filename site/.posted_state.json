@@ -1,6 +1,5 @@
 {
   "seen": [
-    "322abc52098fd45f723412fbaa18ac62d1e7d3f0b852ef9bb8e6f736690e65a5",
     "397d467e5750d612c28f8327d7833f3bde94303a9aa910a61b5e8d770404d4a0",
     "a76b6a14e19be0c9f73fce7fe4e3ce8bdd46022a336b43c6a5d4b231341cc651",
     "f8db8efbe37e8a5e4a31358b101278a5abb36e6e027a6431d8e6a8e5490f2fff",
@@ -4999,10 +4998,10 @@
     "b15c11168bc882041c4b66fa644f4f4e5dd647894de87acaf18de938a1b9674d",
     "8e794b3c946a1163848cd1e54c2caac35084a0154a3d5e0a736ac30e83f1d027",
     "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
-    "3a122d19a77deafa114386404b396f0496571a26ab36a7ce0f86795a142965f9"
+    "3a122d19a77deafa114386404b396f0496571a26ab36a7ce0f86795a142965f9",
+    "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23"
   ],
   "titles": [
-    "Structural reforms essential to boost tourism-led economic growth: Finance Minister Wagle",
     "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
     "Labour Minister vows to make foreign employment governance transparent",
     "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
@@ -5301,7 +5300,8 @@
     "Government showcased Manang and Rolwaling for AI data centres. Now it says no site has been approved.",
     "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
     "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-    "AI agents are asking questions about their consciousness"
+    "AI agents are asking questions about their consciousness",
+    "Friend’s AI pendant now does errands — for a whopping $999 a month"
   ],
   "daily": {
     "2026-12-22": {
@@ -5312,11 +5312,11 @@
       "nepal": 19,
       "business": 7,
       "science": 10,
-      "ai": 8
+      "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 185
+    "calls": 186
   }
 }
