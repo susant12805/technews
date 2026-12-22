@@ -1,9 +1,5 @@
 {
   "seen": [
-    "859dbe43041f1f0f6b1e9ca654f01b6c92531e6d5201ea5a2639c228822f9027",
-    "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
-    "f737ad1974f2826d011f8f6f25c1b59c89169d9724805c72676d5e421cc7da7a",
-    "1132b84e2fc43dc67c82a8624f32d00a256a67dd832a6f35822e42f13d143391",
     "863f5fdeb6fc7c781012226839d5a1d138f81ec3e930fef5044ab80ee742134c",
     "2da4d431d11f709959d566c8082748a1b123eb891b55488d819350c100ecb0a8",
     "ddd30fee48f41ee24c937e0f24b36f98fec23f095bcb936fe7aa6d41f8bc6d7a",
@@ -4999,13 +4995,13 @@
     "01e336ab0378cc28b92bb5231e6c13e63d8bccca2bd8aa8bd63a32bd89a3e8f9",
     "7b7d5979f475fb990cd57986c8ab7a58edbb6763b3b5607391b47e4e54b63b39",
     "47b0941c623aa3103ec2faaade54484626a10032d85eb4d829ea00902f1db607",
-    "ba2b49b9801b9796dcb3084d937487de48b8dad5a18b6647ef125c276795690f"
+    "ba2b49b9801b9796dcb3084d937487de48b8dad5a18b6647ef125c276795690f",
+    "e517c098ff4277e4d5f4e5ed292133b290bb53a11449f95fefcea81773921842",
+    "7b8f6bed15377215c3c75756683162c8373e27a4a0db9ff3220532a5dbf70524",
+    "52c48f330a0d8925cfbce2cc81790d01ae6510faa6b9fd3e62411a0212190a0f",
+    "d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d"
   ],
   "titles": [
-    "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
-    "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
-    "Security Council members urge probe into deaths of four Nepali peacekeepers",
-    "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
     "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
     "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
@@ -5301,15 +5297,19 @@
     "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
     "AI in science: 5 existential questions, answered",
     "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
-    "Organisms found in ancient charcoal appear to be like no other kind of life"
+    "Organisms found in ancient charcoal appear to be like no other kind of life",
+    "Rumours of AI data centres in Manang, Mustang: PMO",
+    "Ask HN: Where did you move to from Claude Code",
+    "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
+    "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 10,
-      "entertainment": 10,
-      "tech": 10,
+      "gaming": 11,
+      "entertainment": 11,
+      "tech": 11,
       "music": 10,
-      "nepal": 10,
+      "nepal": 11,
       "business": 6,
       "science": 6,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 100
+    "calls": 101
   }
 }
