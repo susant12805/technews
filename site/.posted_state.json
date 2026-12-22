@@ -1,6 +1,5 @@
 {
   "seen": [
-    "60370bce94a223ba5b2325e6e657c4e720c0bf38a498fc322d7fce8cbc3dda87",
     "1e6d83a77e7e51459d45d689826c0479f47e1b7b89129a34f3d23f005cefa5d4",
     "0ae979dd63bc9f589a8991272b650930a5a5ab6f44d786ce0582c360b3a5f580",
     "9bc78e826de42435b29bba444d32fdd519a7999d1837c95258d289e5e01fc2ed",
@@ -4999,7 +4998,8 @@
     "4bf899cd2ed86fb8b06adca6179e542f0e377e2a5684cbdc539f7964b75d0d04",
     "ce5685c935944b619cedecd4bf017db9ca1912a40e0a8a9525b79c537967e9b0",
     "8bb0b42d81adbf07f15b56b1b54ad453fe8b099687fe23c756aabc1aee0a6510",
-    "a82145886a5995c24573b0c6289e42ae2ff364e9b2477d94e131ee03e52dedc2"
+    "a82145886a5995c24573b0c6289e42ae2ff364e9b2477d94e131ee03e52dedc2",
+    "a1b5945a09724121a9e9c066fe2cb67ae0a379b4d9ec0885c2f27f90cc6a6769"
   ],
   "titles": [
     "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 84
+    "calls": 85
   }
 }
