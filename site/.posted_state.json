@@ -1,12 +1,5 @@
 {
   "seen": [
-    "16ae9b32d3763539af3f088a1ad64c2277c34317501d871d40e68ff8cb69a81f",
-    "d12a42d21cdf6e1c7517676e7af90ee7915bf0de1f5ade59169106d180e7e453",
-    "a8455de1be30d6bc5fa4a17d3f87a348aff80dbe2269e3b3b39645c48e38a313",
-    "956687893775674eef0250d0b2fb5f908fea371603420cece9bc1d9e68121726",
-    "c2b076fcd4c63414c92aa96cb027bae798dea89ca84a9d05ec640ca56933b448",
-    "6606671607f73797e9b9b8f8d50548b4ac6e0d73b876bd7f88d452b1018aee4c",
-    "08d8e5f8e69a683d189abb827d5ab5edb30d11f20bee62bbe33990e5f2f2f3b3",
     "e235ac8d7c431dcc26f534d5b693530e3cb201fe7b1f685eb851a3ff1ce714a3",
     "8e6a5cdf262d096fa756cf5c063cb74875c9781cda18f337871521a5e8f0dd48",
     "2f9e04fa91602b943617387683226425588990e9acd4c637e4d3fb0689344d3c",
@@ -4999,14 +4992,16 @@
     "f1048047e664156eb934344fcdd482bdaddde7b8adb5e37f6fd0122caea0be6e",
     "140aa807492406713b70adb781d40d7c67086eeea1585791eb5bbf499e9c9911",
     "d602a058dc1c9a20d36d0c53894375a220bf94468b5b40416f83694ea3d9bac6",
-    "fc7a6933a06c6d097e266516d66b929ef906233aa838a095d387dca57703c85c"
+    "fc7a6933a06c6d097e266516d66b929ef906233aa838a095d387dca57703c85c",
+    "c4be88a329f7690ab5c3b1b0ccd6c9a3c7e9ddbe721093c0527861d10369d733",
+    "3578b61bb079a67fdc63d83fefbcf7ddf4bc717e0a8165823b8ce2bc27f63a4b",
+    "af94067246af0d0d30a36d9c93ddbd2eeb8ae6ebd908b3fdc2bab5bf0761c04b",
+    "75b049d840de7fc823bbf84a5e8c5ba3e7e7d54f3dcba376fdd389640ba8ee94",
+    "f7360f785bae044f7605bac88dac3c0172a96fa6645b052bf034fc350e8593d3",
+    "df4260aabef08954388b8b8f220b0e07d249d7754229b4cd92706270ffc8f257",
+    "fa9c0fba572479b258df64f37fc3c109eb9988cc82d3f323497aea4dfbeec3df"
   ],
   "titles": [
-    "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-    "Ask HN: How can one help improve open models?",
-    "Dhulikhel-Khawa road to remain closed for construction",
-    "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-    "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
     "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
     "Nepal improves in ICC ODI rankings",
     "What we've been playing - \"I liked the talking frogs\"",
@@ -5301,21 +5296,26 @@
     "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
     "Siddhartha Highway to remain closed for seven hours from today",
     "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-    "The Best Home Saunas To Turn Your Home Into a Relaxing Spa"
+    "The Best Home Saunas To Turn Your Home Into a Relaxing Spa",
+    "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "Nepal Police forms central task force to strengthen response to gender-based violence",
+    "Gene Jankowski Dies: Former CBS President Was 92",
+    "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
+    "Arknights: Endfield’s major new update is the right amount of bonkers"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 5,
-      "entertainment": 5,
-      "tech": 5,
-      "music": 5,
-      "nepal": 5,
+      "gaming": 6,
+      "entertainment": 6,
+      "tech": 6,
+      "music": 6,
+      "nepal": 6,
       "business": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 50
+    "calls": 51
   }
 }
