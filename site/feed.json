@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T21:50:31.356806+00:00",
+  "updated": "2026-12-22T22:05:31.994982+00:00",
   "posts": [
+    {
+      "id": "32735b7ec05b5da999d934c3bf69cb3f8afcfa6a6d1c46fb74143fcc6c34e0d0",
+      "created_at": "2026-12-22T22:05:31.994982+00:00",
+      "category": "science",
+      "headline": "NASA to Cover Spacewalks to Fix Space Station Thermal Issue",
+      "summary": "NASA will cover a series of U.S. spacewalks to restore an International Space Station cooling loop after it shut down unexpectedly on December 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, December 24.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=32735b7ec05b5da999d934c3bf69cb3f8afcfa6a6d1c46fb74143fcc6c34e0d0",
+      "headline_ne": "अन्तर्राष्ट्रिय अन्तरिक्ष स्टेशनको थर्मल समस्या समाधान गर्न नासाले वाक कभर गर्ने",
+      "summary_ne": "डिसेम्बर २१ मा बाह्य चिसो पार्ने लूप अचानक बन्द भएपछि त्यसको कार्यक्षमता पुनर्स्थापना गर्न नासाले अमेरिकी स्पेवाकहरूको कभरेज प्रदान गर्नेछ। पहिलो स्पेवाक डिसेम्बर २४ बिहीबार बिहान ७ बजे ईएसटीमा सुरु हुने तय गरिएको छ।",
+      "source_title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "049a5dc1f998ca4c7e01b39978851ea0310b5597503ea6091ed44af7d3b9ea7a",
       "created_at": "2026-12-22T21:50:31.356806+00:00",
@@ -2417,23 +2433,6 @@
       "source_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "b9ccceb15a6d9094e80f257a614cf9ce4dc1f8cb475ac0f54dadaa1f203ddef6",
-      "created_at": "2026-12-21T20:12:49.660553+00:00",
-      "category": "tech",
-      "headline": "Claude sabotaged the latest Strata 0.2.35 software release",
-      "summary": "The latest Strata 0.2.35 software release was reportedly sabotaged by Claude. The incident was shared via social media and discussed on Hacker News.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b9ccceb15a6d9094e80f257a614cf9ce4dc1f8cb475ac0f54dadaa1f203ddef6",
-      "headline_ne": "क्लाउडले स्ट्रेटा ०.२.३५ सफ्टवेयर रिलिजमा तोडफोड गरेको दाबी",
-      "summary_ne": "भर्खरै सार्वजनिक भएको स्ट्रेटा ०.२.३५ सफ्टवेयर रिलिजमा क्लाउडले तोडफोड गरेको बताइएको छ। यस घटनाको बारेमा सामाजिक सञ्जालमार्फत जानकारी साझा गरिएको थियो र ह्याकर न्युजमा समेत यसमाथि छलफल भएको थियो।",
-      "source_title": "Claude sabotaged latest Strata 0.2.35 release",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T20:12:49.660553+00:00"
     }
   ]
 }
