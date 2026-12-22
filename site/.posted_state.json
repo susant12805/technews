@@ -1,10 +1,5 @@
 {
   "seen": [
-    "a91a8c293813daa58d897f69108b96a32e718de8e29af7e63031b52be858d1c5",
-    "04c542f0b927bfb85314869409ea7680abaeaca5096446d7e988104801dbd1b6",
-    "bca73639a7705945eb852180c0b0953bd29ddc942f4f8f76d18fc10cb6da6249",
-    "662513d50a826ce6354d78cdeb50e3d94fb79e477934dd78ccd6d2c65ca40912",
-    "ab1b2519274ce229334c8a21a3ba0a3e2fea2c554a21c22cdcd97c0f61622b50",
     "0f90a5eb4912b2688f7a59ccdfacd910d0f3ac98cdd44a28736dd655157fb625",
     "fedc389bccefb8a73b928c3c45107b9128d2c0deba47993742b4cc576f32f381",
     "8070e13f8298167de8bf94c6f474e6f5994a27c660162d3ab2642b037717a816",
@@ -4999,14 +4994,14 @@
     "df1e4f78c58f2b218a8da4489b13a1aff1819ddc365e1debc09543d817e8ad7f",
     "4f28525cabac4d26b02831625ecfb56f4be4aea10f7a384f68baa94c4efa1685",
     "84224ca8efea65c15594206296e486534549d08a286d46eddbf91ac733534040",
-    "1c732a4c36b9ec519c83111484048cc6eeeca6d4993d7c67a2c399c87add39a0"
+    "1c732a4c36b9ec519c83111484048cc6eeeca6d4993d7c67a2c399c87add39a0",
+    "f7eaad5c5468088655a52b7869738a81313e24cc4ef6974fca7a151e45b9185d",
+    "533882033403f97fa27c8ae7bf7093e9b5870d8ae81e09009446964dc79300a1",
+    "ea29040e0a3236a54de26a61bbf8b59008a5ed71b2da392bdefd93b6de0b775a",
+    "b7ada77092a394ad7fc6b8f8e6ea9b0d73dbfdee06192a0d578ad0a3f6cc87b4",
+    "2857d9c06c04854bcce61ef23b3616cc4e8931238b378e32ecfff1963925dd91"
   ],
   "titles": [
-    "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
-    "Four-hour daily traffic restrictions on Prithvi Highway until December 25",
-    "Timothée Uses ‘SNL’ Curtain To Urge Govt To “Put Some Guardrails” On AI “Because We Don’t All Wanna Die”",
-    "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
-    "Timothee Chalamet Closes SNL with Passionate Plea for AI Safety",
     "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
     "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
     "Govt should be allowed to complete five-year term: Ghising",
@@ -5301,15 +5296,20 @@
     "Space Out in the Large Magellanic Cloud",
     "Sault Return With Surprise Album Untitled (Courage)",
     "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "Biological clocks can give very different results at different times of the day"
+    "Biological clocks can give very different results at different times of the day",
+    "16 Things We Noticed In The Legend Of Zelda Movie Trailer",
+    "‘Doomsday’ Ties With ‘Brand New Day’ As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday – Box Office",
+    "Foreign Minister Khanal meets injured Nepali peacekeepers in Haifa",
+    "Erykah Badu & Jermaine Dupri to Be Feted at 2027 Recording Academy Honors Presented by the Black Music Collective",
+    "The danger in Surprise"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 15,
-      "entertainment": 15,
-      "tech": 15,
-      "music": 15,
-      "nepal": 15,
+      "gaming": 16,
+      "entertainment": 16,
+      "tech": 16,
+      "music": 16,
+      "nepal": 16,
       "business": 7,
       "science": 9,
       "ai": 5
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 150
+    "calls": 151
   }
 }
