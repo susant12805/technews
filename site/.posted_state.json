@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9adcd2f30c823b7e4c2f38e692046b1db26f255702534001eb6a0f954f6b82a9",
     "7486e8a33480630c808fd62fcd586aea2938d2f0ccf0f2aeda29e24742f5cc1c",
     "3798cffe2330d9f5f1d93155290a4c1d2cc98a683e9de2933bbf177cc4411ff3",
     "a91a8c293813daa58d897f69108b96a32e718de8e29af7e63031b52be858d1c5",
@@ -4999,10 +4998,10 @@
     "6d2aa140b855ce62a33a6e82897d2850dae211557bc01786dc5da5dfcaf560ca",
     "7548b5b02b954d415efd7db2f186ee6bc40d1ba9e7ced44ffaf2e7cd75e572c0",
     "722683f29b1dd1cb769630b11c7a7b0e771541689786453017d829594fa70920",
-    "df1e4f78c58f2b218a8da4489b13a1aff1819ddc365e1debc09543d817e8ad7f"
+    "df1e4f78c58f2b218a8da4489b13a1aff1819ddc365e1debc09543d817e8ad7f",
+    "4f28525cabac4d26b02831625ecfb56f4be4aea10f7a384f68baa94c4efa1685"
   ],
   "titles": [
-    "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
     "10 Greatest Biographies That Read Like Page-Turning Novels",
     "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
     "Four-hour daily traffic restrictions on Prithvi Highway until December 25",
@@ -5301,7 +5300,8 @@
     "Linux on Apple Silicon M1-M6",
     "Forever No. 1: The Four Seasons’ ‘Sherry’",
     "Space Out in the Large Magellanic Cloud",
-    "Sault Return With Surprise Album Untitled (Courage)"
+    "Sault Return With Surprise Album Untitled (Courage)",
+    "Cognition brings its AI coding agent Devin to iPhone and iPad"
   ],
   "daily": {
     "2026-12-22": {
@@ -5312,7 +5312,7 @@
       "nepal": 15,
       "business": 7,
       "science": 8,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
