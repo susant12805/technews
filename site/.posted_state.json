@@ -1,14 +1,5 @@
 {
   "seen": [
-    "cdfd2c51aaa869b07a1c085098253ce39ee2005b6af6089b9555deca4ecf5b30",
-    "4e61f0147b23a2a06fb86aba4022e808b3ce7325fcea68d7517befb05f0e98c2",
-    "1e1c514442bdfffe071cb35153bdc0c1ea2a4929386c61a9b51c2acd7693800a",
-    "9f92aa32a3be1955ccd399a2fae8d606461db604d1703e0b8997cbe46ebe45a1",
-    "acd8f455efb8717f9b4df93bbc92ad324d1630d348914addb5ef6750038488ea",
-    "9a43202cc411b56842fce58f1eba81bc684a2889557dae6c7817967e3771da5c",
-    "493b441875d45f212e306f7e832688d30e078845b8ed32d50ae940371c2e368b",
-    "4cea88cd713f3fc361df7f5c7a0773ae80c34cee45efa09987c483902c599a0f",
-    "1ac6e96edbaf817835666f8eea36454875f47539e34e99c32ddf8694c4524859",
     "751b320ddd5180099d91fa650f435dfbf0c9ce53efd42b14482b426b53a4b782",
     "b3200f13c26105df7a6794e16b9924c43e0849c2bb081bfccf8d7414634658cd",
     "aa097afb49df33f56ca98313dc14a4da85f4cd8ca2a5cdeab4b3b5fbb8ecbc4e",
@@ -4999,14 +4990,18 @@
     "d80e6d7f21cd8aea0dc2d0d4140b97a9b09c778ebc7f3f9ca495656a350d3b62",
     "48857fa8de9b8c021da701594d66e777765bbbf5d5c4315e24688ee9d96f7eac",
     "a30d75463fb63a954664e354ea4f7ab0a0e417b18dd95e7419b021531e6ebef7",
-    "f750b9d6561ff5c2ab5bf3bb23427d597b74119e4fc200a20d01cf9646f66c73"
+    "f750b9d6561ff5c2ab5bf3bb23427d597b74119e4fc200a20d01cf9646f66c73",
+    "49e473f6dcbd07a9d81e72292f68905d37b944282e8c25516ce770c4effb5f99",
+    "c1f094946f4088aa1764e7032daeaade3326b710835e9343fc8abfe2a4457f4f",
+    "69dad7c6835d941ecd4e8e4abd991102b27f66629f2bb2f20a2270d3d6b452b6",
+    "85ab06463a1e1a142f6f8d456e32266eaefb868d288ff7c23aea5e9a1d113736",
+    "c29f4b23a5aef2642461a5f57f6db9a560558273d93925681a2cc61ef10d57ea",
+    "4e947913b64821c9d253fd6cab2b5b1ed7b62f24bb5aa485a46b598971093dc1",
+    "5f00c4b9227f921136f94184efc0f02228050f400363c6cedddfb8bbdb3311c9",
+    "469ba0f0a0239e1ebace7f9b81c8e4880d0e71fb1bda06e325133718f4bf04fc",
+    "4bf899cd2ed86fb8b06adca6179e542f0e377e2a5684cbdc539f7964b75d0d04"
   ],
   "titles": [
-    "The Question Marvel Must Ask Itself Now",
-    "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
-    "The year AI got better, and the backlash got worse",
-    "A Lil Wayne Biopic by A24 Is Being Produced by Jonah Hill",
-    "Nepal, Syria seek UN probe into strike on Nepali peacekeepers",
     "Naruto Officially Returns With New Manga Release In 2027",
     "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
     "Anthropic is becoming one of the greatest threats to scientific freedom",
@@ -5301,21 +5296,26 @@
     "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
     "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
     "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
-    "Government borrows less than expected in November"
+    "Government borrows less than expected in November",
+    "Finance Minister urges practical approach to amending financial laws",
+    "Claude won't finish an XSS audit on my own website without “Defense Access”",
+    "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
+    "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
+    "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 8,
-      "entertainment": 8,
-      "tech": 8,
-      "music": 8,
-      "nepal": 8,
+      "gaming": 9,
+      "entertainment": 9,
+      "tech": 9,
+      "music": 9,
+      "nepal": 9,
       "business": 4,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 80
+    "calls": 81
   }
 }
