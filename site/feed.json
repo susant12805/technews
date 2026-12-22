@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T21:15:54.274804+00:00",
+  "updated": "2026-12-22T21:46:06.476493+00:00",
   "posts": [
+    {
+      "id": "39ca38955e7e1b409bdd1e194b13bc9af3de116d65caf03b17af55273c0987a0",
+      "created_at": "2026-12-22T21:46:06.476493+00:00",
+      "category": "science",
+      "headline": "OpenAI Team Uses AI to Prove Millennium Prize Problem",
+      "summary": "An OpenAI team has confirmed the Birch and Swinnerton-Dyer conjecture with a proof nearly 900 pages long. This marks the third Millennium Prize Problem claimed by artificial intelligence this year.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324940277.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=39ca38955e7e1b409bdd1e194b13bc9af3de116d65caf03b17af55273c0987a0",
+      "headline_ne": "ओपनएआईको टोलीले एआई प्रयोग गरेर मिलेनियम प्राइज समस्या हल गर्‍योजन",
+      "summary_ne": "ओपनएआईको टोलीले करिब ९०० पृष्ठ लामो प्रमाणसहित बर्च र स्विनेर्टन-डायर अनुमान प्रमाणित गरेको छ। एआईद्वारा यस वर्ष दाबी गरिएको यो तेस्रो मिलेनियम प्राइज समस्या हो।",
+      "source_title": "AI claims another Millennium Prize Problem — the third this year",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
       "created_at": "2026-12-22T21:15:54.274804+00:00",
@@ -2424,22 +2440,6 @@
       "hot": false,
       "headline_ne": "बिलबोर्ड हट १०० मा सबैभन्दा लामो समयसम्म पहिलो नम्बरमा रहने गीतहरू: ‘चुसिन टेक्सस’ र अन्य",
       "summary_ne": "केही सीमित चर्चित गीतहरूले चार्टमा कम्तीमा १० हप्ता र २० भन्दा बढी हप्तासम्म पहिलो स्थान ओगटेका छन्।"
-    },
-    {
-      "id": "71369be8b188f8a77f79d2271c102638fdc61ba35a19e84f5caabd762a12c6ca",
-      "created_at": "2026-12-21T19:27:49.770799+00:00",
-      "category": "nepal",
-      "headline": "Nepal’s paddy harvest set to hit record 6.07 million tonnes",
-      "summary": "A rebound in Madhesh, wider adoption of improved hybrid seeds and better monsoon rains have lifted production by 6.48 percent, with productivity also reaching an all-time high.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/money/2026/12/21/nepal-s-paddy-harvest-set-to-hit-record-6-07-million-tonnes",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/1020622dhankatan5-1797864537.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=71369be8b188f8a77f79d2271c102638fdc61ba35a19e84f5caabd762a12c6ca",
-      "source_title": "Nepal’s paddy harvest set to hit record 6.07 million tonnes",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "नेपालमा धान उत्पादन ६० लाख ७० हजार टन पुग्ने, नयाँ रेकर्ड कायम हुने",
-      "summary_ne": "मधेस प्रदेशमा उत्पादनमा आएको सुधार, उन्नत हाइब्रिड बीउको व्यापक प्रयोग र अनुकूल मनसुनी वर्षाका कारण उत्पादन ६.४८ प्रतिशतले बढेको छ भने उत्पादकत्व पनि हालसम्मकै उच्च बिन्दुमा पुगेको छ।"
     }
   ]
 }

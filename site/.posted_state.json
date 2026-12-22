@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f8db8efbe37e8a5e4a31358b101278a5abb36e6e027a6431d8e6a8e5490f2fff",
     "be2eacd6bbd9f483bac1433b06773ec36bb4d7ef3d1112a9f2afcc6cb008c51b",
     "62f04d153435ff667d2e97fd8fc732c81f4c71b0ed8c8b794bdf30caf689e7a6",
     "63b76c52ab1a5ef0588f0173624a58509e12bcde552b63d9ac8f319ecc41ffb0",
@@ -4999,10 +4998,10 @@
     "3a122d19a77deafa114386404b396f0496571a26ab36a7ce0f86795a142965f9",
     "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
     "674e5e75e3daad4ef4a3670349e46e916be72b25a2d7b969ad7188446da66d45",
-    "84fce7f6bd1fca52507b172239425d127f687c1744b8b22a47655f1d0a114ed5"
+    "84fce7f6bd1fca52507b172239425d127f687c1744b8b22a47655f1d0a114ed5",
+    "39ca38955e7e1b409bdd1e194b13bc9af3de116d65caf03b17af55273c0987a0"
   ],
   "titles": [
-    "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
     "Labour Minister vows to make foreign employment governance transparent",
     "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
     "Joanna Page says festive film and TV roles means 'I am Christmas'",
@@ -5301,7 +5300,8 @@
     "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
     "NASA’s Golden Age: Historic 2026, From Moon to Mars",
     "AI agents are asking questions about their consciousness",
-    "Friend’s AI pendant now does errands — for a whopping $999 a month"
+    "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "AI claims another Millennium Prize Problem — the third this year"
   ],
   "daily": {
     "2026-12-22": {
@@ -5311,12 +5311,12 @@
       "music": 19,
       "nepal": 19,
       "business": 7,
-      "science": 10,
+      "science": 11,
       "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 189
+    "calls": 190
   }
 }
