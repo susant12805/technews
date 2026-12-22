@@ -1,9 +1,5 @@
 {
   "seen": [
-    "5af452ae14407cb565cb0fd8bfa126c458cd4fce6852add8f3577a631ea357a9",
-    "aff5abe26ecac97ff4b92766ac1d488c567b448e8d451282c430b911dd717c57",
-    "4566456f35561a43e7081c0104923fbaffd77dd62ed409f3e415c959dbf9d204",
-    "fe4534983f97b32f12763aa2393b7b9a93f8b873a9f460ffe34f3356f3d9b78d",
     "632fec75c873fdaf29535c268584cf2ce34612d9d65d3ba7da3ad83d1d15237c",
     "6976a3fb0ba2063c53e89f76ef1883207b20a0f1586bed8974aedc6390174728",
     "39263b22f38ffea54589da8fe230d518aca8ced8497eb548adfac51255b078b7",
@@ -4999,10 +4995,13 @@
     "28ac190ebd8d88d40e24e99aed1c170b4ee683c39bb575cfc2596cde17e092ae",
     "e50bd68732c9b7dee1bfddc76a0e07d94cac53f11555ca3dceb47715002f6ba7",
     "f18b22b215bb0ed7d4f45f06ad1b2b543953cb65861cd5e5c2b069dd1a7ebbed",
-    "bcb6cc34a56ed5cad003a7ef9332a022084431a4f15c2d854af5360ffbaca07c"
+    "bcb6cc34a56ed5cad003a7ef9332a022084431a4f15c2d854af5360ffbaca07c",
+    "1255b19b67d350c713e20d2c5e7f89489e249ae85bd7281bc3d317d457de72eb",
+    "d3fbaee559f346f9428d2af416c7433b6fd80b484a46ad0b092d2a475d2fc2a4",
+    "3d4eed9d2daa4e99568e02a9f2b885c7e3e089eda0e26f0e192754112dc07524",
+    "7ad9ec114190d34fcf3e490fa62e7c8963349f50af1cb79bac4f3bd8b3b2f9fb"
   ],
   "titles": [
-    "Marvel Must Bury Steve Rogers",
     "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
     "Keshav Pandey elected President of TAAN",
     "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
@@ -5301,12 +5300,13 @@
     "Govt. to carry out permanent resettlement of flood survivors",
     "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
     "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-    "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage"
+    "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+    "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions"
   ],
   "daily": {
     "2026-12-22": {
       "gaming": 20,
-      "entertainment": 20,
+      "entertainment": 21,
       "tech": 20,
       "music": 20,
       "nepal": 20,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 199
+    "calls": 200
   }
 }
