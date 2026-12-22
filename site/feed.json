@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T00:17:59.843812+00:00",
+  "updated": "2026-12-22T00:47:47.758639+00:00",
   "posts": [
+    {
+      "id": "96e5af4574c86620fd8e6ea71195a83097ea5ab425ab51ff33ac2aa0aba9f002",
+      "created_at": "2026-12-22T00:47:47.758639+00:00",
+      "category": "science",
+      "headline": "Curiosity Rover Continues Ascent of Valle Grande on Mars",
+      "summary": "NASA's Curiosity rover is continuing its climb up the Valle Grande feature in Gale crater. Operations are factoring in limited power availability due to the Martian winter.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=96e5af4574c86620fd8e6ea71195a83097ea5ab425ab51ff33ac2aa0aba9f002",
+      "source_title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9952ffe6caf02731152cfdc2afa3ea818e2f6df0730c27ed2fd25958af9faef1",
       "created_at": "2026-12-22T00:17:59.843812+00:00",
@@ -2411,23 +2425,6 @@
       "source_title": "Madhesh chief minister loses confidence vote, automatically ousted",
       "trend": 2,
       "hot": false
-    },
-    {
-      "id": "8fd4b569ac73ea862ec1bffe432b49f5be3a418070d1dbadf2488e0fd23e2645",
-      "created_at": "2026-12-21T00:00:44.143923+00:00",
-      "category": "gaming",
-      "headline": "Epic Games Bans AI Training on Its Products",
-      "summary": "Epic Games has adopted an AI-focused model but doesn't want its products to be used to help train the technology.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/2026-02-24-12_38_50-4-fortnite-chapter-2-the-end-event-cinematic-cutscene-with-_the-rock_-youtub.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8fd4b569ac73ea862ec1bffe432b49f5be3a418070d1dbadf2488e0fd23e2645",
-      "source_title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T00:00:44.143923+00:00",
-      "headline_ne": "एपिक गेम्सले आफ्ना उत्पादनहरूमा आर्टिफिसियल इन्टेलिजेन्स (AI) तालिममा प्रतिबन्ध लगायो",
-      "summary_ne": "एपिक गेम्सले एआई-केन्द्रित मोडल अपनाएको छ, तर उसले आफ्ना उत्पादनहरू उक्त प्रविधिलाई तालिम दिन प्रयोग गरिएको चाहँदैन।"
     }
   ]
 }
