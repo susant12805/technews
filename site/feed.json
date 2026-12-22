@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T00:03:06.192692+00:00",
+  "updated": "2026-12-22T00:07:43.233290+00:00",
   "posts": [
+    {
+      "id": "a0af67818063bd98e6b3e31b7953763bb20c9903dd9f03f0abe4cd257a6be507",
+      "created_at": "2026-12-22T00:07:43.233290+00:00",
+      "category": "business",
+      "headline": "The emotional and professional risks and rewards of workplace romances",
+      "summary": "Many relationships begin in the workplace despite a variety of potential emotional and professional risks. These office romances can lead to complex workplace dynamics.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab8/live/4da30470-fd31-11f1-b462-6bbda1ac84cb.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a0af67818063bd98e6b3e31b7953763bb20c9903dd9f03f0abe4cd257a6be507",
+      "headline_ne": "कार्यस्थलमा हुने प्रेमसम्बन्धाका भावनात्मक र व्यावसायिक जोखिम तथा फाइदाहरू",
+      "summary_ne": "विभिन्न भावनात्मक र व्यावसायिक जोखिमहरू भए पनि धेरै सम्बन्धहरू कार्यस्थलमै सुरु हुन्छन्। कार्यालयका यी प्रेमसम्बन्धहरूले जटिल कार्यस्थलगत परिस्थिति सिर्जना गर्न सक्छन्।",
+      "source_title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "181afcfdb70a11a68eb372f95d12e8c15e62a1403ce68f3516aee184ae923b67",
       "created_at": "2026-12-22T00:03:06.192692+00:00",
@@ -2414,23 +2430,6 @@
       "headline_ne": "‘ड्युन’ निर्देशक भन्छन्, ‘फिल्ममा कुनै एआई प्रयोग गरिएको छैन’",
       "summary_ne": "“यदि यसले मानवीय सृजनशीलतालाई विस्थापित गर्छ भने, त्यहाँ समस्या हुन्छ।”",
       "hot_since": "2026-12-21T02:50:24.537404+00:00"
-    },
-    {
-      "id": "38edc0ab9be435ef32da2d143ef6d7e3dc2c555e6dcf42f79cffa14130278e21",
-      "created_at": "2026-12-20T21:52:42.866638+00:00",
-      "category": "gaming",
-      "headline": "Physical Disc Sales Are Surging All Over… Except For Gaming",
-      "summary": "Vinyl is selling like it’s the ‘80s again and Best Buy is retreating to DVDs, but when players get burnt out on digital game stores what options will they have?",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422",
-      "image": "https://kotaku.com/app/uploads/2026/08/sonycdsecrets.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=38edc0ab9be435ef32da2d143ef6d7e3dc2c555e6dcf42f79cffa14130278e21",
-      "source_title": "Physical Disc Sales Are Surging All Over… Except For Gaming",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "गेमिङ बाहेक सबै क्षेत्रमा फिजिकल डिस्कको बिक्री बढ्दो",
-      "summary_ne": "भिनिल रेकर्डको बिक्री असीको दशकको झैँ बढेको छ र बेस्ट बाइ पनि डिभिडतीतर्फ फर्कंदैछ, तर जब गेमरहरू डिजिटल गेम स्टोरहरूप्रति दिक्क हुन्छन्, उनीहरूसँग के विकल्प बाँकी रहन्छ?",
-      "hot_since": "2026-12-21T00:10:27.702768+00:00"
     }
   ]
 }

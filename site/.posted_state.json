@@ -1,6 +1,5 @@
 {
   "seen": [
-    "201b02b6042d536ed18647cc5aef55c4d05f491d4afa7160d661a50f025e8715",
     "2e1841c81ab4820ce8c8cfe732801c680d713d989b0086d81eb0153a169e5a3c",
     "916d0a29f440de4f41ca8c41c3c858884514a1e5438f1132a26b8fce38b64b66",
     "2e33e5a7aadaf89ff38706abd0724ac2814cfad3b6fe3d6bfd3c5b7d6a3f0af4",
@@ -4999,10 +4998,10 @@
     "34f81faad061868ab19190628f87919dfa4ce6a47f99d5ea4223dea03dcf04d8",
     "fa3810a23f369f11a8f929b1424f9bd88dc64747b04232b065b25fa903d09664",
     "670f10b749f8f9d671c0b141ab717f7beb998dd475d2f33db070459535bb6c67",
-    "181afcfdb70a11a68eb372f95d12e8c15e62a1403ce68f3516aee184ae923b67"
+    "181afcfdb70a11a68eb372f95d12e8c15e62a1403ce68f3516aee184ae923b67",
+    "a0af67818063bd98e6b3e31b7953763bb20c9903dd9f03f0abe4cd257a6be507"
   ],
   "titles": [
-    "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
     "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
     "Siddhartha Highway to remain closed for seven hours nightly for a month",
     "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
@@ -5301,7 +5300,8 @@
     "Fox Sets New Season Winter Premiere Dates For ‘Family Guy’, Bob’s Burgers’, ‘American Dad!’",
     "Upload your agent logs to accelerate open-source LLM research",
     "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
-    "Opposition parties agree to bring three motions in Parliament’s special session"
+    "Opposition parties agree to bring three motions in Parliament’s special session",
+    "'They could end up being your boss': The risks and rewards of workplace romances"
   ],
   "daily": {
     "2026-12-22": {
@@ -5309,11 +5309,12 @@
       "entertainment": 1,
       "tech": 1,
       "music": 1,
-      "nepal": 1
+      "nepal": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 8
+    "calls": 10
   }
 }
