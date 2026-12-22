@@ -1,6 +1,5 @@
 {
   "seen": [
-    "863f5fdeb6fc7c781012226839d5a1d138f81ec3e930fef5044ab80ee742134c",
     "2da4d431d11f709959d566c8082748a1b123eb891b55488d819350c100ecb0a8",
     "ddd30fee48f41ee24c937e0f24b36f98fec23f095bcb936fe7aa6d41f8bc6d7a",
     "e339a42aa0d02a8c7a9dda0901e14cb3d916f317e121f1ce310fb53d3668a799",
@@ -4999,7 +4998,8 @@
     "e517c098ff4277e4d5f4e5ed292133b290bb53a11449f95fefcea81773921842",
     "7b8f6bed15377215c3c75756683162c8373e27a4a0db9ff3220532a5dbf70524",
     "52c48f330a0d8925cfbce2cc81790d01ae6510faa6b9fd3e62411a0212190a0f",
-    "d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d"
+    "d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d",
+    "e64e90ec67fe8191ed3224e151bf12e0b1f35eb998fe2f56be48dfdedf6cc320"
   ],
   "titles": [
     "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 106
+    "calls": 107
   }
 }
