@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T18:15:44.941187+00:00",
+  "updated": "2026-12-22T19:15:29.473345+00:00",
   "posts": [
+    {
+      "id": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
+      "created_at": "2026-12-22T19:15:29.473345+00:00",
+      "category": "ai",
+      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
+      "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "bd2edf21b8e90c6dc72fc2912d069442e373f3bdb9f17ee7c04a71f171a8ccef",
       "created_at": "2026-12-22T18:15:44.941187+00:00",
@@ -2428,22 +2442,6 @@
       "hot": false,
       "headline_ne": "सन् २०२६ का प्रमुख सांगीतिक मुद्दाहरू, डोइचीको गोन्टिएलाई प्रतिक्रिया, प्रिन्सको सम्पत्तिसम्बन्धी विवाद र अन्य कानुनी समाचार",
       "summary_ne": "यस साताको 'लिगल बिट'मा संगीत क्षेत्रका सबैभन्दा ठूला कानुनी कथाहरूको वर्षान्तको सिंहावलोकन, 'एन्जाइटी' विवादको अपडेट, प्रिन्सको नयाँ मुद्दा र अन्य धेरै विषयहरू समेटिएका छन्।"
-    },
-    {
-      "id": "111360bdaca291fdb70edb7df466682c579e227b1dd9dc13a30b7275e75dfacc",
-      "created_at": "2026-12-21T17:07:48.902002+00:00",
-      "category": "nepal",
-      "headline": "Two killed, including driver, in EV accident in Siraha",
-      "summary": "SIRAHA: Two people, including an electric vehicle (EV) driver, were killed when the vehicle went out of control and crashed at Chhajana Chowk in Sukhipur Municipality-2, Siraha, on Monday. The deceased have been identified as 12-year-old Ashika Sah of Dhangadhimai…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/21/580334/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2024/10/Khabar-Hub-News_Accident_1200px-630X-px-Final_2021.01.21-Upload-e1748330914908-400x220.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=111360bdaca291fdb70edb7df466682c579e227b1dd9dc13a30b7275e75dfacc",
-      "source_title": "Two killed, including driver, in EV accident in Siraha",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "सिरहामा विद्युतीय गाडी दुर्घटना हुँदा चालकसहित दुईजनाको मृत्यु",
-      "summary_ne": "सिरहा: सिरहाको सुखिपुर नगरपालिका-२ छजना चोकमा सोमबार अनियन्त्रित भई विद्युतीय गाडी (इभी) दुर्घटना हुँदा चालकसहित दुईजनाको मृत्यु भएको छ। मृतकको पहिचान धनगढीमाईकी १२ वर्षीया आशिका साहलगायतका रूपमा भएको छ।"
     }
   ]
 }

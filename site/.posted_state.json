@@ -1,6 +1,5 @@
 {
   "seen": [
-    "d931f7b15ebecca60ec194171c088f8460d89716f0c9de5f49282af938dff84e",
     "39c310c23ba3fb012435f791d2740d30fa6daca79abeee53094f656072139d00",
     "5a1a82ce8d070ac28e7ba5952ef9c99be54210ca5a05e4d8113d4b45064127e8",
     "d61842fe58236b3feb0c7e744bdb963ab68b3b658cea87ea311ed052819812d5",
@@ -4999,10 +4998,10 @@
     "361a574430a2664ab4d61dfc23e98cffeca25bfa5051fb643567edb8df9ee1c9",
     "bd2edf21b8e90c6dc72fc2912d069442e373f3bdb9f17ee7c04a71f171a8ccef",
     "ea1ca8cff452be1af560d2e79f7866fd7250a96f0d01fed4ac2f0f9dc46304e4",
-    "0ea02f488bab066a8bf9286062c61cba3ed478941f9368975f3975cd93529bb4"
+    "0ea02f488bab066a8bf9286062c61cba3ed478941f9368975f3975cd93529bb4",
+    "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58"
   ],
   "titles": [
-    "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
     "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
     "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties",
     "Review: Brandon Sanderson’s New Epic Fantasy Novel Ditches LOTR for ACOTAR",
@@ -5301,7 +5300,8 @@
     "The Legend Of Zelda Movie Gets Its First Trailer And It Sure Is Leaning On Breath Of The Wild And Tears Of The Kingdom",
     "Claude Opus 5.6 requires data retention by default",
     "House of Representatives meeting scheduled for Wednesday",
-    "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut"
+    "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
   ],
   "daily": {
     "2026-12-22": {
@@ -5312,7 +5312,7 @@
       "nepal": 17,
       "business": 7,
       "science": 9,
-      "ai": 5
+      "ai": 6
     }
   },
   "llm": {
