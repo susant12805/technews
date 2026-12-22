@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-22T15:50:36.565250+00:00",
+  "updated": "2026-12-22T16:05:36.328044+00:00",
   "posts": [
+    {
+      "id": "6d2aa140b855ce62a33a6e82897d2850dae211557bc01786dc5da5dfcaf560ca",
+      "created_at": "2026-12-22T16:05:36.328044+00:00",
+      "category": "science",
+      "headline": "Space Out in the Large Magellanic Cloud",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6d2aa140b855ce62a33a6e82897d2850dae211557bc01786dc5da5dfcaf560ca",
+      "source_title": "Space Out in the Large Magellanic Cloud",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "c3ac26822e292ccd1f8ec442a72d40ef267aee8e3d5b664710c57ea231293af8",
+      "created_at": "2026-12-22T16:05:36.319555+00:00",
+      "category": "music",
+      "headline": "The Four Seasons Hit No. 1 With 'Sherry'",
+      "summary": "The first Hot 100-topper from Frankie Valli & Co. kept things simple and spectacular.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/chart-beat/four-seasons-frankie-valli-sherry-forever-number-one-1236411784/",
+      "image": "https://www.billboard.com/wp-content/themes/vip/pmc-billboard-2021/assets/public/lazyload-fallback.gif",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c3ac26822e292ccd1f8ec442a72d40ef267aee8e3d5b664710c57ea231293af8",
+      "source_title": "Forever No. 1: The Four Seasons’ ‘Sherry’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8b2808fad620a8eeb5ebc209425bf7cf8a5926bbc81e5f97338c347709cd7420",
       "created_at": "2026-12-22T15:50:36.565250+00:00",
@@ -2407,35 +2435,6 @@
       "image": null,
       "post_url": "https://tech.susantgyawali.com.np/?slug=00c7e0a5e20dbfc8c10f0e99ced091559a6745d91d5ccaab7ce45a54efcdeacd",
       "source_title": "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "0e27d9ca77b06f33b2f22f6e8b30bb4c3a6344c308dcbad86e0ff9b2180eb55a",
-      "created_at": "2026-12-21T15:30:41.311864+00:00",
-      "category": "tech",
-      "headline": "Meta Spies on Muse Conversations",
-      "summary": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html https://news.ycombinator.com/item?id=50989599",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0e27d9ca77b06f33b2f22f6e8b30bb4c3a6344c308dcbad86e0ff9b2180eb55a",
-      "source_title": "Meta Spies on Muse Conversations",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T15:30:41.311864+00:00"
-    },
-    {
-      "id": "7dc6c5c1c73369e23cd22da497e5b0aeea0927dd488c31a9fbfbb8578ef60192",
-      "created_at": "2026-12-21T15:25:32.995658+00:00",
-      "category": "music",
-      "headline": "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
-      "summary": "Arriving on Prime Video this Christmas Eve, the concert film offers a privileged perspective on the meticulous craftsmanship behind Rosalía’s most ambitious tour. Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review Pedro Camacho",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/rosalia-lux-concert-film-review/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Rosalia-LUX-Concert-Film-07.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7dc6c5c1c73369e23cd22da497e5b0aeea0927dd488c31a9fbfbb8578ef60192",
-      "source_title": "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
       "trend": 0,
       "hot": false
     }

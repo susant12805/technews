@@ -1,8 +1,5 @@
 {
   "seen": [
-    "fc5b4e85c67f36123072771660d6b631203bd360e70e3db20d7d157fbade446e",
-    "e17ca7825cb993cd4856f175cc50cbd0d7f9bf18d9022e74826f6be3317e9d5a",
-    "eb222150425377db7bc8ae56b05c9edcbb6d583113d28972f85e679ba2f34444",
     "7782e83701b975f92305792a997cd24ce0b62a61d7409a3fa177d1abd9bcf5a5",
     "bc3d61e4ee0b109c7f75e66a81efa09c3562d4bef6ad947ea18cd395ca5d9e62",
     "08ee84f62a3d0416c7b611c69024d748ebc878e7b22b73102ca259fd9314639d",
@@ -4999,11 +4996,12 @@
     "342d822bced46ce73e6d580880b0152b231cb724e5dd456fd01b03d8c165ba59",
     "97c24acb71cf76f653f54506a290d045b07d4dac3df67082fc6811a57628b096",
     "f30c91f549974bb669313dcf0414ed51a5ac1f444d40936af5383ef69fb63860",
-    "b5f6f2518aff68648a99caab04eddd0f74deee96dbcca8b64b1282568b091373"
+    "b5f6f2518aff68648a99caab04eddd0f74deee96dbcca8b64b1282568b091373",
+    "9977487bdcb96acaa1bbcfd17be364861a1ddb20f6ba208924899a7807efab69",
+    "c3ac26822e292ccd1f8ec442a72d40ef267aee8e3d5b664710c57ea231293af8",
+    "6d2aa140b855ce62a33a6e82897d2850dae211557bc01786dc5da5dfcaf560ca"
   ],
   "titles": [
-    "Kat Dennings Says ‘Nick and Norah’s Infinite Playlist’ Studio Wanted Her Upper Arms Covered in Costume “To Make Sure I Didn’t Look Too Fat”",
-    "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
     "Nepal seeks UN-led probe into attack that killed four peacekeepers in Syria",
     "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan",
     "10 Greatest Biographies That Read Like Page-Turning Novels",
@@ -5301,22 +5299,24 @@
     "Israel admits ‘serious error’ in attack on Nepali peacekeepers",
     "Livelier 2026 Moviegoing Fueled By Theater Reinvestment, Strong Slate, Says Cinema United",
     "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
-    "Linux on Apple Silicon M1-M6"
+    "Linux on Apple Silicon M1-M6",
+    "Forever No. 1: The Four Seasons’ ‘Sherry’",
+    "Space Out in the Large Magellanic Cloud"
   ],
   "daily": {
     "2026-12-22": {
       "gaming": 15,
       "entertainment": 15,
       "tech": 15,
-      "music": 13,
+      "music": 14,
       "nepal": 15,
       "business": 7,
-      "science": 7,
+      "science": 8,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 142
+    "calls": 143
   }
 }
