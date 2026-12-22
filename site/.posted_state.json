@@ -1,12 +1,5 @@
 {
   "seen": [
-    "5401552280549f89d859ae4e2254ad1325bbf42d8ec6d6b9be714b4c6ca69edd",
-    "e7b84ee25f315483e9b727bd117a9cae839b4ae547cfa76cc5ad70f8592fdd94",
-    "ab3cbca33073224f22612ddb2d024826bf9196522c4df9ef883068f821e19af0",
-    "9ac8214f59e831b744afcad9562124d6d0a09ae8aefe3ae4c75faf149fc019cd",
-    "0174367baa1755426c8196c76b3ac3c4141f5b1510d3312ff2b2b80ad004ef7a",
-    "eee241915d7ac03e39f930461db2bf858d9ba3b733ed4fbc82cb1b6c5b99759a",
-    "529a746e77e65bbe0621ab59c3a4093da1ae00fd3b3096dbd248abedec356f2a",
     "270f2503c36147f274d78c293a3d2856d91d7b48bdca0b164560308a472768ce",
     "47cbf070a623148ededdd23c4d15f6b774cf940681fa5a5176c6daf4af0766a3",
     "ac32de6d783897be54cfbabde7a1b6992207bb63409f18901ab2bafaf3a214e3",
@@ -4999,14 +4992,16 @@
     "18999365dafd2a91bf42b969770e8be57b8d6301f076157ad0863252d94118cc",
     "349813d5aa5b0b1739fa3f458e6408f0cea9b29208bbb16a844f80d53b6b85df",
     "918c759ff02796f0154e0db6ab7705c1d278b8971ff5e90c0bec1cd3802d2ba6",
-    "d696bc54754edb802d659e265a45ebad6e8d07fbcc6d4388339c1416b1b1b488"
+    "d696bc54754edb802d659e265a45ebad6e8d07fbcc6d4388339c1416b1b1b488",
+    "fa68a83edd6526f18fd8e4376b16e9ccc780412a9158a2d3efb42c1a8394d320",
+    "64e9e9537f4eda57d484832b438176b574f78e3892022aab099ff70f01f63c64",
+    "386119c93c198d1334c2f3263af54f608fb8e33ac59802eaebd8f67bbf061737",
+    "2f1cbea0335e9db4de6b473f7fc14808948c030ac6fd6a90d28524f92c830653",
+    "99e7b8548f1e42154dc9a39687d56ca3fa7511bf1478581e03ba3c88d2e9ccd1",
+    "89bc726ccf29d937914c4a824b6324fea80ed2fc735c203493c9a1ee2df45cd7",
+    "f072443adcdb7411ec36c010fae5641e10c3e71b095b3d8c9a71e4c5e99ffd95"
   ],
   "titles": [
-    "What we've been playing - \"I liked the talking frogs\"",
-    "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
-    "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
-    "Fire destroys property worth Rs 150 million in Jhapa",
-    "An Outlast movie is once again in the works",
     "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
     "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
     "Coordination between federal and provincial governments must be strengthened: Speaker Aryal",
@@ -5301,21 +5296,26 @@
     "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
     "Arknights: Endfield’s major new update is the right amount of bonkers",
     "A flurry of new quantum computer designs has entered the race to usefulness",
-    "Data centre regulations fail to capture the most annoying hum"
+    "Data centre regulations fail to capture the most annoying hum",
+    "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
+    "Police Headquarter forms five-member panel to investigate woman’s death in custody",
+    "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
+    "Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 6,
-      "entertainment": 6,
-      "tech": 6,
-      "music": 6,
-      "nepal": 6,
+      "gaming": 7,
+      "entertainment": 7,
+      "tech": 7,
+      "music": 7,
+      "nepal": 7,
       "business": 2,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 60
+    "calls": 61
   }
 }
