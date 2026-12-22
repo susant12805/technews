@@ -1,6 +1,5 @@
 {
   "seen": [
-    "4d4bc0fa74f229cefd1eb6215c26fa3a3828ef53f362b90d6333cd6f259f2f26",
     "a58c116e6a475bcdb665d37b182666c4479512f0f9133f34872318baf9c03389",
     "64114d025f2b288e692c5b43033d16dd6cf733e671f140d8d4c000240bb99758",
     "689fffa9a1ff9da8da029e5550d4893f62c981764e0874db0f8bf3fec19e6cfa",
@@ -4999,7 +4998,8 @@
     "8edc2619f02eba64be4d6ff3fc9f75ad25aa8fe24fa8ad5051315ca34c78fc6c",
     "3798d2c422fc40eb70c8051eef20916119a1f117f48f38b7d1ab38ec88279e2a",
     "630c4169e856ce8e0539abc26ac508b576f58f794e3522078f312172c216717b",
-    "d44d065cf4172604ad8be557b4abfcd7f64e591b540e52e93e3fef844a5ec321"
+    "d44d065cf4172604ad8be557b4abfcd7f64e591b540e52e93e3fef844a5ec321",
+    "941baf665db0c5d704524fc88d9017f4281bdc3a1303ba87d29a06dd9f54a9ff"
   ],
   "titles": [
     "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 158
+    "calls": 159
   }
 }
