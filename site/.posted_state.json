@@ -1,11 +1,5 @@
 {
   "seen": [
-    "4c33008ca61c9b92841e03689992679d490ec83d542ffe8a81eebc8b24f1f0f5",
-    "4210b44a8796ec11fbf1a5881feadf6ed08281396969bcfe74906f2c92562b19",
-    "39548f5e2864cea6e938ec3909d6521ed3f5be63be556400f9c48f977fb41f7f",
-    "5af917cdf56419238307178a6c2114a07ab65bb0bda19088decdf3f769ed7a86",
-    "e18f41933b044b64842dc8ce68f426c5049a5ea93b2a39302674399e0ce925de",
-    "20f4d23bba745fc113e3750c2e3fb4798e1eb449241de7bfdb2c044be09f5196",
     "f5c6d256394ef29f03ff9db457ef37bc6545e32858d700da7c501774d8a41b51",
     "13dabc083048e20e32adfbd6340cd634f0e5a9b3188868a208668a57b6e8210f",
     "1fd8117119ec3b64dccc1b929dfef10a2ad4dbb91600879b8441f70c73cac8c1",
@@ -4999,14 +4993,15 @@
     "aa25643542ff8ed911d2862a0f5e90bb2d13c08db7ccf79cd32361c15ad747ab",
     "17141b41f5fd14cd97e825c93daa47ae6f0b8c27a635ad8d179be773e8d607eb",
     "ed9be5bb8651fd9b11a8d035f342c49dcddd3010c18462d6a8474a14535c19d7",
-    "23b6d67c74e2bcae57d5b3cbba2780c6b4d27fe55acb76ac0ae9f78d5e13be58"
+    "23b6d67c74e2bcae57d5b3cbba2780c6b4d27fe55acb76ac0ae9f78d5e13be58",
+    "ac69595c55a1681549de1bddd3cf00dccea0148cca1ef509271fb9539a5d4c8a",
+    "54f59cdf56267c8173948cc563afdc20c07e2245091860da81aa23d95266f4c0",
+    "6152560532980ccbc680d50a33fa35ca81e8b15dab6f48f5a2751a5a460e2d3d",
+    "22cafcfa2b5ee791f210b38cfd72cf5017e7356d8520347309a826521dddf78b",
+    "e5b5d252e39352f18eb8e7ce2bb48ade9adb96a8ae45bf32516742e4b63f3887",
+    "aa140ca0ac26bc4af93f69b1dc40887ed428bac4eb06d46b680e6104c5c0e20e"
   ],
   "titles": [
-    "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
-    "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
-    "Snoop Dogg Gets in the Holiday Spirit With ‘Oh Christmas Trees!’ EP: Stream It Now",
-    "Nepal should lead global peace efforts: President Paudel",
-    "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
     "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)",
     "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
     "PM Shah holds telephonic conversation with UN Secretary-General about death of Nepali peacekeepers",
@@ -5301,21 +5296,26 @@
     "Opus 5.6 can't write a tokenizer",
     "20th Chitwan Elephant and Tourism Festival to begin Saturday",
     "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
-    "US passes bill to ban prediction market bets on death and war"
+    "US passes bill to ban prediction market bets on death and war",
+    "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+    "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+    "Nepal Bar Association marks 71st Foundation Day today",
+    "Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries",
+    "Nvidia scandal propels Congress to crack down on chip exports"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 3,
-      "entertainment": 3,
-      "tech": 3,
-      "music": 3,
-      "nepal": 3,
+      "gaming": 4,
+      "entertainment": 4,
+      "tech": 4,
+      "music": 4,
+      "nepal": 4,
       "business": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 30
+    "calls": 31
   }
 }
