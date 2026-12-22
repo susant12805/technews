@@ -1,11 +1,5 @@
 {
   "seen": [
-    "6fe4f01c7b4c612ff47f91cfd664e633da45718f2341ca4733b230c0146f26e2",
-    "1262a2a19cae27e7bd6aca64b80b898cced1ecfc7b18c9e1ab14612c14d1b9e7",
-    "2520017ce5d2915b756df69e9859458350ff7565803759623c907723dbe28b3d",
-    "7dd96501f27b5a89d487bc23625d8032c3ca97f6a2d1010c2025a0a30e791721",
-    "05924acc0a26bd617ac304700b4c8b901c9677e0e2241e0eae33e34441dd8920",
-    "df06a0b78a97a5dfbfc610fbbdc1787af78138b7b0e9c7f7ea468f62afe0e99a",
     "5e567e98321ac3aaea87c80d971b52ae98a0aa8b553393d3594277b1de0165b9",
     "59d613786f61790f70e82714284e34628c28cc2b2ea90c84b6fbb69be98d4879",
     "f303c6ece0a541bc7a4926f76a5723f3665217d08b6f25a30975a66fbc68bd6f",
@@ -4999,14 +4993,15 @@
     "f072443adcdb7411ec36c010fae5641e10c3e71b095b3d8c9a71e4c5e99ffd95",
     "ead04f9e7173700d9cb26d2ac7975f273313862689092d42bdcb08ff24e98707",
     "c611038342470394b45bcab9129a3e9003bcc7a13b0da00f0049c1e9ed367480",
-    "92b78d0710fe30cc2709e95e3b2bb5fffba263fa9b3702a6ecee96ca84f9c2e6"
+    "92b78d0710fe30cc2709e95e3b2bb5fffba263fa9b3702a6ecee96ca84f9c2e6",
+    "e7c82686d6d94cf03bf6fc8b39c7bed22d7bf306db21dffd6891147321aa1486",
+    "95d1ed5bde143984fb7beba9363121a96536c08f535b17e07a63d8a3620b572c",
+    "76c047b21b34c5ad9d86e44ffd7b965f75a9db55f06ce504f2e20c01a45f0c88",
+    "23e7370c461a30685aa211868385769bc42983280fa7add2eb8d95e2dd011a06",
+    "7e859ab4192948a7caf0a9bac5550ed206f27f7a1adea4973fcb3856a01ba5e9",
+    "d2664a60de54ee09439c7b83a7bc99ba6c2c18a003956a94ad16e987e7d844e5"
   ],
   "titles": [
-    "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
-    "Coordination between federal and provincial governments must be strengthened: Speaker Aryal",
-    "‘The Circle’ Season 8 Crowns Winner On Hulu",
-    "Of course AI can’t make GTA VI",
-    "Khanal heads to Syria, Israel to seek international probe into killing of four soldiers",
     "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
     "The Question Marvel Must Ask Itself Now",
     "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
@@ -5301,21 +5296,26 @@
     "Police Headquarter forms five-member panel to investigate woman’s death in custody",
     "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
     "Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi",
-    "'I even got into his van': How I spotted the signs of a scam before handing over any cash"
+    "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+    "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+    "Police destroy 1,438 kilograms of seized cannabis in Khotang",
+    "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
+    "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
+    "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 7,
-      "entertainment": 7,
-      "tech": 7,
-      "music": 7,
-      "nepal": 7,
+      "gaming": 8,
+      "entertainment": 8,
+      "tech": 8,
+      "music": 8,
+      "nepal": 8,
       "business": 3,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 70
+    "calls": 71
   }
 }
