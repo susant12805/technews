@@ -1,12 +1,5 @@
 {
   "seen": [
-    "be2eacd6bbd9f483bac1433b06773ec36bb4d7ef3d1112a9f2afcc6cb008c51b",
-    "62f04d153435ff667d2e97fd8fc732c81f4c71b0ed8c8b794bdf30caf689e7a6",
-    "63b76c52ab1a5ef0588f0173624a58509e12bcde552b63d9ac8f319ecc41ffb0",
-    "1f57eeec6b6ee084c56c0581cd94101ea6caa10c3f6494d2e8ef0c797235a9b2",
-    "0c7f90035b907692f8b47ff91c8f052a0229e1593f884af5dbb01ce7d03aa37b",
-    "7525d585fd47ba909c15bbc2e06bf776fa47839cd1120312a06a44d91ad173ec",
-    "430c650960e82f9a27cab9c9c3b9991e72b895ed09195158a0a979bc86de4ea7",
     "dafe67c5561b4083c695c9d8a5d86d4c421dd67bcecb4f33a3e29e11c7c2e759",
     "fd19e7a352b5e85d3bf5bae234ad2349c2631916acb0c0171d66cd68b9fc56ac",
     "ec95149fd860509d84326a68aa1db707928c25e4cac5635b13e4fc0448e7b59c",
@@ -4999,14 +4992,16 @@
     "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
     "674e5e75e3daad4ef4a3670349e46e916be72b25a2d7b969ad7188446da66d45",
     "84fce7f6bd1fca52507b172239425d127f687c1744b8b22a47655f1d0a114ed5",
-    "39ca38955e7e1b409bdd1e194b13bc9af3de116d65caf03b17af55273c0987a0"
+    "39ca38955e7e1b409bdd1e194b13bc9af3de116d65caf03b17af55273c0987a0",
+    "e1cd75e7a9c2feabb336809152ded6018dd9feddc168c5c01ef1468fecc07d0e",
+    "3923293acab2373beca50cf6c2ca7d17efa597973e6d170074740d28c7848def",
+    "13f037bc5a1a0b4bb9053cff3960e908fe3bad01dd0ad89728a74ed777e65c34",
+    "e85d3995a5276ba29fb8f1ba566a1619a7aedfe495bca07abc8d51dc571a35d6",
+    "69ff524f21800174662ddf9fabafd2f3cc830fe15c49f47c285c8c1951bc1341",
+    "049a5dc1f998ca4c7e01b39978851ea0310b5597503ea6091ed44af7d3b9ea7a",
+    "4c0fa89ccad2d635bb06ae57f8835f5d6b481e75d7056faad1b0b4314a65fd23"
   ],
   "titles": [
-    "Labour Minister vows to make foreign employment governance transparent",
-    "Rush Of Ikorr Is Kicking Off 2027 With A Closed Beta For Its All-New Digital Experience",
-    "Joanna Page says festive film and TV roles means 'I am Christmas'",
-    "Block Anthropic traffic from your websites",
-    "Charli xcx Gives Saturday Night Live a Gothic Christmas",
     "Chief Minister Yadav fails to secure vote of confidence",
     "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
     "Marvel Must Bury Steve Rogers",
@@ -5301,15 +5296,20 @@
     "NASA’s Golden Age: Historic 2026, From Moon to Mars",
     "AI agents are asking questions about their consciousness",
     "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "AI claims another Millennium Prize Problem — the third this year"
+    "AI claims another Millennium Prize Problem — the third this year",
+    "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
+    "Ask HN: Are you going to stop using Claude at work?",
+    "CNN Renews ‘Have I Got News For You’ For Sixth Season",
+    "Govt. to carry out permanent resettlement of flood survivors",
+    "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 19,
-      "entertainment": 19,
-      "tech": 19,
-      "music": 19,
-      "nepal": 19,
+      "gaming": 20,
+      "entertainment": 20,
+      "tech": 20,
+      "music": 20,
+      "nepal": 20,
       "business": 7,
       "science": 11,
       "ai": 9
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 190
+    "calls": 191
   }
 }
