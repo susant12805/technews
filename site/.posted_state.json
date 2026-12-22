@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2068e98f6f6928e0628b5ee529cda074353a1393dea80bbf0a177599cfa0edcb",
-    "b6dcc12dcd2e04ab3c668cd2ad3dbfd0d75f8f06d2c0031f0502a8146f6e67e1",
     "c8b185903fcb431976686dfeb763a7b4484ad6b357dfcd37dba806437299ad96",
     "322abc52098fd45f723412fbaa18ac62d1e7d3f0b852ef9bb8e6f736690e65a5",
     "397d467e5750d612c28f8327d7833f3bde94303a9aa910a61b5e8d770404d4a0",
@@ -4999,11 +4997,11 @@
     "6ce0d68ce2d2627ad14b5160d3ed6306bc6344d43490bd5db436140ef49fdb97",
     "136ec1ae61cb0c2cbfbbc33a4c2e56591b1a74f66980e57c1350134a639c7526",
     "fe7db1ac62445853fb6d588cce342408f747f9cf8757961e8602c05216fdc745",
-    "b15c11168bc882041c4b66fa644f4f4e5dd647894de87acaf18de938a1b9674d"
+    "b15c11168bc882041c4b66fa644f4f4e5dd647894de87acaf18de938a1b9674d",
+    "8e794b3c946a1163848cd1e54c2caac35084a0154a3d5e0a736ac30e83f1d027",
+    "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042"
   ],
   "titles": [
-    "5 Biggest Changes the Denis Villeneuve Sci-Fi Sequel Makes to Dune Messiah",
-    "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
     "Structural reforms essential to boost tourism-led economic growth: Finance Minister Wagle",
     "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
     "Labour Minister vows to make foreign employment governance transparent",
@@ -5301,7 +5299,9 @@
     "Starship Caught",
     "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
     "Government showcased Manang and Rolwaling for AI data centres. Now it says no site has been approved.",
-    "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless"
+    "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
+    "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+    "AI agents are asking questions about their consciousness"
   ],
   "daily": {
     "2026-12-22": {
@@ -5311,12 +5311,12 @@
       "music": 19,
       "nepal": 19,
       "business": 7,
-      "science": 9,
-      "ai": 7
+      "science": 10,
+      "ai": 8
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 181
+    "calls": 182
   }
 }

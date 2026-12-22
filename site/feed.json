@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-22T20:40:38.413692+00:00",
+  "updated": "2026-12-22T20:45:33.085689+00:00",
   "posts": [
+    {
+      "id": "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
+      "created_at": "2026-12-22T20:45:33.085689+00:00",
+      "category": "ai",
+      "headline": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
+      "source_title": "AI agents are asking questions about their consciousness",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "8e794b3c946a1163848cd1e54c2caac35084a0154a3d5e0a736ac30e83f1d027",
+      "created_at": "2026-12-22T20:45:32.933827+00:00",
+      "category": "science",
+      "headline": "NASA Highlights Historic Space Exploration Milestones for 2026",
+      "summary": "NASA marked a historic year in 2026 by sending astronauts around the Moon during the Artemis II mission and announcing plans for the first human Moon base. The agency also launched the Nancy Grace Roman Space telescope.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "image": "https://images-assets.nasa.gov/image/NHQ20260401_admin_0013/NHQ20260401_admin_0013~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8e794b3c946a1163848cd1e54c2caac35084a0154a3d5e0a736ac30e83f1d027",
+      "headline_ne": "नासाले २०२६ का ऐतिहासिक अन्तरिक्ष अन्वेषणका माइलस्टोनहरू सार्वजनिक गर्‍यो",
+      "summary_ne": "नासाले २०२६ मा आर्टेमिस २ मिसनमार्फत ५० वर्षभन्दा बढी समयपछि चन्द्रमाको परिक्रमा गराएर र पहिलो मानवीय चन्द्र आधार निर्माणको योजना घोषणा गरेर ऐतिहासिक वर्ष मनायो। एजेन्सीले नेन्सी ग्रेसा रोमन स्पेस टेलिस्कोप पनि प्रक्षेपण गर्‍यो।",
+      "source_title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b15c11168bc882041c4b66fa644f4f4e5dd647894de87acaf18de938a1b9674d",
       "created_at": "2026-12-22T20:40:38.413692+00:00",
@@ -2403,40 +2433,6 @@
       "hot_since": "2026-12-21T19:27:48.546580+00:00",
       "headline_ne": "गाचा स्पिन-अफ 'डिस्टिनी: राइजिंग' लन्च भएको तीन वर्ष नपुग्दै आधिकारिक रूपमा बन्द हुने",
       "summary_ne": "साइन्स फिक्सन लुटटर शुटर मोबाइल गेमको प्रयोग समाप्त भएको छ।"
-    },
-    {
-      "id": "c811eee8e69d53ad2e8b6839741685c19e9b5b25b3b5e1febef1475323c4d6a0",
-      "created_at": "2026-12-21T19:27:48.542978+00:00",
-      "category": "entertainment",
-      "headline": "Taika Waititi to Direct 'Dungeon Crawler Carl' Movie",
-      "summary": "NBCUniversal is expanding the 'Dungeon Crawler Carl' adaptation into a franchise. In addition to a Peacock TV series from Seth MacFarlane's Fuzzy Door, a Universal theatrical film is in development with director Taika Waititi.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Dungeon-Crawler-Carl-movie-tv-series.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c811eee8e69d53ad2e8b6839741685c19e9b5b25b3b5e1febef1475323c4d6a0",
-      "headline_ne": "टाइका वाइतितीले 'डन्जन क्रलर कार्ल' चलचित्र निर्देशन गर्ने",
-      "summary_ne": "एनबीसीयुनिभर्सलले 'डन्जन क्रलर कार्ल' रूपान्तरणलाई चलचित्र र टेलिभिजन फ्रान्चाइजीमा विस्तार गर्दैछ। सेथ म्याकफार्लेनको फजी डोरबाट बन्ने पिकक टिभी शृङ्खलाका अलावा, निर्देशक टाइका वाइतितीको निर्देशनमा युनिभर्सलको कथानक चलचित्र पनि विकास भइरहेको छ।",
-      "source_title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-21T19:27:48.542978+00:00"
-    },
-    {
-      "id": "48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0",
-      "created_at": "2026-12-21T19:03:03.797600+00:00",
-      "category": "tech",
-      "headline": "Anthropic Launches New Models Amid Controversial AI Research Restrictions",
-      "summary": "Anthropic has introduced two new models, Claude Opus 5.6 and Claude Sonnet 5.6, aimed at everyday coding and professional work. Prior to the release, the company announced it is blocking its models from assisting with additional forms of AI research.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=48563e6cfd429872f555266095b8821e14f4a9989fa22042fddf1522349346d0",
-      "headline_ne": "एन्थ्रोपिकले विवादास्पद एआई अनुसन्धान प्रतिबन्धबीच नयाँ मोडलहरू सार्वजनिक गर्‍यो",
-      "summary_ne": "एन्थ्रोपिकले दैनिक कोडिङ र व्यावसायिक कामको लागि लक्षित गर्दै क्लाउड ओपस ५.६ र क्लाउड सनेट ५.६ नामक दुई नयाँ मोडलहरू ल्याएको छ। यो सार्वजनिक हुनुभन्दा केही दिन अघि कम्पनीले आफ्ना मोडलहरूलाई थप प्रकारका एआई अनुसन्धानमा सहयोग गर्नबाट रोक लगाउने घोषणा गरेको थियो।",
-      "source_title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T19:25:23.964467+00:00"
     }
   ]
 }
