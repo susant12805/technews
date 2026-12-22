@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T14:25:55.322896+00:00",
+  "updated": "2026-12-22T14:35:28.663845+00:00",
   "posts": [
+    {
+      "id": "e50136d61b90a4cae9f5213a938131d80b060d854c48e23ab81b1110fc6d0a8f",
+      "created_at": "2026-12-22T14:35:28.663845+00:00",
+      "category": "science",
+      "headline": "Early South Americans camped at an oasis in the desert 12,300 years ago",
+      "summary": "A site called Pampa Lechuza in the desert of Peru preserves evidence of people living at an oasis, trekking back and forth to the coast for food",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605938-earlier-south-americans-camped-at-an-oasis-in-the-desert-12300-years-ago/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324929501.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e50136d61b90a4cae9f5213a938131d80b060d854c48e23ab81b1110fc6d0a8f",
+      "source_title": "Early South Americans camped at an oasis in the desert 12,300 years ago",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a0a03b2c6e33f2d3cb33fbfa6376bf446cd3e35447d639a97f8071f97fa0eb35",
       "created_at": "2026-12-22T14:25:55.322896+00:00",
@@ -2411,21 +2425,6 @@
       "headline_ne": "मास इफेक्टको प्रारम्भिक गेमप्ले एनिमेसनले बायोठीक क्षमताहरूको अर्को विकास देखाउँछ",
       "summary_ne": "बायोवेयरको रद्द गरिएको आरपीजीका साना टुक्राहरू बाहिर आउने क्रम जारी छ",
       "hot_since": "2026-12-21T15:50:27.216991+00:00"
-    },
-    {
-      "id": "a8428c9e1cb343bc30b6cde11e905989e5e60e73ca9863af2e741788b0477868",
-      "created_at": "2026-12-21T14:40:30.955215+00:00",
-      "category": "entertainment",
-      "headline": "2027 Make-Up Artists and Hair Stylists Guild Awards Nominations: ‘Michael’ Leads Film Nods With Three",
-      "summary": "Among TV nominees, the 2026 Oscars, 'Dancing With the Stars' and 'Saturday Night Live' tied for a leading four nods apiece.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/2027-makeup-artists-hairstylists-guild-awards-nominations-1236781001/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a8428c9e1cb343bc30b6cde11e905989e5e60e73ca9863af2e741788b0477868",
-      "source_title": "2027 Make-Up Artists and Hair Stylists Guild Awards Nominations: ‘Michael’ Leads Film Nods With Three",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-21T14:40:30.955215+00:00"
     }
   ]
 }
