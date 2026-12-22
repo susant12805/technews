@@ -1,7 +1,5 @@
 {
   "seen": [
-    "b3200f13c26105df7a6794e16b9924c43e0849c2bb081bfccf8d7414634658cd",
-    "aa097afb49df33f56ca98313dc14a4da85f4cd8ca2a5cdeab4b3b5fbb8ecbc4e",
     "60370bce94a223ba5b2325e6e657c4e720c0bf38a498fc322d7fce8cbc3dda87",
     "1e6d83a77e7e51459d45d689826c0479f47e1b7b89129a34f3d23f005cefa5d4",
     "0ae979dd63bc9f589a8991272b650930a5a5ab6f44d786ce0582c360b3a5f580",
@@ -4999,11 +4997,11 @@
     "5f00c4b9227f921136f94184efc0f02228050f400363c6cedddfb8bbdb3311c9",
     "469ba0f0a0239e1ebace7f9b81c8e4880d0e71fb1bda06e325133718f4bf04fc",
     "4bf899cd2ed86fb8b06adca6179e542f0e377e2a5684cbdc539f7964b75d0d04",
-    "ce5685c935944b619cedecd4bf017db9ca1912a40e0a8a9525b79c537967e9b0"
+    "ce5685c935944b619cedecd4bf017db9ca1912a40e0a8a9525b79c537967e9b0",
+    "8bb0b42d81adbf07f15b56b1b54ad453fe8b099687fe23c756aabc1aee0a6510",
+    "a82145886a5995c24573b0c6289e42ae2ff364e9b2477d94e131ee03e52dedc2"
   ],
   "titles": [
-    "Naruto Officially Returns With New Manga Release In 2027",
-    "Channing Wilroy Dies: John Waters ‘Dreamlander’ Who Appeared In ‘Pink Flamingos’, ‘Female Trouble’ & Others Was 86",
     "Anthropic is becoming one of the greatest threats to scientific freedom",
     "Nepal urges Syria to cooperate in UN-led investigation",
     "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
@@ -5301,7 +5299,9 @@
     "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
     "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
-    "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More"
+    "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
+    "Antibody treatments are about to take a huge leap forward",
+    "HMRC denies 'covering up' hack stealing 8.5 million people's data"
   ],
   "daily": {
     "2026-12-22": {
@@ -5310,12 +5310,12 @@
       "tech": 9,
       "music": 9,
       "nepal": 9,
-      "business": 4,
-      "science": 3
+      "business": 5,
+      "science": 4
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 83
+    "calls": 84
   }
 }

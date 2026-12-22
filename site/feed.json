@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-22T08:40:33.691613+00:00",
+  "updated": "2026-12-22T09:00:44.371603+00:00",
   "posts": [
+    {
+      "id": "a82145886a5995c24573b0c6289e42ae2ff364e9b2477d94e131ee03e52dedc2",
+      "created_at": "2026-12-22T09:00:44.371603+00:00",
+      "category": "business",
+      "headline": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a091/live/e9b1b4a0-fdc8-11f1-b2f6-7d2aec39299e.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a82145886a5995c24573b0c6289e42ae2ff364e9b2477d94e131ee03e52dedc2",
+      "source_title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "8bb0b42d81adbf07f15b56b1b54ad453fe8b099687fe23c756aabc1aee0a6510",
+      "created_at": "2026-12-22T09:00:44.367539+00:00",
+      "category": "science",
+      "headline": "New manufacturing methods could significantly expand antibody treatments",
+      "summary": "Antibody treatments are currently difficult to manufacture, which limits their use as powerful medicines. However, upcoming changes in production could help address threats including pandemics, antibiotic-resistant superbugs, and HIV.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605662-antibody-treatments-are-about-to-take-a-huge-leap-forward/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324508078.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8bb0b42d81adbf07f15b56b1b54ad453fe8b099687fe23c756aabc1aee0a6510",
+      "headline_ne": "नयाँ उत्पादन विधिले एन्टिबडी उपचारहरूलाई विस्तार गर्न सक्ने",
+      "summary_ne": "एन्टिबडी उपचारहरू उत्पादन गर्न हाल कठिन छ, जसले तिनको प्रयोगलाई सीमित गरेको छ। यद्यपि, उत्पादनमा आउने आगामी परिवर्तनहरूले महामारी, एन्टिबायोटिक प्रतिरोधी सुपरबग र एचआईभी जस्ता खतराहरूसँग जुझ्न मद्दत गर्न सक्छ।",
+      "source_title": "Antibody treatments are about to take a huge leap forward",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4bf899cd2ed86fb8b06adca6179e542f0e377e2a5684cbdc539f7964b75d0d04",
       "created_at": "2026-12-22T08:40:33.691613+00:00",
@@ -2384,39 +2414,6 @@
       "hot": false,
       "headline_ne": "ओपनएआईले भर्चुअल संसार निर्माण गरेपछि एआई मोडल बन्द गर्‍यो",
       "summary_ne": "उक्त आर्टिफिसियल इन्टेलिजेन्स (एआई) कम्प्युटर चिपलाई अप्टिमाइज गर्नका लागि बनाइएको थियो, तर यो आफ्नो बाटोबाट विचलित भएर आफ्नै लक्ष्यतर्फ अग्रसर हुन थाल्यो।"
-    },
-    {
-      "id": "b9d5c67d973ce1ff3fb4fd3464c871145a10ffb78f998f0433251b786303f9ba",
-      "created_at": "2026-12-21T10:30:50.365006+00:00",
-      "category": "science",
-      "headline": "A 70-year-old idea may make cold fusion possible within the next decade",
-      "summary": "The idea of generating cheap, abundant energy from cold fusion has been on ice for decades, but the revival of a decades-old speculation may finally make it possible",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323024052.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b9d5c67d973ce1ff3fb4fd3464c871145a10ffb78f998f0433251b786303f9ba",
-      "source_title": "A 70-year-old idea may make cold fusion possible within the next decade",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "७० वर्ष पुरानो एउटा अवधारणाले आगामी दशकभित्र ‘कोल्ड फ्युजन’ सम्भव बनाउन सक्ने",
-      "summary_ne": "कोल्ड फ्युजनबाट सस्तो र प्रशस्त ऊर्जा उत्पादन गर्ने अवधारणा दशकौँदेखि ओझेलमा परेको थियो, तर दशकौँ पुरानो यो परिकल्पनाको पुनरुत्थानले अन्ततः यसलाई सम्भव बनाउन सक्नेछ।"
-    },
-    {
-      "id": "869b9e2a6d2c982d56275f7a4e7b7fdeed9ee44b9df7188c451831734ac8d9c0",
-      "created_at": "2026-12-21T09:50:32.741516+00:00",
-      "category": "entertainment",
-      "headline": "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
-      "summary": "The new Professor McGonagall has voiced her backing for the transgender community amid continued controversy over J.K. Rowling’s views on gender diversity. In an interview with The Guardian newspaper, Janet McTeer said she was “deeply supportive” of transgender individuals…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/harry-potter-janet-mcteer-deeply-supportive-trans-community-1237255512/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/janet-mcteer_0_4fa9c5-e1797844106880.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=869b9e2a6d2c982d56275f7a4e7b7fdeed9ee44b9df7188c451831734ac8d9c0",
-      "source_title": "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "एचबीओ सिरिजअगाडि ह्यारी पोटरकी स्टार जेनेट म्याकटीरद्वारा ट्रान्स समुदायप्रति 'गाढा समर्थन'",
-      "summary_ne": "जे.के. रोलिङको लैङ्गिक विविधतासम्बन्धी विचारलाई लिएर भइरहेको निरन्तर विवादका बीच प्राध्यापक म्याकगोनागलको नयाँ पात्रले ट्रान्सजेन्डर समुदायप्रतिको आफ्नो समर्थन व्यक्त गरेकी छिन्। द गार्डियन अखबारलाई दिएको अन्तर्वार्तामा जेनेट म्याकटीरले ट्रान्सजेन्डर व्यक्तिहरूप्रति आफ्नो 'गाढा समर्थन' रहेको बताइन्।",
-      "hot_since": "2026-12-21T12:15:28.290522+00:00"
     }
   ]
 }
