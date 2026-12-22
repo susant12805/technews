@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T14:40:35.901548+00:00",
+  "updated": "2026-12-22T15:00:55.215731+00:00",
   "posts": [
+    {
+      "id": "9b477168eaddfa0822e2a0a31f52b91c66900819fd98a7b8032d10ac60756513",
+      "created_at": "2026-12-22T15:00:55.215731+00:00",
+      "category": "ai",
+      "headline": "AI Labs' Cryptanalysis Restrictions Spark Outcry Among American Cryptographers",
+      "summary": "Major AI labs have recently introduced restrictions on cryptanalysis, angering the American cryptography community. Many experts view these new limitations as the continuation of a long-standing battle over encryption control.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9b477168eaddfa0822e2a0a31f52b91c66900819fd98a7b8032d10ac60756513",
+      "headline_ne": "प्रमुख एआई ल्याबहरूका प्रतिबन्धले अमेरिकी क्रिप्टोग्राफरहरूबीच असन्तोष",
+      "summary_ne": "प्रमुख एआई ल्याबहरूले हालै क्रिप्टोग्राफी विश्लेषणमा प्रतिबन्धहरू लागू गरेका छन्, जसले अमेरिकी क्रिप्टोग्राफी समुदायलाई आक्रोशित बनाएको छ। धेरै विज्ञहरूले यी नयाँ सीमितताहरूलाई इन्क्रिप्सन नियन्त्रणको लामो समयदेखिको लडाइँको निरन्तरताको रूपमा हेरेका छन्।",
+      "source_title": "Are we in the middle of the next crypto war?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507",
       "created_at": "2026-12-22T14:40:35.901548+00:00",
@@ -2150,8 +2166,9 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
       "post_url": "https://tech.susantgyawali.com.np/?slug=5028b7446f974d8e82d4dc18703eb1a41c9f520ec0ae689aac9c010d5ecd4de4",
       "source_title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-22T15:00:43.291733+00:00"
     },
     {
       "id": "9913a1954fe4b31a6b92c4d0c149b329e6bc6af5cd27506fee68b888d575a94f",
@@ -2412,20 +2429,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=50cb8b93fdd07ac470964d9e5ad5f20250c606e58d2d31a1e91b15f85c7d94cf",
       "source_title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c",
-      "created_at": "2026-12-21T14:55:30.621158+00:00",
-      "category": "music",
-      "headline": "Gone But Not Forgotten: Musicians We Lost in 2026",
-      "summary": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cab2922287e3a0ceaa55953a45aa0af259e83471cfd7e67ee0c17f667384ee1c",
-      "source_title": "Gone But Not Forgotten: Musicians We Lost in 2026",
       "trend": 0,
       "hot": false
     }

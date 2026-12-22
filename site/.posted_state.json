@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e35f1814a18350b38712598d70534d5ee8ec04f439eb364994ddf4c0aaa3cfe6",
     "68ca7679d345039f4eaef49ac0fc8899496358fec03c3ceb8c2aca796f63ef67",
     "f8b353b16d5d526621539edbf43898e012e1237db29a8cb094ae2dd442a2354a",
     "a0c200bd362face4f73251f7cc8c3830a5e85df80908b68a3fd22ebbc82b9155",
@@ -4999,10 +4998,10 @@
     "ef6f9e58753ab89af3a507314ce270f23b82229541d2f5970f2942719ad95db8",
     "2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507",
     "8a01bee9d327cf720ce4d7b08cad55fc6d2fb66109f4af530cffb03a9203aad8",
-    "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330"
+    "f0d10c2831494cc6f6aca0519122e5f3c7f2b5e8c8aa8a4f5951100695989330",
+    "9b477168eaddfa0822e2a0a31f52b91c66900819fd98a7b8032d10ac60756513"
   ],
   "titles": [
-    "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
     "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
     "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
     "KMC rescues 2,871 people living on streets",
@@ -5301,7 +5300,8 @@
     "Early South Americans camped at an oasis in the desert 12,300 years ago",
     "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
     "Police summon former Chief Justice Rana for questioning",
-    "Google admits AI search is making ‘far fewer people’ visit websites"
+    "Google admits AI search is making ‘far fewer people’ visit websites",
+    "Are we in the middle of the next crypto war?"
   ],
   "daily": {
     "2026-12-22": {
@@ -5312,11 +5312,11 @@
       "nepal": 14,
       "business": 7,
       "science": 7,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 133
+    "calls": 134
   }
 }
