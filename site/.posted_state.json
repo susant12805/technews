@@ -1,9 +1,5 @@
 {
   "seen": [
-    "17eb56105b51698a464e1659ecaa03cebe0d0158bb946c7aa5e73d7c43d652c8",
-    "3c955dc39726756d3dbed05d7abe37877d94e0f62f0e00fa4d42d5a935a4b177",
-    "692d35edbef79686612c1546eed482250fd499207f139309b7dea73335c6a3f7",
-    "da5ff70fd9c8cc104cc7c7a4f511ad31f5903cb5476da192c71ab9b42dfe014f",
     "53deb19c2b88a3e97521dd60cfd8a38fa9b33e4756583aa2d7b00567274f243d",
     "215836d68b7127166b4706d2c7134ffc7a2a90fd50dbc26aa187eaaf470b46bd",
     "d097b86502e7b7c6b064ba8d72343626586607e6136133ce9a6ad3506660e1ff",
@@ -4999,10 +4995,13 @@
     "dd752e35d08d54239b76b8b52bdad139051682f39ad3a5907d90ee03fd0a004a",
     "32735b7ec05b5da999d934c3bf69cb3f8afcfa6a6d1c46fb74143fcc6c34e0d0",
     "b361b9be7639a0c796986edcc04cc956b00f9479b36a52c5d1d2f7c6480c60c3",
-    "cde0745f9c992729b2e86281a1a9280b5616784e816c70edb85789eb2c8bee89"
+    "cde0745f9c992729b2e86281a1a9280b5616784e816c70edb85789eb2c8bee89",
+    "b4cd195f2183a050373100477389765b6c7cb7f560dedf0fbe81d4546863b253",
+    "6992d76e0a1c2ff7ca86a0c939fe050184349fe668ddb9f5c931c110d8280a2e",
+    "13e34a93202d5963437ff7212c35c02894158eba20a6be78eb4a1a367e8ade43",
+    "28ac190ebd8d88d40e24e99aed1c170b4ee683c39bb575cfc2596cde17e092ae"
   ],
   "titles": [
-    "Timothée Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on ‘SNL’ for Variety’s Actors on Actors Parody",
     "Marvel Must Bury Steve Rogers",
     "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
     "Keshav Pandey elected President of TAAN",
@@ -5301,7 +5300,8 @@
     "CNN Renews ‘Have I Got News For You’ For Sixth Season",
     "Govt. to carry out permanent resettlement of flood survivors",
     "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
-    "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module"
+    "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+    "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage"
   ],
   "daily": {
     "2026-12-22": {
@@ -5311,12 +5311,12 @@
       "music": 20,
       "nepal": 20,
       "business": 7,
-      "science": 12,
+      "science": 13,
       "ai": 9
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 196
+    "calls": 197
   }
 }
