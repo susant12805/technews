@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T19:25:29.781798+00:00",
+  "updated": "2026-12-22T19:30:36.057469+00:00",
   "posts": [
+    {
+      "id": "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94",
+      "created_at": "2026-12-22T19:30:36.057469+00:00",
+      "category": "ai",
+      "headline": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "source_name": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94",
+      "source_title": "An update on OpenAI’s approach to safety cases",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "bc86d43a4f59d0bbd832735317c0dca70bb65dc074d57bc893ba29f2eef7a9d0",
       "created_at": "2026-12-22T19:25:29.781798+00:00",
@@ -2421,22 +2435,6 @@
       "hot_since": "2026-12-21T18:17:47.402628+00:00",
       "headline_ne": "आर्टिफिसियल इन्टेलिजेन्सप्रतिको दोहोरो मापदण्ड स्पष्ट पार्ने क्रममा टिम स्विनी झन् ठूलो दलदलमा फसे",
       "summary_ne": "तपाईंले फोर्टनाइट प्रयोग गरेर आफ्नो एआईलाई तालिम दिन सक्नुहुन्न, तर एपिकले भने तालिम प्राप्त एआईहरू प्रयोग गरेर फोर्टनाइट पक्कै पनि बनाउन सक्छ।"
-    },
-    {
-      "id": "81af4077ca019f918755461a3bff9ec786ce7f330ac0ec684591507045b71e77",
-      "created_at": "2026-12-21T18:13:06.510800+00:00",
-      "category": "ai",
-      "headline": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=81af4077ca019f918755461a3bff9ec786ce7f330ac0ec684591507045b71e77",
-      "source_title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ओपनएआईले शक्तिशाली र अझै सार्वजनिक नभएको एआई मोडल 'जीपीटी-एडा' का लागि साझेदारहरू खोज्दै",
-      "summary_ne": "ओपनएआईले शक्तिशाली र अझै सार्वजनिक नभएको 'जीपीटी-एडा' मोडलको परीक्षण गर्नका लागि सहकार्य गर्ने पक्षहरूलाई आह्वान गरिरहेको छ।"
     }
   ]
 }

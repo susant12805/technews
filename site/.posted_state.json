@@ -1,6 +1,5 @@
 {
   "seen": [
-    "fa1d73bcbb703ebd72f1149c23c58df36c2f4390d10e37c795d666b1d81e06bf",
     "537308e9ed0278b47ee2554fb00d3ddad7a784d0ab58319ed308686c4683c891",
     "755456d50cbdef8419dd01c5baf34ab4f91aca5cb411237c4b3d680a94210b09",
     "f4996049dca117c18828264f175f0a8e680f19083c3bacd700ea6979f535dfc5",
@@ -4999,10 +4998,10 @@
     "3e9dc3788730c778ba04c66066798f5697961c197f2be577153248f793418ba7",
     "63e58d05623a7d2b065615a7058ae9a88395bedc1efef0f54fbc046ba3179a88",
     "9b4cb5edefecf971c4e7843ce43f4d3541c99a6eda8d87a2cd06d7d04ca180b9",
-    "bc86d43a4f59d0bbd832735317c0dca70bb65dc074d57bc893ba29f2eef7a9d0"
+    "bc86d43a4f59d0bbd832735317c0dca70bb65dc074d57bc893ba29f2eef7a9d0",
+    "bcb138e2775990be6991134609da10ff5fd28a9a6e2fe1ffd80cf02ee21f8f94"
   ],
   "titles": [
-    "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
     "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
     "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
     "Opposition parties to decide House agenda tomorrow",
@@ -5301,7 +5300,8 @@
     "Mistral Discovery: Frontier AI in the hands of scientists",
     "Govt abolishes Railway Department",
     "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
-    "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread"
+    "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
+    "An update on OpenAI’s approach to safety cases"
   ],
   "daily": {
     "2026-12-22": {
@@ -5312,7 +5312,7 @@
       "nepal": 18,
       "business": 7,
       "science": 9,
-      "ai": 6
+      "ai": 7
     }
   },
   "llm": {
