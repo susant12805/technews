@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2da4d431d11f709959d566c8082748a1b123eb891b55488d819350c100ecb0a8",
     "ddd30fee48f41ee24c937e0f24b36f98fec23f095bcb936fe7aa6d41f8bc6d7a",
     "e339a42aa0d02a8c7a9dda0901e14cb3d916f317e121f1ce310fb53d3668a799",
     "b8bb9b15845ecf137424a2171032fb11b54c6dd47e6b3783f89a3818981fdf5c",
@@ -4999,10 +4998,10 @@
     "7b8f6bed15377215c3c75756683162c8373e27a4a0db9ff3220532a5dbf70524",
     "52c48f330a0d8925cfbce2cc81790d01ae6510faa6b9fd3e62411a0212190a0f",
     "d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d",
-    "e64e90ec67fe8191ed3224e151bf12e0b1f35eb998fe2f56be48dfdedf6cc320"
+    "e64e90ec67fe8191ed3224e151bf12e0b1f35eb998fe2f56be48dfdedf6cc320",
+    "415280fbc8c553c7f54df7fc4c3aee6208a58003c87fc443a22ad9850446aae2"
   ],
   "titles": [
-    "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
     "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
     "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
     "Nepal requests India for arms, ammunition and combat vehicles",
@@ -5301,7 +5300,8 @@
     "Rumours of AI data centres in Manang, Mustang: PMO",
     "Ask HN: Where did you move to from Claude Code",
     "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
-    "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer"
+    "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer",
+    "FTC sues Roblox and its CEO for 'empty promises' over child safety claims"
   ],
   "daily": {
     "2026-12-22": {
@@ -5310,13 +5310,13 @@
       "tech": 11,
       "music": 10,
       "nepal": 11,
-      "business": 6,
+      "business": 7,
       "science": 6,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 108
+    "calls": 109
   }
 }
