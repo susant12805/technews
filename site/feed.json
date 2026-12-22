@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T09:55:27.979344+00:00",
+  "updated": "2026-12-22T10:20:28.279103+00:00",
   "posts": [
+    {
+      "id": "2889e1671b08483a39bd2288cb809f9f4fa6e6c8d9e36433976f679a2908889d",
+      "created_at": "2026-12-22T10:20:28.279103+00:00",
+      "category": "ai",
+      "headline": "AI in Science: Exploring Five Existential Questions",
+      "summary": "The MIT Technology Review explores five existential questions regarding the role of artificial intelligence in scientific research. Early autonomous research robots like Adam successfully studied yeast genetics using mechanical arms and an AI brain loaded with scientific facts.",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2889e1671b08483a39bd2288cb809f9f4fa6e6c8d9e36433976f679a2908889d",
+      "headline_ne": "विज्ञानमा एआई: पाँच अस्तित्वसम्बन्धी प्रश्नहरूको जवाफ",
+      "summary_ne": "एमआईटी टेक्नोलोजी रिभ्यूले वैज्ञानिक अनुसन्धानमा कृत्रिम बुद्धिमत्ताको भूमिकाबारे पाँच अस्तित्वसम्बन्धी प्रश्नहरूको खोजी गरेको छ। आदमजस्ता प्रारम्भिक स्वायत्त अनुसन्धान रोबोटहरूले वैज्ञानिक तथ्यहरूसहितको एआई मγκε र मेकानिकल हातहरूको प्रयोग गरेर यीष्ट जेनेटिक्सको सफलतापूर्वक अध्ययन गरेका थिए।",
+      "source_title": "AI in science: 5 existential questions, answered",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3415e5aec073b63ac4702873167f5e64a1a5f039eaf68da0844174fcc33370c8",
       "created_at": "2026-12-22T09:55:27.979344+00:00",
@@ -2399,23 +2415,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-21T13:40:27.776594+00:00"
-    },
-    {
-      "id": "6055157d4cefa543bd6b4f30a68be2874de6ded2e2a99ed519fe9bd949e47b74",
-      "created_at": "2026-12-21T11:30:39.261687+00:00",
-      "category": "business",
-      "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "summary": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6055157d4cefa543bd6b4f30a68be2874de6ded2e2a99ed519fe9bd949e47b74",
-      "source_title": "China threatens 'measures' against US laws to restrict AI chip exports",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "एआई चिप निर्यातमा प्रतिबन्ध लगाउने अमेरिकी कानुनविरुद्ध चीनको 'कारवाही'को चेतावनी",
-      "summary_ne": "यी विधेयकहरू कानुन बन्नुभन्दा अगाडि प्रतिनिधि सभाबाट पारित भएर अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पद्वारा हस्ताक्षर हुन बाँकी नै छन्।",
-      "hot_since": "2026-12-21T20:20:28.331352+00:00"
     }
   ]
 }
