@@ -1,12 +1,5 @@
 {
   "seen": [
-    "916d0a29f440de4f41ca8c41c3c858884514a1e5438f1132a26b8fce38b64b66",
-    "2e33e5a7aadaf89ff38706abd0724ac2814cfad3b6fe3d6bfd3c5b7d6a3f0af4",
-    "ab09283efa5ed0cec9b68ce53f86c4a5046184c5223a104542e495385ff0b139",
-    "ebdce4d64075dca979b653be97683e6053bb2417d9e28c8924718e1b2ec518c7",
-    "38fe7b024458d216a5f0b777e5d80370494a25a9cd17c010f69e69e2e96b0c42",
-    "838c23a05f14a2dbca596f3ae4597e51cce790cd67175101adb93150e36c71db",
-    "36824bcad91d4bfa952e3b01c7f973e52241a77119dd73c5b8eccc51c9576707",
     "2e72783831507b8b9099615355ada209cc7fc986e00887c6929c76ffa33ca1a1",
     "654148e0a2017749072cccb787095c407eb2c1b319d68fff7640583f3e6ddbc9",
     "b1c159cd30ac6c99f73d5ffa2ef51249b806a6e6d0dea8cc9a860bc7ff81c58c",
@@ -4999,14 +4992,16 @@
     "670f10b749f8f9d671c0b141ab717f7beb998dd475d2f33db070459535bb6c67",
     "181afcfdb70a11a68eb372f95d12e8c15e62a1403ce68f3516aee184ae923b67",
     "a0af67818063bd98e6b3e31b7953763bb20c9903dd9f03f0abe4cd257a6be507",
-    "9677cdb5a14e5d4524eba8120cd34a76aabe2a9bc9ad4ed1a545d97e70ee9fba"
+    "9677cdb5a14e5d4524eba8120cd34a76aabe2a9bc9ad4ed1a545d97e70ee9fba",
+    "d0350afb324ae6c1f7ca2962874ba26b7586aa69628a2bb59f2955683dea2c3a",
+    "cf29934cb3b2b59739ea7b6e98839fedfa30073699c2cd74011f4b9043aeb2e9",
+    "170e8c50daf3b95496a9e9f1982933e32464fd919b326987225277dbab1ed26c",
+    "1d853f1412943cd8bffda8b0efd479998dd8c8d6a08c92cdc02eb27e2f8dd8c7",
+    "d619b2ce32909553a8df30732909140d9142de104c4514ec95cd97c615950587",
+    "9952ffe6caf02731152cfdc2afa3ea818e2f6df0730c27ed2fd25958af9faef1",
+    "71e7a30edc1894398c6ef2f72aa73edbcf5f18b588c4af06d01234e35809b703"
   ],
   "titles": [
-    "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
-    "Siddhartha Highway to remain closed for seven hours nightly for a month",
-    "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-    "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
-    "26 Marvel Heroes ‘Avengers: Doomsday’ Left on the Sidelines",
     "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
     "PM Shah urges UN chief to ensure justice over death of Nepali peacekeepers in Syria",
     "Expanding our safeguards on AI research",
@@ -5301,20 +5296,25 @@
     "Upload your agent logs to accelerate open-source LLM research",
     "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
     "Opposition parties agree to bring three motions in Parliament’s special session",
-    "'They could end up being your boss': The risks and rewards of workplace romances"
+    "'They could end up being your boss': The risks and rewards of workplace romances",
+    "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
+    "EFF's new browser extension strips Google and Bing down to Just the Links",
+    "The 11 Buzziest Reality Shows Premiering in 2027",
+    "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
+    "The maker of Sancho seeks revival after fire, debt, and years of losses"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 1,
-      "entertainment": 1,
-      "tech": 1,
-      "music": 1,
-      "nepal": 1,
+      "gaming": 2,
+      "entertainment": 2,
+      "tech": 2,
+      "music": 2,
+      "nepal": 2,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 10
+    "calls": 11
   }
 }
