@@ -1,12 +1,5 @@
 {
   "seen": [
-    "9bc78e826de42435b29bba444d32fdd519a7999d1837c95258d289e5e01fc2ed",
-    "79102cf230badf0ca85e3047b6998c83983da420105df5a3b627db4ba5028395",
-    "1bd2b08237b4574fdbe6506b71fb441952b010dd59d585929e2cbd658f3d4f79",
-    "b293451a525168e85c65486ece0e24bfa846bf7f2899a8629952f503a2538225",
-    "82177ef5a4b731183645d3aa3a3db4bf8f8f222c03cbd4315cc5f51afd35e2c3",
-    "857d78fd387b4d7be6014b1f48e60f3b8bffe970d8acf8d885c733043b9f99e6",
-    "9dbb46a3e27a0e18e14893735d787b09a1e134db63276f011be5f08b38c215ed",
     "d6940257c49d6a1ab215f9616506f560fae4bd19a05c3fe48a112d0fd63d325e",
     "50dab6e05e970671fbcde6396a473e8e6f2769da93314d1c8b462fa80b0da219",
     "d62c8719f3858e8cd1519689e7113004fab838678b53f6b31ac6f2274b85c154",
@@ -4999,14 +4992,16 @@
     "a82145886a5995c24573b0c6289e42ae2ff364e9b2477d94e131ee03e52dedc2",
     "a1b5945a09724121a9e9c066fe2cb67ae0a379b4d9ec0885c2f27f90cc6a6769",
     "32295bde6758c43119c91edbf92f0f17bf4d473cb218752072094388d2f1c2f8",
-    "914e9041b68f9a2c273238358b451d0459c58f736f7471c9f84459b05362ee11"
+    "914e9041b68f9a2c273238358b451d0459c58f736f7471c9f84459b05362ee11",
+    "335727d75f09c03680858625c39c63872f1da626674cba21df6200fb8b6e60a1",
+    "4570ca77da48d3165759643c80811fe61e8bb33456646f2659a55ac184728b78",
+    "3ae9a95437a9290ad29112ef446f69a9c0d7731f1b30ec1de14e6595269a8e09",
+    "d883ed7472ca991e487aae562a02a0af93eeaad79b77a249c3d07c09a903ad2b",
+    "ea5d0a0e86511f255d638139bf7db8008056abe51136c5a8bfc204d22a176f97",
+    "522c2379d39a0e317ec93642394c5043807a6fc25300b94002cb166fe2072578",
+    "a133a0982aa63a50994bc2f410b85a05ff1bcdf0a561a5c465e31ce48e5c812e"
   ],
   "titles": [
-    "Anthropic is becoming one of the greatest threats to scientific freedom",
-    "Nepal urges Syria to cooperate in UN-led investigation",
-    "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
-    "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-    "Mitnc – MIT for everyone except Anthropic license",
     "Lawsuit Claims Lizzo Ripped Off Big Freedia’s Music and Voice",
     "Former employees say OpenAI and Anthropic prioritized winning over safety",
     "Minister Mehta inspects GP Koirala Hospital",
@@ -5301,21 +5296,26 @@
     "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
     "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
     "Antibody treatments are about to take a huge leap forward",
-    "HMRC denies 'covering up' hack stealing 8.5 million people's data"
+    "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+    "Traffic police impound 1,513 noisy motorcycles in 38-day crackdown",
+    "I'm canceling my Anthropic Max subscription",
+    "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
+    "Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam",
+    "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 9,
-      "entertainment": 9,
-      "tech": 9,
-      "music": 9,
-      "nepal": 9,
+      "gaming": 10,
+      "entertainment": 10,
+      "tech": 10,
+      "music": 10,
+      "nepal": 10,
       "business": 5,
       "science": 4
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 90
+    "calls": 91
   }
 }
