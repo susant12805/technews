@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T06:15:38.879257+00:00",
+  "updated": "2026-12-22T06:25:27.479882+00:00",
   "posts": [
+    {
+      "id": "ead04f9e7173700d9cb26d2ac7975f273313862689092d42bdcb08ff24e98707",
+      "created_at": "2026-12-22T06:25:27.479882+00:00",
+      "category": "business",
+      "headline": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2b0/live/6449cfb0-fa07-11f1-9bd3-41cc38a77406.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ead04f9e7173700d9cb26d2ac7975f273313862689092d42bdcb08ff24e98707",
+      "source_title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f072443adcdb7411ec36c010fae5641e10c3e71b095b3d8c9a71e4c5e99ffd95",
       "created_at": "2026-12-22T06:15:38.879257+00:00",
@@ -2403,23 +2417,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-21T07:10:33.811633+00:00"
-    },
-    {
-      "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
-      "created_at": "2026-12-21T06:55:29.458706+00:00",
-      "category": "tech",
-      "headline": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "summary": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned https://news.ycombinator.com/item?id=50984235",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
-      "source_title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T06:55:29.458706+00:00",
-      "headline_ne": "EY को अध्ययन: ५८ प्रतिशत कर्मचारी भन्छन्, एआई एजेन्टहरूको आउटपुट जाँच गर्न बढी मेहनत लाग्छ",
-      "summary_ne": "EY द्वारा गरिएको एक अध्ययनअनुसार ५८ प्रतिशत कर्मचारीहरूले आर्टिफिसियल इन्टेलिजेन्स (एआई) एजेन्टहरूले निकालेको नतिजा वा आउटपुट जाँच गर्न अझ बढी मेहनत र समय खर्चिनु पर्ने बताएका छन्।"
     }
   ]
 }
