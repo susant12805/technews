@@ -44,10 +44,11 @@
       "image": "https://kotaku.com/app/uploads/2026/12/link-colors.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=b15c11168bc882041c4b66fa644f4f4e5dd647894de87acaf18de938a1b9674d",
       "source_title": "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "द लेजेन्ड अफ जेल्डा मुभीको ट्रेलरले एउटा रमाइलो संसारलाई कसरी फुस्रो र निरास देखायो",
-      "summary_ne": "सबै रङहरू कहाँ हराए?"
+      "summary_ne": "सबै रङहरू कहाँ हराए?",
+      "hot_since": "2026-12-22T21:05:23.851688+00:00"
     },
     {
       "id": "fe7db1ac62445853fb6d588cce342408f747f9cf8757961e8602c05216fdc745",
@@ -61,7 +62,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=fe7db1ac62445853fb6d588cce342408f747f9cf8757961e8602c05216fdc745",
       "source_title": "Government showcased Manang and Rolwaling for AI data centres. Now it says no site has been approved.",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "सरकारले एआई डेटा सेन्टरका लागि मनाङ र रोल्वालिङ देखाएको थियो, अब कुनै पनि स्थल स्वीकृत नभएको दाबी",
+      "summary_ne": "नेपाल पूर्वाधार सम्मेलनमा प्रस्तुत गरिएको २.५ अर्ब डलरको प्रस्तावित लगानीमाथि छानबिन भइरहेका बेला सरकारले छलफल प्रारम्भिक चरणमै रहेको र वातावरणीय, सामाजिक तथा प्राविधिक मूल्याङ्कन गर्न बाँकी रहेको स्पष्ट पारेको छ।"
     },
     {
       "id": "6ce0d68ce2d2627ad14b5160d3ed6306bc6344d43490bd5db436140ef49fdb97",
@@ -74,8 +77,9 @@
       "image": "https://consequence.net/wp-content/uploads/2026/12/Michael-Jackson-biopic_6eb5a6.jpeg?quality=80",
       "post_url": "https://tech.susantgyawali.com.np/?slug=6ce0d68ce2d2627ad14b5160d3ed6306bc6344d43490bd5db436140ef49fdb97",
       "source_title": "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
-      "trend": 2,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-22T21:05:23.851688+00:00"
     },
     {
       "id": "dd3a5bb2e1da0ec789bacc4c9dbf6ce630db55d9a52e719729ef8ce36d54ed5d",
