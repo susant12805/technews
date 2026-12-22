@@ -1,6 +1,5 @@
 {
   "seen": [
-    "46efd90ca2f164d11332bce763df5b2b969bc491186c40ccf9fc9b284cd5bb03",
     "3b565d70879582059b7987b3f5ab5a8dfaaafa4b19dad309c11b387a05017e65",
     "0ef0dcd2b67186fd9fb55bb7151872322761ed6203c3331bd4a2c0172056186d",
     "2d687fe6148827bd6f267f57cdda4a65b8ab1c18ce7cf8b3737811c7c1046dc5",
@@ -4999,10 +4998,10 @@
     "ec08509e4ea8c779c851274a1049dc509c3ff574037a15c08d6f3c9a21282106",
     "02c5fdafc7924385b012f739f32f1bdedcea95109f91a39805162f18fb93727a",
     "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
-    "2c5b0664c53942e4d30a1c1b6d397e241d595584bac7de1a2eca088d49aa7312"
+    "2c5b0664c53942e4d30a1c1b6d397e241d595584bac7de1a2eca088d49aa7312",
+    "fd11a2c641581e401db4cd125f94c3c3b08811dc313965d037fdda87bab5ff8b"
   ],
   "titles": [
-    "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
     "1Password to stop using Linux devices after fake job interview led to breach",
     "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
     "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
@@ -5301,7 +5300,8 @@
     "Industry Minister, Saudi Ambassador discuss trade and investment opportunities",
     "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo",
     "Kimi K3.2 Flash",
-    "Avengers: Doomsday post-credits scene added to all screenings after outcry"
+    "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+    "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
   ],
   "daily": {
     "2026-12-22": {
@@ -5312,11 +5312,11 @@
       "nepal": 13,
       "business": 7,
       "science": 6,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 121
+    "calls": 122
   }
 }
