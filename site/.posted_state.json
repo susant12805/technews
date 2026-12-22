@@ -1,8 +1,5 @@
 {
   "seen": [
-    "1fd8117119ec3b64dccc1b929dfef10a2ad4dbb91600879b8441f70c73cac8c1",
-    "ce7d463150ab2f6cc5f06b6f121a2f4ae05fec126ed6d7cb01e586ce9caaeda7",
-    "1d98dbb7d5a22316b51d1e183df3d20f9c4f87cd6e509ccc0edf7ceaefcdd9de",
     "056e76e6e0699c522104054b7e04dd07bf4b8ca65935ba7e4dcdf295a0eca7ae",
     "48f4bde22a126992ec901ddc0dd701863ab83d141bc276fd44fa6699cc194763",
     "5be1d72e7c0eb145ee075fc68fee1644fb48c3c801775a8f7072511d3f386d0d",
@@ -4999,10 +4996,12 @@
     "e5b5d252e39352f18eb8e7ce2bb48ade9adb96a8ae45bf32516742e4b63f3887",
     "aa140ca0ac26bc4af93f69b1dc40887ed428bac4eb06d46b680e6104c5c0e20e",
     "7e2032171d4e320b62629e06dbdd8bd99f11168b7f7a1159bc0f0486c6479af3",
-    "4cd5050440dc19c5fac7dfe75d3136083ff5be877ab4ae0bb37848e7d1375e4c"
+    "4cd5050440dc19c5fac7dfe75d3136083ff5be877ab4ae0bb37848e7d1375e4c",
+    "0314bb131b5d5cc53ec75ab7176e93468c5a9749fd0d7f58274665d845abe584",
+    "a5d5cca085a138ac32de8db715069a9798d15fe0b529f489ac5c3dae284cb4b9",
+    "5fce47585cb68353ff5c260b0f15dc493bfed66dbd07fc94014762272814cb52"
   ],
   "titles": [
-    "Miike Takashi, Sato Sakichi’s Amnesia Crime-Comedy ‘The Chain of Roses’ Boarded by Low Light Films, Clip Unveiled (EXCLUSIVE)",
     "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
     "PM Shah holds telephonic conversation with UN Secretary-General about death of Nepali peacekeepers",
     "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
@@ -5301,12 +5300,13 @@
     "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
     "Nepal Bar Association marks 71st Foundation Day today",
     "Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries",
-    "Nvidia scandal propels Congress to crack down on chip exports"
+    "Nvidia scandal propels Congress to crack down on chip exports",
+    "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’"
   ],
   "daily": {
     "2026-12-22": {
       "gaming": 4,
-      "entertainment": 4,
+      "entertainment": 5,
       "tech": 4,
       "music": 4,
       "nepal": 4,
