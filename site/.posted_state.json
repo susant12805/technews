@@ -1,11 +1,5 @@
 {
   "seen": [
-    "ddd30fee48f41ee24c937e0f24b36f98fec23f095bcb936fe7aa6d41f8bc6d7a",
-    "e339a42aa0d02a8c7a9dda0901e14cb3d916f317e121f1ce310fb53d3668a799",
-    "b8bb9b15845ecf137424a2171032fb11b54c6dd47e6b3783f89a3818981fdf5c",
-    "33d0791f346896da0721069839917fb19e9d3f7c1189778fda186c6882a0be91",
-    "269dbd9b2e41a5a49bcac51e6695857e7824f7ae2e02b163852c8743c752543e",
-    "9954fef969fe13f9e13006660be35d8495f7d43dad0c5022e261d858a46f5635",
     "0d803c11fdaf33dd0f823ee5d153f2392eea592325543570c1970c8467967f7b",
     "13079c8a0827a98f24792ed787754e6d5e57abc260cd13b4d8a483a23172fe97",
     "5237264d17f7b39ef6c453d01ea3d4a1c500421d77b02841827498a38334cb9a",
@@ -4999,13 +4993,15 @@
     "52c48f330a0d8925cfbce2cc81790d01ae6510faa6b9fd3e62411a0212190a0f",
     "d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d",
     "e64e90ec67fe8191ed3224e151bf12e0b1f35eb998fe2f56be48dfdedf6cc320",
-    "415280fbc8c553c7f54df7fc4c3aee6208a58003c87fc443a22ad9850446aae2"
+    "415280fbc8c553c7f54df7fc4c3aee6208a58003c87fc443a22ad9850446aae2",
+    "b597332d2fb5a8684779fd5ff174bac3dbe97628e33ba1b2e9376f890df620f3",
+    "da954cda695e583038387efff96664a4fb6507426a15ba8d77c9c55fe5d09044",
+    "2fff01a0f22d10594b68e424dd7026147c62256f0438e495dfe9df571415a089",
+    "d2274e1feb9f9f2424e61dd76cb45141a666d68f02065cb383506d45729d8c49",
+    "e8246a329e3207630e26d72876aded482a49bc1e4eb53ae96a47f5a10a0a7f63",
+    "956de619075112861faba730579eb40232dad0e5dbe59bec28ebbb5357838464"
   ],
   "titles": [
-    "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record with $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
-    "Nepal requests India for arms, ammunition and combat vehicles",
-    "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
     "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
     "Strictly Come Dancing crowns its latest winner",
     "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
@@ -5301,15 +5297,19 @@
     "Ask HN: Where did you move to from Claude Code",
     "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
     "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer",
-    "FTC sues Roblox and its CEO for 'empty promises' over child safety claims"
+    "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+    "PM Balen Shah holds meeting with RSP leaders",
+    "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "Gillian Anderson Set For Career Honor At London Critics’ Circle Awards",
+    "World of Warcraft: Forever review"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 11,
-      "entertainment": 11,
-      "tech": 11,
+      "gaming": 12,
+      "entertainment": 12,
+      "tech": 12,
       "music": 10,
-      "nepal": 11,
+      "nepal": 12,
       "business": 7,
       "science": 6,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 110
+    "calls": 111
   }
 }
