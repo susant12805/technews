@@ -1,8 +1,5 @@
 {
   "seen": [
-    "31cfe1ab96475f60e872a679070d024a7cf23abc20e94ed9a9c835c00bbe0ee3",
-    "9b1494fde5c4d1ea0f110cdb89a01372f1270916fc23e1213f194d9600d4c500",
-    "14775bc85b2cadb9bc89eee7780d90b3caa032e303ef4af3581f51526e80a231",
     "d0af468721f2e6ec218ae497533201d8561164f691b4748cc2e3e5c35062f1c8",
     "5401552280549f89d859ae4e2254ad1325bbf42d8ec6d6b9be714b4c6ca69edd",
     "e7b84ee25f315483e9b727bd117a9cae839b4ae547cfa76cc5ad70f8592fdd94",
@@ -4999,11 +4996,12 @@
     "3ed10c026202ecc2e049190decb86676c43fa2f92ae72a91aca74af0a304f62f",
     "377ab95a2430501165b7c8732adcb70a0b4b5585e17bf4a3fcb6513b19c79a6e",
     "1d7c3a8335b3bb3da9299ba8588bb635a8fc403b455681cdf4eb6ad06c48950b",
-    "c2616efe866e181298d67c74b7949e85f5715cab4000a7863e598e3a7cebf4d7"
+    "c2616efe866e181298d67c74b7949e85f5715cab4000a7863e598e3a7cebf4d7",
+    "18999365dafd2a91bf42b969770e8be57b8d6301f076157ad0863252d94118cc",
+    "349813d5aa5b0b1739fa3f458e6408f0cea9b29208bbb16a844f80d53b6b85df",
+    "918c759ff02796f0154e0db6ab7705c1d278b8971ff5e90c0bec1cd3802d2ba6"
   ],
   "titles": [
-    "Rolling Stones Celebrate Keith Richards’ Birthday and His Enduring Friendship With Mick Jagger in New Video",
-    "Nepal improves in ICC ODI rankings",
     "What we've been playing - \"I liked the talking frogs\"",
     "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
     "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
@@ -5301,7 +5299,9 @@
     "Nepal Police forms central task force to strengthen response to gender-based violence",
     "Gene Jankowski Dies: Former CBS President Was 92",
     "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
-    "Arknights: Endfield’s major new update is the right amount of bonkers"
+    "Arknights: Endfield’s major new update is the right amount of bonkers",
+    "A flurry of new quantum computer designs has entered the race to usefulness",
+    "Data centre regulations fail to capture the most annoying hum"
   ],
   "daily": {
     "2026-12-22": {
@@ -5311,11 +5311,11 @@
       "music": 6,
       "nepal": 6,
       "business": 2,
-      "science": 1
+      "science": 3
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 58
+    "calls": 59
   }
 }

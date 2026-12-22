@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-22T05:05:26.570917+00:00",
+  "updated": "2026-12-22T06:01:53.051810+00:00",
   "posts": [
+    {
+      "id": "918c759ff02796f0154e0db6ab7705c1d278b8971ff5e90c0bec1cd3802d2ba6",
+      "created_at": "2026-12-22T06:01:53.051810+00:00",
+      "category": "science",
+      "headline": "Data centre regulations fail to capture the most annoying hum",
+      "summary": "Data centres are regulated by noise limits measured in a certain frequency band, but many sites are far louder in frequencies not captured by rules",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416751.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=918c759ff02796f0154e0db6ab7705c1d278b8971ff5e90c0bec1cd3802d2ba6",
+      "source_title": "Data centre regulations fail to capture the most annoying hum",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "349813d5aa5b0b1739fa3f458e6408f0cea9b29208bbb16a844f80d53b6b85df",
+      "created_at": "2026-12-22T06:01:53.049897+00:00",
+      "category": "science",
+      "headline": "New quantum computer designs enter the race",
+      "summary": "A flurry of new quantum computer designs has entered the race to usefulness. While there are a small number of established designs, experts note it is not too late for a completely fresh approach to emerge.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324523084.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=349813d5aa5b0b1739fa3f458e6408f0cea9b29208bbb16a844f80d53b6b85df",
+      "headline_ne": "नयाँ क्वान्टम कम्प्युटर डिजाइनहरू प्रतिस्पर्धामा प्रवेश गरे",
+      "summary_ne": "उपयोगी बन्ने दौडमा धेरै नयाँ क्वान्टम कम्प्युटर डिजाइनहरू प्रवेश गरेका छन्। स्थापित डिजाइनहरू थोरै भए पनि, पूर्ण रूपमा नयाँ दृष्टिकोणले तिनलाई उछिन्न ढिलो नभएको विज्ञहरू बताउँछन्।",
+      "source_title": "A flurry of new quantum computer designs has entered the race to usefulness",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "fa9c0fba572479b258df64f37fc3c109eb9988cc82d3f323497aea4dfbeec3df",
       "created_at": "2026-12-22T05:05:26.570917+00:00",
@@ -2397,40 +2427,6 @@
       "hot_since": "2026-12-21T05:10:25.285489+00:00",
       "headline_ne": "‘आरएचओबीएच’ की बोजोमा सेन्ट जोन हनिमुनका क्रममा ३ तलाबाट खस्दा ‘गम्भीर र भयानक चोट’ को सिकार",
       "summary_ne": "की वाटसनसँगको हनिमुनका क्रममा ३ तलाबाट खसेपछि हेलिकोप्टरमार्फत उद्धार गरी शल्यक्रिया गराएकी बोजोमा सेन्ट जोन अहिले स्वास्थ्य लाभ गरिरहेकी छिन्। आइतबार, ‘द रियल हाउसवाइभ्स अफ बेभरली हिल्स’ की स्टार तथा नेटफ्लिक्सकी पूर्व सीएमओले आफूलाई ‘गम्भीर र भयानक चोट लागेको’ खुलासा गरेकी छिन्।"
-    },
-    {
-      "id": "5739e99b204515f407211c34aefcbf255d1cd83c8b0abc4a8d55589a761adc9d",
-      "created_at": "2026-12-21T05:05:23.376519+00:00",
-      "category": "nepal",
-      "headline": "Truck Rams College Bus in Chitwan, Injuring 21",
-      "summary": "Twenty-one people, including a bus driver, sustained injuries when a truck struck a college bus from behind on the East-West Highway in Chitwan district. Police reported that the incident occurred this morning at Piple in Rapti Municipality-1 as both vehicles traveled in the same direction.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/21/580248/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2024/10/Khabar-Hub-News_Accident_1200px-630X-px-Final_2021.01.21-Upload-e1748330914908-400x220.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5739e99b204515f407211c34aefcbf255d1cd83c8b0abc4a8d55589a761adc9d",
-      "headline_ne": "चितवनमा ट्रकले कलेज बसलाई ठक्कर दिँदा २१ जना घाइते",
-      "summary_ne": "चितवन जिल्लाको राप्ती नगरपालिका-१ पिख्लास्थित पूर्व-पश्चिम राजमार्गमा ट्रकले पछाडिबाट कलेज बसलाई ठक्कर दिँदा बस चालकसहित २१ जना घाइते भएका छन्। प्रहरीका अनुसार एउटै दिशामा गइरहेका ती सवारी साधनहरूमा बिहान सो दुर्घटना भएको हो।",
-      "source_title": "21 injured as truck rams into college bus in Chitwan",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-21T05:05:23.376519+00:00"
-    },
-    {
-      "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
-      "created_at": "2026-12-21T04:35:26.696785+00:00",
-      "category": "tech",
-      "headline": "Anthropic to Block Claude from Pretraining New AI Models",
-      "summary": "Anthropic is implementing a block to prevent its Claude AI assistant from being utilized to pretrain new artificial intelligence models. The decision restricts how developers can leverage the technology for foundational model training.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
-      "headline_ne": "नयाँ एआई मोडल प्रि-ट्रेन गर्न क्लडको प्रयोगमा एन्थ्रोपिकले प्रतिबन्ध लगाउने",
-      "summary_ne": "एन्थ्रोपिकले आफ्ना कृत्रिम बौद्धिकता सहायक क्लडलाई नयाँ एआई मोडलहरू प्रि-ट्रेन गर्न प्रयोग गर्नबाट रोक्न प्रतिबन्ध लागू गर्दैछ। यो निर्णयले विकासकर्ताहरूले आधारभूत मोडल तालिमका लागि यो प्रविधि कसरी प्रयोग गर्न सक्छन् भन्ने कुरामा सीमितता ल्याउँछ।",
-      "source_title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T04:35:26.696785+00:00"
     }
   ]
 }
