@@ -1,11 +1,5 @@
 {
   "seen": [
-    "a58c116e6a475bcdb665d37b182666c4479512f0f9133f34872318baf9c03389",
-    "64114d025f2b288e692c5b43033d16dd6cf733e671f140d8d4c000240bb99758",
-    "689fffa9a1ff9da8da029e5550d4893f62c981764e0874db0f8bf3fec19e6cfa",
-    "cb0cb86f37bf71115cbf1a465024885d4491b1bcb2a2b8f7ba1772746b44f604",
-    "4af16170bf5a7a32d206012cfa2978acc0fa393edff154116d15ea2c859e92b2",
-    "0c179031d1f4d108a1563459cdcd63d909fe150a21d0c303b78f563025c69339",
     "73b1035a99e1706003cda030cad8d340bd6aae1c293812b27e967633bf7594d1",
     "98ba533e78a5d905e6c19d2bc0e9e5638b69e886c85ff939fd9eb22931a3d056",
     "d931f7b15ebecca60ec194171c088f8460d89716f0c9de5f49282af938dff84e",
@@ -4999,14 +4993,15 @@
     "3798d2c422fc40eb70c8051eef20916119a1f117f48f38b7d1ab38ec88279e2a",
     "630c4169e856ce8e0539abc26ac508b576f58f794e3522078f312172c216717b",
     "d44d065cf4172604ad8be557b4abfcd7f64e591b540e52e93e3fef844a5ec321",
-    "941baf665db0c5d704524fc88d9017f4281bdc3a1303ba87d29a06dd9f54a9ff"
+    "941baf665db0c5d704524fc88d9017f4281bdc3a1303ba87d29a06dd9f54a9ff",
+    "4e8d0e3fe087810f041b30b9d48b6d1ba47d06149f43cc2c69b8b243906c9c01",
+    "4a3177bcd9c00eebaab047fefd26faffb1c7eaf1ce3cfe9c48f947633195fb54",
+    "679a6df9f788a238df0981f4d8a4107dfe2ef27f198cb952d6bdd42c56af1ee1",
+    "7e31ba4a66c86634a6d41130f4a1fbd8e07a9914b5b54d6e31fdb613376e2e8d",
+    "361a574430a2664ab4d61dfc23e98cffeca25bfa5051fb643567edb8df9ee1c9",
+    "bd2edf21b8e90c6dc72fc2912d069442e373f3bdb9f17ee7c04a71f171a8ccef"
   ],
   "titles": [
-    "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-    "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
-    "Govt should be allowed to complete five-year term: Ghising",
-    "Megabonk Creator Finally Reveals Their Secret Identity",
-    "Charli xcx Performs ‘Camera,’ ‘Wall of Sound’ & ‘House’ on ‘SNL’",
     "‘SNL’: Watch Charli XCX Perform ‘Camera,’ Medley from ‘Wuthering Heights’",
     "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
     "Foreign Minister tells Syria talks Nepal will not accept deaths of peacekeepers as routine war casualties",
@@ -5301,15 +5296,20 @@
     "‘Doomsday’ Ties With ‘Brand New Day’ As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday – Box Office",
     "Foreign Minister Khanal meets injured Nepali peacekeepers in Haifa",
     "Erykah Badu & Jermaine Dupri to Be Feted at 2027 Recording Academy Honors Presented by the Black Music Collective",
-    "The danger in Surprise"
+    "The danger in Surprise",
+    "Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’",
+    "The Legend Of Zelda Movie Gets Its First Trailer And It Sure Is Leaning On Breath Of The Wild And Tears Of The Kingdom",
+    "Claude Opus 5.6 requires data retention by default",
+    "House of Representatives meeting scheduled for Wednesday",
+    "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 16,
-      "entertainment": 16,
-      "tech": 16,
-      "music": 16,
-      "nepal": 16,
+      "gaming": 17,
+      "entertainment": 17,
+      "tech": 17,
+      "music": 17,
+      "nepal": 17,
       "business": 7,
       "science": 9,
       "ai": 5
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 160
+    "calls": 161
   }
 }
