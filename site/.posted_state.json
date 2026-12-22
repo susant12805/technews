@@ -1,6 +1,5 @@
 {
   "seen": [
-    "397d467e5750d612c28f8327d7833f3bde94303a9aa910a61b5e8d770404d4a0",
     "a76b6a14e19be0c9f73fce7fe4e3ce8bdd46022a336b43c6a5d4b231341cc651",
     "f8db8efbe37e8a5e4a31358b101278a5abb36e6e027a6431d8e6a8e5490f2fff",
     "be2eacd6bbd9f483bac1433b06773ec36bb4d7ef3d1112a9f2afcc6cb008c51b",
@@ -4999,7 +4998,8 @@
     "8e794b3c946a1163848cd1e54c2caac35084a0154a3d5e0a736ac30e83f1d027",
     "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
     "3a122d19a77deafa114386404b396f0496571a26ab36a7ce0f86795a142965f9",
-    "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23"
+    "d65a5b447cc5d71c7cfca1275b79670f898646097f8d1f09f6f5a10138060b23",
+    "674e5e75e3daad4ef4a3670349e46e916be72b25a2d7b969ad7188446da66d45"
   ],
   "titles": [
     "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 186
+    "calls": 187
   }
 }
