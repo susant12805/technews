@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7291b555715647cbdcbd9ec7b936bc0fe4f5d6bf980ad6d8d32a558f9f3386b5",
     "dda99fe097d22f855bb01ee11bb42489df25ef0f738b3ed25cf3428d761133fe",
     "020bd1a5ff75698a21631c11e8cb3da59d1ee966e80b47bbbd4f086d51389a47",
     "1da50690dc7563f9baedfb7ff9833dc36ae1f77b85a8a045c45ae520377f0bde",
@@ -4999,7 +4998,8 @@
     "956de619075112861faba730579eb40232dad0e5dbe59bec28ebbb5357838464",
     "a6b82d24a5320076dec7dccae28aea313f0e1c2512364efad46a146e0d6812c0",
     "60477b58c2e3d1c9d588e2f802f88fac0ef66e17a1b48cb2b8c3dade54fe167d",
-    "7bc2d862df28bb1ffdc7f3149f7f7c26897fc2cfc0963c8b41bfcd38bbad29ca"
+    "7bc2d862df28bb1ffdc7f3149f7f7c26897fc2cfc0963c8b41bfcd38bbad29ca",
+    "49736c2e384e4d65c6ba7f3b1a7e4952f025905dd0294435bda442297457ee13"
   ],
   "titles": [
     "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 117
+    "calls": 118
   }
 }
