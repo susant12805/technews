@@ -1,12 +1,5 @@
 {
   "seen": [
-    "fa8f76ee2b33fde83ffaf8a5cf558507a1a9b0ef4de5936dbd03fcf3d5ad7c74",
-    "d5458c3d9bcb996f617760f9bf48343f1c70e2a9c89fa065dc4854c6b1d8d0f0",
-    "15881b5daa8f9daf816449d48f5ec51c0f1a5f4ef601cf04e40f7e781776f171",
-    "eb16346e4275aba8814dd7d39ca2b14e306a8a8086797b78473c4d132932e620",
-    "6f267d8af9fbb6d8716dbd4168987ab18dd86577c3179f7f9e40f14ae467d93c",
-    "f6d557f2d5703b44b19e96118009b7c9c81e4099119aaf27942f0f6f74b25002",
-    "631aa9a180d4586637eedf404e5b5d676817cf7a6304da1fbe174c70970b1e87",
     "2068e98f6f6928e0628b5ee529cda074353a1393dea80bbf0a177599cfa0edcb",
     "b6dcc12dcd2e04ab3c668cd2ad3dbfd0d75f8f06d2c0031f0502a8146f6e67e1",
     "c8b185903fcb431976686dfeb763a7b4484ad6b357dfcd37dba806437299ad96",
@@ -4999,14 +4992,16 @@
     "ae5fc79a266974a7fa6ea9ba708fcb1311406d43d0aa28fc3b2c1b38202eec64",
     "4ada6b68451f7fe66fe2120123a2e8ebac0a0ccb35a193c020962c52bc9fba29",
     "83b3c561189a9b383782d35662b2c260f4c7877a6817585a464df546c95f8363",
-    "f05c85e3c5b7cc31a36d3790d4095b4294c83092c2da4a2a879c472efe9d5b95"
+    "f05c85e3c5b7cc31a36d3790d4095b4294c83092c2da4a2a879c472efe9d5b95",
+    "d473e46d8e7ab0e702861bbde42c63f923d694780f79822e1e08a756979ec4b5",
+    "43c10ebd6463bdce0b5260f8932feebed12ae8535a1b08b8b0c808c8a01e84e2",
+    "dd3a5bb2e1da0ec789bacc4c9dbf6ce630db55d9a52e719729ef8ce36d54ed5d",
+    "6ce0d68ce2d2627ad14b5160d3ed6306bc6344d43490bd5db436140ef49fdb97",
+    "136ec1ae61cb0c2cbfbbc33a4c2e56591b1a74f66980e57c1350134a639c7526",
+    "fe7db1ac62445853fb6d588cce342408f747f9cf8757961e8602c05216fdc745",
+    "b15c11168bc882041c4b66fa644f4f4e5dd647894de87acaf18de938a1b9674d"
   ],
   "titles": [
-    "Jason Statham's 10/10 Action Thriller Officially Scores New Streaming Home Ahead of Sequel",
-    "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
-    "Opposition parties to decide House agenda tomorrow",
-    "'Avengers: Doomsday' Hides a Dark Marvel Comics Clue About the Fantastic Four",
-    "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
     "5 Biggest Changes the Denis Villeneuve Sci-Fi Sequel Makes to Dune Messiah",
     "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
     "Structural reforms essential to boost tourism-led economic growth: Finance Minister Wagle",
@@ -5301,15 +5296,20 @@
     "Govt abolishes Railway Department",
     "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
     "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
-    "An update on OpenAI’s approach to safety cases"
+    "An update on OpenAI’s approach to safety cases",
+    "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+    "Starship Caught",
+    "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
+    "Government showcased Manang and Rolwaling for AI data centres. Now it says no site has been approved.",
+    "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 18,
-      "entertainment": 18,
-      "tech": 18,
-      "music": 18,
-      "nepal": 18,
+      "gaming": 19,
+      "entertainment": 19,
+      "tech": 19,
+      "music": 19,
+      "nepal": 19,
       "business": 7,
       "science": 9,
       "ai": 7
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 180
+    "calls": 181
   }
 }
