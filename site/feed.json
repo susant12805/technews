@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-22T14:20:37.495532+00:00",
+  "updated": "2026-12-22T14:25:55.322896+00:00",
   "posts": [
+    {
+      "id": "a0a03b2c6e33f2d3cb33fbfa6376bf446cd3e35447d639a97f8071f97fa0eb35",
+      "created_at": "2026-12-22T14:25:55.322896+00:00",
+      "category": "entertainment",
+      "headline": "Comcast CEO Brian Roberts Sells Versant Media Stake to Len Blavatnik",
+      "summary": "Comcast CEO Brian Roberts is selling his stake in Versant Media to billionaire Len Blavatnik's Access Industries. The deal comes ahead of Comcast's upcoming spin-off of NBCUniversal. Versant Media previously spun out from NBCU earlier this year.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/brian-roberts-sells-versant-stake-len-blavatnik-access-industries-1236982613/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Brian-Roberts-Len-Blavatnik.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a0a03b2c6e33f2d3cb33fbfa6376bf446cd3e35447d639a97f8071f97fa0eb35",
+      "headline_ne": "कोमकास्टका सीईओ ब्रायन रोबर्ट्सले Versant Media मा रहेको आफ्नो सेयर लेभ ब्लाभाटनिकलाई बिक्री गर्दै",
+      "summary_ne": "कोमकास्टका सीईओ ब्रायन रोबर्ट्सले NBCUniversal को स्पिन-अफअघि Versant Media मा रहेको आफ्नो सेयर अर्बपति लेभ ब्लाभाटनिकको एक्सेस इन्डस्ट्रिजलाई बिक्री गर्दैछन्। Versant Media यसै वर्ष मात्र NBCU बाट छुट्टिएको थियो।",
+      "source_title": "Comcast CEO Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik’s Access Industries",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-22T14:25:55.322896+00:00"
+    },
     {
       "id": "455242352d68c35b774affefa1b8ae91d9c90cbcd05ba289e53f8f5b6e0f3c1a",
       "created_at": "2026-12-22T14:20:37.495532+00:00",
@@ -2407,23 +2424,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-21T14:40:30.955215+00:00"
-    },
-    {
-      "id": "e38f52e974158c8297e523cf4a44da946e337fca0c68b70ddd074e9d859bbb2b",
-      "created_at": "2026-12-21T14:40:30.914438+00:00",
-      "category": "nepal",
-      "headline": "Hira Bahadur Gharti Magar Appointed Chief Information Commissioner",
-      "summary": "Hira Bahadur Gharti Magar has been appointed as the Chief Information Commissioner of the National Information Commission. Additionally, Nawaraj Pandey and Durga Kumari Karki were appointed as Information Commissioners. Minister for Information and Communications Dr. Bikram Timilsina presented the appointment letters.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/21/580363/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Hira-Bahadur-Gharti-Magar-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e38f52e974158c8297e523cf4a44da946e337fca0c68b70ddd074e9d859bbb2b",
-      "headline_ne": "हिरा बहादुर घर्ती मगर मुख्य सूचना आयुक्त नियुक्त",
-      "summary_ne": "हिरा बहादुर घर्ती मगर राष्ट्रिय सूचना आयोगको मुख्य सूचना आयुक्तमा नियुक्त हुनुभएको छ। यसैगरी, नवराज पाण्डे र दुर्गा कुमारी कार्की सूचना आयुक्तमा नियुक्त हुनुभएको छ। सूचना तथा सञ्चारमन्त्री डा. बिक्रम तिमिल्सिनाNले नवनियुक्त पदाधिकारीहरूलाई नियुक्तिपत्र प्रदान गर्नुभयो।",
-      "source_title": "Hira Bahadur Gharti Magar appointed Chief Information Commissioner",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-21T14:40:30.914438+00:00"
     }
   ]
 }

@@ -1,8 +1,5 @@
 {
   "seen": [
-    "cf575a95683f140af00a0ff15c1974e5cfdd054c4562a4e790d76968b58829cc",
-    "01d91e532b58ddf318b4485a9fc275c887a13f935ec4c853a30774fe81af53c4",
-    "81213d8af74c632f7b891e1984f0c8e9afdc4240a8d82f255ce912f27138b3f1",
     "28ee977858d47ddeca8593893ae0e382491f30084065dfe1598e682cb9d91e96",
     "db3d99bdaa6ad524dcdf6c843d1ff1aaf8d52d00a8be2717bb26a7c9497eff71",
     "4c22d08b0607c3d40ad4976e128f5b1f2bb0b47eaf9f52bdb3a2c048bf6fa2a5",
@@ -4999,10 +4996,12 @@
     "cd99c25310519f69823ed706a7a9ba7b041ccce1a8bd36581ad2d2c77461e790",
     "e88e12d069ac702f9fc041510754c2b5e550f2e9907cbf36e70fa6b72d8b1611",
     "47245b4c3d628f47ba29196f10b5d77d26c76e9dca694108ce5f1816368f85cd",
-    "455242352d68c35b774affefa1b8ae91d9c90cbcd05ba289e53f8f5b6e0f3c1a"
+    "455242352d68c35b774affefa1b8ae91d9c90cbcd05ba289e53f8f5b6e0f3c1a",
+    "a0a03b2c6e33f2d3cb33fbfa6376bf446cd3e35447d639a97f8071f97fa0eb35",
+    "084d6dc8ebe4605564998807a18c4d109ad41a49e2f3c7c0aa141dce11ce4661",
+    "051c526cfeb34b9b19a185e22bdb582d0a75af4e2a271509a5594ec0b067f44d"
   ],
   "titles": [
-    "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
     "Nepal’s peak electricity demand hits seasonal high amid cold wave",
     "NRB issues foreign currency exchange rates for today",
     "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
@@ -5301,12 +5300,13 @@
     "Avengers: Doomsday post-credits scene added to all screenings after outcry",
     "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
     "Taylor Momsen Celebrates Her ‘How the Grinch Stole Christmas’ Memories in Then & Now Snap With Co-Star Jim Carrey",
-    "Michael Bolton Shares Holiday Pic With Collaborator David Foster: ‘So Grateful For the Music, the Memories’"
+    "Michael Bolton Shares Holiday Pic With Collaborator David Foster: ‘So Grateful For the Music, the Memories’",
+    "Comcast CEO Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik’s Access Industries"
   ],
   "daily": {
     "2026-12-22": {
       "gaming": 13,
-      "entertainment": 13,
+      "entertainment": 14,
       "tech": 13,
       "music": 12,
       "nepal": 13,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 128
+    "calls": 129
   }
 }
