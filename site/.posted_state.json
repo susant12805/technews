@@ -1,7 +1,5 @@
 {
   "seen": [
-    "a41b47309b24b5ddd2a1be89a5355750d6823fe0c3ae8a73726f906bbc441d4e",
-    "f741c9de6840a39126711d3ab25f3cdd0fc5414b45ecd082749ee2a2c04a94e1",
     "859dbe43041f1f0f6b1e9ca654f01b6c92531e6d5201ea5a2639c228822f9027",
     "98356b0beb3c783ee027c7928856a3827d654b45566fe110fb84b438ab9f0f05",
     "f737ad1974f2826d011f8f6f25c1b59c89169d9724805c72676d5e421cc7da7a",
@@ -4999,10 +4997,11 @@
     "2889e1671b08483a39bd2288cb809f9f4fa6e6c8d9e36433976f679a2908889d",
     "33bad06e0ea71d1a521ff8fa8755bd0942940790437c905cb1e624b854c95508",
     "01e336ab0378cc28b92bb5231e6c13e63d8bccca2bd8aa8bd63a32bd89a3e8f9",
-    "7b7d5979f475fb990cd57986c8ab7a58edbb6763b3b5607391b47e4e54b63b39"
+    "7b7d5979f475fb990cd57986c8ab7a58edbb6763b3b5607391b47e4e54b63b39",
+    "47b0941c623aa3103ec2faaade54484626a10032d85eb4d829ea00902f1db607",
+    "ba2b49b9801b9796dcb3084d937487de48b8dad5a18b6647ef125c276795690f"
   ],
   "titles": [
-    "This is why he sounds so familiar...",
     "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
     "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
     "Security Council members urge probe into deaths of four Nepali peacekeepers",
@@ -5301,7 +5300,8 @@
     "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
     "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
     "AI in science: 5 existential questions, answered",
-    "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?"
+    "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+    "Organisms found in ancient charcoal appear to be like no other kind of life"
   ],
   "daily": {
     "2026-12-22": {
@@ -5311,7 +5311,7 @@
       "music": 10,
       "nepal": 10,
       "business": 6,
-      "science": 5,
+      "science": 6,
       "ai": 1
     }
   },

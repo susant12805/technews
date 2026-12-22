@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T10:30:54.386795+00:00",
+  "updated": "2026-12-22T11:01:16.916784+00:00",
   "posts": [
+    {
+      "id": "47b0941c623aa3103ec2faaade54484626a10032d85eb4d829ea00902f1db607",
+      "created_at": "2026-12-22T11:01:16.916784+00:00",
+      "category": "science",
+      "headline": "Organisms found in ancient charcoal appear to be like no other kind of life",
+      "summary": "Within tiny fragments of the world's oldest charcoal, researchers have found evidence of mysterious life forms that were among the first colonists of the land",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324588323.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=47b0941c623aa3103ec2faaade54484626a10032d85eb4d829ea00902f1db607",
+      "source_title": "Organisms found in ancient charcoal appear to be like no other kind of life",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "33bad06e0ea71d1a521ff8fa8755bd0942940790437c905cb1e624b854c95508",
       "created_at": "2026-12-22T10:30:54.386795+00:00",
@@ -2402,22 +2416,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-21T12:15:39.024219+00:00"
-    },
-    {
-      "id": "d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb",
-      "created_at": "2026-12-21T12:10:34.337995+00:00",
-      "category": "tech",
-      "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d38cc4fdf18feafc4e4f8a27a0c874ad49a9c8dffab5fbabb77eef12e7c945bb",
-      "source_title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "“उत्तर न हो”: अमेरिकीहरूले डाटा सेन्टरविरुद्ध मतदान गरेपछि अब के हुन्छ?",
-      "summary_ne": "अमेरिकीहरूले डाटा सेन्टरहरूलाई परास्त गरेसँगै सन् २०२७ का लागि कृत्रिम बौद्धिकता (AI) सँग सम्बन्धित ठूला प्रश्नहरू उब्जिएका छन्।"
     }
   ]
 }
