@@ -1,12 +1,5 @@
 {
   "seen": [
-    "3ecbf79435d7d23e8ea706d67c39c901db5a2266cbbf4ab4e7d02d2f42db2466",
-    "e25ea806c60630d8ac4e2552134cd270cdd503a2a5f17c854d700528512960dd",
-    "1fb980348f339e898fd6fed2600b7179ed154c263b39f9afbb8517cce4c5c83e",
-    "ccbab6739956d5095855809dc6ae37806f80bc2da21f9bbc3c30a6392c938703",
-    "fba5040adb77a33e3cc36954a677a388d0859b397e3dbe145d85844c6058fa59",
-    "36f95336ec98857ec219d8f965190ef92634ea359b9a4d45b0242217c3fcdfe0",
-    "ba6e84b552ffe31772409d81656d3a0af1cccfe1b90030b5ea449cb4cff6b4ba",
     "d592d0856c962dbcb8a8fada7f5288df5fad5b05ab91d6f03d4650bdfb7484a2",
     "9f8b2ff6d6223842ce52339b766ad3c0bba6fd3f5cd6fbb8a4779cdd04dde5c7",
     "b98a165271619bd786e86d584f22c868067ea7915345c14ca1bc0a36dab7e698",
@@ -4999,14 +4992,16 @@
     "8cfee3f9e5f6ca4c9b359cc74d3b5bf25097c27943f3167e35198e10e5a95fe4",
     "5b074f15725cc063ea643a1275614bafcf0c552a88d70a0caca55c983913531f",
     "96e5af4574c86620fd8e6ea71195a83097ea5ab425ab51ff33ac2aa0aba9f002",
-    "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770"
+    "8d12fe1fc95325c9ac779a82c7bd648a4ca2ab4ace7dea8f1c24b7b5dba52770",
+    "53ddde4122653023b2f486528bf02c229e3c31945a013800af2c2ef759bd3fd7",
+    "977e6152218e3954391625326ad2e70d5d703025c52b9419cb11732e9fd39dfa",
+    "75ecb90878b2085bad2496655919605a9f2c5f5b6114502a1109f28542f825e8",
+    "6b9b0e21f7cdbadd3d25c9ea213def6677012a69c3d3f18081e272f2d21815e0",
+    "2d83cc92713d29fbca219ec1e970b4872a7f01b1c230e36c6e30ae4838d35cb8",
+    "791421992bce47dfe987ca5947e591b58e1d2a1619ecf330b582d10ded4e4485",
+    "aa25643542ff8ed911d2862a0f5e90bb2d13c08db7ccf79cd32361c15ad747ab"
   ],
   "titles": [
-    "PM Shah urges UN chief to ensure justice over death of Nepali peacekeepers in Syria",
-    "Expanding our safeguards on AI research",
-    "‘Timberlake’: Where Was JC Chasez? Was Britney Spears Ever Contacted? Docuseries Director Responds to Burning Questions",
-    "Sia Revives Her Personal ‘Survivor’ Cash Prize to Reward Castaway Whose Family Story ‘Moved’ Her",
-    "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
     "Dragon boat race begins in Pokhara today",
     "Anya Taylor-Joy’s Bizarre 'Dune 3' Performance Makes More Sense in the Sci-Fi Book",
     "Nikki Glaser Sends Flowers To Celebs She Roasts At Golden Globes: “It Was The Right Thing To Do”",
@@ -5301,21 +5296,26 @@
     "The 11 Buzziest Reality Shows Premiering in 2027",
     "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
     "The maker of Sancho seeks revival after fire, debt, and years of losses",
-    "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’"
+    "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "Richard Portnow Dies: ‘The Sopranos’ Actor Was 79",
+    "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
+    "Opus 5.6 can't write a tokenizer",
+    "20th Chitwan Elephant and Tourism Festival to begin Saturday",
+    "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 2,
-      "entertainment": 2,
-      "tech": 2,
-      "music": 2,
-      "nepal": 2,
+      "gaming": 3,
+      "entertainment": 3,
+      "tech": 3,
+      "music": 3,
+      "nepal": 3,
       "business": 1,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 20
+    "calls": 21
   }
 }
