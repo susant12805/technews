@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T16:45:54.824644+00:00",
+  "updated": "2026-12-22T17:00:43.994335+00:00",
   "posts": [
+    {
+      "id": "84224ca8efea65c15594206296e486534549d08a286d46eddbf91ac733534040",
+      "created_at": "2026-12-22T17:00:43.994335+00:00",
+      "category": "science",
+      "headline": "Biological clocks can give very different results at different times of the day",
+      "summary": "Clocks that gauge our biological age, which can diverge from our chronological one, are increasingly popular. But the results of two tests a few hours apart can drastically differ",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324591151.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=84224ca8efea65c15594206296e486534549d08a286d46eddbf91ac733534040",
+      "source_title": "Biological clocks can give very different results at different times of the day",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4f28525cabac4d26b02831625ecfb56f4be4aea10f7a384f68baa94c4efa1685",
       "created_at": "2026-12-22T16:45:54.824644+00:00",
@@ -2429,22 +2443,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-21T15:50:36.454115+00:00"
-    },
-    {
-      "id": "9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448",
-      "created_at": "2026-12-21T15:45:46.916512+00:00",
-      "category": "tech",
-      "headline": "Apple's AirPods Max 2 remain at their lowest price",
-      "summary": "The AirPods Max 2 are still selling at their lowest price as holiday shopping deals continue. The headphones are targeted at music lovers within the Apple ecosystem.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9563db2297d84edd732ec2dd7eb1179dc7b55eb829a437bce9d3690e6ad76448",
-      "headline_ne": "एप्पलको एयरपड्स म्याक्स २ अझै पनि न्यूनतम मूल्यमा उपलब्ध",
-      "summary_ne": "छुट्ट, छुटको किनमेल जारी रहँदा एयरपड्स म्याक्स २ अझै पनि आफ्नो न्यूनतम मूल्यमा बिक्री भइरहेको छ। यी हेडफोनहरू एप्पल इकोसिस्टमका संगीतप्रेमीहरूलाई लक्षित गरिएका छन्।",
-      "source_title": "The AirPods Max 2 are still down to their lowest price",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
