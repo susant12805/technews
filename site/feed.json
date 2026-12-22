@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-22T09:50:32.032820+00:00",
+  "updated": "2026-12-22T09:55:27.979344+00:00",
   "posts": [
+    {
+      "id": "3415e5aec073b63ac4702873167f5e64a1a5f039eaf68da0844174fcc33370c8",
+      "created_at": "2026-12-22T09:55:27.979344+00:00",
+      "category": "business",
+      "headline": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3415e5aec073b63ac4702873167f5e64a1a5f039eaf68da0844174fcc33370c8",
+      "source_title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-22T09:55:27.979344+00:00"
+    },
     {
       "id": "a133a0982aa63a50994bc2f410b85a05ff1bcdf0a561a5c465e31ce48e5c812e",
       "created_at": "2026-12-22T09:50:32.032820+00:00",
@@ -2395,23 +2410,6 @@
       "headline_ne": "एआई चिप निर्यातमा प्रतिबन्ध लगाउने अमेरिकी कानुनविरुद्ध चीनको 'कारवाही'को चेतावनी",
       "summary_ne": "यी विधेयकहरू कानुन बन्नुभन्दा अगाडि प्रतिनिधि सभाबाट पारित भएर अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पद्वारा हस्ताक्षर हुन बाँकी नै छन्।",
       "hot_since": "2026-12-21T20:20:28.331352+00:00"
-    },
-    {
-      "id": "965b4a0a426fcd683ea834b5df5d82f2cb2554ec2c05f2a6ad28cad2a54450a3",
-      "created_at": "2026-12-21T11:30:39.256093+00:00",
-      "category": "tech",
-      "headline": "Arthur Mensch Criticizes Anthropic Over AI Training Methods",
-      "summary": "Arthur Mensch has criticized Anthropic, suggesting that the company is not properly repaying what it learned from others. The remark was shared on social media and discussed on Hacker News.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=965b4a0a426fcd683ea834b5df5d82f2cb2554ec2c05f2a6ad28cad2a54450a3",
-      "headline_ne": "आर्थर मेन्चले एन्थ्रोपिकको एआई प्रशिक्षण विधिको आलोचना गरे",
-      "summary_ne": "आर्थर मेन्चले एन्थ्रोपिकको आलोचना गर्दै कम्पनीले अरूबाट सिकेको कुराको सही तरिकाले बदला नदिएको बताएका छन्। यो टिप्पणी सामाजिक सञ्जालमा साझा गरिएको थियो र ह्याकर न्युजमा यसको चर्चा गरिएको थियो।",
-      "source_title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T11:30:39.256093+00:00"
     }
   ]
 }
