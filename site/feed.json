@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T15:25:31.494130+00:00",
+  "updated": "2026-12-22T15:45:37.648868+00:00",
   "posts": [
+    {
+      "id": "83f1cdf14155f95e98bcea7215fe9c2686677f6c0004419ad67a3dd26a50f8fb",
+      "created_at": "2026-12-22T15:45:37.648868+00:00",
+      "category": "ai",
+      "headline": "Meta Envisions Future Social Networking Driven by AI Agents",
+      "summary": "Meta's future vision for social networking features AI agents that connect with the AI agents of friends and family. This concept centers on autonomous digital assistants handling connections between people.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=83f1cdf14155f95e98bcea7215fe9c2686677f6c0004419ad67a3dd26a50f8fb",
+      "headline_ne": "एआई एजेन्टहरूद्वारा सञ्चालित सामाजिक सञ्जालको भविष्य मेटाले कल्पना गरेको छ",
+      "summary_ne": "मेटाको सामाजिक सञ्जालको भविष्यको दृष्टिमा एआई एजेन्टहरू समावेश छन् जसले साथीहरू र परिवारका एआई एजेन्टहरूसँग जडान गर्दछ। यो अवधारणा मानिसहरूबीचको जडानहरू ह्यान्डल गर्ने स्वायत्त डिजिटल सहायकहरूमा केन्द्रित छ।",
+      "source_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b3893484dcf29d44d2e17a10a9dc0e7b04d0daeb25420b4734e73cd33d5e70fd",
       "created_at": "2026-12-22T15:25:31.494130+00:00",
@@ -175,10 +191,11 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3484/live/c5763f50-fdf2-11f1-aeca-836e7cd560a6.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=2c5b0664c53942e4d30a1c1b6d397e241d595584bac7de1a2eca088d49aa7312",
       "source_title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-      "trend": 2,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "आलोचनापछि 'एभेन्जर्स: डुमडे' को पोस्ट-क्रेडिट दृश्य सबै स्क्रिनिङमा थपियो",
-      "summary_ne": "डिस्नीको प्रिमियम फर्म्याटको रूपमा ब्रान्ड गरिएका स्क्रिनहरूमा मात्र सो दृश्य देखाइएपछि धेरै दर्शकहरू आक्रोशित भएका थिए।"
+      "summary_ne": "डिस्नीको प्रिमियम फर्म्याटको रूपमा ब्रान्ड गरिएका स्क्रिनहरूमा मात्र सो दृश्य देखाइएपछि धेरै दर्शकहरू आक्रोशित भएका थिए।",
+      "hot_since": "2026-12-22T15:45:27.003490+00:00"
     },
     {
       "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
@@ -2423,20 +2440,6 @@
       "hot": false,
       "headline_ne": "फिभेल इज ग्लोक छुट्टिए",
       "summary_ne": "यो ज्याज पप जोडीले “अत्यधिक खेद प्रकट गर्दै हाम्रो अप्रकाशित संगीतको ठूलो सङ्ग्रह कम्तीमा पनि अहिलेको लागि सार्वजनिक गर्न सकिँदैन” भनेका छन्।"
-    },
-    {
-      "id": "ec726c5fc5f51ac47bb2a0e77865a0d3a5d699912760b0971d83abc0a0c6131b",
-      "created_at": "2026-12-21T15:01:46.376170+00:00",
-      "category": "science",
-      "headline": "The US was premature in approving a cancer-detecting blood test",
-      "summary": "Blood tests for detecting cancer shouldn't be rolled out without robust evidence that they save lives – the US's recent approval was premature, says Deborah Cohen",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2605582-the-us-was-premature-in-approving-a-cancer-detecting-blood-test/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324602147.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ec726c5fc5f51ac47bb2a0e77865a0d3a5d699912760b0971d83abc0a0c6131b",
-      "source_title": "The US was premature in approving a cancer-detecting blood test",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
