@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T07:25:47.060934+00:00",
+  "updated": "2026-12-22T07:45:29.912873+00:00",
   "posts": [
+    {
+      "id": "926b319186162666eeda4a8c1bcdb8e3ccc1d4c0731081e71efdfe6bbd8e45d1",
+      "created_at": "2026-12-22T07:45:29.912873+00:00",
+      "category": "business",
+      "headline": "Government borrows less than expected in November",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=926b319186162666eeda4a8c1bcdb8e3ccc1d4c0731081e71efdfe6bbd8e45d1",
+      "source_title": "Government borrows less than expected in November",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d2664a60de54ee09439c7b83a7bc99ba6c2c18a003956a94ad16e987e7d844e5",
       "created_at": "2026-12-22T07:25:47.060934+00:00",
@@ -330,10 +344,11 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2021/12/Siddhartha-Highway-640x360.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=20a6b4454032150dcfbd6999c15bcf2e716853ee52bf5710c62974e632dea648",
       "source_title": "Siddhartha Highway to remain closed for seven hours from today",
-      "trend": 2,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "आजदेखि सात घण्टा सिद्धार्थ राजमार्ग बन्द हुने",
-      "summary_ne": "पाल्पा: सिद्धबाबा सुरुङमार्ग निर्माणस्थलमा रक स्लोप कटिङको काम गर्न आजदेखि हरेक राति १० बजेदेखि बिहान ५ बजेसम्म सात घण्टासम्म सिद्धार्थ राजमार्गमा सवारी आवागमन बन्द हुने भएको छ। निमित्त आयोजना प्रमुख तथा इन्जिनियर निशा बेलबासेले..."
+      "summary_ne": "पाल्पा: सिद्धबाबा सुरुङमार्ग निर्माणस्थलमा रक स्लोप कटिङको काम गर्न आजदेखि हरेक राति १० बजेदेखि बिहान ५ बजेसम्म सात घण्टासम्म सिद्धार्थ राजमार्गमा सवारी आवागमन बन्द हुने भएको छ। निमित्त आयोजना प्रमुख तथा इन्जिनियर निशा बेलबासेले...",
+      "hot_since": "2026-12-22T07:45:26.519557+00:00"
     },
     {
       "id": "ca29e1107b1e9f8fb7730fbe5ab13808b5e827476faeb19ced3761b0369fe2d8",
@@ -2399,23 +2414,6 @@
       "hot_since": "2026-12-21T08:40:32.927436+00:00",
       "headline_ne": "डिズニーको आलोचनापछि न्युयोर्कको एक हलले ‘एभेन्जर्स: डुमडे’ को पोस्ट-क्रेडिट दृश्य रमाइलो ढङ्गले पुनर्निर्माण गर्‍यो",
       "summary_ne": "आधिकारिक पोस्ट-क्रेडिट दृश्य केवल इन्फिनिटी भिजन स्क्रिनिङमा मात्र देखाउने कुरा बाहिर आएपछि प्रशंसकहरू रुष्ट बनेका थिए, त्यसैले एउटा हलले यसको विकल्प निकाल्यो।"
-    },
-    {
-      "id": "1b71905f76fbf598720bac7f48875f878ea04934de74cd308d6da4fd018b02a5",
-      "created_at": "2026-12-21T08:40:32.905708+00:00",
-      "category": "nepal",
-      "headline": "Kathmandu Valley Power Infrastructure Upgrades Halted Amid Outages",
-      "summary": "The government has temporarily suspended maintenance and upgrading work on electricity infrastructure in the Kathmandu Valley. The Ministry of Energy, Water Resources and Irrigation directed the Nepal Electricity Authority to halt the work due to consumer inconvenience and rising electricity demand.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/21/580290/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2019/02/NEA-khabarhub-Englsih-640x360.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1b71905f76fbf598720bac7f48875f878ea04934de74cd308d6da4fd018b02a5",
-      "headline_ne": "उपभोक्ताको गुनासोपछि काठमाडौं उपत्यकामा विद्युतीकरण मर्मत तथा स्तरोन्नति कार्य स्थगन",
-      "summary_ne": "बढ्दो विद्युत् माग र उपभोक्ताको सास्तीलाई ध्यानमा राख्दै सरकारले काठमाडौं उपत्यकामा विद्युत् प्रसारण तथा वितरण पूर्वाधारको मर्मत र स्तरोन्नति कार्य अस्थायी रूपमा स्थगन गरेको छ। ऊर्जा, जलस्रोत तथा सिँचाइ मन्त्रालयले नेपाल विद्युत् प्राधिकरणलाई हाल भइरहेका मर्मत कार्य रोक्न निर्देशन दिएको छ।",
-      "source_title": "Kathmandu Valley power upgrade works halted amid outage complaints",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-21T08:40:32.905708+00:00"
     }
   ]
 }

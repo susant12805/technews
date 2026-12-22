@@ -1,7 +1,5 @@
 {
   "seen": [
-    "f303c6ece0a541bc7a4926f76a5723f3665217d08b6f25a30975a66fbc68bd6f",
-    "e7711cec4483655f627696f13d612ee7ff46aaf779bded098f96fe688671bd07",
     "847b8f3ca48c576a7ffb19fc38c450ff29226b661398fc515a5f659dddac2a1e",
     "435765f2f86e29123e7c1b93fdc00b19dc50dbcfa8737176a6a0ca98e93a0de4",
     "d10cb4f613d60fcefcaf3b3d3ed5a7bc7102e18966a8c096e04143f0ce990219",
@@ -4999,10 +4997,11 @@
     "7e859ab4192948a7caf0a9bac5550ed206f27f7a1adea4973fcb3856a01ba5e9",
     "d2664a60de54ee09439c7b83a7bc99ba6c2c18a003956a94ad16e987e7d844e5",
     "64082d309b125d9f51dcc5cf5a2346f44bce5b1ebd591b85b470f1081cdf9481",
-    "d3f34b35e85bc79f46d1fe8bd558b63338a1668e1c2bf05bfc1a900bb3301122"
+    "d3f34b35e85bc79f46d1fe8bd558b63338a1668e1c2bf05bfc1a900bb3301122",
+    "f7b8122a3bf9c6e1498ed785b8486bd7eb8c6055a1531080a5a600a751e92b51",
+    "926b319186162666eeda4a8c1bcdb8e3ccc1d4c0731081e71efdfe6bbd8e45d1"
   ],
   "titles": [
-    "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
     "The Question Marvel Must Ask Itself Now",
     "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
     "The year AI got better, and the backlash got worse",
@@ -5301,7 +5300,8 @@
     "Police destroy 1,438 kilograms of seized cannabis in Khotang",
     "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
     "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
-    "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life"
+    "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
+    "Government borrows less than expected in November"
   ],
   "daily": {
     "2026-12-22": {
@@ -5310,7 +5310,7 @@
       "tech": 8,
       "music": 8,
       "nepal": 8,
-      "business": 3,
+      "business": 4,
       "science": 3
     }
   },
