@@ -1,10 +1,5 @@
 {
   "seen": [
-    "b41055496f64efde93f852efe20291983dd972a21fcacbea16bf689270df0fcc",
-    "221161b1db4dc339e4b4ef39b5ce11152c21f40648d0f1bf11dc00d8834414be",
-    "a91f5bee7470be86fdf1d504364159f34b402aa39b8850bf287c8596bd00cada",
-    "08a44c11dfe29a7862e3eacb37e728fb25e2c76f53a01cabae577e748df87e1f",
-    "ae8d785f1801cff0745494b80830cca73cc1c7575c7d1568ce49f5b913894747",
     "201b02b6042d536ed18647cc5aef55c4d05f491d4afa7160d661a50f025e8715",
     "2e1841c81ab4820ce8c8cfe732801c680d713d989b0086d81eb0153a169e5a3c",
     "916d0a29f440de4f41ca8c41c3c858884514a1e5438f1132a26b8fce38b64b66",
@@ -4999,14 +4994,14 @@
     "5ea88202cbcca1d318a6cb2fb2ced63fdd6051fd81e7b0e01790328ff76620f6",
     "8e83187f1056464f11354e6adb731aa17d3e96dd17d7a1595d6c56982e73b97c",
     "cb3bd640bd69fdeeb87128e3cadae8b2510ab85a6adf8e4fffd75cd10c03c582",
-    "84a1b110026b1f619d17136633963813e75fa5769eb7e8cd236817c34d854d7f"
+    "84a1b110026b1f619d17136633963813e75fa5769eb7e8cd236817c34d854d7f",
+    "ce4c68968eac8fe245de09445b75d36b26095efd59ace8d37e7bb3a1a811c3f3",
+    "34f81faad061868ab19190628f87919dfa4ce6a47f99d5ea4223dea03dcf04d8",
+    "fa3810a23f369f11a8f929b1424f9bd88dc64747b04232b065b25fa903d09664",
+    "670f10b749f8f9d671c0b141ab717f7beb998dd475d2f33db070459535bb6c67",
+    "181afcfdb70a11a68eb372f95d12e8c15e62a1403ce68f3516aee184ae923b67"
   ],
   "titles": [
-    "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-    "Partly cloudy conditions expected in three provinces",
-    "Ring the Alarm! Beyoncé Surprises Fans With Rare Vinyls Inside Those $948 Collector’s Boxes",
-    "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
-    "FTC and DOJ say that reverse acquihires need to go through antitrust review",
     "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
     "Skydance to Make ‘Halo’ Movie, ‘Warcraft’ TV Series",
     "Siddhartha Highway to remain closed for seven hours nightly for a month",
@@ -5301,22 +5296,24 @@
     "Bagmati Provincial Assembly meeting postponed until further notice",
     "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
     "NASA Awards Contracts to Expand Moon Base Development",
-    "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’"
+    "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
+    "PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping",
+    "Fox Sets New Season Winter Premiere Dates For ‘Family Guy’, Bob’s Burgers’, ‘American Dad!’",
+    "Upload your agent logs to accelerate open-source LLM research",
+    "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
+    "Opposition parties agree to bring three motions in Parliament’s special session"
   ],
   "daily": {
-    "2026-12-21": {
-      "entertainment": 21,
-      "gaming": 20,
-      "nepal": 20,
-      "ai": 16,
-      "tech": 20,
-      "business": 8,
-      "music": 20,
-      "science": 15
+    "2026-12-22": {
+      "gaming": 1,
+      "entertainment": 1,
+      "tech": 1,
+      "music": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-21",
-    "calls": 200
+    "date": "2026-12-22",
+    "calls": 8
   }
 }
