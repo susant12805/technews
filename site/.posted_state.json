@@ -1,11 +1,5 @@
 {
   "seen": [
-    "b0bcdf9d8c3045b26a8738658caf08812fde2ec7aafb6d6b13190287c3ce0a44",
-    "06bf5a5086ed51dc5e30d5d6c40fba12071373e92596948e8a60a338681052db",
-    "36a4c779511d0a3acb63e836d90ca3f4048fec34f69d7bb94d267a6ef943ea14",
-    "afc0ba2cd75e9b0a32356241915ea982b1045c4c66105805e5ef1ded2c352de1",
-    "70a83a238fdfedcad6c349d73b568551256d9b385f09572e6c801e89649eeb4e",
-    "01e550a159e46146e50656cbe032fd80324043bdd87306e74a465216e91acfb3",
     "7de95de3e09f202aba8ce3404e3339344f810170440b89b91e33c3f6380b717f",
     "923804314be8d146b6001595176137b1950a44821cd4b31f81798238f0ccc0a4",
     "e35f1814a18350b38712598d70534d5ee8ec04f439eb364994ddf4c0aaa3cfe6",
@@ -4999,12 +4993,15 @@
     "051c526cfeb34b9b19a185e22bdb582d0a75af4e2a271509a5594ec0b067f44d",
     "b7ac123b9957df968dc12e4d5ba416521d7fb7803b6ecd5e09d50a81a57435bb",
     "e519438bafa4407041a3b5a0577e095149359eb5973085da684674e590744376",
-    "e50136d61b90a4cae9f5213a938131d80b060d854c48e23ab81b1110fc6d0a8f"
+    "e50136d61b90a4cae9f5213a938131d80b060d854c48e23ab81b1110fc6d0a8f",
+    "64ff2dc205a827566f54c53790ec18b970a54522d248987558b911c922d51b01",
+    "aaa3100e6c35de53cdcb55149de6f9e317e296c97b5f850ef0770242ef97bfae",
+    "6782fe42228bc72f8020e7864e023e424934ebf7d4a606e98491e14e133e18ca",
+    "5df524624e05b01eb5cc27560d9fb146f44df4b1d27201dfad200acbb8c57fb9",
+    "ef6f9e58753ab89af3a507314ce270f23b82229541d2f5970f2942719ad95db8",
+    "2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507"
   ],
   "titles": [
-    "NRB issues foreign currency exchange rates for today",
-    "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
-    "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
     "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
     "Denis Villeneuve Says ‘Dune 3’ Has ‘No AI,’ But He Doesn’t Judge Directors Who Use It: If It’s ‘An Extension of Human Creativity, That’s OK’",
     "Police fire tear gas, arrest hundreds as over 70,000 protest in Paris",
@@ -5301,15 +5298,18 @@
     "Taylor Momsen Celebrates Her ‘How the Grinch Stole Christmas’ Memories in Then & Now Snap With Co-Star Jim Carrey",
     "Michael Bolton Shares Holiday Pic With Collaborator David Foster: ‘So Grateful For the Music, the Memories’",
     "Comcast CEO Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik’s Access Industries",
-    "Early South Americans camped at an oasis in the desert 12,300 years ago"
+    "Early South Americans camped at an oasis in the desert 12,300 years ago",
+    "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
+    "Police summon former Chief Justice Rana for questioning",
+    "Google admits AI search is making ‘far fewer people’ visit websites"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 13,
+      "gaming": 14,
       "entertainment": 14,
-      "tech": 13,
+      "tech": 14,
       "music": 12,
-      "nepal": 13,
+      "nepal": 14,
       "business": 7,
       "science": 7,
       "ai": 2
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 130
+    "calls": 131
   }
 }
