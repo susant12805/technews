@@ -1,10 +1,5 @@
 {
   "seen": [
-    "4e06168aec2d3912157819b0731b32e2d6fdbe01b962fca6a2dbc040306e795e",
-    "8353aa64d63f60dcbf8b57134b37beba21e0de0a1e0a2cc5d9d4053f17a7204f",
-    "7729977605c43a2b7957daf7f8dce0297797f11a12b45d1a7dbb2bfa369edfe2",
-    "1d502caba8d4284471b63c8c71f53213761fc432ec66716d5016199221543b2b",
-    "a3e3e8cc36f49fe933a5fa24a6082002a2eed54927d397cb2ea259180174cfe6",
     "ecf1416ae16fa8b3043975e6561c1a3b6b74ee424193231372d3d11f602da680",
     "82971d375792fd98cf9b0e75fbd0d078727bcefa00cf730a043234eea3baa21b",
     "d4357c09d48ec06bee906a9cb1f3e74d5ac17520d972973cb7568b97d67c6062",
@@ -4999,13 +4994,14 @@
     "c28446fac16b1b03c3806bc4043049542151ad62019e9cdf3858e3bbe2af7be2",
     "181cb09d0f23dc6345b3f5cea1cd7ad9fc2677b80206302a70d4a36d87e5a5af",
     "3a78f67febb1ce817cd2f69dea2d6916e1be9cbe138c37ddcedbfae53bca9b01",
-    "c1141bdafb9d98b2e7e05fa6ec43c951ccc305ed70f836c40dd2601412644964"
+    "c1141bdafb9d98b2e7e05fa6ec43c951ccc305ed70f836c40dd2601412644964",
+    "ca29e1107b1e9f8fb7730fbe5ab13808b5e827476faeb19ced3761b0369fe2d8",
+    "4c1c715b4d630bf66b26edf78a75da7db1347cee6e628b67299f0d5cb8a4f234",
+    "20a6b4454032150dcfbd6999c15bcf2e716853ee52bf5710c62974e632dea648",
+    "3ecd191bae41a4bdba1d690e2928cfc724d90484e7c675d37896a365231d117b",
+    "252174e9ddb7e3836527f8bc211cfd7b8e0a924ddec7e023986e1ec75c51db5b"
   ],
   "titles": [
-    "The Dune: Part Three 4K Limited Steelbook Is Already Available for Pre-order",
-    "PM Shah holds telephonic conversation with UN Secretary-General about death of Nepali peacekeepers",
-    "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
-    "Chinese premiere of Dune: Part Three cancelled",
     "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
     "Ask HN: How can one help improve open models?",
     "Dhulikhel-Khawa road to remain closed for construction",
@@ -5301,21 +5297,25 @@
     "Nepal Bar Association marks 71st Foundation Day today",
     "Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries",
     "Nvidia scandal propels Congress to crack down on chip exports",
-    "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’"
+    "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
+    "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
+    "Siddhartha Highway to remain closed for seven hours from today",
+    "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+    "The Best Home Saunas To Turn Your Home Into a Relaxing Spa"
   ],
   "daily": {
     "2026-12-22": {
-      "gaming": 4,
+      "gaming": 5,
       "entertainment": 5,
-      "tech": 4,
-      "music": 4,
-      "nepal": 4,
+      "tech": 5,
+      "music": 5,
+      "nepal": 5,
       "business": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-22",
-    "calls": 40
+    "calls": 41
   }
 }
