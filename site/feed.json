@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T10:20:28.279103+00:00",
+  "updated": "2026-12-22T10:30:54.386795+00:00",
   "posts": [
+    {
+      "id": "33bad06e0ea71d1a521ff8fa8755bd0942940790437c905cb1e624b854c95508",
+      "created_at": "2026-12-22T10:30:54.386795+00:00",
+      "category": "science",
+      "headline": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+      "summary": "Weight-loss drugs based on satiety hormones such as GLP-1 are incredibly effective, but research is revealing many ways to stimulate your natural levels",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322915970.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=33bad06e0ea71d1a521ff8fa8755bd0942940790437c905cb1e624b854c95508",
+      "source_title": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "2889e1671b08483a39bd2288cb809f9f4fa6e6c8d9e36433976f679a2908889d",
       "created_at": "2026-12-22T10:20:28.279103+00:00",
@@ -2400,23 +2414,6 @@
       "hot": false,
       "headline_ne": "“उत्तर न हो”: अमेरिकीहरूले डाटा सेन्टरविरुद्ध मतदान गरेपछि अब के हुन्छ?",
       "summary_ne": "अमेरिकीहरूले डाटा सेन्टरहरूलाई परास्त गरेसँगै सन् २०२७ का लागि कृत्रिम बौद्धिकता (AI) सँग सम्बन्धित ठूला प्रश्नहरू उब्जिएका छन्।"
-    },
-    {
-      "id": "07551904032323b22f3842b9ca8fdccd2ace2ef3da3e8500fd4d54a5a7ca7518",
-      "created_at": "2026-12-21T12:05:29.790659+00:00",
-      "category": "tech",
-      "headline": "Discussions around artificial intelligence often reflect human self-interest",
-      "summary": "Discussions surrounding artificial intelligence often reveal human self-interest, as seen with tech leaders imagining systems that automate their lives or grant them power. Rather than focusing solely on the technology itself, public and industry discourse frequently mirrors personal desires and ambitions.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=07551904032323b22f3842b9ca8fdccd2ace2ef3da3e8500fd4d54a5a7ca7518",
-      "headline_ne": "कृत्रिम बौद्धिकता वरपरका बहसहरू प्रायः मानव स्वार्थ झल्काउँछन्",
-      "summary_ne": "कृत्रिम बौद्धिकता (एआई) वरपर हुने कुराकानीहरूले प्रायः मानिसको आफ्नै स्वार्थ झल्काउँछन्, जस्तै प्राविधिक लिडरहरूले आफ्नो जीवन स्वचालन गर्ने वा शक्ति प्रदान गर्ने प्रणालीहरूको कल्पना गर्छन्। प्रविधिमा मात्र ध्यान दिनुको सट्टा सार्वजनिक र उद्योगको बहसले प्रायः व्यक्तिगत चाहना र महत्वाकांक्षालाई प्रतिबिम्बित गर्दछ।",
-      "source_title": "When we look at AI all we see is ourselves",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-21T13:40:27.776594+00:00"
     }
   ]
 }
