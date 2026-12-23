@@ -1,11 +1,5 @@
 {
   "seen": [
-    "5571c6fb053eda0986230323c6c0e427e5b732f256b198547ac7c5f6243caa2e",
-    "436593147f033bf4659bbbf286cd0781f0239cb703c66c8b67415836ad61f9fe",
-    "de0386dd91cafed8ea78e7a91ce232ca36d14a795d444af99c81d524e538dd83",
-    "4f26eddfa7a9a8be29b629867c363f5bf5f3c3222271012c9a75206845f54149",
-    "4836e2ca5c9b0bb9878038083250a7559a4d8b4dd9bee6218eee99bdbe49b65a",
-    "16799ecf7626b5278b0d193e5c1a8196a4bb34cfafbdce5614409ef253e7182b",
     "0e16313345d080811b01b12fdb7a2eaa3eeeaff9d0abad0ae4991ae2e8d3ef41",
     "fd1eea7bd25132684b0407fcc4a525be4a56cbe66ad70fcf6813bc3adbb0e36d",
     "bfdb02c04794e9c2ead19a2c57d8571c43debe3ab59f0f0330d0899e04e11d82",
@@ -4999,14 +4993,15 @@
     "bca8baf21235b53dc9f030e8e3988ad8a6683dd1b00ffc9ac58e883847864fbd",
     "de5f740acac3ef3d725765f0bb8217d5f05b2fdcd9d190afc523b3b48d0cb42c",
     "83843c2b619e360891b79f8daa5d97c4e25bf9a5ebd9b47cfa8aae9a0cc9f675",
-    "1c7d920dc082b4f3f3d4a064b2928d115b997c753a1e394b330d45d8486b8970"
+    "1c7d920dc082b4f3f3d4a064b2928d115b997c753a1e394b330d45d8486b8970",
+    "c7b994af807178ba0fffe025a85d7131735d3a164bdbbb6b5c0c7955b22413ee",
+    "499fa9f43f259e0c770898cb03b8dd5508ec037d1a99a3e2a56faefa8928e196",
+    "7dea961d73e5c5b54c7da9e3fdbf276fb15c8ae33e6aa74ed41c889c6b79936d",
+    "5eb2d1d8329f9cf4120043f9526e60a5746096bdf78fe3e94e9757b2e3aa0e6e",
+    "43f691ef810372a60086496cbcdaacc4ec2117384cd1b8aaf8e32875508c2298",
+    "dbc8b941c866534a873bd04f81743e1f232dbfb059fdbd814f3148ef5cfa1c39"
   ],
   "titles": [
-    "When we look at AI all we see is ourselves",
-    "“The answer is no”: What comes next after Americans voted against data centers?",
-    "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
-    "Finance Minister Wagle directs reforms at TIA customs within four weeks",
-    "Two of PlayStation's most pre-ordered 2027 games come from Xbox",
     "Wham! & Elton John Battle For Official U.K. Christmas No. 1 Single: Here Are The Contenders",
     "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
     "Minister Mehta calls for greater focus on preventive healthcare",
@@ -5301,21 +5296,26 @@
     "‘Anything but Ghosts’ Trailer: ‘Obsession’ Director Curry Barker Unveils His Wild Next Horror Movie",
     "PM Balen holds discussions with Foreign Minister Khanal’s team",
     "The year wearables got creepy",
-    "Daniel Radcliffe Said He Definitely ‘Set Expectations Low’ For His Dance Scene With Megan Thee Stallion on ‘Reggie Dinkins’"
+    "Daniel Radcliffe Said He Definitely ‘Set Expectations Low’ For His Dance Scene With Megan Thee Stallion on ‘Reggie Dinkins’",
+    "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+    "2026 Was An Abysmal Year For Cozy Gaming",
+    "William Kennedy, ‘Ironweed’ Novelist and Screenwriter, Dies at 98",
+    "Minister Shrestha pledges to expedite West Seti hydropower project",
+    "How Management Firm Good World Guided Ariana Grande, Charli xcx, Adéla & More Through Huge Years: ‘It Really Does Feel Like a Club’"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 14,
-      "tech": 14,
-      "nepal": 14,
-      "music": 14,
-      "gaming": 14,
+      "entertainment": 15,
+      "tech": 15,
+      "nepal": 15,
+      "music": 15,
+      "gaming": 15,
       "business": 5,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 140
+    "calls": 141
   }
 }
