@@ -1,7 +1,5 @@
 {
   "seen": [
-    "99fd8f8d84717efc68604fab37a2a9902c7d417ab7cbac2afba40b488f2c7b23",
-    "c898fbbaef292e48c432dac8c2d1bc75b7c42553fd1e10620508634859a18aca",
     "81219bd85425498559ba4e6dfe574de25258f45fa2489c68fd0528a2a37fe3a0",
     "e3940913ec93fb44b13fbd844e836756a6cee18591b16cc37f8b612fc4c82dcb",
     "898fe41df8e46bd6a227fc1d5585c14755a336c133737da1063bf778501ce16e",
@@ -4999,11 +4997,11 @@
     "58adffbf5c40c0cfff2130eb97254c6680d242683c450c6eb154b231541c5138",
     "b403e27a17066434f5b7c9256280dd39140d2aefbcf12ae53f31e80fd9e58ff0",
     "cf606be0eb3e344cad1b67adb3a5dbc164531425940c0b00dac7468cc9e89a5d",
-    "e1a3efe3b9aab8e079aa79a2cc4b5bd1db7367d48d823a4f190441eed1e35b56"
+    "e1a3efe3b9aab8e079aa79a2cc4b5bd1db7367d48d823a4f190441eed1e35b56",
+    "024544b0386d51d902db5b632c0d222bef67c8517f44d1e00cd116dbe667e36b",
+    "3ab9127a51343f7aedb7f6e980e8fe9b8baa03c6daf8577ca2333b2b9100a242"
   ],
   "titles": [
-    "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-    "What free games are on Epic Games Store today (Dec. 20)?",
     "Foreign Minister Khanal visits UNDOF camp in southern Syria",
     "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
     "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
@@ -5301,7 +5299,9 @@
     "AI is worse for the climate than previously known",
     "FM demands investigation into attack on peacekeepers with Israel",
     "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
-    "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027"
+    "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027",
+    "Why TV prices are beating inflation",
+    "How koalas are forcing us to rethink why some animals have cat-like pupils"
   ],
   "daily": {
     "2026-12-23": {
@@ -5309,11 +5309,13 @@
       "tech": 1,
       "nepal": 1,
       "music": 1,
-      "gaming": 1
+      "gaming": 1,
+      "business": 1,
+      "science": 1
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 8
+    "calls": 10
   }
 }
