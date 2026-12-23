@@ -1,11 +1,5 @@
 {
   "seen": [
-    "abdc918f1c29991b4f55b7fa8035aabfb9abdcdf77404a70c76320450b72fed7",
-    "bbbb48b61a255773b3f5a73f6ce70e0a743e8d3387be6486abb140b3756834f0",
-    "ab3f025ef46ca420ce384b0e43766d5a05191869d40bf5ba7f49241f0c16a57e",
-    "2378eb2b7d49143f944b7e02d7ee16863d65a655a435f33ea0f14ffaf56a2533",
-    "02d8c32da8ee802abe2c6e940d5ca8ed9db95f0f9e6483b74493c56ec4265604",
-    "e35053028cb223abf0120cb896dd81c231a6c9a245fd5d73ebf23be82111ad20",
     "7dc438ab9997888ea193705465b3f12a6871750d3475d6ac18249c4e0240e2a1",
     "f35cca35fb99f9a77965832c8525e625ac744a86463185f8b1f06bcfd37d0156",
     "ea1ea82aff364a7e6d64e56ef3f66ef3dc0e4efb14aa29eac354f112d363fad7",
@@ -4999,13 +4993,15 @@
     "dd91175c274f33fe110b23b66f3d3c82d533cf3e046ebf16f96f6fdae11c2564",
     "173a3e3cbdd939166aaf6a59ac0a570888288881b500d51f3e8ccbb58c7266f7",
     "3a72a7cd749cadaae3b4af018aa4fcc8f736efb64fe984ef6ec347b23863c284",
-    "5cdbbc4cca38e6e878dee8b87079dfb12ec9ba8db2a5e40c8bf377f7d254c603"
+    "5cdbbc4cca38e6e878dee8b87079dfb12ec9ba8db2a5e40c8bf377f7d254c603",
+    "ac66dedbd8512dc3e686cd4daa46797252596fd470f86e96f448cfb0d5a822c5",
+    "cf0c95b50ee39154d602fb52d80542692d0c66ea4a27ae3b40a246dca9718289",
+    "320d35fcac189a03966db63c7a097640311f5d17f2dfe15777083e12bdf9c9c4",
+    "2bcbd40facc5087396819a9e98d380d3b4cfec3e5e49236cf6f9b174c31b84d0",
+    "1bf65f23a33556322afa2b6fa544a69dc42160089eba5f9d9b45f086677f3a63",
+    "a1f6c4c6fc152295b05e77d3e9eb748bd4f13f2a99bdbd21aa278d91066413a7"
   ],
   "titles": [
-    "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "We're optimistic about the new Spanish government",
-    "'Dunesday' helps smash US box office record with $465m weekend",
-    "Frankie Valli Dead at 92",
     "Anthropic to block Claude from being used to pretrain new AI models",
     "21 injured as truck rams into college bus in Chitwan",
     "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
@@ -5301,21 +5297,25 @@
     "Ending Violence Against Women requires legal reform and a shift in mindset",
     "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
     "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
-    "The US Government Is Officially Suing Roblox"
+    "The US Government Is Officially Suing Roblox",
+    "Bodies of Nepali peacekeepers killed in Syria arrive in Nepal; PM Balen drapes national flag over coffins",
+    "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+    "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
+    "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 9,
+      "entertainment": 10,
       "tech": 8,
-      "nepal": 9,
-      "music": 9,
-      "gaming": 9,
+      "nepal": 10,
+      "music": 10,
+      "gaming": 10,
       "business": 2,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 90
+    "calls": 91
   }
 }
