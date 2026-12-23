@@ -1,7 +1,5 @@
 {
   "seen": [
-    "a9514a99b385bbdbca966ede040b057979f8edc023c5884ea151ee397bf972c2",
-    "f3063c4b248d478b7c2d0b9f70cbf3ac3375654bba37ca7693f89bac9e58291f",
     "8716eaf93dc3ca3a33cc3771c1fe4f1f93b6adc5492494b9f427ab78d6ab0f5c",
     "454b572cad2a60d8e6240fda185164357cabe4e93fed6c38aff72b37b2502888",
     "5a85df9b200eb19976654ce156486a3afc1fe5b97fa4097f2cfdce9904b6afe7",
@@ -4999,10 +4997,11 @@
     "2b941daf823c9888f6f242989bea4116b23138e3c7eecb5ac32e7ece53754c3e",
     "03c4610eeb56f7e9667d80d2aa72fb805b0c378c7975d697698f563c04b60e4d",
     "0f2c02127f8758f33d82885b7051b92231e9f55d3bfa9efd2b32ca1d2fbad358",
-    "bbd694cad8aed0be2df8eb546e6daeed47cc3599df82db4707eb2a8ca050f027"
+    "bbd694cad8aed0be2df8eb546e6daeed47cc3599df82db4707eb2a8ca050f027",
+    "100dc7cef9589ef7cce1686d746d594fd6c7a9e89d8e3f973e9999d3c4e36c60",
+    "0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16"
   ],
   "titles": [
-    "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
     "Gone But Not Forgotten: Musicians We Lost in 2026",
     "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
     "The US was premature in approving a cancer-detecting blood test",
@@ -5301,7 +5300,8 @@
     "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
     "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "Govt tables various ordinances to House of Representatives",
-    "Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’"
+    "Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’",
+    "Inside Anthropic, AI agents run the show and humans try to catch up"
   ],
   "daily": {
     "2026-12-23": {
@@ -5312,7 +5312,7 @@
       "gaming": 17,
       "business": 5,
       "science": 10,
-      "ai": 3
+      "ai": 4
     }
   },
   "llm": {

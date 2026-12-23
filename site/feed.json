@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T18:15:34.425026+00:00",
+  "updated": "2026-12-23T18:55:27.361609+00:00",
   "posts": [
+    {
+      "id": "0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16",
+      "created_at": "2026-12-23T18:55:27.361609+00:00",
+      "category": "ai",
+      "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16",
+      "source_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "03c4610eeb56f7e9667d80d2aa72fb805b0c378c7975d697698f563c04b60e4d",
       "created_at": "2026-12-23T18:15:34.425026+00:00",
@@ -2429,22 +2443,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-23T09:50:25.561128+00:00"
-    },
-    {
-      "id": "2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507",
-      "created_at": "2026-12-22T14:40:35.901548+00:00",
-      "category": "tech",
-      "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2167129a8f63685250a0d3a352483e0faac806b4268dc5ab4cc52b1417ebe507",
-      "source_title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गुगलले स्वीकार गर्‍यो— एआई सर्चका कारण वेबसाइटहरूमा कम मानिसहरू पुगिरहेका छन्",
-      "summary_ne": "गुगलले एआई सर्च फिचरहरूले सूचना लिइने प्रकाशक र वेबसाइटहरूको ट्राफिक सक्रिय रूपमा घटाउँgaiरहेको स्वीकार गरेको छ। सर्च इन्जिन राउन्डटेबलले पत्ता लगाएको डिसेम्बर १५ मा प्रकाशित, तर पछि हटाइएको गुगल क्लाउडको ब्लग पोस्टमा गुगलका प्रतिनिधिहरूले..."
     }
   ]
 }
