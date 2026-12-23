@@ -1,12 +1,5 @@
 {
   "seen": [
-    "81219bd85425498559ba4e6dfe574de25258f45fa2489c68fd0528a2a37fe3a0",
-    "e3940913ec93fb44b13fbd844e836756a6cee18591b16cc37f8b612fc4c82dcb",
-    "898fe41df8e46bd6a227fc1d5585c14755a336c133737da1063bf778501ce16e",
-    "52060dc7f8f187d7f2739a55e1d1074c1a5b1b8cdabe7dab857bf1d88c3f1aa4",
-    "c3df64453a53bf916ffa22c71cdf0cd02f977e976a6248f3aa563402b281395d",
-    "94e1cca8621fa0e8f78c45982373102c2b09d61b068f9544de8ed15d45860e37",
-    "5b38a36ce93899d3999748160a62b03ca95638f9d5d7bb8cf04f3e8d36fd6206",
     "e943211823148b79c3b8fc888cfb14712be21c769e921fa14b9e39450e0db697",
     "4511ddf7ad702aacde60a960fd07a031b9b51383ccb19cd9f621ce99885050ec",
     "486db49ef78b23aa905d0d193b29ceb1a3b808a6435fa55172877fe069636bac",
@@ -4999,15 +4992,16 @@
     "cf606be0eb3e344cad1b67adb3a5dbc164531425940c0b00dac7468cc9e89a5d",
     "e1a3efe3b9aab8e079aa79a2cc4b5bd1db7367d48d823a4f190441eed1e35b56",
     "024544b0386d51d902db5b632c0d222bef67c8517f44d1e00cd116dbe667e36b",
-    "3ab9127a51343f7aedb7f6e980e8fe9b8baa03c6daf8577ca2333b2b9100a242"
+    "3ab9127a51343f7aedb7f6e980e8fe9b8baa03c6daf8577ca2333b2b9100a242",
+    "64f1471e215d3cc0d23f8446cfb3c89075b5a41446decbc1becf3ad8a1b4583a",
+    "0f2bafe3b2d017afed39bd071087bcce012e816c58b368b1d3ba9c0e41dadc2a",
+    "e66392a65c89d25c8a69619b358aee7c46f95604890ebaf9a0bcc576d1db47ec",
+    "397ae85a4c0bae85720630d2b8c9d09cd29eacaa59dd3225f2c09482846cb5d9",
+    "a3cdee529044eda5e59def9c66668d536f8787927e1ca3986c42a90054856ffb",
+    "1faae79630dfd1512583d2ec7a641a95c1765c1ef6d0434e6ff1bc6927bdcd7b",
+    "6c0f992f4ffb23ff6058119009490c87f82161fd9c275dffca74396d3d90b796"
   ],
   "titles": [
-    "Foreign Minister Khanal visits UNDOF camp in southern Syria",
-    "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
-    "“Dunesday” Makes Box Office History with $443 Million Domestic Haul",
-    "Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
-    "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
-    "SpaceX to attempt double catch in next Starship test flight",
     "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
     "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
     "NHRC committed to protecting human rights defenders: Chairperson Magar",
@@ -5301,21 +5295,27 @@
     "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
     "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027",
     "Why TV prices are beating inflation",
-    "How koalas are forcing us to rethink why some animals have cat-like pupils"
+    "How koalas are forcing us to rethink why some animals have cat-like pupils",
+    "‘Avengers: Doomsday’ Crosses $1B in 6 Days as Its Record Monday Box Office Tops ‘Spider-Man: Brand New Day’",
+    "OpenRouter Introduces \"Verified ZDR\"",
+    "Foreign Minister Khanal calls on his Israeli counterpart Lapid",
+    "The inside of the human womb may be as bright as moonlight",
+    "Avengers: Doomsday Hits $1 Billion But Still Trails Endgame As Audience Scores Tick Downward And Disney Hides The Budget",
+    "André 3000 Has BTS Shaking It Like a Polaroid Picture in New ‘Hey Ya!’-Soundtracked TikTok"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 1,
-      "tech": 1,
-      "nepal": 1,
-      "music": 1,
-      "gaming": 1,
+      "entertainment": 2,
+      "tech": 2,
+      "nepal": 2,
+      "music": 2,
+      "gaming": 2,
       "business": 1,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 10
+    "calls": 11
   }
 }
