@@ -1,7 +1,5 @@
 {
   "seen": [
-    "27baf961c81c7bb70f9f0833c972139224fa1e69dc4aada2948f67c9adcac9ec",
-    "4f74d0be62886077cb1d859622bdec2c22b9832b418ad52b8cde67587f0e9e4c",
     "3a203eff47cdb6ee50392ab45be36daafc4824d47dd651ba8b4812ed7590f771",
     "b7ee367f3eb4031473c1f8e14033cb7ff597999ca7f0d028275b8eb3178b6ce6",
     "c0bd980fe6a88a5688d0d9420be9ab80668a9a8a1821ca022c28269b1bcb7a5b",
@@ -4999,7 +4997,9 @@
     "f6d7576be8369c165a038727cec3328b473024a9231694a3bfea3fac57f1eb91",
     "4266c27a80cb5993330114cfdb6e5c295c092bdcde319bddefa041deb8c77ff0",
     "c11c2d80587f736f4649329a78de2fbc83bbdfc3ffc1bb79630ac865fd99c608",
-    "48ba03ee7d10bae5d8676feab21110806ed256d95fa52dcc0f0920b8b10e57d9"
+    "48ba03ee7d10bae5d8676feab21110806ed256d95fa52dcc0f0920b8b10e57d9",
+    "607e628d25626aa459fefcb2d03eb932bea8fa5a062bc28ec2177c66af2cfe75",
+    "d9c6f44764aaca39d9b7aaae1a5eee9d545cc78c1705f123261a3dcba9feb87a"
   ],
   "titles": [
     "Opposition parties seek ruling bloc’s support for proposals in special House session",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 59
+    "calls": 60
   }
 }
