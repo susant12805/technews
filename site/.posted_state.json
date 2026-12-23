@@ -1,11 +1,5 @@
 {
   "seen": [
-    "13f3bf6d3617675b4c374256c04e5919137f4116128549f263db9429e604bf15",
-    "dff348b641f8696b97417a1f49f4225df9b739f02abaf76fe259166ead95b84b",
-    "cf1a66abfec9a9831bb9f9414ff829f15baadf4b5dee7b177f7c1878d1db105c",
-    "8b28794d72e07a90046bc872edc8503f7f7c10ee53ee20dbe2770a576f969102",
-    "3aad160973a58fa2bfae2be01eb714bdedc5f950d43bdfc91e29a99f13ee08ee",
-    "76217eeb76ffdc33a71072186800024679f17455b1efdd967938168b1d99d55f",
     "4abf83c44b0638297fda544ec226c1cfdc128f110f6e57e332cfc13694f37474",
     "2c059bae19a6627268a1b7788dbf3f6ca3a310d172fea3a198ac5fd7e0cfc64d",
     "89c41d7e890d273aa15107c83269e68677f94b5614e244cc4df71a2c263dd53b",
@@ -4999,14 +4993,15 @@
     "dfd8cf763d28f0927ad2611231e2dfdd3d7d994d58a20c6446e23dba11b72263",
     "38d07750b05203299c5dd9cc940ee910ae4e95d3e3e9a1af7c97e475d797d469",
     "2c3f3ae82138f379003dbaddd4c9ed7fb4a9cbddc6eb5412d53c3696ebeccbad",
-    "c181519ba14e926b191c1ac9df40f52a41057ee503d03100c0aae00884a925fe"
+    "c181519ba14e926b191c1ac9df40f52a41057ee503d03100c0aae00884a925fe",
+    "cecdb25c9560a7fddd4fcaf00a840464e73d2d5f4cfc181eb89a6caadc0c33fa",
+    "5e364ed657ac04339b7bf855d60f1e170644461c09276c797947d1dc1c008f73",
+    "bf0b0fed3c4178ccbc4939c7438f0866c901b8d07d217d52fdbdc40539fc8502",
+    "9d99db1dcd81efedb3764a408d99988662f5b2fa3878bf9cb8eb60b51ba410d1",
+    "e740b2fb18bebb6e48fc9e1df4388b0380d2b9f32ba3d39c3d0a2d3302f4ba93",
+    "a38143813e4767625f6987ce4875df23d7a8c92a3854b6ce344d50cef2d27ad4"
   ],
   "titles": [
-    "Gold price drops by Rs 100 per tola, silver rises",
-    "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
-    "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
-    "EY study: 58% employees say checking the output of AI agents takes more effort",
-    "Unexpected goal drift during use of an internal model",
     "Police arrest 819 in Kathmandu sweep operation within a week",
     "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4",
     "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
@@ -5301,21 +5296,26 @@
     "Why new US chip controls will be all but impossible to enforce",
     "This $99 phone has a vibe-codable OS",
     "Pet owners given more information on vet costs as reforms kick in",
-    "UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
+    "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "President Paudel pays tribute to Mahantha Thakur",
+    "Tell HN: Claude Is Stopping My Everything",
+    "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
+    "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
+    "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 10,
-      "tech": 10,
-      "nepal": 10,
-      "music": 10,
-      "gaming": 10,
+      "entertainment": 11,
+      "tech": 11,
+      "nepal": 11,
+      "music": 11,
+      "gaming": 11,
       "business": 4,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 100
+    "calls": 101
   }
 }
