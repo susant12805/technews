@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-23T10:00:51.532181+00:00",
+  "updated": "2026-12-23T10:40:49.231907+00:00",
   "posts": [
+    {
+      "id": "1c361bcaa3d0e84d9f5fa97e7f34ba90d1fb689cd432b8bbd74756f1dbd10adf",
+      "created_at": "2026-12-23T10:40:49.231907+00:00",
+      "category": "business",
+      "headline": "Pet owners given more information on vet costs as reforms kick in",
+      "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1c361bcaa3d0e84d9f5fa97e7f34ba90d1fb689cd432b8bbd74756f1dbd10adf",
+      "source_title": "Pet owners given more information on vet costs as reforms kick in",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "3f473db9be9bde8c76b0678e0ed486b3b5c441de3c49fd3ebedce115e6fdef70",
+      "created_at": "2026-12-23T10:40:49.230294+00:00",
+      "category": "tech",
+      "headline": "Immortal Protocols launches $99 Violet Phone with vibe-codable OS",
+      "summary": "Immortal Protocols has released the $99 Violet Phone, featuring an open-source operating system called VioletOS that allows users to use AI to code custom apps. The device is designed as an alternative to established operating systems like iOS, Android, and Linux.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3f473db9be9bde8c76b0678e0ed486b3b5c441de3c49fd3ebedce115e6fdef70",
+      "headline_ne": "Immortal Protocols ले ९९ डलर पर्ने भाइब-कोडेबल ओएससहितको भायलेट फोन सार्वजनिक गर्‍यो",
+      "summary_ne": "Immortal Protocols ले ९९ डलर पर्ने भायलेट फोन सार्वजनिक गरेको छ, जसमा भायलेटओएस नामक खुला स्रोत अपरेटिङ सिस्टम छ जसले प्रयोगकर्ताहरूलाई कस्टम एपहरू कोड गर्न कृत्रिम बुद्धिमत्ता (एआई) प्रयोग गर्न अनुमति दिन्छ। यो यन्त्रलाई आईओएस, एन्ड्रोइड र लिनक्स जस्ता स्थापित अपरेटिङ सिस्टमहरूको विकल्पको रूपमा डिजाइन गरिएको हो।",
+      "source_title": "This $99 phone has a vibe-codable OS",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3a613b3d692e11f840d29fcf092caa01cd4260a9ae00c0bfb41288f394135ac9",
       "created_at": "2026-12-23T10:00:51.532181+00:00",
@@ -290,10 +320,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/charli-xcx-Sky-Ferreira-wuthering-heights.jpg?w=1600&h=900&crop=1",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a5ca9e94375a40b7c7aa1d4b1e32042d796123a1503576ec1795900cabf764c2",
       "source_title": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
-      "trend": 2,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "चार्ली एक्ससीएक्सले स्काई फेरेइराको ‘चेन्स’ क्रेडिट्ससम्बन्धी दाबीको जवाफ दिँदै भनिन्: ‘यो हानिकारक र विध्वंसकारी छ’",
-      "summary_ne": "फेरेइराले 'वुदरिङ हाइट्स' साउन्डट्र्याकको 'चेन्स अफ लभ' आफ्नो पुराना डेमोमा आधारित रहेको आरोप लगाएकी थिइन्।"
+      "summary_ne": "फेरेइराले 'वुदरिङ हाइट्स' साउन्डट्र्याकको 'चेन्स अफ लभ' आफ्नो पुराना डेमोमा आधारित रहेको आरोप लगाएकी थिइन्।",
+      "hot_since": "2026-12-23T10:40:44.521080+00:00"
     },
     {
       "id": "66ac6eeb1dc15e685b384b9b4babe11a11b84d48c5330d5add9d8067a0764ae4",
@@ -2411,39 +2442,6 @@
       "hot": false,
       "headline_ne": "लियम निसन भन्छन्— कथा सकिएका कारण ‘टेकन ४’ बन्नेछैन, जबसम्म उनको ‘नातिनातिनी’ अपहरणमा पर्दैनन्",
       "summary_ne": "लियम निसनका अनुसार मुख्य कथावस्तु सकिएका कारण अब अर्को ‘टेकन’ चलचित्र बन्ने सम्भावना निकै कम छ। फ्रान्चाइजीको सम्भावित पुनरागमनबारे सोधिएको प्रश्नमा निसनले हालै द डाइरेक्टलाई दिएको अन्तर्वार्तामा भने, 'छैन, यस विषयमा कुनै कुराकानी भएको छैन।'"
-    },
-    {
-      "id": "fa68a83edd6526f18fd8e4376b16e9ccc780412a9158a2d3efb42c1a8394d320",
-      "created_at": "2026-12-22T06:15:38.837810+00:00",
-      "category": "tech",
-      "headline": "DeepSeek Pricing Pressure Reportedly Prompts Anthropic to Influence Regulations",
-      "summary": "A recent analysis suggests that pricing pressures from DeepSeek are driving Anthropic to seek influence over government regulations. The report highlights potential shifts in the competitive dynamics within the artificial intelligence sector.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fa68a83edd6526f18fd8e4376b16e9ccc780412a9158a2d3efb42c1a8394d320",
-      "headline_ne": "डिपसिकको मूल्य वृद्धिको दबाबले एन्थ्रोपिकलाई नियमन प्रभावित पार्न प्रेरित गरिरहेको रिपोर्ट",
-      "summary_ne": "हालैको एक विश्लेषणले डिपसिकको मूल्य सम्बन्धी दबाबका कारण एन्थ्रोपिकले सरकारी नियमनलाई प्रभावित पार्ने प्रयास गरिरहेको सुझाव दिएको छ। यस रिपोर्टले कृत्रिम बौद्धिकता क्षेत्रभित्रको प्रतिस्पर्धात्मक गतिशीलतामा सम्भावित परिवर्तनहरूलाई प्रकाश पारेको छ।",
-      "source_title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-22T06:15:38.837810+00:00"
-    },
-    {
-      "id": "918c759ff02796f0154e0db6ab7705c1d278b8971ff5e90c0bec1cd3802d2ba6",
-      "created_at": "2026-12-22T06:01:53.051810+00:00",
-      "category": "science",
-      "headline": "Data centre regulations fail to capture the most annoying hum",
-      "summary": "Data centres are regulated by noise limits measured in a certain frequency band, but many sites are far louder in frequencies not captured by rules",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2603726-regulations-around-data-centre-noise-may-be-failing-to-capture-the-wider-impact/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416751.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=918c759ff02796f0154e0db6ab7705c1d278b8971ff5e90c0bec1cd3802d2ba6",
-      "source_title": "Data centre regulations fail to capture the most annoying hum",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "डेटा सेन्टरसम्बन्धी नियमहरूले सबैभन्दा दिक्क लाग्ने आवाजलाई समेट्न असफल",
-      "summary_ne": "डेटा सेन्टरहरू निश्चित फ्रिक्वेन्सी ब्यान्डमा नापिने आवाजको सीमाद्वारा नियमन गरिएका हुन्छन्, तर धेरैजसो स्थानहरू नियमले नसमेट्ने फ्रिक्वेन्सीहरूमा धेरै ठूलो आवाज निकाल्छन्।"
     }
   ]
 }

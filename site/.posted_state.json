@@ -1,9 +1,5 @@
 {
   "seen": [
-    "c3204ce0c452a47cbf34eef35c7b16086debffd970f172656d7cec4b4c0b7048",
-    "f75bdf5788987cd2e721b4aa9fa32165ced820c96eaa87ebed57b31f38411b98",
-    "2e057679f49f6c78cd169fac9307789ab336824a49827e2d789feea961a38919",
-    "01e9c334382c7c3178e8090a61498fe35b423d692ae9b454c4269f0dd6d455c4",
     "cdd70ec4f51ab233c471e961cddadbd8e862c16c9b20623d3639a0345685a2b7",
     "a8971e6bfd62c1967af5a8f0f63a3f734985e340c8cbb194a904cce19785bfca",
     "13f3bf6d3617675b4c374256c04e5919137f4116128549f263db9429e604bf15",
@@ -4999,11 +4995,13 @@
     "a1f6c4c6fc152295b05e77d3e9eb748bd4f13f2a99bdbd21aa278d91066413a7",
     "9b9df13517b5f093cb598b6d98eac8f6eca0d600af536b24d65c7af8e4dbabcf",
     "3a613b3d692e11f840d29fcf092caa01cd4260a9ae00c0bfb41288f394135ac9",
-    "a85dabd65d0c773ec8c212afc9f95d9978c65b85c55407c07e3e8528875c9890"
+    "a85dabd65d0c773ec8c212afc9f95d9978c65b85c55407c07e3e8528875c9890",
+    "3f473db9be9bde8c76b0678e0ed486b3b5c441de3c49fd3ebedce115e6fdef70",
+    "1c361bcaa3d0e84d9f5fa97e7f34ba90d1fb689cd432b8bbd74756f1dbd10adf",
+    "dfd8cf763d28f0927ad2611231e2dfdd3d7d994d58a20c6446e23dba11b72263",
+    "38d07750b05203299c5dd9cc940ee910ae4e95d3e3e9a1af7c97e475d797d469"
   ],
   "titles": [
-    "21 injured as truck rams into college bus in Chitwan",
-    "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
     "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
     "Gold price drops by Rs 100 per tola, silver rises",
     "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
@@ -5301,21 +5299,23 @@
     "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
     "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
     "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
-    "Why new US chip controls will be all but impossible to enforce"
+    "Why new US chip controls will be all but impossible to enforce",
+    "This $99 phone has a vibe-codable OS",
+    "Pet owners given more information on vet costs as reforms kick in"
   ],
   "daily": {
     "2026-12-23": {
       "entertainment": 10,
-      "tech": 8,
+      "tech": 9,
       "nepal": 10,
       "music": 10,
       "gaming": 10,
-      "business": 3,
+      "business": 4,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 97
+    "calls": 98
   }
 }
