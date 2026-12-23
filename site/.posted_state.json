@@ -1,12 +1,5 @@
 {
   "seen": [
-    "f5c0219da601cb3b6feda987851301951c5936956628413d0864f2b9c1f1fcb5",
-    "1fae524736cc11477ef3469ad1bdc911192878525afe8f39f50a1b1c9559fe19",
-    "92725a6c344455c964e7cb49f4da53de8663cb46a01971a00b6af48322e2c5a9",
-    "2c0b3e55720aa878d8d9d5d4715bc9ab758ad312283c37e1367eba044806f1ff",
-    "5eba77a44ffc04eb19c81b57a260fb8a815d2a082b058625abd573f195be43ef",
-    "d28a30f9cb5ffeaece0959f38e28f6a5bc09a4dcadb6036f9c619f2dd6c525e3",
-    "627447d8ac4f4ed86e2594cebbc763940e1b2f60f5a01a10725075591cd5c16f",
     "30f89bdbff262a2c801739fa6d1c212390a4c9fb2b284a8163c78b7966ff7c27",
     "f97f0ee4dc640d04d79c3ac7e40b4bfdff57f202f83203ba5cf8c6f39786da0e",
     "8aa6ad417d5d06bba412e58888a0acc039bf31442744f5605b3c248e0b30c998",
@@ -4999,14 +4992,16 @@
     "403e93c2de4f548e5c628a4e2f10a70e36d61ee76beca1f91b6f228a5d979fe1",
     "46bfcf9d39ee026f6ce410ee6ce490bee9cb3137d4636cdf03d01a14964d5dc2",
     "2288e2989fcd2b0f14e8dd595142bfa103fb95638e4bf024d92fb555a567bc85",
-    "a5cc2594a4bfb4cb5ffea12aa1ff7f0a60858431df2d18c141ae5de8135f079f"
+    "a5cc2594a4bfb4cb5ffea12aa1ff7f0a60858431df2d18c141ae5de8135f079f",
+    "552d4cb03d2889f2c9726ec1e604e4abcabf535598fde3d0315bb5ead5845a49",
+    "42ff4af698c6eb6a0c88ed8b25d866d3e29b6f4bf49244706377375044fd7fd5",
+    "82b5023dfdc8354b87bf9361c15658752960dd589624447c38378bb5732f49d4",
+    "4071a5297cdadf68c655de86cadd2f20fef92ca9d674be4b58c5c7966ee653a7",
+    "67c5bdfe037003386b76f09163ee2cbc219a886127445b53813c2629fbc41a4d",
+    "626025e26349d50b7f7308b41667ec82d6a4efd55df24d15f486553bc02aa4fb",
+    "a13fa100bb54b4081f2950b70ec21a3f6d47d1f0309cf2a6889fecc2d217f72a"
   ],
   "titles": [
-    "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
-    "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-    "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
-    "US forces divert 174 vessels, disable 7 attempting to breach Iran blockade: CENTCOM",
-    "'High School Musical' Meets 'Shaun of the Dead' in This Bloody Brilliant Christmas Horror Movie",
     "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
     "Anthropic's developer backlash has officially broken a GitHub record",
     "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
@@ -5301,21 +5296,26 @@
     "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
     "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
     "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-    "KOTOR Won’t Be On Game Pass Day One"
+    "KOTOR Won’t Be On Game Pass Day One",
+    "RSP Parliamentary Party meeting underway ahead of special House session",
+    "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
+    "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
+    "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
+    "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 7,
-      "tech": 7,
-      "nepal": 7,
-      "music": 7,
-      "gaming": 7,
+      "entertainment": 8,
+      "tech": 8,
+      "nepal": 8,
+      "music": 8,
+      "gaming": 8,
       "business": 2,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 70
+    "calls": 71
   }
 }
