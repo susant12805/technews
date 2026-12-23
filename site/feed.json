@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T16:30:35.883108+00:00",
+  "updated": "2026-12-23T16:45:32.550984+00:00",
   "posts": [
+    {
+      "id": "97f29dd5695c59fe0b20fd0c2fa1de62128a0a6550b908ae8af24db7cd52914b",
+      "created_at": "2026-12-23T16:45:32.550984+00:00",
+      "category": "ai",
+      "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=97f29dd5695c59fe0b20fd0c2fa1de62128a0a6550b908ae8af24db7cd52914b",
+      "source_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "869c5364ff34f524439c8cb7bb11228af4191da5e16e99470cd4ad42c153b32b",
       "created_at": "2026-12-23T16:30:35.883108+00:00",
@@ -2428,23 +2442,6 @@
       "hot_since": "2026-12-22T12:30:32.706471+00:00",
       "headline_ne": "लन्डन क्रिटिक्स सर्कल अवार्ड्समा जिलियन एन्डरसन सम्मानित हुने",
       "summary_ne": "लन्डन फिल्म क्रिटिक्स सर्कलले आगामी वर्षको लन्डन क्रिटिक्स सर्कल फिल्म अवार्ड्समा जिलियन एन्डरसनलाई आफ्नो सर्वोच्च सम्मान मानिने चलचित्र क्षेत्रको उत्कृष्टताका लागि दिइने डेलि पावेल अवार्ड प्रदान गर्ने भएको छ। उनले भनिन्, “म यो करियर उत्कृष्टताको डेलि पावेल अवार्ड प्राप्त गर्न पाउँदा अत्यन्तै खुसी छु…”"
-    },
-    {
-      "id": "2fff01a0f22d10594b68e424dd7026147c62256f0438e495dfe9df571415a089",
-      "created_at": "2026-12-22T12:16:26.447182+00:00",
-      "category": "tech",
-      "headline": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. https://news.ycombinator.com/item?id=51004044",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://news.ycombinator.com/item?id=51004044",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2fff01a0f22d10594b68e424dd7026147c62256f0438e495dfe9df571415a089",
-      "source_title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-22T12:16:26.447182+00:00",
-      "headline_ne": "Ask HN: के कृत्रिम बौद्धिकता (AI) बाहेकको अर्को छुट्टै मुख्य पृष्ठ बनाउने कुनै उपाय छ?",
-      "summary_ne": "कृत्रिम बौद्धिकतासँग सम्बन्धित विषयहरूलाई हटाएर यस साइटमा पहिले हामीले पाउने गरेका विभिन्न किसिमका विविधताहरूमा फर्किनका लागि मात्र। https://news.ycombinator.com/item?id=51004044"
     }
   ]
 }

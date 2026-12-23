@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f5adfa1807f939e1157098bdaf4c6f57e9b921e146fb2f596d05c1855fa6d6ea",
     "dbc3aa6a6d9f7ef5780cde8ce78cd098e1cd86e0439d6dd11ae816b64e4f56f0",
     "bf7e44cba3785cad0ec756ea4c90cf8bc8596f7c59b690e9ef45a26ebb1f4e3d",
     "2c249a06fed2ff10bf16c8379b321c45f1eec368371351b4a3e32228b963006f",
@@ -4999,10 +4998,10 @@
     "7980afe341d966dd59aefe79e29639f13466c7bca2fdbf4365981e4d6e3f9999",
     "75bba19e0a126e8e041520e1a81a61446f0f79d144eec3f828601f3d0703736e",
     "869c5364ff34f524439c8cb7bb11228af4191da5e16e99470cd4ad42c153b32b",
-    "627248518d89d34cdf850d5dea4e31e178ac91d6a1b7023d7e8d53520b066bde"
+    "627248518d89d34cdf850d5dea4e31e178ac91d6a1b7023d7e8d53520b066bde",
+    "97f29dd5695c59fe0b20fd0c2fa1de62128a0a6550b908ae8af24db7cd52914b"
   ],
   "titles": [
-    "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
     "Kevin Jonas Serenaded Wife Danielle on Their Anniversary During Jonas Brothers Gig: ‘Seventeen Years and an Eternity Together’",
     "Instinct is the first AI agent given access to Amazon listings",
     "Artists From Paul McCartney to KATSEYE Donated Items for 2027 MusiCares Charity Relief Auction: How to Bid",
@@ -5301,7 +5300,8 @@
     "How Management Firm Good World Guided Ariana Grande, Charli xcx, Adéla & More Through Huge Years: ‘It Really Does Feel Like a Club’",
     "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
     "Christmas in Low Earth Orbit",
-    "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare"
+    "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
+    "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
   ],
   "daily": {
     "2026-12-23": {
@@ -5311,7 +5311,8 @@
       "music": 15,
       "gaming": 15,
       "business": 5,
-      "science": 8
+      "science": 8,
+      "ai": 1
     }
   },
   "llm": {
