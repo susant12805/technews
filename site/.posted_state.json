@@ -1,6 +1,5 @@
 {
   "seen": [
-    "06f38186000dc5ea4d6809238413a91dfe597186709bf851242ddbfc2616acf7",
     "66eaaaf375e27a3028408b2ebf56461f16868fb29c7dcf767172b5e97ebf43c9",
     "03802dbbb1e29f283add73658636da6de7b277e309498c9ebac85a82f21a131d",
     "e8ff56753cbd75d9c33b8ce2769d249f9db0cfa0271ea84af387dd5d3c635e37",
@@ -4999,10 +4998,10 @@
     "897e09c497dd814e32dc2d80277956ee1ea3c17dc9a646d8703ed4c1d46ef148",
     "d1ae67130d7ce6a19c1dfdc3e1786d80810dd4c0a47e1593e2f07fd8c10c89d6",
     "c3cd5f037bf5a503720c4f0102141b18665fb1ad1a959532875597fc5d882aa9",
-    "e0d133f45da76850f2111dde8d290863c9bec906386b0c90869eaf44a48a4ee5"
+    "e0d133f45da76850f2111dde8d290863c9bec906386b0c90869eaf44a48a4ee5",
+    "8b29a8cb9400fba08d1285b7db576742efbb3a3246e541b7a44d47b1954c0ffe"
   ],
   "titles": [
-    "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’",
     "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
     "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
     "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
@@ -5301,7 +5300,8 @@
     "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
     "15 Ordinances presented in HoR",
     "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
-    "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+    "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "US-China trade truce extended by six months, Bessent says"
   ],
   "daily": {
     "2026-12-23": {
@@ -5310,7 +5310,7 @@
       "nepal": 20,
       "music": 20,
       "gaming": 20,
-      "business": 5,
+      "business": 6,
       "science": 10,
       "ai": 5
     }

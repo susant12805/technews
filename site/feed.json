@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T22:20:30.863871+00:00",
+  "updated": "2026-12-23T23:50:31.400066+00:00",
   "posts": [
+    {
+      "id": "8b29a8cb9400fba08d1285b7db576742efbb3a3246e541b7a44d47b1954c0ffe",
+      "created_at": "2026-12-23T23:50:31.400066+00:00",
+      "category": "business",
+      "headline": "US-China trade truce extended by six months, Bessent says",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8b29a8cb9400fba08d1285b7db576742efbb3a3246e541b7a44d47b1954c0ffe",
+      "source_title": "US-China trade truce extended by six months, Bessent says",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
       "created_at": "2026-12-23T22:20:30.863871+00:00",
@@ -2441,22 +2455,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-22T18:15:44.700416+00:00"
-    },
-    {
-      "id": "2857d9c06c04854bcce61ef23b3616cc4e8931238b378e32ecfff1963925dd91",
-      "created_at": "2026-12-22T17:05:38.968725+00:00",
-      "category": "tech",
-      "headline": "The danger in Surprise",
-      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2857d9c06c04854bcce61ef23b3616cc4e8931238b378e32ecfff1963925dd91",
-      "source_title": "The danger in Surprise",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सर्प्राइजमा देखिएको खतरा",
-      "summary_ne": "क्याली ओभर्स स्कुल बसमा हुँदा उनले आफ्नो सहरमा एउटा नजरबन्द केन्द्र (डिटेन्सन सेन्टर) बन्न लागेको कुरा थाहा पाइन्। डिमार्ट हाइस्कुलकी तत्कालीन कक्षा १२ की छात्रा ओभर्स र एरिजोनाको सर्प्राइजस्थित उनका सहपाठीहरू जनवरीको अन्त्यतिर राज्यस्तरीय विद्यार्थी काउन्सिल सम्मेलनमा जाँदै गर्दा यो समाचार बाहिर आएको थियो।"
     }
   ]
 }
