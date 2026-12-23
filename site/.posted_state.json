@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
     "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
     "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
     "46f61d842503b95b5745cb301e032064f0f890790bd8629ae6fd695b7b67b835",
@@ -4999,7 +4998,8 @@
     "a13fa100bb54b4081f2950b70ec21a3f6d47d1f0309cf2a6889fecc2d217f72a",
     "52648cd414fa70799f1de98612944a5e6ac799489371f3cd5cbad9c1377a02f0",
     "649f4c9ce0404bf60b01939b3ce5d8bb8d39d951d7f169a9d39c85f935551546",
-    "b8179f00adadd715e7ecf53a69ea49c89e0439d191182831aae1f380efbe1824"
+    "b8179f00adadd715e7ecf53a69ea49c89e0439d191182831aae1f380efbe1824",
+    "4695e7ed77a9180bdd9255714489e4d563ed9bd36c3a2c1c1ef44000dc2b37d3"
   ],
   "titles": [
     "Anthropic's developer backlash has officially broken a GitHub record",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 77
+    "calls": 78
   }
 }
