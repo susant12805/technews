@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=f7adf251da97deaf9ad5d5d170e7a442b64304464790b7d70229605833670126",
       "source_title": "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "द गेम अवार्ड्सका ६ खेलहरू, जसको चर्चा दुई हप्तापछि पनि उत्तिकै छ",
+      "summary_ne": "द गेम अवार्ड्समा भर्खरै घोषणा गरिएका यी छ वटा आकर्षक नयाँ स्टिम गेमहरू उत्कृष्ट इन्डी विकासकहरूद्वारा बजारमा आउँदैछन्।"
     },
     {
       "id": "60b11cba9c8d43c8ca40cf26a8e6c1e240289b8ada1a2e29e01bcae104a08a2e",
@@ -443,8 +445,9 @@
       "headline_ne": "फ्रेन्डको एआई पेन्डेंटले थप्यो काम गर्ने सुविधा र मासिक ९९९ डलरको योजना",
       "summary_ne": "एआई कम्पेनियन उपकरणमा वेब ब्राउजिङ र किनमेलका सुविधाहरू थपिँदैछन्। यी नयाँ क्षमताहरूसँगै, स्टार्टअपले मासिक ९९९ डलर पर्ने प्रिमियम सदस्यता मोडेलमा परिवर्तन गर्दैछ।",
       "source_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-23T01:35:42.818975+00:00"
     },
     {
       "id": "5ba9d45ee51988b74181c73db441ab62ed2b4d957946f8e197d4e726e79f9042",
