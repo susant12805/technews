@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f9116866db293cdfb8b5ba8e2d7c2a7c2589acb4cd351091b91d6bd8a4ea10ca",
     "1f8e0dffcd2aaafdddeb8b993060d21e2fb4a4f27f61f82f0c36991942015e5d",
     "a433a1cb678b1666646b4c95c454c26c8427518a4e345680ecd955e65d024fb2",
     "91ae6dc2d53c57a88fdd551bdcb2c458eb880ce40e0015a5b6e3e03b460c6a85",
@@ -4999,10 +4998,10 @@
     "d3c2e7a8f34d0f1583cdc4549d7334b1fb03577809f07fe661bbd0ef064cb510",
     "253cc2847670ef13e92593822920f4ebbdf63b10c0a85236baef5b57e58da763",
     "31857d55600e3be7ddf3d00b5256ef54d9841e8f9d91cdcf3146d6ef90c4e1d2",
-    "d8bcc06124424605b97a459dce22c9835fe9217f879669d1cebf46f9cf3d8530"
+    "d8bcc06124424605b97a459dce22c9835fe9217f879669d1cebf46f9cf3d8530",
+    "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1"
   ],
   "titles": [
-    "Albums With the Most Weeks at No. 1 on the Billboard 200 in Every Calendar Year 1963-2026: Full List",
     "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’",
     "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
     "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
@@ -5301,7 +5300,8 @@
     "Show HN: Tracking HN sentiment on AI labs and their models",
     "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
     "15 Ordinances presented in HoR",
-    "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries"
+    "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
+    "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
   ],
   "daily": {
     "2026-12-23": {
@@ -5312,11 +5312,11 @@
       "gaming": 20,
       "business": 5,
       "science": 10,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 194
+    "calls": 195
   }
 }

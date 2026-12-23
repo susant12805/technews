@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-23T21:50:34.164217+00:00",
+  "updated": "2026-12-23T22:20:30.863871+00:00",
   "posts": [
+    {
+      "id": "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
+      "created_at": "2026-12-23T22:20:30.863871+00:00",
+      "category": "ai",
+      "headline": "Sam Altman proposes new federal agency for AI safety",
+      "summary": "OpenAI CEO Sam Altman stated on X that artificial intelligence safety requires federal government attention because models are now smarter than people in some important ways.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
+      "headline_ne": "साम अल्टम्यानद्वारा एआई सुरक्षाका लागि नयाँ संघीय निकायको प्रस्ताव",
+      "summary_ne": "ओपनएआईका सीईओ साम अल्टम्यानले एआई मोडलहरू केही महत्त्वपूर्ण तरिकाले मानिसभन्दा चलाख भइसकेकाले एआई सुरक्षामा संघीय सरकारको ध्यान जानुपर्ने बताएका छन्।",
+      "source_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "253cc2847670ef13e92593822920f4ebbdf63b10c0a85236baef5b57e58da763",
       "created_at": "2026-12-23T21:50:34.164217+00:00",
@@ -2440,22 +2456,6 @@
       "hot": false,
       "headline_ne": "सर्प्राइजमा देखिएको खतरा",
       "summary_ne": "क्याली ओभर्स स्कुल बसमा हुँदा उनले आफ्नो सहरमा एउटा नजरबन्द केन्द्र (डिटेन्सन सेन्टर) बन्न लागेको कुरा थाहा पाइन्। डिमार्ट हाइस्कुलकी तत्कालीन कक्षा १२ की छात्रा ओभर्स र एरिजोनाको सर्प्राइजस्थित उनका सहपाठीहरू जनवरीको अन्त्यतिर राज्यस्तरीय विद्यार्थी काउन्सिल सम्मेलनमा जाँदै गर्दा यो समाचार बाहिर आएको थियो।"
-    },
-    {
-      "id": "b7ada77092a394ad7fc6b8f8e6ea9b0d73dbfdee06192a0d578ad0a3f6cc87b4",
-      "created_at": "2026-12-22T17:05:38.915594+00:00",
-      "category": "music",
-      "headline": "Erykah Badu & Jermaine Dupri to Be Feted at 2027 Recording Academy Honors Presented by the Black Music Collective",
-      "summary": "The Grammy Week event will be held on Feb. 4 in Los Angeles.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/awards/erykah-badu-jermaine-dupri-recording-academy-honors-2027-1236411688/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b7ada77092a394ad7fc6b8f8e6ea9b0d73dbfdee06192a0d578ad0a3f6cc87b4",
-      "source_title": "Erykah Badu & Jermaine Dupri to Be Feted at 2027 Recording Academy Honors Presented by the Black Music Collective",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एरिक बाडु र जर्मी डुप्री सन् २०२७ को रेकर्डिङ एकेडेमी अनर्समा सम्मानित हुने",
-      "summary_ne": "ग्रामी सप्ताहको यो कार्यक्रम आगामी फेब्रुअरी ४ मा लस एन्जलसमा आयोजना हुनेछ।"
     }
   ]
 }
