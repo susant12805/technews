@@ -1,9 +1,5 @@
 {
   "seen": [
-    "0db8059e7154a4d88b14c2a1d545fdae112a2a0824e4142b4419347945b4d554",
-    "309321f24667031aee456740b05d37b854e8dbb74005f68226619b1c4a38858a",
-    "3b7e52c6250a3ce28094f2559ec7b63fe7a6a25f21062a6ed85d2bd8b99b0fc3",
-    "bd92f31afd24dccedb35cd1a7e0fffcfc841f13b6c75f3d85524866f5963647e",
     "9e326e8cf0f51f57674bb8f04000975a4cd92a580bb0b18b15853828e5e252c9",
     "68b23c2822094d47b01cf59167b42508cadd21e2ad554902e94842ebe3eabc8d",
     "bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4",
@@ -4999,13 +4995,13 @@
     "4e2aa905b5a6e52412dd25e0073e586856a0b1a787bffba5e4256399f6b34248",
     "55f45d86be58d327beba6e9dcd6ab35f75511a948dfe4488adfa5cccbef8455b",
     "f2db756de46790893bb131514b63ea3af2bc04bc2452910466a7530f728a936b",
-    "da3b95f56c840ecd692def9c93879776706fbd42d475054da9cff504f055ab66"
+    "da3b95f56c840ecd692def9c93879776706fbd42d475054da9cff504f055ab66",
+    "892e6fbb34b07216f58000e4f41aa8013b4263f1a8d33c35691aed573d8d2a07",
+    "7827741815d513e784b4566a1140af9435e597c8f86689ba5de5791658cc5f71",
+    "0d031580265256b359c716a0a6e5a4ed0a542719a8ed3eeb5da8c7a4010a0d83",
+    "7a1ab9334cbf0a4fe113174c10793bca0d7360b8dce84f73aeadb53926803277"
   ],
   "titles": [
-    "Controversial park homes fee could be scrapped",
-    "Nepal crush Kuwait by 210 runs to end World Cup Qualifier campaign",
-    "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
-    "‘Harry Potter’ Star Janet McTeer Voices “Deep Support” For Trans Community Ahead Of HBO Series",
     "A 70-year-old idea may make cold fusion possible within the next decade",
     "OpenAI shuts down AI model after it created virtual world for 'wedding'",
     "Adrian Tchaikovsky chooses his favourite science-fiction novel",
@@ -5301,21 +5297,25 @@
     "Hollow Knight: Silksong Closes out the Year with a New Free DLC Reveal",
     "The bitter lesson is still upon us",
     "U.S. Box Office Crosses $10B For The First Time Since 2019",
-    "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’"
+    "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
+    "Bodies of Nepali peacekeepers killed in Israeli strike brought home",
+    "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
+    "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 12,
-      "tech": 12,
-      "nepal": 12,
+      "entertainment": 13,
+      "tech": 13,
+      "nepal": 13,
       "music": 12,
-      "gaming": 12,
+      "gaming": 13,
       "business": 4,
       "science": 5
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 120
+    "calls": 121
   }
 }
