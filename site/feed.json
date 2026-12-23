@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T02:40:32.859945+00:00",
+  "updated": "2026-12-23T03:25:51.935941+00:00",
   "posts": [
+    {
+      "id": "2be8b14d47b92e167e72726f24acfe7be749554cf2a596aff0b0fc7ff7995f59",
+      "created_at": "2026-12-23T03:25:51.935941+00:00",
+      "category": "business",
+      "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2be8b14d47b92e167e72726f24acfe7be749554cf2a596aff0b0fc7ff7995f59",
+      "source_title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a59e645b3f018f1e8bca55fd0238c1e2eba0afed824502dcc2d407c9a6ebf7e1",
       "created_at": "2026-12-23T02:40:32.859945+00:00",
@@ -2425,22 +2439,6 @@
       "hot": false,
       "headline_ne": "संसद्को विशेष अधिवेशनमा तीनवटा प्रस्ताव ल्याउन विपक्षी दलहरू सहमत",
       "summary_ne": "प्रस्तावित प्रस्तावहरूमा अध्यादेश, विपद् व्यवस्थापन, सुकुम्बासीका समस्या र राज्यशक्तिको कथित दूरुपयोगलगायतका विषय समेटिनेछन्।"
-    },
-    {
-      "id": "670f10b749f8f9d671c0b141ab717f7beb998dd475d2f33db070459535bb6c67",
-      "created_at": "2026-12-22T00:03:04.660746+00:00",
-      "category": "music",
-      "headline": "The Womack Sisters join New Year's Rockin' Eve lineup",
-      "summary": "The Womack Sisters have been added to the performance lineup for Dick Clark's New Year's Rockin' Eve. Previously announced performers include Hilary Duff, Charlie Puth, and Lainey Wilson.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/womack-sisters-dick-clarks-new-years-rockin-eve-2026-lineup-1236411630/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=670f10b749f8f9d671c0b141ab717f7beb998dd475d2f33db070459535bb6c67",
-      "headline_ne": "द वोम्याक सिस्टर्स 'डिक क्लार्क्स न्यु इयर्स रकिङ इभ'को लाइनअपमा थपिए",
-      "summary_ne": "द वोम्याक सिस्टर्सलाई 'डिक क्लार्क्स न्यु इयर्स रकिङ इभ' को प्रस्तुति लाइनअपमा थपिएको छ। यसअघि घोषणा गरिएका कलाकारहरूमा हिलारी डफ, चार्ली पुथ र लेनी विल्सन रहेका छन्।",
-      "source_title": "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
