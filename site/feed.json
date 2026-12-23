@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-23T17:05:47.028442+00:00",
+  "updated": "2026-12-23T17:10:39.220945+00:00",
   "posts": [
+    {
+      "id": "c1b642f09203404f6d9a5c180f007251e8f87962d27bbaa37ad4222f0a867b51",
+      "created_at": "2026-12-23T17:10:39.220945+00:00",
+      "category": "science",
+      "headline": "NASA Jet Propulsion Laboratory Develops MoonFall Lunar Drones",
+      "summary": "NASA's Jet Propulsion Laboratory in Southern California is advancing the MoonFall mission to send a group of flying drones to the Moon's South Pole region. Inspired by the Ingenuity Mars Helicopter, the mission is part of Phase 1 of Moon Base.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c1b642f09203404f6d9a5c180f007251e8f87962d27bbaa37ad4222f0a867b51",
+      "headline_ne": "नासाको जेट प्रोपल्सन ल्याबमा मुनफल चन्द्र ड्रोनहरूको विकास हुँदै",
+      "summary_ne": "नासाको दक्षिणी क्यालिफोर्नियास्थित जेट प्रोपल्सन ल्याबररीमा चन्द्रमाको दक्षिण ध्रुवीय क्षेत्रमा उड्ने ड्रोनहरू पठाउने मुनफल अभियान अगाडि बढिरहेको छ। मङ्गल ग्रहमा उडेको इन्जेन्युटी हेलिकप्टरबाट प्रेरित यो अभियान मुन बेसको पहिलो चरणको हिस्सा हो।",
+      "source_title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0f900b2b33c5b9f0b31a64cdd8121c45b83594013ceec259613d866f544e2ce7",
       "created_at": "2026-12-23T17:05:47.028442+00:00",
@@ -2425,23 +2441,6 @@
       "headline_ne": "आलोचनापछि 'एभेन्जर्स: डुमडे' को पोस्ट-क्रेडिट दृश्य सबै स्क्रिनिङमा थपियो",
       "summary_ne": "डिस्नीको प्रिमियम फर्म्याटको रूपमा ब्रान्ड गरिएका स्क्रिनहरूमा मात्र सो दृश्य देखाइएपछि धेरै दर्शकहरू आक्रोशित भएका थिए।",
       "hot_since": "2026-12-22T15:45:27.003490+00:00"
-    },
-    {
-      "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
-      "created_at": "2026-12-22T13:25:32.240986+00:00",
-      "category": "tech",
-      "headline": "Kimi K3.2 Flash",
-      "summary": "https://www.kimi.ai/blog/kimi-k3-2-flash https://news.ycombinator.com/item?id=51000756",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
-      "source_title": "Kimi K3.2 Flash",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-22T13:25:32.240986+00:00",
-      "headline_ne": "किमी के३.२ फ्ल्यास",
-      "summary_ne": "https://www.kimi.ai/blog/kimi-k3-2-flash र https://news.ycombinator.com/item?id=51000756"
     }
   ]
 }
