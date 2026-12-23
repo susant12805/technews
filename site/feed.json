@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-23T16:15:32.321705+00:00",
+  "updated": "2026-12-23T16:30:35.883108+00:00",
   "posts": [
+    {
+      "id": "869c5364ff34f524439c8cb7bb11228af4191da5e16e99470cd4ad42c153b32b",
+      "created_at": "2026-12-23T16:30:35.883108+00:00",
+      "category": "entertainment",
+      "headline": "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
+      "summary": "There’s a lot of full moon but precious little light in “Werwulf,” a heavy obsidian slab of creature horror that sees Robert Eggers valiantly testing the limits of what he can make and break with major studio money, and pushing his luck with audiences just a little further than…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/reviews/werwulf-review-1236983535/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/4251_D019_01701_RC.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=869c5364ff34f524439c8cb7bb11228af4191da5e16e99470cd4ad42c153b32b",
+      "source_title": "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
+      "trend": 7,
+      "hot": true,
+      "hot_since": "2026-12-23T16:30:35.883108+00:00"
+    },
     {
       "id": "75bba19e0a126e8e041520e1a81a61446f0f79d144eec3f828601f3d0703736e",
       "created_at": "2026-12-23T16:15:32.321705+00:00",
@@ -2426,23 +2441,6 @@
       "hot_since": "2026-12-22T12:16:26.447182+00:00",
       "headline_ne": "Ask HN: के कृत्रिम बौद्धिकता (AI) बाहेकको अर्को छुट्टै मुख्य पृष्ठ बनाउने कुनै उपाय छ?",
       "summary_ne": "कृत्रिम बौद्धिकतासँग सम्बन्धित विषयहरूलाई हटाएर यस साइटमा पहिले हामीले पाउने गरेका विभिन्न किसिमका विविधताहरूमा फर्किनका लागि मात्र। https://news.ycombinator.com/item?id=51004044"
-    },
-    {
-      "id": "b597332d2fb5a8684779fd5ff174bac3dbe97628e33ba1b2e9376f890df620f3",
-      "created_at": "2026-12-22T12:16:26.345309+00:00",
-      "category": "nepal",
-      "headline": "PM Balendra Shah meets with RSP leaders",
-      "summary": "Prime Minister Balendra Shah held discussions with leaders of the ruling Rastriya Swatantra Party. The meeting included RSP leaders Ganesh Parajuli, Kabindra Burlakoti, and Asim Shah at the Office of the Prime Minister and Council of Ministers.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/22/580509/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/04/Balendra-Shah-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b597332d2fb5a8684779fd5ff174bac3dbe97628e33ba1b2e9376f890df620f3",
-      "headline_ne": "प्रधानमन्त्री बालेन्द्र शाह र आरएसपि नेताहरूबीच भेटवार्ता",
-      "summary_ne": "प्रधानमन्त्री बालेन्द्र शाहले सत्ता साझेदार राष्ट्रिय स्वतन्त्र पार्टी (आरएसपि) का नेताहरूसँग छलफल गरेका छन्। प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालयमा भएको उक्त भेटमा आरएसपि नेता गणेश पराजुली, कविन्र बुर्लाकोटी र असिम शाहलगायतका नेताहरूको सहभागिता रहेको थियो।",
-      "source_title": "PM Balen Shah holds meeting with RSP leaders",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-22T12:16:26.345309+00:00"
     }
   ]
 }
