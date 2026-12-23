@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T13:40:55.314821+00:00",
+  "updated": "2026-12-23T14:00:41.775878+00:00",
   "posts": [
+    {
+      "id": "94bb29bc8924110b7076b2627c16d200ba83fc07bfb525d9cedd01b3ee6ea95c",
+      "created_at": "2026-12-23T14:00:41.775878+00:00",
+      "category": "science",
+      "headline": "Some genes have memories – and we are learning how to manipulate them",
+      "summary": "Certain genes can \"remember\" if they have been needed in the past and respond much more quickly if needed again, such as to protect against extreme heat",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324944230.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=94bb29bc8924110b7076b2627c16d200ba83fc07bfb525d9cedd01b3ee6ea95c",
+      "source_title": "Some genes have memories – and we are learning how to manipulate them",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ea0f3d647be2bc3cdd99cccd23d7a8d0b26c6344d61ccc345fe2f53439490000",
       "created_at": "2026-12-23T13:40:55.314821+00:00",
@@ -2422,23 +2436,6 @@
       "hot_since": "2026-12-22T09:50:31.433292+00:00",
       "headline_ne": "न्युयोर्कका थिएटर कर्मचारीले खुलासा गरे– ‘एभेन्जर्सः डुम्सडे’ को पोस्ट-क्रेडिट सिनको रमाइलो रि-क्रिएसन पछाडिको मास्टरमाइन्ड मै हुँ",
       "summary_ne": "क्राउन सिटी सिनेमाजकोतर्फबाट जारी गरिएको प्रेस विज्ञप्तिमा भनिएको छ, 'केही टुक्रा कागजबाट सुरु भएको यो कुराले सानोभन्दा सानो थिएटरले पनि अर्थपूर्ण प्रभाव पार्न सक्छ भन्ने कुराको उल्लेखनीय सम्झना गराएको छ।'"
-    },
-    {
-      "id": "d883ed7472ca991e487aae562a02a0af93eeaad79b77a249c3d07c09a903ad2b",
-      "created_at": "2026-12-22T09:50:31.347484+00:00",
-      "category": "tech",
-      "headline": "I'm canceling my Anthropic Max subscription",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. https://news.ycombinator.com/item?id=51002983",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://news.ycombinator.com/item?id=51002983",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d883ed7472ca991e487aae562a02a0af93eeaad79b77a249c3d07c09a903ad2b",
-      "source_title": "I'm canceling my Anthropic Max subscription",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-22T09:50:31.347484+00:00",
-      "headline_ne": "मैले आफ्नो एन्थ्रोपिक म्याक्स सदस्यता रद्द गर्दैछु",
-      "summary_ne": "एन्थ्रोपिकले गणित, अनुसन्धान, जीवविज्ञान र सुरक्षामा हालै लगाएको प्रतिबन्धलाई ध्यानमा राख्दै, मैले यसको आम्दानीमा अब योगदान दिन नसक्ने निर्णय गरेको छु।"
     }
   ]
 }
