@@ -1,14 +1,5 @@
 {
   "seen": [
-    "7d916f5f0090cbc0d78d2cc11bacfd01179e3cb6d83fe98fb7b28942e4f241b3",
-    "a64fac9c050c4ff1102a800796edc57f765f159cacd103869b09a3ed271d9813",
-    "f6871675cf5667a7cbf63420b68b2bd9858b577d60e60d44518f8395eeed9fad",
-    "97cc0c96835ab73e783aef478db2e9caf562b5e400bf3bc0dea94e223675461a",
-    "a61ca68c9000dff395734cf181cd90a9b041b60c41ab1615df955af91ddb16f7",
-    "67608b97f0e2229303460d18290a2ea0d203c035622d38148973cd095d2b6a6e",
-    "5211b32952c28a8174f8ab1711fb2512bc41fb35eca50a51a5f715d9f80c6b66",
-    "47401bf8a85b7a8b4368f03184c606290e8aba7e373c5e448d8283fe4250f3ec",
-    "0125f82617943e2fb7ca804d20fc0dc4c42b6d84ee68375f8a50527fdbb17bba",
     "070c60c7599b03f5f4fa08d532337d80bec1ad8f172c905e6b6c55266154d655",
     "67cad8eed11ced57ff44515b88458ea7125ada65c5c0139f214da4d8d4cda491",
     "b52ccad047db324443761ef616abc3ccb2db2b58806a889ae19b6c47b67b2203",
@@ -4999,14 +4990,18 @@
     "0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16",
     "00c25e07155cb8e23e8d601ae758ec1bc1c3f459b04f13607f4adca79837e639",
     "6a438652d3aa6a690cf04b13e896c75b1d228a5a32cf4bbf35418ad8c2e27d13",
-    "02f648bd951fe3a59dfb0ea6567ce08be3613a30056373ab216eeeb4ce1458ec"
+    "02f648bd951fe3a59dfb0ea6567ce08be3613a30056373ab216eeeb4ce1458ec",
+    "375e62c881e625c3938a8bdbef8e5e0c0db068f92436d496c722421566d0a7a8",
+    "947b321fb5868afa0cf28bca3e7bcc30baacd179ef1dd855945fa0e69813b389",
+    "d96ecb7c632e471b419407e55b870741ae4333a806adb2f4d880ec5ed3f5fa87",
+    "da76887fc1202f814a620ea3da573a6e9b0a438af30ff47ae2efde4ce561419f",
+    "1d15b6c60221562056aca34dbf9a0e92afb471942eedeb45111f80cc94b15e56",
+    "f37c49fe484ab118899f9761ee571d3c690e86f2188e9f138d1babbae50b5053",
+    "c2a1bff4519be880d5facd55477b707570cb41be9148a76e93da4aa3be4e694f",
+    "1839c58998ea06ff40f7ba852bfe77ef380d27473181112e4abbf2c48f9d7a26",
+    "0c03e5f7c0aca42bceb1201dabd1c8bc13a0f494f373574bd6f6151c827ed886"
   ],
   "titles": [
-    "Gone But Not Forgotten: Musicians We Lost in 2026",
-    "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-    "The US was premature in approving a cancer-detecting blood test",
-    "Fievel Is Glauque Break Up",
-    "Intense breathwork causes similar brain changes to psychedelics",
     "How Three Famous Scientists Became Broadway Producers for ‘Galileo’",
     "Rihanna Spreads Holiday Cheer in Stockton at Annual Toys For Joy Celebration: ‘There’s a Star in Every Community’",
     "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
@@ -5301,15 +5296,20 @@
     "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "Govt tables various ordinances to House of Representatives",
     "Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’",
-    "Inside Anthropic, AI agents run the show and humans try to catch up"
+    "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "Leonardo DiCaprio Remembers His ‘J. Edgar’ Director Clint Eastwood: “A Legend And An Absolute Original”",
+    "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
+    "Arrest warrant issued against Hotel Himalaya chairman Nabin Tuladhar in Inam Sapkota case",
+    "Avengers: Doomsday Director on the MCU: “These Are Kids’ Movies”",
+    "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 17,
-      "tech": 17,
-      "nepal": 17,
-      "music": 17,
-      "gaming": 17,
+      "entertainment": 18,
+      "tech": 18,
+      "nepal": 18,
+      "music": 18,
+      "gaming": 18,
       "business": 5,
       "science": 10,
       "ai": 4
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 170
+    "calls": 171
   }
 }
