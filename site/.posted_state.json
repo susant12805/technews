@@ -1,10 +1,5 @@
 {
   "seen": [
-    "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
-    "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
-    "46f61d842503b95b5745cb301e032064f0f890790bd8629ae6fd695b7b67b835",
-    "46954211aa6dcd2f88c9a0b5e12417b27d8e4c892cdd0e69e86ece25e0a7b7b9",
-    "f9fb1e34fcffa9849c2ffd429a3475cfdde5375045fd2a667b4f7d3cb8b2e04b",
     "8f293aaef454253aa27b5a82caf650ed2e13ccc629134c15cdba73650cce156e",
     "cb44fb3440f7f4a49af089b50447b6dabe6a055bd289378e24e8072a4706d652",
     "548059238e4813e0e1d0fd1a43dad751ed201a785bc9d7f50c85cad6eb1bf03a",
@@ -4999,13 +4994,14 @@
     "52648cd414fa70799f1de98612944a5e6ac799489371f3cd5cbad9c1377a02f0",
     "649f4c9ce0404bf60b01939b3ce5d8bb8d39d951d7f169a9d39c85f935551546",
     "b8179f00adadd715e7ecf53a69ea49c89e0439d191182831aae1f380efbe1824",
-    "4695e7ed77a9180bdd9255714489e4d563ed9bd36c3a2c1c1ef44000dc2b37d3"
+    "4695e7ed77a9180bdd9255714489e4d563ed9bd36c3a2c1c1ef44000dc2b37d3",
+    "dd968fb6eb13e19abc0d4b6c4b101f837fdcfef93c657cec15875718d8a4b184",
+    "8c62bef5f36d044b0d7c2f5673e0bb57ba2e90c08b7b814f5c0dc6a79b615a42",
+    "0e7156cdca34fdcfdbceb0a4eb3fee5b51d14bd091da101a40ec5cbf331f5c67",
+    "48ef4f4d27e9c274c7c51a4957d4b0411599bce3165467916e795fb9b4f900ef",
+    "53a53eceab71dc224a37ef790c5b06263be216dbaf2c090135662a4a154c06c6"
   ],
   "titles": [
-    "Anthropic's developer backlash has officially broken a GitHub record",
-    "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-    "Three fires reported in Jhapa within two days",
-    "5 Best Detective TV Shows to Binge This Winter",
     "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
     "We're optimistic about the new Spanish government",
     "'Dunesday' helps smash US box office record with $465m weekend",
@@ -5301,21 +5297,25 @@
     "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
     "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
     "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-    "Batteries will soon be providing much of the power you use at home"
+    "Batteries will soon be providing much of the power you use at home",
+    "Ending Violence Against Women requires legal reform and a shift in mindset",
+    "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+    "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
+    "The US Government Is Officially Suing Roblox"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 8,
+      "entertainment": 9,
       "tech": 8,
-      "nepal": 8,
-      "music": 8,
-      "gaming": 8,
+      "nepal": 9,
+      "music": 9,
+      "gaming": 9,
       "business": 2,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 80
+    "calls": 81
   }
 }
