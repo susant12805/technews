@@ -1,13 +1,5 @@
 {
   "seen": [
-    "9ce35af8062c65cb9e79939f2b4fd647490fd3865b0dea66657e5d4f25d5a6e0",
-    "62642ebee36d1b4cce598b0842d7f14791588c538a66ee2b775e9c96a0094383",
-    "a743871fa9bcb0fde812cd3c3db3f670dc3f818778e8004c7b0c830e4d1f4915",
-    "b9d7c53c65f3dfdc72cea598cb7b2860c79b834e00414bc0a680f9cfc520e9d4",
-    "500f01294e2558ec12f84326212c85435c7ac5b11a678c34dd3a724d907816fc",
-    "e1ab076926b18b779eca7b027a3bc6d88ad71e88ed1299014cf8930b7d69db4f",
-    "21bf824d5c4dd378496cf5864467269ce6d7d603552426afb9943290da790ba5",
-    "5c632b08e8dc8c90ce69fdb9b193b221b76348f866bfad6ed1fdfa340531ee73",
     "72cc8ea21ea016b7b0ff7df0ab98794f9b4a21470763935e8868cfdae49270c3",
     "cf5d51a15c5655a113c19034b636f5c7acdbf1e99c1e8b90d521f0a12164ebad",
     "d713d88d2fef15b8559f3becc1bd055d0ff6cfb6895c03abaa69fa2a8295d3a0",
@@ -4999,14 +4991,17 @@
     "2d7c167bd2e20257200039094c8ce32a18e59c61bd04f4c7b8b9a5871beec346",
     "9090e1d3dfc81ef826624cf2e97e84004f6d0713b471e8b774b0ef6a49f73a18",
     "ac3e34175f39ad3b3abeaacfcbc2df01bd882dddc785be485fb8f4c3b1cf0de0",
-    "5d9bfdfeff05cd467d1d55d8dad95216e915db236fb3d12df931fda3a21aecde"
+    "5d9bfdfeff05cd467d1d55d8dad95216e915db236fb3d12df931fda3a21aecde",
+    "fa73dac7b6b5b73987bc2433a4929bb8449dac1d2897ac4ff40361eda4d0f48d",
+    "411c6a110645d77e8fd589668990d8ed207c5db5edbcb2ad5ff01b568c0e2208",
+    "c55919b7b74572e282880670f5bd4199576757913129953815064cc72beed4f9",
+    "ec995c5ec147e9a1779f444e618de0184d2feeb7d864519f11efd5348de2b808",
+    "19e67a7be94f9813130c7ec1cf087da3b17fc78fdfc94e94a5dd620399f788e4",
+    "cb64a0f1bc6b73eb17de6d40cea53a59e922d73ad24b41b60396e09d0998d844",
+    "a9bf2e974f096c687a56544e1648c6c84f8ed2245ca074130589c5155fc6aa38",
+    "4b9ef0fbf8b92a4a3e596b5c319c3eb48702af3351e7b315fa1521918f4dcaaf"
   ],
   "titles": [
-    "I got a live feed of everyone's Gemini chat titles",
-    "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
-    "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
-    "Madhesh chief minister loses confidence vote, automatically ousted",
-    "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
     "Opposition parties seek ruling bloc’s support for proposals in special House session",
     "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
     "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -5301,21 +5296,26 @@
     "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
     "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "Israel apologizes for attack that killed four Nepali peacekeepers in Syria",
-    "Turok Origins: ‘Is It Going To Set The World On Fire? I Don’t Think We Have That Expectation, But We Think It’s Really Good’"
+    "Turok Origins: ‘Is It Going To Set The World On Fire? I Don’t Think We Have That Expectation, But We Think It’s Really Good’",
+    "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+    "Three parliamentary committees scheduled to meet today",
+    "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+    "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
+    "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 5,
-      "tech": 5,
-      "nepal": 5,
-      "music": 5,
-      "gaming": 5,
+      "entertainment": 6,
+      "tech": 6,
+      "nepal": 6,
+      "music": 6,
+      "gaming": 6,
       "business": 2,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 50
+    "calls": 51
   }
 }
