@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8aa6ad417d5d06bba412e58888a0acc039bf31442744f5605b3c248e0b30c998",
     "f26e82e70007adcc1515ad7da6cf347d30f0c828dfe827b792623a93d7e39fae",
     "30dcb36e482c6904992c35d60bdda9bb905f3a681919a15424a471c7a569db6a",
     "ff9b767423a0040d164e6573c9f7ddf8ea9d88e27814a1a160c12c3e1db50bae",
@@ -4999,10 +4998,10 @@
     "626025e26349d50b7f7308b41667ec82d6a4efd55df24d15f486553bc02aa4fb",
     "a13fa100bb54b4081f2950b70ec21a3f6d47d1f0309cf2a6889fecc2d217f72a",
     "52648cd414fa70799f1de98612944a5e6ac799489371f3cd5cbad9c1377a02f0",
-    "649f4c9ce0404bf60b01939b3ce5d8bb8d39d951d7f169a9d39c85f935551546"
+    "649f4c9ce0404bf60b01939b3ce5d8bb8d39d951d7f169a9d39c85f935551546",
+    "b8179f00adadd715e7ecf53a69ea49c89e0439d191182831aae1f380efbe1824"
   ],
   "titles": [
-    "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
     "Anthropic's developer backlash has officially broken a GitHub record",
     "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
     "Three fires reported in Jhapa within two days",
@@ -5301,7 +5300,8 @@
     "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
     "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
     "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
-    "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws"
+    "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+    "Batteries will soon be providing much of the power you use at home"
   ],
   "daily": {
     "2026-12-23": {
@@ -5311,7 +5311,7 @@
       "music": 8,
       "gaming": 8,
       "business": 2,
-      "science": 2
+      "science": 3
     }
   },
   "llm": {
