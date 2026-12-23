@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-23T15:50:51.906260+00:00",
+  "updated": "2026-12-23T16:15:32.321705+00:00",
   "posts": [
+    {
+      "id": "75bba19e0a126e8e041520e1a81a61446f0f79d144eec3f828601f3d0703736e",
+      "created_at": "2026-12-23T16:15:32.321705+00:00",
+      "category": "science",
+      "headline": "Christmas in Low Earth Orbit",
+      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=75bba19e0a126e8e041520e1a81a61446f0f79d144eec3f828601f3d0703736e",
+      "source_title": "Christmas in Low Earth Orbit",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "7980afe341d966dd59aefe79e29639f13466c7bca2fdbf4365981e4d6e3f9999",
+      "created_at": "2026-12-23T16:15:32.314489+00:00",
+      "category": "science",
+      "headline": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7980afe341d966dd59aefe79e29639f13466c7bca2fdbf4365981e4d6e3f9999",
+      "source_title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dbc8b941c866534a873bd04f81743e1f232dbfb059fdbd814f3148ef5cfa1c39",
       "created_at": "2026-12-23T15:50:51.906260+00:00",
@@ -2411,38 +2439,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-22T12:16:26.345309+00:00"
-    },
-    {
-      "id": "415280fbc8c553c7f54df7fc4c3aee6208a58003c87fc443a22ad9850446aae2",
-      "created_at": "2026-12-22T12:03:00.157467+00:00",
-      "category": "business",
-      "headline": "FTC Sues Roblox and CEO Over Child Safety Claims",
-      "summary": "The US federal agency is suing the gaming platform and its CEO. The agency accuses the company of prioritizing revenue over child safety.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=415280fbc8c553c7f54df7fc4c3aee6208a58003c87fc443a22ad9850446aae2",
-      "headline_ne": "बालबालिकाको सुरक्षासम्बन्धी दाबीलाई लिएर रोबक्स र त्यसका सीईओविरुद्ध एफटीसीको मुद्दा",
-      "summary_ne": "अमेरिकी संघीय निकायले गेमिङ प्लेटफर्म र त्यसका सीईओविरुद्ध मुद्दा दायर गरेको छ। बाबालिकाको सुरक्षाभन्दा राजस्वलाई प्राथमिकता दिएको सो निकायले आरोप लगाएको छ।",
-      "source_title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d",
-      "created_at": "2026-12-22T11:05:32.060306+00:00",
-      "category": "entertainment",
-      "headline": "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer",
-      "summary": "Alibaba’s Youku streaming platform is launching animated series The Crow, based on Chinese artist Mo Fei’s award-winning comic, in more than 200 countries and territories in the first half of 2027. The 13-episode first season combines supernatural mystery and Chinese folklore…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/the-crow-mo-fei-alibaba-youku-animated-series-1237256355/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Crow.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d9a9ac612a420df7ec4a8818f1ac46fa3889257a90b5c410cbdf680b5771874d",
-      "source_title": "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अलिबाबाको योकुले एनिमेटेड शृंखला 'द क्रो' विश्वव्यापी रूपमा रिलिज गर्ने, पहिलो ट्रेलर सार्वजनिक",
-      "summary_ne": "अलिबाबाको स्ट्रिमिङ प्लेटफर्म योकुले चिनियाँ कलाकार मो फेईको पुरस्कार विजेता कमिकमा आधारित एनिमेटेड शृंखला 'द क्रो' सन् २०२७ को पहिलो हाफमा २०० भन्दा बढी देश र क्षेत्रहरूमा रिलिज गर्ने भएको छ। १३ एपिसोडको पहिलो सिजनमा अलौकिक रहस्य र चिनियाँ लोककथाको सम्मिश्रण रहेको छ।"
     }
   ]
 }

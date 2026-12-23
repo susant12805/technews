@@ -1,7 +1,5 @@
 {
   "seen": [
-    "bfdb02c04794e9c2ead19a2c57d8571c43debe3ab59f0f0330d0899e04e11d82",
-    "24b1467680a609e671e6049b793091fa112b0a606bb65f6910dc451687f8899c",
     "e34e03f9591091d8dca6fb4ec0d7de9251be814427c3a91792354ae5c7917c56",
     "a18e9b2f9841394bcebb8c0e094ba186160741dc00e165f5d396518fbf20e158",
     "f5adfa1807f939e1157098bdaf4c6f57e9b921e146fb2f596d05c1855fa6d6ea",
@@ -4999,11 +4997,11 @@
     "43f691ef810372a60086496cbcdaacc4ec2117384cd1b8aaf8e32875508c2298",
     "dbc8b941c866534a873bd04f81743e1f232dbfb059fdbd814f3148ef5cfa1c39",
     "aab4d1f5e380426b900a50c32bdeb37496f65c2216128e1d4172cba4e9cb8127",
-    "795b2bdad704728135921477fab38de8215da96eacf2b9c0f5e1f6a23b33d6f0"
+    "795b2bdad704728135921477fab38de8215da96eacf2b9c0f5e1f6a23b33d6f0",
+    "7980afe341d966dd59aefe79e29639f13466c7bca2fdbf4365981e4d6e3f9999",
+    "75bba19e0a126e8e041520e1a81a61446f0f79d144eec3f828601f3d0703736e"
   ],
   "titles": [
-    "Wham! & Elton John Battle For Official U.K. Christmas No. 1 Single: Here Are The Contenders",
-    "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
     "Minister Mehta calls for greater focus on preventive healthcare",
     "Tiger Woods’ TMRW Sports Closes Series B Fundraising Round That Values Company at $1.2 Billion",
     "Kevin Jonas Serenaded Wife Danielle on Their Anniversary During Jonas Brothers Gig: ‘Seventeen Years and an Eternity Together’",
@@ -5301,7 +5299,9 @@
     "2026 Was An Abysmal Year For Cozy Gaming",
     "William Kennedy, ‘Ironweed’ Novelist and Screenwriter, Dies at 98",
     "Minister Shrestha pledges to expedite West Seti hydropower project",
-    "How Management Firm Good World Guided Ariana Grande, Charli xcx, Adéla & More Through Huge Years: ‘It Really Does Feel Like a Club’"
+    "How Management Firm Good World Guided Ariana Grande, Charli xcx, Adéla & More Through Huge Years: ‘It Really Does Feel Like a Club’",
+    "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "Christmas in Low Earth Orbit"
   ],
   "daily": {
     "2026-12-23": {
@@ -5311,7 +5311,7 @@
       "music": 15,
       "gaming": 15,
       "business": 5,
-      "science": 6
+      "science": 8
     }
   },
   "llm": {
