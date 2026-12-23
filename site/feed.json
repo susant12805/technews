@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-23T09:50:30.267900+00:00",
+  "updated": "2026-12-23T10:00:51.532181+00:00",
   "posts": [
+    {
+      "id": "3a613b3d692e11f840d29fcf092caa01cd4260a9ae00c0bfb41288f394135ac9",
+      "created_at": "2026-12-23T10:00:51.532181+00:00",
+      "category": "business",
+      "headline": "Experts warn new US chip controls on China are hard to enforce",
+      "summary": "Experts warn that existing loopholes and customs challenges will undermine efforts by the US to restrict chip sales to China. These issues will make the new export controls nearly impossible to enforce effectively.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3a613b3d692e11f840d29fcf092caa01cd4260a9ae00c0bfb41288f394135ac9",
+      "headline_ne": "चीनमाथिको नयाँ अमेरिकी चिप प्रतिबन्ध कार्यान्वयन गर्न गाह्रो हुने विज्ञहरूको चेतावनी",
+      "summary_ne": "चीनमा चिप बिक्री सीमित गर्ने अमेरिकी प्रयासलाई विद्यमान कमजोरीहरू र भन्सारसम्बन्धी चुनौतीहरूले कमजोर पार्ने चेतावनी विज्ञहरूले दिएका छन्। यी समस्याहरूका कारण नयाँ प्रतिबन्धहरू प्रभावकारी रूपमा लागू गर्न लगभग असम्भव हुनेछ।",
+      "source_title": "Why new US chip controls will be all but impossible to enforce",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a1f6c4c6fc152295b05e77d3e9eb748bd4f13f2a99bdbd21aa278d91066413a7",
       "created_at": "2026-12-23T09:50:30.267900+00:00",
@@ -2420,22 +2436,6 @@
       "hot": false,
       "headline_ne": "डेटा सेन्टरसम्बन्धी नियमहरूले सबैभन्दा दिक्क लाग्ने आवाजलाई समेट्न असफल",
       "summary_ne": "डेटा सेन्टरहरू निश्चित फ्रिक्वेन्सी ब्यान्डमा नापिने आवाजको सीमाद्वारा नियमन गरिएका हुन्छन्, तर धेरैजसो स्थानहरू नियमले नसमेट्ने फ्रिक्वेन्सीहरूमा धेरै ठूलो आवाज निकाल्छन्।"
-    },
-    {
-      "id": "349813d5aa5b0b1739fa3f458e6408f0cea9b29208bbb16a844f80d53b6b85df",
-      "created_at": "2026-12-22T06:01:53.049897+00:00",
-      "category": "science",
-      "headline": "New quantum computer designs enter the race",
-      "summary": "A flurry of new quantum computer designs has entered the race to usefulness. While there are a small number of established designs, experts note it is not too late for a completely fresh approach to emerge.",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324523084.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=349813d5aa5b0b1739fa3f458e6408f0cea9b29208bbb16a844f80d53b6b85df",
-      "headline_ne": "नयाँ क्वान्टम कम्प्युटर डिजाइनहरू प्रतिस्पर्धामा प्रवेश गरे",
-      "summary_ne": "उपयोगी बन्ने दौडमा धेरै नयाँ क्वान्टम कम्प्युटर डिजाइनहरू प्रवेश गरेका छन्। स्थापित डिजाइनहरू थोरै भए पनि, पूर्ण रूपमा नयाँ दृष्टिकोणले तिनलाई उछिन्न ढिलो नभएको विज्ञहरू बताउँछन्।",
-      "source_title": "A flurry of new quantum computer designs has entered the race to usefulness",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
