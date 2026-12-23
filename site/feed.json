@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-23T10:40:49.231907+00:00",
+  "updated": "2026-12-23T10:50:32.173973+00:00",
   "posts": [
+    {
+      "id": "2c3f3ae82138f379003dbaddd4c9ed7fb4a9cbddc6eb5412d53c3696ebeccbad",
+      "created_at": "2026-12-23T10:50:32.173973+00:00",
+      "category": "tech",
+      "headline": "UTM 5 Released with Apple Virtualization Snapshots",
+      "summary": "UTM version 5 has been released, bringing support for snapshots and disposable virtual machines utilizing the Apple Virtualization framework. The update is available now through GitHub.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "image": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2c3f3ae82138f379003dbaddd4c9ed7fb4a9cbddc6eb5412d53c3696ebeccbad",
+      "headline_ne": "एप्पल भर्चुलाइजेशन स्न्यापसटसहित युटीएम ५ सार्वजनिक",
+      "summary_ne": "युटीएम संस्करण ५ सार्वजनिक भएको छ, जसले एप्पल भर्चुलाइजेशन फ्रेमवर्क प्रयोग गरेर स्न्यापसटहरू र अस्थायी भर्चुअल मेसिनहरूको लागि समर्थन ल्याएको छ। यो अपडेट अब गिटहबमार्फत उपलब्ध छ।",
+      "source_title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-23T10:50:32.173973+00:00"
+    },
     {
       "id": "1c361bcaa3d0e84d9f5fa97e7f34ba90d1fb689cd432b8bbd74756f1dbd10adf",
       "created_at": "2026-12-23T10:40:49.231907+00:00",
@@ -2426,22 +2443,6 @@
       "hot": false,
       "headline_ne": "हिरासतमा युवतीको मृत्युबारे छानबिन गर्न प्रहरी मुख्यालयद्वारा पाँच सदस्यीय समिति गठन",
       "summary_ne": "काठमाडौं: नयाँ बसपार्क प्रहरी वृत्तको हिरासतमा लिइएका बेला मृत्यु भएकी एक युवतीको घटनाको छानबिन गर्न नेपाल प्रहरी मुख्यालयले पाँच सदस्यीय छानबिन समिति गठन गरेको छ। वरिष्ठ प्रहरी उपरीक्षक (एसएसपी) मुकुन्दको संयोजकत्वमा उक्त समिति गठन गरिएको हो।"
-    },
-    {
-      "id": "64e9e9537f4eda57d484832b438176b574f78e3892022aab099ff70f01f63c64",
-      "created_at": "2026-12-22T06:15:38.840652+00:00",
-      "category": "entertainment",
-      "headline": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
-      "summary": "Liam Neeson says another “Taken” film will likely never happen because the central plot has run its course, at least in his opinion. “No, there hasn’t been a conversation,” Neeson told The Direct in a recent interview when asked about the potential revival of the franchise…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDTAKE_FE010.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=64e9e9537f4eda57d484832b438176b574f78e3892022aab099ff70f01f63c64",
-      "source_title": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "लियम निसन भन्छन्— कथा सकिएका कारण ‘टेकन ४’ बन्नेछैन, जबसम्म उनको ‘नातिनातिनी’ अपहरणमा पर्दैनन्",
-      "summary_ne": "लियम निसनका अनुसार मुख्य कथावस्तु सकिएका कारण अब अर्को ‘टेकन’ चलचित्र बन्ने सम्भावना निकै कम छ। फ्रान्चाइजीको सम्भावित पुनरागमनबारे सोधिएको प्रश्नमा निसनले हालै द डाइरेक्टलाई दिएको अन्तर्वार्तामा भने, 'छैन, यस विषयमा कुनै कुराकानी भएको छैन।'"
     }
   ]
 }

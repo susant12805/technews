@@ -1,6 +1,5 @@
 {
   "seen": [
-    "cdd70ec4f51ab233c471e961cddadbd8e862c16c9b20623d3639a0345685a2b7",
     "a8971e6bfd62c1967af5a8f0f63a3f734985e340c8cbb194a904cce19785bfca",
     "13f3bf6d3617675b4c374256c04e5919137f4116128549f263db9429e604bf15",
     "dff348b641f8696b97417a1f49f4225df9b739f02abaf76fe259166ead95b84b",
@@ -4999,10 +4998,10 @@
     "3f473db9be9bde8c76b0678e0ed486b3b5c441de3c49fd3ebedce115e6fdef70",
     "1c361bcaa3d0e84d9f5fa97e7f34ba90d1fb689cd432b8bbd74756f1dbd10adf",
     "dfd8cf763d28f0927ad2611231e2dfdd3d7d994d58a20c6446e23dba11b72263",
-    "38d07750b05203299c5dd9cc940ee910ae4e95d3e3e9a1af7c97e475d797d469"
+    "38d07750b05203299c5dd9cc940ee910ae4e95d3e3e9a1af7c97e475d797d469",
+    "2c3f3ae82138f379003dbaddd4c9ed7fb4a9cbddc6eb5412d53c3696ebeccbad"
   ],
   "titles": [
-    "Who Dies in 'Avengers: Doomsday,' and Who Makes It Out Alive?",
     "Gold price drops by Rs 100 per tola, silver rises",
     "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
     "Former Destiny Designer Advises Other Developers To Ignore Reddit: ‘We Were All Looking At That At Least A Few Times A Week’",
@@ -5301,12 +5300,13 @@
     "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
     "Why new US chip controls will be all but impossible to enforce",
     "This $99 phone has a vibe-codable OS",
-    "Pet owners given more information on vet costs as reforms kick in"
+    "Pet owners given more information on vet costs as reforms kick in",
+    "UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
   ],
   "daily": {
     "2026-12-23": {
       "entertainment": 10,
-      "tech": 9,
+      "tech": 10,
       "nepal": 10,
       "music": 10,
       "gaming": 10,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 98
+    "calls": 99
   }
 }
