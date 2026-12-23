@@ -1,11 +1,5 @@
 {
   "seen": [
-    "3a203eff47cdb6ee50392ab45be36daafc4824d47dd651ba8b4812ed7590f771",
-    "b7ee367f3eb4031473c1f8e14033cb7ff597999ca7f0d028275b8eb3178b6ce6",
-    "c0bd980fe6a88a5688d0d9420be9ab80668a9a8a1821ca022c28269b1bcb7a5b",
-    "c082ac52a36e5ad77c194c7e84d355a396f73897ba25cf22e87191cb79ace35c",
-    "138a5c7ad4d4907c35aca8b33d951a76d4eecc036382e6e9f8b5aff4d9cad4c1",
-    "c66beb2bda5054c531b5b991c08e0b8f2ebc5aec8fae602c21f62baaf450691d",
     "4dc1b7a8c0508de0bbdad860c13f64b2e30dd424ff3fdaee7d80e0bf6a255905",
     "5b5935909a68680576d4b6132f9530caaeea91498de8d198d431bb3b94815ec1",
     "804fb33cca9baf7d5de9465d13dec794d35da50312721abdb6de0fd5f0f3e7ec",
@@ -4999,14 +4993,15 @@
     "c11c2d80587f736f4649329a78de2fbc83bbdfc3ffc1bb79630ac865fd99c608",
     "48ba03ee7d10bae5d8676feab21110806ed256d95fa52dcc0f0920b8b10e57d9",
     "607e628d25626aa459fefcb2d03eb932bea8fa5a062bc28ec2177c66af2cfe75",
-    "d9c6f44764aaca39d9b7aaae1a5eee9d545cc78c1705f123261a3dcba9feb87a"
+    "d9c6f44764aaca39d9b7aaae1a5eee9d545cc78c1705f123261a3dcba9feb87a",
+    "294402015cb521ed872787eabd8cbe5939154687fe6354246e559a5be8a5a98f",
+    "dd2e28463898f4e78a58d322c4f5477746ed1a6deebe7bbf71a7980ed922d9cc",
+    "66ac6eeb1dc15e685b384b9b4babe11a11b84d48c5330d5add9d8067a0764ae4",
+    "a5ca9e94375a40b7c7aa1d4b1e32042d796123a1503576ec1795900cabf764c2",
+    "aac9ac2416e8adc2832ff32413dd0a614035461240a7986bfa2fac23323a69f5",
+    "403e93c2de4f548e5c628a4e2f10a70e36d61ee76beca1f91b6f228a5d979fe1"
   ],
   "titles": [
-    "Opposition parties seek ruling bloc’s support for proposals in special House session",
-    "Nirvanna The Band The Show’s Next Plan: Bringing Back Interactive DVD Menus",
-    "In India, astrology apps have overtaken dating apps, with a boost from AI",
-    "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
-    "World Meditation Day being observed today",
     "8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules",
     "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
     "‘Avengers: Doomsday’: All The Box Office Records Broken & Milestones",
@@ -5301,21 +5296,26 @@
     "Three parliamentary committees scheduled to meet today",
     "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
-    "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever"
+    "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
+    "17 individuals, including 12 Chinese nationals, arrested in Kavre",
+    "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
+    "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
+    "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "KOTOR Won’t Be On Game Pass Day One"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 6,
-      "tech": 6,
-      "nepal": 6,
-      "music": 6,
-      "gaming": 6,
+      "entertainment": 7,
+      "tech": 7,
+      "nepal": 7,
+      "music": 7,
+      "gaming": 7,
       "business": 2,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 60
+    "calls": 61
   }
 }
