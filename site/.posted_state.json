@@ -1,12 +1,5 @@
 {
   "seen": [
-    "91abee12e434759f0b8ead939c17065a6b2604154dea3cb79e18bad83be50908",
-    "65fc757def714f9ff012f7793d58eec526877dcd804af0b6c1b073a33abf1e40",
-    "e1191c6b55f81d81a5430922bdb8fc05c23c78b840457fff2f2d66785a85c929",
-    "83be41376f51e56ea09329db119605ffa21dd4ac71b72175dfeb4ae09a59862f",
-    "5ff00183fc1f5ef7151cd02022a283cdf38a941081af75fca1403747072a4bb3",
-    "ffaa0bcc13aff0eb9bc640a11a8fa69c3372ab9f0f1ecb4d6d2f183c56bc8e20",
-    "b1e95c059f8c69ce709212102c2e4466695f7f0e4995a7427574ce12a5c124e0",
     "92f8fa0a92da3775394600ca3e2bd0cc714d3125bbb8e7d6e27801e5bbe0ca0f",
     "b1f176632c89e56462903cde24376247062a096b4081d612a599b69e11d9399b",
     "24f6cb6bd9acd9bf19f03b3e3f1146600a1d5941e37114275aa83dba8dce6cc4",
@@ -4999,14 +4992,16 @@
     "a468e39ce55c63308ae04f315e7677548a11b4a48430161d62087d0bcee735db",
     "7b6cfa3c79662c2a9906a0e109df02bbb54c9eb937922483541dda6e0b20c8ad",
     "747184bcb44866b4f0ed6128dc3d6ebf98cf79efb131a3376d515014c2c11051",
-    "ec800dd9c1b77812ebec419196669729c602c10673ae5a86f36a6fc4920d26a6"
+    "ec800dd9c1b77812ebec419196669729c602c10673ae5a86f36a6fc4920d26a6",
+    "bddb66dcd87ed946e4e7c5011bbe78ac733468cdb376288e09f308483aad8988",
+    "a8cc711e8a30c053b98566cb816210a3444b0f0a87c6e99e47b5549fa515683b",
+    "e44921bf20bfca4626aad4f63f9920e8fece17ddfa8756784310d4b60c9ada66",
+    "16c12fe3a15153a8f44f500cf321d6e11e60f0c074897ea83523983cffb91006",
+    "f21656e5ba60f2ad73f5d43f8d11e422d55882c4f1c6b133cf4c832a50071d83",
+    "3b9c5b7bc3aa18435e3b5c6e76c7111f8dda902b38058017f942f343512fa96d",
+    "f3dfeb78785951eb6d0c7e08fcfc747065edfb56276b4eb37850e6d1109eb89e"
   ],
   "titles": [
-    "How Three Famous Scientists Became Broadway Producers for ‘Galileo’",
-    "Rihanna Spreads Holiday Cheer in Stockton at Annual Toys For Joy Celebration: ‘There’s a Star in Every Community’",
-    "Of Course, Rosalía’s LUX Concert Film Is a Mesmerizing Watch: Review",
-    "Meta Spies on Muse Conversations",
-    "‘The Voice’ Finalist Kyle Davis Talks Tears for Fears, Jackson Browne and Coach Kelly Clarkson: ‘I Can’t Say Enough Good Things About Her’",
     "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
     "The AirPods Max 2 are still down to their lowest price",
     "More Xbox Elite 3 controller leaks reveal customizable faceplates",
@@ -5301,15 +5296,20 @@
     "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
     "Arrest warrant issued against Hotel Himalaya chairman Nabin Tuladhar in Inam Sapkota case",
     "Avengers: Doomsday Director on the MCU: “These Are Kids’ Movies”",
-    "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+    "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
+    "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+    "Government tables 15 ordinances as opposition compels special session",
+    "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
+    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 18,
-      "tech": 18,
-      "nepal": 18,
-      "music": 18,
-      "gaming": 18,
+      "entertainment": 19,
+      "tech": 19,
+      "nepal": 19,
+      "music": 19,
+      "gaming": 19,
       "business": 5,
       "science": 10,
       "ai": 4
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 180
+    "calls": 181
   }
 }
