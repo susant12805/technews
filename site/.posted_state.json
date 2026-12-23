@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9e326e8cf0f51f57674bb8f04000975a4cd92a580bb0b18b15853828e5e252c9",
-    "68b23c2822094d47b01cf59167b42508cadd21e2ad554902e94842ebe3eabc8d",
     "bb845fab8224def5ce97c868071c6c147c2b39a2bd0cc2f04a36846558ea7ec4",
     "e9a93f064953895a90f616cd11460dbeae9540c68bcf34146f8395bfdfe22f6c",
     "c5e468169fe67ae9847bf56967821e6c1b2cd49986d4bb1d75d605cae33a9f99",
@@ -4999,10 +4997,11 @@
     "892e6fbb34b07216f58000e4f41aa8013b4263f1a8d33c35691aed573d8d2a07",
     "7827741815d513e784b4566a1140af9435e597c8f86689ba5de5791658cc5f71",
     "0d031580265256b359c716a0a6e5a4ed0a542719a8ed3eeb5da8c7a4010a0d83",
-    "7a1ab9334cbf0a4fe113174c10793bca0d7360b8dce84f73aeadb53926803277"
+    "7a1ab9334cbf0a4fe113174c10793bca0d7360b8dce84f73aeadb53926803277",
+    "eadff9ea00031c60a3d6fb4bd91905c69d7620c99d939f1e3c1c327baaccb2f7",
+    "59cb0a8965e8d3606ff003f58e9bf527385caa8d2ed8c8c1cb8f581fc75c4fa2"
   ],
   "titles": [
-    "A 70-year-old idea may make cold fusion possible within the next decade",
     "OpenAI shuts down AI model after it created virtual world for 'wedding'",
     "Adrian Tchaikovsky chooses his favourite science-fiction novel",
     "Arrest warrant issued against NC leader Umesh Shrestha",
@@ -5301,14 +5300,15 @@
     "Bodies of Nepali peacekeepers killed in Israeli strike brought home",
     "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
     "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t"
+    "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
+    "Bunnie XO Asks Fans to Stop Inquiring About Jelly Roll Divorce Because She Says She Legally Can’t Discuss It Due to ‘Ironclad NDA’"
   ],
   "daily": {
     "2026-12-23": {
       "entertainment": 13,
       "tech": 13,
       "nepal": 13,
-      "music": 12,
+      "music": 13,
       "gaming": 13,
       "business": 4,
       "science": 5
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 121
+    "calls": 122
   }
 }
