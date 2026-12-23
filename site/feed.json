@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T12:00:47.172109+00:00",
+  "updated": "2026-12-23T12:05:28.036692+00:00",
   "posts": [
+    {
+      "id": "ad118dc142fcbe4d253e232bdd8909de53f9c81f1c644046be021cd9ded88462",
+      "created_at": "2026-12-23T12:05:28.036692+00:00",
+      "category": "science",
+      "headline": "Trump Admin Cites BAAJA to Dismiss Tribal Burial Grounds Lawsuit",
+      "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ad118dc142fcbe4d253e232bdd8909de53f9c81f1c644046be021cd9ded88462",
+      "source_title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c62fa150343d73a309c929672c7ff11b7079a13257bb1d7cfd4256dd2fcea6b1",
       "created_at": "2026-12-23T12:00:47.172109+00:00",
@@ -2431,22 +2445,6 @@
       "headline_ne": "'एभेन्जर्स: डुम्सडे' का ५ वटा सबैभन्दा मर्मस्पर्शी मृत्यु, क्रमबद्ध रूपमा",
       "summary_ne": "'एभेन्जर्स: डुम्सडे' मा धेरै पात्रहरूको मृत्यु भयो। यी हुन् चलचित्रका पाँच उत्कृष्ट मृत्युका दृश्यहरू।",
       "hot_since": "2026-12-23T05:30:33.190898+00:00"
-    },
-    {
-      "id": "23e7370c461a30685aa211868385769bc42983280fa7add2eb8d95e2dd011a06",
-      "created_at": "2026-12-22T07:25:47.031456+00:00",
-      "category": "entertainment",
-      "headline": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
-      "summary": "If there were a credible list being made for the Seven Wonders of the Musical World, one clear candidate for inclusion ought to be the thing that happens when Jess Wolfe’s and Holly Laessig’s vocals meld, forming the singular voice that is Lucius. Unison singing is 100% their…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/IMG_5821_c_Travis-Schneider-e1797919391695.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=23e7370c461a30685aa211868385769bc42983280fa7add2eb8d95e2dd011a06",
-      "source_title": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "लुसियसको ‘ए हिस्ट्री वर्थ रिपिटिङ’ टुर लस एन्जलसको लार्गोमा पुग्दाको सांगीतिक कन्सर्ट समीक्षा",
-      "summary_ne": "यदि सांगीतिक विश्वका सात आश्चर्यहरूको कुनै विश्वसनीय सूची बनाइन्थ्यो भने, जेस वल्फ र होली लेसिगको स्वर आपसमा मिसिएर लुसियसको अद्वितीय आवाज बन्ने बेलाको जादु त्यसको एक प्रस्ट दाबेदार हुनेथियो। एकस्वरमा गाउने कला उनीहरूको १०० प्रतिशत विशेषता हो।"
     }
   ]
 }

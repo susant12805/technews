@@ -1,6 +1,5 @@
 {
   "seen": [
-    "697f2632a6ebb29629662f3672c291c6bc30db07a0b4d3a729d7523014bf964d",
     "8eddceffee2a1ce5278d5d91dadef15696106cbf31a37d12a86064f845ddd891",
     "a78fde593cb273fd5cf534ed9e3d200236cc6cece978c2aeed4febe7f4fe17c7",
     "fa195add782f3a8cf2ca74cb9cab388d5dbf21ec0d23ccdcb57462afa6e48dcc",
@@ -4999,10 +4998,10 @@
     "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
     "a9a51a66972fef45a7a6c7a62ed756f4377c2d49ff70ccaa3c03fd2bb7d69b32",
     "6b157c7757c3d78cfa8cb49302e055868462c70c9ad9b7f59ed32583278221ce",
-    "c62fa150343d73a309c929672c7ff11b7079a13257bb1d7cfd4256dd2fcea6b1"
+    "c62fa150343d73a309c929672c7ff11b7079a13257bb1d7cfd4256dd2fcea6b1",
+    "ad118dc142fcbe4d253e232bdd8909de53f9c81f1c644046be021cd9ded88462"
   ],
   "titles": [
-    "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4",
     "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
     "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
     "Kathmandu Valley power upgrade works halted amid outage complaints",
@@ -5301,7 +5300,8 @@
     "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
     "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
     "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers",
-    "A long-standing myth about giant planets may finally be proved wrong"
+    "A long-standing myth about giant planets may finally be proved wrong",
+    "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit"
   ],
   "daily": {
     "2026-12-23": {
@@ -5311,11 +5311,11 @@
       "music": 11,
       "gaming": 11,
       "business": 4,
-      "science": 4
+      "science": 5
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 109
+    "calls": 110
   }
 }
