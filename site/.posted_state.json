@@ -1,11 +1,5 @@
 {
   "seen": [
-    "c88fe02410062ae081cc18234e26fccf01203133b0869da9141b79de51e04a37",
-    "09ec89f426141b1759ea5b3db01132dd24608681de90e1f0069a6adeb839b926",
-    "68b14fd2d679f9f2d35209a4300976f45719f589ee81a8ad655276b30edbf4b1",
-    "5680f1f0dc361f9d268bc6af4fb23ab8e50fdee6dba8f2d8ced9f43fae07f8de",
-    "619778b05e1ce62fa7585a8cfbf90fa04810df83967d2aad010c8c47d9a7c807",
-    "c46ea1a48c5497cbec7aab3fcb633407477a8da78af81304b10bf6c9a14cd87b",
     "4bdabb4d5be7ff0c40a16e55fe8f2b607b30cbcb7184a8507983622b85343bcb",
     "37a15557d782a08091a41497666fe3b9dd1169f4090eb95d5dad80e435b63e1d",
     "f9116866db293cdfb8b5ba8e2d7c2a7c2589acb4cd351091b91d6bd8a4ea10ca",
@@ -4999,14 +4993,15 @@
     "519446caada3836339c318b053bd4e2ed69bf33b40def1ad5b360e2a1b220cb6",
     "5d26fade6c4e8be959c709b7b1530383748b9aaee16a413ae0cdbbcf1f575205",
     "535d782bf594c38db31d31ad66f4a54287a640ad320914ca13c477bf820957f0",
-    "b22084444bfb359759c3fd13a844a543d75b18f0872cd4c7ed44d846aa55e310"
+    "b22084444bfb359759c3fd13a844a543d75b18f0872cd4c7ed44d846aa55e310",
+    "b6f0e6cecbab40ea0af1fed82de69d26c846df11b4d1b352ee7d824dd79c5004",
+    "99c7a716a8d966abce076c2000fd6812b99db7ae1a5d1011791d418023bb3105",
+    "ec8ad015e6b152f18776fdcc8f9f8c8b2032218e39bf67f771977b7913f8308f",
+    "e46965a67ff7339e9be38f02d4dc63d7fee5d34ef6d22afcf964b67da1f10a9b",
+    "d3c2e7a8f34d0f1583cdc4549d7334b1fb03577809f07fe661bbd0ef064cb510",
+    "253cc2847670ef13e92593822920f4ebbdf63b10c0a85236baef5b57e58da763"
   ],
   "titles": [
-    "A Drone Hit a Chainsmoker in the Head During a Festival Performance",
-    "The AirPods Max 2 are still down to their lowest price",
-    "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-    "Bhotekoshi flood: Govt steps up rehabilitation, reconstruction efforts",
-    "Mass Effect: Universe Gameplay Footage Leaks Online",
     "Albums With the Most Weeks at No. 1 on the Billboard 200 in Every Calendar Year 1963-2026: Full List",
     "‘Minions & Monsters’ Director on Incorporating 1920s Hollywood and Making an Animated ‘Period Piece’: ‘It’s Not True, but It’s Fun’",
     "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
@@ -5301,15 +5296,20 @@
     "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
     "Government tables 15 ordinances as opposition compels special session",
     "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
-    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”"
+    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+    "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
+    "Show HN: Tracking HN sentiment on AI labs and their models",
+    "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
+    "15 Ordinances presented in HoR",
+    "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 19,
-      "tech": 19,
-      "nepal": 19,
-      "music": 19,
-      "gaming": 19,
+      "entertainment": 20,
+      "tech": 20,
+      "nepal": 20,
+      "music": 20,
+      "gaming": 20,
       "business": 5,
       "science": 10,
       "ai": 4
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 190
+    "calls": 191
   }
 }
