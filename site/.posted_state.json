@@ -1,10 +1,5 @@
 {
   "seen": [
-    "69a22a51e3e7e4024d782c33ff35b5eaf5dfae74405d12bd85b3bc6e89981dce",
-    "f7ff56077eb7e05202c4621d51fbd85fb2f6c7c06ca666b81448ef2a37e4b22b",
-    "486581dce841de0b889b8c0794b9a289e13d53320c5af9757e929398ec50d030",
-    "3f11d46f27a6a82cb7ad7c12ae535e63b70ec55bf34cb694f9b04a2ebb40ddd2",
-    "43f8faa28b6260e0e7620b296b8cc8585568c2a57213fbf4106ab7ce8f471535",
     "99fd8f8d84717efc68604fab37a2a9902c7d417ab7cbac2afba40b488f2c7b23",
     "c898fbbaef292e48c432dac8c2d1bc75b7c42553fd1e10620508634859a18aca",
     "81219bd85425498559ba4e6dfe574de25258f45fa2489c68fd0528a2a37fe3a0",
@@ -4999,14 +4994,14 @@
     "6cdf0e13e21924d2c44e0fe5304c2dae9090e4e9541afeb79ad1c2463b386e22",
     "ddbbdc7122db77e09dcb506db963eaf0b3eaeb6794669b9f5aa8cfd95c09b986",
     "b6af4f0cbe7d47b783dbcd4dccaaa00f556e84fb723b87d0537f60654835e487",
-    "70945d8e6a455353d3654581667cf19e90e2334a5c3ac917069245144b106d53"
+    "70945d8e6a455353d3654581667cf19e90e2334a5c3ac917069245144b106d53",
+    "31edd3095de316589467cc5e3b7c4e342fbbb298fb86216ff9daf6bb3e069680",
+    "58adffbf5c40c0cfff2130eb97254c6680d242683c450c6eb154b231541c5138",
+    "b403e27a17066434f5b7c9256280dd39140d2aefbcf12ae53f31e80fd9e58ff0",
+    "cf606be0eb3e344cad1b67adb3a5dbc164531425940c0b00dac7468cc9e89a5d",
+    "e1a3efe3b9aab8e079aa79a2cc4b5bd1db7367d48d823a4f190441eed1e35b56"
   ],
   "titles": [
-    "Tim Sweeney says Kotaku's AI advice will lead developers to \"ruin\", after former Epic exec calls critics \"the low IQ crowd\"",
-    "Keshav Pandey elected President of TAAN",
-    "How Beavis and Butt-Head Slacked Their Way to the White House in Do America",
-    "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
-    "The Chainsmokers’ Drew Taggart Hit in Head by Drone at Indian Music Festival",
     "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
     "What free games are on Epic Games Store today (Dec. 20)?",
     "Foreign Minister Khanal visits UNDOF camp in southern Syria",
@@ -5301,22 +5296,24 @@
     "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
     "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
     "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-    "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions"
+    "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions",
+    "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
+    "AI is worse for the climate than previously known",
+    "FM demands investigation into attack on peacekeepers with Israel",
+    "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
+    "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027"
   ],
   "daily": {
-    "2026-12-22": {
-      "gaming": 20,
-      "entertainment": 21,
-      "tech": 20,
-      "music": 20,
-      "nepal": 20,
-      "business": 7,
-      "science": 13,
-      "ai": 9
+    "2026-12-23": {
+      "entertainment": 1,
+      "tech": 1,
+      "nepal": 1,
+      "music": 1,
+      "gaming": 1
     }
   },
   "llm": {
-    "date": "2026-12-22",
-    "calls": 200
+    "date": "2026-12-23",
+    "calls": 8
   }
 }
