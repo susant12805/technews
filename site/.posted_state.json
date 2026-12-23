@@ -1,10 +1,5 @@
 {
   "seen": [
-    "01ef041d42438f1705c5ec6bf3dfc6f5b46f1cf07e31f1351ea63189f479ec25",
-    "0d3d33f1171caf2c2517d175c1295ab69f8ed09a41ab97f7446e94604270f67e",
-    "55484737c6df9a641b62ce8652dba4ef85552aa7299050e276e6fce688c8b83a",
-    "9d0b38f8973162846bfd2e5742ff4a367eb7b44f24718f85be19d81733d0c550",
-    "3c519b2c11906b6132aee30400b1ce685a1a27b4d4ca6ebcf832debbf17135c4",
     "5f8dbf4080f2301679d2a60646a9161d52cda080c808540608724b534ad112d6",
     "1849e07970a78533165bda04a37fd27349b5cd762e2734a5c694dbdedbc45206",
     "571735d43b42a8c1b8b9b2e29cade18ddd7792322fe63775500a694024b11291",
@@ -4999,14 +4994,14 @@
     "b5724d4598ae7e62fceabb15467a640d1a576e3a69a858dcb293eb2a3e28dcdf",
     "33e1d86f9f57418e3bcf5113856ba47e93e9baa5a2f0f528214bb38c799ac739",
     "3d4e372d821f4258e9ee0c19c2f58a59dde5ad0688456c24d536685a8832bce3",
-    "938cb18d9067cc4a2b98655f7f0c90b09c33304cd02bc7c95828c97f1f9c5aaa"
+    "938cb18d9067cc4a2b98655f7f0c90b09c33304cd02bc7c95828c97f1f9c5aaa",
+    "9ef254c20147a73f713d82c57908111c417bfd6905a0806dea8dc01beb658d99",
+    "fbbf798a08449b922675dd37fcd2e82d895910c7962e83e3e061746f255ae484",
+    "8816fffb14f3df67c698812c5226796231ce410d8d57e4934f79cf150fa5a760",
+    "dd29c0e1b5bd88c9b76e2e3477573f812a07118a30651396a4ba7d8a72abbd25",
+    "ffd64d8d72f6787b28fe7e2db6ea4a576eaa7287d0d3281654105bfa5c1ea07e"
   ],
   "titles": [
-    "Arrest warrant issued against NC leader Umesh Shrestha",
-    "Alien’s Gnarliest Sequel Is Officially Back on HBO Max",
-    "Tina Daheley named as new BBC Breakfast host",
-    "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-    "China threatens 'measures' against US laws to restrict AI chip exports",
     "When we look at AI all we see is ourselves",
     "“The answer is no”: What comes next after Americans voted against data centers?",
     "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
@@ -5301,21 +5296,26 @@
     "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
     "Bunnie XO Asks Fans to Stop Inquiring About Jelly Roll Divorce Because She Says She Legally Can’t Discuss It Due to ‘Ironclad NDA’",
     "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-    "Some genes have memories – and we are learning how to manipulate them"
+    "Some genes have memories – and we are learning how to manipulate them",
+    "Evangelion Is Officially Coming to Sonic Racing: CrossWorlds",
+    "‘Anything but Ghosts’ Trailer: ‘Obsession’ Director Curry Barker Unveils His Wild Next Horror Movie",
+    "PM Balen holds discussions with Foreign Minister Khanal’s team",
+    "The year wearables got creepy",
+    "Daniel Radcliffe Said He Definitely ‘Set Expectations Low’ For His Dance Scene With Megan Thee Stallion on ‘Reggie Dinkins’"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 13,
-      "tech": 13,
-      "nepal": 13,
-      "music": 13,
-      "gaming": 13,
+      "entertainment": 14,
+      "tech": 14,
+      "nepal": 14,
+      "music": 14,
+      "gaming": 14,
       "business": 5,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 130
+    "calls": 131
   }
 }
