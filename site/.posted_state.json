@@ -1,10 +1,5 @@
 {
   "seen": [
-    "5bfbafece49b3244ab9fb6aa196b14b60aa932877440990e651e490d57dba12e",
-    "8382544179c58cc7dc331bbd6115238055e56d976dfd6f182168320cf4a65195",
-    "202fd79d315ecc8427582926a7e4cdf729ee42ed1453a03765f4c1883d47345e",
-    "46089d677367d9b39e1f195da653390a7cbb164ae609ccc5fb32287be55a1586",
-    "09a8c37fcc3f820ab15fa3992f8e35cbd35ed3bab1bf6a9a71d8701a8565cdba",
     "d7169cfebd8239ecef5609fb0d0ac78742cdf2161dcfe280585f361e30ed9ef2",
     "53325f432cb876dfe8dcc908f7437b90dd246096387c941325d48ee65e167e5c",
     "51397d6abef04ffcd8dede0da76fac7f92648b13f61c38c0690e4805c55579ba",
@@ -4999,14 +4994,14 @@
     "59cd313747b04b004abafae65eddbd7669117d31ac0b57c6f58b7f8e68bc58cb",
     "a247a6467907a018abf166aaef0d0e3229ff75c764edaf99baa6e43c82209815",
     "4f4a68c61110fbad70dc7f06706ac7a799fbea1167b13d13fc1f04ff1479c9c0",
-    "8bb14327b3ed59af47df3aee10b13869e157ba93b20c5d3cc1034a5b8d569079"
+    "8bb14327b3ed59af47df3aee10b13869e157ba93b20c5d3cc1034a5b8d569079",
+    "45b7b5bd521ca051d5b4204a21419b0f7c6ca51b4eb419a0a3365c5140a88d52",
+    "2a49824d27e4011f90e24e2a4386eb7aa6053b5f21cec36cc5faf46d445c6497",
+    "91f306c7b2fcd77714907fa77ab5f5ec84bcda24f810f5af3d386da10c46e63c",
+    "60b11cba9c8d43c8ca40cf26a8e6c1e240289b8ada1a2e29e01bcae104a08a2e",
+    "f7adf251da97deaf9ad5d5d170e7a442b64304464790b7d70229605833670126"
   ],
   "titles": [
-    "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
-    "Megabonk developer Vedinad was YouTuber Dani all along, and he made the viral hit to prove he could do it without his audience",
-    "NHRC committed to protecting human rights defenders: Chairperson Magar",
-    "Al Jardine Tells Fans He’s Just ‘Taking Some Time Off’ After ‘Busy 2026’",
-    "Olivia Rodrigo Sets New Career Best With Sixth Week Atop Billboard 200 for ‘you seem pretty sad for a girl so in love’",
     "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
     "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
     "Nepal, Bangladesh discuss trade, energy and parliamentary cooperation",
@@ -5301,21 +5296,26 @@
     "Foreign Minister Khanal calls on his Israeli counterpart Lapid",
     "The inside of the human womb may be as bright as moonlight",
     "Avengers: Doomsday Hits $1 Billion But Still Trails Endgame As Audience Scores Tick Downward And Disney Hides The Budget",
-    "André 3000 Has BTS Shaking It Like a Polaroid Picture in New ‘Hey Ya!’-Soundtracked TikTok"
+    "André 3000 Has BTS Shaking It Like a Polaroid Picture in New ‘Hey Ya!’-Soundtracked TikTok",
+    "‘Werwulf’ Filmmaker Robert Eggers on Making 2026’s Most Hardcore Studio Film: “It Is Remarkable That Focus Greenlit This”",
+    "I do not consent to be governed by AI corporations",
+    "Education Ministry to livestream talks on intern doctors’ allowance dispute",
+    "TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: ‘t&r’",
+    "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 2,
-      "tech": 2,
-      "nepal": 2,
-      "music": 2,
-      "gaming": 2,
+      "entertainment": 3,
+      "tech": 3,
+      "nepal": 3,
+      "music": 3,
+      "gaming": 3,
       "business": 1,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 20
+    "calls": 21
   }
 }
