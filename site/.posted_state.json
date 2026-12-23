@@ -1,13 +1,5 @@
 {
   "seen": [
-    "9734c397e437e581f6d78fc8575bb38034922989f6d24c80c529c18d4c9a640d",
-    "b4681ce68978f1998f01ef992fb2c80752a18c600ac3c0b3e5d84697b694a21a",
-    "b6aed71105f8cbd0d450c96a9339d9ab717ee4e51b3805a026a892370fd93552",
-    "3c865b72bd99718a6d46e9b227c2c2efa3723a4c9cb84089263b1eb52c9536e3",
-    "b42f28c430613c5e085f01952880455984a6da12218738ce0c72d7a2ab51af4d",
-    "5dea3d8994e163728204d8bc9acf53027a3030b65aa2e9813ac99d5676160cf7",
-    "4db2c6bc7bf7fabc3e61f58615f74d59b3912e12cb2aab6f2f85f6327db75f13",
-    "8c2726529f1d779ab5a45b9f21c370de11ba985507373a5d9b926c608a8a11ae",
     "0d34d5a442aeaf027875722ca52c590b112d72497f3707d930dcb28ead7d0fa6",
     "a56e2fec587e42e408ca4e0211c3dba8b692f54d43bfec088cb7d403d55788c4",
     "d77fca3642a6c89c3435bc9ce6dae2872f1106915c1c8dfde045637638cf3460",
@@ -4999,14 +4991,17 @@
     "d0caff3064a5be16b43330910392e1ca2f6c6038e9a26784e0e2041d3cb8ac81",
     "01a44fd1aee7c2df1449d5dda2beff0503308e1d928148c96126a342bca022ae",
     "18366a984c7a05e46322fe53e5c48bcb3560cccbe7ef0e3b082182863622189c",
-    "fa4652a40d03d694d2a874a2f7abfb10bcbecefc2f784086949eaf9a993aaa14"
+    "fa4652a40d03d694d2a874a2f7abfb10bcbecefc2f784086949eaf9a993aaa14",
+    "7c5c52e2adb82c7fd463e9cdc759aac2e2a2e36d7793db5f1905914ac8acd27b",
+    "6d210b255d0014f18bd34d776bf7d159516f05a8dc1a625ff2f2a7e5968ff16c",
+    "deddece3aad6094bf91551319cf062f9fb0fdfba313332ed5b367d160748ff0e",
+    "660040200e5305aab7fa13fc7d8507bd0c0c051a0df4e59cb9094712a0e3836c",
+    "c33dee23277feb3027a44d07533829b92162a87ff2fdaf620457b8df8b08f5b1",
+    "4ab72855e5123e46d963c80b1c0e437df9cbbd9623ca545db7701eda7568d93c",
+    "b3ec849ea60b66db5588fd655d8fdcbf46400a1d49149da6a4264df35b8f9f36",
+    "a59e645b3f018f1e8bca55fd0238c1e2eba0afed824502dcc2d407c9a6ebf7e1"
   ],
   "titles": [
-    "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
-    "Avengers: Doomsday Officially Has The Highest-Grossing Domestic Box Office Opening Weekend Of All Time",
-    "Nepal, Bangladesh discuss trade, energy and parliamentary cooperation",
-    "US Senate passes new chip export controls",
-    "Fans Choose Stray Kids’ ‘Irreplaceable’ as This Week’s Favorite New Music",
     "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
     "Two women found dead in Bajhang, three-year-old girl still missing",
     "Physical Disc Sales Are Surging All Over… Except For Gaming",
@@ -5301,21 +5296,26 @@
     "I do not consent to be governed by AI corporations",
     "Education Ministry to livestream talks on intern doctors’ allowance dispute",
     "TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: ‘t&r’",
-    "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later"
+    "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
+    "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
+    "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
+    "Paddy production projected to increase by 370,000 tonnes",
+    "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "Where to find the ghost cats and pet cemetary in GTA 6"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 3,
-      "tech": 3,
-      "nepal": 3,
-      "music": 3,
-      "gaming": 3,
+      "entertainment": 4,
+      "tech": 4,
+      "nepal": 4,
+      "music": 4,
+      "gaming": 4,
       "business": 1,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 30
+    "calls": 31
   }
 }
