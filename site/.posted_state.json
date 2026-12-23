@@ -1,11 +1,5 @@
 {
   "seen": [
-    "56b7a4055654633d685876d6f7a41e00f20453b1a92edbcc301fb29110ea43f6",
-    "61162305faca8af9865b9bd970a83a55de83b0a25af632d7bb20a3833e7eaea6",
-    "017291290b5f055bd3d2bc43203a192ad3befba684eccc3cad7a7a909fc2e55e",
-    "247bd73747439f2cede582eb1184beb51dca2745d939a4c4ae3a075475e414bf",
-    "a5b5eae432fc4f89ee7deec3a767d5195de9dd862b9d993c3e05bb6afe0b4494",
-    "1a983070dd1092b7e7b9ebec4ea2349337147d4e04f2425776450d865bff2afa",
     "a8eb9367b2b8afb3a12e62c7e99208360e02a428747e33cd4164c5c4c3a6a648",
     "6f962f2646f30c06776e85936c771003fd00959ee67be8f27994eba6488281cb",
     "57adcd9864fa7abc2e835c96d200780a377cb34dcde37243bcc363fb56bf9086",
@@ -4999,13 +4993,15 @@
     "76db316bfc8eb9d986417263be9e129420799a9159100867b7f60de86984bb82",
     "6a6763d36c90f7bdcfb74c8a040f1723aff723fe4c630be60abc0388c8609d24",
     "1d27d4c24bf3f0e8bcd1a66d3597dab00566b13863b36acbc0d57e27f3e647db",
-    "84ec3749fe03e8c13d502c87246c2385418782fa8bedd5c05421696cd147aaec"
+    "84ec3749fe03e8c13d502c87246c2385418782fa8bedd5c05421696cd147aaec",
+    "461ffb9aac7773013784e326fd4617202f1db30858196c224bb535dd61c2298e",
+    "0dbddbbb2b7d2371209f5ea28de1dc011f6dd8ef8da0d24a1902819e387ea0ed",
+    "84a66ab618eece06dc8a89b0bedb425f095fe1e0cde1a60c3caed39d0a7ef629",
+    "51a741208226a7658724b7279c89dbffa5c9c6504c737c315a604e9cc3b0f475",
+    "0f900b2b33c5b9f0b31a64cdd8121c45b83594013ceec259613d866f544e2ce7",
+    "7c825765ca7384c2b9af201f68bd5efbdd9876541cc1cb4a1dab276e2f15b384"
   ],
   "titles": [
-    "Kevin Jonas Serenaded Wife Danielle on Their Anniversary During Jonas Brothers Gig: ‘Seventeen Years and an Eternity Together’",
-    "Instinct is the first AI agent given access to Amazon listings",
-    "Artists From Paul McCartney to KATSEYE Donated Items for 2027 MusiCares Charity Relief Auction: How to Bid",
-    "Stevie Wonder Wraps ‘Songs in the Key of Life’ Tour in Los Angeles … And He’s Still Wondrous",
     "Introducing OpenAI Voyager",
     "GPT-Ada helps physicists make progress on decades-old problems",
     "The next generation of game development",
@@ -5301,15 +5297,19 @@
     "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
     "Christmas in Low Earth Orbit",
     "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
-    "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+    "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "Supreme Court orders govt to manage obsolete vehicles within six months",
+    "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack",
+    "Claude is refusing to do a ton of math now",
+    "‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility"
   ],
   "daily": {
     "2026-12-23": {
       "entertainment": 16,
-      "tech": 15,
-      "nepal": 15,
-      "music": 15,
-      "gaming": 15,
+      "tech": 16,
+      "nepal": 16,
+      "music": 16,
+      "gaming": 16,
       "business": 5,
       "science": 8,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 150
+    "calls": 151
   }
 }
