@@ -1,8 +1,5 @@
 {
   "seen": [
-    "2c059bae19a6627268a1b7788dbf3f6ca3a310d172fea3a198ac5fd7e0cfc64d",
-    "89c41d7e890d273aa15107c83269e68677f94b5614e244cc4df71a2c263dd53b",
-    "2a838740c22db78bdb57536b68a3c599adbc07e019758773cd54abb101a5351c",
     "697f2632a6ebb29629662f3672c291c6bc30db07a0b4d3a729d7523014bf964d",
     "8eddceffee2a1ce5278d5d91dadef15696106cbf31a37d12a86064f845ddd891",
     "a78fde593cb273fd5cf534ed9e3d200236cc6cece978c2aeed4febe7f4fe17c7",
@@ -4999,10 +4996,12 @@
     "9d99db1dcd81efedb3764a408d99988662f5b2fa3878bf9cb8eb60b51ba410d1",
     "e740b2fb18bebb6e48fc9e1df4388b0380d2b9f32ba3d39c3d0a2d3302f4ba93",
     "a38143813e4767625f6987ce4875df23d7a8c92a3854b6ce344d50cef2d27ad4",
-    "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a"
+    "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
+    "a9a51a66972fef45a7a6c7a62ed756f4377c2d49ff70ccaa3c03fd2bb7d69b32",
+    "6b157c7757c3d78cfa8cb49302e055868462c70c9ad9b7f59ed32583278221ce",
+    "c62fa150343d73a309c929672c7ff11b7079a13257bb1d7cfd4256dd2fcea6b1"
   ],
   "titles": [
-    "Police arrest 819 in Kathmandu sweep operation within a week",
     "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4",
     "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
     "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
@@ -5301,7 +5300,8 @@
     "Tell HN: Claude Is Stopping My Everything",
     "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
     "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
-    "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers"
+    "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers",
+    "A long-standing myth about giant planets may finally be proved wrong"
   ],
   "daily": {
     "2026-12-23": {
@@ -5311,11 +5311,11 @@
       "music": 11,
       "gaming": 11,
       "business": 4,
-      "science": 3
+      "science": 4
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 108
+    "calls": 109
   }
 }
