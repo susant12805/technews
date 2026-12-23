@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c72a7de50df75c756a78f43a5cb1478d29eec6ff56a8203febe19ad597dc1765",
     "8a32f2394e4752d570b152793e94c70f31b095a20bd505c4efcc5ca266faec87",
     "8842f47a5ac5678204d0657acf458e9540ff5b2555a1455b55ec0708a32cdf8c",
     "345f0c17fdc7a505a4b893435a600088df0b22e798ba36b310e7d3c40b8f496d",
@@ -4999,10 +4998,10 @@
     "c1b642f09203404f6d9a5c180f007251e8f87962d27bbaa37ad4222f0a867b51",
     "6cb7df4943869e6cd080722353b5e03a4f0f7390f7204f8ec02f803e66245455",
     "77dd9fc472c299888e829459562fd45cb560fd2f7cd9d1bad75d4a6db30685fd",
-    "a04b944b7d212d5a24d2ac54b21a1c3cb622f0629eb7c9ebf8cf4fd4844c540f"
+    "a04b944b7d212d5a24d2ac54b21a1c3cb622f0629eb7c9ebf8cf4fd4844c540f",
+    "a7021bb8f8f2d65bc569afdc0479734aab20d9272a79b01322db562ee9a415da"
   ],
   "titles": [
-    "Gavin Adcock Sets Dec. 30 Grand Opening For Adcock’s Honky Tonk in Downtown Nashville: ‘This Place Means A Lot To So Many People’",
     "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
     "Hira Bahadur Gharti Magar appointed Chief Information Commissioner",
     "2027 Make-Up Artists and Hair Stylists Guild Awards Nominations: ‘Michael’ Leads Film Nods With Three",
@@ -5301,7 +5300,8 @@
     "‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility",
     "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
     "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "See the data behind our investigation of deaths at the border"
+    "See the data behind our investigation of deaths at the border",
+    "Researchers find many papers have randomly generated data"
   ],
   "daily": {
     "2026-12-23": {
@@ -5311,12 +5311,12 @@
       "music": 16,
       "gaming": 16,
       "business": 5,
-      "science": 9,
+      "science": 10,
       "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 157
+    "calls": 158
   }
 }

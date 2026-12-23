@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T17:26:00.431544+00:00",
+  "updated": "2026-12-23T17:55:39.356806+00:00",
   "posts": [
+    {
+      "id": "a7021bb8f8f2d65bc569afdc0479734aab20d9272a79b01322db562ee9a415da",
+      "created_at": "2026-12-23T17:55:39.356806+00:00",
+      "category": "science",
+      "headline": "Researchers find many papers have randomly generated data",
+      "summary": "Only a subset of cases present the random data as genuine, though.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2243365827-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a7021bb8f8f2d65bc569afdc0479734aab20d9272a79b01322db562ee9a415da",
+      "source_title": "Researchers find many papers have randomly generated data",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a04b944b7d212d5a24d2ac54b21a1c3cb622f0629eb7c9ebf8cf4fd4844c540f",
       "created_at": "2026-12-23T17:26:00.431544+00:00",
@@ -2431,22 +2445,6 @@
       "hot": false,
       "headline_ne": "माइकल बोल्टनले सहकर्मी डेभिड फोस्टरसँगको हलिडे तस्बिर साझा गर्दै भने: ‘संगीत र सम्झनाहरूप्रति अति कृतज्ञ छु’",
       "summary_ne": "डिसेम्बर २०२३ मा मस्तिष्कको दुर्लभ प्रकारको क्यान्सर पत्ता लागेपछि बोल्टन प्रायः सार्वजनिक नजरबाट टाढा रहँदै आएका छन्।"
-    },
-    {
-      "id": "6a6afb5dd16ac465a64bc1d1c26167498d20011241f4959f9ac70d9dbf6de12d",
-      "created_at": "2026-12-22T13:45:32.578546+00:00",
-      "category": "music",
-      "headline": "Taylor Momsen Celebrates Her ‘How the Grinch Stole Christmas’ Memories in Then & Now Snap With Co-Star Jim Carrey",
-      "summary": "The duo starred in the hit Ron Howard-directed remake of the Christmas classic by Dr. Seuss.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/taylor-momsen-celebrates-grinch-christmas-memories-carrey-1236411790/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6a6afb5dd16ac465a64bc1d1c26167498d20011241f4959f9ac70d9dbf6de12d",
-      "source_title": "Taylor Momsen Celebrates Her ‘How the Grinch Stole Christmas’ Memories in Then & Now Snap With Co-Star Jim Carrey",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "टेलर मोम्सेनले सह-कलाकार जिम क्यारीसँगको ‘हाउ द ग्रिञ्च स्टोल् क्रिसमस’ को तस्बिर सेयर गर्दै सम्झना ताजा गरिन्",
-      "summary_ne": "डक्टर सुसको क्रिसमससम्बन्धी यो क्लासिक कथामा आधारित तथा रन् हावर्डद्वारा निर्देशित हिट चलचित्रमा यो जोडीले मुख्य भूमिका खेलेको थियो।"
     }
   ]
 }
