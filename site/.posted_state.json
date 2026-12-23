@@ -1,12 +1,5 @@
 {
   "seen": [
-    "a78fde593cb273fd5cf534ed9e3d200236cc6cece978c2aeed4febe7f4fe17c7",
-    "fa195add782f3a8cf2ca74cb9cab388d5dbf21ec0d23ccdcb57462afa6e48dcc",
-    "48c7efdc301910c1c6ca5ad1e3c5e28357fb6fa6458fe30b8810292b3227db05",
-    "9f6ae4a55c585acec039914039a47d0b17d813561d6f71eac8f3739b681e4050",
-    "66dc23215b40b9960349683ee97b5a8cddf953845a049da383191aefb34925cb",
-    "a8aec6065c8a02ef12621131ac0925cc2026bf5b60d5aa8e9ccd02da72fbc5ce",
-    "5e59d640fe6a18fa79a852827e06b5a41eeaa3d458bcfd5f60a7e5c90e3a46e7",
     "12df6f0558138f69fa3bde691b071f40218759286795d36237f6ae2eedf3813d",
     "d94147f8a27d0d1a53b4abe2075909e6e351886ec5e0f4ea1cd5dfe871ae103b",
     "784a2c972865fe4fffec4ec643cb9da2754a954ed4ad0f893339b869c35f0b9d",
@@ -4999,14 +4992,16 @@
     "6b157c7757c3d78cfa8cb49302e055868462c70c9ad9b7f59ed32583278221ce",
     "c62fa150343d73a309c929672c7ff11b7079a13257bb1d7cfd4256dd2fcea6b1",
     "ad118dc142fcbe4d253e232bdd8909de53f9c81f1c644046be021cd9ded88462",
-    "a08bb94bc525a0a4effa0811fa5a8f062bb499e14794759d3f44119b7dc4422d"
+    "a08bb94bc525a0a4effa0811fa5a8f062bb499e14794759d3f44119b7dc4422d",
+    "7ee3bd59908cbe1c2f3fba8304d230e81df73830e888dd9d3148a0a01d37dbff",
+    "9644d120bb849496a547a6461f997fe802a8e0af444ec38ef3a55358f3dcebb2",
+    "f5d01407dde7a653acbd7835a3ff7aceedfa9f462b471b687266c1540b7c8c30",
+    "d416969aa89fb29e1b4c243a81a79e6b13ef7a9bc5b0eef9080a6c72f6949e8a",
+    "267b3b75d8eeeca8657dc6d2e320bcf8c9be1feee0688fdd0c3f4eb62446bef0",
+    "bb71d7a8ac919f3830d389d3383a60e4b5d70666336e08c59bf76f23561708d9",
+    "4e2aa905b5a6e52412dd25e0073e586856a0b1a787bffba5e4256399f6b34248"
   ],
   "titles": [
-    "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
-    "A mysterious octopus explosion is taking the UK coast by storm – will it last?",
-    "Kathmandu Valley power upgrade works halted amid outage complaints",
-    "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
-    "63 Years Later, the Best 'Peanuts' Sally Line Is Still an Iconic Comic Strip Quote",
     "Controversial park homes fee could be scrapped",
     "Nepal crush Kuwait by 210 runs to end World Cup Qualifier campaign",
     "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
@@ -5301,21 +5296,26 @@
     "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
     "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers",
     "A long-standing myth about giant planets may finally be proved wrong",
-    "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit"
+    "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+    "HoR passes condolence motion over demise of NA member Thakur",
+    "Hollow Knight: Silksong Closes out the Year with a New Free DLC Reveal",
+    "The bitter lesson is still upon us",
+    "U.S. Box Office Crosses $10B For The First Time Since 2019",
+    "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’"
   ],
   "daily": {
     "2026-12-23": {
-      "entertainment": 11,
-      "tech": 11,
-      "nepal": 11,
-      "music": 11,
-      "gaming": 11,
+      "entertainment": 12,
+      "tech": 12,
+      "nepal": 12,
+      "music": 12,
+      "gaming": 12,
       "business": 4,
       "science": 5
     }
   },
   "llm": {
     "date": "2026-12-23",
-    "calls": 110
+    "calls": 111
   }
 }
