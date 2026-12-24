@@ -1,6 +1,5 @@
 {
   "seen": [
-    "47d7d32bc546b2a226c37933a8d5cc2e28cee019a59b825e00061d09ea9f6fde",
     "270928d6aa0945718ddaaefc04979a91fd4b19dfe6df12fc5ca9a707e382e993",
     "93e7fc256c554b850bc6067ab0a6a5e21e8aa6c6daffd9156aa007ff9d68f2ad",
     "8ce18a0257ff6ed2c5d9186865ab7186d23f5c91556489417ac4fbb4c68c53b3",
@@ -4999,10 +4998,10 @@
     "5a8bead9936bce7f1e498f964a899aa6a94ebe182ba8e1e268de53bd4373104f",
     "676a33529e66e691b32715c617f5791495120cd0839267249f52ddd14548b71a",
     "4d062ce02c15841a4a399ec735874c73eed7b5dd5a09c347b46dfaae11a3eee9",
-    "a7a4533951ed46d4dbd6dd15f6f0c5350998f2afc1dfc2ba0437f5ec0fd2bd64"
+    "a7a4533951ed46d4dbd6dd15f6f0c5350998f2afc1dfc2ba0437f5ec0fd2bd64",
+    "22df9d878eef14e7f23eb4fbe095c07e308a9e7f9e3ac882d9be17711f3999ae"
   ],
   "titles": [
-    "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
     "The maker of Sancho seeks revival after fire, debt, and years of losses",
     "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
     "Richard Portnow Dies: ‘The Sopranos’ Actor Was 79",
@@ -5301,7 +5300,8 @@
     "Final rites of peacekeeper Karki performed on Mahakali River bank",
     "5 Perfect ‘Peanuts’ Comics That Capture the Excitement of Christmas Eve",
     "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
-    "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’"
+    "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+    "Tobacco giant Imperial Brands set to leave London in £31bn takeover"
   ],
   "daily": {
     "2026-12-24": {
@@ -5311,12 +5311,12 @@
       "gaming": 11,
       "music": 11,
       "science": 3,
-      "business": 1,
+      "business": 2,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 103
+    "calls": 104
   }
 }
