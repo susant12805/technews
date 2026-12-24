@@ -1,11 +1,5 @@
 {
   "seen": [
-    "204c9deb418e2e039faa4d304983fd76dcee2f0e51d2b1a33cc20121070772a0",
-    "90f085c94c2c60b8e09236c54e614e1ea8ada718f61ba712b8207ee5fdeca02f",
-    "3aaf50128f5011d3821512336e63eccf62209ddc2d04d52d0bd99455c0b15569",
-    "e97f8907cb0cc94ed48bf8739d0dd1c1ed8c4a36106707f3264ee15dcf02603d",
-    "e096870190951bbba6a5b3c979c1da77e799cfcb8e0cd82ef0823b33982296f5",
-    "cee941a3f8c0cddeabc71840fdd587433ce03a003bcdbb982d5bd403db585830",
     "e298c5fdaa780e126332705768d7d8cba3b7ef94c0a184ecda97168364ab6f1e",
     "e734eea94b9ac7f59a0afe07edf97cd3e06123858eaa8f15644c2d8a77c04063",
     "7438a9f64738861025649339e67fbb00770d0c88870e7e09fc0f4c1ddd7c4611",
@@ -4999,14 +4993,15 @@
     "4ebecd6d67dd6df5bec0c3827ed73961b01767292f05b6cb940ab0b840637d36",
     "0885d810cdac2304be6e9d287c7746a37b73f3d29dd6dec4432e0aa0b868ba4a",
     "44a238c09a9fcbdabddad641bc600fd296eda0ffe50779283d2e2e071df5fd83",
-    "594cfca319f9e38eaeb7b20e7644da8576d3503b42cb5c0ffdea1d26fc40241b"
+    "594cfca319f9e38eaeb7b20e7644da8576d3503b42cb5c0ffdea1d26fc40241b",
+    "77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04",
+    "4c6fa2ae4d76686c4de9c3392995d082d7a7c5d35969c076bb6bdf16c4abaaf7",
+    "4b4861cdbc319ee7dda244f0b1d2c74b4d7e1bd79374252973c38681c2488b7f",
+    "bfa078424eca37613954cb7a6e51767b2f01a3e8be7ffb47f94186d7c818ad27",
+    "d9755defa8fd5590addfccfe0e5a3c5a3b8cf7af5a8ac721737802bfde44512d",
+    "8190285eefd4a058844904dc0e1102ede4bc9cc5a55a97969c6775ebf321e876"
   ],
   "titles": [
-    "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-    "Google Antigravity on Android and iOS",
-    "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-    "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-    "Darkness shouldn’t be something we have to journey to find",
     "NASA Looks Ahead to Moon Base Mission Control",
     "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
     "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -5301,15 +5296,20 @@
     "PM Shah extends greetings on Yamari Punhi and Jyapu Diwas",
     "A sonnet for another machine",
     "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
-    "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’"
+    "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
+    "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "Dubai–Pokhara–Dubai flights serve more than 20,800 passengers in three months",
+    "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+    "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
+    "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 6,
-      "tech": 6,
-      "nepal": 6,
-      "gaming": 6,
-      "music": 6,
+      "entertainment": 7,
+      "tech": 7,
+      "nepal": 7,
+      "gaming": 7,
+      "music": 7,
       "science": 1,
       "business": 1,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 60
+    "calls": 61
   }
 }
