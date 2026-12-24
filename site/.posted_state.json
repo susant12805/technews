@@ -1,11 +1,5 @@
 {
   "seen": [
-    "b4ed00c0f4f9254098f165225884ca1d99bdaacd715d29e51047a24b9fcade9b",
-    "9322a191d0570c60b598abe16814f468aa2ac42f78e77a694980f406f26b1676",
-    "1aa0712a85eb8ebd2722cb967a3e31a749011a14a27233786d14c86b0a3939c5",
-    "5647c3e1c8214a221c3f1e2a1fc195b5735186f2218e3dd402e30c4dbf5a2d76",
-    "0eef94f89e043963aeb6e997d7ac160eab8ca2de019344500073d45c36e80140",
-    "b1882fc0b0876a92e41213bbbd22d41ad39fc3fd7b8ba365892800c45ee3e0f7",
     "75fc6738a2eedbc005eacfe1105fc59fc8a808a6e8ecd97f1ffcc2909b2d3afd",
     "dc005813ba03a4aac0512250f37f7328540e7f63a89b8bd52fa44cfdb10e0275",
     "72a58f12adc40210ca84c9e6a8e2002c014040e2c77a0434843885270f6a1c65",
@@ -4999,13 +4993,15 @@
     "abb76af518b8a46fdc2ab68f78f0313ca10d8d91292cd4f64722d0d3e4a86be6",
     "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
     "84126dd3ddb2595a272cc8b5063180a3fd527aec0e23af4571306e52953d0a30",
-    "770c8353918bf53bc9c47d02445a0e6354108c594380f44c61b0d2be8bcfd74d"
+    "770c8353918bf53bc9c47d02445a0e6354108c594380f44c61b0d2be8bcfd74d",
+    "c0ab69096ab776de4c74cd2c2b30c539859386e349a457b9ea58fa8e570bfea3",
+    "bbde43714a496ffc70fb5c01ae6953e16a521d59cb3361324e6b81331444ed81",
+    "036459d47f77b27e19f45882f0314a38063873a78ee9b896d9bec60059fce368",
+    "82d3a79dd2bc06d71683d8724f006a26728d55138a30d75899a0f735e5db492d",
+    "0a6462a92c24d7eb4c16880b883bbc93dd5356c0aeec959b46f5ff6ff72e710f",
+    "cf247cefcb53cb01e24caf0488defac8f34326b12a739994bef78ce9b8d3aef6"
   ],
   "titles": [
-    "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
-    "Nepal Bar Association marks 71st Foundation Day today",
-    "Britney Spears Defends Justin Timberlake & Calls Out Anyone ‘Trying to Make Us Go Head-to-Head’ After His Docuseries",
-    "Nvidia scandal propels Congress to crack down on chip exports",
     "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
     "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
     "Siddhartha Highway to remain closed for seven hours from today",
@@ -5301,14 +5297,18 @@
     "We finally know which neurons trigger the release of breast milk",
     "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
     "Jensen Huang says Nvidia will now be a frontier AI model company",
-    "Robert Bell, Co-Founder of The Blue Nile, Dies at 74"
+    "Robert Bell, Co-Founder of The Blue Nile, Dies at 74",
+    "KMC releases video on Yamari Punhi to promote Nepal Bhasa and Newar culture",
+    "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "Russell Brand’s Production Company Threatened With Closure",
+    "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 12,
-      "tech": 12,
-      "nepal": 12,
-      "gaming": 12,
+      "entertainment": 13,
+      "tech": 13,
+      "nepal": 13,
+      "gaming": 13,
       "music": 12,
       "science": 4,
       "business": 2,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 120
+    "calls": 121
   }
 }
