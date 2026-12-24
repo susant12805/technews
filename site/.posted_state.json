@@ -1,6 +1,5 @@
 {
   "seen": [
-    "a604895a6a321db4d3b367d10e7ed5c4a75fa061d882daea6673809edc28a3e7",
     "0d454b8be7a2fbfddf69fae42ab1fc1528e0376596c5fbe9031ece34fb8d3c64",
     "ea7f859aaf7e6ccb73c682b041c540070e80eecf7ea6e3df2b131356f3db0b44",
     "4020c0287527fd75849636715e33d2270be52337e87946be10a02830abb2010a",
@@ -4999,7 +4998,8 @@
     "32abb23dfc973438dbd6dadcfe800c92fe32f25cd6d49dc673512d6dc86b10cf",
     "3a72219d3dbc15acd3c950e27752b7f83004cc38400ba0c2f2de0d509580ea0e",
     "484ca9641d5917c4db1b84f4ccd41629c2aa6950d61786f339881bfd2a4181ab",
-    "a1a7318d99812a4f756fdda2c42de1e57beb536334c8c4b47ffc1ea6b2415f3a"
+    "a1a7318d99812a4f756fdda2c42de1e57beb536334c8c4b47ffc1ea6b2415f3a",
+    "3061ea029290441a77d36c1c8fc1509b64997c7a7d43664464078bc52087ca43"
   ],
   "titles": [
     "Claude won't finish an XSS audit on my own website without “Defense Access”",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 162
+    "calls": 163
   }
 }
