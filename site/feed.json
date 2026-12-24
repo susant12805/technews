@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T14:40:52.040020+00:00",
+  "updated": "2026-12-24T15:05:35.094741+00:00",
   "posts": [
+    {
+      "id": "57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
+      "created_at": "2026-12-24T15:05:35.094741+00:00",
+      "category": "science",
+      "headline": "Spacecraft observes Earth to learn how to detect exoplanet oceans",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
+      "source_title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "68ef2e0e42b4a54891d54a8106b9039ae28e7335adb13b7aaf00963563b4e29b",
       "created_at": "2026-12-24T14:40:52.040020+00:00",
@@ -2439,22 +2453,6 @@
       "hot_since": "2026-12-23T09:50:30.159235+00:00",
       "headline_ne": "सिरियामा मारिएका नेपाली शान्ति सेनाका शव नेपाल आइपुगे",
       "summary_ne": "काठमाडौं: सिरियामा इजरायली आक्रमणमा परेर ज्यान गुमाएका नेपाली शान्ति सेनाका शवहरू नेपाल ल्याइएको छ। प्रधानमन्त्री बालेन्द्र शाह, परराष्ट्रमन्त्री शिशिर खनाल, प्रधानसेनापति अशोक राज सिग्देललगायतका अधिकारीहरूले ती मृतकम्रति अन्तिम श्रद्धाञ्जली अर्पण गरेका छन्।"
-    },
-    {
-      "id": "53a53eceab71dc224a37ef790c5b06263be216dbaf2c090135662a4a154c06c6",
-      "created_at": "2026-12-23T08:40:33.569456+00:00",
-      "category": "gaming",
-      "headline": "The US Government Is Officially Suing Roblox",
-      "summary": "The FTC is suing Roblox over failing to protect children and teens from predators on the service, and deceiving parents about safety.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/millions-of-immersive-experiences-on-roblox-2.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=53a53eceab71dc224a37ef790c5b06263be216dbaf2c090135662a4a154c06c6",
-      "source_title": "The US Government Is Officially Suing Roblox",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अमेरिकी सरकारले रोब्लक्सविरुद्ध औपचारिक रूपमा मुद्दा दायर गर्यो",
-      "summary_ne": "बालबालिका तथा किशोरकिशोरीहरूलाई अनलाइन यौन दुर्व्यवहारबाट जोगाउन असफल भएको र सुरक्षासम्बन्धी विषयमा अभिभावकहरूलाई भ्रमित पारेको आरोपमा संघीय व्यापार आयोग (FTC) ले रोब्लक्सविरुद्ध मुद्दा दायर गरेको छ।"
     }
   ]
 }
