@@ -1,10 +1,5 @@
 {
   "seen": [
-    "66eaaaf375e27a3028408b2ebf56461f16868fb29c7dcf767172b5e97ebf43c9",
-    "03802dbbb1e29f283add73658636da6de7b277e309498c9ebac85a82f21a131d",
-    "e8ff56753cbd75d9c33b8ce2769d249f9db0cfa0271ea84af387dd5d3c635e37",
-    "3cdb1431ec31461b1802cf5a500786f9846821a63033dd1690ac8892f2d6fdbf",
-    "4ba33c2cfd6dfb7a69c3538b914bb756623794a6034d7cb6fb8b18ebd2fce840",
     "3ed9ffaa78e9582babab26c0322b8ffae4a0b6d85fd0ad01aef4825fbce0fdea",
     "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93",
     "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
@@ -4999,14 +4994,14 @@
     "d1ae67130d7ce6a19c1dfdc3e1786d80810dd4c0a47e1593e2f07fd8c10c89d6",
     "c3cd5f037bf5a503720c4f0102141b18665fb1ad1a959532875597fc5d882aa9",
     "e0d133f45da76850f2111dde8d290863c9bec906386b0c90869eaf44a48a4ee5",
-    "8b29a8cb9400fba08d1285b7db576742efbb3a3246e541b7a44d47b1954c0ffe"
+    "8b29a8cb9400fba08d1285b7db576742efbb3a3246e541b7a44d47b1954c0ffe",
+    "a729b834d45f1de296d9e50b3da53764a99325afd85841dc34ac460632e358a7",
+    "177aeaf039abe794f0eebca42e16aa744ba08d4e516d35ee5744afbb2d6612eb",
+    "eb2ef099108f6ecacc644f0e94f5ba0b434cceef4dc84223b3d64ff48ef12627",
+    "5bdd4a7b3a6a17aead300edc48b50047c96392212bb845a87bdf7a4c492baa1a",
+    "60fc596badc8a40c653ae3d96b45529e20e84c0037d068d0fadc4a1620f28860"
   ],
   "titles": [
-    "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-    "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-    "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-    "Mystery MERS cases in China prompt concern over how it is spreading",
-    "Marvel Boss Kevin Feige Admits the ‘Interconnectivity of Our Movies’ Is ‘Our Gift and Our Curse’ as MCU Reset and Film Ideas Mapped Out Through 2042",
     "Two killed, including driver, in EV accident in Siraha",
     "Top 2026 Music Lawsuits, Doechii’s Gotye Response, Prince Estate Battle & More Legal News",
     "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
@@ -5301,22 +5296,24 @@
     "15 Ordinances presented in HoR",
     "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
     "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "US-China trade truce extended by six months, Bessent says"
+    "US-China trade truce extended by six months, Bessent says",
+    "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
+    "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "Newar community celebrating Yomari Punhi today",
+    "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
+    "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)"
   ],
   "daily": {
-    "2026-12-23": {
-      "entertainment": 20,
-      "tech": 20,
-      "nepal": 20,
-      "music": 20,
-      "gaming": 20,
-      "business": 6,
-      "science": 10,
-      "ai": 5
+    "2026-12-24": {
+      "entertainment": 1,
+      "tech": 1,
+      "nepal": 1,
+      "gaming": 1,
+      "music": 1
     }
   },
   "llm": {
-    "date": "2026-12-23",
-    "calls": 200
+    "date": "2026-12-24",
+    "calls": 8
   }
 }
