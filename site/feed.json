@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-24T14:00:44.482091+00:00",
+  "updated": "2026-12-24T14:30:41.629406+00:00",
   "posts": [
+    {
+      "id": "cd3ab7a2324ceb2c0fff691a000196a4956cca057467ecb50451cfb8624f7738",
+      "created_at": "2026-12-24T14:30:41.629406+00:00",
+      "category": "tech",
+      "headline": "Dutch court orders Meta to halt smart glasses sales",
+      "summary": "A court in the Netherlands has ordered Meta to stop selling its smart glasses within the country. The ruling was reported via Hacker News, citing a Reuters source.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cd3ab7a2324ceb2c0fff691a000196a4956cca057467ecb50451cfb8624f7738",
+      "headline_ne": "डच अदालतले मेटालाई स्मार्ट चस्माको बिक्री रोक्न आदेश दियो",
+      "summary_ne": "नेदरल्याण्ड्सको एक अदालतले मेटालाई देश भित्र आफ्नो स्मार्ट चस्माको बिक्री रोक्न आदेश दिएको छ। रोयटर्सको स्रोतलाई उद्धृत गर्दै ह्याकर न्युजमार्फत यो समाचार बाहिर आएको हो।",
+      "source_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "trend": 10,
+      "hot": true,
+      "hot_since": "2026-12-24T14:30:41.629406+00:00"
+    },
     {
       "id": "f13ff7154f03fc61eab0180e6692ffdd2bcc37635ecefd258bc3ddfe2e170993",
       "created_at": "2026-12-24T14:00:44.482091+00:00",
@@ -2440,22 +2457,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-23T08:40:33.514179+00:00"
-    },
-    {
-      "id": "b8179f00adadd715e7ecf53a69ea49c89e0439d191182831aae1f380efbe1824",
-      "created_at": "2026-12-23T08:01:06.779832+00:00",
-      "category": "science",
-      "headline": "Batteries will soon be providing much of the power you use at home",
-      "summary": "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322656838.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b8179f00adadd715e7ecf53a69ea49c89e0439d191182831aae1f380efbe1824",
-      "source_title": "Batteries will soon be providing much of the power you use at home",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "तपाईंको घरमा प्रयोग हुने अधिकांश बिजुली चाँडै नै ब्याट्रीबाट उपलब्ध हुनेछ",
-      "summary_ne": "विशਾਲ मात्रामा ब्याट्री भण्डारणले पावर ग्रिडहरूलाई सन्तुलनमा राख्न र पछि प्रयोगका लागि अतिरिक्त नवीकरणीय ऊर्जा सञ्चय गर्न मद्दत गरिरहेको छ, र आगामी दशकमा विश्वव्यापी क्षमता १० गुणा बढ्नेछ।"
     }
   ]
 }

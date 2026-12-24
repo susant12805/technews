@@ -1,6 +1,5 @@
 {
   "seen": [
-    "d255e3d8147a148f77ec88c5035aa63fcdc90ca272f3b31f02bde9119a671884",
     "e66f11fb39aa312636678a108397f75ff113a1cf67f090900638f48192f7397b",
     "36c88e35514eec2511c7f1a131d96545a6498f1432b095e00b2ef555ae11fbb5",
     "36eb103e08f0e90d9f779316b48d110a44a0f9b2dd77a49bf36a9f908bc7da37",
@@ -4999,10 +4998,10 @@
     "f308857d0b772a802149da37923f855bbab51254c6ce7ecde5a7ea54662cf815",
     "f13ff7154f03fc61eab0180e6692ffdd2bcc37635ecefd258bc3ddfe2e170993",
     "0ca0daa54236f4f2fd38a910af815cec16b53b5ff0f191ad82f5b98d4ab56c15",
-    "6721da36377927f91f27a2eed5e809fed9d2b1f65fd42840b7452630457f9637"
+    "6721da36377927f91f27a2eed5e809fed9d2b1f65fd42840b7452630457f9637",
+    "cd3ab7a2324ceb2c0fff691a000196a4956cca057467ecb50451cfb8624f7738"
   ],
   "titles": [
-    "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
     "Siddhartha Highway to remain closed for seven hours from today",
     "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
     "The Best Home Saunas To Turn Your Home Into a Relaxing Spa",
@@ -5301,12 +5300,13 @@
     "Meta employees knew AI answers might ‘drive traffic away from publishers’",
     "Russell Brand’s Production Company Threatened With Closure",
     "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece",
-    "Giant airship company goes into administration"
+    "Giant airship company goes into administration",
+    "Dutch court orders Meta to halt sales of smart glasses in the Netherlands"
   ],
   "daily": {
     "2026-12-24": {
       "entertainment": 13,
-      "tech": 13,
+      "tech": 14,
       "nepal": 13,
       "gaming": 13,
       "music": 12,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 129
+    "calls": 130
   }
 }
