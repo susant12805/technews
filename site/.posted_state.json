@@ -1,6 +1,5 @@
 {
   "seen": [
-    "51f17c9e819cda79834515d0567529e2c016d691d247208eecd2518589a6e759",
     "2b02c0a5b70fda38f0c177ea54cec1f6c2f8afdf3487520ef3232a0f3dec44ea",
     "854ff28b59ce9c279318f17b23fc6e927dcf003ed3ccfd059f79f731e0aa56af",
     "71ee7fd86e1a9da894c5908f769d3b7ac8e940c4457ee1a4e0b40c05605cf668",
@@ -4999,7 +4998,8 @@
     "364cb7881b887623059ef461128064e416258c08f3a57dccfdc04c9c59aaf8ec",
     "16cf5c3a07a6c87fabb7bbd69aeee6cd074174ba926511bb9cf0a5708c686521",
     "1980cca89c9794fa08f237c6155f3e526be72fb1f02e7d0f01168f69f78d841b",
-    "b17fe1afa13ed72718becf5fddb0bee9c5ed1e8aafdcc4a5916f39b4a3e00f69"
+    "b17fe1afa13ed72718becf5fddb0bee9c5ed1e8aafdcc4a5916f39b4a3e00f69",
+    "3363f1e36eb0b52c1805399189ad2721a30883a2149d4828cc1923c668a9aed7"
   ],
   "titles": [
     "Skydance Legal Chief Makan Delrahim Unveils Senior Leadership Team",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 47
+    "calls": 48
   }
 }
