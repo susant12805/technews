@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0d454b8be7a2fbfddf69fae42ab1fc1528e0376596c5fbe9031ece34fb8d3c64",
-    "ea7f859aaf7e6ccb73c682b041c540070e80eecf7ea6e3df2b131356f3db0b44",
-    "4020c0287527fd75849636715e33d2270be52337e87946be10a02830abb2010a",
     "17ab762aa846b0c7e0bcc6136f568a0d05b192fe472ae2bae06860a10e6b14b2",
     "323529b1006e6a78187d4a7cbf4ff2873f2a0178a545224615b16f16beba33fe",
     "9679d78fb57713debc0dd6909417fdb957333264c2c1178973cd6ed1ae04b944",
@@ -4999,10 +4996,12 @@
     "3a72219d3dbc15acd3c950e27752b7f83004cc38400ba0c2f2de0d509580ea0e",
     "484ca9641d5917c4db1b84f4ccd41629c2aa6950d61786f339881bfd2a4181ab",
     "a1a7318d99812a4f756fdda2c42de1e57beb536334c8c4b47ffc1ea6b2415f3a",
-    "3061ea029290441a77d36c1c8fc1509b64997c7a7d43664464078bc52087ca43"
+    "3061ea029290441a77d36c1c8fc1509b64997c7a7d43664464078bc52087ca43",
+    "c9ac2cc8c5841715676da5e6367414760af3e44c8c080d91c461f1bc7e165a02",
+    "de8b1ed54f509748d66167c67308e8dab6f8086875378deb6837659c762af608",
+    "de8b1ed54f509748d66167c67308e8dab6f8086875378deb6837659c762af608"
   ],
   "titles": [
-    "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
     "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
     "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
@@ -5301,7 +5300,8 @@
     "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
     "Shah, Modi discuss Nepal-India ties in telephone conversation",
     "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "When HBO's New Harry Potter Series Officially Arrives on Christmas Day"
+    "When HBO's New Harry Potter Series Officially Arrives on Christmas Day",
+    "Celebrate nature's wild and wacky creatures with Animal Oddballs"
   ],
   "daily": {
     "2026-12-24": {
@@ -5310,13 +5310,13 @@
       "nepal": 17,
       "gaming": 17,
       "music": 17,
-      "science": 5,
+      "science": 6,
       "business": 3,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 165
+    "calls": 166
   }
 }
