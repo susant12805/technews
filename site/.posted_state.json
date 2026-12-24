@@ -1,6 +1,5 @@
 {
   "seen": [
-    "76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf",
     "0869afbaee90b47b97adb72c77746e0f1ba29b1bd6fc1f2cc67fa439c745e596",
     "2b0dfa0ba9a2a72b36eae44c537766a9009065a82d9a7d2e5a7d02ec253d5fc7",
     "b48d8634b120968ebcf4ebc44132601535d6834b732bacb6e51ecf606689a754",
@@ -4999,10 +4998,10 @@
     "026b3a66bf08af188985d983216973e85d47f34d1d7682df7ff917c6951f4ccc",
     "50a82079c6172b6b9b81c602a94eed265d7acde86c31efd1d6984d7c6cb0ff35",
     "d2f3cf53aace154cf424a9f87dcc6c990f651c58cd0718ddd97046e2687e4dce",
-    "0aff7c05c902dc0d0afd73013e0cc8d6b05b7a36a9d10786c370d620dcf31d58"
+    "0aff7c05c902dc0d0afd73013e0cc8d6b05b7a36a9d10786c370d620dcf31d58",
+    "f316dda5f9c36a5ec7af0a7c0b6ece93f865ab059d235914cabd3962e6e79f0e"
   ],
   "titles": [
-    "Opus 5.6 can't write a tokenizer",
     "20th Chitwan Elephant and Tourism Festival to begin Saturday",
     "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
     "US passes bill to ban prediction market bets on death and war",
@@ -5301,12 +5300,13 @@
     "The night sky is not your server farm",
     "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
     "National Jyapu Day to strengthen cultural identity and national unity: President Paudel",
-    "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason"
+    "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason",
+    "Meta ordered to stop selling smart glasses in the Netherlands"
   ],
   "daily": {
     "2026-12-24": {
       "entertainment": 12,
-      "tech": 9,
+      "tech": 10,
       "nepal": 12,
       "gaming": 12,
       "music": 11,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 113
+    "calls": 114
   }
 }
