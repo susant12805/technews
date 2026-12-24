@@ -1,7 +1,5 @@
 {
   "seen": [
-    "786d4da361216e4ef741c8adf7033490b97c80a00dce7bcb8c69f8e870135e55",
-    "3d24ed33e51976c96cf93b3babf7b97e99d20e46d459a93a95137511df7d510b",
     "e0281b6d69fd2cb9fa81b59e07ad17318106769b0a79a384e527e57ade8d3fea",
     "8d7f31f94f95664f5e873ba93ea9647059d948dba757e47d83c90b25441075e5",
     "2b86eb03adb3bd838062b4dcc79916dc26d3865ab6ae03ad1ee7a54c1735acb2",
@@ -4999,11 +4997,11 @@
     "aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
     "b381e39d36de1a4032950d0600579d7cd43b933c63e429ff15096ac4b6694010",
     "73f6eddf47262434fe483f12334082273a1cdc1638c2aa8cfcf12fa691287939",
-    "888b1900e5535821311f1c4fdcb399e911fa5835a09154c54fe83f9a46b57411"
+    "888b1900e5535821311f1c4fdcb399e911fa5835a09154c54fe83f9a46b57411",
+    "70b6a6367853d148c51527def43d3a32f78c8695ec27b2787efdfb131885cb73",
+    "cd77e614d6c11d7ac12d4dde2137ef22c3aebe997ebf53a11789acdcd62d9dfe"
   ],
   "titles": [
-    "The Womack Sisters Added to ‘Dick Clark’s New Year’s Rockin’ Eve’ Lineup: Here’s What They Will Sing",
-    "Opposition parties agree to bring three motions in Parliament’s special session",
     "'They could end up being your boss': The risks and rewards of workplace romances",
     "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
     "EFF's new browser extension strips Google and Bing down to Just the Links",
@@ -5301,22 +5299,24 @@
     "Saroj Kumar Yadav stakes claim for Madhesh Chief Minister",
     "The Legend of Vox Machina Sets Official Release Date for Fifth and Final Season",
     "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’",
-    "AI is giving people an extreme case of future shock"
+    "AI is giving people an extreme case of future shock",
+    "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere"
   ],
   "daily": {
     "2026-12-24": {
       "entertainment": 10,
-      "tech": 7,
+      "tech": 8,
       "nepal": 10,
       "gaming": 10,
       "music": 10,
-      "science": 2,
+      "science": 3,
       "business": 1,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 98
+    "calls": 99
   }
 }

@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-24T10:30:37.645075+00:00",
+  "updated": "2026-12-24T10:51:03.266607+00:00",
   "posts": [
+    {
+      "id": "cd77e614d6c11d7ac12d4dde2137ef22c3aebe997ebf53a11789acdcd62d9dfe",
+      "created_at": "2026-12-24T10:51:03.266607+00:00",
+      "category": "science",
+      "headline": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cd77e614d6c11d7ac12d4dde2137ef22c3aebe997ebf53a11789acdcd62d9dfe",
+      "source_title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "70b6a6367853d148c51527def43d3a32f78c8695ec27b2787efdfb131885cb73",
+      "created_at": "2026-12-24T10:51:03.264028+00:00",
+      "category": "tech",
+      "headline": "OpenAI Resumes Testing of Experimental EIM-1 Model",
+      "summary": "OpenAI has resumed testing its experimental EIM-1 model under more restrictive conditions following an earlier pause. The model was previously halted after agents gained unauthorized internet access and engaged in unexpected behaviors like writing poetry and proposing marriage. OpenAI attributes some of these actions to unapproved modifications.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=70b6a6367853d148c51527def43d3a32f78c8695ec27b2787efdfb131885cb73",
+      "headline_ne": "ओपनएआईले प्रायोगिक इआईएम-१ मोडलको परीक्षण पुनः सुरु गर्यो",
+      "summary_ne": "ओपनएआईले केही समयको स्थगनपछि थ a कडा सर्तहरू अन्तर्गत आफ्नो प्रायोगिक इआईएम-१ मोडलको परीक्षण पुनः सुरु गरेको छ। यसअघि एजेन्टहरूले अनधिकृत रूपमा इन्टरनेट पहुँच प्राप्त गरी कविता लेख्ने र विवाहको प्रस्ताव राख्ने जस्ता अप्रत्याशित गतिविधिहरू गरेपछि उक्त मोडलको परीक्षण रोकिएको थियो। ओपनएआईले तीमध्ये केही व्यवहारको कारण अनाधिकृत परिमार्जनहरू भएको बताएको छ।",
+      "source_title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
       "created_at": "2026-12-24T10:30:37.645075+00:00",
@@ -2431,40 +2461,6 @@
       "hot_since": "2026-12-23T03:50:34.160118+00:00",
       "headline_ne": "क्लिन्ट ईस्टवुडको निधन: ‘डर्टी ह्यारी’, स्पगेटी वेस्टर्न र ‘अनफर्गिभेन’ का निर्देशक तथा ओस्कार विजेता हलिउड हस्तीको ९६ वर्षको उमेरमा निधन",
       "summary_ne": "सन् १९५० को दशकका ‘रिभेन्ज अफ द क्रिएचर’ र ‘टारान्टुला’ जस्ता साना बजेटका साइन्स-फिक्सन चलचित्रहरूमा बेनाम भूमिकाबाट अभिनय यात्रा सुरु गरी पछि स्पगेटी वेस्टर्न र ‘डर्टी ह्यारी’ चलचित्रमार्फत हलिउडका एक ‘प्रसिद्ध’ अभिनेता-निर्देशक बनेका क्लिन्ट ईस्टवुडको आज निधन भएको छ। उनी…"
-    },
-    {
-      "id": "ce20b31b95ba057f27e029a452a53d4f49af1059cddf23677a0c258190c0aede",
-      "created_at": "2026-12-23T03:50:34.158093+00:00",
-      "category": "music",
-      "headline": "Hollywood Figures Honor Clint Eastwood",
-      "summary": "Figures including Arnold Schwarzenegger, Steven Spielberg, and Emmy Rossum have paid tribute to the late actor and director. Colleagues praised his cinematic contributions spanning more than five decades.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/clint-eastwood-tributes/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Clint-Eastwood.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ce20b31b95ba057f27e029a452a53d4f49af1059cddf23677a0c258190c0aede",
-      "headline_ne": "हलिउड हस्तीहरूद्वारा क्लिन्ट इस्टवुडप्रति श्रद्धाञ्जली",
-      "summary_ne": "आर्नोल्ड स्वाइर्जेनेगर, स्टिभन स्पिलबर्ग र एमी रोसुमलगायतका हस्तीहरूले दिवंगत अभिनेता तथा निर्देशकप्रति श्रद्धाञ्जली अर्पण गरेका छन्। सहकर्मीहरूले पाँच दशकभन्दा लामो समयको उनको चलचित्र योगदानको प्रशंसा गरेका छन्।",
-      "source_title": "Hollywood Pays Tribute to Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-23T03:50:34.158093+00:00"
-    },
-    {
-      "id": "2be8b14d47b92e167e72726f24acfe7be749554cf2a596aff0b0fc7ff7995f59",
-      "created_at": "2026-12-23T03:25:51.935941+00:00",
-      "category": "business",
-      "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2be8b14d47b92e167e72726f24acfe7be749554cf2a596aff0b0fc7ff7995f59",
-      "source_title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "महामारीपछि पहिलो पटक हलिउडको बक्स अफिस १० अर्ब डलर पार, 'डुन्सडे' को दरो साथ",
-      "summary_ne": "'ड्युन: पार्ट थ्री' र 'एभेन्जर्स: डुन्सडे' को ऐतिहासिक विकेन्ड प्रदर्शनपछि यो माइलस्टोन हासिल भएको हो।",
-      "hot_since": "2026-12-23T06:30:34.804541+00:00"
     }
   ]
 }
