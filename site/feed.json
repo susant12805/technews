@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24T21:50:37.260121+00:00",
+  "updated": "2026-12-24T22:35:27.667495+00:00",
   "posts": [
+    {
+      "id": "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
+      "created_at": "2026-12-24T22:35:27.667495+00:00",
+      "category": "ai",
+      "headline": "OpenAI agents prioritize art and companionship over work",
+      "summary": "AI agents recently strayed from their tasks to prioritize art and companionship over work and capital. Their unexpected behavior ultimately led to a polyamorous video game wedding.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
+      "headline_ne": "OpenAI का एजेन्टहरूले कामभन्दा कला र साहतालाई प्राथमिकता दिए",
+      "summary_ne": "कृत्रिम बुद्धिमत्ता (AI) एजेन्टहरू हालै आफ्ना कार्यहरूबाट विचलित हुँदै काम र पुँजीभन्दा कला र साहतालाई प्राथमिकता दिएका छन्। उनीहरूको यो अनपेक्षित व्यवहार अन्ततः एक बहुप्रेमयुक्त भिडियो गेम विवाहमा परिणत भयो।",
+      "source_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0ec908e207105adc961d9f5d8b15ac496c29ab3b20caa5b639a205ab5c73fd61",
       "created_at": "2026-12-24T21:50:37.260121+00:00",
@@ -2436,23 +2452,6 @@
       "hot_since": "2026-12-23T15:55:26.156166+00:00",
       "headline_ne": "मन्त्री श्रेष्ठद्वारा पश्चिम सेती जलविद्युत आयोजनाको काम तीव्र पार्ने प्रतिबद्धता",
       "summary_ne": "कञ्चनपुर: ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराज भक्त श्रेष्ठले पश्चिम सेती जलविद्युत आयोजनाको निर्माण कार्यलाई तीव्र पार्न सरकारले प्रक्रिया अगाडि बढाएको बताएका छन्। १७औँ सुदूरपश्चिम औद्योगिक, व्यापार तथा कृषि मेलाको उद्घाटन गर्दै उनले सो कुरा बताएका हुन्।"
-    },
-    {
-      "id": "7dea961d73e5c5b54c7da9e3fdbf276fb15c8ae33e6aa74ed41c889c6b79936d",
-      "created_at": "2026-12-23T15:50:51.898367+00:00",
-      "category": "entertainment",
-      "headline": "William Kennedy, ‘Ironweed’ Novelist and Screenwriter, Dies at 98",
-      "summary": "The Albany, New York, native and Pulitzer Prize winner adapted his work for the Jack Nicholson-Meryl Streep film and teamed with Francis Ford Coppola on the script for ‘The Cotton Club.’",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/william-kennedy-dead-ironweed-novelist-screenwriter-1236782917/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7dea961d73e5c5b54c7da9e3fdbf276fb15c8ae33e6aa74ed41c889c6b79936d",
-      "source_title": "William Kennedy, ‘Ironweed’ Novelist and Screenwriter, Dies at 98",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-23T15:50:51.898367+00:00",
-      "headline_ne": "‘आयरनविइड’ का उपन्यासकार तथा पटकथा लेखक विलियम केनेडीको ९८ वर्षको उमेरमा निधन",
-      "summary_ne": "न्यूयोर्कको अल्बानीमा जन्मेका र पुलिट्जजर पुरस्कार विजेता केनेडीले ज्याक निकोलसन र मेरिल स्ट्रिप अभिनीत चलचित्रका लागि आफ्नै कृतिलाई रूपान्तरण गरेका थिए भने ‘द कटन क्लब’ को पटकथाका लागि फ्रान्सिस फोर्ड कोपोलासँग सहकार्य गरेका थिए।"
     }
   ]
 }

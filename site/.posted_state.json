@@ -1,7 +1,5 @@
 {
   "seen": [
-    "fa9f19e0953736eef10237324ee8bcbc5a2ce8dd96b63e29208018e7621cbdba",
-    "cdea6b24b4266b22a1c7419e66f249a49205c9cb6ee660f2bbdb841056a128e0",
     "00436a8cd3bc09cdeb9b7f867e8211e4e6d4db8c5522590fc48c0570d61a4e76",
     "c4964e71ba51f6f5c6be3e4ef978d6c7dab71a214a3edca49d52bee33a52561e",
     "372e97b469ff151ced088fa6179e681f167336922461a39801ca74a7155a43ee",
@@ -4999,10 +4997,11 @@
     "66e8709dd366eea24341986983fff0c84829888ca1380abb6bb12706d9757ebb",
     "6aa558490581e7b78052028f40f56a7c2641fa3bfb17ae6cbf4671aa7ed8da05",
     "5802dd33538fed18a236ca3b1d3e467410a109bf95b2a210bd9b9627cdd88edd",
-    "73936776fa4d185e0c95b25759171639376d616d36ba475a1d64a2057ae039ee"
+    "73936776fa4d185e0c95b25759171639376d616d36ba475a1d64a2057ae039ee",
+    "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
+    "a74e605fef707a459b6648b4ebb1c86d205487870fd07215ac2909e9321f4aba"
   ],
   "titles": [
-    "Rumours of AI data centres in Manang, Mustang: PMO",
     "Ask HN: Where did you move to from Claude Code",
     "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
     "Alibaba’s Youku To Launch Animated Series ‘The Crow’ Globally; Unveils First Trailer",
@@ -5301,7 +5300,8 @@
     "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
     "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
     "10 Must-Play Co-Op Games for People With Real-Life Schedules",
-    "Janamat Party backs sugarcane farmers’ protest in Madhesh"
+    "Janamat Party backs sugarcane farmers’ protest in Madhesh",
+    "In defense of OpenAI’s anti-capitalist poet AI agents"
   ],
   "daily": {
     "2026-12-24": {
@@ -5312,11 +5312,11 @@
       "music": 20,
       "science": 6,
       "business": 4,
-      "ai": 4
+      "ai": 5
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 196
+    "calls": 197
   }
 }
