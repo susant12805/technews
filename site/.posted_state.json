@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3badb293d8c3362db480502b69085c043ca6b332d42f5f54894f5db42450c5cc",
     "00af1e49dbde737f58bb9c6439042d4675cab3d4a37420ca279b7bc7a715d04e",
     "678ecfbded55851f8180882c24923a643c15cc7a6c1793548f13530e853b7452",
     "3303854a7ca56bea77dfa5fbc46cb9ef7fc57c9a94f25331d575c840141a8c2b",
@@ -4999,10 +4998,10 @@
     "3065f6a6fc873ce97bb4151ae929efb01fe4f4d33e94cdbc69a790ba2c5641dc",
     "a7228715654b74aeb161d89fb80586182cae5f4a7ece2c5e6e33777868ba9abb",
     "8d6d62fc6fdb3a8b783adb14ee8055810704810939f9cc96cca341a39fc9f83e",
-    "c449dd0eaf7c3c5e6c8aee066f8073ed1334397af559afd384a4ed7df123cc1d"
+    "c449dd0eaf7c3c5e6c8aee066f8073ed1334397af559afd384a4ed7df123cc1d",
+    "7d4a715e87ef99d0d05d8d671985096778cad43a54bf7a605b1817206f95c239"
   ],
   "titles": [
-    "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
     "Police Headquarter forms five-member panel to investigate woman’s death in custody",
     "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
     "Mike Patton Mourns Sudden Passing of Former NHL Goalie Antti Niemi",
@@ -5301,7 +5300,8 @@
     "Eight arrested for harassing tourists in Thamel",
     "Do This One Important Thing Before Gifting A Video Game Console On Christmas",
     "Shane MacGowan: The Drunk Poet Who Saved Christmas",
-    "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet"
+    "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
+    "Why tech made us feel insane this year"
   ],
   "daily": {
     "2026-12-24": {
@@ -5312,11 +5312,11 @@
       "music": 15,
       "science": 5,
       "business": 3,
-      "ai": 3
+      "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 142
+    "calls": 143
   }
 }
