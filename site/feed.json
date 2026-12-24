@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-24T16:05:29.802217+00:00",
+  "updated": "2026-12-24T16:20:33.460242+00:00",
   "posts": [
+    {
+      "id": "fd1d71762ddf5bd10c87781c26217767ee87d955e37ab8609c561f38a07282a7",
+      "created_at": "2026-12-24T16:20:33.460242+00:00",
+      "category": "tech",
+      "headline": "OpenAI bans composing music in Codex",
+      "summary": "OpenAI has prohibited the composition of music within its Codex tool. The restriction was highlighted through community discussions on platforms like Reddit and Hacker News.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fd1d71762ddf5bd10c87781c26217767ee87d955e37ab8609c561f38a07282a7",
+      "headline_ne": "ओपनएआईले कोडेक्समा संगीत रचना गर्न प्रतिबन्ध लगायो",
+      "summary_ne": "ओपनएआईले आफ्नो कोडेक्स उपकरणभित्र संगीत रचना गर्न प्रतिबन्ध लगाएको छ। यो प्रतिबन्ध रेडिट र ह्याकर न्युज जस्ता प्लेटफर्महरूमा भएका सामुदायिक छलफलहरू मार्फत बाहिर आएको हो।",
+      "source_title": "OpenAI has banned composing music in Codex",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-24T16:20:33.460242+00:00"
+    },
     {
       "id": "7d4a715e87ef99d0d05d8d671985096778cad43a54bf7a605b1817206f95c239",
       "created_at": "2026-12-24T16:05:29.802217+00:00",
@@ -2433,23 +2450,6 @@
       "hot_since": "2026-12-23T11:05:29.488089+00:00",
       "headline_ne": "टेल एचएन: क्लाउडले मेरा सबै काम रोकिरहेको छ",
       "summary_ne": "क्लाउड नियन्त्रण बाहिर गएको छ। म पनि यसको प्रयोग छोड्दैछु। एक प्रयोगकर्ता र पूर्व लगानीकर्ताको रूपमा यसको दिशानिर्देशनप्रति म आक्रोशित छु। म यति रिसाएको छु कि अब खुला तौल (ओपन वेट) मोडलहरू खोज्दैछु, जुन मैले पहिले गरिरहेको थिएनन्। मसँग एउटा प्रोटोकल छ जुन मैले विकास गरेको छु। मसँग एउटा बोर्ड छ जुन मैले..."
-    },
-    {
-      "id": "cecdb25c9560a7fddd4fcaf00a840464e73d2d5f4cfc181eb89a6caadc0c33fa",
-      "created_at": "2026-12-23T11:05:29.310790+00:00",
-      "category": "nepal",
-      "headline": "President Paudel Pays Tribute to Late Mahantha Thakur",
-      "summary": "KATHMANDU: President Ram Chandra Paudel has paid his last respects to late Mahantha Thakur. President Paudel, accompanied by First Lady Sabita Paudel, visited Thakur’s residence in Hattiban to pay tribute to the deceased leader and offer prayers for the eternal peace of his…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/23/580708/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Ram-Chandra-Mahantha-e1798019254688-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cecdb25c9560a7fddd4fcaf00a840464e73d2d5f4cfc181eb89a6caadc0c33fa",
-      "headline_ne": "राष्ट्रपति पौडेलद्वारा स्व. महन्थ ठाकुरप्रति श्रद्धाञ्जली अर्पण",
-      "summary_ne": "राष्ट्रपति रामचन्द्र पौडेलले स्वर्गीय महन्थ ठाकुरको निवास हात्तीवन पुगेर अन्तिम श्रद्धाञ्जली अर्पण गर्नुभएको छ। प्रथम महिलासहित पुग्नुभएका राष्ट्रपति पौडेलले दिवंगत आत्माको चिरशान्तिको कामना गर्दै शोकाकुल परिवारजनमा समवेदना प्रकट गर्नुभयो।",
-      "source_title": "President Paudel pays tribute to Mahantha Thakur",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-23T11:05:29.310790+00:00"
     }
   ]
 }
