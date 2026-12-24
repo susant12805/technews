@@ -1,6 +1,5 @@
 {
   "seen": [
-    "010fcc3a6476ac448c810d919f139a184971ac48e1413e03f11d63b489a3b7b2",
     "3d3a18a4f0771d1a539ab0f2d6c95469a453188f3c334b00cd16c5c07b96c01d",
     "9213fd4ed3fac5989576b0f3d5908307b6f542de707356d8e4e1639ab2e126c9",
     "3eca991d943b16ae53c3ada02277da6f1520795fb8de78003f1d075969cfdd15",
@@ -4999,10 +4998,10 @@
     "e3444c93486bd28babbbb6d373540acff01c999c37d2e872f25e10639d1bf6f1",
     "ed2dfcc600b983d71a087ba4f80cb94b5dc9d54894576e05c44be7586a2ee013",
     "07f3c067b187383c939a7f02274b172a0fcddbc8f75a478c0ad61959817e6fb8",
-    "9695516ddb7941af2560b5f928d5b2fed72db646146b029d1e7a3f1c3b22fdeb"
+    "9695516ddb7941af2560b5f928d5b2fed72db646146b029d1e7a3f1c3b22fdeb",
+    "ffc4db7543a2a95299df3efb1453345936212ff9a44395537748b333936fd933"
   ],
   "titles": [
-    "Jay-Z and Beyoncé’s Daughter Rumi Carter Narrates Trailer for Super Bowl LXI Halftime Show",
     "Arknights: Endfield’s major new update is the right amount of bonkers",
     "A flurry of new quantum computer designs has entered the race to usefulness",
     "Data centre regulations fail to capture the most annoying hum",
@@ -5301,7 +5300,8 @@
     "'I feel like an alien' says Zoella as she returns to YouTube",
     "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
     "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
-    "Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour"
+    "Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour",
+    "Popular to-do app Things now works with ChatGPT and Claude"
   ],
   "daily": {
     "2026-12-24": {
@@ -5312,11 +5312,11 @@
       "music": 14,
       "science": 5,
       "business": 3,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 138
+    "calls": 139
   }
 }

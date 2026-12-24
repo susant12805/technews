@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24T15:25:30.415289+00:00",
+  "updated": "2026-12-24T15:35:50.282645+00:00",
   "posts": [
+    {
+      "id": "ffc4db7543a2a95299df3efb1453345936212ff9a44395537748b333936fd933",
+      "created_at": "2026-12-24T15:35:50.282645+00:00",
+      "category": "ai",
+      "headline": "Popular To-Do App Things Integrates With ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage schedules within the Things application.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ffc4db7543a2a95299df3efb1453345936212ff9a44395537748b333936fd933",
+      "headline_ne": "लोकप्रिय टु-डु एप थिंग्समा च्याटजीपीटी र क्लाउडको सुविधा थपियो",
+      "summary_ne": "प्रयोगकर्ताहरूले अब आफ्नो मनपर्ने एआई सहायकलाई थिंग्स एपमा टु-डुहरू सिर्जना गर्न, परियोजनाहरू व्यवस्थित गर्न र आफ्नो समय तालिका व्यवस्थापन गर्न आग्रह गर्न सक्छन्।",
+      "source_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "07f3c067b187383c939a7f02274b172a0fcddbc8f75a478c0ad61959817e6fb8",
       "created_at": "2026-12-24T15:25:30.415289+00:00",
@@ -2436,22 +2452,6 @@
       "headline_ne": "चार्ली एक्ससीएक्सले ‘वदरिङ हाइट्स’ गीतले अघिल्लो डेमोको नक्कल गरेको भन्ने स्काई फेरेराको दाबीको प्रतिवाद गरिन्",
       "summary_ne": "फेरेराका यस साताका सामाजिक सञ्जाल पोस्टहरूले अप्रिलमा उठाएका प्रश्नहरूलाई थप विस्तार गरेका छन्।",
       "hot_since": "2026-12-23T15:55:26.156166+00:00"
-    },
-    {
-      "id": "2bcbd40facc5087396819a9e98d380d3b4cfec3e5e49236cf6f9b174c31b84d0",
-      "created_at": "2026-12-23T09:50:30.178049+00:00",
-      "category": "gaming",
-      "headline": "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
-      "summary": "Nicolas Cage and Téa Leoni make The Family Man an enduring Christmas classic about love, the road not taken, and second chances.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/the-family-man-nicolas-cage-christmas-movie/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/family-man-nic-cage.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2bcbd40facc5087396819a9e98d380d3b4cfec3e5e49236cf6f9b174c31b84d0",
-      "source_title": "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "२६ वर्षपछि पनि निक केजको १२५ मिनेटको वैकल्पिक-वास्तविकतायुक्त क्रिसमस चलचित्र उत्तिकै प्रभावकारी",
-      "summary_ne": "निकोलस केज र टिया लिओनी अभिनित 'द फ्यामिली म्यान' प्रेम, नहिँडिएको बाटो र दोस्रो मौकाको बारेमा बनेको एक चिरकालसम्म टिकिरहने क्रिसमस क्लासिक चलचित्र हो।"
     }
   ]
 }
