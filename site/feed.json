@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T07:25:26.797380+00:00",
+  "updated": "2026-12-24T08:02:53.018772+00:00",
   "posts": [
+    {
+      "id": "03a7bc0b4be05946af965762b1a839ab1cd3f0cf080e872c71715c0a20ea2376",
+      "created_at": "2026-12-24T08:02:53.018772+00:00",
+      "category": "science",
+      "headline": "We’ll soon find out if banning social media boosts children’s mental health",
+      "summary": "Social media has been implicated in worsening mental health problems among young people. In 2027, the results of the first randomised trial into the issue will confirm whether these concerns are valid",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322771242_a14229.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=03a7bc0b4be05946af965762b1a839ab1cd3f0cf080e872c71715c0a20ea2376",
+      "source_title": "We’ll soon find out if banning social media boosts children’s mental health",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "44159a95f49b638d14dd107b1848907dffa02979a938b87994a851b6601e8f99",
       "created_at": "2026-12-24T07:25:26.797380+00:00",
@@ -2447,23 +2461,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-23T01:25:28.039070+00:00"
-    },
-    {
-      "id": "45b7b5bd521ca051d5b4204a21419b0f7c6ca51b4eb419a0a3365c5140a88d52",
-      "created_at": "2026-12-23T01:25:27.780062+00:00",
-      "category": "entertainment",
-      "headline": "Filmmaker Robert Eggers Discusses Cut Scene From Upcoming Film 'Werwulf'",
-      "summary": "Filmmaker Robert Eggers revealed he cut a scene from his upcoming film 'Werwulf' at the request of the studio head. Eggers stated that although he vehemently wanted to keep the scene, he always tries studio notes because outcomes are unpredictable.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=45b7b5bd521ca051d5b4204a21419b0f7c6ca51b4eb419a0a3365c5140a88d52",
-      "headline_ne": "चलचित्रकर्मी रोबर्ट एगर्सले आगामी चलचित्र 'वेरवुल्फ' को हटाइएको दृश्यबारे गरे कुराकानी",
-      "summary_ne": "चलचित्रकर्मी रोबर्ट एगर्सले स्टुडियो प्रमुखको आग्रहमा आफ्नो आगामी चलचित्र 'वेरवुल्फ' बाट एउटा दृश्य हटाएको खुलासा गरेका छन्। एगर्सले आफू त्यो दृश्य राख्न अत्यधिक उत्सुक भए पनि नतिजा अनिश्चित हुने भएकाले सधैँ स्टुडियोका सुझावहरू प्रयास गर्ने बताए। तुरन्तै।",
-      "source_title": "‘Werwulf’ Filmmaker Robert Eggers on Making 2026’s Most Hardcore Studio Film: “It Is Remarkable That Focus Greenlit This”",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-23T01:25:27.780062+00:00"
     }
   ]
 }
