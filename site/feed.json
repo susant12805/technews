@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-24T17:05:34.866376+00:00",
+  "updated": "2026-12-24T17:25:45.323482+00:00",
   "posts": [
+    {
+      "id": "a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9",
+      "created_at": "2026-12-24T17:25:45.323482+00:00",
+      "category": "tech",
+      "headline": "Ken Shirriff Reverse-Engines 1980s UM66T Christmas Melody Chip",
+      "summary": "Researcher Ken Shirriff has reverse-engineered the UM66T melody ROM chip from the 1980s, which plays Christmas tunes. The reconstruction details the 6-bit word structure used for pitch and duration codes.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51039205",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9",
+      "headline_ne": "केन शिफ्रिफले १९८० को दशकको UM66T मेलोडी चिप रिभर्स-इन्जिनियर गरे",
+      "summary_ne": "अनुसन्धानकर्ता केन शिफ्रिफले क्रिसमसको धुन बजाउने १९८० को दशकको UM66T मेलोडी रोम चिप रिभर्स-इन्जिनियर गरेका छन्। यो पुनर्संरचनाले पिच र अवधि कोडका लागि प्रयोग गरिएको ६-बिट शब्द संरचनाको विवरण दिन्छ।",
+      "source_title": "Merry Christmas!",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-24T17:25:45.323482+00:00"
+    },
     {
       "id": "19e13b5b2260d8e37d01199ac134ea585f0882bc3efd25023f76a3199bd6583f",
       "created_at": "2026-12-24T17:05:34.866376+00:00",
@@ -2432,22 +2449,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Permitting_Bill_Protest_Section106Coaltion-1152x648.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=ad118dc142fcbe4d253e232bdd8909de53f9c81f1c644046be021cd9ded88462",
       "source_title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "c62fa150343d73a309c929672c7ff11b7079a13257bb1d7cfd4256dd2fcea6b1",
-      "created_at": "2026-12-23T12:00:47.172109+00:00",
-      "category": "science",
-      "headline": "Myth about giant planets and smaller worlds challenged by new findings",
-      "summary": "It has long been thought that as giant planets form, they may make it difficult or impossible for smaller worlds to grow in the same planetary system – but it seems the opposite is true",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324927640.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c62fa150343d73a309c929672c7ff11b7079a13257bb1d7cfd4256dd2fcea6b1",
-      "headline_ne": "विशाल ग्रहहरू र साना संसारहरू बारेको लामो समयदेखिको मान्यतामा प्रश्न",
-      "summary_ne": "विशाल ग्रहहरूको निर्माणले एउटै पिण्ड प्रणालीमा साना संसारहरूलाई बढ्न कठिन वा असम्भव बनाउँछ भनी लामो समयदेखि सोच्दै आइएको थियो। तर नयाँ निष्कर्षले भने यसको ठ ακ विपरीत कुरा सत्य रहेको देखाएको छ।",
-      "source_title": "A long-standing myth about giant planets may finally be proved wrong",
       "trend": 0,
       "hot": false
     }

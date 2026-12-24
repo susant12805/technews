@@ -1,6 +1,5 @@
 {
   "seen": [
-    "884318b5329fb208ae74064665569670b94192365d5da669ea58e05180051486",
     "1649b7dd8847e279a40322dfbe654150c80bfe8498fc240bea66d512b4acef81",
     "475cf8967802eb27c9317c1eab97bd6b7db5e39c09b37b4c50cfaa0105c44fa3",
     "79a93ab73223863c1d37f70d1e5d471943ac7125ca23b61264dcc779753cffc0",
@@ -4999,10 +4998,10 @@
     "0207641ff54ad90bb8f744c6d170f8f4e22087e48b81859b541ada328ed7c049",
     "da4f74baaa1dff259e511db779d551c8fbe388707549a668c8ed8d9ba268c0b6",
     "6734cb0e03a3343431bfd09ad0975f29151bc17f60739c3eda7627992458196d",
-    "19e13b5b2260d8e37d01199ac134ea585f0882bc3efd25023f76a3199bd6583f"
+    "19e13b5b2260d8e37d01199ac134ea585f0882bc3efd25023f76a3199bd6583f",
+    "a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9"
   ],
   "titles": [
-    "Police destroy 1,438 kilograms of seized cannabis in Khotang",
     "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
     "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
     "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
@@ -5301,12 +5300,13 @@
     "Rohit Paudel named ambassador for Under-19 Women’s T20 World Cup",
     "Glen Hansard commemorated in Christmas Eve busk",
     "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
-    "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice"
+    "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
+    "Merry Christmas!"
   ],
   "daily": {
     "2026-12-24": {
       "entertainment": 16,
-      "tech": 15,
+      "tech": 16,
       "nepal": 16,
       "gaming": 16,
       "music": 16,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 153
+    "calls": 154
   }
 }
