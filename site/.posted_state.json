@@ -1,9 +1,5 @@
 {
   "seen": [
-    "334115a10adf28abd9326a05795254e5eabcf62cd07f02440fe14a4599a2ca3f",
-    "453a67b0ef0091fd3840314d2cf4169291b4e721c6c9cd7f0d5e3c7b7f4a3582",
-    "29c2e3e4529e93d4ee5f8018d4f080ebfcfcfd8e7786b6df715f66da9e0a7aaf",
-    "1094402e09fb934b79fb87a180aef909633c278dad078837f2503c76ae5fb90f",
     "f7482e45ea30668ed519af5352d5b89325fc7c054c284724150f30f4e3201a40",
     "5268ae08365349fafb35ad3ed1e32b34a5e856bea3d2f0c5c7fb971c73fcdc2f",
     "76fb74b8697dec5c44715614e71327590ce31da57d90dd18c05d290c8be5d4bf",
@@ -4999,12 +4995,13 @@
     "0d56638a8969be25692cfbba5b20613965fb31059c5cf8f6e44828c0692f4ba0",
     "6222441e51ad4da744f05fd97fa569e7c14c2678763f0567ff6fdec8e6b6a7d3",
     "771bc689e3390b821d3b1244678c0f24de13ffb9bfd6838f50f3864b106838a2",
-    "34700f698502ae967394cb0a9a04d1781e24ae99e76f21bebb3fcae4d357b15a"
+    "34700f698502ae967394cb0a9a04d1781e24ae99e76f21bebb3fcae4d357b15a",
+    "22bc86a53376042cea556fad7599c750e2f110122fddc4e40d51f734f9af0af4",
+    "9c9b3d104722efef52f86820529946de731c7e560ac3b210538b32674f613f9f",
+    "026b3a66bf08af188985d983216973e85d47f34d1d7682df7ff917c6951f4ccc",
+    "50a82079c6172b6b9b81c602a94eed265d7acde86c31efd1d6984d7c6cb0ff35"
   ],
   "titles": [
-    "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-    "Richard Portnow Dies: ‘The Sopranos’ Actor Was 79",
-    "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
     "Opus 5.6 can't write a tokenizer",
     "20th Chitwan Elephant and Tourism Festival to begin Saturday",
     "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
@@ -5301,14 +5298,17 @@
     "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
     "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
     "Tobacco giant Imperial Brands set to leave London in £31bn takeover",
-    "The night sky is not your server farm"
+    "The night sky is not your server farm",
+    "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
+    "National Jyapu Day to strengthen cultural identity and national unity: President Paudel",
+    "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 11,
+      "entertainment": 12,
       "tech": 9,
-      "nepal": 11,
-      "gaming": 11,
+      "nepal": 12,
+      "gaming": 12,
       "music": 11,
       "science": 3,
       "business": 2,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 110
+    "calls": 111
   }
 }
