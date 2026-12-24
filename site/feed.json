@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T13:25:26.761868+00:00",
+  "updated": "2026-12-24T14:00:44.482091+00:00",
   "posts": [
+    {
+      "id": "f13ff7154f03fc61eab0180e6692ffdd2bcc37635ecefd258bc3ddfe2e170993",
+      "created_at": "2026-12-24T14:00:44.482091+00:00",
+      "category": "business",
+      "headline": "Giant airship company goes into administration",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f13ff7154f03fc61eab0180e6692ffdd2bcc37635ecefd258bc3ddfe2e170993",
+      "source_title": "Giant airship company goes into administration",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cf247cefcb53cb01e24caf0488defac8f34326b12a739994bef78ce9b8d3aef6",
       "created_at": "2026-12-24T13:25:26.761868+00:00",
@@ -2437,22 +2451,6 @@
       "hot": false,
       "headline_ne": "तपाईंको घरमा प्रयोग हुने अधिकांश बिजुली चाँडै नै ब्याट्रीबाट उपलब्ध हुनेछ",
       "summary_ne": "विशਾਲ मात्रामा ब्याट्री भण्डारणले पावर ग्रिडहरूलाई सन्तुलनमा राख्न र पछि प्रयोगका लागि अतिरिक्त नवीकरणीय ऊर्जा सञ्चय गर्न मद्दत गरिरहेको छ, र आगामी दशकमा विश्वव्यापी क्षमता १० गुणा बढ्नेछ।"
-    },
-    {
-      "id": "a13fa100bb54b4081f2950b70ec21a3f6d47d1f0309cf2a6889fecc2d217f72a",
-      "created_at": "2026-12-23T07:25:46.185754+00:00",
-      "category": "tech",
-      "headline": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a13fa100bb54b4081f2950b70ec21a3f6d47d1f0309cf2a6889fecc2d217f72a",
-      "source_title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अौंसरहित सहयोगी: हेलिकप्टरबाट रुख काट्ने काम र चेनसा जडित रेलमार्गका रोबोटहरू",
-      "summary_ne": "कसले राम्रोसँग काट्छ: जापानका दुईवटा हात भएका रोबोटहरू वा गोलाकार आरा (सर्कुलर स)। जडित हेलिकप्टरहरू?"
     }
   ]
 }
