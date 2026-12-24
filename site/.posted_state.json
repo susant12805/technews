@@ -1,10 +1,5 @@
 {
   "seen": [
-    "d827c7fa1470b153b223237b808ff58a658bac94c2d8a6a511ab213e6de4747e",
-    "0a1a413bcc151e23cc7f0d9160a236330b2232256c039730408955e9ed38dad3",
-    "27d3bc1315282e1f002283ee7b1a9068f849e65bbd687af55921898fa5f11b03",
-    "f4f1a12d20746327ed598a5db053e89e774013d035f319c4e862a5fa88196a3c",
-    "1d324a0af8af89e43ecd14f5210a99fee6dcf7ca69834b100ddb8f35ada06706",
     "493b00bdfd78656bd1563f7429b254b5b8891d6ac6c9351ded7bf74301ae92b1",
     "1195a506fc24789fcaa3963e016c01508d4f9d4b27516b4eda0d8c60af725bda",
     "b017ed3ac3057478b8df73525bae82011a81ca47d3cc47c03183da998ca04d48",
@@ -4999,14 +4994,14 @@
     "b21eeaaa71bef33670b9db8e5da98f491cf7a9a817e64b5f1d66a351efc8b26d",
     "aea9dda9e34caf84d770bb4809ec711e1690e977d4ecb8b9656babb939ed0aea",
     "b2cf22b6f2f9775643a47ff9a863aeb152b662cba350ebc1450c1ef18c9ffd52",
-    "ca7707fd1ba45415d58a5afcc315e6a669c5b5cb362b3c2775c346a217b8bb4f"
+    "ca7707fd1ba45415d58a5afcc315e6a669c5b5cb362b3c2775c346a217b8bb4f",
+    "c7b1d65a821815fb45c5df094f172d1904be7f01d2c7bed469edfdc98b9478db",
+    "99c1cc26f3ee8195d0b32cc09e04e35d83eb049c5e169e37672902c49697509e",
+    "1b315482949b2db6133ec52086136c9962079ed257a26243ab36d9b58fd47d6f",
+    "e64d79e70d8530ae0cae2c272077f1cbcaea1fe0fba26806483904cfcd096017",
+    "0ec908e207105adc961d9f5d8b15ac496c29ab3b20caa5b639a205ab5c73fd61"
   ],
   "titles": [
-    "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
-    "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-    "AI in science: 5 existential questions, answered",
-    "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
-    "Organisms found in ancient charcoal appear to be like no other kind of life",
     "Rumours of AI data centres in Manang, Mustang: PMO",
     "Ask HN: Where did you move to from Claude Code",
     "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
@@ -5301,15 +5296,20 @@
     "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
     "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
     "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
-    "PM Shah, Indian counterpart Modi discuss implementation of state visit agreements"
+    "PM Shah, Indian counterpart Modi discuss implementation of state visit agreements",
+    "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
+    "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
+    "10 Must-Play Co-Op Games for People With Real-Life Schedules",
+    "Janamat Party backs sugarcane farmers’ protest in Madhesh"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 19,
-      "tech": 17,
-      "nepal": 19,
-      "gaming": 19,
-      "music": 19,
+      "entertainment": 20,
+      "tech": 18,
+      "nepal": 20,
+      "gaming": 20,
+      "music": 20,
       "science": 6,
       "business": 4,
       "ai": 4
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 190
+    "calls": 191
   }
 }
