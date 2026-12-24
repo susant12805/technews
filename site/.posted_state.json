@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8e80c36a7abefea53c922cb3057af87ef49e1de01f5d66cd9b3b81f73ae8f259",
     "d52ef02cebf52a5aa362a72f046759c206b23e85ade74f9282bf084592dc44f6",
     "818f8183605f181c22cfd8638e3ff4685586019d54d26fbb7f9e1a7605611d15",
     "c41564be65e0cacb9d0e805c4d911fc42ed6fcaabf82459959af82aefb7f41bf",
@@ -4999,7 +4998,8 @@
     "48e33fc4f2f52a4d0db88bd70fa2e9bd4a0fba3b04dcdb22aa800191f13d071d",
     "0077e467706921cd70bd4f6fac04a69b4d65504d2b90e620bdc4f298c9a16ed4",
     "48aa3a61bb19605f0800b81e6fc303451253071e83456abad0cfa8b4340ee559",
-    "be63bbbfbd8b148f9597914c032472073bab9ce35bf18ddf4dbcc6dcc1685d27"
+    "be63bbbfbd8b148f9597914c032472073bab9ce35bf18ddf4dbcc6dcc1685d27",
+    "a208ecd7f3af3b65849ea02c9a3dafc873d83e9800700d65ef9177b77b2ad107"
   ],
   "titles": [
     "Another AI employee leaves Google over frontier pacing concerns",
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 22
+    "calls": 23
   }
 }
