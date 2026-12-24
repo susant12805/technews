@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-24T13:01:00.661117+00:00",
+  "updated": "2026-12-24T13:10:54.575987+00:00",
   "posts": [
+    {
+      "id": "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
+      "created_at": "2026-12-24T13:10:54.575987+00:00",
+      "category": "tech",
+      "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda https://news.ycombinator.com/item?id=51036170",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
+      "source_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-24T13:10:54.575987+00:00"
+    },
+    {
+      "id": "abb76af518b8a46fdc2ab68f78f0313ca10d8d91292cd4f64722d0d3e4a86be6",
+      "created_at": "2026-12-24T13:10:54.451600+00:00",
+      "category": "tech",
+      "headline": "Dutch Judge Bans Meta Glasses Effective Immediately",
+      "summary": "A judge in the Netherlands has issued an immediate ban on Meta glasses. The ruling follows legal action involving organizations such as Offlimits and The Firewall.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "image": "https://www.thefirewall.eu/uploads/images/_social/GettyImages-2305355094.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=abb76af518b8a46fdc2ab68f78f0313ca10d8d91292cd4f64722d0d3e4a86be6",
+      "headline_ne": "नेदरल्याण्ड्समा मेटाका चश्मामाथि तत्काल प्रतिबन्ध",
+      "summary_ne": "नेदरल्याण्ड्सका एक न्यायाधीशले मेटाका चश्मामाथि तत्काल लागू हुने गरी प्रतिबन्ध लगाएका छन्। अफलिमिट्स र द फायरवालजस्ता संस्थासँग सम्बन्धित कानुनी कारबाहीपछि यो फैसला आएको हो।",
+      "source_title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-24T13:10:54.451600+00:00"
+    },
     {
       "id": "830e7132489a3448ea06953740d60b7ce34c4e3599fb24beded9634e343383c4",
       "created_at": "2026-12-24T13:01:00.661117+00:00",
@@ -2424,39 +2456,6 @@
       "headline_ne": "कोटोर (KOTOR) पहिलो दिन नै गेम पासमा आउने छैन",
       "summary_ne": "यसको विपरीत दाबी गर्ने एक्सबक्सको एउटा ट्रेलर गल्तीवश आएको जस्तो देखिएको छ।",
       "hot_since": "2026-12-23T09:45:27.646828+00:00"
-    },
-    {
-      "id": "aac9ac2416e8adc2832ff32413dd0a614035461240a7986bfa2fac23323a69f5",
-      "created_at": "2026-12-23T06:15:32.233121+00:00",
-      "category": "tech",
-      "headline": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=aac9ac2416e8adc2832ff32413dd0a614035461240a7986bfa2fac23323a69f5",
-      "source_title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्पेसएक्सले दक्षिण टेक्सासको हिलोमा रकेट विज्ञानको 'पवित्र ग्रेल' कब्जा गर्‍यो",
-      "summary_ne": "रकेट विज्ञानको पवित्र ग्रेल हिरा र सुनले जडित नभई चाँदी र कालो रङ्गको भएको पाइएको छ।"
-    },
-    {
-      "id": "a5ca9e94375a40b7c7aa1d4b1e32042d796123a1503576ec1795900cabf764c2",
-      "created_at": "2026-12-23T06:15:32.214519+00:00",
-      "category": "music",
-      "headline": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
-      "summary": "Fereirra alleged that “Chains of Love” on the Wuthering Heights soundtrack was based largely on her old demos",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/charli-xcx-Sky-Ferreira-wuthering-heights.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a5ca9e94375a40b7c7aa1d4b1e32042d796123a1503576ec1795900cabf764c2",
-      "source_title": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "चार्ली एक्ससीएक्सले स्काई फेरेइराको ‘चेन्स’ क्रेडिट्ससम्बन्धी दाबीको जवाफ दिँदै भनिन्: ‘यो हानिकारक र विध्वंसकारी छ’",
-      "summary_ne": "फेरेइराले 'वुदरिङ हाइट्स' साउन्डट्र्याकको 'चेन्स अफ लभ' आफ्नो पुराना डेमोमा आधारित रहेको आरोप लगाएकी थिइन्।",
-      "hot_since": "2026-12-23T10:40:44.521080+00:00"
     }
   ]
 }

@@ -1,8 +1,5 @@
 {
   "seen": [
-    "bb2a7e3a5be0a6834c410ccb68b06e92d818d9dcbb2569fe7b524f6624fc4e70",
-    "cc745c24225b8cd54643073d77ddc4c1ebb6604e586343ef2b53edc3f8222ed1",
-    "f013b7f8908aef63bcde255f2ea0f19aa502ae1d37f898b94beb078bf608473d",
     "a88983ac7ee9a400e9813af9ceb317a594c4e03f7138853cbdb5fc0a6e10f4f5",
     "b4ed00c0f4f9254098f165225884ca1d99bdaacd715d29e51047a24b9fcade9b",
     "9322a191d0570c60b598abe16814f468aa2ac42f78e77a694980f406f26b1676",
@@ -4999,11 +4996,12 @@
     "e931182db8ac3b5992c5d1d635f4059b88e3746216877b8b55eed90eb91df5b4",
     "113c9e09523670583be80edae4975011e01665ec03be17f9b45344a3e3d0f168",
     "830e7132489a3448ea06953740d60b7ce34c4e3599fb24beded9634e343383c4",
-    "b674bae6cf69338374d45eb9b74adc015093373b8510b1341176cc6259f75fc4"
+    "b674bae6cf69338374d45eb9b74adc015093373b8510b1341176cc6259f75fc4",
+    "abb76af518b8a46fdc2ab68f78f0313ca10d8d91292cd4f64722d0d3e4a86be6",
+    "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
+    "84126dd3ddb2595a272cc8b5063180a3fd527aec0e23af4571306e52953d0a30"
   ],
   "titles": [
-    "The 40 Best Last-Minute Christmas Gifts for Parents to Shop Online",
-    "US passes bill to ban prediction market bets on death and war",
     "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
     "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
     "Nepal Bar Association marks 71st Foundation Day today",
@@ -5301,12 +5299,14 @@
     "National Jyapu Day to strengthen cultural identity and national unity: President Paudel",
     "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason",
     "Meta ordered to stop selling smart glasses in the Netherlands",
-    "We finally know which neurons trigger the release of breast milk"
+    "We finally know which neurons trigger the release of breast milk",
+    "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+    "Jensen Huang says Nvidia will now be a frontier AI model company"
   ],
   "daily": {
     "2026-12-24": {
       "entertainment": 12,
-      "tech": 10,
+      "tech": 12,
       "nepal": 12,
       "gaming": 12,
       "music": 11,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 118
+    "calls": 119
   }
 }
