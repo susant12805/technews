@@ -1,7 +1,5 @@
 {
   "seen": [
-    "3ed9ffaa78e9582babab26c0322b8ffae4a0b6d85fd0ad01aef4825fbce0fdea",
-    "175ec74233a99e0fd708e8f00729a49f5c61d4780d9a992473c756a73b9a3e93",
     "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
     "1340e8f9aae7659f6e0589a9193fd799fcf6deb3ca50e2427dae84bd473561dd",
     "ead0e370247757cf9643c3a82de9ab1e18daa325cb7fe50a3c4982130990a32d",
@@ -4999,10 +4997,11 @@
     "177aeaf039abe794f0eebca42e16aa744ba08d4e516d35ee5744afbb2d6612eb",
     "eb2ef099108f6ecacc644f0e94f5ba0b434cceef4dc84223b3d64ff48ef12627",
     "5bdd4a7b3a6a17aead300edc48b50047c96392212bb845a87bdf7a4c492baa1a",
-    "60fc596badc8a40c653ae3d96b45529e20e84c0037d068d0fadc4a1620f28860"
+    "60fc596badc8a40c653ae3d96b45529e20e84c0037d068d0fadc4a1620f28860",
+    "75047eab7ecf628d35efa972d93dbd599a814012cd3fba1419f8814dbcad2e2e",
+    "0092c554ba20ae8158a3ab899755a3921ea6aa5e9221b9b668ab89d47f1ddfba"
   ],
   "titles": [
-    "Two killed, including driver, in EV accident in Siraha",
     "Top 2026 Music Lawsuits, Doechii’s Gotye Response, Prince Estate Battle & More Legal News",
     "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
     "Earendil releases Pi Roam, an open-source agentic operating system",
@@ -5301,7 +5300,8 @@
     "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
     "Newar community celebrating Yomari Punhi today",
     "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
-    "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)"
+    "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
+    "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
   ],
   "daily": {
     "2026-12-24": {
@@ -5309,7 +5309,8 @@
       "tech": 1,
       "nepal": 1,
       "gaming": 1,
-      "music": 1
+      "music": 1,
+      "science": 1
     }
   },
   "llm": {

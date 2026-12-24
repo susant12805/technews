@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T00:01:09.872904+00:00",
+  "updated": "2026-12-24T00:10:30.691625+00:00",
   "posts": [
+    {
+      "id": "0092c554ba20ae8158a3ab899755a3921ea6aa5e9221b9b668ab89d47f1ddfba",
+      "created_at": "2026-12-24T00:10:30.691625+00:00",
+      "category": "science",
+      "headline": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for…",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0092c554ba20ae8158a3ab899755a3921ea6aa5e9221b9b668ab89d47f1ddfba",
+      "source_title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "60fc596badc8a40c653ae3d96b45529e20e84c0037d068d0fadc4a1620f28860",
       "created_at": "2026-12-24T00:01:09.872904+00:00",
@@ -2445,22 +2459,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-22T19:25:29.563868+00:00"
-    },
-    {
-      "id": "485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
-      "created_at": "2026-12-22T19:15:29.473345+00:00",
-      "category": "ai",
-      "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "source_name": "OpenAI News",
-      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=485b3725f878d0a2ea3e616c21dc54c943f5e826eea4820477d087db0ee87d58",
-      "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फाइनान्सियल सर्भिसेजका लागि नयाँ च्याटजीपीटी जिपटी-६.३ आन्द्रासँगै अझ स्मार्ट बन्दै",
-      "summary_ne": "जिपटी-६.३ आन्द्रासहितको फाइनान्सियल सर्भिसेजका लागि नयाँ च्याटजीपीटी अन्वेषण गर्नुहोस्: जसमा बलियो वित्तीय तर्क, परिष्कृत वित्तीय खोजी, कम्पनी स्क्रिनिङ उपकरणहरू र विस्तारित वित्तीय डाटा समावेश छन्।"
     }
   ]
 }
