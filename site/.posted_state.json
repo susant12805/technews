@@ -1,9 +1,5 @@
 {
   "seen": [
-    "bb0fa53180715ba614b780a09b081bd852299b5e98f9bde090919973eb8277d8",
-    "227d605388c952ff06134e1ed55357facb881ce3357412a31e69e708e8608c73",
-    "68e9519b571712d6ce2b3d86fb95ddea788e97ab5448bb0853fda63253007e24",
-    "bbbdbd43ff0fcfa3f7d559fe2c39e8e35f37bdf49cb01cc54bae0786d455b5af",
     "659e4dfa9d3fb8ce6c261a065aa3326b1c909a9356ac1f101cfc9e8f78e1a2ba",
     "0ec4270e34f9ae7c830a9f1d08f9f451acdeb9ca4a55c163cf3826891a0e3cdb",
     "7560cc9be8f5e382171783bfcb544d67c789aa38dd565cb8b8ad8ca852ca5a82",
@@ -4999,13 +4995,13 @@
     "8e0b0fa43caf99e20fb1d47e30d3901c1238343e07bf0efed6ac61cda4d5f43d",
     "cad8dfe2c449d3286541089afbd1023fba0c7e69332a32958e2b2d1ca3e8d0a5",
     "6d4a9a7e24facb202bb8d799d232f63a27505462e03501e23b804246a3299f7e",
-    "5569362a5dc105e61a4ebe381792c99b61103c8a27af9c2a6b5c51f8e90ebe2e"
+    "5569362a5dc105e61a4ebe381792c99b61103c8a27af9c2a6b5c51f8e90ebe2e",
+    "01a2c88d24ca14be823a80087811f35710f393fee8edfd7b8e2adfbee0b0f517",
+    "133f36da8ede89bbd20a133c52066cc813097e4ad1cdcc1eb18ad175b888c398",
+    "699c87625eccad892c0f74cde4a15422ecd12896d19af4862e00411d613ce0fb",
+    "3e6e84a264f4b83a909943a3a83566fafe7647b3b005976bcfdddb11cf9864b8"
   ],
   "titles": [
-    "Traffic police impound 1,513 noisy motorcycles in 38-day crackdown",
-    "I'm canceling my Anthropic Max subscription",
-    "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
-    "Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam",
     "Sergio Dias of Os Mutantes Announces Retirement After Atypical Parkinsonism Diagnosis: ‘Music Has Given Me a Beautiful Life’",
     "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
     "AI in science: 5 existential questions, answered",
@@ -5301,15 +5297,19 @@
     "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
     "What time are the Infinite Hours in Fortnite Infinite Season 1?",
     "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
-    "Two arrested with suspected brown heroin in Jhapa"
+    "Two arrested with suspected brown heroin in Jhapa",
+    "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
+    "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
+    "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
+    "PM Shah, Indian counterpart Modi discuss implementation of state visit agreements"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 18,
+      "entertainment": 19,
       "tech": 17,
-      "nepal": 18,
-      "gaming": 18,
-      "music": 18,
+      "nepal": 19,
+      "gaming": 19,
+      "music": 19,
       "science": 6,
       "business": 4,
       "ai": 4
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 180
+    "calls": 181
   }
 }
