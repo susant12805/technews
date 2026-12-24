@@ -1,10 +1,5 @@
 {
   "seen": [
-    "0b24af74ad19b0b38aeba82cd299708126cd35088e07efb0e75d7d82b0b53d17",
-    "83edd70f0660ffc9186859eb38b17d7b2625c1ecb08c6a1eb51fcf86fbb2be80",
-    "b6ed7718b1b909900c2b50892ac4dc47ad384598ea173f8e017205174600e4d5",
-    "84020f602e21a12d5ba65a78b15b51c89ee82f6db49b99e56e38534f00433d38",
-    "8e5a01dd4cc9e97efc2cc586442e4aed0ac570fcf338b30b7e3481e32d7ff4e2",
     "4e5bea647866a343c1720db70e46736a239472b2785af4a2e8b75bf6565db220",
     "f2eb1a46e6513c0aec40fbc7a53029b1b73bb287c1fe56362a8cc172cf87f34d",
     "a77bafeba14f6b47ce63a874cba1d102741da245d917f3a93fec7c3b6fb40d41",
@@ -4999,14 +4994,14 @@
     "62343073f8167d8cf7d1b2ec859cf8967bccf437f7b3e147332587d83787aed1",
     "4fab33da78714cc20d4d123fce384cd72a33a76d263d67cd14414a13e7cb4e74",
     "3fc2811ec092e9a5d96de1dd94c376e107b203e108e072f1a4a1f5bc8bb0f786",
-    "f284a3a6a56101eca42f86073691afe568e06b0fa1e38cad6b0779cb575d2a27"
+    "f284a3a6a56101eca42f86073691afe568e06b0fa1e38cad6b0779cb575d2a27",
+    "8176ee3d5c8b126fa756f052975be64f6fa42829d6e0c9176d822ef837247784",
+    "9bc6b9f2a62f22196fe63d43d208b20e7f5a4a69ef295face14bd4a0b909b1ca",
+    "04b96402fe87c36a31459ffbf13f08bb5ab59f6e8b1e4211c05e426b31a5c99c",
+    "c23b1ad69392335e7fade25c45c6cc7831a06bb4072541eb7df9685a9ae5ecb3",
+    "80a48f888933360da5d01272d0ba9a4919ca2a1f829c8f34e423f0cbb5d3d613"
   ],
   "titles": [
-    "Another AI employee leaves Google over frontier pacing concerns",
-    "Anthropic debuts new models with controversial restrictions on AI research",
-    "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
-    "Gacha Spin-Off Destiny: Rising Will Officially Go Offline Less Than Three Years After Launching",
-    "Nepal’s paddy harvest set to hit record 6.07 million tonnes",
     "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
     "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
     "Why biologists sense an AI reckoning ahead",
@@ -5301,20 +5296,25 @@
     "NRB announces foreign currency exchange rates for today",
     "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
     "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-    "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine"
+    "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess",
+    "Korala records Rs. 42B imports,  collects Rs. 18.10B revenue",
+    "Clint Eastwood Was Hollywood’s Most Economical Director",
+    "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
+    "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 3,
-      "tech": 3,
-      "nepal": 3,
-      "gaming": 3,
-      "music": 3,
+      "entertainment": 4,
+      "tech": 4,
+      "nepal": 4,
+      "gaming": 4,
+      "music": 4,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 30
+    "calls": 31
   }
 }
