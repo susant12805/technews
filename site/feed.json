@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T09:50:30.868269+00:00",
+  "updated": "2026-12-24T10:30:37.645075+00:00",
   "posts": [
+    {
+      "id": "aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
+      "created_at": "2026-12-24T10:30:37.645075+00:00",
+      "category": "ai",
+      "headline": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…",
+      "source_name": "Artificial intelligence – MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
+      "source_title": "AI is giving people an extreme case of future shock",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d35787539c4328392a3d841ffc12fa544796322921d96eee2650690dd70640d2",
       "created_at": "2026-12-24T09:50:30.868269+00:00",
@@ -2449,22 +2463,6 @@
       "headline_ne": "महामारीपछि पहिलो पटक हलिउडको बक्स अफिस १० अर्ब डलर पार, 'डुन्सडे' को दरो साथ",
       "summary_ne": "'ड्युन: पार्ट थ्री' र 'एभेन्जर्स: डुन्सडे' को ऐतिहासिक विकेन्ड प्रदर्शनपछि यो माइलस्टोन हासिल भएको हो।",
       "hot_since": "2026-12-23T06:30:34.804541+00:00"
-    },
-    {
-      "id": "a59e645b3f018f1e8bca55fd0238c1e2eba0afed824502dcc2d407c9a6ebf7e1",
-      "created_at": "2026-12-23T02:40:32.859945+00:00",
-      "category": "gaming",
-      "headline": "Where to find the ghost cats and pet cemetary in GTA 6",
-      "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg. Here's where to find the ghost cats in GTA 6 and what to do at the pet cemetery",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-ghost-cat-pet-sematery-easter-egg.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a59e645b3f018f1e8bca55fd0238c1e2eba0afed824502dcc2d407c9a6ebf7e1",
-      "source_title": "Where to find the ghost cats and pet cemetary in GTA 6",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "GTA ६ मा प्रेत बिरालो र जनावरहरूको चिहान कहाँ भेट्टਾउने",
-      "summary_ne": "GTA ६ का प्रेत बिरालोहरू यसको पेट सेमेटरी इस्टर अण्डाको हिस्सा हुन्। GTA ६ मा प्रेत बिरालोहरू कहाँ भेट्टाउने र जनावरहरूको चिहानमा के गर्ने भन्ने बारे यहाँ दिइएको छ।"
     }
   ]
 }
