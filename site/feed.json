@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=f13ff7154f03fc61eab0180e6692ffdd2bcc37635ecefd258bc3ddfe2e170993",
       "source_title": "Giant airship company goes into administration",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "विशाल एयरशिप कम्पनी संकटग्रस्त अवस्थामा",
+      "summary_ne": "उत्पादन सुरु गर्नका लागि आवश्यक लगानी जुटाउन नसकेको कम्पनीले जनाएको छ।"
     },
     {
       "id": "cf247cefcb53cb01e24caf0488defac8f34326b12a739994bef78ce9b8d3aef6",
@@ -1262,10 +1264,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5_rucksack_blogpost_rappel-1-1024x576.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=e46965a67ff7339e9be38f02d4dc63d7fee5d34ef6d22afcf964b67da1f10a9b",
       "source_title": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
-      "trend": 2,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "सबैको अपेक्षालाई बेवास्ता गरेर सफल भयो २०२६ को उत्कृष्ट भिडियो गेम",
-      "summary_ne": "द गेम बेकर्सले आफ्नै सर्तमा 'केर्न' (Cairn) बनाउन पाउँदा कति भाग्यमानी महसुस गरेका छन् भन्ने कुरा राम्ररी बुझेका छन्।"
+      "summary_ne": "द गेम बेकर्सले आफ्नै सर्तमा 'केर्न' (Cairn) बनाउन पाउँदा कति भाग्यमानी महसुस गरेका छन् भन्ने कुरा राम्ररी बुझेका छन्।",
+      "hot_since": "2026-12-24T14:05:45.766771+00:00"
     },
     {
       "id": "ec8ad015e6b152f18776fdcc8f9f8c8b2032218e39bf67f771977b7913f8308f",
