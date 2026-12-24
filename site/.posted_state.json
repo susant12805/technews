@@ -1,11 +1,5 @@
 {
   "seen": [
-    "7438a9f64738861025649339e67fbb00770d0c88870e7e09fc0f4c1ddd7c4611",
-    "4cc2c22786c853df2cb0f592da99c223c32cf261e3b745333aeb32cbe3ed563b",
-    "4af5601978060cd7a4b8ed8806a6f5c1752656d4c349c583d9a6997818a5c061",
-    "046fe9be0f72c4d05a8688fb6c2b04f4a1efc2e46bb7df34ec1b5b172eba946b",
-    "fa7b59b44bf70c17775d1dbb85cf08bf7c540e4c0414ce4fad6f4439e4cb3bc5",
-    "fe2eba532347ca22943da7da77105f4c02fa7a5a4544f8d8728bab7162aeddbc",
     "62888268fe0e0c34bcbd299eaf4f97d547a99bdbfaf2247318a52c8980260fb1",
     "d07ade29bcb5eb04718dbee8779e8346390e1a57b54eb3d1cf23d8edba0a56b8",
     "097ddc087cdfc3002ab2e246aeea8d8bebbaba745a29dc11a1acf9d7980c234a",
@@ -4999,13 +4993,15 @@
     "d9755defa8fd5590addfccfe0e5a3c5a3b8cf7af5a8ac721737802bfde44512d",
     "8190285eefd4a058844904dc0e1102ede4bc9cc5a55a97969c6775ebf321e876",
     "d87635684c791fe1c2b60802ac16f23040eb018e87b5261b7facd38b0a5e3246",
-    "24d6a4a88600a77a194d3003b0196434a78836bc01e7597efec13b532564c5d5"
+    "24d6a4a88600a77a194d3003b0196434a78836bc01e7597efec13b532564c5d5",
+    "067d75e83cd3274d617ef71930292128401ce77af4d24de03c2a2a02b2014d56",
+    "a3169c4dd54effaa6af0176f66b18e6be696e45e5ddb4ba4746e9393d79f14dc",
+    "9afac8e065f3bf1ba7738cc0e2271984b66aaf5a629bacfd0fcb6837bc9925f3",
+    "4f934fbe2789d49265dd38f070209a3d14ce8ea565cf96bd63bc49472502dd30",
+    "64358b9687596f4c1d5995132b92e44d15642097aa3d61fbf24607c08462131c",
+    "44159a95f49b638d14dd107b1848907dffa02979a938b87994a851b6601e8f99"
   ],
   "titles": [
-    "NASA Looks Ahead to Moon Base Mission Control",
-    "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-    "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "US Congress passes export control legislation in wake of Nvidia scandal",
     "‘Dungeon Crawler Carl’ To Become Franchise As NBCUniversal Sets Theatrical Movie Directed By Taika Waititi & Plans TV Universe Expansion",
     "All Lombank Ocean Beach safe code locations in GTA 6",
     "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
@@ -5301,15 +5297,19 @@
     "Dubai–Pokhara–Dubai flights serve more than 20,800 passengers in three months",
     "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
     "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
-    "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week"
+    "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
+    "Clint Eastwood’s Cause Of Death Confirmed",
+    "Four-party alliance agrees to form Madhesh govt under JSP’s Saroj Yadav",
+    "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
+    "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 7,
+      "entertainment": 8,
       "tech": 7,
-      "nepal": 7,
-      "gaming": 7,
-      "music": 7,
+      "nepal": 8,
+      "gaming": 8,
+      "music": 8,
       "science": 1,
       "business": 1,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 70
+    "calls": 71
   }
 }
