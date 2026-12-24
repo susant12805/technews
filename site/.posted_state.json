@@ -1,10 +1,5 @@
 {
   "seen": [
-    "475cf8967802eb27c9317c1eab97bd6b7db5e39c09b37b4c50cfaa0105c44fa3",
-    "79a93ab73223863c1d37f70d1e5d471943ac7125ca23b61264dcc779753cffc0",
-    "84f0988e2cb7d24033d678481488775901caf7994510ea97258a65c9279409a2",
-    "14c17d34474d04e6b5d5feeb4cdd84ddd77de1e6136f9ceee9c7380b6085ade4",
-    "c600d248489b5dcecec3c0a12e6d52c212743f8a223b297ce8dd6f95a38de50e",
     "93be3c001e0b5cd0efa6685f9f6e26ef4eee3599066ade620d52ebf3a41d79c8",
     "a604895a6a321db4d3b367d10e7ed5c4a75fa061d882daea6673809edc28a3e7",
     "0d454b8be7a2fbfddf69fae42ab1fc1528e0376596c5fbe9031ece34fb8d3c64",
@@ -4999,14 +4994,14 @@
     "6734cb0e03a3343431bfd09ad0975f29151bc17f60739c3eda7627992458196d",
     "19e13b5b2260d8e37d01199ac134ea585f0882bc3efd25023f76a3199bd6583f",
     "a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9",
-    "073f56fa4b20f4468a12339eadc5e22fc1c5c3d56a6630f0d411e203dc5d145e"
+    "073f56fa4b20f4468a12339eadc5e22fc1c5c3d56a6630f0d411e203dc5d145e",
+    "12561d4edf666f13855c6ed8190c2cb50a50100069edfd6e6c4d2f018b2880b2",
+    "a142e93609b63ab3d32c50b65e612246300e6e36a3112074e5ef751a49b96b17",
+    "32abb23dfc973438dbd6dadcfe800c92fe32f25cd6d49dc673512d6dc86b10cf",
+    "3a72219d3dbc15acd3c950e27752b7f83004cc38400ba0c2f2de0d509580ea0e",
+    "484ca9641d5917c4db1b84f4ccd41629c2aa6950d61786f339881bfd2a4181ab"
   ],
   "titles": [
-    "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits Largo in L.A.: Concert Review",
-    "'Avengers: Doomsday’s 5 Most Heartbreaking Deaths, Ranked",
-    "Jason Momoa Calls “Back to the Beginning” One of the Greatest Moments of His Life",
-    "Government borrows less than expected in November",
-    "Finance Minister urges practical approach to amending financial laws",
     "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
     "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
@@ -5301,15 +5296,20 @@
     "Glen Hansard commemorated in Christmas Eve busk",
     "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
     "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
-    "Merry Christmas!"
+    "Merry Christmas!",
+    "‘Doomsday’ Tying With ‘Brand New Day’ As Fastest To Half Billion At Domestic Box Office",
+    "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
+    "Shah, Modi discuss Nepal-India ties in telephone conversation",
+    "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "When HBO's New Harry Potter Series Officially Arrives on Christmas Day"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 16,
-      "tech": 16,
-      "nepal": 16,
-      "gaming": 16,
-      "music": 16,
+      "entertainment": 17,
+      "tech": 17,
+      "nepal": 17,
+      "gaming": 17,
+      "music": 17,
       "science": 5,
       "business": 3,
       "ai": 4
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 160
+    "calls": 161
   }
 }
