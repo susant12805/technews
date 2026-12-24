@@ -1,10 +1,5 @@
 {
   "seen": [
-    "323529b1006e6a78187d4a7cbf4ff2873f2a0178a545224615b16f16beba33fe",
-    "9679d78fb57713debc0dd6909417fdb957333264c2c1178973cd6ed1ae04b944",
-    "f52a1798fb63f174ac9718ce6a41c55003a07b74d4e7f48a004d711884898a2c",
-    "c03abcad8b56a0ffb067a9458680a505467d17567c41cabf692227122d3e9f1c",
-    "7781478bb8e55a9e6f4bc91f380b5ec6451b18a54d3a9a449266cc0a6363985c",
     "46fcdf28ee556968b3b3e6beaea596972424c6fbfc32e66823e26f2cb6e2f2d8",
     "9b1f6e2bd4a6b8f449a9561c71de4c14aa86f50b816514106febfc9e06d1e92d",
     "3e2c794db80318d3db27640cbd96a26c70df73c87086a2190ef72e78a67ba4c4",
@@ -4999,14 +4994,14 @@
     "c9ac2cc8c5841715676da5e6367414760af3e44c8c080d91c461f1bc7e165a02",
     "de8b1ed54f509748d66167c67308e8dab6f8086875378deb6837659c762af608",
     "de8b1ed54f509748d66167c67308e8dab6f8086875378deb6837659c762af608",
-    "0b190cf5ea4cdb0b05482ba3a20732e9c9197e4692019eeb31da59d237297040"
+    "0b190cf5ea4cdb0b05482ba3a20732e9c9197e4692019eeb31da59d237297040",
+    "927b54d824e30828076b6e198d048cbe836945b8ccc3a4bc7ce3f18369df414b",
+    "eb47f9eacc1d48d158dfafb8c6febc33f75a321394db99f11cafca251294e6d5",
+    "696acf9c266a80dbf8ee3469574697c8d7da60a11a27b6a23f37b95262d19dff",
+    "8ef11b3c5b2bbaf141ab667ec3a4ee6ef885359eb855417607fbdb8d4a3f5b4d",
+    "3f4b6db68285dd1f5aa0778b259f507ecaadcdecd7bf1af6b26cf301cfd2f62a"
   ],
   "titles": [
-    "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
-    "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
-    "TINI & Rodrigo De Paul Wedding Photos Shared by Guests Including Lele Pons, Greeicy & More",
-    "Antibody treatments are about to take a huge leap forward",
-    "HMRC denies 'covering up' hack stealing 8.5 million people's data",
     "Traffic police impound 1,513 noisy motorcycles in 38-day crackdown",
     "I'm canceling my Anthropic Max subscription",
     "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
@@ -5301,22 +5296,27 @@
     "Shah, Modi discuss Nepal-India ties in telephone conversation",
     "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
     "When HBO's New Harry Potter Series Officially Arrives on Christmas Day",
-    "Celebrate nature's wild and wacky creatures with Animal Oddballs"
+    "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+    "What time are the Infinite Hours in Fortnite Infinite Season 1?",
+    "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
+    "Two arrested with suspected brown heroin in Jhapa"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 17,
+      "entertainment": 18,
       "tech": 17,
-      "nepal": 17,
-      "gaming": 17,
-      "music": 17,
+      "nepal": 18,
+      "gaming": 18,
+      "music": 18,
       "science": 6,
-      "business": 3,
+      "business": 4,
       "ai": 4
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 170
+    "calls": 171
   }
 }
