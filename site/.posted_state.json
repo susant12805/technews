@@ -1,10 +1,5 @@
 {
   "seen": [
-    "a8383fadee00826e7f912447b81a033d17d75ffc3643bce6cd7798c5b000a6d4",
-    "1340e8f9aae7659f6e0589a9193fd799fcf6deb3ca50e2427dae84bd473561dd",
-    "ead0e370247757cf9643c3a82de9ab1e18daa325cb7fe50a3c4982130990a32d",
-    "cd870b4efbfe54feddaf086adc460f71509c12ba3a653cfcaa63cad484e7f5e8",
-    "6bfb0a420910498200860e8837bb306b14247f5bb95ec3059b21f22f8a2d8a39",
     "2d5f451276cd678ec71e54f842d5bdc5e205b6ff12b4faa760f0dfb5e450aa00",
     "83c3b2c0d1c17fdc950b1bb425241b55d67439cbc4796b573fcb487c39dc006a",
     "8e3b476b03d733cba37f344a3fc1e7cc2dad13a703ee08b7b11b964c3fddfba8",
@@ -4999,14 +4994,14 @@
     "5bdd4a7b3a6a17aead300edc48b50047c96392212bb845a87bdf7a4c492baa1a",
     "60fc596badc8a40c653ae3d96b45529e20e84c0037d068d0fadc4a1620f28860",
     "75047eab7ecf628d35efa972d93dbd599a814012cd3fba1419f8814dbcad2e2e",
-    "0092c554ba20ae8158a3ab899755a3921ea6aa5e9221b9b668ab89d47f1ddfba"
+    "0092c554ba20ae8158a3ab899755a3921ea6aa5e9221b9b668ab89d47f1ddfba",
+    "5432372ef13d0fe96344992cf774933c81a0f3473c629a13309413d1454447a5",
+    "f8bfe5895e34b79e0130cb4feb294be3970873d3d48a7da512779eacfc572fde",
+    "1f076a953ffbbbc81d0488be5b3d39576fc1b29f07e04ed367cff3c66e363c29",
+    "a557b44686691ac602bf3058115071d409b428fb53f53686dd3f6b2533e167dd",
+    "6578fc459ec331d77c6e64b8c5e13451f383ad118190447bd106a64f788515df"
   ],
   "titles": [
-    "Top 2026 Music Lawsuits, Doechii’s Gotye Response, Prince Estate Battle & More Legal News",
-    "I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De-Loop, And Crash-Landed It Into The Sea",
-    "Earendil releases Pi Roam, an open-source agentic operating system",
-    "Coinbase customers’ identity verification data was exposed in a data breach",
-    "Proton takes on Google Translate with a privacy-focused translation service",
     "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
     "Tim Sweeney Digs Himself A Deeper Hole, Attempting To Explain A Hypocritical Stance On AI",
     "Luke Kirby To Headline ‘Bannerman’, Five Others Cast In Spy Drama Series For AMC & Netflix",
@@ -5301,20 +5296,25 @@
     "Newar community celebrating Yomari Punhi today",
     "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
     "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
-    "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars"
+    "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
+    "Foreign eyes on Nepal’s airports again",
+    "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
+    "Panteón Rococó Temporarily Bids Farewell to the Stage: ‘It’s Time to Enjoy What We’ve Harvested & Embrace What’s to Come’",
+    "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 1,
-      "tech": 1,
-      "nepal": 1,
-      "gaming": 1,
-      "music": 1,
+      "entertainment": 2,
+      "tech": 2,
+      "nepal": 2,
+      "gaming": 2,
+      "music": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 10
+    "calls": 11
   }
 }
