@@ -1,11 +1,5 @@
 {
   "seen": [
-    "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
-    "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
-    "722b99092f7f47ee63816782767f882fd552eb24f07909f981329d9bc50b05c4",
-    "74a77679e10f9f926db9d068fe781a6f39f910da0f1c95881564cb59b28ce13e",
-    "e5fde5d7b5e217a3e5658747840ab1090d102acdb704f646e1e73035402c734a",
-    "2ee00bf240b587b62290648eee2fa2e87dd7da930f41695b1b2b74ea88dc553e",
     "dceb735677c19b7b67dbf73615959310f2d96f39c38d554b0b895c419fdc4970",
     "e060ab303ff6c9f9a2261ea19f4fff671c23b8ff0d79c04be49ebb27db383e73",
     "4a57826f512bddf04804566010a6597ecbd8d0a65becd6f2f9b2c2619ecae96d",
@@ -4999,15 +4993,15 @@
     "0c6f087c6ba031a6e31e78f9ec4eb31e5d858d7974233595fe5b5705f738cb58",
     "02bdb00ed893ed7a8d9c44c982ca3c24adbed5490614f5d6b2634b978653fb85",
     "e51d2a007e0412f9459be40e846df91493c2e8de0a82024b4dc662c2d8ff5b19",
-    "e0e4f03e113c347b5d9c9a52d74fac6c69f2f62ce6a2e9560bd9aa40d6fccb5d"
+    "e0e4f03e113c347b5d9c9a52d74fac6c69f2f62ce6a2e9560bd9aa40d6fccb5d",
+    "39dd0ca7f3fe363a68dfbe59eac1f6ab94fccaafd469f4d39716ba62b497d3dc",
+    "1cc0345fc45a9f5e190ffebd9bf8149c78f331be49354ae798cb669205dc2ab6",
+    "39554989e22cc07ed738f6e9e61467f998546b3775da3a033eaf127eb63ea569",
+    "5445780bf1894c1ca5f0037f6a13ba1414203a22cde297d132776d2b9001a2e9",
+    "3e70f234ca48291453fdcfe2de80a90baded8b0a802700f97de9b9bc20d6707f",
+    "427fda9871f4f408903be60da07b530f2f78659a25e4147f36f2775eecc06934"
   ],
   "titles": [
-    "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "Why biologists sense an AI reckoning ahead",
-    "Ask HN: So, where is all the improvement?",
-    "SpaceX Super Heavy Booster Heads to Launch Pad",
-    "Claude sabotaged latest Strata 0.2.35 release",
-    "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "Skydance Legal Chief Makan Delrahim Unveils Senior Leadership Team",
     "Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts",
     "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
@@ -5301,21 +5295,28 @@
     "Clint Eastwood Was Hollywood’s Most Economical Director",
     "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
     "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "South Korea's 'divorce of the century' closes as court confirms $700m settlement"
+    "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
+    "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "Light rain and snowfall likely in Himalayan regions",
+    "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
+    "You Can’t Be Hyperbolic Enough About Clint Eastwood",
+    "US AI regulations, from principles to (a lack of) actions"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 4,
-      "tech": 4,
-      "nepal": 4,
-      "gaming": 4,
-      "music": 4,
+      "entertainment": 5,
+      "tech": 5,
+      "nepal": 5,
+      "gaming": 5,
+      "music": 5,
       "science": 1,
-      "business": 1
+      "business": 1,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 40
+    "calls": 41
   }
 }
