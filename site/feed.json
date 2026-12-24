@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=8190285eefd4a058844904dc0e1102ede4bc9cc5a55a97969c6775ebf321e876",
       "source_title": "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "द किलरका गिटारवादक डेभ किनिङको अर्को साता मुटुको शल्यक्रिया हुने",
+      "summary_ne": "स्ट्रोकको पीडा र घरमा चोरी भएपछि गिटारवादकका लागि सन् २०२६ अत्यन्तै कष्टकर बनेको छ। द किलरका डेभ किनिङको अर्को साता मुटुको शल्यक्रिया हुनेछ।"
     },
     {
       "id": "d9755defa8fd5590addfccfe0e5a3c5a3b8cf7af5a8ac721737802bfde44512d",
@@ -54,8 +56,9 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2020/05/Flydubai-640x360.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=4c6fa2ae4d76686c4de9c3392995d082d7a7c5d35969c076bb6bdf16c4abaaf7",
       "source_title": "Dubai–Pokhara–Dubai flights serve more than 20,800 passengers in three months",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-24T06:20:25.094828+00:00"
     },
     {
       "id": "77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04",
