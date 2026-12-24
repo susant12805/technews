@@ -1,14 +1,5 @@
 {
   "seen": [
-    "cd36189b9801a4d8fb05c4ec730f67ec97d3ae2f7b5e94f420651aaa8f48198c",
-    "9c01695d3ffa3fc8474c3c97439150ce83f1237ee5a070741075dd07b4043a73",
-    "d9c6fe283fad46efdb8ee5d591abd2f82abb358846007cc3969efe4b99363fc5",
-    "423c82f667c90a750c7378116e9e12fa258cc9dc8e6b751cbbc88747d420cdc7",
-    "6cee44b523b9e70821afa50ea7e41c4e0c13b64d5f5296c7c57a96633959e3e7",
-    "0bd986effd759336240e9fd27cabddd3ec658e1b716840b864a2ebcaee632c88",
-    "b3449e0c5cb4c0397849c13b428507c35346f4b25c5547a5a91ec30b52923c5d",
-    "bbcf6a29ccfd9d44b27393b374a8e3f56f5826c0648a180a3b589ce27b581fcb",
-    "64bc0ee339f761bc5aeea60509484ad64b421807531939e4cdc01f5c0c41d7e8",
     "2b9ad37542088474a5a111aa60a8d50a9ab61ab6b66e773f6fc94ff6084434be",
     "31b53a897dbe0ae55660198f0358720b016860f6e00a636093200651a01116a6",
     "80363782931fdc26cf2877cb58f65f9cd235845eea2c286491462f3cd2f6971b",
@@ -4999,13 +4990,18 @@
     "aebb173920457a401f62a99e7fedebd80f8f0e8d2077ca6ca69e907866665a2e",
     "c11735b9576ecb882c4353689de217f6962d02a309d669d3e4d0d37badae26ae",
     "56eb9b3164bd72970eda7d6c04ef15ca4007b62ccfcf6c6ba23ea9013c5026ca",
-    "5adb2f1012046ad75d5e2291151cb031960e00558b58afd40509b7b5084f38cf"
+    "5adb2f1012046ad75d5e2291151cb031960e00558b58afd40509b7b5084f38cf",
+    "37f699b5d555f09e12ea0035fdd0399a051ece413d83787cc7781eaad7b034d1",
+    "4436958b4dd03aa3051f4b3f1ebc357b53c74e1ba7a9d3e49830286f1d515e45",
+    "83565bf89d481b809bf0a085d338c62375338b3efe3ecae0a1df28333955405f",
+    "6b2164a3bdad2b5490c7a7b167e89a906038b1f2b0225cef907a9b998234f635",
+    "2baee512aa0230ed1c2305a7052ab91866f844298f01d2f8a61c455552e6c1c7",
+    "0db27affaf627295f4d25609dd56b3e53c60cd2eb4910f1f7a47af80df273e9a",
+    "ae88d1a1a0286b5bef09c1d9c1b54456212aef3d361f980490a248d2fc50a146",
+    "b39d230987f059ff82883ffb60764e317f49745619f47b64c296b7525693f2fa",
+    "242f673898b2cc5327578256ba509c85f21edb036057dc81e5dfe9fa57f06349"
   ],
   "titles": [
-    "All Lombank Ocean Beach safe code locations in GTA 6",
-    "The Waitresses’ Chris Butler: Gwen Stefani Ripped Off “Christmas Wrapping”",
-    "Bagmati Provincial Assembly meeting postponed until further notice",
-    "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
     "NASA Awards Contracts to Expand Moon Base Development",
     "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
     "PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping",
@@ -5301,15 +5297,19 @@
     "Four-party alliance agrees to form Madhesh govt under JSP’s Saroj Yadav",
     "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
     "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD",
-    "We’ll soon find out if banning social media boosts children’s mental health"
+    "We’ll soon find out if banning social media boosts children’s mental health",
+    "Home Minister directs authorities to prepare integrated township plan for Bhotekoshi flood victims",
+    "How a small audio drama studio is landing big names",
+    "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+    "See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 8,
+      "entertainment": 9,
       "tech": 7,
-      "nepal": 8,
-      "gaming": 8,
-      "music": 8,
+      "nepal": 9,
+      "gaming": 9,
+      "music": 9,
       "science": 2,
       "business": 1,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 80
+    "calls": 81
   }
 }
