@@ -1,7 +1,5 @@
 {
   "seen": [
-    "8354f995cdbe4804a510f437d85684566c93faf2957225ff4b10fc78d4250401",
-    "71387047ecdffc6ac27f8853cf169551febd4a78d975b6b621d8fc938d519cf8",
     "334115a10adf28abd9326a05795254e5eabcf62cd07f02440fe14a4599a2ca3f",
     "453a67b0ef0091fd3840314d2cf4169291b4e721c6c9cd7f0d5e3c7b7f4a3582",
     "29c2e3e4529e93d4ee5f8018d4f080ebfcfcfd8e7786b6df715f66da9e0a7aaf",
@@ -4999,10 +4997,11 @@
     "84741cb529567be332b566212c5749ca8e218dfb399012f0e306509aee023e43",
     "fbc69633c189553cde05892697cf66195b952275c6eadfec1a1cc1fafc487d79",
     "0d56638a8969be25692cfbba5b20613965fb31059c5cf8f6e44828c0692f4ba0",
-    "6222441e51ad4da744f05fd97fa569e7c14c2678763f0567ff6fdec8e6b6a7d3"
+    "6222441e51ad4da744f05fd97fa569e7c14c2678763f0567ff6fdec8e6b6a7d3",
+    "771bc689e3390b821d3b1244678c0f24de13ffb9bfd6838f50f3864b106838a2",
+    "34700f698502ae967394cb0a9a04d1781e24ae99e76f21bebb3fcae4d357b15a"
   ],
   "titles": [
-    "The maker of Sancho seeks revival after fire, debt, and years of losses",
     "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
     "Richard Portnow Dies: ‘The Sopranos’ Actor Was 79",
     "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
@@ -5301,12 +5300,13 @@
     "5 Perfect ‘Peanuts’ Comics That Capture the Excitement of Christmas Eve",
     "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
     "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
-    "Tobacco giant Imperial Brands set to leave London in £31bn takeover"
+    "Tobacco giant Imperial Brands set to leave London in £31bn takeover",
+    "The night sky is not your server farm"
   ],
   "daily": {
     "2026-12-24": {
       "entertainment": 11,
-      "tech": 8,
+      "tech": 9,
       "nepal": 11,
       "gaming": 11,
       "music": 11,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 109
+    "calls": 110
   }
 }
