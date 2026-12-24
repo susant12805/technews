@@ -1,12 +1,5 @@
 {
   "seen": [
-    "854ff28b59ce9c279318f17b23fc6e927dcf003ed3ccfd059f79f731e0aa56af",
-    "71ee7fd86e1a9da894c5908f769d3b7ac8e940c4457ee1a4e0b40c05605cf668",
-    "9378bc62f4ec7d064823bc56bd6bfd3be45134d34f52306e41ca336362780bd1",
-    "0cb2467172f7210423064a5134608add481df87769bbee2f0bf3310132716005",
-    "fb93c0c8c49dffaada9deaeccc01e5e38b6e6109b8b4e28375ae4ca7bf74f1f4",
-    "43b6a3b1d4e1733b8ca046c44bce7563007ef5d568e1e148d409303a1d3d90d5",
-    "00967ae62257cf3d496936ebd52862cd3551adf154cc1658aa818b4d6672242e",
     "d2d0f69e0f30222a23e9b10848dfcb8cfdf7f0130ecdc6ff5f0b370c14925ade",
     "12e17d24928498497ee09c3395fd2d0c71ecb14b0fc3351a68c92ca4716a617d",
     "204c9deb418e2e039faa4d304983fd76dcee2f0e51d2b1a33cc20121070772a0",
@@ -4999,14 +4992,16 @@
     "1980cca89c9794fa08f237c6155f3e526be72fb1f02e7d0f01168f69f78d841b",
     "b17fe1afa13ed72718becf5fddb0bee9c5ed1e8aafdcc4a5916f39b4a3e00f69",
     "3363f1e36eb0b52c1805399189ad2721a30883a2149d4828cc1923c668a9aed7",
-    "f7aaa9e5b8b81fb2199a4f73eccdfb4054d1e8a3d484b0bd6cd40bfde6e8658c"
+    "f7aaa9e5b8b81fb2199a4f73eccdfb4054d1e8a3d484b0bd6cd40bfde6e8658c",
+    "cadc407210afd86cd63b076e59bb196a996129871686df1e46c24212654eca1d",
+    "aa49f7981847094adee7a950c510a6a4c1b9f60423df766220941f85c03d310c",
+    "3e09ac377c2765142656b4cb511621090b8f557252a2e2e810069817675d5f7a",
+    "0ce9e5a0fc23ab6ee58edf25295f9f8d8ab25a0ec8c75916199f159e8f807101",
+    "3ff2213f55d0af20bbda65be8aa30d108dd59dd57ea43f10d560522b33aeffb1",
+    "4ebecd6d67dd6df5bec0c3827ed73961b01767292f05b6cb940ab0b840637d36",
+    "0885d810cdac2304be6e9d287c7746a37b73f3d29dd6dec4432e0aa0b868ba4a"
   ],
   "titles": [
-    "Skydance Legal Chief Makan Delrahim Unveils Senior Leadership Team",
-    "Wham!’s ‘Last Christmas’ Leads Flurry of Holiday Hits on Global Charts",
-    "Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art: ‘It’s Purely Human Plagiarism’",
-    "Robots build solar farms as US solar power growth faces labor shortage",
-    "NEPSE declines 10.14 points to close at 2,561.23",
     "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
     "Google Antigravity on Android and iOS",
     "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
@@ -5301,15 +5296,20 @@
     "Light rain and snowfall likely in Himalayan regions",
     "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
     "You Can’t Be Hyperbolic Enough About Clint Eastwood",
-    "US AI regulations, from principles to (a lack of) actions"
+    "US AI regulations, from principles to (a lack of) actions",
+    "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+    "PM Shah extends greetings on Yamari Punhi and Jyapu Diwas",
+    "A sonnet for another machine",
+    "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
+    "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 5,
-      "tech": 5,
-      "nepal": 5,
-      "gaming": 5,
-      "music": 5,
+      "entertainment": 6,
+      "tech": 6,
+      "nepal": 6,
+      "gaming": 6,
+      "music": 6,
       "science": 1,
       "business": 1,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 50
+    "calls": 51
   }
 }
