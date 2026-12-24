@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24T12:36:34.606338+00:00",
+  "updated": "2026-12-24T13:01:00.661117+00:00",
   "posts": [
+    {
+      "id": "830e7132489a3448ea06953740d60b7ce34c4e3599fb24beded9634e343383c4",
+      "created_at": "2026-12-24T13:01:00.661117+00:00",
+      "category": "science",
+      "headline": "Researchers identify specific neurons that trigger breast milk release",
+      "summary": "Scientists have discovered that nipple neurons sense suckling and induce lactation. This finding could lead to a better understanding of why some individuals are unable to breastfeed.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_325007392.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=830e7132489a3448ea06953740d60b7ce34c4e3599fb24beded9634e343383c4",
+      "headline_ne": "शोधकर्ताहरूले स्तनको दूध निस्कने प्रक्रियालाई सक्रिय पार्ने न्युरोन पत्ता लगाए",
+      "summary_ne": "वैज्ञानिकहरूले स्तनपान गराउँदा दूध प्रवाह गराउन र महसुस गर्न मद्दत गर्ने निप्पल न्युरोन पत्ता लगाएका छन्। यो पत्ता लागेसँगै केही व्यक्तिहरू किन स्तनपान गराउन असमर्थ हुन्छन् भन्ने कुरा बुझ्न मद्दत पुग्न सक्छ।",
+      "source_title": "We finally know which neurons trigger the release of breast milk",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f316dda5f9c36a5ec7af0a7c0b6ece93f865ab059d235914cabd3962e6e79f0e",
       "created_at": "2026-12-24T12:36:34.606338+00:00",
@@ -2441,23 +2457,6 @@
       "headline_ne": "चार्ली एक्ससीएक्सले स्काई फेरेइराको ‘चेन्स’ क्रेडिट्ससम्बन्धी दाबीको जवाफ दिँदै भनिन्: ‘यो हानिकारक र विध्वंसकारी छ’",
       "summary_ne": "फेरेइराले 'वुदरिङ हाइट्स' साउन्डट्र्याकको 'चेन्स अफ लभ' आफ्नो पुराना डेमोमा आधारित रहेको आरोप लगाएकी थिइन्।",
       "hot_since": "2026-12-23T10:40:44.521080+00:00"
-    },
-    {
-      "id": "66ac6eeb1dc15e685b384b9b4babe11a11b84d48c5330d5add9d8067a0764ae4",
-      "created_at": "2026-12-23T06:15:32.104466+00:00",
-      "category": "entertainment",
-      "headline": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
-      "summary": "Chris Hemsworth is expressing his gratitude after Avengers: Doomsday‘s box-office success. The actor reprised his role of Thor and reflected on playing the superhero across the Marvel Cinematic Universe over the years. “Just wanted to say a massive thank you from the bottom of…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/chris-hemsworth-thor-avengers-doomsday_a32184.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=66ac6eeb1dc15e685b384b9b4babe11a11b84d48c5330d5add9d8067a0764ae4",
-      "source_title": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-23T06:15:32.104466+00:00",
-      "headline_ne": "‘एभेन्जर्स: डुमड्स’ को बक्स अफिस सफलताबीच थोरको भूमिका बारे क्रिस हेम्सवर्थ: ‘यो एउटा परम सौभाग्य र अधिकारको कुरा हो’",
-      "summary_ne": "क्रिस हेम्सवर्थले ‘एभेन्जर्स: डुमड्स’ को बक्स अफिस सफलतापछि आफ्नो कृतज्ञता व्यक्त गरेका छन्। अभिनेताले थोरको भूमिकामा पुनरागमन गरेका छन् र मार्भल सिनेमाटिक युनिभर्समा वर्षौंसम्म यो सुपरहिरोको भूमिका निभाएको अनुभवबारे स्मरण गरेका छन्। “म हृदयदेखि नै धेरै-धेरै धन्यवाद दिन चाहन्छु…”"
     }
   ]
 }
