@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=0885d810cdac2304be6e9d287c7746a37b73f3d29dd6dec4432e0aa0b868ba4a",
       "source_title": "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "ट्र्याक्सन एलोपेसियाबाट पीडित भएपछि कपडा प्रत्यारोपण गराएको लिज्जोले गरिन् खुलासा: ‘अब हामी यी कुनाहरू भर्नेछौँ, हनी’",
+      "summary_ne": "गायिकाले कपाल झर्ने समस्यासँगको आफ्नो अनुभवबारे खुलेर कुरा गरिन्।"
     },
     {
       "id": "4ebecd6d67dd6df5bec0c3827ed73961b01767292f05b6cb940ab0b840637d36",
@@ -188,8 +190,9 @@
       "headline_ne": "दक्षिण कोरियाली अदालतद्वारा ७० करोड डलरको सम्बन्धविच्छेदको फैसलालाई अनुमति",
       "summary_ne": "दक्षिण कोरियाली अदालतले ७० करोड डलरको सम्बन्धविच्छेदको सहमतिलाई पुष्टि गरेको छ। यससँगै एसके ग्रुपका अध्यक्ष र उहाँकी पूर्वपत्नीबीचको नौ वर्ष लामो कानुनी लडाइँ टुंगिएको छ।",
       "source_title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-24T05:10:28.735145+00:00"
     },
     {
       "id": "80a48f888933360da5d01272d0ba9a4919ca2a1f829c8f34e423f0cbb5d3d613",
