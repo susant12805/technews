@@ -1,10 +1,5 @@
 {
   "seen": [
-    "8d7f31f94f95664f5e873ba93ea9647059d948dba757e47d83c90b25441075e5",
-    "2b86eb03adb3bd838062b4dcc79916dc26d3865ab6ae03ad1ee7a54c1735acb2",
-    "d13b91ca876e5f6c83fc8abfc44c89a8497c899235206f3dd771a029a99ca7d2",
-    "10459c1a0e32a6ab8241d1f700165da9da0398db4a9bfc1ff0136958e7ba0d08",
-    "efba4d1d386abefd7dcc3a5403e6fc3f3367fbefc5dad21be23fcf837de35912",
     "ad53d3df77ba97055d2bdb80517114b94c66c3313027cd9a1ed9c3813c828606",
     "f6e06aa4c36f940b449e895248bece56639d809b83196a280dc0b607e376d85e",
     "47d7d32bc546b2a226c37933a8d5cc2e28cee019a59b825e00061d09ea9f6fde",
@@ -4999,13 +4994,14 @@
     "888b1900e5535821311f1c4fdcb399e911fa5835a09154c54fe83f9a46b57411",
     "70b6a6367853d148c51527def43d3a32f78c8695ec27b2787efdfb131885cb73",
     "cd77e614d6c11d7ac12d4dde2137ef22c3aebe997ebf53a11789acdcd62d9dfe",
-    "5b02c2f396dc69e8863342a7136b97f5fa096a77ac652ce0032be50ba8218197"
+    "5b02c2f396dc69e8863342a7136b97f5fa096a77ac652ce0032be50ba8218197",
+    "1652a9f35ec3f16357d1af5bdbd1238b42fb9d65edd73cc2486bd2c30bba3229",
+    "37eb1d1ffd38c1938de19092e0e5cf68a374bb50a4b45814ecd7121043b77bc3",
+    "420967541560a308fc7ff79c17337752566ff7cb847bd9b3f0b2b29635aa0ff5",
+    "5a8bead9936bce7f1e498f964a899aa6a94ebe182ba8e1e268de53bd4373104f",
+    "676a33529e66e691b32715c617f5791495120cd0839267249f52ddd14548b71a"
   ],
   "titles": [
-    "'They could end up being your boss': The risks and rewards of workplace romances",
-    "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
-    "EFF's new browser extension strips Google and Bing down to Just the Links",
-    "The 11 Buzziest Reality Shows Premiering in 2027",
     "Every Woman Nick Cannon Has Had Kids With, From Mariah Carey to Alyssa Scott",
     "The maker of Sancho seeks revival after fire, debt, and years of losses",
     "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
@@ -5301,15 +5297,19 @@
     "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’",
     "AI is giving people an extreme case of future shock",
     "OpenAI resumes testing model that wrote poetry and held a wedding",
-    "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere"
+    "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "Final rites of peacekeeper Karki performed on Mahakali River bank",
+    "5 Perfect ‘Peanuts’ Comics That Capture the Excitement of Christmas Eve",
+    "Quevedo & Elvis Crespo Take ‘La Graciosa’ To No. 1 on Tropical Airplay",
+    "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’"
   ],
   "daily": {
     "2026-12-24": {
-      "entertainment": 10,
+      "entertainment": 11,
       "tech": 8,
-      "nepal": 10,
-      "gaming": 10,
-      "music": 10,
+      "nepal": 11,
+      "gaming": 11,
+      "music": 11,
       "science": 3,
       "business": 1,
       "ai": 2
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 100
+    "calls": 101
   }
 }
