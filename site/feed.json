@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24T02:40:35.084283+00:00",
+  "updated": "2026-12-24T03:45:33.730291+00:00",
   "posts": [
+    {
+      "id": "e0e4f03e113c347b5d9c9a52d74fac6c69f2f62ce6a2e9560bd9aa40d6fccb5d",
+      "created_at": "2026-12-24T03:45:33.730291+00:00",
+      "category": "business",
+      "headline": "South Korea Court Confirms $700 Million Divorce Settlement",
+      "summary": "A South Korean court has confirmed a $700 million settlement, closing a nine-year legal battle between the SK Group chairman and his ex-wife. The ruling officially concludes the high-profile divorce case.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e0e4f03e113c347b5d9c9a52d74fac6c69f2f62ce6a2e9560bd9aa40d6fccb5d",
+      "headline_ne": "दक्षिण कोरियाली अदालतद्वारा ७० करोड डलरको सम्बन्धविच्छेदको फैसलालाई अनुमति",
+      "summary_ne": "दक्षिण कोरियाली अदालतले ७० करोड डलरको सम्बन्धविच्छेदको सहमतिलाई पुष्टि गरेको छ। यससँगै एसके ग्रुपका अध्यक्ष र उहाँकी पूर्वपत्नीबीचको नौ वर्ष लामो कानुनी लडाइँ टुंगिएको छ।",
+      "source_title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "80a48f888933360da5d01272d0ba9a4919ca2a1f829c8f34e423f0cbb5d3d613",
       "created_at": "2026-12-24T02:40:35.084283+00:00",
@@ -2446,23 +2462,6 @@
       "hot_since": "2026-12-22T21:50:30.100343+00:00",
       "headline_ne": "Ask HN: के तपाईँ आफ्नो काममा क्लाउड (Claude) प्रयोग गर्न छोड्दै हुनुहुन्छ?",
       "summary_ne": "क्लाउड (Claude) को विकासकर्ता-विरोधी व्यवहारका कारण धेरै मानिसहरूले आफ्नो व्यक्तिगत सदस्यताहरू रद्द गरिरहेको देखिन्छ। यद्यपि, एन्थ्रोपिक (Anthropic) को धेरैजसो आम्दानी API मार्फत इन्टरप्राइज उपभोगबाट आउने हो भने, काममा नियोन (Neon) वा आस्ट्रा (Astra) मा स्विच गर्दा राम्रो लाभ मिल सकता छ। यदि तपाईँले…"
-    },
-    {
-      "id": "e1cd75e7a9c2feabb336809152ded6018dd9feddc168c5c01ef1468fecc07d0e",
-      "created_at": "2026-12-22T21:50:29.985229+00:00",
-      "category": "gaming",
-      "headline": "Epic Games Prohibits Generative AI Training on Fortnite",
-      "summary": "Epic Games has updated its terms of service for games like Fortnite and Fall Guys to prohibit the training of large language models on them. Despite being supportive of generative AI tools, the company explicitly forbids using its published games for AI training purposes.",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-      "image": "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e1cd75e7a9c2feabb336809152ded6018dd9feddc168c5c01ef1468fecc07d0e",
-      "headline_ne": "एपिक गेम्सले फोर्डनाइटमा जेनेरेटिभ एआई तालीममा प्रतिबन्ध लगायो",
-      "summary_ne": "एपिक गेम्सले फोर्डनाइट र फल गाइजजस्ता गेमहरूका लागि नयाँ सेवा सर्तहरू जारी गर्दै तिनमा ठूला भाषा मोडलहरूको तालीम गर्न प्रतिबन्ध लगाएको छ। जेनेरेटिभ एआई उपकरणहरूलाई समर्थन गरे तापनि कम्पनीले आफ्ना खेलहरूलाई एआई तालीमका लागि प्रयोग गर्न स्पष्ट रूपमा निषेध गरेको छ।",
-      "source_title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-22T21:50:29.985229+00:00"
     }
   ]
 }

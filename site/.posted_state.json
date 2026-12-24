@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7e9ce858201a7d7fb9bde26dc137b718a31ee22d5ce7ff64b6791dad89fa6774",
     "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
     "2a85c7e34ed3dd7f116b953c100aec23c3b04934e3820757461bd60397d17c3c",
     "722b99092f7f47ee63816782767f882fd552eb24f07909f981329d9bc50b05c4",
@@ -4999,10 +4998,10 @@
     "80a48f888933360da5d01272d0ba9a4919ca2a1f829c8f34e423f0cbb5d3d613",
     "0c6f087c6ba031a6e31e78f9ec4eb31e5d858d7974233595fe5b5705f738cb58",
     "02bdb00ed893ed7a8d9c44c982ca3c24adbed5490614f5d6b2634b978653fb85",
-    "e51d2a007e0412f9459be40e846df91493c2e8de0a82024b4dc662c2d8ff5b19"
+    "e51d2a007e0412f9459be40e846df91493c2e8de0a82024b4dc662c2d8ff5b19",
+    "e0e4f03e113c347b5d9c9a52d74fac6c69f2f62ce6a2e9560bd9aa40d6fccb5d"
   ],
   "titles": [
-    "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
     "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
     "Why biologists sense an AI reckoning ahead",
     "Ask HN: So, where is all the improvement?",
@@ -5301,7 +5300,8 @@
     "Korala records Rs. 42B imports,  collects Rs. 18.10B revenue",
     "Clint Eastwood Was Hollywood’s Most Economical Director",
     "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
-    "Anthropic’s AI models could get better at evading oversight, safety researchers warn"
+    "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "South Korea's 'divorce of the century' closes as court confirms $700m settlement"
   ],
   "daily": {
     "2026-12-24": {
@@ -5310,11 +5310,12 @@
       "nepal": 4,
       "gaming": 4,
       "music": 4,
-      "science": 1
+      "science": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 39
+    "calls": 40
   }
 }
