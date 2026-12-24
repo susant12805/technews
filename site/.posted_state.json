@@ -1,6 +1,5 @@
 {
   "seen": [
-    "d2d0f69e0f30222a23e9b10848dfcb8cfdf7f0130ecdc6ff5f0b370c14925ade",
     "12e17d24928498497ee09c3395fd2d0c71ecb14b0fc3351a68c92ca4716a617d",
     "204c9deb418e2e039faa4d304983fd76dcee2f0e51d2b1a33cc20121070772a0",
     "90f085c94c2c60b8e09236c54e614e1ea8ada718f61ba712b8207ee5fdeca02f",
@@ -4999,7 +4998,8 @@
     "0ce9e5a0fc23ab6ee58edf25295f9f8d8ab25a0ec8c75916199f159e8f807101",
     "3ff2213f55d0af20bbda65be8aa30d108dd59dd57ea43f10d560522b33aeffb1",
     "4ebecd6d67dd6df5bec0c3827ed73961b01767292f05b6cb940ab0b840637d36",
-    "0885d810cdac2304be6e9d287c7746a37b73f3d29dd6dec4432e0aa0b868ba4a"
+    "0885d810cdac2304be6e9d287c7746a37b73f3d29dd6dec4432e0aa0b868ba4a",
+    "44a238c09a9fcbdabddad641bc600fd296eda0ffe50779283d2e2e071df5fd83"
   ],
   "titles": [
     "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-24",
-    "calls": 58
+    "calls": 59
   }
 }
