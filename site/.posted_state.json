@@ -1,8 +1,5 @@
 {
   "seen": [
-    "66489a8d3dff68af42d21df79812f7c8bd14a730c08f6fc8db5fe636bb39d2f3",
-    "a60f7afca1ee139e5fd0b58564dabcf5f321a1a7d6cec9fc678a4cf969b8cf32",
-    "9738bba12677b0f5678c2ba521501df5b7d13dccbabe6a15796eef26232e3bd7",
     "29279bc021f854b5ec4a76e9449ff63acc5e0eb0f645b57ae464222a27a589de",
     "654c8ce9666112c2d2b7ce7a939d1c9cf988d474e3a3ffc57c634a4f44ae6f29",
     "43ff20e9ad90b98b5c9a2bdd71da09a9f627f92508489749e0d3572f1d996f0c",
@@ -4999,12 +4996,12 @@
     "2cd0c62e6691e64f4ad087c6cbf025e65b02fbf2a8a714b6140f94650082463d",
     "13016afc9ba75babb298e61e0e76d68c867ca43ad8da35b04ffb1c48e0b8f803",
     "aeddd72761b5896285c82bcd954bdacdccab2dea40a60696cbf75692026650f0",
-    "abd366a988c1f7cced23ded349afe95341cacf9e8c9cbfc6660061f09ebdf6b1"
+    "abd366a988c1f7cced23ded349afe95341cacf9e8c9cbfc6660061f09ebdf6b1",
+    "1f896e488736677f83c78783fe9e79ec93033cb36405277deddfdb5338706f56",
+    "baa6ebb856214c15e19112330c03be0cc61dc011f2a5b2dcfd01ba96ee890afd",
+    "a3f3f80395be1fd6cc2fd2f99e542d5a6a4ffb754d6ab4d656a8813343efe8e8"
   ],
   "titles": [
-    "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
-    "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
-    "An update on OpenAI’s approach to safety cases",
     "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
     "Starship Caught",
     "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
@@ -5301,19 +5298,22 @@
     "Two killed, four injured in Arghakhanchi jeep accident",
     "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
     "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
-    "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good"
+    "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+    "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
+    "Peace eludes the home of a soldier who died serving peace",
+    "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 12,
+      "entertainment": 13,
       "tech": 4,
-      "gaming": 12,
+      "gaming": 13,
       "music": 6,
-      "nepal": 12
+      "nepal": 13
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 120
+    "calls": 121
   }
 }
