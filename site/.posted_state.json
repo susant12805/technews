@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f653a46da6a7e29dd04315c305f782e2ec4e412a02f5bf766a1f2db119549173",
     "99a5cb956657dc6d7067a056b6b9a7d6024331232fb4636e489d2d6cfb06cedf",
     "b8db05c4a9f73def57db726257624c39de9d829a35dc25731724444c5dbb5c89",
     "8d3b6011fb6caf4805e44db13ff424963c1b9ce7217fdb8dadc113dc3f18c8a8",
@@ -4999,10 +4998,10 @@
     "210b17ece05284f9e5106fe162c2978fb88eff9bf7b953dc1081058c5ec523c5",
     "da131ab04c6ffb57b491c26f24123edcde5cba0b398e1490fc0378e88f9a501a",
     "d090509cea68055ed49666dbdaef36fd26c5f7b1f8995c2c44c652b62255d516",
-    "4d974084dd17d7f66608875dc3b5efb80b917ebdd3bdda3b5eedcf5a84c91072"
+    "4d974084dd17d7f66608875dc3b5efb80b917ebdd3bdda3b5eedcf5a84c91072",
+    "5f86b03d24cce012ed111f5736c0ce1f56c78ab840b4132ebf10784f506c67c2"
   ],
   "titles": [
-    "Mistral Discovery: Frontier AI in the hands of scientists",
     "Govt abolishes Railway Department",
     "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
     "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
@@ -5301,19 +5300,20 @@
     "3 Elite Shows To Watch on Netflix This Weekend",
     "Jensen Huang and the dark side of the founder myth",
     "Two killed, four injured in Arghakhanchi jeep accident",
-    "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”"
+    "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
+    "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window"
   ],
   "daily": {
     "2026-12-25": {
       "entertainment": 12,
       "tech": 3,
-      "gaming": 11,
+      "gaming": 12,
       "music": 6,
       "nepal": 12
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 112
+    "calls": 113
   }
 }
