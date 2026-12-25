@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7dcd93c6593b6490c1123a0f3aef8cc802ea2452baea3449e738ba3f24736ca9",
     "2c87a6baf9ea1fc7caa30d477345bd293b606933d8a6f6f89b248a19412fb124",
     "c5a43e19f40913816c396300f0af5218d09143093f97987d90e3db5e96883384",
     "ab94efdc8b9d8e60419a21bb1f4b704338d633c54a4337bb465e73dc450bde6f",
@@ -4999,10 +4998,10 @@
     "b72dd9d9ca27a7efc752830427e3f728c83318c451b53b3da5f685212e4a61df",
     "a9fa877613c7306f642f36d448c0472df2eb6c026c2ac43d6c7d410511740a36",
     "8ab2e667d3d1876f92eb036c154ba2199c8cbff26d236c8e8c982d7706e5f11f",
-    "84e0ae49d93fcfed8b8d946630c934e4942f95736f3339b3f038808fdcdc0ba7"
+    "84e0ae49d93fcfed8b8d946630c934e4942f95736f3339b3f038808fdcdc0ba7",
+    "6e48c1f1e40fa63475ff4bfc2b4395870aaa48d251ea223c39a02f0275a85893"
   ],
   "titles": [
-    "Why TV prices are beating inflation",
     "How koalas are forcing us to rethink why some animals have cat-like pupils",
     "‘Avengers: Doomsday’ Crosses $1B in 6 Days as Its Record Monday Box Office Tops ‘Spider-Man: Brand New Day’",
     "OpenRouter Introduces \"Verified ZDR\"",
@@ -5301,7 +5300,8 @@
     "Disney Plus just gave Marvel fans the best Christmas present: a break",
     "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
     "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027",
-    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "China warns of global economic chaos over US chip law"
   ],
   "daily": {
     "2026-12-25": {
@@ -5309,11 +5309,12 @@
       "tech": 5,
       "gaming": 19,
       "music": 9,
-      "nepal": 19
+      "nepal": 19,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 186
+    "calls": 187
   }
 }
