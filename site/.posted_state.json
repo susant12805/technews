@@ -1,8 +1,5 @@
 {
   "seen": [
-    "25e08989eeb469a03d4bc17afad3fc284aa76fad0ab1eea64a4bcd50728077b4",
-    "f777f25da2e5b805235bb66284368bc593a02af6bdc11ebdf9329a71ed52dc6b",
-    "7b320b685ca393fde6644e6873c9880e16021da22de46f1569a4f843b25747aa",
     "c2166a13eabf6a420192eb4fed46c3dc4da1013325aa00c1fbd3030b127eca77",
     "23c24fb0e9b7bf4aec7fb8f8d0fb5b67823ac5505a586608d4d3cbc26112727f",
     "722dea66c74203ce4cccc871b5aff000bfa2a0f35f0f5fdcc09829eb45cbec7d",
@@ -4999,11 +4996,12 @@
     "6fda5e3ca03076a56dc73e03d4a6d32497b807b0c25e963ee42cee6c81a63ef5",
     "8d0a388468812d0c4afb4ba26e2474371282b59e389337baaa2894f5e6ddbdf7",
     "0dd318e1707a535ca6f3a7a420dc342310de70a34b72330dfdcb7da9f3c87f27",
-    "c7b4171ecbb34a852af5c28a7ae23f28324a9dc6bf8eed6bfd46b7b0462eba94"
+    "c7b4171ecbb34a852af5c28a7ae23f28324a9dc6bf8eed6bfd46b7b0462eba94",
+    "8039344b91c6e5b2ecd121da5494cf0a0a55e8791f5cd35e490b84ef3d934636",
+    "7a33896c08b05de7df0e1556e22910cde4cb7b8ff307c7e3a89feb68cd76d546",
+    "ff1db53a8662c0521ea30230bf9335456eec64c9754f5cfa78902bd56c0928d9"
   ],
   "titles": [
-    "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
-    "Linux on Apple Silicon M1-M6",
     "Forever No. 1: The Four Seasons’ ‘Sherry’",
     "Space Out in the Large Magellanic Cloud",
     "Sault Return With Surprise Album Untitled (Courage)",
@@ -5301,19 +5299,21 @@
     "Christmas being marked today",
     "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
     "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-    "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays"
+    "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays",
+    "Book-To-Movie Adaptations Coming Out In 2027",
+    "Gold and silver prices increase in domestic market"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 6,
+      "entertainment": 7,
       "tech": 1,
       "gaming": 6,
       "music": 6,
-      "nepal": 6
+      "nepal": 7
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 60
+    "calls": 61
   }
 }
