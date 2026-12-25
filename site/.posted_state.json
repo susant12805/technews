@@ -1,10 +1,5 @@
 {
   "seen": [
-    "cf0a055455c45147daa1e48e9411c67198e4dd9c70196ac5e366239430d8fcfd",
-    "1ce71e1e440d4c0ad775db906edbe70eda2a5a8b113e094b45ce3ea4af261e86",
-    "3efd18d0af707ef34273182382d1914be3b44b5bedac557274348ea22796bc44",
-    "0af7753d116d10962079c7f6eed53698393777130c1e7194289fb3a8d55f7074",
-    "9e467da3df0848bcfaf8c1bbf7d932d153c8456713103bb4afbba89760069e44",
     "d52eeb9758c6fdf1b33e9b98765d65ff6c67fd2840834bb7164284e4149a3cc4",
     "4840fbfe40c88ffb99b45b93993d0c5a91f834852045bab2fac9f1e5dc5b5cd5",
     "972336b98b976099dac656b7683d1997aff6652a9e253942dd9fb997ff61316d",
@@ -4999,13 +4994,14 @@
     "68c293dfac028ecd18d4bb1042a98aac8b58494cfd4ff5d7c28a563833a332f4",
     "77e71316ae1449c48abee96fdf9a98ded17eeb70eec93e125c125020b8f8b5c4",
     "78f525693a8ca3be4faa684033756eadeb5be305217cdb34d71d6debac8537ab",
-    "287a5d377e25f1776b825ace1e1cdbbe57e207b3204ef6fb0dc598bee4d142ae"
+    "287a5d377e25f1776b825ace1e1cdbbe57e207b3204ef6fb0dc598bee4d142ae",
+    "da2f7bc08c9ff95b27b9744422b809b25fdaaf21dce50788650a198d3da5c7d0",
+    "9ebf4475e0494bb7998aa7c18e5cf9db547f001f1ee70f8f42bf2a352cf3a653",
+    "a82292c42c0e48205914412c26c7593bbcdb0cb985bcecd2c1f4b340346dafa3",
+    "aeb930d1606a8770254cf164d670acb1ceddfcab18b8a842a20b08dbc3043714",
+    "aba02225466ccda9f40f6746c9b877871954171b9c8703d33a6949ac54c09aea"
   ],
   "titles": [
-    "AI claims another Millennium Prize Problem — the third this year",
-    "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-    "Ask HN: Are you going to stop using Claude at work?",
-    "CNN Renews ‘Have I Got News For You’ For Sixth Season",
     "Govt. to carry out permanent resettlement of flood survivors",
     "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
     "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
@@ -5301,19 +5297,23 @@
     "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
     "Govt proposes visa-free entry and stay in Nepal for non-resident Nepalis",
     "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir",
-    "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe"
+    "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe",
+    "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
+    "Minister for Communications Dr Timilsina visits Postal and Telecom Offices in Jumla",
+    "Harry Potter the TV Show Is a Poison Pill of Nostalgia",
+    "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 15,
+      "entertainment": 16,
       "tech": 4,
-      "gaming": 15,
-      "music": 8,
-      "nepal": 15
+      "gaming": 16,
+      "music": 9,
+      "nepal": 16
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 150
+    "calls": 151
   }
 }
