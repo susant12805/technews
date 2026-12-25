@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T21:50:30.471552+00:00",
+  "updated": "2026-12-25T23:30:38.117126+00:00",
   "posts": [
+    {
+      "id": "fb66b7d2b18afd17183652cac9ef84489c4de47b298128939abf8f1bb16c6433",
+      "created_at": "2026-12-25T23:30:38.117126+00:00",
+      "category": "ai",
+      "headline": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fb66b7d2b18afd17183652cac9ef84489c4de47b298128939abf8f1bb16c6433",
+      "source_title": "2026 was the year AI pace-quitting became a thing",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1f29bb8aea87197426550d6305ad9712561ed5af54b0f6255c18fb785b28c24e",
       "created_at": "2026-12-25T21:50:30.471552+00:00",
@@ -2432,23 +2446,6 @@
       "hot": false,
       "headline_ne": "मधेश सरकार जसपाका सरोज यादवको नेतृत्वमा गठन गर्न चारदलीय गठबन्धनबीच सहमति",
       "summary_ne": "जनकपुरधाम: जनता समाजवादी पार्टी (जसपा) नेपालका सरोजकुमार यादवको नेतृत्वमा मधेश प्रदेशमा नयाँ सरकार गठन गर्न चार राजनीतिक दलबीच सहमति भएको छ। एक सांसदका अनुसार नेपाली कांग्रेस, नेपाल कम्युनिष्ट पार्टी, जसपा नेपाल र..."
-    },
-    {
-      "id": "067d75e83cd3274d617ef71930292128401ce77af4d24de03c2a2a02b2014d56",
-      "created_at": "2026-12-24T07:25:26.745681+00:00",
-      "category": "entertainment",
-      "headline": "Clint Eastwood Died of Natural Causes, Family Confirms",
-      "summary": "Clint Eastwood passed away from natural causes, according to confirmation provided by his family to the Monterey County Coroner and Sheriff’s office. The news of his death was initially reported by Page Six.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/clint-eastwood-cause-of-death-1237257541/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=067d75e83cd3274d617ef71930292128401ce77af4d24de03c2a2a02b2014d56",
-      "headline_ne": "क्लिन्ट इस्टवुडको निधन प्राकृतिक कारणले भएको परिवारद्वारा पुष्टि",
-      "summary_ne": "क्लिन्ट इस्टवुडको प्राकृतिक कारणले निधन भएको उनको परिवारले मोन्टेरी काउन्टी कोरोनर र शेरीफको कार्यालयलाई पुष्टि गरेको छ। उनको निधनको खबर पहिलो पटक पेज सिक्सले सार्वजनिक गरेको थियो।",
-      "source_title": "Clint Eastwood’s Cause Of Death Confirmed",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-24T07:25:26.745681+00:00"
     }
   ]
 }
