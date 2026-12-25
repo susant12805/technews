@@ -1,11 +1,5 @@
 {
   "seen": [
-    "fd28566131650c7530d4a7523166d1f84e712c3794efa337162ae00a3ddfa291",
-    "c8985c6bf9d34491d8a67937848d821a3dd38f977b0f4e94c56259d77c1184e8",
-    "e836dff5b1a971ea831cab8b45149cb96e8f796c3ad1f925c576589668d2d4b7",
-    "8357303e61c7e7711d5b6433b558376aa953f870e86af388b1b2afd6514b34e7",
-    "ccd3bcffa5f19053ec662e4037b23e4ba641bd9780c4c2308fbacea5fc6df7ff",
-    "2290f1eaecf9339b5caf79a3700a18467ad3914e696fb318413e3086ca79cbec",
     "696b872dba7d8aa7039c8639f684dde0e20d741c60548724e2bff5e437511369",
     "c92a36452ae6a37207ece559e9ba5daad28a07f5b5251b2efaba8c8800529ca2",
     "b2ec03ba9143fe3e3370f2231b41d512c34c3bf059f070420b56a18a38369979",
@@ -4999,13 +4993,15 @@
     "7de9d5c467b9549842d10be81a448801e7449f0df477a9599d99588e986bcc9f",
     "1261f835061e0d4d4a68260ec00a9fdf0406b9ccdb4ee7631813ac8d112b7b65",
     "fd6e5166a13c7ae898a7ff0f5f7f7979d05bf5691cec4a8dd2312d1531732c1c",
-    "1f8d5256c55bf1db2d46f4ee6ff8eebc7b43df47162bd453a051a0867774ebdc"
+    "1f8d5256c55bf1db2d46f4ee6ff8eebc7b43df47162bd453a051a0867774ebdc",
+    "562eef394c8034162c4b668e0a646dffdf3d5aa0961785ded61b5541486e6d1e",
+    "ed5093f09a0ab083fbf570e4ef95be3f78e39f462fddcb522264dacb0352a496",
+    "fb435564986140102c35fffa0b785a9b70489d8d04b8eb551c55ecf271c6af3f",
+    "e7bd6d6ebdc627d5a6d86c5f31027a836dc93e8745c9a67f6afc00628bdf6118",
+    "127f4b60dccc51ca89bc153a7d5e9cbf3022040b923675a08a136182c311b888",
+    "83495b36062add12fc63058dc4c4a09d931822eb2ee74ca6229b49ce3e66e74b"
   ],
   "titles": [
-    "Ask HN: Any way we could have an additional, non-AI frontpage?",
-    "Gillian Anderson Set For Career Honor At London Critics’ Circle Awards",
-    "World of Warcraft: Forever review",
-    "Industry Minister, Saudi Ambassador discuss trade and investment opportunities",
     "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo",
     "Kimi K3.2 Flash",
     "Avengers: Doomsday post-credits scene added to all screenings after outcry",
@@ -5301,19 +5297,23 @@
     "Backdoor in upstream anacron since Dec 2025",
     "Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
     "Jungle Brothers’ DJ Sammy B Dies at 59",
-    "Flood-hit pipeline leaves thousands in Bidur without regular water supply"
+    "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
+    "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
+    "Christmas being celebrated today",
+    "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
+    "Everything We Loved In 2026 (That Wasn’t A Video Game)"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 1,
+      "entertainment": 2,
       "tech": 1,
-      "gaming": 1,
-      "music": 1,
-      "nepal": 1
+      "gaming": 2,
+      "music": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 10
+    "calls": 11
   }
 }
