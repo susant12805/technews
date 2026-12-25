@@ -357,7 +357,9 @@
       "source_title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "trend": 3,
       "hot": true,
-      "hot_since": "2026-12-24T21:50:36.906312+00:00"
+      "hot_since": "2026-12-24T21:50:36.906312+00:00",
+      "headline_ne": "ओपनएआई कोडेक्सले अब MIDI, नोटेसन र कोडमार्फत मौलिक संगीत रचना गर्न अस्वीकार गर्दै",
+      "summary_ne": "https://github.com/openai/codex/issues/70477 र https://news.ycombinator.com/item?id=51042083"
     },
     {
       "id": "c7b1d65a821815fb45c5df094f172d1904be7f01d2c7bed469edfdc98b9478db",
