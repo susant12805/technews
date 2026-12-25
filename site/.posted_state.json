@@ -1,8 +1,5 @@
 {
   "seen": [
-    "ab94efdc8b9d8e60419a21bb1f4b704338d633c54a4337bb465e73dc450bde6f",
-    "8d74d06f111fe83f6d56d6754d0fe2b8d9ca11b18482df0e3eccfa76881d4743",
-    "01c3a848fddfd1fea1917110f2441a182eb556b99e77136f33e61b4f546cdabf",
     "9b4c779cedadb321fc69c80fe641c6e63df01f3e89069d329db0c75b9d85d1fd",
     "46e64e87adcdf1a913f7066ddbdf6b71cd2e3ff65b0d4447d8a9e2aebe495398",
     "53ecac7003d7979bec3832818b41dc1f78f653c9d9da92d77acfe76df9aa30cc",
@@ -4999,12 +4996,12 @@
     "84e0ae49d93fcfed8b8d946630c934e4942f95736f3339b3f038808fdcdc0ba7",
     "6e48c1f1e40fa63475ff4bfc2b4395870aaa48d251ea223c39a02f0275a85893",
     "a0e074ff005676899f4ba875d4fb13ad281932d74be070ccae2d402aa547023a",
-    "58be7df8f06f272c3e97388ef078ac6c39b08e3a771823ca3797954892bc663b"
+    "58be7df8f06f272c3e97388ef078ac6c39b08e3a771823ca3797954892bc663b",
+    "274d21c865fa8953e5ab2007f2ece7d755cbf89fcd8b71e15fbb5437bf8bdf83",
+    "78dafdebf3e3fd16b1dae60ab110f07553cc4f13f764a0b5827d4244b58a62ba",
+    "1f29bb8aea87197426550d6305ad9712561ed5af54b0f6255c18fb785b28c24e"
   ],
   "titles": [
-    "How koalas are forcing us to rethink why some animals have cat-like pupils",
-    "‘Avengers: Doomsday’ Crosses $1B in 6 Days as Its Record Monday Box Office Tops ‘Spider-Man: Brand New Day’",
-    "OpenRouter Introduces \"Verified ZDR\"",
     "Foreign Minister Khanal calls on his Israeli counterpart Lapid",
     "The inside of the human womb may be as bright as moonlight",
     "Avengers: Doomsday Hits $1 Billion But Still Trails Endgame As Audience Scores Tick Downward And Disney Hides The Budget",
@@ -5301,20 +5298,23 @@
     "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
     "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027",
     "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "China warns of global economic chaos over US chip law"
+    "China warns of global economic chaos over US chip law",
+    "Bruce Willis' wife calls for US dementia registry",
+    "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
+    "Police arrest 41 Chinese and Malaysian nationals over suspected online fraud"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 19,
+      "entertainment": 20,
       "tech": 5,
-      "gaming": 19,
+      "gaming": 20,
       "music": 9,
-      "nepal": 19,
+      "nepal": 20,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 190
+    "calls": 191
   }
 }
