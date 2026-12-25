@@ -1,9 +1,5 @@
 {
   "seen": [
-    "b58eb6e01d90738326fd28fe30cf9c4086f6f073e4ad2b4b47fe8012e0f2c531",
-    "51bc8eedb9b430fe4e73fcd0510b5b66344a6589f00caf69dabd9cd9e5adfbc1",
-    "98cffe2eef701f98eea6fe64862d1eec7c8469752e55da449e2a1704dd93f531",
-    "383f2bb8c8ae5014fe3765d240cd018ef86f0dcd6204eb0368da38de19e87187",
     "f2ef3f07fcd4f5fb5ad8a4aaf1c7e6806dce42f4653a72eefde1b66e936dfae4",
     "08e5a7c14739d07589bdedd06c6b46b3c14643bf1f583169d172068bd75b47e4",
     "7ff4ba27eaa69013867de7094833e7dd7f91a651437d9741c50fb9761b136c48",
@@ -4999,12 +4995,13 @@
     "d9111f23844f197d9daa88ff95a21d7c31f9f6d2cc4d414c6d6c872035083485",
     "1f702447bc5ab4c1ffeeef7c91c80f5098db324edacf35faf61b848ef38d38b7",
     "5026d338566d87769f6c761470d41fa0c1fc84939abc7255801b8c8861b95c57",
-    "0b872a84ca33368ed6088cfc93e3bc5a3cfc7957fd13c935f4eb88ad542143bc"
+    "0b872a84ca33368ed6088cfc93e3bc5a3cfc7957fd13c935f4eb88ad542143bc",
+    "6408047e894c3809837db14c7bdc022ed9f4aa4dbe9363a83c2394b60f5a33b1",
+    "0ecb0141159d81506ce39d91f088c53359a75da96301f1bd329de117fb62b79e",
+    "73cbbf2e31e9bd20c66e17d47b994c14b7e43700009c36815cd5f7a44422b3a0",
+    "044dc419c00a0aac6af69281d9a2d2df1aea569bc97a7589283c4bc2682ff413"
   ],
   "titles": [
-    "AI is worse for the climate than previously known",
-    "FM demands investigation into attack on peacekeepers with Israel",
-    "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
     "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027",
     "Why TV prices are beating inflation",
     "How koalas are forcing us to rethink why some animals have cat-like pupils",
@@ -5301,19 +5298,22 @@
     "Gary Larson's 10 Greatest Far Side Comics, Ranked",
     "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
     "Strictly Come Dancing crowns its Christmas champions",
-    "Pokhara Street Festival to welcome New Year 2027, targets 500,000 visitors"
+    "Pokhara Street Festival to welcome New Year 2027, targets 500,000 visitors",
+    "Disney Plus just gave Marvel fans the best Christmas present: a break",
+    "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+    "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 18,
+      "entertainment": 19,
       "tech": 4,
-      "gaming": 18,
+      "gaming": 19,
       "music": 9,
-      "nepal": 18
+      "nepal": 19
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 180
+    "calls": 181
   }
 }
