@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T11:05:25.906194+00:00",
+  "updated": "2026-12-25T12:05:32.401993+00:00",
   "posts": [
+    {
+      "id": "ffe6db58d84e6bd30132a7a4541310da35a984c0b1fe8736f496139c04fc24c8",
+      "created_at": "2026-12-25T12:05:32.401993+00:00",
+      "category": "tech",
+      "headline": "Jensen Huang's Return to Nvidia Recalls the Founder Myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ffe6db58d84e6bd30132a7a4541310da35a984c0b1fe8736f496139c04fc24c8",
+      "source_title": "Jensen Huang and the dark side of the founder myth",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ea6b0560fcc44f43c40c74dfa05a1c52fa6fe0c2eb346c1a127b05d8b1518825",
       "created_at": "2026-12-25T11:05:25.906194+00:00",
@@ -2435,22 +2449,6 @@
       "hot": false,
       "headline_ne": "क्युरियोसिटी ब्लग, सोल ५१११–५१२४: मङ्गल ग्रहमा रोभरसँगै उत्सवको यो मौसम",
       "summary_ne": "क्यानडाको युनिभर्सिटी अफ न्यु ब्रन्सविककी वरिष्ठ अनुसन्धान वैज्ञानिक लुसी थम्पसनद्वारा लिखित। पृथ्वीको योजना मिति: सोमबार, डिसेम्बर २१, २०२६। हामी हाम्रो १४ सोलको छुट्टीका गतिविधिहरूको योजना बनाउँदै गर्दा वर्षको अन्तिम ब्लग लेख्ने सुअवसर मलाई प्राप्त भएको छ, र यो वर्ष..."
-    },
-    {
-      "id": "60fc596badc8a40c653ae3d96b45529e20e84c0037d068d0fadc4a1620f28860",
-      "created_at": "2026-12-24T00:01:09.872904+00:00",
-      "category": "music",
-      "headline": "Listen to Dijon’s New Compilation Unfinished Bizness",
-      "summary": "Artist Dijon has released a new compilation album titled Unfinished Bizness (2023ish-2025). The release features 14 previously unreleased tracks.",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/listen-to-dijons-new-compilation-album-unfinished-bizness-2023ish-2025/",
-      "image": "https://media.pitchfork.com/photos/6b2c4c48a217324af873238c/master/pass/GettyImages-2271876253.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=60fc596badc8a40c653ae3d96b45529e20e84c0037d068d0fadc4a1620f28860",
-      "headline_ne": "डिजनको नयाँ कम्पाइलेसन एल्बम 'अनफिनिस्ड बिजनेस' सार्वजनिक",
-      "summary_ne": "कलाकार डिजनले 'अनफिनिस्ड बिजनेस (२०२३इस–२०२५)' नामक नयाँ कम्पाइलेसन एल्बम सार्वजनिक गरेका छन्। यो एल्बममा यसअघि रिलीज नभएका १४ वटा गीतहरू समावेश छन्।",
-      "source_title": "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
