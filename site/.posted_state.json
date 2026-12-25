@@ -1,9 +1,5 @@
 {
   "seen": [
-    "f9ce21c5a41fe17e7d8d37886fdebb1753cc8612b09f8f88c871d81a381cb2fe",
-    "8aef2984bd84bb54d077018c2f3a37d9a9383a740dace7fc3e1c44c1730ad1d0",
-    "9213fefecd4dc6eb39ba705bbc15854afe950d6eff4786579e3e4f3941f9958b",
-    "456833efd8f2fcea2fde5ea3b1dc713cd5a21c0f44ab248020f2cc4f16944f7c",
     "2a2c5ca2e356f8b44c72a314d4a28394986d122daf71723615450df86dab4acf",
     "99aa42efd920fcb460fd78d3298249913deac7b01a6a6150fadd2b8407097e03",
     "8bbc84f21065b35516527c321ed94c81cb216730a7f6af781f319a31273daf84",
@@ -4999,13 +4995,13 @@
     "06184f2649c7da1007f7020ea1addf5e5ab335c5ac930d5bfad3b5801752de2c",
     "2013599cb50d4740231ddb37690c15c5db8ebf98acbbd4dc68fcea2790b5ab7c",
     "73e7f960019e21cd04cc5a693005c3555e194a8abb0daeb3279a00b58908bb2e",
-    "8aa6203422530566ac0353f2d7b79601997156353ed1e3c6dbdb9534d8c30e73"
+    "8aa6203422530566ac0353f2d7b79601997156353ed1e3c6dbdb9534d8c30e73",
+    "9ce73c76e30b8d25f024bb86377d40b1f48944f2095f0f8d68553955e07bb62c",
+    "a8a0f24a61045318ec3bdab7a8848c445267d8f1ff0fdd98b1a0f0b225966835",
+    "fdf86c101cfdffbb4a6a2042e82c388f190196a5d186357604c5b80e962823cc",
+    "8f21feb1e3f7d39b698681f62fc0e7830aa886074753a3feb2da4639a8196bd0"
   ],
   "titles": [
-    "Taylor Momsen Celebrates Her ‘How the Grinch Stole Christmas’ Memories in Then & Now Snap With Co-Star Jim Carrey",
-    "Michael Bolton Shares Holiday Pic With Collaborator David Foster: ‘So Grateful For the Music, the Memories’",
-    "Comcast CEO Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik’s Access Industries",
-    "Early South Americans camped at an oasis in the desert 12,300 years ago",
     "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
     "Police summon former Chief Justice Rana for questioning",
     "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -5301,19 +5297,23 @@
     "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
     "Nepal to witness cloudy weather, fog and snowfall in several areas",
     "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
-    "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’"
+    "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’",
+    "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
+    "No uniformity in unpackaged milk prices, rates vary from dairy to dairy",
+    "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
+    "Tragedy Khadafi, New York Rap Architect, Dies at 55"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 3,
+      "entertainment": 4,
       "tech": 1,
-      "gaming": 3,
-      "music": 3,
-      "nepal": 3
+      "gaming": 4,
+      "music": 4,
+      "nepal": 4
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 30
+    "calls": 31
   }
 }
