@@ -1,9 +1,5 @@
 {
   "seen": [
-    "eedea1ef6fbd60262bbc1589358fc5ea1d49847bf9b6ee9021d813cdab318e35",
-    "5c7a7090ac158ae70928530584b04c317d13205346db3fc4698835dc7dc16d5a",
-    "77db0062e1d694d3b9506500aa6d61c7d616c23bf9fc73375a837081d6dca401",
-    "3e179afb1d3e22f82cd64d1b7f3c8e9fc910f3811bf14c45250a9e04ebe0a7dd",
     "f6205afd8806b9c25ce2384384dc9ebc1414b8247b0dac8a7e3f2e8595da4ec8",
     "9e977b053c7b1566c4b333e16d551abdc1c48c23e0f2bb725fa7483c785e6d41",
     "cc002c2bf9a00d55f4e7ac5e8a00f680115a552b2e3da2ed93b5f5d7431b3e90",
@@ -4999,13 +4995,13 @@
     "f581f78a0469fa0dca1afd10712ecb1a490b7c71be1a2a3fd9a59b46ff3957f0",
     "525c6cccb8035dcb6d66c15da61af62a5396762b49b361795556914f59c22ab0",
     "71c251f6058eb2f8b811617b91b98bebc0c8cf1a53ef0a42eed07b71541510df",
-    "02365e1c8f97d23d3742b9c6c8c621c1584b9421284562ea8dabddda522da111"
+    "02365e1c8f97d23d3742b9c6c8c621c1584b9421284562ea8dabddda522da111",
+    "dd60bec43adfedaef93c44c344ff22f25c5417577720ab4e37a7e7f6cd4693f0",
+    "42376a2ff5cbe12bf0a6764ac373b72390b58a867fe451d58b6a225827ceb2f3",
+    "2442d0ff86367977ef7195425bec043426954a3a19cb8987ea69f4f9c8645aed",
+    "5badeeab04d3bb5f61ff131130d40b92644ee6e2a08931a87847938bc784caf6"
   ],
   "titles": [
-    "Solange Launches A Seat at the Table Archive",
-    "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "Israel admits ‘serious error’ in attack on Nepali peacekeepers",
-    "Livelier 2026 Moviegoing Fueled By Theater Reinvestment, Strong Slate, Says Cinema United",
     "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
     "Linux on Apple Silicon M1-M6",
     "Forever No. 1: The Four Seasons’ ‘Sherry’",
@@ -5301,19 +5297,23 @@
     "Respect for each other’s faith and traditions is foundation of national unity: Vice President",
     "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
     "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
-    "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album"
+    "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
+    "Christmas being marked today",
+    "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
+    "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+    "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 5,
+      "entertainment": 6,
       "tech": 1,
-      "gaming": 5,
-      "music": 5,
-      "nepal": 5
+      "gaming": 6,
+      "music": 6,
+      "nepal": 6
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 50
+    "calls": 51
   }
 }
