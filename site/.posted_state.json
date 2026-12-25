@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5b89e31f49daeea9a33ad67f5da08b5344a0e4b870ec192366a440d3d5fe0fb4",
     "9c109fe61a9fb214b23108e4768f945b4da5510bc34c049935ce72cbe989b8ca",
     "dcfe68fe784010cba07699f6135866f73a258f7e10d40bf6596e766e002002e6",
     "12f911d7f39d02cff726c22ff7479eb6b0ccf9492708c4d044df422a6813c4f9",
@@ -4999,10 +4998,10 @@
     "1be79c19aa6eede70cdbb17a80376aee54b25b3a3e34fdab2bcc6d058808476a",
     "04e7382d5a26b880e57ea815c0e2273d059e02b1aa2a9b074d20dd874effdbde",
     "7d1955d8a1e5933d4460e18444d117e8d0214275aab4e2e6f2ba021931614288",
-    "6f2bff6c743b98bdd842d9212aabeb10f143bdc322d536ad9fd734270fd93fb4"
+    "6f2bff6c743b98bdd842d9212aabeb10f143bdc322d536ad9fd734270fd93fb4",
+    "4bbde4b64c95fa46cfeca16b3fc3931c7c2db4e018862ea28bce2b70521bf047"
   ],
   "titles": [
-    "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
     "NASA’s Golden Age: Historic 2026, From Moon to Mars",
     "AI agents are asking questions about their consciousness",
     "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -5301,19 +5300,20 @@
     "Where to Stream NBA Christmas Day Games Online",
     "Bhotekoshi floods: 23 remains of deceased handed over to families.",
     "Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
-    "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music"
+    "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+    "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84"
   ],
   "daily": {
     "2026-12-25": {
       "entertainment": 14,
       "tech": 4,
       "gaming": 14,
-      "music": 7,
+      "music": 8,
       "nepal": 14
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 134
+    "calls": 135
   }
 }
