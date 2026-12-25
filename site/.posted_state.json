@@ -1,9 +1,5 @@
 {
   "seen": [
-    "835bd0d340bbe533af0e097a8bcd448f7b9a27784dd93468bd79ccc386ef7157",
-    "137a515f575f9bfe1e878e4473749e666ecbbc9a0a90e19521ee2ab3cba71158",
-    "3625e9eafdbd3616bc9b95b02bcccbadcd496a9cf717c1f51f3462968482aed0",
-    "9df9e8c7b699d511fa4aed046479b01cd2a745ef65da53fc2f815175563fc707",
     "72b0d53ea52438f4725dc1e15a246c04139693f6e3ee27e245e59a631c4503d4",
     "e988284a37f4124b4d99f2dd18a1f74d1ee640f2a7114db6bc1b88f0d150aa3e",
     "f9ce21c5a41fe17e7d8d37886fdebb1753cc8612b09f8f88c871d81a381cb2fe",
@@ -4999,13 +4995,13 @@
     "05811dfa37a29c54b99c5f890bef483de940bcc6ed8e1dc69e3c3c0eb5908711",
     "beed1171d890e97f9e8c41fcc500bba0c42af6e002a5f8bd033f9692e0a7ba45",
     "4116d8e7d12222b3e1a50189c8e4a07343f03569c101419953179588ae9e1306",
-    "521705942e5c1f2629986675ccf18a7c746122526f46bc5113557c39ddfc276f"
+    "521705942e5c1f2629986675ccf18a7c746122526f46bc5113557c39ddfc276f",
+    "f42f596e7fdaf58c1e5fa3858c4059f38d2eaa6ed7692b4fe8778768d5f72707",
+    "fb30a77c37ca11c4a8055b4428d77e9490a3daf1f9f0d298a40f04b559080fe8",
+    "06184f2649c7da1007f7020ea1addf5e5ab335c5ac930d5bfad3b5801752de2c",
+    "2013599cb50d4740231ddb37690c15c5db8ebf98acbbd4dc68fcea2790b5ab7c"
   ],
   "titles": [
-    "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo",
-    "Kimi K3.2 Flash",
-    "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-    "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
     "Taylor Momsen Celebrates Her ‘How the Grinch Stole Christmas’ Memories in Then & Now Snap With Co-Star Jim Carrey",
     "Michael Bolton Shares Holiday Pic With Collaborator David Foster: ‘So Grateful For the Music, the Memories’",
     "Comcast CEO Brian Roberts to Sell His Stake in Versant Media to Len Blavatnik’s Access Industries",
@@ -5301,19 +5297,23 @@
     "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
     "Christmas being celebrated today",
     "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
-    "Everything We Loved In 2026 (That Wasn’t A Video Game)"
+    "Everything We Loved In 2026 (That Wasn’t A Video Game)",
+    "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
+    "Nepal to witness cloudy weather, fog and snowfall in several areas",
+    "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
+    "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 2,
+      "entertainment": 3,
       "tech": 1,
-      "gaming": 2,
-      "music": 2,
-      "nepal": 2
+      "gaming": 3,
+      "music": 3,
+      "nepal": 3
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 20
+    "calls": 21
   }
 }
