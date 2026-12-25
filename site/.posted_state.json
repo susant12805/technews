@@ -1,10 +1,5 @@
 {
   "seen": [
-    "9278eded6b287ae991591036be25c324e7fdb42799cf17044b274f45a738e55e",
-    "4bd4e12af03766f1d3b46111ad2a099d418d297f877fccee33ededca71cbf4ed",
-    "1ff0662ead4e5fe2b50226df89dcf3e53903645da595e2619a832f736fc7a9d8",
-    "7ba5dc4f07ffe9f6b7fc63c3a757b4795e0b355d314e60222c69b8caea258aa3",
-    "e116e8d55213b5f74409301e680c8ab6fcdb5da0379a3c076811997b6a0ca161",
     "881b34dbb26390037fc2514dc969a5eb2c0e940a1a0b4f8c40de70d683ec0697",
     "ea4b68b923de9871bc99af1febc6b8d4cdf58bd7738983dad7f56fdf118c5f23",
     "01cc0bebaf92ab2ecfe512dfe42f7ebdb8decf7e4ac2887e7533f7a4c27ddece",
@@ -4999,10 +4994,14 @@
     "0392f6ce02613392205833ebf11b874df133149d90ee54e69f50d52e9261977d",
     "5b2c98efec124ba422b169595af21d699301c6bf20d15b34137d51b74b14c308",
     "5aa7e3f429becb67747e103de917c554e6b6465ffc6bbce7c2ad7377d53238e9",
-    "7aa1e314229208faa527cf3c13af4fb16ccfe58d49033f990ff88ba07ec7cc4b"
+    "7aa1e314229208faa527cf3c13af4fb16ccfe58d49033f990ff88ba07ec7cc4b",
+    "b111b93ee8689bd61c93addf10036c2c91e48aac196fad90ac3925d2076542a1",
+    "3f77d02b75e6122e42c43babb6865624290e0e68e6751cf075afe9a020706578",
+    "230da8ff1688d7f9496893b48e3f7d02452269bb3777e8c0ce367be7a9d72ce3",
+    "346f649230a8d6322e38764f7b66ca2753dd631595ccb4feebc9a7e09e3dc44b",
+    "f8130c72c3fe938d6cd7ce58603bbd98008c5961415dd8e8903078c42cc177cf"
   ],
   "titles": [
-    "Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’",
     "The Legend Of Zelda Movie Gets Its First Trailer And It Sure Is Leaning On Breath Of The Wild And Tears Of The Kingdom",
     "Claude Opus 5.6 requires data retention by default",
     "House of Representatives meeting scheduled for Wednesday",
@@ -5301,13 +5300,14 @@
     "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
     "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
     "Parliamentary committee invites complaints against ambassador nominees",
-    "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)"
+    "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+    "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards"
   ],
   "daily": {
     "2026-12-25": {
       "entertainment": 10,
       "tech": 2,
-      "gaming": 9,
+      "gaming": 10,
       "music": 6,
       "nepal": 10
     }
