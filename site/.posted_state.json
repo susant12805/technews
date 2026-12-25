@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c2166a13eabf6a420192eb4fed46c3dc4da1013325aa00c1fbd3030b127eca77",
     "23c24fb0e9b7bf4aec7fb8f8d0fb5b67823ac5505a586608d4d3cbc26112727f",
     "722dea66c74203ce4cccc871b5aff000bfa2a0f35f0f5fdcc09829eb45cbec7d",
     "82be7664827f6d3e151c8e65926bbe4c78299e345021f14de7b993a50864a859",
@@ -4999,10 +4998,10 @@
     "c7b4171ecbb34a852af5c28a7ae23f28324a9dc6bf8eed6bfd46b7b0462eba94",
     "8039344b91c6e5b2ecd121da5494cf0a0a55e8791f5cd35e490b84ef3d934636",
     "7a33896c08b05de7df0e1556e22910cde4cb7b8ff307c7e3a89feb68cd76d546",
-    "ff1db53a8662c0521ea30230bf9335456eec64c9754f5cfa78902bd56c0928d9"
+    "ff1db53a8662c0521ea30230bf9335456eec64c9754f5cfa78902bd56c0928d9",
+    "f6b4c44b4de15ea3feb0006abcd94a7227fcc3e01423c8790074fea18d7e9c24"
   ],
   "titles": [
-    "Forever No. 1: The Four Seasons’ ‘Sherry’",
     "Space Out in the Large Magellanic Cloud",
     "Sault Return With Surprise Album Untitled (Courage)",
     "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -5301,19 +5300,20 @@
     "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
     "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays",
     "Book-To-Movie Adaptations Coming Out In 2027",
-    "Gold and silver prices increase in domestic market"
+    "Gold and silver prices increase in domestic market",
+    "3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces"
   ],
   "daily": {
     "2026-12-25": {
       "entertainment": 7,
       "tech": 1,
-      "gaming": 6,
+      "gaming": 7,
       "music": 6,
       "nepal": 7
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 66
+    "calls": 67
   }
 }
