@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T07:25:31.608129+00:00",
+  "updated": "2026-12-25T08:00:54.938809+00:00",
   "posts": [
+    {
+      "id": "9eccbfb9a166465cf337b882686e86c3d8deb57c28df837c57acb75e2bbde2b8",
+      "created_at": "2026-12-25T08:00:54.938809+00:00",
+      "category": "gaming",
+      "headline": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "summary": "Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With a bit of time off to relax and unwind, we thought we'd…",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+      "image": "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9eccbfb9a166465cf337b882686e86c3d8deb57c28df837c57acb75e2bbde2b8",
+      "source_title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5d4cae7cd2f4040fc7dba93f4ce26e102a71d01a2babb846af60dba73ebbc46e",
       "created_at": "2026-12-25T07:25:31.608129+00:00",
@@ -2434,23 +2448,6 @@
       "headline_ne": "सबैको अपेक्षालाई बेवास्ता गरेर सफल भयो २०२६ को उत्कृष्ट भिडियो गेम",
       "summary_ne": "द गेम बेकर्सले आफ्नै सर्तमा 'केर्न' (Cairn) बनाउन पाउँदा कति भाग्यमानी महसुस गरेका छन् भन्ने कुरा राम्ररी बुझेका छन्।",
       "hot_since": "2026-12-24T14:05:45.766771+00:00"
-    },
-    {
-      "id": "ec8ad015e6b152f18776fdcc8f9f8c8b2032218e39bf67f771977b7913f8308f",
-      "created_at": "2026-12-23T21:50:32.854828+00:00",
-      "category": "tech",
-      "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "https://www.adriankrebs.ch/hn-lab-sentiment/ https://news.ycombinator.com/item?id=51026332",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ec8ad015e6b152f18776fdcc8f9f8c8b2032218e39bf67f771977b7913f8308f",
-      "source_title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-23T21:50:32.854828+00:00",
-      "headline_ne": "शो एचएन: एआई ल्याब र तिनका मोडलहरूप्रतिको एचएन भावनाको ट्र्याकिङ",
-      "summary_ne": "https://www.adriankrebs.ch/hn-lab-sentiment/ र https://news.ycombinator.com/item?id=51026332"
     }
   ]
 }
