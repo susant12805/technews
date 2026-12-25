@@ -1,8 +1,5 @@
 {
   "seen": [
-    "972336b98b976099dac656b7683d1997aff6652a9e253942dd9fb997ff61316d",
-    "62c0200e0582dd8d8a1580d1c80cd9b92cabd5327e3f48ecdb0ff4a4b2ea6729",
-    "95153a9f190ad9a10e17d03afd508ced209fcfda031b15bd98c8e3d7288b1703",
     "462e27556203ee3e676b32c152ca5f773b6399c2e3c237c58a8cbdb3e7bd9b46",
     "78997ff452482152ab593de30ab28b68d0cc2025417081495a14a0bf393f166b",
     "426831edae41e0f60c1705db5ac722756553e8357c8ce64334a5ae2166aea2f8",
@@ -4999,12 +4996,12 @@
     "aeb930d1606a8770254cf164d670acb1ceddfcab18b8a842a20b08dbc3043714",
     "aba02225466ccda9f40f6746c9b877871954171b9c8703d33a6949ac54c09aea",
     "5670ce612513c59a798b4b8fa76f39a32d496163ae51017dfe26c03bf822087b",
-    "3fc8d9e293566a088059d917c0d05ae045b3144f788999bdd9c3b2c1ca14316c"
+    "3fc8d9e293566a088059d917c0d05ae045b3144f788999bdd9c3b2c1ca14316c",
+    "73fc34a50269783d4d82f51219309ac725393b310a5cbca28f078b99a744cb65",
+    "c5f296f3d87bef297a222f35d3c1ced75a665cfee97538354c809533a9120a03",
+    "19bde70e21c681aa7de6ac4e3469398f4b16ce432149e84d9bb637804cdef0a5"
   ],
   "titles": [
-    "Govt. to carry out permanent resettlement of flood survivors",
-    "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
-    "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
     "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
     "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions",
     "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
@@ -5301,19 +5298,22 @@
     "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
     "Minister for Communications Dr Timilsina visits Postal and Telecom Offices in Jumla",
     "Harry Potter the TV Show Is a Poison Pill of Nostalgia",
-    "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet"
+    "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
+    "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
+    "Minister Dr Timilsina directs to immediately address telecom-related problems",
+    "Gary Larson's 10 Greatest Far Side Comics, Ranked"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 16,
+      "entertainment": 17,
       "tech": 4,
-      "gaming": 16,
+      "gaming": 17,
       "music": 9,
-      "nepal": 16
+      "nepal": 17
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 160
+    "calls": 161
   }
 }
