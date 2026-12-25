@@ -1,7 +1,5 @@
 {
   "seen": [
-    "f7abbb21f0a72845b62dffc9aa6012822933713a2ae548010d9b2a2d5fe620eb",
-    "0747152d122bb72fe7780aa24ccf15bb96f6c22085b4a9e4a3a91af0594202fb",
     "c86e60e6afde420e9091aa80e73abca72bcf82f1dbf38bd2af364ca6407b117e",
     "81b78e724a4b973d1d0d9a80808800d53ad695ba889474cfa6a0ea5f628898e4",
     "d27af4922f422251f99c048065af197a41f39ceaa3823ce10fd8de9f4c49719e",
@@ -4999,11 +4997,11 @@
     "a3f3f80395be1fd6cc2fd2f99e542d5a6a4ffb754d6ab4d656a8813343efe8e8",
     "001cb38819fdae1bdfcd520d7e53997bdd2c973fee1c18cf646527d71c280bbc",
     "78b15fdd6825f08acaf97be813b1d62d7114287e08cca6f4208c6f409208797d",
-    "c98b06a8815b28fb516520fb17b86e7e7515fee295bf924382fdbd294a931376"
+    "c98b06a8815b28fb516520fb17b86e7e7515fee295bf924382fdbd294a931376",
+    "7425ada630e48aab9f81bf5ced2266a01cfa61a1c8cd97fb452939559f902075",
+    "3503c3e84ab3b52a5f39a7a22da549b5525b1c1787c22636cb99fffb9cf9b6c4"
   ],
   "titles": [
-    "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-    "Starship Caught",
     "Lionsgate Reportedly Used AI Dubbing on Michael in Secret",
     "Government showcased Manang and Rolwaling for AI data centres. Now it says no site has been approved.",
     "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
@@ -5301,19 +5299,21 @@
     "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
     "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
     "Peace eludes the home of a soldier who died serving peace",
-    "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped"
+    "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
+    "Where to Stream NBA Christmas Day Games Online",
+    "Bhotekoshi floods: 23 remains of deceased handed over to families."
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 13,
+      "entertainment": 14,
       "tech": 4,
       "gaming": 13,
       "music": 6,
-      "nepal": 13
+      "nepal": 14
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 130
+    "calls": 131
   }
 }
