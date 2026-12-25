@@ -1,8 +1,5 @@
 {
   "seen": [
-    "881b34dbb26390037fc2514dc969a5eb2c0e940a1a0b4f8c40de70d683ec0697",
-    "ea4b68b923de9871bc99af1febc6b8d4cdf58bd7738983dad7f56fdf118c5f23",
-    "01cc0bebaf92ab2ecfe512dfe42f7ebdb8decf7e4ac2887e7533f7a4c27ddece",
     "57b8024f4f70882649f76e8105d4e581325ce2c16be88560a599f2c36c8854de",
     "c1ccb967eac2f08413493cb06c4a328fe6c821617c3e802cdf2cc6e396d02e55",
     "f4bbeef1469b43ded7e2ab83a1d5dd7ae9c2e6f80c294b18a614efdb33071c13",
@@ -4999,12 +4996,12 @@
     "3f77d02b75e6122e42c43babb6865624290e0e68e6751cf075afe9a020706578",
     "230da8ff1688d7f9496893b48e3f7d02452269bb3777e8c0ce367be7a9d72ce3",
     "346f649230a8d6322e38764f7b66ca2753dd631595ccb4feebc9a7e09e3dc44b",
-    "f8130c72c3fe938d6cd7ce58603bbd98008c5961415dd8e8903078c42cc177cf"
+    "f8130c72c3fe938d6cd7ce58603bbd98008c5961415dd8e8903078c42cc177cf",
+    "b3a240b77cdf36c403e802f4996a0ba3ad3d572ae713439b9f28289438601f9e",
+    "044d0abd8346579ecf44349d4e6c3e4f38cd9961bdb58334521860832d94aa6e",
+    "ea6b0560fcc44f43c40c74dfa05a1c52fa6fe0c2eb346c1a127b05d8b1518825"
   ],
   "titles": [
-    "The Legend Of Zelda Movie Gets Its First Trailer And It Sure Is Leaning On Breath Of The Wild And Tears Of The Kingdom",
-    "Claude Opus 5.6 requires data retention by default",
-    "House of Representatives meeting scheduled for Wednesday",
     "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
     "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back",
@@ -5301,19 +5298,22 @@
     "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
     "Parliamentary committee invites complaints against ambassador nominees",
     "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
-    "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards"
+    "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
+    "Former Nigerian captain Musa arriving in Nepal to play NFC",
+    "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+    "3 Elite Shows To Watch on Netflix This Weekend"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 10,
+      "entertainment": 11,
       "tech": 2,
-      "gaming": 10,
+      "gaming": 11,
       "music": 6,
-      "nepal": 10
+      "nepal": 11
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 100
+    "calls": 101
   }
 }
