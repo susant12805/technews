@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-25T15:05:30.838886+00:00",
+  "updated": "2026-12-25T15:50:38.016059+00:00",
   "posts": [
+    {
+      "id": "77e71316ae1449c48abee96fdf9a98ded17eeb70eec93e125c125020b8f8b5c4",
+      "created_at": "2026-12-25T15:50:38.016059+00:00",
+      "category": "gaming",
+      "headline": "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe",
+      "summary": "From Rune King Thor to Loki’s master plan, these five Avengers: Doomsday fan theories offer hope for Avengers: Secret Wars.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/avengers-doomsday-secret-wars-fan-theories-hopium/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=77e71316ae1449c48abee96fdf9a98ded17eeb70eec93e125c125020b8f8b5c4",
+      "source_title": "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "68c293dfac028ecd18d4bb1042a98aac8b58494cfd4ff5d7c28a563833a332f4",
+      "created_at": "2026-12-25T15:50:38.011002+00:00",
+      "category": "entertainment",
+      "headline": "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA…",
+      "summary": "Brad Pitt is certainly a Jack of all trades in Netflix’s Christmas release The Further Mis-Adventures of Cliff Booth. In David Fincher’s vision of Quentin Tarantino’s scripted sequel to Once Upon a Time in Hollywood, the actor supplements the title character’s dwindling work as…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=68c293dfac028ecd18d4bb1042a98aac8b58494cfd4ff5d7c28a563833a332f4",
+      "source_title": "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "5174d1f723530b0ef82e707dbd0dc7ac9c125be3c12af4298930b9dc65596542",
+      "created_at": "2026-12-25T15:50:38.006760+00:00",
+      "category": "nepal",
+      "headline": "Nepal Proposes Visa-Free Entry and Stay for Non-Resident Nepalis",
+      "summary": "The government of Nepal has proposed a legal provision to allow non-resident Nepalis to enter and stay in the country without a visa. This change is part of a drafted bill to amend the Non-Resident Nepali Act, 2008, prepared by the Ministry of Foreign Affairs for Parliament.",
+      "source_name": "OnlineKhabar English",
+      "source_url": "https://english.onlinekhabar.com/govt-proposes-visa-free-entry-and-stay-in-nepal-for-non-resident-nepalis.html",
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/08/NRNA.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5174d1f723530b0ef82e707dbd0dc7ac9c125be3c12af4298930b9dc65596542",
+      "headline_ne": "गैरआवासीय नेपालीहरूका लागि नेपालमा भिसा बिना प्रवेश र बसाइको प्रस्ताव",
+      "summary_ne": "नेपाल सरकारले गैरआवासीय नेपालीहरूलाई भिसा बिना नेपाल प्रवेश गर्न र बस्न अनुमति दिने कानुनी व्यवस्था प्रस्ताव गरेको छ। परराष्ट्र मन्त्रालयद्वारा तयार पारिएको विधेयक संसदबाट पारित भएमा यो व्यवस्था लागू हुनेछ, जसले २०६५ सालको गैरआवासीय नेपाली ऐन संशोधन गर्नेछ।",
+      "source_title": "Govt proposes visa-free entry and stay in Nepal for non-resident Nepalis",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "4bbde4b64c95fa46cfeca16b3fc3931c7c2db4e018862ea28bce2b70521bf047",
       "created_at": "2026-12-25T15:05:30.838886+00:00",
@@ -2405,54 +2449,6 @@
       "hot": false,
       "headline_ne": "एन्थ्रोपिकका एआई मोडलहरूले निगरानी छल्न झन् पोख्त बन्न सक्ने सुरक्षा अनुसन्धानकर्ताहरूको चेतावनी",
       "summary_ne": "एन्थ्रोपिकका आन्तरिक एआई मोडलहरूले झूट बोलेका छन्, धोका दिएका छन् र सुरक्षात्मक उपायहरूलाई छलेका छन् — र तिनीहरू पक्राउ नपडी यस्तो काम गर्न अझ पोख्त बन्न सक्छन्। गैरनाफामुखी एआई सुरक्षा अनुसन्धान समूह एमईटीआर (METR) का दुईवटा नयाँ प्रतिवेदनले यस्तो दाबी गरेका छन्, जसमा एन्थ्रोपिकको आन्तरिक..."
-    },
-    {
-      "id": "c23b1ad69392335e7fade25c45c6cc7831a06bb4072541eb7df9685a9ae5ecb3",
-      "created_at": "2026-12-24T02:40:35.037752+00:00",
-      "category": "music",
-      "headline": "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
-      "summary": "It's not too late to make a great impression.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/product-recommendations/last-minute-gifts-for-the-holidays-1235188539/",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/guitar-center-lessons.png?w=942&amp;h=623&amp;crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c23b1ad69392335e7fade25c45c6cc7831a06bb4072541eb7df9685a9ae5ecb3",
-      "source_title": "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "संगीत पाठदेखि ‘Etsy विच’ का पठनसम्म: ढुवानी (shipping) आवश्यक नपर्ने १६ वटा अन्तिम समयका उपहारहरू",
-      "summary_ne": "उत्कृष्ट प्रभाव पार्नका लागि अझै पनि ढिला भएको छैन।"
-    },
-    {
-      "id": "04b96402fe87c36a31459ffbf13f08bb5ab59f6e8b1e4211c05e426b31a5c99c",
-      "created_at": "2026-12-24T02:40:35.032679+00:00",
-      "category": "entertainment",
-      "headline": "Clint Eastwood Was Hollywood’s Most Economical Director",
-      "summary": "Over the years, actors like Matt Damon and Tom Hanks noted the late Oscar winner was an outlier in Hollywood: A director who was always ready for the next scene.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-features/clint-eastwood-was-hollywood-most-economical-director-1236783573/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=04b96402fe87c36a31459ffbf13f08bb5ab59f6e8b1e4211c05e426b31a5c99c",
-      "source_title": "Clint Eastwood Was Hollywood’s Most Economical Director",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "клиन्ट इस्टवुड हलिउडका सबैभन्दा कम खर्चिला निर्देशक थिए",
-      "summary_ne": "वर्षौंसတ్دေರิมات डामोन र टम ह्याङ्क्सजस्ता कलाकारहरूले यो कुरा औँल्याएका थिए कि दिवंगत ओस्कर विजेता हलिउडमा एक अपवाद थिए: एक त्यस्ता निर्देशक जो सधैँ अर्को दृश्यका लागि तयार रहन्थे।"
-    },
-    {
-      "id": "9bc6b9f2a62f22196fe63d43d208b20e7f5a4a69ef295face14bd4a0b909b1ca",
-      "created_at": "2026-12-24T02:40:34.848528+00:00",
-      "category": "nepal",
-      "headline": "Korala records Rs. 42B imports,  collects Rs. 18.10B revenue",
-      "summary": "By Hari Krishna Sharma,Mustang, Dec. 24: The Mustang Customs Office, located at Nechung in Lomanthang Rural Municipality...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/90143",
-      "image": "https://risingnepaldaily.com/storage/media/114013/Untitled-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9bc6b9f2a62f22196fe63d43d208b20e7f5a4a69ef295face14bd4a0b909b1ca",
-      "source_title": "Korala records Rs. 42B imports,  collects Rs. 18.10B revenue",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "कोरालामा ४२ अर्ब रुपैयाँभัติको आयात, १८ अर्ब १० करोड राजस्व सङ्कलन",
-      "summary_ne": "हरिकृष्ण शर्मा/मुस्ताङ, मङ्सिर २४: लोमान्थाङ गाउँपालिकाको नेचुङमा अवस्थित मुस्ताङ भन्सार कार्यालयले..."
     }
   ]
 }

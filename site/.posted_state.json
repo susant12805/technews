@@ -1,8 +1,5 @@
 {
   "seen": [
-    "5abc0bb485108db65166355f781c17040689e5bce8f35d59e7415a5e24e3323d",
-    "c402d18c60e07e920fb3e3128e34bd48cd3cffd69e519d157516e6ebe5c35016",
-    "233bfb86e98e9793d2cfcb7dd4866339d5368648ad039999fa97725f8e072472",
     "0566c949f3c971f2cd271fe939531f2db393b4b86cad8a90b1ef1bd651015e25",
     "fa4241eca93cf919836eb4903469707d6608ffb083e5a4d0d6b0bee821c431cd",
     "cf0a055455c45147daa1e48e9411c67198e4dd9c70196ac5e366239430d8fcfd",
@@ -4999,12 +4996,12 @@
     "03cfab94dda388fddd8cb2630244562529a2d8ff1ecd1689c05cd72940e40ccb",
     "8561ce065e3cd2a92a634777fa71ee9dff6f1bd5b4e72ee65bdae39f33369c21",
     "036d923aec95bb4e79cf681ac0e4f773ad4441ad137c5cbead99fb060d912fde",
-    "46b444b9fc2e6e715e56b77449a5d1a9dda2ddac3c0183bea67f46016bc74495"
+    "46b444b9fc2e6e715e56b77449a5d1a9dda2ddac3c0183bea67f46016bc74495",
+    "5174d1f723530b0ef82e707dbd0dc7ac9c125be3c12af4298930b9dc65596542",
+    "68c293dfac028ecd18d4bb1042a98aac8b58494cfd4ff5d7c28a563833a332f4",
+    "77e71316ae1449c48abee96fdf9a98ded17eeb70eec93e125c125020b8f8b5c4"
   ],
   "titles": [
-    "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-    "AI agents are asking questions about their consciousness",
-    "Friend’s AI pendant now does errands — for a whopping $999 a month",
     "AI claims another Millennium Prize Problem — the third this year",
     "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
     "Ask HN: Are you going to stop using Claude at work?",
@@ -5301,19 +5298,22 @@
     "Bhotekoshi floods: 23 remains of deceased handed over to families.",
     "Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
     "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
-    "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84"
+    "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
+    "Govt proposes visa-free entry and stay in Nepal for non-resident Nepalis",
+    "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir",
+    "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 14,
+      "entertainment": 15,
       "tech": 4,
-      "gaming": 14,
+      "gaming": 15,
       "music": 8,
-      "nepal": 14
+      "nepal": 15
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 140
+    "calls": 141
   }
 }
