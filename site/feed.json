@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-25T12:30:38.596939+00:00",
+  "updated": "2026-12-25T13:00:44.434199+00:00",
   "posts": [
+    {
+      "id": "2cd0c62e6691e64f4ad087c6cbf025e65b02fbf2a8a714b6140f94650082463d",
+      "created_at": "2026-12-25T13:00:44.434199+00:00",
+      "category": "tech",
+      "headline": "Instagram Head Adam Mosseri Shares Elaborate Negroni Recipe",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2cd0c62e6691e64f4ad087c6cbf025e65b02fbf2a8a714b6140f94650082463d",
+      "headline_ne": "इन्स्टाग्राम प्रमुख आडम मोसेरीले नेग्रोनी रेसिपी साझा गरे",
+      "summary_ne": "मेटाका इन्स्टाग्राम प्रमुख आडम मोसेरीले आफ्नो इन्स्टाग्राम स्टोरीजमा एक विशेष नेग्रोनी ककटेलको रेसिपी साझा गरेका छन्। साथीहरूसँग मिलेर तयार पारिएको यो महँगो पेय पदार्थ निकै राम्रो रहेको बताइएको छ।",
+      "source_title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5f86b03d24cce012ed111f5736c0ce1f56c78ab840b4132ebf10784f506c67c2",
       "created_at": "2026-12-25T12:30:38.596939+00:00",
@@ -2435,22 +2451,6 @@
       "hot": false,
       "headline_ne": "पान्टेओन रोकोकोले मञ्चलाई अस्थायी रूपरेखामा बिदाइ गर्दै: 'हामीले रोपेको फलको आनन्द लिने र आगामी दिनहरूलाई अंगाल्ने समय आएको छ'",
       "summary_ne": "अनिश्चितकालीन विश्राममा जानुअघि यो प्रख्यात स्का-रक ब्यान्ड यस शनिबार मेक्सिको सिटीको जिएनपी सेगुरोस स्टेडियममा फर्किनेछ।"
-    },
-    {
-      "id": "1f076a953ffbbbc81d0488be5b3d39576fc1b29f07e04ed367cff3c66e363c29",
-      "created_at": "2026-12-24T00:15:34.703672+00:00",
-      "category": "gaming",
-      "headline": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
-      "summary": "A new OpenAI tool is testing the limits of what AI game companies will tolerate",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
-      "image": "https://kotaku.com/app/uploads/2026/12/terminator-a.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1f076a953ffbbbc81d0488be5b3d39576fc1b29f07e04ed367cff3c66e363c29",
-      "source_title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एपिकले गेम बनाउन एआई प्रयोग गरिरहेको छ तर फोर्टनाइट खेल्न एआई प्रयोग गर्ने खेलाडीमाथि प्रतिबन्ध लगाउने",
-      "summary_ne": "ओपनएआईको एउटा नयाँ उपकरणले एआई गेम कम्पनीहरूले कुन हदसम्म सहन्छन् भन्ने कुराको परीक्षण गरिरहेको छ।"
     }
   ]
 }

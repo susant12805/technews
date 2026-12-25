@@ -1,10 +1,5 @@
 {
   "seen": [
-    "99a5cb956657dc6d7067a056b6b9a7d6024331232fb4636e489d2d6cfb06cedf",
-    "b8db05c4a9f73def57db726257624c39de9d829a35dc25731724444c5dbb5c89",
-    "8d3b6011fb6caf4805e44db13ff424963c1b9ce7217fdb8dadc113dc3f18c8a8",
-    "3ecf0c1eb76ba19d15921e3727d0810abd23c367c13a81936b0b61333a0c3506",
-    "d200a3700689ce79f657656179739bf7118bc7948649176f7f29902ce1d77601",
     "63c93bbd1d063e3eeab5270211d979a15e29ef43d033709e82b6bc8f4cd1ffe5",
     "cc3124cfc5c62571173925954c3cb3f15721d418a938daa3302e67a41b413709",
     "66489a8d3dff68af42d21df79812f7c8bd14a730c08f6fc8db5fe636bb39d2f3",
@@ -4999,10 +4994,14 @@
     "da131ab04c6ffb57b491c26f24123edcde5cba0b398e1490fc0378e88f9a501a",
     "d090509cea68055ed49666dbdaef36fd26c5f7b1f8995c2c44c652b62255d516",
     "4d974084dd17d7f66608875dc3b5efb80b917ebdd3bdda3b5eedcf5a84c91072",
-    "5f86b03d24cce012ed111f5736c0ce1f56c78ab840b4132ebf10784f506c67c2"
+    "5f86b03d24cce012ed111f5736c0ce1f56c78ab840b4132ebf10784f506c67c2",
+    "c6ce3d5b87104ca19f97e452b197ac71c1b3e1293680768be978ea5c07bb4639",
+    "aed1dcb8715fa9f10031e28e35641a7ac7584fc769e83c7147c5553b2b3a10c0",
+    "3b755ff782f8b6f4c8988589f19e480a3cf967cda9f1ae21b83b8ef58c532280",
+    "2cd0c62e6691e64f4ad087c6cbf025e65b02fbf2a8a714b6140f94650082463d",
+    "13016afc9ba75babb298e61e0e76d68c867ca43ad8da35b04ffb1c48e0b8f803"
   ],
   "titles": [
-    "Govt abolishes Railway Department",
     "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
     "Zelda's Movie Trailer Teases Something 'Breath of the Wild' Players Dread",
     "An update on OpenAI’s approach to safety cases",
@@ -5301,12 +5300,13 @@
     "Jensen Huang and the dark side of the founder myth",
     "Two killed, four injured in Arghakhanchi jeep accident",
     "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
-    "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window"
+    "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
+    "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good"
   ],
   "daily": {
     "2026-12-25": {
       "entertainment": 12,
-      "tech": 3,
+      "tech": 4,
       "gaming": 12,
       "music": 6,
       "nepal": 12
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 116
+    "calls": 117
   }
 }
