@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-25T07:00:45.011796+00:00",
+  "updated": "2026-12-25T07:15:33.327939+00:00",
   "posts": [
+    {
+      "id": "1de0b9dfff513ac73812ffba9018fd114d1f600bc403834b2fad2a1fd5757312",
+      "created_at": "2026-12-25T07:15:33.327939+00:00",
+      "category": "tech",
+      "headline": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "summary": "https://twitter.com/wufang40615703/status/2136311263143874671 https://news.ycombinator.com/item?id=51046440",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1de0b9dfff513ac73812ffba9018fd114d1f600bc403834b2fad2a1fd5757312",
+      "source_title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-25T07:15:33.327939+00:00"
+    },
     {
       "id": "f6b4c44b4de15ea3feb0006abcd94a7227fcc3e01423c8790074fea18d7e9c24",
       "created_at": "2026-12-25T07:00:45.011796+00:00",
@@ -2435,22 +2450,6 @@
       "hot": false,
       "headline_ne": "ट्रम्पले ‘व्यापक व्यापार युद्ध’ को चेतावनी दिएपछि सन् २०२७ मा चिपको अभाव झन् गहिरिने अनुमान",
       "summary_ne": "दुर्लभ खनिज पदार्थहरूमा चीनले सम्भावित कडा कदम चाल्न सक्ने त्रासका कारण विश्वव्यापी रूपमा चिप उत्पादन सुस्त हुन सक्ने।"
-    },
-    {
-      "id": "3b9c5b7bc3aa18435e3b5c6e76c7111f8dda902b38058017f942f343512fa96d",
-      "created_at": "2026-12-23T20:40:38.204852+00:00",
-      "category": "music",
-      "headline": "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
-      "summary": "Her video caught the attention of her fans, who linked it to her former partner's recent revelation.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/latin/rosalia-holiday-video-reaction-rauw-alejandro-fans-think-1236412888/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3b9c5b7bc3aa18435e3b5c6e76c7111f8dda902b38058017f942f343512fa96d",
-      "source_title": "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रोसालियाको छुट्टीको सन्देश पूर्वप्रेमी राउ अलेजान्द्रोले पिता बनेको कुरा खुलासा गरेप्रतिको प्रतिक्रिया भएको फ्यानहरूको किन दाबी छ?",
-      "summary_ne": "उनको भिडियोले फ्यानहरूको ध्यान खिचेको छ, जसले यसलाई उनका पूर्वसाझेदारको हालैको खुलासासँग जोडेर हेरेका छन्।"
     }
   ]
 }
