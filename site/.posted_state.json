@@ -1,7 +1,5 @@
 {
   "seen": [
-    "6d206a7f0ba700003d1004c441068c22ed3cfd2d12a259f402ae1ad1b9196ba1",
-    "1a1e49631cd08ccb849967d7e6928069cac44d58ab805514e69b9a4c3405625b",
     "10a6162957875bd32519b7278047da9aeafb978fb0aab4f0a00c6a3082b7db93",
     "5cb7128d175a21cd3e0f26c2413a852924c83d439b9ba8375fb14047f97e4250",
     "e390ef3394949ae971f2334a95383021370b70e1f707d33bc0fd79181c9fb1ab",
@@ -4999,11 +4997,11 @@
     "5d4cae7cd2f4040fc7dba93f4ce26e102a71d01a2babb846af60dba73ebbc46e",
     "f62605d0a9dba6c12ffc66e067dd67bb1a2b754eacba95cd7f72afc72783aa0e",
     "9eccbfb9a166465cf337b882686e86c3d8deb57c28df837c57acb75e2bbde2b8",
-    "4b1bbc7efb1440c351cd03c9c9a2da1651a7347b527ec2cea9743e0fef111689"
+    "4b1bbc7efb1440c351cd03c9c9a2da1651a7347b527ec2cea9743e0fef111689",
+    "304303f14b39f9eb54b3c55f06ced7efc5840f0d1b609475dd63126ed3f42aca",
+    "1b7a50d30320d5a4b16532e39861371bc34989463ab230f1e7607dc19b22ffe2"
   ],
   "titles": [
-    "16 Things We Noticed In The Legend Of Zelda Movie Trailer",
-    "‘Doomsday’ Ties With ‘Brand New Day’ As 2nd Fastest To Cross $1B WW; Posts Record U.S. $47M+ Monday – Box Office",
     "Foreign Minister Khanal meets injured Nepali peacekeepers in Haifa",
     "Erykah Badu & Jermaine Dupri to Be Feted at 2027 Recording Academy Honors Presented by the Black Music Collective",
     "The danger in Surprise",
@@ -5301,19 +5299,21 @@
     "Opus had silently removed full protein sequences from our mutation SFT data",
     "Minister Sita Badi undergoes successful surgery for gallstones",
     "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
-    "What we'll be playing this festive period - \"It is simply too interesting to ignore\""
+    "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+    "Former Nigeria captain Ahmed Musa to join Nepal Football League",
+    "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 8,
+      "entertainment": 9,
       "tech": 2,
       "gaming": 8,
       "music": 6,
-      "nepal": 8
+      "nepal": 9
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 80
+    "calls": 81
   }
 }
