@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-25T20:40:29.155774+00:00",
+  "updated": "2026-12-25T21:05:25.170623+00:00",
   "posts": [
+    {
+      "id": "977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+      "created_at": "2026-12-25T21:05:25.170623+00:00",
+      "category": "tech",
+      "headline": "Hacker News User Questions Anthropic Privacy Policy on Data Usage",
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51050528",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+      "source_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-25T21:05:25.170623+00:00"
+    },
     {
       "id": "73cbbf2e31e9bd20c66e17d47b994c14b7e43700009c36815cd5f7a44422b3a0",
       "created_at": "2026-12-25T20:40:29.155774+00:00",
@@ -2433,23 +2448,6 @@
       "hot_since": "2026-12-24T06:20:25.094828+00:00",
       "headline_ne": "दुबई–पोखरा–दुबई उडानबाट तीन महिनामा २० हजार ८०० भन्दा बढी यात्रु लाभान्वित",
       "summary_ne": "पोखरा: पोखरा अन्तर्राष्ट्रिय विमानस्थलबाट फ्लाई दुबईद्वारा सञ्चालित नियमित व्यावसायिक उडानहरूको पहिलो तीन महिनामा दुबई–पोखरा–दुबई रुटमा जम्मा २०,८६१ यात्रुले यात्रा गरेका छन्। कुल यात्रुमध्ये १०,८६९ जना दुबईबाट पोखरा आएका थिए भने ९,९९२ जना..."
-    },
-    {
-      "id": "77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04",
-      "created_at": "2026-12-24T06:15:32.733904+00:00",
-      "category": "tech",
-      "headline": "Evaluating Neon versus Opus beyond standard benchmarks",
-      "summary": "An analysis explores the differences between Neon and Opus, looking at aspects that standard benchmarks fail to capture. The comparison is detailed in a recent blog post.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://devin.ai/blog/neon-vs-opus",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04",
-      "headline_ne": "मानक बेन्चमार्कभन्दा बाहिर नियोन र ओपसको तुलना गरिएको छ",
-      "summary_ne": "एउटा विश्लेषणले मानक बेन्चमार्कले समेट्न नसक्ने पक्षहरूलाई हेर्दै नियोन र ओपसबीचको भिन्नताहरूको खोजी गरेको छ। यस तुलनाको विवरण हालैको एक ब्लग पोष्टमा उल्लेख गरिएको छ।",
-      "source_title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-24T06:15:32.733904+00:00"
     }
   ]
 }

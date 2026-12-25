@@ -1,10 +1,5 @@
 {
   "seen": [
-    "7ff4ba27eaa69013867de7094833e7dd7f91a651437d9741c50fb9761b136c48",
-    "980a3fc2d71a2ca4e766b8d38fc0be7afd92b1a558d7aa3e24f932b9940dc37a",
-    "ab8782b8d45be766d9dcb6e407987d768780b4347a39ec34b453eb05e9771f2e",
-    "c23905bb232b34cc899748714c5da74d4851415752af3915c2dd4b9b62b3517a",
-    "c1f27c51a5701ea6704bd54614a4a55a755c6de43cc2f5d3b4570e3ad806e4cb",
     "1c51e2ae33cf36ab57da7f55ad710e159ac724cd50adb43fc4c49a5fb40f2160",
     "7dcd93c6593b6490c1123a0f3aef8cc802ea2452baea3449e738ba3f24736ca9",
     "2c87a6baf9ea1fc7caa30d477345bd293b606933d8a6f6f89b248a19412fb124",
@@ -4999,10 +4994,14 @@
     "73cbbf2e31e9bd20c66e17d47b994c14b7e43700009c36815cd5f7a44422b3a0",
     "044dc419c00a0aac6af69281d9a2d2df1aea569bc97a7589283c4bc2682ff413",
     "b84378b6dcb7aae6b807a91840c0b5694c8944e64a37693e06e95f11dab3fe69",
-    "500a266ee68cf8f5c6b7368c44dc64764e1fb7571e5ca580d3579e1c4191ef30"
+    "500a266ee68cf8f5c6b7368c44dc64764e1fb7571e5ca580d3579e1c4191ef30",
+    "62f77d4ddf9d91aac245c94f879dd88e92cc600c0989a0bf4d0f0e340e7dbc28",
+    "977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+    "b72dd9d9ca27a7efc752830427e3f728c83318c451b53b3da5f685212e4a61df",
+    "a9fa877613c7306f642f36d448c0472df2eb6c026c2ac43d6c7d410511740a36",
+    "8ab2e667d3d1876f92eb036c154ba2199c8cbff26d236c8e8c982d7706e5f11f"
   ],
   "titles": [
-    "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027",
     "Why TV prices are beating inflation",
     "How koalas are forcing us to rethink why some animals have cat-like pupils",
     "‘Avengers: Doomsday’ Crosses $1B in 6 Days as Its Record Monday Box Office Tops ‘Spider-Man: Brand New Day’",
@@ -5301,12 +5300,13 @@
     "Pokhara Street Festival to welcome New Year 2027, targets 500,000 visitors",
     "Disney Plus just gave Marvel fans the best Christmas present: a break",
     "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-    "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027"
+    "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027",
+    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
   ],
   "daily": {
     "2026-12-25": {
       "entertainment": 19,
-      "tech": 4,
+      "tech": 5,
       "gaming": 19,
       "music": 9,
       "nepal": 19
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 184
+    "calls": 185
   }
 }
