@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-25T14:40:54.700675+00:00",
+  "updated": "2026-12-25T15:00:49.433296+00:00",
   "posts": [
+    {
+      "id": "7d1955d8a1e5933d4460e18444d117e8d0214275aab4e2e6f2ba021931614288",
+      "created_at": "2026-12-25T15:00:49.433296+00:00",
+      "category": "music",
+      "headline": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+      "summary": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7d1955d8a1e5933d4460e18444d117e8d0214275aab4e2e6f2ba021931614288",
+      "source_title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "1be79c19aa6eede70cdbb17a80376aee54b25b3a3e34fdab2bcc6d058808476a",
+      "created_at": "2026-12-25T15:00:49.330170+00:00",
+      "category": "gaming",
+      "headline": "Brad Pitt's Sci-Fi Film Leaving Netflix Soon",
+      "summary": "Brad Pitt's 123-minute space movie, which serves as a somber exploration of human connection, is leaving Netflix. The beautiful sci-fi film is saying goodbye to the streaming platform.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/brad-pitt-space-sci-fi-movie-leaving-netflix/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mv5bnjg1nwu0zgytzmvlys00nge2lwfhn2mty2njogm1zwjhy2jkxkeyxkfqcgc-_v1_.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1be79c19aa6eede70cdbb17a80376aee54b25b3a3e34fdab2bcc6d058808476a",
+      "headline_ne": "ब्रड पिटको साइ-फाइ चलचित्र नेटफ्लिक्सबाट हट्दै",
+      "summary_ne": "मानव सम्बन्धको गम्भीर अन्वेषण गर्ने ब्रड पिटको १२३ मिनेटको अन्तरिक्ष चलचित्र नेटफ्लिक्सबाट हट्दैछ। यो सुन्दर साइ-फाइ चलचित्र स्ट्रिमिङ प्लेटफर्मबाट बिदा हुँदैछ।",
+      "source_title": "Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3503c3e84ab3b52a5f39a7a22da549b5525b1c1787c22636cb99fffb9cf9b6c4",
       "created_at": "2026-12-25T14:40:54.700675+00:00",
@@ -2420,38 +2450,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-24T02:40:33.731566+00:00"
-    },
-    {
-      "id": "48aa3a61bb19605f0800b81e6fc303451253071e83456abad0cfa8b4340ee559",
-      "created_at": "2026-12-24T01:25:29.788576+00:00",
-      "category": "tech",
-      "headline": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=48aa3a61bb19605f0800b81e6fc303451253071e83456abad0cfa8b4340ee559",
-      "source_title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "संसदीय छानबिनको सामना गरिरहेको स्पेसएक्सले युक्रेनमा स्टारलिंकमाथिका प्रतिबन्धहरूबारे स्पष्टीकरण दियो",
-      "summary_ne": "स्पेसएक्सले युक्रेनको ड्रोन सञ्चारमाथिका प्रतिबन्धहरूसँग अमेरिकी वायुसेना सहमत भएको बताएको छ।"
-    },
-    {
-      "id": "0077e467706921cd70bd4f6fac04a69b4d65504d2b90e620bdc4f298c9a16ed4",
-      "created_at": "2026-12-24T01:25:29.759911+00:00",
-      "category": "gaming",
-      "headline": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-      "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/volvy.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0077e467706921cd70bd4f6fac04a69b4d65504d2b90e620bdc4f298c9a16ed4",
-      "source_title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "GTA ६ को सबैभन्दा अचम्मको प्रतिद्वन्द्वी रकस्टारलाई चुनौती दिँदा अस्तित्वमै थिएन",
-      "summary_ne": "भोल्भिज एडभेन्चर: रेस्लाइम्ड (Volvy's Adventure: Reslimed) डेभोल्भर डिजिटलको एउटा ठट्टापूर्ण ट्विटबाट सुरु भएको थियो, जसले ग्रान्ड थेफ्ट अटोटो ६ को ऐतिहासिक रिलिज मितिसँग प्रतिस्पर्धा गर्‍यो।"
     }
   ]
 }
