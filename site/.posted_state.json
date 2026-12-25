@@ -1,9 +1,5 @@
 {
   "seen": [
-    "02c123e0617a3a08fe3ffd025aafa7171fb0340ba2999554b93cc4b838056ab8",
-    "76daa5d703b9e7058cf5bf03ee055cc143b3e1ce03053e2ce05bd8223fd3ba22",
-    "9edc0a2f5d54121a35b57240148e35779672a4e1fa9ce38800f30d1ab812d2eb",
-    "7a8460ae504eb761d69e789bc80361af6a2e72b6f9f7eb1223af8fb28370613f",
     "161397d76d768c25ad1be5abc74acd3ba7ebed0a068978234f64573e8002ce62",
     "38602f1b570ec7a2748653fb637428842971e5d652d87a405d3fab770733c653",
     "21df60a5f7eb8a51554802ee2a4e22204bbbc1de15352a5713d059f11aa98558",
@@ -4999,13 +4995,13 @@
     "8f21feb1e3f7d39b698681f62fc0e7830aa886074753a3feb2da4639a8196bd0",
     "c21bed7e821d660f9a9769e19d444f7cc52d1d609c383434368139ef32c712dd",
     "c6c6f41b3b1e958df3592764cd7e5f2d9e0be89f9b3b5567ab8a481f6ee71336",
-    "c583c3eb5afe80ed22b0b4d5ebf4415273e58f5ac4498c6474a70ad70163c372"
+    "c583c3eb5afe80ed22b0b4d5ebf4415273e58f5ac4498c6474a70ad70163c372",
+    "2c6ecee6d76a703270d2b240661bd4db8ed695c4f04dd527b2ed0f2c17493d64",
+    "954f9693f920a6f2c55841b5af17ec0d38b89d6ca539b39db3859d7fc80bab26",
+    "5a18d709fb5e294a1f2681ba0265d065458162b67f6f963d71ead5018caf8692",
+    "7aa3a0355928fdf365b9cff0d7e64e9d8773a1661ac3d0fb760ed4f0704ce882"
   ],
   "titles": [
-    "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
-    "Police summon former Chief Justice Rana for questioning",
-    "Google admits AI search is making ‘far fewer people’ visit websites",
-    "Are we in the middle of the next crypto war?",
     "Solange Launches A Seat at the Table Archive",
     "Have your Muse talk to my Muse, and we’ll get something on the calendar",
     "Israel admits ‘serious error’ in attack on Nepali peacekeepers",
@@ -5301,19 +5297,23 @@
     "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
     "No uniformity in unpackaged milk prices, rates vary from dairy to dairy",
     "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
-    "Tragedy Khadafi, New York Rap Architect, Dies at 55"
+    "Tragedy Khadafi, New York Rap Architect, Dies at 55",
+    "Respect for each other’s faith and traditions is foundation of national unity: Vice President",
+    "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
+    "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
+    "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 4,
+      "entertainment": 5,
       "tech": 1,
-      "gaming": 4,
-      "music": 4,
-      "nepal": 4
+      "gaming": 5,
+      "music": 5,
+      "nepal": 5
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 40
+    "calls": 41
   }
 }
