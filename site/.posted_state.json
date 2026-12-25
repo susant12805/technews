@@ -1,8 +1,5 @@
 {
   "seen": [
-    "4b8f78ffde3403ce74dca3b0cbf8ada02c7f223af27b383bebd71b7efd4ab9c6",
-    "89067e44c07bcab36ab9caaf4e542dce3d6f0bd57a90dd007f4b05ea7db42c46",
-    "413914c438e9a3cee8e503fb12dda03a8bd00de93cf438faad1e832da9b16f72",
     "c0922a344408869ae367310d16b3fa6a9c5c0db1ba4b82aaee13293d59437a7a",
     "9278eded6b287ae991591036be25c324e7fdb42799cf17044b274f45a738e55e",
     "4bd4e12af03766f1d3b46111ad2a099d418d297f877fccee33ededca71cbf4ed",
@@ -4999,11 +4996,12 @@
     "8b73124f5049c6892ba7e1a6c8f88257f22b9dfa9eeac205cf4d8270fc9260ee",
     "308cd2a57d75e01bbcd70091518259b2a30c93ffe13ca64f9633d1bce8bdcc79",
     "8bfe3b64c625887556f8733ed2db3c16b9efc05cfcc0f09557d01f033e822c22",
-    "498c91b2e53cd291cb90511c8c8ed24d7e5cef5d3ce351d3e7fa5378ddc11df7"
+    "498c91b2e53cd291cb90511c8c8ed24d7e5cef5d3ce351d3e7fa5378ddc11df7",
+    "0392f6ce02613392205833ebf11b874df133149d90ee54e69f50d52e9261977d",
+    "5b2c98efec124ba422b169595af21d699301c6bf20d15b34137d51b74b14c308",
+    "5aa7e3f429becb67747e103de917c554e6b6465ffc6bbce7c2ad7377d53238e9"
   ],
   "titles": [
-    "Erykah Badu & Jermaine Dupri to Be Feted at 2027 Recording Academy Honors Presented by the Black Music Collective",
-    "The danger in Surprise",
     "Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’",
     "The Legend Of Zelda Movie Gets Its First Trailer And It Sure Is Leaning On Breath Of The Wild And Tears Of The Kingdom",
     "Claude Opus 5.6 requires data retention by default",
@@ -5301,19 +5299,21 @@
     "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
     "Former Nigeria captain Ahmed Musa to join Nepal Football League",
     "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
-    "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode"
+    "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+    "Parliamentary committee invites complaints against ambassador nominees",
+    "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 9,
+      "entertainment": 10,
       "tech": 2,
       "gaming": 9,
       "music": 6,
-      "nepal": 9
+      "nepal": 10
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 90
+    "calls": 91
   }
 }

@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-25T09:05:26.418186+00:00",
+  "updated": "2026-12-25T09:50:52.637006+00:00",
   "posts": [
+    {
+      "id": "5aa7e3f429becb67747e103de917c554e6b6465ffc6bbce7c2ad7377d53238e9",
+      "created_at": "2026-12-25T09:50:52.637006+00:00",
+      "category": "entertainment",
+      "headline": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans…",
+      "summary": "“One-Punch Man,” the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third season from Jan. 9, the same day it premieres in Japan. Viz…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/One-Punch-Man.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5aa7e3f429becb67747e103de917c554e6b6465ffc6bbce7c2ad7377d53238e9",
+      "source_title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "0392f6ce02613392205833ebf11b874df133149d90ee54e69f50d52e9261977d",
+      "created_at": "2026-12-25T09:50:52.624129+00:00",
+      "category": "nepal",
+      "headline": "Parliamentary committee invites public complaints against ambassador nominees",
+      "summary": "Nepal's Parliamentary Hearing Special Committee has issued a public notice inviting complaints against government-recommended ambassador nominees for nine countries. Individuals with concerns regarding the candidates can submit their complaints to the committee.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/25/580930/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/11/Parliamentary-Hearing-Committee--400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0392f6ce02613392205833ebf11b874df133149d90ee54e69f50d52e9261977d",
+      "headline_ne": "राजदूत सिफारिसविरुद्ध उजुरी दिन संसदीय समितिको आह्वान",
+      "summary_ne": "संघीय संसद्को संसदीय सुनुवाइ समितिले नौ देशका लागि सरकारले सिफारिस गरेका राजदूतहरूविरुद्ध सार्वजनिक उजुरी आह्वान गरेको छ। समितिले एक सूचना जारी गर्दै मनोनीत उम्मेदवारहरूप्रति गुनासो वा चासो भएका व्यक्तिहरूलाई उजुरी पेր गर्न आग्रह गरेको छ।",
+      "source_title": "Parliamentary committee invites complaints against ambassador nominees",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-25T09:50:52.624129+00:00"
+    },
     {
       "id": "8bfe3b64c625887556f8733ed2db3c16b9efc05cfcc0f09557d01f033e822c22",
       "created_at": "2026-12-25T09:05:26.418186+00:00",
@@ -2418,40 +2449,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-24T00:01:02.763900+00:00"
-    },
-    {
-      "id": "8b29a8cb9400fba08d1285b7db576742efbb3a3246e541b7a44d47b1954c0ffe",
-      "created_at": "2026-12-23T23:50:31.400066+00:00",
-      "category": "business",
-      "headline": "US-China trade truce extended by six months, Bessent says",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8b29a8cb9400fba08d1285b7db576742efbb3a3246e541b7a44d47b1954c0ffe",
-      "source_title": "US-China trade truce extended by six months, Bessent says",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "अमेरिका-चीन व्यापारिक युद्धविराम ६ महिनाका लागि थपियो: बेसेन्ट",
-      "summary_ne": "बेइजिङद्वारा आलोचना गरिएको अमेरिकी चिप प्रतिबन्धलाई राष्ट्रपति ट्रम्पले थप कडा बनाउने विचार गरिरहेका बेला यो कदम चालिएको हो।",
-      "hot_since": "2026-12-24T01:00:35.465276+00:00"
-    },
-    {
-      "id": "e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
-      "created_at": "2026-12-23T22:20:30.863871+00:00",
-      "category": "ai",
-      "headline": "Sam Altman proposes new federal agency for AI safety",
-      "summary": "OpenAI CEO Sam Altman stated on X that artificial intelligence safety requires federal government attention because models are now smarter than people in some important ways.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
-      "headline_ne": "साम अल्टम्यानद्वारा एआई सुरक्षाका लागि नयाँ संघीय निकायको प्रस्ताव",
-      "summary_ne": "ओपनएआईका सीईओ साम अल्टम्यानले एआई मोडलहरू केही महत्त्वपूर्ण तरिकाले मानिसभन्दा चलाख भइसकेकाले एआई सुरक्षामा संघीय सरकारको ध्यान जानुपर्ने बताएका छन्।",
-      "source_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-24T01:30:30.673429+00:00"
     }
   ]
 }
