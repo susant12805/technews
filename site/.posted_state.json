@@ -1,6 +1,5 @@
 {
   "seen": [
-    "08e5a7c14739d07589bdedd06c6b46b3c14643bf1f583169d172068bd75b47e4",
     "7ff4ba27eaa69013867de7094833e7dd7f91a651437d9741c50fb9761b136c48",
     "980a3fc2d71a2ca4e766b8d38fc0be7afd92b1a558d7aa3e24f932b9940dc37a",
     "ab8782b8d45be766d9dcb6e407987d768780b4347a39ec34b453eb05e9771f2e",
@@ -4999,7 +4998,8 @@
     "0ecb0141159d81506ce39d91f088c53359a75da96301f1bd329de117fb62b79e",
     "73cbbf2e31e9bd20c66e17d47b994c14b7e43700009c36815cd5f7a44422b3a0",
     "044dc419c00a0aac6af69281d9a2d2df1aea569bc97a7589283c4bc2682ff413",
-    "b84378b6dcb7aae6b807a91840c0b5694c8944e64a37693e06e95f11dab3fe69"
+    "b84378b6dcb7aae6b807a91840c0b5694c8944e64a37693e06e95f11dab3fe69",
+    "500a266ee68cf8f5c6b7368c44dc64764e1fb7571e5ca580d3579e1c4191ef30"
   ],
   "titles": [
     "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027",
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 183
+    "calls": 184
   }
 }
