@@ -1,9 +1,5 @@
 {
   "seen": [
-    "e9e2d834a7e8337663fc2dce915c53b51c6c61a5ce6006bb495456e2368aebe3",
-    "a5fc7a5f2a3fbcc590b4c1e8b106b9114a4283826d7307ac0f563bdf12a0bf04",
-    "e0e03f2247270836d6e83ecdd1ffe8fd4262c6bc1d07c3291159b3e74de0eed0",
-    "ca2cb98d7b2569230ace845ddde957af28ee39e0192f2b9e863a55f1bc6e038e",
     "f653a46da6a7e29dd04315c305f782e2ec4e412a02f5bf766a1f2db119549173",
     "99a5cb956657dc6d7067a056b6b9a7d6024331232fb4636e489d2d6cfb06cedf",
     "b8db05c4a9f73def57db726257624c39de9d829a35dc25731724444c5dbb5c89",
@@ -4999,11 +4995,13 @@
     "3a54b75e22515b5d5b4e874e602af832a9a882212f0837e791fcaf81dc8be028",
     "e52401df817437464e314ee99b4fe4ee0eae3ebcb2a2b56362ab357333e8774d",
     "9702240e0a3f08e1186eb4c54aeba787e6b3c0d8a9fd45af1e87fb95bba8a55f",
-    "ffe6db58d84e6bd30132a7a4541310da35a984c0b1fe8736f496139c04fc24c8"
+    "ffe6db58d84e6bd30132a7a4541310da35a984c0b1fe8736f496139c04fc24c8",
+    "210b17ece05284f9e5106fe162c2978fb88eff9bf7b953dc1081058c5ec523c5",
+    "da131ab04c6ffb57b491c26f24123edcde5cba0b398e1490fc0378e88f9a501a",
+    "d090509cea68055ed49666dbdaef36fd26c5f7b1f8995c2c44c652b62255d516",
+    "4d974084dd17d7f66608875dc3b5efb80b917ebdd3bdda3b5eedcf5a84c91072"
   ],
   "titles": [
-    "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "Skydance Sent a Handful of Employees Who Took Buyout Offers Too Much Money — and Asked Them to Send It Back",
     "Mistral Discovery: Frontier AI in the hands of scientists",
     "Govt abolishes Railway Department",
     "50 Cent Pardoned by N.Y. Governor for Drug Charges: ‘Mistakes Made More Than 3 Decades Ago Do Not Define the Person I Am Today’",
@@ -5301,19 +5299,21 @@
     "Former Nigerian captain Musa arriving in Nepal to play NFC",
     "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
     "3 Elite Shows To Watch on Netflix This Weekend",
-    "Jensen Huang and the dark side of the founder myth"
+    "Jensen Huang and the dark side of the founder myth",
+    "Two killed, four injured in Arghakhanchi jeep accident",
+    "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”"
   ],
   "daily": {
     "2026-12-25": {
-      "entertainment": 11,
+      "entertainment": 12,
       "tech": 3,
       "gaming": 11,
       "music": 6,
-      "nepal": 11
+      "nepal": 12
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 110
+    "calls": 111
   }
 }
