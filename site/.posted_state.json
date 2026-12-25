@@ -1,6 +1,5 @@
 {
   "seen": [
-    "fa4241eca93cf919836eb4903469707d6608ffb083e5a4d0d6b0bee821c431cd",
     "cf0a055455c45147daa1e48e9411c67198e4dd9c70196ac5e366239430d8fcfd",
     "1ce71e1e440d4c0ad775db906edbe70eda2a5a8b113e094b45ce3ea4af261e86",
     "3efd18d0af707ef34273182382d1914be3b44b5bedac557274348ea22796bc44",
@@ -4999,7 +4998,8 @@
     "5174d1f723530b0ef82e707dbd0dc7ac9c125be3c12af4298930b9dc65596542",
     "68c293dfac028ecd18d4bb1042a98aac8b58494cfd4ff5d7c28a563833a332f4",
     "77e71316ae1449c48abee96fdf9a98ded17eeb70eec93e125c125020b8f8b5c4",
-    "78f525693a8ca3be4faa684033756eadeb5be305217cdb34d71d6debac8537ab"
+    "78f525693a8ca3be4faa684033756eadeb5be305217cdb34d71d6debac8537ab",
+    "287a5d377e25f1776b825ace1e1cdbbe57e207b3204ef6fb0dc598bee4d142ae"
   ],
   "titles": [
     "AI claims another Millennium Prize Problem — the third this year",
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 147
+    "calls": 148
   }
 }
