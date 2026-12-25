@@ -1,8 +1,5 @@
 {
   "seen": [
-    "5cb7128d175a21cd3e0f26c2413a852924c83d439b9ba8375fb14047f97e4250",
-    "e390ef3394949ae971f2334a95383021370b70e1f707d33bc0fd79181c9fb1ab",
-    "896a64a0686bcd721020b5ef99fa5f28783ff667619879da6899673699bf7832",
     "4b8f78ffde3403ce74dca3b0cbf8ada02c7f223af27b383bebd71b7efd4ab9c6",
     "89067e44c07bcab36ab9caaf4e542dce3d6f0bd57a90dd007f4b05ea7db42c46",
     "413914c438e9a3cee8e503fb12dda03a8bd00de93cf438faad1e832da9b16f72",
@@ -4999,10 +4996,12 @@
     "4b1bbc7efb1440c351cd03c9c9a2da1651a7347b527ec2cea9743e0fef111689",
     "304303f14b39f9eb54b3c55f06ced7efc5840f0d1b609475dd63126ed3f42aca",
     "1b7a50d30320d5a4b16532e39861371bc34989463ab230f1e7607dc19b22ffe2",
-    "8b73124f5049c6892ba7e1a6c8f88257f22b9dfa9eeac205cf4d8270fc9260ee"
+    "8b73124f5049c6892ba7e1a6c8f88257f22b9dfa9eeac205cf4d8270fc9260ee",
+    "308cd2a57d75e01bbcd70091518259b2a30c93ffe13ca64f9633d1bce8bdcc79",
+    "8bfe3b64c625887556f8733ed2db3c16b9efc05cfcc0f09557d01f033e822c22",
+    "498c91b2e53cd291cb90511c8c8ed24d7e5cef5d3ce351d3e7fa5378ddc11df7"
   ],
   "titles": [
-    "Foreign Minister Khanal meets injured Nepali peacekeepers in Haifa",
     "Erykah Badu & Jermaine Dupri to Be Feted at 2027 Recording Academy Honors Presented by the Black Music Collective",
     "The danger in Surprise",
     "Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’",
@@ -5301,19 +5300,20 @@
     "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
     "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
     "Former Nigeria captain Ahmed Musa to join Nepal Football League",
-    "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death"
+    "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
+    "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode"
   ],
   "daily": {
     "2026-12-25": {
       "entertainment": 9,
       "tech": 2,
-      "gaming": 8,
+      "gaming": 9,
       "music": 6,
       "nepal": 9
     }
   },
   "llm": {
     "date": "2026-12-25",
-    "calls": 84
+    "calls": 85
   }
 }

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T08:40:30.958181+00:00",
+  "updated": "2026-12-25T09:05:26.418186+00:00",
   "posts": [
+    {
+      "id": "8bfe3b64c625887556f8733ed2db3c16b9efc05cfcc0f09557d01f033e822c22",
+      "created_at": "2026-12-25T09:05:26.418186+00:00",
+      "category": "gaming",
+      "headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+      "summary": "Sci-fi miniseries that accomplish a lot within 12 or less episodes.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/8-sci-fi-miniseries-perfect-hook-first-episode/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mv5bnwyzmda5mjqtzmnlns00nwrllwexmtqtogexowmwnjq2ntexxkeyxkfqcgc-_v1_.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8bfe3b64c625887556f8733ed2db3c16b9efc05cfcc0f09557d01f033e822c22",
+      "source_title": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1b7a50d30320d5a4b16532e39861371bc34989463ab230f1e7607dc19b22ffe2",
       "created_at": "2026-12-25T08:40:30.958181+00:00",
@@ -2436,22 +2450,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-24T01:30:30.673429+00:00"
-    },
-    {
-      "id": "253cc2847670ef13e92593822920f4ebbdf63b10c0a85236baef5b57e58da763",
-      "created_at": "2026-12-23T21:50:34.164217+00:00",
-      "category": "music",
-      "headline": "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
-      "summary": "\"New chapter begins,\" collaborator Timbaland captioned a post featuring a snippet of the tune.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/pop/justin-timberlake-wheels-new-song-preview-docuseries-timbaland-1236412902/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=253cc2847670ef13e92593822920f4ebbdf63b10c0a85236baef5b57e58da763",
-      "source_title": "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘टिम्बरलेक’ डकुमेश्रीजको अन्तिम एपिसोडमा जस्टिन टिम्बरलेकद्वारा अप्रकाशित गीतको झलक प्रस्तुत",
-      "summary_ne": "सहयोगी टिम्बाल्याण्डले उक्त धुनको एक अंश समेटिएको पोस्टको क्याप्सनमा \"नयाँ अध्याय सुरु हुँदैछ\" भनेर लेखेका छन्।"
     }
   ]
 }
