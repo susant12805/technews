@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T18:15:34.192841+00:00",
+  "updated": "2026-12-26T18:25:28.923936+00:00",
   "posts": [
+    {
+      "id": "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72",
+      "created_at": "2026-12-26T18:25:28.923936+00:00",
+      "category": "ai",
+      "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72",
+      "source_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1a7a803700b0a160681ce0d293f9490daeb13ee6705f1348f405ca9aa5075db5",
       "created_at": "2026-12-26T18:15:34.192841+00:00",
@@ -2423,22 +2437,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-24T20:40:42.128248+00:00"
-    },
-    {
-      "id": "3f4b6db68285dd1f5aa0778b259f507ecaadcdecd7bf1af6b26cf301cfd2f62a",
-      "created_at": "2026-12-24T19:25:33.405761+00:00",
-      "category": "nepal",
-      "headline": "Two arrested with suspected brown heroin in Jhapa",
-      "summary": "JHAPA: Police have arrested two individuals in Bhadrapur, Jhapa, with a substance suspected to be brown heroin. A police team from the District Police Office, Jhapa, apprehended the two in front of a hotel near Chandragadhi Airport in Bhadrapur Municipality-8 on Thursday.…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/24/580858/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Arrest-Jhapa-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3f4b6db68285dd1f5aa0778b259f507ecaadcdecd7bf1af6b26cf301cfd2f62a",
-      "source_title": "Two arrested with suspected brown heroin in Jhapa",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "झापामा शंकास्पद खैरो हेरोइनसहित दुई जना पक्राउ",
-      "summary_ne": "झापा: प्रहरीले झापाको भद्रपुरबाट शंकास्पद खैरो हेरोइनसहित दुई जनालाई पक्राउ गरेको छ। जिल्ला प्रहरी कार्यालय, झापाबाट खटिएको प्रहरी टोलीले बिहीबार भद्रपुर नगरपालिका-८ स्थित चन्द्रगढी विमानस्थलनजिकैको एक होटल अगाडिबाट उनीहरूलाई नियन्त्रणमा लिएको हो।"
     }
   ]
 }
