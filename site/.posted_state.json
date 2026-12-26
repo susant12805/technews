@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0507f70e568ad73dd37a6b62abca228865e581d5392d66c302d818d1c764b378",
-    "6fdb28a257684eb5a4f7704718d232350a4038144bc048af8a500853bc22d25b",
-    "6fdb28a257684eb5a4f7704718d232350a4038144bc048af8a500853bc22d25b",
     "a108088d9a5d68a9019f79a2600226e2c122ca92128215fc7e109e37e84b422e",
     "35bebc41092bb51484d92ca2cf15fc9e5d77f0c17b362dcbf95e10ef956bc9d9",
     "edbe8ad86469fee50f1d61f3fed28dea9950db96406587d2baba009eb009afe1",
@@ -4999,12 +4996,12 @@
     "8378dc11694ef6bd90565e811d4a6aeae7ca4bffee71f59070a31c536b622fe3",
     "5d848f18fafc59faa19ba5e55a8841539528e415d966df5fdfd1cf1adcbcae69",
     "71f9300d3eb5b6e88f70bbf9510f9a8b27cebe071836a254d3dcb5d26abaaee1",
-    "a7f830f3e6d2952c91c4624cf13b44d86950c59b0a7ee3773c44ba2dd74ade24"
+    "a7f830f3e6d2952c91c4624cf13b44d86950c59b0a7ee3773c44ba2dd74ade24",
+    "c5abcb380f51cde24dc5de8b86c9d66e5fe81c714d03e94513580fc78781eda1",
+    "7c47ebb0a322a4cb6e23cb9df860dfc65151c82586c00193e7a3cefa6fda11cb",
+    "a211051753bb4cd6c8d5fc2cd3f776dc2b9444aaa3b52fdcd3be4be2a225f540"
   ],
   "titles": [
-    "Some genes have memories – and we are learning how to manipulate them",
-    "Evangelion Is Officially Coming to Sonic Racing: CrossWorlds",
-    "‘Anything but Ghosts’ Trailer: ‘Obsession’ Director Curry Barker Unveils His Wild Next Horror Movie",
     "PM Balen holds discussions with Foreign Minister Khanal’s team",
     "The year wearables got creepy",
     "Daniel Radcliffe Said He Definitely ‘Set Expectations Low’ For His Dance Scene With Megan Thee Stallion on ‘Reggie Dinkins’",
@@ -5301,13 +5298,16 @@
     "Will work to uphold nation's image, Home Minister says",
     "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
     "Study finds AI chatbots abandon safe medical advice when users push back",
-    "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’"
+    "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+    "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+    "Hideshi Hino, Illustrious Horror Mangaka Who Charlie Sheen Called The FBI Over, Dies At 80",
+    "Expansion of transport infrastructure boosts marketing of local products: CM Acharya"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 17,
-      "gaming": 17,
-      "nepal": 17,
+      "entertainment": 18,
+      "gaming": 18,
+      "nepal": 18,
       "tech": 6,
       "business": 2,
       "music": 4,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 170
+    "calls": 171
   }
 }
