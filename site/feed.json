@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T18:25:28.923936+00:00",
+  "updated": "2026-12-26T18:55:28.475905+00:00",
   "posts": [
+    {
+      "id": "8378dc11694ef6bd90565e811d4a6aeae7ca4bffee71f59070a31c536b622fe3",
+      "created_at": "2026-12-26T18:55:28.475905+00:00",
+      "category": "music",
+      "headline": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+      "summary": "\"#1!! My favorite Christmas song of mine is…,\" she captioned a video of herself lip-syncing the 1994 classic.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8378dc11694ef6bd90565e811d4a6aeae7ca4bffee71f59070a31c536b622fe3",
+      "source_title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72",
       "created_at": "2026-12-26T18:25:28.923936+00:00",
@@ -2426,23 +2440,6 @@
       "hot": false,
       "headline_ne": "फायनल फन्टासी रेजोनेन्सका निर्माताले खेलको विकासको अन्तिम चरणमा एक प्रिय पात्रलाई लुकाएर राखेका थिए",
       "summary_ne": "पछि फर्केर हेर्दा, एक पात्र फायनल फन्टासी रेजोनेन्सका लागि पूर्ण रूपमा सुहाउँदो देखिन्छ, तर उनलाई खेल निर्माणको अन्तिम चरणमा मात्रै समावेश गरिएको थियो।"
-    },
-    {
-      "id": "01a2c88d24ca14be823a80087811f35710f393fee8edfd7b8e2adfbee0b0f517",
-      "created_at": "2026-12-24T20:40:42.128248+00:00",
-      "category": "entertainment",
-      "headline": "Quentin Tarantino's 'Once Upon a Time in Hollywood' Novel Explains Movie Mystery",
-      "summary": "Quentin Tarantino's tie-in book serves as a fond farewell while explaining the biggest mystery from 'Once Upon a Time in Hollywood'. The sequel novel is described as raucous and shocking.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=01a2c88d24ca14be823a80087811f35710f393fee8edfd7b8e2adfbee0b0f517",
-      "headline_ne": "क्भेन्टिन टरेन्टिनोको 'वान्स अपन अ टाइम इन हलिउड' उपन्यासले चलचित्रको रहस्य खुलाउँछ",
-      "summary_ne": "क्भेन्टिन टरेन्टिनोको टाई-इन पुस्तकले 'वान्स अपन अ टाइम इन हलिउड' को सबैभन्दा ठूलो रहस्यको व्याख्या गर्दै एक न्यानो विदाईको रूपमा काम गर्दछ। यो सिक्वेल उपन्यासलाई रमाइलो र चकित पार्ने किसिमको भनिएको छ।",
-      "source_title": "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-24T20:40:42.128248+00:00"
     }
   ]
 }
