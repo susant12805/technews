@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-26T12:15:38.442278+00:00",
+  "updated": "2026-12-26T13:00:43.233521+00:00",
   "posts": [
+    {
+      "id": "edf9d31567326b11c29b0a9cbfe21b6a71dc28a58e19e0391dddddd0431d7383",
+      "created_at": "2026-12-26T13:00:43.233521+00:00",
+      "category": "gaming",
+      "headline": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+      "summary": "Visai Games reveals how its latest game, the perspective-shifting Veera, was born from a love of Captain Toad and Indian history.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/veera-visai-games-interview/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/veera-child-and-adult.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=edf9d31567326b11c29b0a9cbfe21b6a71dc28a58e19e0391dddddd0431d7383",
+      "source_title": "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "4428bf80d40aef560bfbbcc18d7973f83e982b794e86c67fa8d9c6a4f2934229",
+      "created_at": "2026-12-26T13:00:43.231975+00:00",
+      "category": "gaming",
+      "headline": "'Avengers: Doomsday' Directors Unfazed by Low Critic Scores",
+      "summary": "Directors Joe and Anthony Russo have returned to the Marvel Cinematic Universe with 'Avengers: Doomsday'. Despite receiving a low Rotten Tomatoes critic score, the filmmaking duo is unconcerned.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/avengers-doomsday-director-low-critic-score-response/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/steve-rogers-holding-mjolnir-in-avengers-doomsday.avif",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4428bf80d40aef560bfbbcc18d7973f83e982b794e86c67fa8d9c6a4f2934229",
+      "headline_ne": "'एभेन्जर्स: डुम्सडे' का निर्देशकहरू आलोचकहरूको कम स्कोरबाट चिन्तित छैनन्",
+      "summary_ne": "निर्देशक जो र एन्थनी रुसो 'एभेन्जर्स: डुम्सडे' मार्फत मार्भेल सिनेमेटिक युनिभर्समा फर्किएका छन्। कम रोटेन टोमेटो स्कोर प्राप्त गरे पनि यो निर्देशकद्वय चिन्तित छैन।",
+      "source_title": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967",
       "created_at": "2026-12-26T12:15:38.442278+00:00",
@@ -909,8 +939,9 @@
       "headline_ne": "नेटफ्लिक्सले २०२७ मा फर्किने १९ वटा शृङ्खलाहरूको पुष्टि गर्यो",
       "summary_ne": "नेटफ्लिक्सले आफ्ना १९ वटा स्क्रिप्टेड शृङ्खलाहरू २०२७ मा नयाँ सत्रका साथ फर्किने घोषणा गरेको छ। स्टेमरले डिसेम्बर २५ मा जारी गरेको एक प्रवर्द्धनात्मक विज्ञापनमार्फत यो सूची सार्वजनिक गरेको हो। फर्किने कार्यक्रमहरूमा वेडनेसडे, वन पिस, अनटेम्ड, द वाचर र फरेभर जस्ता लोकप्रिय शीर्षकहरू समावेश छन्।",
       "source_title": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
-      "trend": 2,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-26T13:00:38.067752+00:00"
     },
     {
       "id": "77e71316ae1449c48abee96fdf9a98ded17eeb70eec93e125c125020b8f8b5c4",
@@ -2416,39 +2447,6 @@
       "hot": false,
       "headline_ne": "८०,००० हस्ताक्षरको petition बाबजुद बर्मिङ्घम विमानस्थलद्वारा ओजी ओस्बर्नको नाममा नामकरण गर्न अस्वीकार",
       "summary_ne": "मेटल आइकनको निधनलगत्तै सुरु गरिएको अभियानलाई विमानस्थलका प्रतिनिधिले खारेज गरेका छन्। ८०,००० हस्ताक्षरको petition बाबजुद बर्मिङ्घम विमानस्थलद्वारा ओजी ओस्बर्नको नाममा नामकरण गर्न अस्वीकार - स्पेन्सर कौफम्यान"
-    },
-    {
-      "id": "57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
-      "created_at": "2026-12-24T15:05:35.094741+00:00",
-      "category": "science",
-      "headline": "Spacecraft observes Earth to learn how to detect exoplanet oceans",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=57b6119322c91891dd57f7b99639fae0166abc682886db08097d6ae55342690e",
-      "source_title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "बाह्यग्रहका महासागरहरू पत्ता लगाउने तरिका सिक ्न अन्तरिक्षयानले पृथ्वीको अवलोकन गर्दै",
-      "summary_ne": "जीवित ग्रहहरू कस्तो देखिन्छन् भनी बुझ्नका लागि अन्तरिक्षयानबाट पृथ्वीको अवलोकन गरिँदैछ।",
-      "hot_since": "2026-12-24T16:35:23.579518+00:00"
-    },
-    {
-      "id": "68ef2e0e42b4a54891d54a8106b9039ae28e7335adb13b7aaf00963563b4e29b",
-      "created_at": "2026-12-24T14:40:52.040020+00:00",
-      "category": "entertainment",
-      "headline": "'I feel like an alien' says Zoella as she returns to YouTube",
-      "summary": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\".",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa6a/live/d72cb280-ff85-11f1-9fa0-6d7365de9e4a.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=68ef2e0e42b4a54891d54a8106b9039ae28e7335adb13b7aaf00963563b4e29b",
-      "source_title": "'I feel like an alien' says Zoella as she returns to YouTube",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "युट्युबमा फर्किँदै जोएलाले भनिन्— 'मलाई परदेशीजस्तो महसुस भइरहेको छ'",
-      "summary_ne": "जोए सुगले सन् २०२५ मा अचानक भिडियो पोस्ट गर्न बन्द गरेकी थिइन् र उनले आफ्ना लाखौं फ्यानहरूमा 'जिज्ञासाहरू हुने' स्वीकार गरेकी छिन्।"
     }
   ]
 }

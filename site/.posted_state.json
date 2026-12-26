@@ -1,9 +1,5 @@
 {
   "seen": [
-    "50454235b460d28e9f32effdbed556fa85f722b4c68567d0bc294393a417b818",
-    "3ac37ae1c5406054392dab09882b019e3e6795c5e286f16e9d16da45aa2c41f5",
-    "f908ccd99ee90d2c6be7ea8499bebc98c945338115f8f8eadefe52b702017ee7",
-    "04047b31741c29abbab2725dcc8a1e93e86d533e727442e06d445dc78015bff6",
     "faf3009bdcfcdb7fccfc7282f96690061a26f519e0c4c48bb45abbbc5e3a6dc2",
     "9bc175bc20813a0f34987c558b2a501bc22460f751335b91262957e006345d79",
     "d14b5740aa343a40fd8c4e3fbd26127e986a4b7b665a2f30efae33503ad8bb51",
@@ -4999,11 +4995,13 @@
     "a1864552dfcfb50c076d0e5db65d52536cd91ea6a8bcf86a6dc179bfceea5ed4",
     "1b246c3406d1c36bfb2c030077a90fb857fa662f44aece19168e6a0a8a14d3d1",
     "cac0157a4c76db3a728730666f52f64125015f5dc3b25d68d2ae20e068810fd5",
-    "5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967"
+    "5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967",
+    "4428bf80d40aef560bfbbcc18d7973f83e982b794e86c67fa8d9c6a4f2934229",
+    "edf9d31567326b11c29b0a9cbfe21b6a71dc28a58e19e0391dddddd0431d7383",
+    "5033ff6cca0bb9661e7702c40ee7570a1c57dc2031ffabb486a491ea25914174",
+    "e65df46bcf8ac238be63645f5ff1605d13cd4d00faa4f2d315a84162dc8f60da"
   ],
   "titles": [
-    "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
-    "The US Government Is Officially Suing Roblox",
     "Bodies of Nepali peacekeepers killed in Syria arrive in Nepal; PM Balen drapes national flag over coffins",
     "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
     "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
@@ -5301,18 +5299,20 @@
     "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced",
     "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
     "Minister Lamsal directs immediate payment for completed projects",
-    "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”"
+    "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+    "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
+    "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal"
   ],
   "daily": {
     "2026-12-26": {
       "entertainment": 12,
-      "gaming": 10,
+      "gaming": 12,
       "nepal": 12,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 116
+    "calls": 117
   }
 }
