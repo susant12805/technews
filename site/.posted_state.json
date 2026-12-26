@@ -1,8 +1,5 @@
 {
   "seen": [
-    "faf3009bdcfcdb7fccfc7282f96690061a26f519e0c4c48bb45abbbc5e3a6dc2",
-    "9bc175bc20813a0f34987c558b2a501bc22460f751335b91262957e006345d79",
-    "d14b5740aa343a40fd8c4e3fbd26127e986a4b7b665a2f30efae33503ad8bb51",
     "80512546c0ee04f76581799aff170776ba4e042d87b71e7f6e183322d76f7a72",
     "2995f177c9f4c0438254dc426d80f14f6340a343524d7b0f682d81a5b490764a",
     "fb911180c6400727d4fb481c3caea699055305704e8a7c73f0c6e9079bdba9fd",
@@ -4999,10 +4996,12 @@
     "4428bf80d40aef560bfbbcc18d7973f83e982b794e86c67fa8d9c6a4f2934229",
     "edf9d31567326b11c29b0a9cbfe21b6a71dc28a58e19e0391dddddd0431d7383",
     "5033ff6cca0bb9661e7702c40ee7570a1c57dc2031ffabb486a491ea25914174",
-    "e65df46bcf8ac238be63645f5ff1605d13cd4d00faa4f2d315a84162dc8f60da"
+    "e65df46bcf8ac238be63645f5ff1605d13cd4d00faa4f2d315a84162dc8f60da",
+    "30c9e9989bca1a5dd2122c74b72b83efc4ec55ea977cedcc0fd5f5a0019aa37c",
+    "1d229c38c4e594de07864d38e3bea9850a7605cac82948620effd788dfa4e6e6",
+    "44dd5546198e34ea9898c750b70e1518e82a38dffb3d4ba874b565023b55bebc"
   ],
   "titles": [
-    "Bodies of Nepali peacekeepers killed in Syria arrive in Nepal; PM Balen drapes national flag over coffins",
     "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
     "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
     "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
@@ -5301,18 +5300,19 @@
     "Minister Lamsal directs immediate payment for completed projects",
     "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
     "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
-    "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal"
+    "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
+    "Chitwan to be developed into a major tourism destination"
   ],
   "daily": {
     "2026-12-26": {
       "entertainment": 12,
       "gaming": 12,
-      "nepal": 12,
+      "nepal": 13,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 120
+    "calls": 121
   }
 }
