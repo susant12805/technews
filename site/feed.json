@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=8378dc11694ef6bd90565e811d4a6aeae7ca4bffee71f59070a31c536b622fe3",
       "source_title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "मारिया केरीले भनिन्— ‘अल आइ वाट फर क्रिसमस इज यु’ मेरो सबैभन्दा मनपर्ने चाडपर्वको गीत हो: ‘यसले मेरो जीवन नै बदल्यो’",
+      "summary_ne": "सन् १९९४ को यो चर्चित गीतमा ओठ मिलाउँदै गरेको आफ्नो भिडियो सेयर गर्दै उनले क्याप्सनमा लेखिन्, «नम्बर १!! मेरो आफ्नै मनपर्ने क्रिसमस गीत चाहिँ...»"
     },
     {
       "id": "4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72",
@@ -312,10 +314,11 @@
       "image": null,
       "post_url": "https://tech.susantgyawali.com.np/?slug=a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43",
       "source_title": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "बेल पावली र डानियल रिग्बीले नयाँ 'ह्यारी पोटर' शृङ्खलाको प्रिमियरबारे गरे कुराकानी",
-      "summary_ne": "HBO को यस शृङ्खलाको पहिलो एपिसोड हृदयविदारक र आश्चर्यजनक रूपमा हास्यप्रधान रहेको बताउँदै पावली भन्छिन्, \"हामी उनीहरू जादुसँग किन यति धेरै डराउँछन् र पेटुनिया ह्यारीप्रति किन यति क्रूर छिन् भन्ने कुरालाई अझ गहिरो ढङ्गले केलाउने लक्ष्य राख्छौँ।\""
+      "summary_ne": "HBO को यस शृङ्खलाको पहिलो एपिसोड हृदयविदारक र आश्चर्यजनक रूपमा हास्यप्रधान रहेको बताउँदै पावली भन्छिन्, \"हामी उनीहरू जादुसँग किन यति धेरै डराउँछन् र पेटुनिया ह्यारीप्रति किन यति क्रूर छिन् भन्ने कुरालाई अझ गहिरो ढङ्गले केलाउने लक्ष्य राख्छौँ।\"",
+      "hot_since": "2026-12-26T19:00:39.543890+00:00"
     },
     {
       "id": "ee2abb8a01054166e3755816859180ee77dddea9cdca1b2ea07b0ff508482356",
