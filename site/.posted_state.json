@@ -1,8 +1,5 @@
 {
   "seen": [
-    "bee8d7c78d9811ae5bc85b11feb29d9f1993bf281083de07a4cfd7d42512e358",
-    "f5367c051d69b25596b7759a0a52c04800bd26260b9651178b45f2d8b7fe4a29",
-    "141006977377bbedd9b89f4aea3d590b56f9c3403e0f4271e93099d7b6d91e1d",
     "50e3e07a74712d729cebb65e3cb2ed707aa55356b6925192dc9b1e70f7e70b72",
     "acdf1b2eb01ff9300f872a787eb60cf3432d629c263c993fe5ab76271952cf3a",
     "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77",
@@ -4999,11 +4996,12 @@
     "5c952a78c9590bf404ea12a43a7c5be6ba860f75ece894deb779fb1be449a68a",
     "e08f68b6135e64a00a81ba8fc4bcf35a67de67518726df92b4dc94919f144ff0",
     "c84cd62b2429dd7bf5482a8baedafea26498f2b1d9b13b34ac2c901d6c135318",
-    "fdde682ebfe0aec6b207e2a5b6dfec4b45a71cd98dc870728b911edb0f649c6f"
+    "fdde682ebfe0aec6b207e2a5b6dfec4b45a71cd98dc870728b911edb0f649c6f",
+    "e323acd2c21050d049da8bec4867c4438716c8d34bf9c1733e64608a0bbb43b6",
+    "39ab2d8a62ab548f161a7a568a91847e9bff22326e0513e73cd67ffcf3d4e115",
+    "424479902752220faf6c683a01a67f4aac81143ed9dbc10e9c5ad4e05dfeb080"
   ],
   "titles": [
-    "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
-    "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
     "Batteries will soon be providing much of the power you use at home",
     "Ending Violence Against Women requires legal reform and a shift in mindset",
     "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
@@ -5301,18 +5299,20 @@
     "Woman’s body recovered in Trishuli four months after floods",
     "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
     "Evil Attractor States in LLMs",
-    "10 Classic Books That Are Page-Turners From Start to Finish"
+    "10 Classic Books That Are Page-Turners From Start to Finish",
+    "Prohibitory order continues existing practice: Kathmandu CDO",
+    "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 10,
+      "entertainment": 11,
       "gaming": 9,
-      "nepal": 10,
+      "nepal": 11,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 100
+    "calls": 101
   }
 }
