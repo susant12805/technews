@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-26T16:20:34.113163+00:00",
+  "updated": "2026-12-26T16:50:32.350828+00:00",
   "posts": [
+    {
+      "id": "e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130",
+      "created_at": "2026-12-26T16:50:32.350828+00:00",
+      "category": "tech",
+      "headline": "Software industry faces supply and demand imbalance as creation outpaces use",
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51061881",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130",
+      "source_title": "Everyone is building something and no one is using anything",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-26T16:50:32.350828+00:00"
+    },
     {
       "id": "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
       "created_at": "2026-12-26T16:20:34.113163+00:00",
@@ -2432,23 +2447,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-24T18:15:51.290649+00:00"
-    },
-    {
-      "id": "a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9",
-      "created_at": "2026-12-24T17:25:45.323482+00:00",
-      "category": "tech",
-      "headline": "Ken Shirriff Reverse-Engines 1980s UM66T Christmas Melody Chip",
-      "summary": "Researcher Ken Shirriff has reverse-engineered the UM66T melody ROM chip from the 1980s, which plays Christmas tunes. The reconstruction details the 6-bit word structure used for pitch and duration codes.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://news.ycombinator.com/item?id=51039205",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9",
-      "headline_ne": "केन शिफ्रिफले १९८० को दशकको UM66T मेलोडी चिप रिभर्स-इन्जिनियर गरे",
-      "summary_ne": "अनुसन्धानकर्ता केन शिफ्रिफले क्रिसमसको धुन बजाउने १९८० को दशकको UM66T मेलोडी रोम चिप रिभर्स-इन्जिनियर गरेका छन्। यो पुनर्संरचनाले पिच र अवधि कोडका लागि प्रयोग गरिएको ६-बिट शब्द संरचनाको विवरण दिन्छ।",
-      "source_title": "Merry Christmas!",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-24T17:25:45.323482+00:00"
     }
   ]
 }

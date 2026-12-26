@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5bd9a0d7037763dbd1a85a51c676811083bdf7d4b6874be04040c1d2adf513e4",
     "407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f",
     "0b54ef26a739d21f838fd3ba109816fe6dcd4d351e19847ba48890c8a4eaac6f",
     "da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
@@ -4999,10 +4998,10 @@
     "1dc9561e31705e0b4748bbe32001ceb3246117eca92db0a92b256a8c18c5f61b",
     "fa0b2b6077f76052a44334e8c99e99bde7b676233f2e0528861c50fbf38adf64",
     "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
-    "04ba9288a3fbcc84105692eff10f69448b2b91e889179f90d230265209a37a75"
+    "04ba9288a3fbcc84105692eff10f69448b2b91e889179f90d230265209a37a75",
+    "e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130"
   ],
   "titles": [
-    "A long-standing myth about giant planets may finally be proved wrong",
     "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
     "HoR passes condolence motion over demise of NA member Thakur",
     "Hollow Knight: Silksong Closes out the Year with a New Free DLC Reveal",
@@ -5301,20 +5300,21 @@
     "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
     "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
     "Lost our home in Georgia to eminent domain for a data center",
-    "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow"
+    "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow",
+    "Everyone is building something and no one is using anything"
   ],
   "daily": {
     "2026-12-26": {
       "entertainment": 15,
       "gaming": 15,
       "nepal": 15,
-      "tech": 3,
+      "tech": 4,
       "business": 2,
       "music": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 148
+    "calls": 149
   }
 }
