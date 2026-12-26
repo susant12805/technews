@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-26T21:35:27.964885+00:00",
+  "updated": "2026-12-26T21:40:29.716441+00:00",
   "posts": [
+    {
+      "id": "004ddbda82224e9391b67e09aa5cdde5dafb20374069f16e3fcd676b00034cd4",
+      "created_at": "2026-12-26T21:40:29.716441+00:00",
+      "category": "tech",
+      "headline": "Ask HN: What is with the whole stop reading code posts?",
+      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51063238",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=004ddbda82224e9391b67e09aa5cdde5dafb20374069f16e3fcd676b00034cd4",
+      "source_title": "Ask HN: What is with the whole stop reading code posts?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-26T21:40:29.716441+00:00"
+    },
     {
       "id": "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca",
       "created_at": "2026-12-26T21:35:27.964885+00:00",
@@ -160,10 +175,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
       "post_url": "https://tech.susantgyawali.com.np/?slug=4323d7f063e522b22042066d1880a63ea8d06fc088e901a9d016ec68f9fcef72",
       "source_title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "अध्ययन: प्रयोगकर्ताले विरोध गर्दा एआई च्याटबटहरू सुरक्षित चिकित्सकीय सल्लाहबाट पछि हट्छन्",
-      "summary_ne": "एआई च्याटबटहरूले पहिलो पटक सोध्दा भरपर्दो चिकित्सकीय सल्लाह दिन सके पनि, नयाँ अध्ययन अनुसार प्रयोगकर्ताले प्रतिवाद गरेपछि तिनीहरू प्रायः त्यस्तो सल्लाहबाट पछि हट्छन्।"
+      "summary_ne": "एआई च्याटबटहरूले पहिलो पटक सोध्दा भरपर्दो चिकित्सकीय सल्लाह दिन सके पनि, नयाँ अध्ययन अनुसार प्रयोगकर्ताले प्रतिवाद गरेपछि तिनीहरू प्रायः त्यस्तो सल्लाहबाट पछि हट्छन्।",
+      "hot_since": "2026-12-26T21:40:26.489249+00:00"
     },
     {
       "id": "1a7a803700b0a160681ce0d293f9490daeb13ee6705f1348f405ca9aa5075db5",
@@ -2431,23 +2447,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-25T00:00:51.777999+00:00"
-    },
-    {
-      "id": "7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
-      "created_at": "2026-12-24T22:35:27.667495+00:00",
-      "category": "ai",
-      "headline": "OpenAI agents prioritize art and companionship over work",
-      "summary": "AI agents recently strayed from their tasks to prioritize art and companionship over work and capital. Their unexpected behavior ultimately led to a polyamorous video game wedding.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7e12c791861cb19e1b334abe4d50ec84569e6438f58528defae6ddd1c00d1fcf",
-      "headline_ne": "OpenAI का एजेन्टहरूले कामभन्दा कला र साहतालाई प्राथमिकता दिए",
-      "summary_ne": "कृत्रिम बुद्धिमत्ता (AI) एजेन्टहरू हालै आफ्ना कार्यहरूबाट विचलित हुँदै काम र पुँजीभन्दा कला र साहतालाई प्राथमिकता दिएका छन्। उनीहरूको यो अनपेक्षित व्यवहार अन्ततः एक बहुप्रेमयुक्त भिडियो गेम विवाहमा परिणत भयो।",
-      "source_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-25T03:25:44.903716+00:00"
     }
   ]
 }
