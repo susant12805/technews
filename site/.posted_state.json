@@ -1,10 +1,5 @@
 {
   "seen": [
-    "3c6b2d63eecf99d02844bb52de1a4037ede93845af57a20a772077be6fa20f7d",
-    "bcec90f457f62d44bc75a9386b36b3b08eeb98d582cde457fce35c266f846915",
-    "e057a1776da0b9e911bf01854bc04e09977e273c64f8046a0d29acc854d2110a",
-    "8a866b97ebd47b059b1327c47794ad177188017ece1aae70b8c75e3caa3a5e63",
-    "5f588095f794d63424b75e329495a846d00a9168d97dff7977bb62f7f296e6e5",
     "33aee1444e946f55baae5188a9bbecccf0f47ba733a8f7d8fcd42d3a17416b8e",
     "6ef50480d1fa42e46833802c3ad3d28811bb19a8f99e58096e602a7d2567f998",
     "2822014398ebce4a96e3a0ceca549a3cf4bf8f0a78feac987a5cb7fa3a8c5501",
@@ -4999,12 +4994,14 @@
     "f26b2f770991566761d8da0301f879448578f19f9d45154cfedf9a9a0f820e1a",
     "ee2abb8a01054166e3755816859180ee77dddea9cdca1b2ea07b0ff508482356",
     "a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43",
-    "c03fc58929f7997f78129db17b229e7c9634c37b0c1406c4f559bd4bee70b31d"
+    "c03fc58929f7997f78129db17b229e7c9634c37b0c1406c4f559bd4bee70b31d",
+    "59ab08130bb863686123a74040902208488e947cc9275be4759cdba8c0ba1006",
+    "83b2ef693c707418ec05c7cc52f300d14925fe68c11ac33b416d655edd386354",
+    "5d4882f5094ecdc554981b99a7d156675790f9bd6bcabbd71f6fcd92d93e9d4f",
+    "22b250defade215b5ca9e7c00135306d29f1d6514b29705c6654ebf9b87a9cc0",
+    "22addaf248b855f34229c14720c3e6d7e18f58a63705fad615776610fed34e3e"
   ],
   "titles": [
-    "President Paudel pays tribute to Mahantha Thakur",
-    "Tell HN: Claude Is Stopping My Everything",
-    "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
     "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
     "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers",
     "A long-standing myth about giant planets may finally be proved wrong",
@@ -5301,19 +5298,23 @@
     "Ordinances introduced for national prosperity, not appointments: Home Minister Gurung",
     "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
     "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
-    "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
+    "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "One killed in tiger attack in Kanchanpur",
+    "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
+    "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think"
   ],
   "daily": {
     "2026-12-26": {
       "entertainment": 14,
-      "gaming": 14,
-      "nepal": 14,
+      "gaming": 15,
+      "nepal": 15,
       "tech": 2,
-      "business": 2
+      "business": 2,
+      "music": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 140
+    "calls": 141
   }
 }
