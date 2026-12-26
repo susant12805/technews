@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7d224fcaca279bb95b86198d292563748e512959722c0ef2789603ecd3e55a74",
-    "b07e83d5ab6a5e3994f374ff9775e5c5e33673cfcaf648385921881816924c12",
-    "46a3e596920cde11dc3ffc093ba403f05cd7f8768be47da6ab40e113f7db1c3d",
     "522e3eb3caeed5f9370d24c038c28674f145dfd9ac02ae1dc2b250d5fd6c8002",
     "fcfa2a02fa25c18480ae10e85075814921676dfe9b801d87622b5bdc64f1a321",
     "e197f2b6f671a6ab3dfd3cad45ea47314c6b51af0fa5a1d5ad1b5d909d7ed789",
@@ -4999,12 +4996,12 @@
     "9aeb01044f7e77402c5ada39e9ee1d46a28f723b4248afd9f3601aac0f43e9ae",
     "d71b1494e47c5cb5c9880015b395187de6813da4349ed49d41a7820fde7c8cc6",
     "6945124ab65f2eb95f9eef6b84c9e62db10d828f280e00de7f715f7a2c4d3bf9",
-    "40da499ad201b5c4629ef35ce8e17800306ec14a31b5269267bcf39ac326febf"
+    "40da499ad201b5c4629ef35ce8e17800306ec14a31b5269267bcf39ac326febf",
+    "fa02664a2ea9561de985aabe6257eaa5ea5a29b217c6c1895f81b98dae59b8ae",
+    "ffb7993d6701cf34710af95a920ceacd8912536e0e5540ef166b51f1f618cc39",
+    "1162376cb9d3862ff2fa95b8f97e1a53166b05f11dad6d6ee310bea247979175"
   ],
   "titles": [
-    "Hollywood Pays Tribute to Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
-    "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
-    "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
     "Israel apologizes for attack that killed four Nepali peacekeepers in Syria",
     "Turok Origins: ‘Is It Going To Set The World On Fire? I Don’t Think We Have That Expectation, But We Think It’s Really Good’",
     "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
@@ -5301,18 +5298,21 @@
     "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
     "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
     "Intentionally forgetting history",
-    "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming"
+    "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+    "Citizenship certificates distributed to 340 Chepang individuals in Chitwan’s Ichhakamana",
+    "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
+    "6 Upcoming Steam Games to Wishlist After Christmas"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 4,
-      "gaming": 4,
-      "nepal": 4,
+      "entertainment": 5,
+      "gaming": 5,
+      "nepal": 5,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 40
+    "calls": 41
   }
 }
