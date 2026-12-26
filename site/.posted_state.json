@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7f04608c5a80b9ebdb34f18c4f7c897433c5635694e503c3ff05d210f3cd430d",
     "716bb1eea0d07c5b98ac65a4dbcd21aa4f75ffb40278bd4d8fa1a814452e6fb4",
     "dc1d9c0bcefe2312c56472d38a58ea158adda82e5d7607ae4e9593ab1c0275e5",
     "232f0ea6fc1184f74e33be3f223783986a2b1894e1a87b0e407cda776ac2a045",
@@ -4999,10 +4998,10 @@
     "2ef44a5f5e859345f228b79fa79745195c8ae69565d0dc3466ba3714a7330838",
     "6ee02dcaad07004b239ecaab49b7bc3d68f97850874d46c18f19efe6af056b80",
     "660fab0efdd12a92903862371ed14daba40ed15471736366ea316fa302d0365e",
-    "8e9f10fb223a2a0118108ce9841b1659f407157ada49601ff5ac2e0e35c72b54"
+    "8e9f10fb223a2a0118108ce9841b1659f407157ada49601ff5ac2e0e35c72b54",
+    "6540eee241f005e204adf87a43b35c4dcf5dda96265d206b704dc96a2c70a88c"
   ],
   "titles": [
-    "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
     "Bodies of Nepali peacekeepers killed in Israeli strike brought home",
     "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
     "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -5301,7 +5300,8 @@
     "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
     "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
     "China Cancels Traveling Production of Hamilton",
-    "Using Opus 5.6? Check your projects/skills with another provider immediately"
+    "Using Opus 5.6? Check your projects/skills with another provider immediately",
+    "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material"
   ],
   "daily": {
     "2026-12-26": {
@@ -5310,11 +5310,11 @@
       "nepal": 16,
       "tech": 5,
       "business": 2,
-      "music": 2
+      "music": 3
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 159
+    "calls": 160
   }
 }
