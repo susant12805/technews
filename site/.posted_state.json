@@ -1,7 +1,5 @@
 {
   "seen": [
-    "50e3e07a74712d729cebb65e3cb2ed707aa55356b6925192dc9b1e70f7e70b72",
-    "acdf1b2eb01ff9300f872a787eb60cf3432d629c263c993fe5ab76271952cf3a",
     "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77",
     "0d2fa3ab58ee11863dfb3c37147492123148c6915a545613dc4cdf3e72f40daf",
     "834e14103c6a556df8d4193ca169dd70077609b450722a10ce9f440127a1cbd6",
@@ -4999,10 +4997,11 @@
     "fdde682ebfe0aec6b207e2a5b6dfec4b45a71cd98dc870728b911edb0f649c6f",
     "e323acd2c21050d049da8bec4867c4438716c8d34bf9c1733e64608a0bbb43b6",
     "39ab2d8a62ab548f161a7a568a91847e9bff22326e0513e73cd67ffcf3d4e115",
-    "424479902752220faf6c683a01a67f4aac81143ed9dbc10e9c5ad4e05dfeb080"
+    "424479902752220faf6c683a01a67f4aac81143ed9dbc10e9c5ad4e05dfeb080",
+    "6a9aa77f79426d5af737e863164b3fa33a7e4b54c74d4366e56467b412cdc4f6",
+    "a1864552dfcfb50c076d0e5db65d52536cd91ea6a8bcf86a6dc179bfceea5ed4"
   ],
   "titles": [
-    "Batteries will soon be providing much of the power you use at home",
     "Ending Violence Against Women requires legal reform and a shift in mindset",
     "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
     "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
@@ -5301,18 +5300,19 @@
     "Evil Attractor States in LLMs",
     "10 Classic Books That Are Page-Turners From Start to Finish",
     "Prohibitory order continues existing practice: Kathmandu CDO",
-    "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced"
+    "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced",
+    "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents"
   ],
   "daily": {
     "2026-12-26": {
       "entertainment": 11,
-      "gaming": 9,
+      "gaming": 10,
       "nepal": 11,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 108
+    "calls": 109
   }
 }

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T11:05:27.141948+00:00",
+  "updated": "2026-12-26T12:00:56.512923+00:00",
   "posts": [
+    {
+      "id": "6a9aa77f79426d5af737e863164b3fa33a7e4b54c74d4366e56467b412cdc4f6",
+      "created_at": "2026-12-26T12:00:56.512923+00:00",
+      "category": "gaming",
+      "headline": "‘Doctor Who’ Director Reveals Meaning Behind Scariest Monster After 20 Years",
+      "summary": "The director behind the most terrifying episodes in sci-fi history explains the evil behind its most diabolical enemy.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/doctor-who-ood.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6a9aa77f79426d5af737e863164b3fa33a7e4b54c74d4366e56467b412cdc4f6",
+      "source_title": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "424479902752220faf6c683a01a67f4aac81143ed9dbc10e9c5ad4e05dfeb080",
       "created_at": "2026-12-26T11:05:27.141948+00:00",
@@ -2432,23 +2446,6 @@
       "source_title": "Mutual goodwill and cultural harmony strengthen society, says Speaker Aryal",
       "trend": 2,
       "hot": false
-    },
-    {
-      "id": "cd3ab7a2324ceb2c0fff691a000196a4956cca057467ecb50451cfb8624f7738",
-      "created_at": "2026-12-24T14:30:41.629406+00:00",
-      "category": "tech",
-      "headline": "Dutch court orders Meta to halt smart glasses sales",
-      "summary": "A court in the Netherlands has ordered Meta to stop selling its smart glasses within the country. The ruling was reported via Hacker News, citing a Reuters source.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cd3ab7a2324ceb2c0fff691a000196a4956cca057467ecb50451cfb8624f7738",
-      "headline_ne": "डच अदालतले मेटालाई स्मार्ट चस्माको बिक्री रोक्न आदेश दियो",
-      "summary_ne": "नेदरल्याण्ड्सको एक अदालतले मेटालाई देश भित्र आफ्नो स्मार्ट चस्माको बिक्री रोक्न आदेश दिएको छ। रोयटर्सको स्रोतलाई उद्धृत गर्दै ह्याकर न्युजमार्फत यो समाचार बाहिर आएको हो।",
-      "source_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "trend": 10,
-      "hot": true,
-      "hot_since": "2026-12-24T14:30:41.629406+00:00"
     }
   ]
 }
