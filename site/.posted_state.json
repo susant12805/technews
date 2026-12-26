@@ -1,8 +1,5 @@
 {
   "seen": [
-    "c8bf1a40ea16ca58e55403880633aaf4ef865da15d3a0568c784dd9422614f11",
-    "6b85857a60831a6271d1defb5b85128a90fd1070eb49acf78a825ec70cf97b22",
-    "1adb20aa060692d7748e06abbb8aa755e6c1637cef7ee688def12e209b6b70e1",
     "3c3b04ccc2b4071e7e42741d9672db1457635823221a256e16a9fbf7fc644f30",
     "746e36a1457dfadfac4b286ccdd8fcf44d97e43564a63188ebde1c828f535662",
     "a00648cf3cc22c2e24b53bb73ec962aa46eaf54b284af3b705ef667f54e046d0",
@@ -4999,12 +4996,12 @@
     "81ebda8d3c99649b1850758542a4f4050b2b3ce6f3b2f0a8ca757a9735dc91da",
     "b8c1c67289a97b45b5fe22b9cf4ce228d401e751d489d556b79703f6a3f58015",
     "5955fdc638f360163f12e88fb1941b548db716d097acbc7b63fd360f740caf27",
-    "6aca1ae5aa11d0f123646fc90acdd6890e05d984ca3a49c32214754cd5055bb5"
+    "6aca1ae5aa11d0f123646fc90acdd6890e05d984ca3a49c32214754cd5055bb5",
+    "19d496e62c848ab3f85371fabc1ad4a91068640237a4ea131fbd4087017a0e3f",
+    "46e1185b7b56085e0d985fdba4fe4911281331ba71fd891371c489c788b56df0",
+    "6cc4c7aeebd6e27f718048f02d6b4c6b294c0a943ce2ae82596cdcc44dd2adfd"
   ],
   "titles": [
-    "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
-    "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
-    "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
     "Paddy production projected to increase by 370,000 tonnes",
     "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
     "Where to find the ghost cats and pet cemetary in GTA 6",
@@ -5301,17 +5298,20 @@
     "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare",
     "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
     "Beijing Rules in the Name of Global Influence",
-    "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age"
+    "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
+    "The 25 Best Switch 2 Games",
+    "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
+    "Arjundhara Municipality partners with organizations to expand healthcare services"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 2,
-      "gaming": 2,
-      "nepal": 2
+      "entertainment": 3,
+      "gaming": 3,
+      "nepal": 3
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 20
+    "calls": 21
   }
 }
