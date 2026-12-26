@@ -1,10 +1,5 @@
 {
   "seen": [
-    "62f0a0e98aaddeabb6630e89380b81a3d8fab804f95ce2fb8bee73fb1aacfc28",
-    "87c6ca5859bd6cab0bce4de0d1e8383e5a3208b700408533463938cf7faeeed6",
-    "674e289498a0dbbd51694ed3e71dc12dc15c5aa7b19c35e0463acd09bf2065c1",
-    "b8c188f0db160eacecdda5337e144b86ba54eef50dfdb4c6d0851ed43ed93564",
-    "fbcb8453604cc512a173e73894bc6601894b2306ee2bb72e007707b833004b77",
     "0e358e7ff6d996202149efc0876ba9d67e1c670b65b509af342c1229e53d91f6",
     "77ef338e6e83e5365a184bfadb1d89a110bbd719a353409ad385afcf832c307f",
     "03e0bf8b48abbb84d0c334c76d443d246cb5cd84e9824ec9e8d56eb8779d9368",
@@ -4999,12 +4994,14 @@
     "d60d2f29b96a8c31b9ed0e94b3d10c6cad0658becf77ae8da1dc93c550fa90f6",
     "0fdfdd748c105bf039960e955b8a595b0c43d34ca8bdf7ed14fa23ba5713ec0c",
     "0d6532f1a7a839a6e37cbf2a01886b518449a0581074fa87e74b6fdc0ccd1406",
-    "76af002364bdc94157eef94cd490a7c2abc3735a6a270bf01ec822f64db986d8"
+    "76af002364bdc94157eef94cd490a7c2abc3735a6a270bf01ec822f64db986d8",
+    "e7303f4598385f62eeee85715a871f9131c2d739bc3698db0001ca7aa2ce3074",
+    "5e7e0503de4d3bd6ad9f1f8010ba8f3d34fde0009fc4cbbf67f857e3d0d9fdcf",
+    "65a000c3f5cc922cb98a6df403839bd7d6bb6d99374895234dc3e3d312fb5f6f",
+    "e120d6baed97ba21b327f6cbe0f644a9b2b5182ea645c4e4cd31602a0e4cb604",
+    "4af792994685fc2f8f04fc80de76f675306bc6eb12546db684ae68994fdf204b"
   ],
   "titles": [
-    "Three parliamentary committees scheduled to meet today",
-    "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
     "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
     "17 individuals, including 12 Chinese nationals, arrested in Kavre",
     "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
@@ -5301,18 +5298,21 @@
     "6 Upcoming Steam Games to Wishlist After Christmas",
     "Tipper truck driver arrested for misbehaving with woman",
     "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
-    "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries"
+    "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+    "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
+    "Senior citizens are a source of inspiration: Vice President Yadav",
+    "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 6,
-      "gaming": 6,
-      "nepal": 6,
+      "entertainment": 7,
+      "gaming": 7,
+      "nepal": 7,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 60
+    "calls": 61
   }
 }

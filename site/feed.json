@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-26T05:05:31.246471+00:00",
+  "updated": "2026-12-26T06:15:33.666544+00:00",
   "posts": [
+    {
+      "id": "4af792994685fc2f8f04fc80de76f675306bc6eb12546db684ae68994fdf204b",
+      "created_at": "2026-12-26T06:15:33.666544+00:00",
+      "category": "gaming",
+      "headline": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+      "summary": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+      "image": "https://kotaku.com/app/uploads/2026/12/legoracers.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4af792994685fc2f8f04fc80de76f675306bc6eb12546db684ae68994fdf204b",
+      "source_title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "65a000c3f5cc922cb98a6df403839bd7d6bb6d99374895234dc3e3d312fb5f6f",
+      "created_at": "2026-12-26T06:15:33.651983+00:00",
+      "category": "nepal",
+      "headline": "Senior citizens are a source of inspiration: Vice President Yadav",
+      "summary": "KATHMANDU: Vice President Ramsahay Prasad Yadav has described senior citizens as ‘living schools’ rich in life experiences, skills, knowledge, and wisdom, urging younger generations to regard them as sources of inspiration and guidance rather than a burden. In a message issued…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/26/581043/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2022/12/Ramsahaya-Prasad-Yadav-JSP-640x360.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=65a000c3f5cc922cb98a6df403839bd7d6bb6d99374895234dc3e3d312fb5f6f",
+      "source_title": "Senior citizens are a source of inspiration: Vice President Yadav",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "5e7e0503de4d3bd6ad9f1f8010ba8f3d34fde0009fc4cbbf67f857e3d0d9fdcf",
+      "created_at": "2026-12-26T06:15:33.650479+00:00",
+      "category": "entertainment",
+      "headline": "Avengers: Doomsday Earns $24M on Christmas Eve as Jumanji Previews",
+      "summary": "Avengers: Doomsday brought in $24 million on Christmas Eve, continuing its historic pace toward $500 million domestically. Meanwhile, Jumanji earned $5 million in previews, alongside holiday debuts from Werwulf and Mr. Irrelevant.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5e7e0503de4d3bd6ad9f1f8010ba8f3d34fde0009fc4cbbf67f857e3d0d9fdcf",
+      "headline_ne": "एभेन्जर्स: डुम्सडेले क्रिसमस इभमा २४ मिलियन डलर कमायो",
+      "summary_ne": "एभेन्जर्स: डुम्सडेले क्रिसमस इभमा २४ मिलियन डलर कमाउँदै घरेलु बजारमा ५०० मिलियन डलरको ऐतिहासिक गतिलाई निरन्तरता दिएको छ। यसैबीच, जुमान्जीले प्रिभ्युबाट ५ मिलियन डलर कमायो भने 'वेरवुल्फ' र 'मिस्टर इरिवेलन्ट' पनि रिलिज भएका छन्।",
+      "source_title": "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-26T06:15:33.650479+00:00"
+    },
     {
       "id": "a9b70030cc00c8ef96eb8048434463a1544ddeed336e85dc91d3669176489bcc",
       "created_at": "2026-12-26T05:05:31.246471+00:00",
@@ -2399,55 +2444,6 @@
       "hot": false,
       "headline_ne": "टोक्योका धेरै गेमिङ क्रिसमस लाइटहरू आकर्षक छन्, तर यसो हुनुको पछाडि एउटा कारण छ",
       "summary_ne": "जापानका विशेष गेमिङ प्रकाश सज्जा (इलुमिनेसन) हरूको अवलोकन र प्रत्येक हिउँदमा यी यति धेरै लोकप्रिय हुनुका कारणहरूबारे एक रिपोर्ट।"
-    },
-    {
-      "id": "9c9b3d104722efef52f86820529946de731c7e560ac3b210538b32674f613f9f",
-      "created_at": "2026-12-24T12:15:29.085139+00:00",
-      "category": "nepal",
-      "headline": "National Jyapu Day to strengthen cultural identity and national unity: President Paudel",
-      "summary": "KATHMANDU: President Ram Chandra Paudel has expressed confidence that National Jyapu Day will help strengthen mutual harmony, goodwill and tolerance among people from different religious, cultural and geographical backgrounds. Addressing a programme organized at the…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/24/580849/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Ram-Chandra-Paudel-2-e1798106552950-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9c9b3d104722efef52f86820529946de731c7e560ac3b210538b32674f613f9f",
-      "source_title": "National Jyapu Day to strengthen cultural identity and national unity: President Paudel",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "राष्ट्रिय ज्यापु दिवसले सांस्कृतिक पहिचान र राष्ट्रिय एकतालाई बलियो बनाउँछ: राष्ट्रपति पौडेल",
-      "summary_ne": "काठमाडौँ: राष्ट्रपति रामचन्द्र पौडेलले राष्ट्रिय ज्यापु दिवसले विभिन्न धार्मिक, सांस्कृतिक र भौगोलिक पृष्ठभूमिका मानिसहरूबीच आपसी सद्भाव, मेलमिलाप र सहिष्णुतालाई बलियो बनाउन सहयोग पुग्ने विश्वास व्यक्त गर्नुभएको छ। आयोजित एक कार्यक्रमलाई सम्बोधन गर्दै..."
-    },
-    {
-      "id": "22bc86a53376042cea556fad7599c750e2f110122fddc4e40d51f734f9af0af4",
-      "created_at": "2026-12-24T12:15:29.083413+00:00",
-      "category": "entertainment",
-      "headline": "‘Emily in Paris’ Stars Tease Potential Beyond Final Season",
-      "summary": "Stars Lily Collins and Ashley Park have teased that there is potential for more of the Netflix series beyond its upcoming final season. Season 6 is set to debut on the streaming platform on Christmas Eve.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/EIP_510_Unit_01375R.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=22bc86a53376042cea556fad7599c750e2f110122fddc4e40d51f734f9af0af4",
-      "headline_ne": "‘एमिली इन पेरिस’ का कलाकारले अन्तिम सिजनपछि पनि थप सम्भावना रहेको सङ्केत गरे",
-      "summary_ne": "कलाकारहरू लिली कोलिन्स र एशले पार्कले नेटफ्लिक्स शृङ्खलाको आगामी अन्तिम सिजनभन्दा पछाडि पनि थप सम्भावना रहेको सङ्केत गरेका छन्। सिजन ६ आगामी क्रिसमस इभमा स्ट्रिमिङ प्लेटफर्ममा आउँदैछ।",
-      "source_title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-24T12:15:29.083413+00:00"
-    },
-    {
-      "id": "34700f698502ae967394cb0a9a04d1781e24ae99e76f21bebb3fcae4d357b15a",
-      "created_at": "2026-12-24T12:05:26.197650+00:00",
-      "category": "tech",
-      "headline": "SpaceX plans to put data centers in orbit",
-      "summary": "Public opposition to data centers has led to proposals to place computing infrastructure in orbit. SpaceX reportedly plans to pursue this orbital solution following recent developments.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=34700f698502ae967394cb0a9a04d1781e24ae99e76f21bebb3fcae4d357b15a",
-      "headline_ne": "स्पेसएक्सले अर्बिटमा डेटा सेन्टर राख्ने योजना बनाउँदै",
-      "summary_ne": "डेटा सेन्टरहरूप्रति जनविरोध बढेपछि कम्प्युटिङ पूर्वाधारलाई अर्बिटमा राख्ने प्रस्ताव गरिएको छ। हालैका विकासक्रमपछि स्पेसएक्सले यो अर्बिटसम्बन्धी योजना अगाडि बढाउने तयारी गरेको छ।",
-      "source_title": "The night sky is not your server farm",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
