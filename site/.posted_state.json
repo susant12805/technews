@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0b54ef26a739d21f838fd3ba109816fe6dcd4d351e19847ba48890c8a4eaac6f",
-    "da681ca08ccc0a3fe46919218b3f51d9412dc5fd379c9b191c84ece09a155c6d",
-    "59f96949e037133c7ed04d2bfdadea7c1de5c363880bf1cb560d0ea63c8a651f",
     "893e9b8287b159221a4ee2ee05445667e97e7bed78b162e25aeb8021a97d69b1",
     "be963e0dd52fd48f1a91e9eb615267a1497af2e97ae13cfc9dac3ef1077f44e6",
     "3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
@@ -4999,12 +4996,12 @@
     "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
     "04ba9288a3fbcc84105692eff10f69448b2b91e889179f90d230265209a37a75",
     "e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130",
-    "b2bb0aa6c959ab0b56d7dbd1e4948704343d1f9ff75d380fb6f9e06aa53c98ea"
+    "b2bb0aa6c959ab0b56d7dbd1e4948704343d1f9ff75d380fb6f9e06aa53c98ea",
+    "6d460b602f8701d6278628590ba3254f60adaa412e0b2bf369a950106a8fae88",
+    "580c1f101d225c9c1a2db8e9c54c0a6523771e1c4c8034d7a97edc54ed6a37ff",
+    "665eed23d04708d3d51090434989af86df2455e0471c379f6cbd4f462ba45ea6"
   ],
   "titles": [
-    "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-    "HoR passes condolence motion over demise of NA member Thakur",
-    "Hollow Knight: Silksong Closes out the Year with a New Free DLC Reveal",
     "The bitter lesson is still upon us",
     "U.S. Box Office Crosses $10B For The First Time Since 2019",
     "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
@@ -5301,13 +5298,16 @@
     "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
     "Lost our home in Georgia to eminent domain for a data center",
     "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow",
-    "Everyone is building something and no one is using anything"
+    "Everyone is building something and no one is using anything",
+    "PM Shah, Rabi Lamichhane and senior officials in Chitwan",
+    "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
+    "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 15,
-      "gaming": 15,
-      "nepal": 15,
+      "entertainment": 16,
+      "gaming": 16,
+      "nepal": 16,
       "tech": 4,
       "business": 2,
       "music": 1
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 150
+    "calls": 151
   }
 }
