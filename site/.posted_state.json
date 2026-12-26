@@ -1,7 +1,5 @@
 {
   "seen": [
-    "8b50689bb722978779309597fcf0e1e5d56683167b9be7057ced926aaaa39eca",
-    "34120abdfb27990516f7d5974276ad068d4209c51819d06ea2b385fdab930286",
     "c4502f4d40ba05796d0bdbb80f2220d80d50e076fc76c124a94948877f148bb1",
     "6f3a38749f0b6a9cce337a12d324d754184d5bdce889ed7648f7ce219723a3ac",
     "9d9823e93f22dcd61429d201f04c2608fbd34daff3296a2ba580357cd9a4a51c",
@@ -4999,11 +4997,11 @@
     "c76d01c4d1c3653605459d96cfc61fa6e39b440c350891295fb92dd651bfb7f4",
     "24e1a414b5d674b95795f6ca7d5c4cc361332e6da948ba7f0c01cc21986b7c16",
     "16d6446ceb8bc6487b2b6c82c4a6a1c203d0745afa77f9b389027dffcd3678cc",
-    "6adb38d8cafde3f1e7808830c262c52943379e1869db961dc9cb318718db0883"
+    "6adb38d8cafde3f1e7808830c262c52943379e1869db961dc9cb318718db0883",
+    "ec8e3fbcafbd8fc40d7fdf84e47ed18b81abb0e4e8ebf4cc844882cdcc6b41dc",
+    "bfbfe79c3e3ef5fa21dd9c205fc81793548bf110d4e47ccd8f8de30f036556fc"
   ],
   "titles": [
-    "KOTOR Won’t Be On Game Pass Day One",
-    "RSP Parliamentary Party meeting underway ahead of special House session",
     "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
     "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
     "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
@@ -5301,18 +5299,20 @@
     "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
     "Minister Dr Timilsina directs authorities to ensure effective public service",
     "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
-    "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’"
+    "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+    "Woman’s body recovered in Trishuli four months after floods",
+    "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 9,
+      "entertainment": 10,
       "gaming": 8,
-      "nepal": 9,
+      "nepal": 10,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 90
+    "calls": 91
   }
 }

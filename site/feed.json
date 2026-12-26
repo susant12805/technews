@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-26T09:00:49.114555+00:00",
+  "updated": "2026-12-26T09:50:42.386112+00:00",
   "posts": [
+    {
+      "id": "bfbfe79c3e3ef5fa21dd9c205fc81793548bf110d4e47ccd8f8de30f036556fc",
+      "created_at": "2026-12-26T09:50:42.386112+00:00",
+      "category": "entertainment",
+      "headline": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
+      "summary": "Dominic McLaughlin plays the title character, with John Lithgow, Janet McTeer, Bel Powley, Paapa Essiedu and Nick Frost in key supporting roles.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bfbfe79c3e3ef5fa21dd9c205fc81793548bf110d4e47ccd8f8de30f036556fc",
+      "source_title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "ec8e3fbcafbd8fc40d7fdf84e47ed18b81abb0e4e8ebf4cc844882cdcc6b41dc",
+      "created_at": "2026-12-26T09:50:42.281027+00:00",
+      "category": "nepal",
+      "headline": "Body of Woman Missing in August Floods Recovered in Trishuli",
+      "summary": "The body of a woman who went missing during the August 26 Bhotekoshi River floods has been recovered in Trishuli Bazaar. According to the District Police Office in Nuwakot, the body was found buried beneath layers of sediment and sand nearly four months after the disaster.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/26/581067/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/09/Trishuli-Bazar-Nuwakot-2-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ec8e3fbcafbd8fc40d7fdf84e47ed18b81abb0e4e8ebf4cc844882cdcc6b41dc",
+      "headline_ne": "भोटेकोशी बाढीमा बेपत्ता महिलाको शव त्रिशuliमा फेला",
+      "summary_ne": "गत साउन ११ गते (अगस्ट २६) को भोटेकोशी नदीको बाढीमा परी बेपत्ता भएकी एक महिलाको शव त्रिशुली बजारमा फेला परेको छ। नुवाकोट जिल्ला प्रहरी कार्यालयका अनुसार बाढी आएको करिब चार महिनापछि बालुवा र गेगरले पुरिएको अवस्थामा उक्त शव फेला परेको हो।",
+      "source_title": "Woman’s body recovered in Trishuli four months after floods",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "f7e51a3732289078a6290a93058e40bbc754a6b1c69e771c09a79173b184f1c7",
       "created_at": "2026-12-26T09:00:49.114555+00:00",
@@ -2416,38 +2446,6 @@
       "headline_ne": "Meta का कर्मचारीहरूलाई थाहा थियो कि एआई उत्तरहरूले ‘प्रकाशकहरूबाट ट्राफिक टाढा लैजान सक्छ’",
       "summary_ne": "इन्टरप्रेनर म्यागजिन र मेटाबीचको प्रतिलिपि अधिकारसम्बन्धी मुद्दामा सार्वजनिक गरिएको एक खुला कागजातले मेटाका कर्मचारीहरूले उनीहरूको एआई मोडलले तालिम लिइरहेका वेबसाइटहरूमा पार्ने जोखिमबारे छलफल गरेको कुरा प्रत्यक्ष रूपमा उद्धृत गरेको छ। एक कर्मचारीले स्वीकार गरे कि \"हामी उनीहरूको कन्टेन्टबाट फाइदा उठाइरहेका छौं तर...\"",
       "hot_since": "2026-12-25T11:45:28.361007+00:00"
-    },
-    {
-      "id": "bbde43714a496ffc70fb5c01ae6953e16a521d59cb3361324e6b81331444ed81",
-      "created_at": "2026-12-24T13:25:26.750657+00:00",
-      "category": "nepal",
-      "headline": "KMC Releases Yamari Punhi Video to Promote Newar Culture",
-      "summary": "Kathmandu Metropolitan City has released an educational video titled Yamari Punhi to celebrate the festival and promote Newar culture. The video is part of KMC's local curriculum initiative, utilizing the Nepal Bhasa textbook Ye Dey Mhasika.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/24/580880/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/02/Kathmandu-metropolitan-city-office-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bbde43714a496ffc70fb5c01ae6953e16a521d59cb3361324e6b81331444ed81",
-      "headline_ne": "नेवाः संस्कृति र नेपाल भाषा प्रवर्द्धन गर्न केएमसीद्वारा योमरी पुन्हीको भिडियो सार्वजनिक",
-      "summary_ne": "काठमाडौं महानगरपालिकाले नेवाः समुदायको पर्वको अवसरमा योमरी पुन्ही शीर्षकको शैक्षिक भिडियो सार्वजनिक गरेको छ। स्थानीय पाठ्क्रम प्रवर्द्धन गर्ने महानगरको अभियानअन्तर्गत यो भिडियो निर्माण गरिएको हो, जसका लागि नेपाल भाषाको पाठ्यपुस्तक 'ये देँ म्हसिके' प्रयोग गरिएको छ।",
-      "source_title": "KMC releases video on Yamari Punhi to promote Nepal Bhasa and Newar culture",
-      "trend": 2,
-      "hot": false
-    },
-    {
-      "id": "770c8353918bf53bc9c47d02445a0e6354108c594380f44c61b0d2be8bcfd74d",
-      "created_at": "2026-12-24T13:20:41.389788+00:00",
-      "category": "music",
-      "headline": "Robert Bell, Co-Founder of The Blue Nile, Dies at 74",
-      "summary": "Robert Bell, co-founder of the band The Blue Nile, has died at the age of 74. He formed the group in 1981 alongside university friends Paul Buchanan and Paul Joseph Moore.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/robert-bell-co-founder-the-blue-nile-dead-74-1236413294/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=770c8353918bf53bc9c47d02445a0e6354108c594380f44c61b0d2be8bcfd74d",
-      "headline_ne": "द ब्लु नाइल्सका सह-संस्थापक रोबर्ट बेलको ७४ वर्षको उमेरमा निधन",
-      "summary_ne": "द ब्लु नाइल्स ब्यान्डका सह-संस्थापक रोबर्ट बेलको ७४ वर्षको उमेरमा निधन भएको छ। उनले सन् १९८१ मा विश्वविद्यालयका साथीहरू पल बुकानन र पल जोसेफ मोरसँग मिलेर उक्त समूह गठन गरेका थिए।",
-      "source_title": "Robert Bell, Co-Founder of The Blue Nile, Dies at 74",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
