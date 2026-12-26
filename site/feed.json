@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-26T12:00:56.512923+00:00",
+  "updated": "2026-12-26T12:15:38.442278+00:00",
   "posts": [
+    {
+      "id": "5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967",
+      "created_at": "2026-12-26T12:15:38.442278+00:00",
+      "category": "entertainment",
+      "headline": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+      "summary": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967",
+      "source_title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "1b246c3406d1c36bfb2c030077a90fb857fa662f44aece19168e6a0a8a14d3d1",
+      "created_at": "2026-12-26T12:15:38.291773+00:00",
+      "category": "nepal",
+      "headline": "Minister Lamsal Orders Immediate Payment for Finished Infrastructure Projects",
+      "summary": "Infrastructure Development Minister Sunil Lamsal has directed officials to immediately release payments for completed construction projects. During an inspection in West Nawalparasi, he instructed the Department of Roads and the Road Division Office in Butwal to ensure the payouts.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/26/581077/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Sunil-Lamsal-1-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1b246c3406d1c36bfb2c030077a90fb857fa662f44aece19168e6a0a8a14d3d1",
+      "headline_ne": "मन्त्री लम्सालले सम्पन्न भएका आयोजनाहरूको भुक्तानी तत्काल दिन निर्देशन दिए",
+      "summary_ne": "पूर्वाधार विकासमन्त्री सुनील लम्सालले सम्पन्न भएका निर्माण आयोजनाहरूको भुक्तानी तत्काल निकासा गर्न अधिकारीहरूलाई निर्देशन दिएका छन्। पश्चिम नवलपरासीका विभिन्न पूर्वाधार आयोजनाहरूको निरीक्षणका क्रममा उनले सडक विभाग र विशेष गरी बुटवलस्थित सडक डिभिजन कार्यालयलाई सो निर्देशन दिएका हुन्।",
+      "source_title": "Minister Lamsal directs immediate payment for completed projects",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-26T12:15:38.291773+00:00"
+    },
     {
       "id": "6a9aa77f79426d5af737e863164b3fa33a7e4b54c74d4366e56467b412cdc4f6",
       "created_at": "2026-12-26T12:00:56.512923+00:00",
@@ -2416,38 +2447,6 @@
       "hot": false,
       "headline_ne": "युट्युबमा फर्किँदै जोएलाले भनिन्— 'मलाई परदेशीजस्तो महसुस भइरहेको छ'",
       "summary_ne": "जोए सुगले सन् २०२५ मा अचानक भिडियो पोस्ट गर्न बन्द गरेकी थिइन् र उनले आफ्ना लाखौं फ्यानहरूमा 'जिज्ञासाहरू हुने' स्वीकार गरेकी छिन्।"
-    },
-    {
-      "id": "d736b21866ab3c805cc42394e664392e085c30905a52021d8bb12426a4ad9183",
-      "created_at": "2026-12-24T14:40:52.032509+00:00",
-      "category": "gaming",
-      "headline": "This is why Saros matters",
-      "summary": "Rahul Kohli talks about the complexity of POC antiheroes in games like Saros.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/video/this-is-why-saros-matters/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/this-is-why-saros-matters.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d736b21866ab3c805cc42394e664392e085c30905a52021d8bb12426a4ad9183",
-      "source_title": "This is why Saros matters",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सारोस किन महत्त्वपूर्ण छ, यसको कारण",
-      "summary_ne": "राहुल कोहलीले 'सारोस' जस्ता भिडियो खेलहरूमा रंगीन छालाका (POC) एन्टीहिरोहरूको जटिलताको बारेमा कुरा गरेका छन्।"
-    },
-    {
-      "id": "fb676d320c8cf58f24845840fb3ea68775d98e4b4782cb4706f81ec968066dc8",
-      "created_at": "2026-12-24T14:40:52.024694+00:00",
-      "category": "nepal",
-      "headline": "Speaker Aryal emphasizes cultural harmony on Udhauli and Yamari Punhi",
-      "summary": "Speaker of the House of Representatives Dol Prasad Aryal stated that festivals should inspire Nepalis to promote mutual goodwill and strengthen social harmony. In his message for Udhauli, Yamari Punhi and Dhanya Purnima 2083, he extended best wishes for happiness, peace and prosperity.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/24/580838/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/04/DP-aryal-8-1-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fb676d320c8cf58f24845840fb3ea68775d98e4b4782cb4706f81ec968066dc8",
-      "headline_ne": "उधौली र योमरी पुन्हीले सांस्कृतिक सद्भाव बलियो बनाउने सभामुख अर्यालको भनाइ",
-      "summary_ne": "प्रतिनिधि सभाका सभामुख डोलप्रसाद अर्यालले चाडपर्वहरूले नेपालीहरूबीच आपसी सद्भाव प्रवर्द्धन गर्न र सामाजिक तथा सांस्कृतिक एकता सुदृढ गर्न प्रेरणा दिनुपर्ने बताएका छन्। उधौली, योमरी पुन्ही र धान्यापूर्णिमा २०८३ को अवसरमा जारी शुभकामना सन्देशमा उनले सुख, शान्ति र समृद्धिको कामना गरेका छन्।",
-      "source_title": "Mutual goodwill and cultural harmony strengthen society, says Speaker Aryal",
-      "trend": 2,
-      "hot": false
     }
   ]
 }

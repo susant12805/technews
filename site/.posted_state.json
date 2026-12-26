@@ -1,8 +1,5 @@
 {
   "seen": [
-    "1470ddb61972fb4ec5608cfbe1465cc473447441900f8a15dd483ed5062dcd77",
-    "0d2fa3ab58ee11863dfb3c37147492123148c6915a545613dc4cdf3e72f40daf",
-    "834e14103c6a556df8d4193ca169dd70077609b450722a10ce9f440127a1cbd6",
     "50454235b460d28e9f32effdbed556fa85f722b4c68567d0bc294393a417b818",
     "3ac37ae1c5406054392dab09882b019e3e6795c5e286f16e9d16da45aa2c41f5",
     "f908ccd99ee90d2c6be7ea8499bebc98c945338115f8f8eadefe52b702017ee7",
@@ -4999,11 +4996,12 @@
     "39ab2d8a62ab548f161a7a568a91847e9bff22326e0513e73cd67ffcf3d4e115",
     "424479902752220faf6c683a01a67f4aac81143ed9dbc10e9c5ad4e05dfeb080",
     "6a9aa77f79426d5af737e863164b3fa33a7e4b54c74d4366e56467b412cdc4f6",
-    "a1864552dfcfb50c076d0e5db65d52536cd91ea6a8bcf86a6dc179bfceea5ed4"
+    "a1864552dfcfb50c076d0e5db65d52536cd91ea6a8bcf86a6dc179bfceea5ed4",
+    "1b246c3406d1c36bfb2c030077a90fb857fa662f44aece19168e6a0a8a14d3d1",
+    "cac0157a4c76db3a728730666f52f64125015f5dc3b25d68d2ae20e068810fd5",
+    "5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967"
   ],
   "titles": [
-    "Ending Violence Against Women requires legal reform and a shift in mindset",
-    "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
     "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
     "The US Government Is Officially Suing Roblox",
     "Bodies of Nepali peacekeepers killed in Syria arrive in Nepal; PM Balen drapes national flag over coffins",
@@ -5301,18 +5299,20 @@
     "10 Classic Books That Are Page-Turners From Start to Finish",
     "Prohibitory order continues existing practice: Kathmandu CDO",
     "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced",
-    "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents"
+    "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
+    "Minister Lamsal directs immediate payment for completed projects",
+    "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 11,
+      "entertainment": 12,
       "gaming": 10,
-      "nepal": 11,
+      "nepal": 12,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 110
+    "calls": 111
   }
 }
