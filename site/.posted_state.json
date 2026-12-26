@@ -1,9 +1,5 @@
 {
   "seen": [
-    "f8e33e59d569b703208285d1d4b328f9a89f9a7acbc0e207249623ef791d0e5a",
-    "126be2a6656ae226d0d4d86ff0ac9723257bbe005efb525647206061e411fc4e",
-    "795635a10a3576d7591c7875f03cfd2c36ef5843dc4f4093c097fff30653b11f",
-    "05bca6c5c95655bc6cb6b421b9e02c4c71dcf7e265f65a9692fa046ab4ea95b5",
     "98eb6cf736b6ed5a8880fa20a23818f6bc6d7293f4127a50f2465a8bfead74a9",
     "13c83bb770755c02e598336e54ba9f62a229d82ce9737d08c3fdcaa5747d66cb",
     "1e46eaa4bd9e40009fee81ab18b8d46c19b858e430fc5cfd0ec53db4da3f7f91",
@@ -4999,12 +4995,13 @@
     "5aa8643c7259fb0bf541b666a299fad9d2be42021bfd769466c1f076009b779f",
     "321ca48d3855110e186418bb29a57835623646a42585d7d38e11b13004dcec7d",
     "7abab0340b6448057d757ed4e2474709933dd0bb91bfde418724a9f23e6ee096",
-    "14804af86121e2bdbd70b21a14b432ea7fa7b2972837f26680e41ae116bf68cd"
+    "14804af86121e2bdbd70b21a14b432ea7fa7b2972837f26680e41ae116bf68cd",
+    "2e4cfc16e4ca2f8f5848665c783feae814d6db8baaeb5f95c9d870e720dc271b",
+    "d6f68ce115cac7adfae8a481766320253d206f0a5e65cf2cdd143aa2d65d9607",
+    "aded75911ebe47623b33e64db57f3da5540b9c6b17947cb35be8c60689e99d00",
+    "b58cedcc3d7fe7b70f19e6f76dabf994ea42d0a41227d1a9f9abf7678eb7dba7"
   ],
   "titles": [
-    "I do not consent to be governed by AI corporations",
-    "Education Ministry to livestream talks on intern doctors’ allowance dispute",
-    "TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: ‘t&r’",
     "6 Game Awards Reveals We’re Still Obsessed With 2 Weeks Later",
     "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
     "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
@@ -5301,17 +5298,20 @@
     "A look back at the European unicorns of 2026",
     "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
     "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
-    "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare"
+    "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare",
+    "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+    "Beijing Rules in the Name of Global Influence",
+    "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 1,
-      "gaming": 1,
-      "nepal": 1
+      "entertainment": 2,
+      "gaming": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 10
+    "calls": 11
   }
 }
