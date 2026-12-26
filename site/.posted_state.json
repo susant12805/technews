@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3449382b8710123ee88ef51e2bb8ffeb3f47955d779a2be76b02902841e7b5a8",
     "3c6b2d63eecf99d02844bb52de1a4037ede93845af57a20a772077be6fa20f7d",
     "bcec90f457f62d44bc75a9386b36b3b08eeb98d582cde457fce35c266f846915",
     "e057a1776da0b9e911bf01854bc04e09977e273c64f8046a0d29acc854d2110a",
@@ -4999,10 +4998,10 @@
     "ad96e0858cb0e2ddc6fac1507b37efdad1a3816f4459e85243c8c5dbfce31601",
     "f26b2f770991566761d8da0301f879448578f19f9d45154cfedf9a9a0f820e1a",
     "ee2abb8a01054166e3755816859180ee77dddea9cdca1b2ea07b0ff508482356",
-    "a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43"
+    "a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43",
+    "c03fc58929f7997f78129db17b229e7c9634c37b0c1406c4f559bd4bee70b31d"
   ],
   "titles": [
-    "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
     "President Paudel pays tribute to Mahantha Thakur",
     "Tell HN: Claude Is Stopping My Everything",
     "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
@@ -5301,7 +5300,8 @@
     "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
     "Ordinances introduced for national prosperity, not appointments: Home Minister Gurung",
     "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
-    "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys"
+    "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
+    "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield"
   ],
   "daily": {
     "2026-12-26": {
@@ -5309,11 +5309,11 @@
       "gaming": 14,
       "nepal": 14,
       "tech": 2,
-      "business": 1
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 134
+    "calls": 135
   }
 }
