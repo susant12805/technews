@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2995f177c9f4c0438254dc426d80f14f6340a343524d7b0f682d81a5b490764a",
     "fb911180c6400727d4fb481c3caea699055305704e8a7c73f0c6e9079bdba9fd",
     "4695feff20a027f40b2e7010e14e704be84109fb4e762fa35253eb0dd225ef3f",
     "6d3bda9f48ad37d67b3bf87bc107706296d2f043b9b15b6db913a5a3461c6f9a",
@@ -4999,10 +4998,10 @@
     "30c9e9989bca1a5dd2122c74b72b83efc4ec55ea977cedcc0fd5f5a0019aa37c",
     "1d229c38c4e594de07864d38e3bea9850a7605cac82948620effd788dfa4e6e6",
     "44dd5546198e34ea9898c750b70e1518e82a38dffb3d4ba874b565023b55bebc",
-    "00f44e6493572f77164a7d8bae9734786ba9e37f8144bdb65fe892a7a84f1c9e"
+    "00f44e6493572f77164a7d8bae9734786ba9e37f8144bdb65fe892a7a84f1c9e",
+    "fd50458b1af2b29ffe8d66b17e2534595cfc3f93751fb0940c339301e8e07fdf"
   ],
   "titles": [
-    "26 Years Later, Nic Cage’s 125-Minute Alt-Reality Christmas Movie Still Hits Hard",
     "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
     "Why new US chip controls will be all but impossible to enforce",
     "This $99 phone has a vibe-codable OS",
@@ -5301,18 +5300,20 @@
     "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
     "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
     "Chitwan to be developed into a major tourism destination",
-    "The scene that made them all STOP"
+    "The scene that made them all STOP",
+    "Boxing Day sales off to steady start, early data suggests"
   ],
   "daily": {
     "2026-12-26": {
       "entertainment": 12,
       "gaming": 13,
       "nepal": 13,
-      "tech": 2
+      "tech": 2,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 124
+    "calls": 125
   }
 }
