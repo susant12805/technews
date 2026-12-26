@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=f838dc8026dc35038c54eb48167c7631f61c651b3316ea5089b2392fbdb020f3",
       "source_title": "Three arrested in Dhulikhel with over 80 kg of cannabis",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "धुलिखेलबाट ८० किलोभन्दा बढी गाँजासहित तीन जना पक्राउ",
+      "summary_ne": "बनेपा: प्रहरीले काभ्रेपलाञ्चोकको धुलिखेल नगरपालिका-१२, एकलेखेतस्थित तीनवटा छुट्टाछुट्टै घरबाट ८० दशमलव २६ किलोग्राम गाँजा बरामद गर्नुका साथै तीन जनालाई पक्राउ गरेको छ। जिल्ला प्रहरी कार्यालयका प्रवक्ता तथा सूचना अधिकारी प्रहरी नायब उपरीक्षक (डिएसपी) हिमबहादुर खत्रीका अनुसार..."
     },
     {
       "id": "b703e4343c6910fbb8e207a66b87d0ee3ed8f79257459b91e5880580939b4d1c",
@@ -26,8 +28,9 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=b703e4343c6910fbb8e207a66b87d0ee3ed8f79257459b91e5880580939b4d1c",
       "source_title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-26T20:45:43.053550+00:00"
     },
     {
       "id": "428d559a656a764dd2df427b2cb1a359831c5b742f7f8bf32464622434012f67",
@@ -221,8 +224,9 @@
       "headline_ne": "डोजा क्याटले अप्रकाशित गीतहरूसँग 'गर्लजंक मिक्सटेप' सार्वजनिक गरिन्",
       "summary_ne": "डोजा क्याटले आफ्नो 'प्लैनेट हर', 'स्कार्लेट' र 'भी' कालका पहिले अप्रकाशित सामग्री समेटिएको २० वटा ट्र्याकको संग्रह 'गर्लजंक मिक्सटेप' सार्वजनिक गरेकी छिन्।",
       "source_title": "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
-      "trend": 0,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-26T20:45:43.053550+00:00"
     },
     {
       "id": "2ef44a5f5e859345f228b79fa79745195c8ae69565d0dc3466ba3714a7330838",
