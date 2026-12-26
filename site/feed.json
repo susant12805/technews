@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=65a000c3f5cc922cb98a6df403839bd7d6bb6d99374895234dc3e3d312fb5f6f",
       "source_title": "Senior citizens are a source of inspiration: Vice President Yadav",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "ज्येष्ठ नागरिक प्रेरणाका स्रोत हुन् : उपराष्ट्रपति यादव",
+      "summary_ne": "काठमाडौं: उपराष्ट्रपति रामसहायप्रसाद यादवले ज्येष्ठ नागरिकलाई जीवनका अनुभव, सीप, ज्ञान र प्रज्ञाले परिपूर्ण ‘जीवित विद्यालय’ को रूपमा वर्णन गर्दै युवा पुस्तालाई उनीहरूलाई बोझको रूपमा नभई प्रेरणा र मार्गदर्शनको स्रोतको रूपमा लिन आग्रह गरेका छन्। जारी गरिएको एक सन्देशमा..."
     },
     {
       "id": "5e7e0503de4d3bd6ad9f1f8010ba8f3d34fde0009fc4cbbf67f857e3d0d9fdcf",
@@ -59,10 +61,11 @@
       "image": "https://kotaku.com/app/uploads/2026/12/werwulfdafoe-1280x787.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=a9b70030cc00c8ef96eb8048434463a1544ddeed336e85dc91d3669176489bcc",
       "source_title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "रोबर्ट एगर्सको ‘वेरवुल्फ’: कुरूपताहरूबीचको एक आकर्षक र बेजोड प्रतिस्पर्धा",
-      "summary_ne": "‘द विथ’ र ‘द लाइटहाउस’ मा उत्कृष्ट कथा प्रस्तुत गरेका उदीयमान हरर निर्देशकको यो पछिल्लो चलचित्रले मानव पीडाको एक अनौठो र समग्रमा नै घिनलाग्दो कालखण्डलाई उजागर गरेको छ।"
+      "summary_ne": "‘द विथ’ र ‘द लाइटहाउस’ मा उत्कृष्ट कथा प्रस्तुत गरेका उदीयमान हरर निर्देशकको यो पछिल्लो चलचित्रले मानव पीडाको एक अनौठो र समग्रमा नै घिनलाग्दो कालखण्डलाई उजागर गरेको छ।",
+      "hot_since": "2026-12-26T06:30:30.275608+00:00"
     },
     {
       "id": "7dd8c2e3f05883968543bdf18ad89081882a25d50a22d147b663439971613520",
