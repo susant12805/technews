@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-25T23:45:30.655172+00:00",
+  "updated": "2026-12-26T00:00:54.123849+00:00",
   "posts": [
+    {
+      "id": "7abab0340b6448057d757ed4e2474709933dd0bb91bfde418724a9f23e6ee096",
+      "created_at": "2026-12-26T00:00:54.123849+00:00",
+      "category": "nepal",
+      "headline": "PM Balen drives himself to Chitwan after flight cancellation",
+      "summary": "Prime Minister Balendra Shah travelled to Chitwan by road on Friday after adverse weather cancelled his scheduled flight. Shah drove his own vehicle through Hetauda without the usual VVIP fanfare, lengthy motorcade, or visible security escort.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/25/580979/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/04/balendra-2-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7abab0340b6448057d757ed4e2474709933dd0bb91bfde418724a9f23e6ee096",
+      "headline_ne": "उडान रद्द भएपछि प्रधानमन्त्री बालेनले चितवनसम्म आफैँ गाडी चलाएर गए",
+      "summary_ne": "खराब मौसमका कारण पूर्व निर्धारित उडान रद्द भएपछि प्रधानमन्त्री बालेन्द्र शाह (बालेन) शुक्रबार सडक मार्गबाट चितवनतर्फ प्रस्थान गर्नुभएको छ। शाहले कुनै पनि विशिष्ट व्यक्तिको जस्तो लामो लावालस्कर र सुरक्षा escort विना नै हेटौँडा हुँदै आफ्नै गाडी आफैँ चलाएर जानुभएको छ।",
+      "source_title": "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "321ca48d3855110e186418bb29a57835623646a42585d7d38e11b13004dcec7d",
+      "created_at": "2026-12-26T00:00:52.378279+00:00",
+      "category": "gaming",
+      "headline": "Keanu Reeves to Star in Animated John Wick Prequel",
+      "summary": "Keanu Reeves is officially returning to the John Wick franchise for an animated prequel movie led by creator Chad Stahelski. Additionally, a fifth installment of the main live-action film series is currently in development.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16282061/fin04_jw3_1sht_johnwick_vf.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=321ca48d3855110e186418bb29a57835623646a42585d7d38e11b13004dcec7d",
+      "headline_ne": "कियानु रिभ्स एनिमेटेड जोन विक प्रिक्वेलमा अभिनय गर्ने",
+      "summary_ne": "कियानु रिभ्स निर्माता चाड स्टेहाल्स्कीको एनिमेटेड जोन विक प्रिक्वेल चलचित्रमा आधिकारिक रूपमा फर्कने भएका छन्। यसका साथै, मुख्य शृङ्खलाको पाँचौं भाग पनि विकासको चरणमा रहेको छ।",
+      "source_title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "850c61976f2f7c76eaf7d6e06b5ab5bc8df725458f33ac5a3d68118fe552ecca",
+      "created_at": "2026-12-26T00:00:48.281119+00:00",
+      "category": "entertainment",
+      "headline": "Savannah Guthrie Honors Missing Mother Nancy on Christmas Eve",
+      "summary": "Today show host Savannah Guthrie shared an emotional message on Christmas Eve about her mother, Nancy Guthrie, who disappeared from her Tucson home in early February. Authorities previously stated they believe Nancy Guthrie was abducted.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=850c61976f2f7c76eaf7d6e06b5ab5bc8df725458f33ac5a3d68118fe552ecca",
+      "headline_ne": "सवाना गथ्रीले क्रिमसम इभमा बेपत्ता आफ्नी आमा नान्चीलाई सम्झिन्",
+      "summary_ne": "टुडे शोकी आयोजक सवाना गथ्रीले क्रिमसम इभका अवसरमा आफ्नी आमा नान्ची गथ्रीको बारेमा भावनात्मक सन्देश साझा गरेकी छिन्, जो गत फेब्रुअरीको सुरुमा आफ्नो टक्सनस्थित घरबाट बेपत्ता भएकी थिइन्। यसअघि अधिकारीहरूले नान्ची गथ्रीको अपहरण भएको विश्वास गरिएको बताएका थिए।",
+      "source_title": "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-26T00:00:48.281119+00:00"
+    },
     {
       "id": "64893b38136b1b11123945f40c8b72a6465cbd36c0157db565b5752998fd85a3",
       "created_at": "2026-12-25T23:45:30.655172+00:00",
@@ -13,7 +62,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=64893b38136b1b11123945f40c8b72a6465cbd36c0157db565b5752998fd85a3",
       "source_title": "A look back at the European unicorns of 2026",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "सन् २०२६ का युरोपेली युनिकर्नहरूको एक सिंहावलोकन",
+      "summary_ne": "सन् २०२६ मा युरोपमा ५७ वटा नयाँ युनिकर्न जन्मीए—जुन प्रति साता एकभन्दा बढी हो।"
     },
     {
       "id": "fb66b7d2b18afd17183652cac9ef84489c4de47b298128939abf8f1bb16c6433",
@@ -2396,54 +2447,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-24T08:40:32.078142+00:00"
-    },
-    {
-      "id": "03a7bc0b4be05946af965762b1a839ab1cd3f0cf080e872c71715c0a20ea2376",
-      "created_at": "2026-12-24T08:02:53.018772+00:00",
-      "category": "science",
-      "headline": "We’ll soon find out if banning social media boosts children’s mental health",
-      "summary": "Social media has been implicated in worsening mental health problems among young people. In 2027, the results of the first randomised trial into the issue will confirm whether these concerns are valid",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322771242_a14229.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=03a7bc0b4be05946af965762b1a839ab1cd3f0cf080e872c71715c0a20ea2376",
-      "source_title": "We’ll soon find out if banning social media boosts children’s mental health",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सामाजिक सञ्जालमाथिको प्रतिबन्धले बालबालिकाको मानसिक स्वास्थ्य सुधार गर्छ कि गर्दैन, छिट्टै थाहा हुनेछ",
-      "summary_ne": "युवाहरूमा मानसिक स्वास्थ्य समस्या बिग्रनुमा सामाजिक सञ्जाललाई जिम्मेवार मानिएको छ। सन् २०२७ मा यस विषयमा गरिने पहिलो अनियमित परीक्षण (र्‍यान्डमाइज्ड ट्रायल) को नतिजाले यी चिन्ताहरू जायज छन् वा छैनन् भन्ने पुष्टि गर्नेछ।"
-    },
-    {
-      "id": "44159a95f49b638d14dd107b1848907dffa02979a938b87994a851b6601e8f99",
-      "created_at": "2026-12-24T07:25:26.797380+00:00",
-      "category": "music",
-      "headline": "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD",
-      "summary": "Alejandro G. Iñárritu's wild satire is a favorite of Neil Young's. Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD Liz Shannon Miller",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/digger-4k-ultra-hd-pre-order-tom-cruise/",
-      "image": "https://consequence.net/wp-content/uploads/2026/10/digger-tom-cruise-1.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=44159a95f49b638d14dd107b1848907dffa02979a938b87994a851b6601e8f99",
-      "source_title": "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "टम क्रुजको 'डिगर' अब ४के अल्ट्रा एचडीमा प्रि-अर्डरका लागि उपलब्ध",
-      "summary_ne": "अलेजान्द्रो जी इन्नारितुको यो उत्कृष्ट व्यङ्ग्यात्मक चलचित्र नील योङको मनपर्ने चलचित्रमध्ये एक हो। टम क्रुज अभिनीत 'डिगर' अब ४के अल्ट्रा एचडीमा प्रि-अर्डरका लागि उपलब्ध छ। (प्रस्तोता: लिज श्यानन मिलर)"
-    },
-    {
-      "id": "64358b9687596f4c1d5995132b92e44d15642097aa3d61fbf24607c08462131c",
-      "created_at": "2026-12-24T07:25:26.774754+00:00",
-      "category": "gaming",
-      "headline": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
-      "summary": "Make your peace, for dark times are coming",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091",
-      "image": "https://kotaku.com/app/uploads/2026/12/pazuzu-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=64358b9687596f4c1d5995132b92e44d15642097aa3d61fbf24607c08462131c",
-      "source_title": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पाजुजु, वायुका दानवहरूका राजाको टाउको लगेजमा फेला पर्‍यो, त्यसैले यो पक्कै पनि अन्तिम समय हो",
-      "summary_ne": "तपाईंको शान्ति कायम राख्नुहोस्, किनकि कालो दिनहरू आउँदैछन्"
     }
   ]
 }
