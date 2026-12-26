@@ -1,7 +1,5 @@
 {
   "seen": [
-    "9953666cc23a9b4bca2cbb655ad7a715f70ed2b5b0ea9efa1a7b572e2d132fff",
-    "ce7837f3b32f71410599a57ddf6340aa3dadf44f0598ceca33bd355cbb8c89c7",
     "991f975840b8cc1fdeec21d3f0a534bb2dd4e1e639f5df1a115beb0c577e55b4",
     "3ad67d224ef5a3da7798446043a1b06429b65f7990ae637d8d5d4faf56e0a806",
     "4d8217c8d1ec48a12b0f089cc14ebb86953cf5e13a5d3a5882d1a26a7a6144a3",
@@ -4999,11 +4997,11 @@
     "6e20b4923dc3ff93f2aaafc10d13f0a2c81e846efbeaa03d0bce8b22524cb590",
     "336b02900048e687440ecd5e9338a2e2abd74629d327af1cf491ebcbbc6d0dee",
     "3e7e1f1b5af51140aa7a83bd909651f4931ddf3e3475166988255eeef2311915",
-    "e4a986529b68e4f9dd152ca0c01470050e95282c501ddc41b7275e3fefff291f"
+    "e4a986529b68e4f9dd152ca0c01470050e95282c501ddc41b7275e3fefff291f",
+    "9e0a1f2cae583a378198392a77c556c17ed11cc2cbbcc212a5972060be1aa3d6",
+    "2a59bfc55bd41b1effaaf67b758223d371ee29328a5f18e07c1b88802fae4d6f"
   ],
   "titles": [
-    "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
-    "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
     "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
     "KOTOR Won’t Be On Game Pass Day One",
     "RSP Parliamentary Party meeting underway ahead of special House session",
@@ -5301,18 +5299,20 @@
     "Senior citizens are a source of inspiration: Vice President Yadav",
     "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
     "Chinese Cultural Centre holds photo exhibition in Kathmandu",
-    "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint"
+    "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+    "Minister Dr Timilsina directs authorities to ensure effective public service",
+    "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 8,
+      "entertainment": 9,
       "gaming": 7,
-      "nepal": 8,
+      "nepal": 9,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 80
+    "calls": 81
   }
 }
