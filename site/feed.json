@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-26T15:50:33.555699+00:00",
+  "updated": "2026-12-26T16:15:30.239941+00:00",
   "posts": [
+    {
+      "id": "fa0b2b6077f76052a44334e8c99e99bde7b676233f2e0528861c50fbf38adf64",
+      "created_at": "2026-12-26T16:15:30.239941+00:00",
+      "category": "tech",
+      "headline": "Lost our home in Georgia to eminent domain for a data center",
+      "summary": "https://twitter.com/Ansleysgarden/status/2135831753877016946 https://news.ycombinator.com/item?id=51060623",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fa0b2b6077f76052a44334e8c99e99bde7b676233f2e0528861c50fbf38adf64",
+      "source_title": "Lost our home in Georgia to eminent domain for a data center",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-26T16:15:30.239941+00:00"
+    },
     {
       "id": "22addaf248b855f34229c14720c3e6d7e18f58a63705fad615776610fed34e3e",
       "created_at": "2026-12-26T15:50:33.555699+00:00",
@@ -2432,22 +2447,6 @@
       "hot": false,
       "headline_ne": "२६ वर्षपछि, 'एभेन्जर्स: डुम्सडे' ले अन्ततः जेम्स मार्सडेनको साइक्लोप्स पात्रमाथि न्याय गरेको छ",
       "summary_ne": "एक्स-मेन चलचित्रहरूले ओझेलमा पारेको दशकौँतापछि, 'एभेन्जर्स: डुम्सडे' ले अन्ततः जेम्स मार्सडेनलाई एक साँचो नेताको रूपमा प्रस्तुत गरेको छ, जस्तो साइक्लोप्स पात्र उनी सधैँ बन्नुपर्ने थियो।"
-    },
-    {
-      "id": "6734cb0e03a3343431bfd09ad0975f29151bc17f60739c3eda7627992458196d",
-      "created_at": "2026-12-24T17:05:34.856395+00:00",
-      "category": "music",
-      "headline": "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
-      "summary": "Hit Songs Deconstructed analyzes the compositional traits of the Billboard GOAT holiday hit.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/pro/mariah-carey-all-i-want-for-christmas-is-you-hit-songs-deconstructed-analysis/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6734cb0e03a3343431bfd09ad0975f29151bc17f60739c3eda7627992458196d",
-      "source_title": "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मारिया केरीको ‘अल आइ वान्ट फर क्रिसमस इज यू’ को चार्ट सफलताका सांगीतिक रहस्यहरू",
-      "summary_ne": "हिट्स सङ्स डिकन्स्ट्रक्टेडले बिलबोर्डको सर्बकालिन महान् (GOAT) यस पर्वोत्सवको हिट गीतका सांगीतिक विशेषताहरूको विश्लेषण गरेको छ।"
     }
   ]
 }
