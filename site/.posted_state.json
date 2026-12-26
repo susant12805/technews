@@ -1,9 +1,5 @@
 {
   "seen": [
-    "edbe8ad86469fee50f1d61f3fed28dea9950db96406587d2baba009eb009afe1",
-    "1ea961b02ff41eacc67ad39b23bbef16c53cd8fd8d6a449f643379faab6f4a22",
-    "1f8a8f937599c533748512e8f9d4310517722260233ec32488dbb127555c59b6",
-    "2d309876da951494a3ac37f3123a79c1e73ba2938fbabd5cf5a681e6fc46d395",
     "c4b8f21d7862f15d77182dccfedfc9db3c0ed0c1a83d5014f230e2a341f988c2",
     "8fefdde18e271abd6480897b9884fda4bd76c4d3e92e3469fd1cb6c06aec81f9",
     "e613078a766525c7f64641baf2e5f74f74516fa8a81e4ea2c3d420735a7c7f24",
@@ -4999,13 +4995,13 @@
     "7c47ebb0a322a4cb6e23cb9df860dfc65151c82586c00193e7a3cefa6fda11cb",
     "a211051753bb4cd6c8d5fc2cd3f776dc2b9444aaa3b52fdcd3be4be2a225f540",
     "d3b456fb8c9dca11e702871b164ffe931af85d4f1eb73a553936f0ebbdfeea19",
-    "4fce4b5644da472b71292a6286e674341a359ebfcb79259ea3b4a7f6836e0016"
+    "4fce4b5644da472b71292a6286e674341a359ebfcb79259ea3b4a7f6836e0016",
+    "ff01a46297e6c115433a4c14184e3c2516c2bfe394fcef4ebdb207f9692f32ac",
+    "428d559a656a764dd2df427b2cb1a359831c5b742f7f8bf32464622434012f67",
+    "b703e4343c6910fbb8e207a66b87d0ee3ed8f79257459b91e5880580939b4d1c",
+    "f838dc8026dc35038c54eb48167c7631f61c651b3316ea5089b2392fbdb020f3"
   ],
   "titles": [
-    "PM Balen holds discussions with Foreign Minister Khanal’s team",
-    "The year wearables got creepy",
-    "Daniel Radcliffe Said He Definitely ‘Set Expectations Low’ For His Dance Scene With Megan Thee Stallion on ‘Reggie Dinkins’",
-    "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
     "2026 Was An Abysmal Year For Cozy Gaming",
     "William Kennedy, ‘Ironweed’ Novelist and Screenwriter, Dies at 98",
     "Minister Shrestha pledges to expedite West Seti hydropower project",
@@ -5301,21 +5297,25 @@
     "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
     "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
     "Hideshi Hino, Illustrious Horror Mangaka Who Charlie Sheen Called The FBI Over, Dies At 80",
-    "Expansion of transport infrastructure boosts marketing of local products: CM Acharya"
+    "Expansion of transport infrastructure boosts marketing of local products: CM Acharya",
+    "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+    "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
+    "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
+    "Three arrested in Dhulikhel with over 80 kg of cannabis"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "gaming": 19,
+      "nepal": 19,
       "tech": 6,
       "business": 2,
-      "music": 4,
+      "music": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 180
+    "calls": 181
   }
 }
