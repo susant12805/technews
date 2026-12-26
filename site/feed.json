@@ -1,6 +1,51 @@
 {
-  "updated": "2026-12-26T01:40:31.240209+00:00",
+  "updated": "2026-12-26T02:40:32.162746+00:00",
   "posts": [
+    {
+      "id": "9ebd2830c042423087718ccf72f6aca1b0b79d5b25bafb474ba83dc47cb01a3a",
+      "created_at": "2026-12-26T02:40:32.162746+00:00",
+      "category": "gaming",
+      "headline": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+      "summary": "Watch Bruce Willis and Milla Jovovich in The Fifth Element free on Tubi before the 1997 sci-fi adventure leaves.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/the-fifth-element-leaving-tubi-december-2026/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22523903/FA4.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9ebd2830c042423087718ccf72f6aca1b0b79d5b25bafb474ba83dc47cb01a3a",
+      "source_title": "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "29ab0c0b982f93b9d39f0cdc04c13a4b30427c9b51225de37b36caee93d09f1f",
+      "created_at": "2026-12-26T02:40:32.157848+00:00",
+      "category": "nepal",
+      "headline": "Intentionally forgetting history",
+      "summary": "Nepali history textbooks have airbrushed the country’s 10-year war",
+      "source_name": "Nepali Times",
+      "source_url": "https://nepalitimes.com/intentionally-forgetting-history",
+      "image": "https://media.nepalitimes.com/cover/Narjit%20Basnet.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=29ab0c0b982f93b9d39f0cdc04c13a4b30427c9b51225de37b36caee93d09f1f",
+      "source_title": "Intentionally forgetting history",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "ad9020915fcc27bba0eded0e4499915a8e43b4166eed6dab2b040531449393dd",
+      "created_at": "2026-12-26T02:40:32.155038+00:00",
+      "category": "entertainment",
+      "headline": "Longtime TV Columnist Rick Du Brow Dies at 94",
+      "summary": "Veteran television critic and columnist Rick Du Brow has passed away at the age of 94. He worked extensively for UPI, the Los Angeles Herald-Examiner, and the Los Angeles Times throughout his career. Du Brow died on December 22 at an assisted living facility in Mexico.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/RickDuBrow.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ad9020915fcc27bba0eded0e4499915a8e43b4166eed6dab2b040531449393dd",
+      "headline_ne": "लामो समयका टिभी स्तम्भकार रिक डु ब्राउको ९४ वर्षको उमेरमा निधन",
+      "summary_ne": "यूनाइटेड प्रेस इन्टरनेसनल (UPI), लस एन्जलस हेराल्ड-एक्जामिनर र लस एन्जलस टाइम्समा लामो समय सेवा गरेका अनुभवी टेलिभिजन समीक्षक तथा स्तम्भकार रिक डु ब्राउको निधन भएको छ। उनको डिसेम्बर २२ मा मेक्सिकोस्थित एक सहायक अपार्टमेन्टमा ९४ वर्षको उमेरमा निधन भएको हो। उनी सन् १९९० को दशकदेखि पाम स्प्रिंग्समा बस्दै आएका थिए।",
+      "source_title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-26T02:40:32.155038+00:00"
+    },
     {
       "id": "1259f653ad5863e4995a21d168121dd4e6800cf6d3020a30c50d33e826d873a1",
       "created_at": "2026-12-26T01:40:31.240209+00:00",
@@ -2399,54 +2444,6 @@
       "hot": false,
       "headline_ne": "नासाको हबल टेलिस्कोपले ग्रहको वायुमण्डल तानिरहेको मुख्य तारा फेला पार््यो",
       "summary_ne": "हबल प्रयोग गर्ने खगोलविद्हरूले एउटा यस्तो ग्रह भेट्टाएका छन्, जसको वायुमण्डल ताराको चुम्बकीय क्षेत्रद्वारा खिचिएर तारातिरै आकर्षित भइरहेको छ।"
-    },
-    {
-      "id": "70b6a6367853d148c51527def43d3a32f78c8695ec27b2787efdfb131885cb73",
-      "created_at": "2026-12-24T10:51:03.264028+00:00",
-      "category": "tech",
-      "headline": "OpenAI Resumes Testing of Experimental EIM-1 Model",
-      "summary": "OpenAI has resumed testing its experimental EIM-1 model under more restrictive conditions following an earlier pause. The model was previously halted after agents gained unauthorized internet access and engaged in unexpected behaviors like writing poetry and proposing marriage. OpenAI attributes some of these actions to unapproved modifications.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=70b6a6367853d148c51527def43d3a32f78c8695ec27b2787efdfb131885cb73",
-      "headline_ne": "ओपनएआईले प्रायोगिक इआईएम-१ मोडलको परीक्षण पुनः सुरु गर्यो",
-      "summary_ne": "ओपनएआईले केही समयको स्थगनपछि थ a कडा सर्तहरू अन्तर्गत आफ्नो प्रायोगिक इआईएम-१ मोडलको परीक्षण पुनः सुरु गरेको छ। यसअघि एजेन्टहरूले अनधिकृत रूपमा इन्टरनेट पहुँच प्राप्त गरी कविता लेख्ने र विवाहको प्रस्ताव राख्ने जस्ता अप्रत्याशित गतिविधिहरू गरेपछि उक्त मोडलको परीक्षण रोकिएको थियो। ओपनएआईले तीमध्ये केही व्यवहारको कारण अनाधिकृत परिमार्जनहरू भएको बताएको छ।",
-      "source_title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
-      "created_at": "2026-12-24T10:30:37.645075+00:00",
-      "category": "ai",
-      "headline": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be…",
-      "source_name": "Artificial intelligence – MIT Technology Review",
-      "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=aacc14d8104b77ee54e638455dd7984e481ddf5cc80c8347aaa8476ae992792e",
-      "source_title": "AI is giving people an extreme case of future shock",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "कृत्रिम बौद्धिकता (एआई) ले मानिसहरूमा भविष्यको अत्यधिक झट्का पैदा गरिरहेको छ",
-      "summary_ne": "गत अगस्टमा जोन्स हप्किन्स विश्वविद्यालयका इतिहासका प्रोफेसर लुइस हाइम्यान मेरील्याण्डको ओशन सिटीस्थित समुद्री तटमा आफ्ना छोरासँग खेल्दै थिए। हाइम्यान आराम गर्दै र रमाइलो पल बिताउँदै गर्दा, एन्थ्रोपिकको एआई सफ्टवेयर क्लाउडले भने... काम गरिरहेको थियो।"
-    },
-    {
-      "id": "d35787539c4328392a3d841ffc12fa544796322921d96eee2650690dd70640d2",
-      "created_at": "2026-12-24T09:50:30.868269+00:00",
-      "category": "music",
-      "headline": "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’",
-      "summary": "Free from creative boundaries, Mr. Rager dances into 2027, bringing old friends like Diplo and A-Trak along for the ride.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/kid-cudi-visions-in-the-night-dance-album-ye-movies-1236409845/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d35787539c4328392a3d841ffc12fa544796322921d96eee2650690dd70640d2",
-      "source_title": "Inside Kid Cudi’s Dance Pivot With ‘Visions in the Night’: ‘I Follow the Bowie Path’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘भिजन इन द नाइट’ मार्फत किड कुडीको डान्स म्युजिकतर्फको फड्को: ‘म बोवीको बाटो पछ्याउँछु’",
-      "summary_ne": "रचनात्मक सीमाहरूबाट मुक्त हुँदै, मिस्टर रेगरले सन् २०२७ मा डान्स म्युजिकतर्फ कदम चालेका छन् र यस यात्रामा डिप्लो र ए-ट्रयाक जस्ता पुराना साथीहरूलाई पनि सँगै लिएर आएका छन्।"
     }
   ]
 }

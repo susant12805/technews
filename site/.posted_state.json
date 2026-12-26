@@ -1,8 +1,5 @@
 {
   "seen": [
-    "3a4b8dbf7eee373fa8be9f221460c13b43a0c69a1e648a0e9b49dae9717e799f",
-    "c2bf7f74a47f4bb7d027ff62e0f0fa4e12eb5ba1d4457e712e75d2140cca53bf",
-    "09d56bd553ca5702e6e93c6bd61b2d83555d1a367414350f4a44fdd4d94d3133",
     "e5b1688425bf09c6595473f116c79ef6ace490695b7990e4a0b8d7212d37649d",
     "c4c7e99cb9860cc3140bcb309e25922ab9f5050f5d16f0454a6571aa864061e3",
     "52cf9298de347918eb064b56a63c57454b155d4e5e049652486e6d5b0d9d2c7e",
@@ -4999,12 +4996,12 @@
     "6cc4c7aeebd6e27f718048f02d6b4c6b294c0a943ce2ae82596cdcc44dd2adfd",
     "1259f653ad5863e4995a21d168121dd4e6800cf6d3020a30c50d33e826d873a1",
     "bf5cf56118bd5518d22a6be5797751e22f36507e5ce3b76d842ec72e202de008",
-    "a8cc5a8a0dc6295c3dca5e3a434e1156032d8dfdec0d69968bb0a80c434f9edd"
+    "a8cc5a8a0dc6295c3dca5e3a434e1156032d8dfdec0d69968bb0a80c434f9edd",
+    "ad9020915fcc27bba0eded0e4499915a8e43b4166eed6dab2b040531449393dd",
+    "29ab0c0b982f93b9d39f0cdc04c13a4b30427c9b51225de37b36caee93d09f1f",
+    "9ebd2830c042423087718ccf72f6aca1b0b79d5b25bafb474ba83dc47cb01a3a"
   ],
   "titles": [
-    "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "Where to find the ghost cats and pet cemetary in GTA 6",
-    "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
     "Hollywood Pays Tribute to Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
     "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
     "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -5301,18 +5298,21 @@
     "The 25 Best Switch 2 Games",
     "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
     "Arjundhara Municipality partners with organizations to expand healthcare services",
-    "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails"
+    "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+    "Intentionally forgetting history",
+    "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 3,
-      "gaming": 3,
-      "nepal": 3,
+      "entertainment": 4,
+      "gaming": 4,
+      "nepal": 4,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 30
+    "calls": 31
   }
 }
