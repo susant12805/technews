@@ -1,8 +1,5 @@
 {
   "seen": [
-    "dc1d9c0bcefe2312c56472d38a58ea158adda82e5d7607ae4e9593ab1c0275e5",
-    "232f0ea6fc1184f74e33be3f223783986a2b1894e1a87b0e407cda776ac2a045",
-    "e8aa001b65f48b8afa758029d70181ca9fee06fca44685cf259f78792bd4053b",
     "ecd4c4e782334d611b34e45c0102cfdf20754a1b1aa92a28b4ca27fe7acb6e2f",
     "52750136c1bb8a0e83bce58464e828b281bbc72915777e05bb7e4cd6efebe82b",
     "98ca06151379b360b46e06bbaef742ab6c99ab51abd3598b1d72947d12a41c79",
@@ -4999,12 +4996,12 @@
     "660fab0efdd12a92903862371ed14daba40ed15471736366ea316fa302d0365e",
     "8e9f10fb223a2a0118108ce9841b1659f407157ada49601ff5ac2e0e35c72b54",
     "6540eee241f005e204adf87a43b35c4dcf5dda96265d206b704dc96a2c70a88c",
-    "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c"
+    "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c",
+    "5aac6fae3a42d484eba916fee223cc115496a7d9c76d4ed1b26e0c1a3da82fde",
+    "442e1cce6095a0c54f1a6f61b23f23d81e10e3d9e366f1893e9902edfa76fdf4",
+    "1a7a803700b0a160681ce0d293f9490daeb13ee6705f1348f405ca9aa5075db5"
   ],
   "titles": [
-    "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-    "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-    "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
     "Bunnie XO Asks Fans to Stop Inquiring About Jelly Roll Divorce Because She Says She Legally Can’t Discuss It Due to ‘Ironclad NDA’",
     "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
     "Some genes have memories – and we are learning how to manipulate them",
@@ -5301,13 +5298,16 @@
     "China Cancels Traveling Production of Hamilton",
     "Using Opus 5.6? Check your projects/skills with another provider immediately",
     "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
-    "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+    "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+    "Will work to uphold nation's image, Home Minister says",
+    "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 16,
-      "gaming": 16,
-      "nepal": 16,
+      "entertainment": 17,
+      "gaming": 17,
+      "nepal": 17,
       "tech": 6,
       "business": 2,
       "music": 3
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 160
+    "calls": 161
   }
 }
