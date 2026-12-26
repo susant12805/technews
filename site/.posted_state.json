@@ -1,6 +1,5 @@
 {
   "seen": [
-    "893e9b8287b159221a4ee2ee05445667e97e7bed78b162e25aeb8021a97d69b1",
     "be963e0dd52fd48f1a91e9eb615267a1497af2e97ae13cfc9dac3ef1077f44e6",
     "3467c8ef0b54133133d5db34ac33adc0b810013964feee1e68a32d1abccd08ac",
     "ce34a5ed73c71f665ada362bac342568dc735f413126f42004f9168dc328c68a",
@@ -4999,10 +4998,10 @@
     "b2bb0aa6c959ab0b56d7dbd1e4948704343d1f9ff75d380fb6f9e06aa53c98ea",
     "6d460b602f8701d6278628590ba3254f60adaa412e0b2bf369a950106a8fae88",
     "580c1f101d225c9c1a2db8e9c54c0a6523771e1c4c8034d7a97edc54ed6a37ff",
-    "665eed23d04708d3d51090434989af86df2455e0471c379f6cbd4f462ba45ea6"
+    "665eed23d04708d3d51090434989af86df2455e0471c379f6cbd4f462ba45ea6",
+    "8f599a63d36c40a328d1da21b6b162d58145b45180048867ca8f2f4e716619f4"
   ],
   "titles": [
-    "The bitter lesson is still upon us",
     "U.S. Box Office Crosses $10B For The First Time Since 2019",
     "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
     "Bodies of Nepali peacekeepers killed in Israeli strike brought home",
@@ -5301,7 +5300,8 @@
     "Everyone is building something and no one is using anything",
     "PM Shah, Rabi Lamichhane and senior officials in Chitwan",
     "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
-    "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb"
+    "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
+    "China Cancels Traveling Production of Hamilton"
   ],
   "daily": {
     "2026-12-26": {
@@ -5310,7 +5310,7 @@
       "nepal": 16,
       "tech": 4,
       "business": 2,
-      "music": 1
+      "music": 2
     }
   },
   "llm": {

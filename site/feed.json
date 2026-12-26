@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T17:05:32.469151+00:00",
+  "updated": "2026-12-26T17:35:28.500319+00:00",
   "posts": [
+    {
+      "id": "8f599a63d36c40a328d1da21b6b162d58145b45180048867ca8f2f4e716619f4",
+      "created_at": "2026-12-26T17:35:28.500319+00:00",
+      "category": "music",
+      "headline": "China Cancels Traveling Production of Hamilton",
+      "summary": "The Tony-winning musical's planned tour of China has reportedly been scrapped without explanation China Cancels Traveling Production of Hamilton Alex Young",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/china-cancels-traveling-production-of-hamilton/",
+      "image": "https://consequence.net/wp-content/uploads/2025/03/Hamilton.jpeg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8f599a63d36c40a328d1da21b6b162d58145b45180048867ca8f2f4e716619f4",
+      "source_title": "China Cancels Traveling Production of Hamilton",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "665eed23d04708d3d51090434989af86df2455e0471c379f6cbd4f462ba45ea6",
       "created_at": "2026-12-26T17:05:32.469151+00:00",
@@ -2432,23 +2446,6 @@
       "hot": false,
       "headline_ne": "एचबीओको नयाँ ह्यारी पोटर शृंखला आधिकारिक रूपमा क्रिस्मसको दिनमा आउँदैछ",
       "summary_ne": "एचबीओको नयाँ ह्यारी पोटर टिभी शृंखलाको पहिलो सिजन 'ह्यारी पोटर एण्ड द फिलोसोफर्स स्टोन' आधिकारिक रूपमा क्रिस्मसको दिनमा रिलीज हुँदैछ। यहाँ हेर्न सकिने समय दिइएको छ।"
-    },
-    {
-      "id": "3a72219d3dbc15acd3c950e27752b7f83004cc38400ba0c2f2de0d509580ea0e",
-      "created_at": "2026-12-24T18:15:52.371133+00:00",
-      "category": "tech",
-      "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3a72219d3dbc15acd3c950e27752b7f83004cc38400ba0c2f2de0d509580ea0e",
-      "source_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "rabbit R1 मा OS3 सफ्टवेयर अपडेटमार्फत 'पुनर्जन्म'",
-      "summary_ne": "बजारमा आएका पहिलो समर्पित AI ग्याजेटहरूमध्ये एक मानिने rabbit ले आफ्नो R1 उपकरणमा नयाँ सफ्टवेयर अपडेट ल्याएको छ, जसलाई कम्पनीले नराम्रो प्रतिक्रिया पाएको हार्डवेयरका लागि 'पुनर्जन्म' भनेको छ। यसअघि म्याकओएस (macOS) र विन्डोज (Windows) मा लन्च गरिएको OS3 लाई 'एजेन्टिक अपरेटिङ सिस्टम' भनिएको छ र यो अब R1 मा पनि उपलब्ध भएको छ।",
-      "hot_since": "2026-12-25T08:50:26.060586+00:00"
     }
   ]
 }
