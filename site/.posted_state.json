@@ -1,8 +1,5 @@
 {
   "seen": [
-    "f3e578bf39f800868cdf5c3d7e4ba9ac11f08ea602b5b4a1e50da22062827f85",
-    "e84d7ab23838314e1f5af2594b5c2600e279f354f4911637fd0ebe99e286f6fb",
-    "6a41e5e614554658bafc3bf8980b42c761f3b336398b150606ed4defc0b52045",
     "501dfd26fefac0dfb61f4b952f204b49eedbf4983e888a416c50a021468e6a7b",
     "99c88a3b687a587631a13968ff65fdb85898fa8590f5eeea168fc4611d8b2002",
     "4da52e439d870e66e29435c6b8c49a1161b39f19d25d3a255974730aec0fad3b",
@@ -4999,12 +4996,12 @@
     "2178df18fd08377719acdf3f837e0c5e02c0784dfe5482a9f379427fa7199a4c",
     "9babe93fa43167de908ff7beac77226d00370363a942a38aa77218365368f47c",
     "265d6db0ea70de726d200f577bb90d2ef8e0a4cbc238d877644811b2abc8a7f2",
-    "6a02e97ed2ff850eaae5704a252002661415726d4c07f83283ae7ee74e2ff92a"
+    "6a02e97ed2ff850eaae5704a252002661415726d4c07f83283ae7ee74e2ff92a",
+    "06278762b0de0e54584b33d0026c27d42c21ce97ebb07296ec296b6b71d3ba56",
+    "7dd8c2e3f05883968543bdf18ad89081882a25d50a22d147b663439971613520",
+    "a9b70030cc00c8ef96eb8048434463a1544ddeed336e85dc91d3669176489bcc"
   ],
   "titles": [
-    "Israel apologizes for attack that killed four Nepali peacekeepers in Syria",
-    "Turok Origins: ‘Is It Going To Set The World On Fire? I Don’t Think We Have That Expectation, But We Think It’s Really Good’",
-    "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
     "Three parliamentary committees scheduled to meet today",
     "Mistral launching new Max-Tier: $1.8k in Vibe usage",
     "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
@@ -5301,18 +5298,21 @@
     "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
     "Citizenship certificates distributed to 340 Chepang individuals in Chitwan’s Ichhakamana",
     "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
-    "6 Upcoming Steam Games to Wishlist After Christmas"
+    "6 Upcoming Steam Games to Wishlist After Christmas",
+    "Tipper truck driver arrested for misbehaving with woman",
+    "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
+    "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 5,
-      "gaming": 5,
-      "nepal": 5,
+      "entertainment": 6,
+      "gaming": 6,
+      "nepal": 6,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 50
+    "calls": 51
   }
 }
