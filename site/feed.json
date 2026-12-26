@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-26T14:40:30.963252+00:00",
+  "updated": "2026-12-26T14:45:34.487532+00:00",
   "posts": [
+    {
+      "id": "a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43",
+      "created_at": "2026-12-26T14:45:34.487532+00:00",
+      "category": "entertainment",
+      "headline": "Bel Powley and Daniel Rigby Discuss New 'Harry Potter' Series Premiere",
+      "summary": "\"We really aim to interrogate a little bit more why they're so scared of magic, [and] why Petunia is so cruel to Harry,\" says Powley about the heart-wrenching — and surprisingly hilarious — first episode of the HBO series.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43",
+      "source_title": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ee2abb8a01054166e3755816859180ee77dddea9cdca1b2ea07b0ff508482356",
       "created_at": "2026-12-26T14:40:30.963252+00:00",
@@ -2431,22 +2445,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-24T23:55:21.449990+00:00"
-    },
-    {
-      "id": "8d6d62fc6fdb3a8b783adb14ee8055810704810939f9cc96cca341a39fc9f83e",
-      "created_at": "2026-12-24T15:50:33.552326+00:00",
-      "category": "entertainment",
-      "headline": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
-      "summary": "Charter Communications has sued the Los Angeles Lakers, asking a federal judge to affirm its right to dissolve regional sports network Spectrum SportsNet L.A. The suit, filed late Wednesday night, is the latest salvo in a billion-dollar battle between the media company and the…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/los-angeles-lakers-charter-spectrum-sportsnet-lawsuit-bob-iger-1237258086/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Lakers_0fd677.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8d6d62fc6fdb3a8b783adb14ee8055810704810939f9cc96cca341a39fc9f83e",
-      "source_title": "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "टीभी नेटवर्क स्पेक्ट्रम स्पोर्ट्सनेटको विवादमा चार्टर कम्युनिकेसन्सद्वारा एलए लेकर्सविरुद्ध मुद्दा दायर",
-      "summary_ne": "चार्टर कम्युनिकेसन्सले लस एन्जलस लेकर्सविरुद्ध मुद्दा दायर गर्दै क्षेत्रीय खेलकुद नेटवर्क 'स्पेक्ट्रम स्पोर्ट्सनेट एलए' विघटन गर्ने आफ्नो अधिकारको पुष्टि गर्न संघीय न्यायाधीशसँग आग्रह गरेको छ। बुधबार राती दायर गरिएको यो मुद्दा मिडिया कम्पनी र लेकर्सबीचको अर्बौं डलरको लडाइँको पछिल्लो कडी हो।"
     }
   ]
 }
