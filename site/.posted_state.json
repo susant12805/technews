@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c3e6fec6626a3c7d856003fec42ca1e403d4b1fcf4e788d78ff4bd0ef7ce7587",
     "20befa488175bfb857605f45074d0b4e7ce487298773be1d51a31fe3c9ab36d2",
     "bf46f0cae61eb4cb5abd6f6f0da1b2ecde93da589d42ea64c7307c051249b3b4",
     "2a80a53b4d5c15b6b57a5ec22b7351033d42a75a6d1e7b63ef9c881bca51e994",
@@ -4999,10 +4998,10 @@
     "ee52b32892d2027c53e938667d8306ba5a2dedafdaadb3c3bd59d1cbee619470",
     "4854e2889c93ae737dc22bd3210300450cb8774c704fd4f605cb94a6206b1589",
     "fbecf2efb46159af420d0719fd9ebdd5bbe23e695768cd5edea42ac460499399",
-    "5157592deacb05373b1ecc80d1f79cf52287735481cb00f21b4a55bed2f5bf4f"
+    "5157592deacb05373b1ecc80d1f79cf52287735481cb00f21b4a55bed2f5bf4f",
+    "0f9f14b037ed8a615b887e908b6fe9ca57ea679cefad095403bdc92274897aca"
   ],
   "titles": [
-    "2026 Was An Abysmal Year For Cozy Gaming",
     "William Kennedy, ‘Ironweed’ Novelist and Screenwriter, Dies at 98",
     "Minister Shrestha pledges to expedite West Seti hydropower project",
     "How Management Firm Good World Guided Ariana Grande, Charli xcx, Adéla & More Through Huge Years: ‘It Really Does Feel Like a Club’",
@@ -5301,7 +5300,8 @@
     "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
     "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
     "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
-    "Three arrested in Dhulikhel with over 80 kg of cannabis"
+    "Three arrested in Dhulikhel with over 80 kg of cannabis",
+    "North Korean crypto hacks are reportedly powered by AI and social engineering"
   ],
   "daily": {
     "2026-12-26": {
@@ -5311,11 +5311,11 @@
       "tech": 6,
       "business": 2,
       "music": 5,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 188
+    "calls": 189
   }
 }
