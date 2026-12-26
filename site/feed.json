@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-26T16:15:30.239941+00:00",
+  "updated": "2026-12-26T16:20:34.113163+00:00",
   "posts": [
+    {
+      "id": "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
+      "created_at": "2026-12-26T16:20:34.113163+00:00",
+      "category": "entertainment",
+      "headline": "Avengers: Doomsday and Jumanji Drive Massive Holiday Box Office",
+      "summary": "Avengers: Doomsday is leading the box office with an estimated $120 million to $125 million, helping drive a near-record $280 million holiday weekend. Meanwhile, Jumanji posted a record $25 million plus Christmas Day opening.",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f",
+      "headline_ne": "एभेन्जर्स: डुम्सडे र जुमानजीले बक्स अफिसमा उत्कृष्ट कमाइ गरे",
+      "summary_ne": "एभेन्जर्स: डुम्सडेले १२ करोडदेखि १२ करोड ५० लाख डलर अनुमानित कमाइ गर्दै बक्स अफिसको नेतृत्व गरिरहेको छ, जसले २८ करोड डलरको हाराहारीमा रेकर्ड नजिकको हलिडे सप्ताहन्त बनाउन सहयोग गरेको छ। यसैबीच, जुमानजीले क्रिसमसको दिनमा २५ करोड डलरभन्दा बढीको रेकर्ड ओपनिङ गरेको छ।",
+      "source_title": "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "fa0b2b6077f76052a44334e8c99e99bde7b676233f2e0528861c50fbf38adf64",
       "created_at": "2026-12-26T16:15:30.239941+00:00",
@@ -2431,22 +2447,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-24T17:25:45.323482+00:00"
-    },
-    {
-      "id": "19e13b5b2260d8e37d01199ac134ea585f0882bc3efd25023f76a3199bd6583f",
-      "created_at": "2026-12-24T17:05:34.866376+00:00",
-      "category": "gaming",
-      "headline": "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
-      "summary": "Avengers: Doomsday finally gives James Marsden the Cyclops he was always meant to play — a true leader, decades after the X-Men movies sidelined him",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/intro-1580306818.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=19e13b5b2260d8e37d01199ac134ea585f0882bc3efd25023f76a3199bd6583f",
-      "source_title": "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "२६ वर्षपछि, 'एभेन्जर्स: डुम्सडे' ले अन्ततः जेम्स मार्सडेनको साइक्लोप्स पात्रमाथि न्याय गरेको छ",
-      "summary_ne": "एक्स-मेन चलचित्रहरूले ओझेलमा पारेको दशकौँतापछि, 'एभेन्जर्स: डुम्सडे' ले अन्ततः जेम्स मार्सडेनलाई एक साँचो नेताको रूपमा प्रस्तुत गरेको छ, जस्तो साइक्लोप्स पात्र उनी सधैँ बन्नुपर्ने थियो।"
     }
   ]
 }

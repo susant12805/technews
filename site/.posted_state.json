@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8958028784805037e32dd3133c59814a150fd16104f36acc76b78305d82a39ee",
     "67b290abbf9bd3da9a46996b3884bf013e8829f41b2067a7222e23a9cb95e892",
     "5bd9a0d7037763dbd1a85a51c676811083bdf7d4b6874be04040c1d2adf513e4",
     "407e0ceded24b96c99d99c70626dbc67b7e2e69afadd579fc70e46bf80caac3f",
@@ -4999,10 +4998,10 @@
     "22addaf248b855f34229c14720c3e6d7e18f58a63705fad615776610fed34e3e",
     "5ba86e302597d28f44580d495d46212e8ae66e77c8eca7950c6cef85df65543e",
     "1dc9561e31705e0b4748bbe32001ceb3246117eca92db0a92b256a8c18c5f61b",
-    "fa0b2b6077f76052a44334e8c99e99bde7b676233f2e0528861c50fbf38adf64"
+    "fa0b2b6077f76052a44334e8c99e99bde7b676233f2e0528861c50fbf38adf64",
+    "8b55b69eceeca150988fa743fd9020400e955f39156acebcf822c3f70d3df75f"
   ],
   "titles": [
-    "Japan’s IGDA Begins An Investigation Into The Debanking Of Indie Developers",
     "A long-standing myth about giant planets may finally be proved wrong",
     "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
     "HoR passes condolence motion over demise of NA member Thakur",
@@ -5301,11 +5300,12 @@
     "One killed in tiger attack in Kanchanpur",
     "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
     "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
-    "Lost our home in Georgia to eminent domain for a data center"
+    "Lost our home in Georgia to eminent domain for a data center",
+    "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow"
   ],
   "daily": {
     "2026-12-26": {
-      "entertainment": 14,
+      "entertainment": 15,
       "gaming": 15,
       "nepal": 15,
       "tech": 3,
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-26",
-    "calls": 144
+    "calls": 145
   }
 }
