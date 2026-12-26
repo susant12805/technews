@@ -1,8 +1,5 @@
 {
   "seen": [
-    "f0753e44c943e84c378c2f39fa65a906d628af5b214653e43d29936d0ff9c2b9",
-    "b52214ccbd59625347fc3748465e7cea764002bfb052966d2d930f1254793e8e",
-    "b24002f396cb721486ebd5526fe5eb39f7b6e11fcd17e33e7849363bb444c220",
     "bee8d7c78d9811ae5bc85b11feb29d9f1993bf281083de07a4cfd7d42512e358",
     "f5367c051d69b25596b7759a0a52c04800bd26260b9651178b45f2d8b7fe4a29",
     "141006977377bbedd9b89f4aea3d590b56f9c3403e0f4271e93099d7b6d91e1d",
@@ -4999,11 +4996,12 @@
     "bfbfe79c3e3ef5fa21dd9c205fc81793548bf110d4e47ccd8f8de30f036556fc",
     "1037b143aebbada5e3622ad55a3e40251650e5fc9713563554a293d1928c30b9",
     "122a8bf6aa4108417351a66f0bec26155bb3b8eaaa485541233e8b477cea8fa4",
-    "5c952a78c9590bf404ea12a43a7c5be6ba860f75ece894deb779fb1be449a68a"
+    "5c952a78c9590bf404ea12a43a7c5be6ba860f75ece894deb779fb1be449a68a",
+    "e08f68b6135e64a00a81ba8fc4bcf35a67de67518726df92b4dc94919f144ff0",
+    "c84cd62b2429dd7bf5482a8baedafea26498f2b1d9b13b34ac2c901d6c135318",
+    "fdde682ebfe0aec6b207e2a5b6dfec4b45a71cd98dc870728b911edb0f649c6f"
   ],
   "titles": [
-    "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
-    "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
     "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
     "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
     "Batteries will soon be providing much of the power you use at home",
@@ -5301,14 +5299,16 @@
     "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
     "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
     "Woman’s body recovered in Trishuli four months after floods",
-    "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For"
+    "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
+    "Evil Attractor States in LLMs",
+    "10 Classic Books That Are Page-Turners From Start to Finish"
   ],
   "daily": {
     "2026-12-26": {
       "entertainment": 10,
-      "gaming": 8,
+      "gaming": 9,
       "nepal": 10,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {

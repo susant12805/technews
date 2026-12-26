@@ -1,6 +1,35 @@
 {
-  "updated": "2026-12-26T09:50:42.386112+00:00",
+  "updated": "2026-12-26T11:00:38.333072+00:00",
   "posts": [
+    {
+      "id": "fdde682ebfe0aec6b207e2a5b6dfec4b45a71cd98dc870728b911edb0f649c6f",
+      "created_at": "2026-12-26T11:00:38.333072+00:00",
+      "category": "gaming",
+      "headline": "10 Classic Books That Are Page-Turners From Start to Finish",
+      "summary": "Classic books like Rebecca by Daphne du Maurier and The Hobbit by J.R.R Tolkien are still page-turners from start to finish.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pageturner-classic-covers.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fdde682ebfe0aec6b207e2a5b6dfec4b45a71cd98dc870728b911edb0f649c6f",
+      "source_title": "10 Classic Books That Are Page-Turners From Start to Finish",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "e08f68b6135e64a00a81ba8fc4bcf35a67de67518726df92b4dc94919f144ff0",
+      "created_at": "2026-12-26T11:00:38.329266+00:00",
+      "category": "tech",
+      "headline": "Evil Attractor States in LLMs",
+      "summary": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms https://news.ycombinator.com/item?id=51054983",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e08f68b6135e64a00a81ba8fc4bcf35a67de67518726df92b4dc94919f144ff0",
+      "source_title": "Evil Attractor States in LLMs",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-26T11:00:38.329266+00:00"
+    },
     {
       "id": "bfbfe79c3e3ef5fa21dd9c205fc81793548bf110d4e47ccd8f8de30f036556fc",
       "created_at": "2026-12-26T09:50:42.386112+00:00",
@@ -2415,39 +2444,6 @@
       "hot": false,
       "headline_ne": "डिस्नीको २३ मिनेट लामो मिकी माउस क्रिसमस स्पेशल: एक हलिउड हास्य मास्टरपिस",
       "summary_ne": "सन् २०१६ को हलिउड विशेष 'डक द हल्स: ए मिकी माउस क्रिसमस स्पेशल' डिस्नी प्लसमा हेर्नका लागि एक अत्यन्तै रमाइलो प्रस्तुति हो।"
-    },
-    {
-      "id": "0a6462a92c24d7eb4c16880b883bbc93dd5356c0aeec959b46f5ff6ff72e710f",
-      "created_at": "2026-12-24T13:25:26.760536+00:00",
-      "category": "entertainment",
-      "headline": "Russell Brand’s Production Company Threatened With Closure",
-      "summary": "Russell Brand’s production company has been threatened with closure after he failed to file mandatory paperwork with Companies House, the U.K. business registrar. Pablo Diablo’s Legitimate Business Firm Limited, which Brand established in 2006 for his television and video…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/global/russell-brand-production-company-closure-1236984214/",
-      "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2303452828.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0a6462a92c24d7eb4c16880b883bbc93dd5356c0aeec959b46f5ff6ff72e710f",
-      "source_title": "Russell Brand’s Production Company Threatened With Closure",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रसेल ब्रान्डको प्रोडक्सन कम्पनीलाई खारेजीको चेतावनी",
-      "summary_ne": "युकेको कम्पनी रजिस्ट्रार 'कम्निज हाउस' मा बुझाउनुपर्ने अनिवार्य कागजात समयमा पेस नगरेपछि कमेडियन रसेल ब्रान्डको प्रोडक्सन कम्पनीलाई खारेजीको चेतावनी दिइएको छ। ब्रान्डले सन् २००६ मा टेलिभिजन र भिडियो प्रयोजनका लागि स्थापना गरेको 'पाब्लो डियाब्लोरेज लेजिटिमेट बिजनेस फर्म लिमिटेड' नामक कम्पनीलाई यो चेतावनी आएको हो।"
-    },
-    {
-      "id": "82d3a79dd2bc06d71683d8724f006a26728d55138a30d75899a0f735e5db492d",
-      "created_at": "2026-12-24T13:25:26.759138+00:00",
-      "category": "tech",
-      "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=82d3a79dd2bc06d71683d8724f006a26728d55138a30d75899a0f735e5db492d",
-      "source_title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "Meta का कर्मचारीहरूलाई थाहा थियो कि एआई उत्तरहरूले ‘प्रकाशकहरूबाट ट्राफिक टाढा लैजान सक्छ’",
-      "summary_ne": "इन्टरप्रेनर म्यागजिन र मेटाबीचको प्रतिलिपि अधिकारसम्बन्धी मुद्दामा सार्वजनिक गरिएको एक खुला कागजातले मेटाका कर्मचारीहरूले उनीहरूको एआई मोडलले तालिम लिइरहेका वेबसाइटहरूमा पार्ने जोखिमबारे छलफल गरेको कुरा प्रत्यक्ष रूपमा उद्धृत गरेको छ। एक कर्मचारीले स्वीकार गरे कि \"हामी उनीहरूको कन्टेन्टबाट फाइदा उठाइरहेका छौं तर...\"",
-      "hot_since": "2026-12-25T11:45:28.361007+00:00"
     }
   ]
 }
