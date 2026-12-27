@@ -1,8 +1,5 @@
 {
   "seen": [
-    "c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086",
-    "0984068ac1884449b26887ff164d505d4d8dabe54ea0961fe7696f6582f70307",
-    "5ba4485942eec35040466dc23c9e0761841bf9ec71df9e78738a0f02adc58d18",
     "c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
     "40e1d6990d806c6e1c1deab5f68f1dc77abba3fbd357d6098d41e9900b3456c2",
     "27ce1697ffd873f2adb6cc7c3bd086f3171f688cf69ae50dcfc931667e2fe736",
@@ -4999,12 +4996,12 @@
     "c87baa1b2b483e2945a6241d9ec59bc4c0da60d2311a3fae6d3c34033ed6f5e2",
     "64b744cc563066e1f7740b49006f80ef008a6a346f2ea325d013a1a4c379e069",
     "4c466ba78e963e25a21de0ae51a380817659adbc8bd6e8356b1959f2d97fd291",
-    "fc81e83c9948289bf81d9a88a3a55bbc0eed4b8f7b97cba56ead9f33f18fd004"
+    "fc81e83c9948289bf81d9a88a3a55bbc0eed4b8f7b97cba56ead9f33f18fd004",
+    "285ee030316fc314e7f408ca60b5896c663c704fd7c11e374f131eb8851e78bf",
+    "27dd70087a0f9aac5f9f3672b01f1539a3b4011040fc2ed17a9c3d5dfabff3df",
+    "5f820c358d819b4a521460401aa96f91ff143d3a436b7b28c8fb9c974071ccbd"
   ],
   "titles": [
-    "Supreme Court orders govt to manage obsolete vehicles within six months",
-    "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack",
-    "Claude is refusing to do a ton of math now",
     "‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility",
     "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
     "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -5301,17 +5298,20 @@
     "Ceasefire without closure 20 years later",
     "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
     "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
-    "National Sports Council declares NOC general assembly illegal"
+    "National Sports Council declares NOC general assembly illegal",
+    "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
+    "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
+    "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 1,
-      "entertainment": 1,
-      "nepal": 1
+      "gaming": 2,
+      "entertainment": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 10
+    "calls": 11
   }
 }
