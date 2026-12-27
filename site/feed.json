@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T05:05:27.982256+00:00",
+  "updated": "2026-12-27T06:03:07.491147+00:00",
   "posts": [
+    {
+      "id": "fe4fc467940087448e4a6080fb8efbaf85aa7194eec5b1eaaad419b2ab58342a",
+      "created_at": "2026-12-27T06:03:07.491147+00:00",
+      "category": "science",
+      "headline": "AI Advancements Raise Concerns Over Internet Encryption Security",
+      "summary": "Artificial intelligence has made massive strides in cracking the encryption that currently keeps the internet secure. This development raises questions about whether our data will remain safe by 2027.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324925783.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fe4fc467940087448e4a6080fb8efbaf85aa7194eec5b1eaaad419b2ab58342a",
+      "headline_ne": "एआईको विकासले इन्टरनेट इन्क्रिप्सनको सुरक्षामाथि चिन्ता बढायो",
+      "summary_ne": "कृत्रिम बौद्धिकता (एआई) ले हाल इन्टरनेटलाई सुरक्षित राख्ने इन्क्रिप्सनलाई तोड्ने काममा ठूलो प्रगति गरेको छ। यो विकासले सन् २०२७ सम्ममा हाम्रो डाटा सुरक्षित रहनेछ कि छैन भन्ने प्रश्न उठाएको छ।",
+      "source_title": "AI vs encryption – will our data be safe in 2027?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6c47e315caf902856731d43c64122e0ee0e134d111e1608a83b60ad61c1e274f",
       "created_at": "2026-12-27T05:05:27.982256+00:00",
@@ -2439,22 +2455,6 @@
       "hot": false,
       "headline_ne": "चलचित्रको प्रचारदेखि 'अपूर्व' ब्लकबस्टरसम्म: जसरी बिंग क्रोस्बीको 'ह्वाइट क्रिष्टमस' ले पर्वहरूमा राज गर्‍यो",
       "summary_ne": "'ह्वाइट क्रिष्टमस' ले रेडियोका तरङ्गहरूमा छाउनु अघि नै, बिलबोर्डले इर्विङ बर्लिनको यो गीतको बारेमा 'भित्री कुरा कानुनफुसाफूसहित' समेटिरहेको थियो।"
-    },
-    {
-      "id": "2442d0ff86367977ef7195425bec043426954a3a19cb8987ea69f4f9c8645aed",
-      "created_at": "2026-12-25T05:05:30.332627+00:00",
-      "category": "gaming",
-      "headline": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-      "summary": "Leon Kennedy's past heroics posed a challenge for Capcom's team as it went to work on Resident Evil: Requiem.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/03/resident-evil-requiem-mods.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2442d0ff86367977ef7195425bec043426954a3a19cb8987ea69f4f9c8645aed",
-      "source_title": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "लियोन अब डराएको रेजिस्टेन्ट इभिलका फ्यानहरूले हेर्न चाहँदैनन् भन्ने क्याप्कोमको ठम्याइ थियो",
-      "summary_ne": "रेजिस्टेन्ट इभिलः रिक्वेममा काम गर्दा लियोन केनेडीको विगतको वीरतापूर्ण कार्यहरूले क्याप्कोमको टोलीका लागि एउटा चुनौती पेस गरेको थियो।"
     }
   ]
 }
