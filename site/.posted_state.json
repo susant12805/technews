@@ -1,6 +1,5 @@
 {
   "seen": [
-    "518236bf41d4c8dce2b098d8786aa9d5330269f70e9cb07e8356970d8f0a0c05",
     "5ce1959b2faf99549666d804bf9ea6108a0590395689c2f1ec269cd2ecfa10dd",
     "c4edf539eef4135c7c6a5272b594fcffb88c91daa99bfc43d74c65dc6a24a496",
     "0de2c98dca33153dacf9e9d4f1b6dde5964c533cddd42f061ee7abe444d042b5",
@@ -4999,10 +4998,10 @@
     "88fd2f4c96d75dcbb3b9b139a8c1ca4a5feaeb84df507332b17bd4ff8b282f07",
     "fdb1442a9156cc3b839cd35b52eb8eba2b615c4793a5a4981aa25fce8333a302",
     "4f677a488c5b7f96b2e400cc131823796136aacb421e4594452796a5246272e5",
-    "e44e03a2b7a2a82c24281088e8893f6e298ac8cdd53c35c416a03db4743879cc"
+    "e44e03a2b7a2a82c24281088e8893f6e298ac8cdd53c35c416a03db4743879cc",
+    "feac6f0f4d6c1a5298abe3f4b6f4d96212393d2917b66e89bc923c2124697a53"
   ],
   "titles": [
-    "Light rain and snowfall likely in Himalayan regions",
     "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
     "You Can’t Be Hyperbolic Enough About Clint Eastwood",
     "US AI regulations, from principles to (a lack of) actions",
@@ -5301,7 +5300,8 @@
     "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
     "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
     "Nepali women’s cricket team to play T20 series in Bhutan",
-    "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect"
+    "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect",
+    "Asia-Pacific ends 2026 on high cyber alert"
   ],
   "daily": {
     "2026-12-27": {
@@ -5311,11 +5311,12 @@
       "music": 4,
       "science": 2,
       "tech": 1,
-      "business": 3
+      "business": 3,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 154
+    "calls": 155
   }
 }
