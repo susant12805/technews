@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=dbe4279436a21d5155571f3a83fbe9f9f36e5b3377e8b647c704b69ba64d39ee",
       "source_title": "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "भिन्डिक्टस: डिफाइङ फेटका विकासकर्ताहरू सुन्दर पात्रहरूप्रतिको पश्चिमी देशका खेलाडीहरूको प्रेम देखेर छक्क",
+      "summary_ne": "नयाँ एआरपीजी (ARPG) खेल जनवरीमा खुला बिटामा जाँदैछ र यसलाई विश्वव्यापी रूपमा आकर्षक बनाउनका लागि अनुकूलित गरिएको छ।"
     },
     {
       "id": "5405070079497351150390a212d04eabf5c54238ad30f786f1f998bcbf4d8239",
@@ -1051,8 +1053,9 @@
       "headline_ne": "लाना डेल रे ले क्रिसमस सन्देशमा नयाँ ब्यालाड प्रस्तुत गरिन्",
       "summary_ne": "लाना डेल रेले आफ्ना प्रशंसकहरूका लागि एक नयाँ र अपारित ब्यालाडसहितको क्रिसमस सन्देश साझा गरेकी छिन्। उनले नयाँ वर्षको इभमा थप कुराहरू आउने बताएकी छिन्।",
       "source_title": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-27T19:40:31.622384+00:00"
     },
     {
       "id": "5f820c358d819b4a521460401aa96f91ff143d3a436b7b28c8fb9c974071ccbd",
