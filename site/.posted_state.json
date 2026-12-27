@@ -1,7 +1,5 @@
 {
   "seen": [
-    "eefcbb09ee96e493053f5c63d1be83e50ad5865c63d007b64f9179c9345f5670",
-    "f04654a23bfb3ae9b37013d503ff2aa85019ecefbbec017949144e68576ca502",
     "c88b16ea3d64c5200db0bd9b824955ec4028796dedcd8e174aa475c43516b4b5",
     "81e805207dcd7f28106ffab92f810a208873a5298adb9e5815c2dd62dbc70816",
     "bc3bf5a1314c5c7edd6885861412c576924a8bf437d3c820b6b9504dc9e02b8b",
@@ -4999,11 +4997,11 @@
     "7a33fa1f0d31b7bfc38923f0091e5dc05bd589cdcb82dda3751de72ac9b6ea4e",
     "2b3f9999269a36339705e05dee168c5b3c72607e04138ffdbf02faefcbd7738e",
     "f6fbde6cfab8c28cc9b01a2c0a88b0dba83aeea0953edd7fd6fc23eedbf44b81",
-    "25006756bd941b6bb3e9dd70bcf2da5bd997422e17a5cb5487c5277e3fd9cbf7"
+    "25006756bd941b6bb3e9dd70bcf2da5bd997422e17a5cb5487c5277e3fd9cbf7",
+    "19768504e24f57c8a0ea8e9aa069f0149115444454c7e3be58791b9ce7cff06a",
+    "7ce3da43657fadf965b807c0c5b9d7f31d6069e3353685ade7b43e8293585f57"
   ],
   "titles": [
-    "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
-    "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
     "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
     "The 'Zelda' Movie Could Finally Settle a 20-Year-Old Debate About Twilight Princess",
     "Korala records Rs. 42B imports,  collects Rs. 18.10B revenue",
@@ -5301,13 +5299,15 @@
     "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors",
     "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
     "Rail passengers urged not to travel as 'extremely busy' services expected",
-    "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs"
+    "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
+    "Lamabagar crash ends veteran helicopter pilot Bimal Sapkota’s flying career",
+    "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 13,
+      "gaming": 14,
       "entertainment": 13,
-      "nepal": 13,
+      "nepal": 14,
       "music": 4,
       "science": 2,
       "tech": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 130
+    "calls": 131
   }
 }
