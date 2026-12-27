@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c4edf539eef4135c7c6a5272b594fcffb88c91daa99bfc43d74c65dc6a24a496",
     "0de2c98dca33153dacf9e9d4f1b6dde5964c533cddd42f061ee7abe444d042b5",
     "7451f5f70b4950a54bcd9944711de41ad3f91a5b1caac4a3708190d3311b89d1",
     "977a6aca51c18642386b655d518d8d847614798acd3f551fe578575812489992",
@@ -4999,10 +4998,10 @@
     "4f677a488c5b7f96b2e400cc131823796136aacb421e4594452796a5246272e5",
     "e44e03a2b7a2a82c24281088e8893f6e298ac8cdd53c35c416a03db4743879cc",
     "feac6f0f4d6c1a5298abe3f4b6f4d96212393d2917b66e89bc923c2124697a53",
-    "d57ee52324591aeddc376221105777b3ebf066d6216173b3a750be141be025f3"
+    "d57ee52324591aeddc376221105777b3ebf066d6216173b3a750be141be025f3",
+    "5d0251d6d6cade9323e7c47a437ec5cc4c690d34b495039cf5155313bdc612d3"
   ],
   "titles": [
-    "You Can’t Be Hyperbolic Enough About Clint Eastwood",
     "US AI regulations, from principles to (a lack of) actions",
     "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
     "PM Shah extends greetings on Yamari Punhi and Jyapu Diwas",
@@ -5301,7 +5300,8 @@
     "Nepali women’s cricket team to play T20 series in Bhutan",
     "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect",
     "Asia-Pacific ends 2026 on high cyber alert",
-    "Historic Paris BHV department store closes after 170 years"
+    "Historic Paris BHV department store closes after 170 years",
+    "Record rush to court before no-fault evictions ended"
   ],
   "daily": {
     "2026-12-27": {
@@ -5311,12 +5311,12 @@
       "music": 4,
       "science": 2,
       "tech": 1,
-      "business": 4,
+      "business": 5,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 155
+    "calls": 156
   }
 }
