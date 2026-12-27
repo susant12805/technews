@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T12:15:31.300554+00:00",
+  "updated": "2026-12-27T12:35:29.799585+00:00",
   "posts": [
+    {
+      "id": "b2cbeeb5260c2054f2410879da96a72ef8b05334070c3bd01836339e93e5abb9",
+      "created_at": "2026-12-27T12:35:29.799585+00:00",
+      "category": "music",
+      "headline": "Frank Ocean Releases Belated Christmas Song Featuring Taylor Russell",
+      "summary": "Frank Ocean has shared a belated Christmas song featuring actress Taylor Russell. A representative for Ocean confirmed to Rolling Stone that Russell is the person heard on the track.",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2025/04/frank-ocean-classical-covers.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b2cbeeb5260c2054f2410879da96a72ef8b05334070c3bd01836339e93e5abb9",
+      "headline_ne": "फ्रेङ्क ओसियनले टेलर रसेलको फिचरिङमा ढिलो गरी सार्वजनिक गरे क्रिसमस गीत",
+      "summary_ne": "फ्रेङ्क ओसियनले अभिनेत्री टेलर रसेलको स्वर रहेको एक क्रिसमस गीत ढिलो गरी सार्वजनिक गरेका छन्। ओसियनका एक प्रतिनिधीले रोलिङ स्टोनलाई गीतमा सुनिएकी व्यक्ति रसेल नै भएको पुष्टि गरेका छन्।",
+      "source_title": "Frank Ocean Shares a Belated Christmas Song With Taylor Russell",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a44838ebcb7c1cbf0d21cd38154a88b14875565b0b6f3d09bf44b9ee3bd6f498",
       "created_at": "2026-12-27T12:15:31.300554+00:00",
@@ -2433,22 +2449,6 @@
       "headline_ne": "इन्स्टाग्राम प्रमुख आडम मोसेरीले नेग्रोनी रेसिपी साझा गरे",
       "summary_ne": "मेटाका इन्स्टाग्राम प्रमुख आडम मोसेरीले आफ्नो इन्स्टाग्राम स्टोरीजमा एक विशेष नेग्रोनी ककटेलको रेसिपी साझा गरेका छन्। साथीहरूसँग मिलेर तयार पारिएको यो महँगो पेय पदार्थ निकै राम्रो रहेको बताइएको छ।",
       "source_title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "5f86b03d24cce012ed111f5736c0ce1f56c78ab840b4132ebf10784f506c67c2",
-      "created_at": "2026-12-25T12:30:38.596939+00:00",
-      "category": "gaming",
-      "headline": "Star Trek: Legacy May Never Happen, Says Showrunner Terry Matalas",
-      "summary": "Star Trek: Picard showrunner Terry Matalas has admitted that the undeveloped Star Trek: Legacy series may have missed its window. He stated that the potential series may never happen following the death of actor Patrick Stewart.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22836091/picard_season_2_evil_picard.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5f86b03d24cce012ed111f5736c0ce1f56c78ab840b4132ebf10784f506c67c2",
-      "headline_ne": "स्टार ट्रेक: लिगेसी श्रृंखला अब नबन्ने सम्भावना रहेको सोर रनर टेरी माटालासले बताए",
-      "summary_ne": "स्टार ट्रेक: पिकार्डका सोर रनर टेरी माटालासले अविकसित स्टार ट्रेक: लिगेसी श्रृंखलाले आफ्नो अवसर गुमाएको हुन सक्ने स्वीकार गरेका छन्। अभिनेता प्याट्रिक स्टुअर्टको निधनपछि सम्भावित यो श्रृंखला अब कहिल्यै नबन्न सक्ने उनले बताएका छन्।",
-      "source_title": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
       "trend": 0,
       "hot": false
     }

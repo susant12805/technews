@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c0a2cd7ef1ec2bad68abf41723192307d5e092a15a144e57a179a30d3acb4ffc",
     "370ac90cd47f520cd829bde10daccb6230c2e01b2533a9ca7753ae852b12d069",
     "4f9b28b0b20d99532c0a452f8018ea03bb4adcd781a7b96800fdf778853da35c",
     "8be501fd8bca355b7228e97ddef8d65afe53266655d241da39cf8abd38b7c497",
@@ -4999,10 +4998,10 @@
     "16c69fb19510dfec693172fda8400f43d54b2d31a8d090475698916b0f1ae2a5",
     "fc0bff13b406a327f7b20cb6f4047afaf8d78412b70e93ad0a3c7cd556f999f8",
     "a44838ebcb7c1cbf0d21cd38154a88b14875565b0b6f3d09bf44b9ee3bd6f498",
-    "e215725bd8437c820dcb1c4d96911b6b5a3cbaed0af0176f3253c8790db59d39"
+    "e215725bd8437c820dcb1c4d96911b6b5a3cbaed0af0176f3253c8790db59d39",
+    "b2cbeeb5260c2054f2410879da96a72ef8b05334070c3bd01836339e93e5abb9"
   ],
   "titles": [
-    "Foreign eyes on Nepal’s airports again",
     "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
     "Panteón Rococó Temporarily Bids Farewell to the Stage: ‘It’s Time to Enjoy What We’ve Harvested & Embrace What’s to Come’",
     "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
@@ -5301,19 +5300,20 @@
     "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later",
     "Minister Timilsina pledges to improve telecom and internet services in Doti",
     "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
-    "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation"
+    "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+    "Frank Ocean Shares a Belated Christmas Song With Taylor Russell"
   ],
   "daily": {
     "2026-12-27": {
       "gaming": 12,
       "entertainment": 12,
       "nepal": 12,
-      "music": 3,
+      "music": 4,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 113
+    "calls": 114
   }
 }
