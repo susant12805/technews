@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-27T20:40:31.200976+00:00",
+  "updated": "2026-12-27T20:55:24.557431+00:00",
   "posts": [
+    {
+      "id": "6a59b3368ef158a7af5a8cdc8b2b64527268580290a075b0f9300d836f627a86",
+      "created_at": "2026-12-27T20:55:24.557431+00:00",
+      "category": "music",
+      "headline": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+      "summary": "It wouldn’t be Christmas without it.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6a59b3368ef158a7af5a8cdc8b2b64527268580290a075b0f9300d836f627a86",
+      "source_title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dea8052a8eaaff8953739ff9eb210a6d0878843e2e505d89e8cbf9b8a1f98494",
       "created_at": "2026-12-27T20:40:31.200976+00:00",
@@ -2432,22 +2446,6 @@
       "headline_ne": "उडान रद्द भएपछि प्रधानमन्त्री बालेनले चितवनसम्म आफैँ गाडी चलाएर गए",
       "summary_ne": "खराब मौसमका कारण पूर्व निर्धारित उडान रद्द भएपछि प्रधानमन्त्री बालेन्द्र शाह (बालेन) शुक्रबार सडक मार्गबाट चितवनतर्फ प्रस्थान गर्नुभएको छ। शाहले कुनै पनि विशिष्ट व्यक्तिको जस्तो लामो लावालस्कर र सुरक्षा escort विना नै हेटौँडा हुँदै आफ्नै गाडी आफैँ चलाएर जानुभएको छ।",
       "source_title": "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "321ca48d3855110e186418bb29a57835623646a42585d7d38e11b13004dcec7d",
-      "created_at": "2026-12-26T00:00:52.378279+00:00",
-      "category": "gaming",
-      "headline": "Keanu Reeves to Star in Animated John Wick Prequel",
-      "summary": "Keanu Reeves is officially returning to the John Wick franchise for an animated prequel movie led by creator Chad Stahelski. Additionally, a fifth installment of the main live-action film series is currently in development.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16282061/fin04_jw3_1sht_johnwick_vf.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=321ca48d3855110e186418bb29a57835623646a42585d7d38e11b13004dcec7d",
-      "headline_ne": "कियानु रिभ्स एनिमेटेड जोन विक प्रिक्वेलमा अभिनय गर्ने",
-      "summary_ne": "कियानु रिभ्स निर्माता चाड स्टेहाल्स्कीको एनिमेटेड जोन विक प्रिक्वेल चलचित्रमा आधिकारिक रूपमा फर्कने भएका छन्। यसका साथै, मुख्य शृङ्खलाको पाँचौं भाग पनि विकासको चरणमा रहेको छ।",
-      "source_title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
       "trend": 0,
       "hot": false
     }
