@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-27T17:30:42.076812+00:00",
+  "updated": "2026-12-27T17:35:27.982458+00:00",
   "posts": [
+    {
+      "id": "d57ee52324591aeddc376221105777b3ebf066d6216173b3a750be141be025f3",
+      "created_at": "2026-12-27T17:35:27.982458+00:00",
+      "category": "business",
+      "headline": "Historic Paris BHV department store closes after 170 years",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d57ee52324591aeddc376221105777b3ebf066d6216173b3a750be141be025f3",
+      "source_title": "Historic Paris BHV department store closes after 170 years",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-27T17:35:27.982458+00:00"
+    },
     {
       "id": "feac6f0f4d6c1a5298abe3f4b6f4d96212393d2917b66e89bc923c2124697a53",
       "created_at": "2026-12-27T17:30:42.076812+00:00",
@@ -2438,22 +2453,6 @@
       "hot": false,
       "headline_ne": "ग्यारी लार्नसनका १० उत्कृष्ट 'द फार साइड' कमिक्स, क्रमबद्ध रूपमा",
       "summary_ne": "ग्यारी लार्नसनको कमिक स्ट्रिप 'द फार साइड' सबैभन्दा राम्रो तब हुन्थ्यो जब यो अति नै हास्यप्रद हुन्छ। त्यसैले यी उनका १० उत्कृष्ट कमिक्स हुन्।"
-    },
-    {
-      "id": "c5f296f3d87bef297a222f35d3c1ced75a665cfee97538354c809533a9120a03",
-      "created_at": "2026-12-25T18:15:34.963776+00:00",
-      "category": "nepal",
-      "headline": "Minister Dr Timilsina directs to immediately address telecom-related problems",
-      "summary": "Karnali, Dec 25: Minister for Information and Communications, Dr Bikram Timilsina, has directed the bodies concerned to...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/90219",
-      "image": "https://risingnepaldaily.com/storage/media/114093/Untitled-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c5f296f3d87bef297a222f35d3c1ced75a665cfee97538354c809533a9120a03",
-      "source_title": "Minister Dr Timilsina directs to immediately address telecom-related problems",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "मन्त्री डा. तिमिल्सिनाद्वारा दूरसञ्चारसम्बन्धी समस्या तत्काल समाधान गर्न निर्देशन",
-      "summary_ne": "कर्णाली, मङ्सिर २५: सूचना तथा सञ्चारमन्त्री डा. बिक्रम तिमिल्सिनाail सम्बन्धित निकायहरूलाई तत्काल निर्देशन दिनुभएको छ..."
     }
   ]
 }
