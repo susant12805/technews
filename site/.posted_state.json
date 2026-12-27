@@ -1,9 +1,5 @@
 {
   "seen": [
-    "ae31bd9b52c3cd1ef27dc47f20ab91f795ef96d5ef3e88e448e9e576cb37543e",
-    "bad0ce466bcbf0b2d3760f581005003df0e6aacb45a49da40bef49f1493c4905",
-    "e5ae2d595b61bb75eb9f813ef4123e8e6b206f66392601db8e839ca70a4af73c",
-    "61a612824cf4a5bd4493619e8f028ed7e9afe12da1f347675b3c1f55ad0207c3",
     "42178880909558a94c7f4619341556649e6d789cd64bfd48105947212ac45b82",
     "04c951c12ee1011a591d5a01a9f8bb48046a49ba5abd93adc7d20bcf73f23a07",
     "6f24d683dcb6e5580bfa99fe4b3b07199ea781967185b4f538ad6a139455ce67",
@@ -4999,12 +4995,13 @@
     "706bde41d5245a7bd58fff58441caa49f6d39aee639081c462af5d968623170e",
     "4ae35ab878dd04ee0dc0b9ec4670fecb09e500e46590d01cdec9f38c405d1054",
     "66b748ac6285d674a6204e76a808881e917b7a02eaaa61e62f2ef1d92cdfa2de",
-    "64a214ff7933ded094757d14387bb7e7bf04298a8051b7c622d79b38930d40a9"
+    "64a214ff7933ded094757d14387bb7e7bf04298a8051b7c622d79b38930d40a9",
+    "eaf31e2c0ed9ae0c14951f5011319f09fe2be8ab6eef52135fffc334a6113434",
+    "4d64ae24bf720f769158d43bfa07970eb6dc19cb8635af6f91538a29f78fd825",
+    "27888bf302570c9c8665b766017926bd6aa166a199af8d30e55d8aeea5b5520e",
+    "57531b08a8d0c9a01ce9aa5d870979de56b535bb40dee326b59f37068c11e1a1"
   ],
   "titles": [
-    "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "US-China trade truce extended by six months, Bessent says",
-    "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
     "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
     "Newar community celebrating Yomari Punhi today",
     "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
@@ -5301,19 +5298,22 @@
     "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
     "Simrik Air releases names of four killed in Dolakha crash",
     "Rare The Hobbit book found in Oxfam sells for £5,200",
-    "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix"
+    "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
+    "Single ward in Myagdi sells oranges worth over Rs 2 million",
+    "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
+    "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 9,
-      "entertainment": 9,
-      "nepal": 9,
+      "gaming": 10,
+      "entertainment": 10,
+      "nepal": 10,
       "music": 3,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 90
+    "calls": 91
   }
 }
