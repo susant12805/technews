@@ -1,6 +1,5 @@
 {
   "seen": [
-    "9e9c68703fc85046073fbdd19028cc30f89603728bceab923649635f6c8de983",
     "eefcbb09ee96e493053f5c63d1be83e50ad5865c63d007b64f9179c9345f5670",
     "f04654a23bfb3ae9b37013d503ff2aa85019ecefbbec017949144e68576ca502",
     "c88b16ea3d64c5200db0bd9b824955ec4028796dedcd8e174aa475c43516b4b5",
@@ -4999,10 +4998,10 @@
     "4f9abf6e8bb80f7aff9f79e5dad39f31e2fd1a81ace69f266c370bdfbb213dfd",
     "7a33fa1f0d31b7bfc38923f0091e5dc05bd589cdcb82dda3751de72ac9b6ea4e",
     "2b3f9999269a36339705e05dee168c5b3c72607e04138ffdbf02faefcbd7738e",
-    "f6fbde6cfab8c28cc9b01a2c0a88b0dba83aeea0953edd7fd6fc23eedbf44b81"
+    "f6fbde6cfab8c28cc9b01a2c0a88b0dba83aeea0953edd7fd6fc23eedbf44b81",
+    "25006756bd941b6bb3e9dd70bcf2da5bd997422e17a5cb5487c5277e3fd9cbf7"
   ],
   "titles": [
-    "NRB announces foreign currency exchange rates for today",
     "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
     "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
     "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
@@ -5301,12 +5300,13 @@
     "Madhesh CM Yadav secures vote of confidence",
     "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors",
     "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "Rail passengers urged not to travel as 'extremely busy' services expected"
+    "Rail passengers urged not to travel as 'extremely busy' services expected",
+    "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs"
   ],
   "daily": {
     "2026-12-27": {
       "gaming": 13,
-      "entertainment": 12,
+      "entertainment": 13,
       "nepal": 13,
       "music": 4,
       "science": 2,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 127
+    "calls": 128
   }
 }
