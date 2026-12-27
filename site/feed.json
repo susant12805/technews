@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T08:00:49.916320+00:00",
+  "updated": "2026-12-27T08:15:37.807319+00:00",
   "posts": [
+    {
+      "id": "b5cb0f09c6089aa799a9cee4d9c43f5b2cce98bfd0657d6857f30ad7860fffc3",
+      "created_at": "2026-12-27T08:15:37.807319+00:00",
+      "category": "music",
+      "headline": "Meek Mill Releases DJ Akademiks Diss Track 'AK47'",
+      "summary": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b5cb0f09c6089aa799a9cee4d9c43f5b2cce98bfd0657d6857f30ad7860fffc3",
+      "headline_ne": "मीक मिलले डीजे एकेडेमिक्सविरुद्धको डिस ट्र्याक 'AK47' सार्वजनिक गरे",
+      "summary_ne": "फिलाडेल्फियाका रपर मीक मिलले डीजे एकेडेमिक्सलाई लक्षित गर्दै 'AK47' नामक नयाँ गीत सार्वजनिक गरेका छन्। तीन महिनाअघि दुईबीचको तिक्तता पुनः सतहमा आएपछि किड आर्टको निर्देशनमा बनेको संगीत भिडियोसहित यो गीत ल्याइएको हो।",
+      "source_title": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "90ef3c92a0bc204b700074e623c530e1a7086deb1ad299edaef1eac858a1062e",
       "created_at": "2026-12-27T08:00:49.916320+00:00",
@@ -2439,22 +2455,6 @@
       "hot_since": "2026-12-25T08:40:30.942143+00:00",
       "headline_ne": "নাইजेरियाका पूर्वकप्तान अहमद मुसा नेपाल फुटबल लिग खेल्ने",
       "summary_ne": "काठमाडौँ: नाइजेरियाली राष्ट्रिय टोलीका पूर्वकप्तान अहमद मुसा नेपाल फुटबल लिग (एनएफएल) खेल्न नेपाल आउने भएका छन्। वीरगन्ज स्टार्स फुटबल क्लबले इङ्लिस प्रिमियर लिगसमेत खेलेका ३४ वर्षीय नाइजेरियाली फरवार्डलाई अनुबन्ध गरेको छ। क्लबका कार्यकारी..."
-    },
-    {
-      "id": "9eccbfb9a166465cf337b882686e86c3d8deb57c28df837c57acb75e2bbde2b8",
-      "created_at": "2026-12-25T08:00:54.938809+00:00",
-      "category": "gaming",
-      "headline": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-      "summary": "Hello and Merry Christmas, and welcome to a special edition of our regular feature where we say a bit about the games we've been playing! This time, though, we're marking the holidays with something a bit different. With a bit of time off to relax and unwind, we thought we'd…",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-      "image": "https://assetsio.gnwcdn.com/ocarina-of-time-remake-5.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9eccbfb9a166465cf337b882686e86c3d8deb57c28df837c57acb75e2bbde2b8",
-      "source_title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "यस चाडपर्वमा हामी के खेल्दैछौं - \"यो बेवास्ता गर्न सकέ नति त रोचक छ\"",
-      "summary_ne": "नमस्कार र क्रिस्मसको शुभकामना, हामीले खेल्दै आएका खेलहरूका बारेमा कुरा गर्ने नियमित स्तम्भको विशेष संस्करणमा स्वागत छ! यद्यपि, यस पटक हामी छुट्टีलाई केही फरक तरिकाले मनाउँदैछौं। आराम गर्ने र तनावमुक्त हुने केही फुर्सदको समय, हामीले सोच्यौं कि..."
     }
   ]
 }

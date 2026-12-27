@@ -1,7 +1,5 @@
 {
   "seen": [
-    "961a12e78c928b67e3bc549eddcc801494da30a09dca0e6169628cfd7fe3f521",
-    "66e506b220d6bfb9a4edf2a0600c0634e12db70ca818bdc35df9d84fc65a9fd6",
     "5528362d628fabaa1464fa55b0bef57cebcb6792c250951d2cdd58b8231cb29e",
     "05a218cdf039c98e73f63c936fe7574caff0c37b1606674cd36680f43853cdd4",
     "269aab2268cd9875f96711eb3a18ddcfac757e3df28378ab59a8a0f4dba1f335",
@@ -4999,10 +4997,11 @@
     "defa85b12c24d7e7e0ad4a7877de2ec80f89f9da520c1996636da5277ec2075c",
     "6b90e16685bd66a6fc61a4c2bf63d756f9655e9aae3c5035565b6796de95413e",
     "2c7076e17a15ba97bb64d2bedaa7a26221716b2d95ca1760638a8796822428ae",
-    "90ef3c92a0bc204b700074e623c530e1a7086deb1ad299edaef1eac858a1062e"
+    "90ef3c92a0bc204b700074e623c530e1a7086deb1ad299edaef1eac858a1062e",
+    "138b13630866e9ae7a23980a7949b09a10106adb7194702cd700546e1184b832",
+    "b5cb0f09c6089aa799a9cee4d9c43f5b2cce98bfd0657d6857f30ad7860fffc3"
   ],
   "titles": [
-    "Show HN: Tracking HN sentiment on AI labs and their models",
     "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
     "15 Ordinances presented in HoR",
     "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
@@ -5301,19 +5300,20 @@
     "Three bodies recovered in Simrik Air helicopter crash",
     "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
     "Marvel is Officially Rebooting The Hulk in 2027",
-    "John Scalzi chooses his favourite science-fiction novel"
+    "John Scalzi chooses his favourite science-fiction novel",
+    "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’"
   ],
   "daily": {
     "2026-12-27": {
       "gaming": 8,
       "entertainment": 8,
       "nepal": 8,
-      "music": 2,
+      "music": 3,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 77
+    "calls": 78
   }
 }
