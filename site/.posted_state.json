@@ -1,6 +1,5 @@
 {
   "seen": [
-    "176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
     "b1958cec90ed775669acab4494141a4c45aeaa08c7fc2efb85f64cbe2b15897d",
     "ef5f689388072b62771d3abda5bcde09864bd93895b853647d17ddca256dac26",
     "df6ebe13072f3d78a443a4451e0f766735b29c95fbe3ed244cb126d4c19db233",
@@ -4999,10 +4998,10 @@
     "fbf487ca50382b881f31981995d7f582cb5161e9c168b3620ef9693d1e7132a0",
     "5405070079497351150390a212d04eabf5c54238ad30f786f1f998bcbf4d8239",
     "dbe4279436a21d5155571f3a83fbe9f9f36e5b3377e8b647c704b69ba64d39ee",
-    "c3245b98c385566d7d324b710dd798c2552e506b7a2ca077f2e17f445c8083ee"
+    "c3245b98c385566d7d324b710dd798c2552e506b7a2ca077f2e17f445c8083ee",
+    "5677e413727ce4aacd08270a259fbd7f3325204f0a05ac5c01d02e8eabccfe88"
   ],
   "titles": [
-    "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
     "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
     "Clint Eastwood’s Cause Of Death Confirmed",
     "Four-party alliance agrees to form Madhesh govt under JSP’s Saroj Yadav",
@@ -5301,7 +5300,8 @@
     "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
     "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
     "Home Minister Gurung receives update on security situation in Gandaki",
-    "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters"
+    "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
+    "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
   ],
   "daily": {
     "2026-12-27": {
@@ -5312,11 +5312,11 @@
       "science": 2,
       "tech": 3,
       "business": 5,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 171
+    "calls": 172
   }
 }

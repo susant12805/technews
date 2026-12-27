@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T19:25:31.254014+00:00",
+  "updated": "2026-12-27T19:35:29.390496+00:00",
   "posts": [
+    {
+      "id": "5677e413727ce4aacd08270a259fbd7f3325204f0a05ac5c01d02e8eabccfe88",
+      "created_at": "2026-12-27T19:35:29.390496+00:00",
+      "category": "ai",
+      "headline": "Google Adding Guardrails to Prevent Gemini From Weakening Cryptography",
+      "summary": "Google is implementing new safety guardrails for its Gemini AI model. The move aims to prevent the AI from weakening cryptography.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5677e413727ce4aacd08270a259fbd7f3325204f0a05ac5c01d02e8eabccfe88",
+      "headline_ne": "क्रिप्टोग्राफी कमजोर हुन नदिन जेमिनीमा गार्डरेल थप्दै गुगल",
+      "summary_ne": "गुगलले आफ्नो जेमिनी एआई मोडलका लागि नयाँ सुरक्षा गार्डरेलहरू लागू गर्दैछ। यस कदमको उद्देश्य एआईलाई क्रिप्टोग्राफी कमजोर पार्नबाट रोक्नु हो।",
+      "source_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dbe4279436a21d5155571f3a83fbe9f9f36e5b3377e8b647c704b69ba64d39ee",
       "created_at": "2026-12-27T19:25:31.254014+00:00",
@@ -2428,22 +2444,6 @@
       "hot": false,
       "headline_ne": "अनलाइन ठगीको शङ्कामा ४१ जना चिनियाँ र मलेशियन नागरिक पक्राउ",
       "summary_ne": "काठमाडौं: अनलाइन ठगीमा संलग्न रहेको शङ्काका आधारमा प्रहरीले काठमाडौंको तारकेश्वर नगरपालिकास्थित एक होटलबाट ४१ जना चिनियाँ र मलेशियन नागरिकलाई पक्राउ गरेको छ। काठमाडौं उपत्यका अपराध अनुसन्धान कार्यालयबाट खटिएको टोलीले शुक्रबार दिउँसो उक्त होटलमा छापा मारेको थियो र..."
-    },
-    {
-      "id": "78dafdebf3e3fd16b1dae60ab110f07553cc4f13f764a0b5827d4244b58a62ba",
-      "created_at": "2026-12-25T21:50:30.451443+00:00",
-      "category": "gaming",
-      "headline": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
-      "summary": "Interstellar, Christopher Nolan's sci-fi space epic, is getting an official Lego set, thanks to the fan-fueled Lego Ideas program.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/christopher-nolan-interstellar-lego-set-ideas-build/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/2433440/interstellar.0.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=78dafdebf3e3fd16b1dae60ab110f07553cc4f13f764a0b5827d4244b58a62ba",
-      "source_title": "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "क्रिस्टोफर नोलनको २०१४ को आधुनिक साइन्स-फिक्सन क्लासिक फिल्मको अनपेक्षित नयाँ संस्करण आउँदै",
-      "summary_ne": "फ्यानहरूको सहयोगमा सञ्चालित लेगो आइडियाज कार्यक्रमअन्तर्गत क्रिस्टोफर नोलनको अन्तरिक्षसम्बन्धी साइन्स-फिक्सन महाकाव्य फिल्म 'इन्टरस्टेलर' को आधिकारिक लेगो सेट बन्ने भएको छ।"
     }
   ]
 }
