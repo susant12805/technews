@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T19:35:29.390496+00:00",
+  "updated": "2026-12-27T20:10:32.279222+00:00",
   "posts": [
+    {
+      "id": "cb81a349a83ec4b03dc92416e556539013ccc1b91d3b0545d70442bd7fa2428d",
+      "created_at": "2026-12-27T20:10:32.279222+00:00",
+      "category": "music",
+      "headline": "Bing Crosby Reaches No. 1 on Billboard 200 With Holiday Album",
+      "summary": "Bing Crosby has topped the Billboard 200 chart for the first time since 1958 with 'Ultimate Christmas'. Additionally, a record eight holiday albums have secured spots in the top 10.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cb81a349a83ec4b03dc92416e556539013ccc1b91d3b0545d70442bd7fa2428d",
+      "headline_ne": "बिंग क्रोस्बीले 'अल्मेट क्रिष्टमस' मार्फत पहिलो पटक बिलबोर्ड २०० को शीर्ष स्थानमा",
+      "summary_ne": "बिंग क्रोस्बी सन् १९५८ यता पहिलो पटक 'अल्मेट क्रिष्टमस' मार्फत बिलबोर्ड २०० चार्टको शीर्ष स्थानमा पुगेका छन्। यसैबीच, शीर्ष १० मा कीर्तिमानी आठ वटा हलिडे एल्बमहरू समावेश भएका छन्।",
+      "source_title": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5677e413727ce4aacd08270a259fbd7f3325204f0a05ac5c01d02e8eabccfe88",
       "created_at": "2026-12-27T19:35:29.390496+00:00",
@@ -2434,22 +2450,6 @@
       "headline_ne": "सन् २०२६ मा 'पिस-क्विटिङ' ट्रेन्डको वर्ष बन्यो",
       "summary_ne": "रेज-क्विटिङलाई बिर्सनुहोस्— विकासले सुरक्षालाई उछिनेको डरका कारण एआई शोधकर्ताहरूले 'पिस-क्विटिङ' गरिरहेका छन्। यसले नियमनका लागि बढ्दो दबाबलाई मलजल गरेको छ, जसले सन् २०२७ र त्यसभन्दा पछाडिको सुपरइन्टेलिजेन्सको दौडलाई पुनर्संरचना गर्न सक्छ।",
       "hot_since": "2026-12-26T02:00:40.617097+00:00"
-    },
-    {
-      "id": "1f29bb8aea87197426550d6305ad9712561ed5af54b0f6255c18fb785b28c24e",
-      "created_at": "2026-12-25T21:50:30.471552+00:00",
-      "category": "nepal",
-      "headline": "Police arrest 41 Chinese and Malaysian nationals over suspected online fraud",
-      "summary": "KATHMANDU: Police have arrested 41 Chinese and Malaysian nationals from a hotel in Tarkeshwar Municipality of Kathmandu on suspicion of involvement in online fraud. A team from the Kathmandu Valley Crime Investigation Office conducted a raid at the hotel on Friday afternoon and…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/25/580982/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/04/pakrau-arrest-3-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1f29bb8aea87197426550d6305ad9712561ed5af54b0f6255c18fb785b28c24e",
-      "source_title": "Police arrest 41 Chinese and Malaysian nationals over suspected online fraud",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अनलाइन ठगीको शङ्कामा ४१ जना चिनियाँ र मलेशियन नागरिक पक्राउ",
-      "summary_ne": "काठमाडौं: अनलाइन ठगीमा संलग्न रहेको शङ्काका आधारमा प्रहरीले काठमाडौंको तारकेश्वर नगरपालिकास्थित एक होटलबाट ४१ जना चिनियाँ र मलेशियन नागरिकलाई पक्राउ गरेको छ। काठमाडौं उपत्यका अपराध अनुसन्धान कार्यालयबाट खटिएको टोलीले शुक्रबार दिउँसो उक्त होटलमा छापा मारेको थियो र..."
     }
   ]
 }
