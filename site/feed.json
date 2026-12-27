@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T00:15:53.976318+00:00",
+  "updated": "2026-12-27T00:20:33.483069+00:00",
   "posts": [
+    {
+      "id": "91f1aa821ef6c0fa38075d75edf40380543d7e1c3edfe49b4c89a4c3aed8c159",
+      "created_at": "2026-12-27T00:20:33.483069+00:00",
+      "category": "music",
+      "headline": "Lana Del Rey Teases New Ballad in Christmas Message",
+      "summary": "Lana Del Rey shared a Christmas message for her fans featuring an unreleased ballad. She also stated that there is more to come on New Year's Eve.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=91f1aa821ef6c0fa38075d75edf40380543d7e1c3edfe49b4c89a4c3aed8c159",
+      "headline_ne": "लाना डेल रे ले क्रिसमस सन्देशमा नयाँ ब्यालाड प्रस्तुत गरिन्",
+      "summary_ne": "लाना डेल रेले आफ्ना प्रशंसकहरूका लागि एक नयाँ र अपारित ब्यालाडसहितको क्रिसमस सन्देश साझा गरेकी छिन्। उनले नयाँ वर्षको इभमा थप कुराहरू आउने बताएकी छिन्।",
+      "source_title": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5f820c358d819b4a521460401aa96f91ff143d3a436b7b28c8fb9c974071ccbd",
       "created_at": "2026-12-27T00:15:53.976318+00:00",
@@ -2429,23 +2445,6 @@
       "hot": false,
       "headline_ne": "नेपालमा आंशिक बदली, केही स्थानमा हुस्सु र हिमपातको सम्भावना",
       "summary_ne": "काठमाडौँ: नेपालमा अहिले पश्चिमी न्यून चापीय प्रणालीको आंशिक प्रभाव रहेको छ, जसले गर्दा देशका केही भागमा आंशिक बदली रहनुका साथै वर्षा र हिमपातको सम्भावना रहेको छ। जल तथा मौसम विज्ञान विभाग, मौसम पूर्वानुमान महाशाखाका अनुसार..."
-    },
-    {
-      "id": "f42f596e7fdaf58c1e5fa3858c4059f38d2eaa6ed7692b4fe8778768d5f72707",
-      "created_at": "2026-12-25T01:25:29.658412+00:00",
-      "category": "entertainment",
-      "headline": "New Harry Potter Trio Discusses Taking On Iconic Roles",
-      "summary": "Dominic McLaughlin (Harry Potter), Alastair Stout (Ron Weasley) and Arabella Stanton (Hermione Granger) tell us about carrying the weight of the Wizarding World on their shoulders, their favorite days from filming and which Hogwarts house they're really in.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f42f596e7fdaf58c1e5fa3858c4059f38d2eaa6ed7692b4fe8778768d5f72707",
-      "source_title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-25T01:25:29.658412+00:00",
-      "headline_ne": "ह्यारी पोटरका नयाँ जोडीले प्रतिष्ठित भूमिकाहरू निर्वाह गर्ने, नगर्ने विषयमा गरे कुराकानी",
-      "summary_ne": "डोमिनिक म्याक्लफ्लिन (ह्यारी पोटर), अलास् एयर स्टाउट (रोन विज्ली) र अरेबेला स्ट्यान्टन (हर्मीओन ग्रान्जर) ले जादुयी संसारको जिम्मेवारीको भार उठाउने विषय, सुटिङका क्रममा उनीहरूका मनपर्ने दिनहरू र उनीहरू वास्तवमा कुन हगवार्ट्स हाउसमा छन् भन्ने बारे बताएका छन्।"
     }
   ]
 }

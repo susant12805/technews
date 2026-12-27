@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c2895cba1ae6cbbb2d6e67bf908c0648bf1d9950080ce0730838a05bff1ce485",
     "40e1d6990d806c6e1c1deab5f68f1dc77abba3fbd357d6098d41e9900b3456c2",
     "27ce1697ffd873f2adb6cc7c3bd086f3171f688cf69ae50dcfc931667e2fe736",
     "5a794977e42c60527212e0caf4e256aa7db7aaa7cb8049f920df1b9ae60602c4",
@@ -4999,10 +4998,10 @@
     "fc81e83c9948289bf81d9a88a3a55bbc0eed4b8f7b97cba56ead9f33f18fd004",
     "285ee030316fc314e7f408ca60b5896c663c704fd7c11e374f131eb8851e78bf",
     "27dd70087a0f9aac5f9f3672b01f1539a3b4011040fc2ed17a9c3d5dfabff3df",
-    "5f820c358d819b4a521460401aa96f91ff143d3a436b7b28c8fb9c974071ccbd"
+    "5f820c358d819b4a521460401aa96f91ff143d3a436b7b28c8fb9c974071ccbd",
+    "91f1aa821ef6c0fa38075d75edf40380543d7e1c3edfe49b4c89a4c3aed8c159"
   ],
   "titles": [
-    "‘Maybe We’re Next’ Artist Chxrry Celebrates Beauty and the Power of Possibility",
     "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
     "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
     "See the data behind our investigation of deaths at the border",
@@ -5301,17 +5300,19 @@
     "National Sports Council declares NOC general assembly illegal",
     "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
     "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
-    "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction"
+    "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction",
+    "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve"
   ],
   "daily": {
     "2026-12-27": {
       "gaming": 2,
       "entertainment": 2,
-      "nepal": 2
+      "nepal": 2,
+      "music": 1
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 11
+    "calls": 12
   }
 }
