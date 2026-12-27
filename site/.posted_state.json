@@ -1,9 +1,5 @@
 {
   "seen": [
-    "4678cd8e76beec7d11a48546e28029dbdd5b504f6eda4cea8805bf813e5eb60a",
-    "f78a458f42c6ab334959c0a907def1d8560d1bc11c3e947a4e3aa59cc72bb558",
-    "916db8ba9091528be70917546b3adf2484ad9348c7207a5fc44496936bab1051",
-    "503f596734feabb9ba7fc6e588a7e0d06671ce006cffa09866562eed1504f880",
     "176f8f92eb0bc63c386fd35661616cc34017d41e02bdcc6897487dad91c1feb4",
     "b1958cec90ed775669acab4494141a4c45aeaa08c7fc2efb85f64cbe2b15897d",
     "ef5f689388072b62771d3abda5bcde09864bd93895b853647d17ddca256dac26",
@@ -4999,12 +4995,13 @@
     "84d2d65f342e1f505bceb1bd362bf5eb6156a64323fd9550fab2172753bba6ff",
     "eee27f571bfeb08a2bf421e891ffca3cb93f2151eee5f30d159ebba79af95ce2",
     "4802b0d1fa08ce70e24e5be0a19024e2bce99cead5c3e1428c6f8006788d135c",
-    "e2284213c3e091ae31f85a89f873726bad0ea6cda1fa766676ac87a26587f8cc"
+    "e2284213c3e091ae31f85a89f873726bad0ea6cda1fa766676ac87a26587f8cc",
+    "fbf487ca50382b881f31981995d7f582cb5161e9c168b3620ef9693d1e7132a0",
+    "5405070079497351150390a212d04eabf5c54238ad30f786f1f998bcbf4d8239",
+    "dbe4279436a21d5155571f3a83fbe9f9f36e5b3377e8b647c704b69ba64d39ee",
+    "c3245b98c385566d7d324b710dd798c2552e506b7a2ca077f2e17f445c8083ee"
   ],
   "titles": [
-    "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "Dubai–Pokhara–Dubai flights serve more than 20,800 passengers in three months",
-    "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
     "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
     "The Killers’ Dave Keuning to Undergo Heart Surgery Next Week",
     "Clint Eastwood’s Cause Of Death Confirmed",
@@ -5301,13 +5298,16 @@
     "5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV",
     "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
     "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
-    "Tinyapps.org: catalog of <1.44MB software for Windows and Mac"
+    "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+    "Home Minister Gurung receives update on security situation in Gandaki",
+    "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 17,
-      "entertainment": 17,
-      "nepal": 17,
+      "gaming": 18,
+      "entertainment": 18,
+      "nepal": 18,
       "music": 5,
       "science": 2,
       "tech": 3,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 170
+    "calls": 171
   }
 }
