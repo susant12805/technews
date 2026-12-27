@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-27T13:25:56.810261+00:00",
+  "updated": "2026-12-27T13:36:24.981556+00:00",
   "posts": [
+    {
+      "id": "100d83b27df883002f98a8b5b1325dd340ec4f50f474d2c8d4379e1b2dfd7233",
+      "created_at": "2026-12-27T13:36:24.981556+00:00",
+      "category": "business",
+      "headline": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=100d83b27df883002f98a8b5b1325dd340ec4f50f474d2c8d4379e1b2dfd7233",
+      "source_title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
+      "created_at": "2026-12-27T13:36:24.972225+00:00",
+      "category": "tech",
+      "headline": "Japan selects 'gyurareru', meaning losing a job to AI, as word of the year",
+      "summary": "Japan has chosen 'gyurareru' as its word of the year. The term is used to describe the experience of losing your job to artificial intelligence.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.nippon.com/en/articles/-/58275",
+      "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
+      "headline_ne": "जापानको वर्ष शब्द 'ग्युराजेरु' घोषित, यसको अर्थ एआईका कारण रोजगारी गुमाउनु हो",
+      "summary_ne": "जापानले 'ग्युराजेरु' लाई वर्षको शब्दको रूपमा चयन गरेको छ। यो शब्द कृत्रिम बौद्धिकता (एआई) का कारण रोजगारी गुमाउने अवस्थालाई वर्णन गर्न प्रयोग गरिन्छ।",
+      "source_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-27T13:36:24.972225+00:00"
+    },
     {
       "id": "aff78d6b9e3e34f1633fb18ae4ccc2b2a4b5a9eb070e45b641e46500ab73c1e1",
       "created_at": "2026-12-27T13:25:56.810261+00:00",
@@ -2417,38 +2448,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-25T14:40:53.225206+00:00"
-    },
-    {
-      "id": "a3f3f80395be1fd6cc2fd2f99e542d5a6a4ffb754d6ab4d656a8813343efe8e8",
-      "created_at": "2026-12-25T13:25:33.101386+00:00",
-      "category": "gaming",
-      "headline": "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
-      "summary": "Harry Potter and the Sorcerer’s Stone uses the Mirror of Erised to deliver a moving Christmas scene that HBO’s remake will struggle to top.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-and-the-sorcerer-s-stone.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a3f3f80395be1fd6cc2fd2f99e542d5a6a4ffb754d6ab4d656a8813343efe8e8",
-      "source_title": "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "HBO को ‘ह्यारी पोटर’ सिरिज बिर्सनुहोस्, मूल चलचित्रको सबैभन्दा मार्मिक क्रिसमस दृश्यलाई कहिल्यै कसैले उछिन्ने छैन",
-      "summary_ne": "‘ह्यारी पोटर एन्ड द सोर्सेरर्स स्टोन’ ले ‘मिरर अफ एरिज्ड’ को प्रयोग गरेर यस्तो मार्मिक क्रिसमस दृश्य प्रस्तुत गरेको छ, जसलाई HBO को रिमेकले उछिन्ने प्रयासमा ठूलो संघर्ष गर्नुपर्नेछ।"
-    },
-    {
-      "id": "baa6ebb856214c15e19112330c03be0cc61dc011f2a5b2dcfd01ba96ee890afd",
-      "created_at": "2026-12-25T13:25:33.096744+00:00",
-      "category": "nepal",
-      "headline": "Peace eludes the home of a soldier who died serving peace",
-      "summary": "WALING: A family that once took pride in having a son serving the cause of global peace is now mourning an irreparable loss after Nepali Army Corporal Dhan Bahadur Chhetri was killed in a projectile explosion while serving in a United Nations peacekeeping mission in Syria.…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/25/580944/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Dhan-Bahadur-Chhetri--400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=baa6ebb856214c15e19112330c03be0cc61dc011f2a5b2dcfd01ba96ee890afd",
-      "source_title": "Peace eludes the home of a soldier who died serving peace",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "शान्ति स्थापनाका लागि ज्यान गुमाउने सैनिकको परिवारमा अझै शान्ति छैन",
-      "summary_ne": "वालिङ: विश्व शान्तिको कार्यमा खटिएका छोरामाथि गर्व गर्ने एउटा परिवारले संयुक्त राष्ट्रसंघीय शान्ति मिसनअन्तर्गत सिरियामा कार्यरत रहँदा मोर्टार विष्फोटमा परी नेपाली सेनाका प्युठान (कर्पोरल) धनबहादुर क्षेत्रीको मृत्यु भएपछि अहिले अपूरणीय क्षतिप्रतिको शोकमा डुबेको छ।"
     }
   ]
 }

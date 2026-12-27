@@ -1,7 +1,5 @@
 {
   "seen": [
-    "8be501fd8bca355b7228e97ddef8d65afe53266655d241da39cf8abd38b7c497",
-    "6174dbb245d94cbae9db4a31d592dd1f94c0937555ef5d7a265705f53cc28990",
     "8780ded483e3fead60131f70997a69e92fcbd789f58036f76b7e2573a0b34a3b",
     "ced0e7343e500e25ef41bad58519a3e2888c9608296da93802722add50d2d4ec",
     "99505556984528b1466a8b79baa431e328ec695334fdd970502262cc96d02790",
@@ -4999,11 +4997,11 @@
     "e215725bd8437c820dcb1c4d96911b6b5a3cbaed0af0176f3253c8790db59d39",
     "b2cbeeb5260c2054f2410879da96a72ef8b05334070c3bd01836339e93e5abb9",
     "924d5db755a068f61518ec278cbbcf0c56d9fd6e41dda0effbf23d5c3e3efaac",
-    "aff78d6b9e3e34f1633fb18ae4ccc2b2a4b5a9eb070e45b641e46500ab73c1e1"
+    "aff78d6b9e3e34f1633fb18ae4ccc2b2a4b5a9eb070e45b641e46500ab73c1e1",
+    "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
+    "100d83b27df883002f98a8b5b1325dd340ec4f50f474d2c8d4379e1b2dfd7233"
   ],
   "titles": [
-    "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-    "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
     "NRB announces foreign currency exchange rates for today",
     "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
     "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
@@ -5301,7 +5299,9 @@
     "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
     "Frank Ocean Shares a Belated Christmas Song With Taylor Russell",
     "Madhesh CM Yadav secures vote of confidence",
-    "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors"
+    "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors",
+    "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "Rail passengers urged not to travel as 'extremely busy' services expected"
   ],
   "daily": {
     "2026-12-27": {
@@ -5309,11 +5309,13 @@
       "entertainment": 12,
       "nepal": 13,
       "music": 4,
-      "science": 2
+      "science": 2,
+      "tech": 1,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 121
+    "calls": 122
   }
 }
