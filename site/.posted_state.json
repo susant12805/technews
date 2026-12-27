@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7b4ba74783456a630572674f4264ca23a3e0ae65f56967e9f24822b6a8496556",
     "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
     "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
     "0b0d8243fec72405269fdf44f739fe5b5e3aa992940f90901e91273e13780b82",
@@ -4999,10 +4998,10 @@
     "5ef846a25e05f1796ffe97de3f56970f3a70063c319542f82701369342424c04",
     "62481bad508bf08ee5fdc32e3ae47c06e3d03e40ef8a55c3f5023f19a93b3764",
     "3be41175596c1e30a2c194aa3554cff1ecc122257983bfa3d2f89bb5ac915d77",
-    "23a5c21089c7b7e66f4ebf370560c28c38f12ae8c636f431158520c6a63c4dc0"
+    "23a5c21089c7b7e66f4ebf370560c28c38f12ae8c636f431158520c6a63c4dc0",
+    "5ea3916cc318795e631735e55dd856374c745c8cb53cc428e7ed66c9505bc654"
   ],
   "titles": [
-    "Researchers find many papers have randomly generated data",
     "Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut",
     "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
     "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -5301,14 +5300,15 @@
     "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
     "Western low-pressure system to bring cloudy weather",
     "11 Ways Star Wars Proved It’s Far From Dead in 2026",
-    "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character"
+    "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
+    "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70"
   ],
   "daily": {
     "2026-12-27": {
       "gaming": 3,
       "entertainment": 3,
       "nepal": 3,
-      "music": 1
+      "music": 2
     }
   },
   "llm": {
