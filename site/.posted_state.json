@@ -1,6 +1,5 @@
 {
   "seen": [
-    "04c951c12ee1011a591d5a01a9f8bb48046a49ba5abd93adc7d20bcf73f23a07",
     "6f24d683dcb6e5580bfa99fe4b3b07199ea781967185b4f538ad6a139455ce67",
     "40c4b2a1ac24a7f6650750271cea4be791d47deb2c442a70cec4d20ecce0b743",
     "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
@@ -4999,7 +4998,8 @@
     "4d64ae24bf720f769158d43bfa07970eb6dc19cb8635af6f91538a29f78fd825",
     "27888bf302570c9c8665b766017926bd6aa166a199af8d30e55d8aeea5b5520e",
     "57531b08a8d0c9a01ce9aa5d870979de56b535bb40dee326b59f37068c11e1a1",
-    "ae31bd9b52c3cd1ef27dc47f20ab91f795ef96d5ef3e88e448e9e576cb37543e"
+    "ae31bd9b52c3cd1ef27dc47f20ab91f795ef96d5ef3e88e448e9e576cb37543e",
+    "f5dff0d4dda66b8a132cc82165d553ebe21970098cb9866f1555f8f07047be9d"
   ],
   "titles": [
     "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 95
+    "calls": 96
   }
 }
