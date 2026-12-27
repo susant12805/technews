@@ -1,9 +1,5 @@
 {
   "seen": [
-    "2fad0f74f37e7e737197a5780482016abc67630f7309502f311736629f038a88",
-    "4615d6db2d4dae17a0f54e2d4fbef2b8a418c2da3d14a7e624d3c56ae9d08ebb",
-    "70457876501ee7811037500b1bd0e814cf68b1bb02e766dbdc649e5503a4b224",
-    "ffba6870fcac7ea8f26551e65aaf96a39638486f929ddf7639d250bb3f67d010",
     "7c2082bc065fb40f2efa4df2a0ba60b8daabdd6bca5265bda66a17daed292e3a",
     "19bf0f801a5c423e1fa2f635a462333fb479ad15e7e306a46185f1c121e3c334",
     "463fc78750ec283c219f85bc56df30892ca8b5e46f5cad74b20b2dbe1387acf4",
@@ -4999,12 +4995,13 @@
     "347add1c54ca3942d8f518f7f5468b97ab163a8199fa6af474d0daca72243b42",
     "338de0153ed58d26640c1f907953bad6c0f2e620c7bf5a76f163dc3a7d709417",
     "3c9a284f44398f5288064ee08b974c659ee0553a572bc3ea737389bfdfd6bf6e",
-    "191fd30d5c5f7386bad1935b5f4c7cdda8c7509bfc7d94a068fbfca02949b6a7"
+    "191fd30d5c5f7386bad1935b5f4c7cdda8c7509bfc7d94a068fbfca02949b6a7",
+    "1e2eb99af70ec38572c52174124a42ca35fdee091286dd658393c0e6cebb8065",
+    "50fcefa6932835335affe6d49f355920123512ab0e762a0888fa164016bb2b97",
+    "3f87f29199dc8e1ade6ec626287fd3632f9a6673ac961bed9ad2cd5cfe6867bf",
+    "488e3f9f0658af586e8f6900a137c13be89924d08eb8935ec2d0cdbfcb187491"
   ],
   "titles": [
-    "Home Minister directs authorities to prepare integrated township plan for Bhotekoshi flood victims",
-    "How a small audio drama studio is landing big names",
-    "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
     "See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary",
     "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
     "Saroj Kumar Yadav stakes claim for Madhesh Chief Minister",
@@ -5301,13 +5298,16 @@
     "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
     "Woman arrested with counterfeit currency in Kathmandu",
     "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
-    "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori"
+    "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
+    "Turns Out People Really Did Want a Sexier Wuthering Heights — It’s Officially One of the Biggest Movies of 2026",
+    "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50",
+    "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 19,
-      "entertainment": 19,
-      "nepal": 19,
+      "gaming": 20,
+      "entertainment": 20,
+      "nepal": 20,
       "music": 8,
       "science": 2,
       "tech": 3,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 190
+    "calls": 191
   }
 }
