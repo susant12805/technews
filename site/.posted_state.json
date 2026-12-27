@@ -1,8 +1,5 @@
 {
   "seen": [
-    "1f658216e71d94ed4d23d09a29b6be5078eba6149ced2c2fbf5ffdcfa8c84e5c",
-    "c065b1239f22ca6f3462faa1fc452fb281bfdb9bc7d516589de849184e039cac",
-    "e078d379d3ae7307cdb6e676f374442b8bbb72ef712836c9bf376e6c5e84b56c",
     "4acdb213f4a55837682f43ac6519a47654e9f83498b16ef4e9ec67a596e12529",
     "308536433cc39c4a4c95bf1ef3ed4429ad760ebc3d5c6e53d61d766c9338a4da",
     "9b5aac79cdb94b8b020bb77c7c4c9c7e42dd9ccca37f35e3d37c11aee39961b1",
@@ -4999,12 +4996,12 @@
     "da8e5541fa5fcede76f8f056104922c84fd0b4cfbc9d3c5ad00bca1ff000dd37",
     "97b57466c9593153ed497b70b015e354a6b3b2125fca512fd6e038a5d1867a1d",
     "cb81a349a83ec4b03dc92416e556539013ccc1b91d3b0545d70442bd7fa2428d",
-    "972d04b3a6ae3de375e6915379dafa98cc60387942e560088ea9918514886380"
+    "972d04b3a6ae3de375e6915379dafa98cc60387942e560088ea9918514886380",
+    "889477b00bca3bf7446612c85213d38cfb5c392c6099c7dd8516389827492316",
+    "826e93864a834c3879b89e58046e97e973016676b9d572ca6bf32162e7a90bb0",
+    "dea8052a8eaaff8953739ff9eb210a6d0878843e2e505d89e8cbf9b8a1f98494"
   ],
   "titles": [
-    "Clint Eastwood’s Cause Of Death Confirmed",
-    "Four-party alliance agrees to form Madhesh govt under JSP’s Saroj Yadav",
-    "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
     "Tom Cruise’s Digger Available for Pre-Order Now on 4K Ultra HD",
     "We’ll soon find out if banning social media boosts children’s mental health",
     "Home Minister directs authorities to prepare integrated township plan for Bhotekoshi flood victims",
@@ -5301,13 +5298,16 @@
     "Home Minister Gurung receives update on security situation in Gandaki",
     "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
     "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’"
+    "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+    "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+    "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
+    "Woman arrested with counterfeit currency in Kathmandu"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 18,
-      "entertainment": 18,
-      "nepal": 18,
+      "gaming": 19,
+      "entertainment": 19,
+      "nepal": 19,
       "music": 6,
       "science": 2,
       "tech": 3,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 180
+    "calls": 181
   }
 }
