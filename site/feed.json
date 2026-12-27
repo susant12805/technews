@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T20:55:24.557431+00:00",
+  "updated": "2026-12-27T21:31:59.351607+00:00",
   "posts": [
+    {
+      "id": "3c9a284f44398f5288064ee08b974c659ee0553a572bc3ea737389bfdfd6bf6e",
+      "created_at": "2026-12-27T21:31:59.351607+00:00",
+      "category": "music",
+      "headline": "Ye Releases Cinematic Wedding Video Featuring Bianca Censori",
+      "summary": "Rap star Ye has shared a cinematic video from his wedding ceremony with Bianca Censori. He captioned the short clip on social media with the phrase \"Our Wedding.\"",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3c9a284f44398f5288064ee08b974c659ee0553a572bc3ea737389bfdfd6bf6e",
+      "headline_ne": "ये ले बियान्का सेन्सोरीसँगको विवाहको भिडियो सार्वजनिक गरे",
+      "summary_ne": "र्याप स्टार येले बियान्का सेन्सोरीसँगको आफ्नो विवाह समारोहको एक चलचित्र शैलीको भिडियो सार्वजनिक गरेका छन्। उनले सामाजिक सञ्जालमा उक्त छोटो क्लिपको क्याप्सन \"हाम्रो विवाह\" लेखेका छन्।",
+      "source_title": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6a59b3368ef158a7af5a8cdc8b2b64527268580290a075b0f9300d836f627a86",
       "created_at": "2026-12-27T20:55:24.557431+00:00",
@@ -2434,22 +2450,6 @@
       "hot_since": "2026-12-26T00:15:36.450132+00:00",
       "headline_ne": "जे.के. राउलिङले एचबीओको आगामी 'ह्यारी पोटर' शृङ्खलाको प्रशंसा गरिन्",
       "summary_ne": "‘ह्यारी पोटर’ की सर्जक जे.के. राउलिङले जादुई बालकको कथामा आधारित एचबीओको नयाँ शृङ्खलाबारे क्रिसमसको दिन दिएको प्रतिक्रियामा आफ्ना पुस्तकमा आधारित लोकप्रिय चलचित्र शृङ्खलाप्रति असन्तुष्टि प्रकट गरेकी छन्। एक्स (ट्विटर) मा एक प्रयोगकर्ताको पोस्टको जवाफ दिँदै उनले लेखिन्, “मैले भिडियो प्ले गर्नुअघि आफ्नो परिवारलाई भनेकी थिएँ: ‘यस पटक, हामीले यसलाई सही गर्यौं।’”"
-    },
-    {
-      "id": "7abab0340b6448057d757ed4e2474709933dd0bb91bfde418724a9f23e6ee096",
-      "created_at": "2026-12-26T00:00:54.123849+00:00",
-      "category": "nepal",
-      "headline": "PM Balen drives himself to Chitwan after flight cancellation",
-      "summary": "Prime Minister Balendra Shah travelled to Chitwan by road on Friday after adverse weather cancelled his scheduled flight. Shah drove his own vehicle through Hetauda without the usual VVIP fanfare, lengthy motorcade, or visible security escort.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/25/580979/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/04/balendra-2-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7abab0340b6448057d757ed4e2474709933dd0bb91bfde418724a9f23e6ee096",
-      "headline_ne": "उडान रद्द भएपछि प्रधानमन्त्री बालेनले चितवनसम्म आफैँ गाडी चलाएर गए",
-      "summary_ne": "खराब मौसमका कारण पूर्व निर्धारित उडान रद्द भएपछि प्रधानमन्त्री बालेन्द्र शाह (बालेन) शुक्रबार सडक मार्गबाट चितवनतर्फ प्रस्थान गर्नुभएको छ। शाहले कुनै पनि विशिष्ट व्यक्तिको जस्तो लामो लावालस्कर र सुरक्षा escort विना नै हेटौँडा हुँदै आफ्नै गाडी आफैँ चलाएर जानुभएको छ।",
-      "source_title": "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

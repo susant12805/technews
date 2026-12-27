@@ -1,6 +1,5 @@
 {
   "seen": [
-    "cddfdaeac17afbc77a737db49c4e231588a6bb922d34c990cefe3b014fe51682",
     "1f94dc84d859233ffa05f73e9ee98e67437e0d1e8a36f362323be8400ac064aa",
     "2fad0f74f37e7e737197a5780482016abc67630f7309502f311736629f038a88",
     "4615d6db2d4dae17a0f54e2d4fbef2b8a418c2da3d14a7e624d3c56ae9d08ebb",
@@ -4999,10 +4998,10 @@
     "6a59b3368ef158a7af5a8cdc8b2b64527268580290a075b0f9300d836f627a86",
     "606eae0d12a8a7c754e2554d327ba18a1c952fc569c876a8717a6c9fc7aaa63f",
     "347add1c54ca3942d8f518f7f5468b97ab163a8199fa6af474d0daca72243b42",
-    "338de0153ed58d26640c1f907953bad6c0f2e620c7bf5a76f163dc3a7d709417"
+    "338de0153ed58d26640c1f907953bad6c0f2e620c7bf5a76f163dc3a7d709417",
+    "3c9a284f44398f5288064ee08b974c659ee0553a572bc3ea737389bfdfd6bf6e"
   ],
   "titles": [
-    "We’ll soon find out if banning social media boosts children’s mental health",
     "Home Minister directs authorities to prepare integrated township plan for Bhotekoshi flood victims",
     "How a small audio drama studio is landing big names",
     "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
@@ -5301,14 +5300,15 @@
     "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
     "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
     "Woman arrested with counterfeit currency in Kathmandu",
-    "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List"
+    "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+    "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori"
   ],
   "daily": {
     "2026-12-27": {
       "gaming": 19,
       "entertainment": 19,
       "nepal": 19,
-      "music": 7,
+      "music": 8,
       "science": 2,
       "tech": 3,
       "business": 5,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 187
+    "calls": 188
   }
 }
