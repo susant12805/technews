@@ -1,9 +1,5 @@
 {
   "seen": [
-    "d52ecee2b6c8055ac266c737b5ab8a0770df821adf177f6afc8bd7a1bd7f9ff3",
-    "a6b23be878cebe568d90a089d8f604283286f7e554d457bd63e703666a1c42cb",
-    "9c676ede6ae9dfc8f4c40a49cf70dcd5abc860fb5adebb812b5aa59a017737c2",
-    "a4be9425ce1f30a0598e05c13723ae7fc229b3303c7e589fbe775df6fa2921d7",
     "663d843776294a31b75a40b2785cb92a9ba4a5cdd65e64de1556ffb2df34d071",
     "ec33da3cf909e5d619926891531e655f5241466a3ea58335b8d687411eef67be",
     "e4b7ff3e535902329e05aa41376a67caf915d366f5b7a6acc363f695a8eba453",
@@ -4999,12 +4995,13 @@
     "ae31bd9b52c3cd1ef27dc47f20ab91f795ef96d5ef3e88e448e9e576cb37543e",
     "f5dff0d4dda66b8a132cc82165d553ebe21970098cb9866f1555f8f07047be9d",
     "3ca355926194f6bb2c9d6a28ef958c05bdc57f74adf9876419cac59afc4316d4",
-    "95f3d67b8c66ee63bc1fee1bfce8e2613b76f5814295a8f9b24d5dc1b2567731"
+    "95f3d67b8c66ee63bc1fee1bfce8e2613b76f5814295a8f9b24d5dc1b2567731",
+    "972dd8f4c586235d79c15a51bca2864b51b81eb7de031a1d300c0a11028d2fe7",
+    "54ebd895d2b55f4f01ae9d55d41357fc7c3a4c7559046f2dbc5b869dcd8b3b32",
+    "35b56697a1885d7ae9fb84b8c9a24df66286170f20b068e0a9f617f94be10095",
+    "7e4211a5478155cc14742e09b9c30bb7f151518029fafb32803b1c32a49bb81e"
   ],
   "titles": [
-    "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-    "Newar community celebrating Yomari Punhi today",
-    "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
     "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
     "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
@@ -5301,19 +5298,22 @@
     "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
     "Single ward in Myagdi sells oranges worth over Rs 2 million",
     "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
-    "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams"
+    "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+    "Government to form commission to investigate Dolakha helicopter crash",
+    "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
+    "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 10,
-      "entertainment": 10,
-      "nepal": 10,
+      "gaming": 11,
+      "entertainment": 11,
+      "nepal": 11,
       "music": 3,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 100
+    "calls": 101
   }
 }
