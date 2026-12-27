@@ -1,12 +1,5 @@
 {
   "seen": [
-    "f014932ad2b1fb91e059c20a52b9a2599c5e7d5b00d9aeb77a1c0812820dd0c3",
-    "490535f77451f3f6e4a88bc3290ed29d6314ccaacf3629c4b4d69ac119ade153",
-    "ee5504daee68dec56048eb09f473b0cd6756a315a4e89f89a735073d45051585",
-    "61ffe74f7aefa425c6143d4d7b1593b78b4b1b3c51be62a9135f36fea447d57f",
-    "ac9b80c0b22817988a6bad9d7dbc03eef7308db52ccdd325529641b0033dc2d9",
-    "7142d3f0558832daca14fd78e34c493b0dbb1288d44c882e5eed26ec2e47bf12",
-    "0f00f103776920d10175e1c62fc0e18003f0f09e98104b78437d57b05fa2defa",
     "37f4ea42828131012f52029fb3adf35ec1a535b47ed9e93f8c31a2545a62a496",
     "9e704363c9899aa4debf0ec70e6f48e46ae253b8ef408c6499d7c442b0cf6e2e",
     "e5831af51f958962678c47f955114c41170143ff4e25f3f268ea890817645919",
@@ -4999,12 +4992,16 @@
     "7921737e25ee16be6178c7c3a1b09af91df7411c92a568b5ca4bce622ecf9b50",
     "e04410d5b0f6b77e309adfaa3aea0f3ce983ee99c56520d7e5a6fb32bb52a1b8",
     "fe4fc467940087448e4a6080fb8efbaf85aa7194eec5b1eaaad419b2ab58342a",
-    "c58209d1509e7267c7c8294bebdfd026ae061dba085551e1729227c6a28b92d0"
+    "c58209d1509e7267c7c8294bebdfd026ae061dba085551e1729227c6a28b92d0",
+    "da0e520d7fbb2cb5fecd6a8e584658ff8fddce72803d40267f918bd70e5500e9",
+    "873e22a4999421654159fe13de973ef0b291b902e8a1505a8f7fd5d416f6145f",
+    "eb696ac8bc2a4e6350d3e2931cc03804a4c6890fc4ac2b0b3b3aae981ed88e46",
+    "15f556dcbad826162b8d3fa69dda1a1c0d29980858fab2f5c187397108a199df",
+    "58a6dd8ddf3f77c306b3dd1a65018a644a7a7d188b1128d2367b9997d4ee0a7e",
+    "ab18880322945e6540e93ee12f2941cc891d2e1eb908a7e199a586dfd0ba1918",
+    "5d448227f22db885260e21c72fec940541b901d2fefc6419509e2f3a2d2bc809"
   ],
   "titles": [
-    "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-    "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
-    "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
     "Government tables 15 ordinances as opposition compels special session",
     "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
     "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -5301,19 +5298,22 @@
     "Govt committed to strengthening telecommunication infrastructure: Minister Timilsina",
     "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
     "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
-    "AI vs encryption – will our data be safe in 2027?"
+    "AI vs encryption – will our data be safe in 2027?",
+    "Simrik Air helicopter crashes in Dolakha",
+    "‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death",
+    "Batman's New Movie Makes a (Very) R-Rated Change from the Comics"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 6,
-      "entertainment": 6,
-      "nepal": 6,
+      "gaming": 7,
+      "entertainment": 7,
+      "nepal": 7,
       "music": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 60
+    "calls": 61
   }
 }
