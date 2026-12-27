@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T14:55:29.679216+00:00",
+  "updated": "2026-12-27T15:00:44.963164+00:00",
   "posts": [
+    {
+      "id": "5a351ea61ba7b8cdacf051e6ae628082c38003e9a9c53d4188b5999615d0421d",
+      "created_at": "2026-12-27T15:00:44.963164+00:00",
+      "category": "business",
+      "headline": "TechCrunch Reveals Startup Battlefield Biotech and Wellness Selectees",
+      "summary": "TechCrunch has published its full list of top biotech, pharma, health, and wellness startups chosen from thousands of applicants for the Startup Battlefield pitch contest. The selection highlights 38 companies and details what makes each startup unique.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a351ea61ba7b8cdacf051e6ae628082c38003e9a9c53d4188b5999615d0421d",
+      "headline_ne": "टेकक्रञ्चले स्टार्टअप ब्याटलफिल्डका लागि बायोटेक र हेल्थ स्टार्टअपहरू सार्वजनिक गर्यो",
+      "summary_ne": "टेकक्रञ्चले स्टार्टअप ब्याटलफिल्ड पिच प्रतियोगिताका लागि हजारौं आवेदकहरूबाट छाकिएका शीर्ष बायोटेक, फार्मा, स्वास्थ्य र वेलनेस स्टार्टअपहरूको पूर्ण सूची প্রকাশ गरेको छ। यो छनोटले ३८ वटा कम्पनीहरूलाई समेटेको छ र प्रत्येक स्टार्टअपलाई किन विशेष बनाइएको छ भन्ने कुरा उल्लेख गरेको छ।",
+      "source_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a78bdad06e8349ff8e7961e06f24f53cf66e3bc03b540fa9ff56e264906c34f4",
       "created_at": "2026-12-27T14:55:29.679216+00:00",
@@ -2437,22 +2453,6 @@
       "summary_ne": "नेपाल सरकारले गैरआवासीय नेपालीहरूलाई भिसा बिना नेपाल प्रवेश गर्न र बस्न अनुमति दिने कानुनी व्यवस्था प्रस्ताव गरेको छ। परराष्ट्र मन्त्रालयद्वारा तयार पारिएको विधेयक संसदबाट पारित भएमा यो व्यवस्था लागू हुनेछ, जसले २०६५ सालको गैरआवासीय नेपाली ऐन संशोधन गर्नेछ।",
       "source_title": "Govt proposes visa-free entry and stay in Nepal for non-resident Nepalis",
       "trend": 2,
-      "hot": false
-    },
-    {
-      "id": "4bbde4b64c95fa46cfeca16b3fc3931c7c2db4e018862ea28bce2b70521bf047",
-      "created_at": "2026-12-25T15:05:30.838886+00:00",
-      "category": "music",
-      "headline": "Famed Bassist Norbert Putnam Dies at 84",
-      "summary": "Renowned bassist Norbert Putnam has passed away at the age of 84. He was known for his work in Muscle Shoals and Nashville, performing with artists such as Elvis Presley, Willie Nelson, and Joan Baez.",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/GettyImages-462803736.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4bbde4b64c95fa46cfeca16b3fc3931c7c2db4e018862ea28bce2b70521bf047",
-      "headline_ne": "प्रसिद्ध बास वादक नर्बर्ट पुटनामको ८४ वर्षको उमेरमा निधन",
-      "summary_ne": "प्रसिद्ध बास वादक नर्बर्ट पुटनामको ८४ वर्षको उमेरमा निधन भएको छ। उनी मसल शोल्स र न्यासभिलमा आफ्नो सांगीतिक कार्यका लागि परिचित थिए र उनले एल्भिस प्रेस्ली, विली नेल्सन तथा जोन बाएजजस्ता कलाकारहरूसँग काम गरेका थिए।",
-      "source_title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
-      "trend": 0,
       "hot": false
     }
   ]
