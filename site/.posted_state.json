@@ -1,9 +1,5 @@
 {
   "seen": [
-    "b7aa5b4a163e9daede6250c6ed4a85dfc51e3b4906ebac0b53b491c2d6a273bf",
-    "30316ddf8e1a26e7ec8e170af2523985830a738dc9b096301951a7bd80c23401",
-    "44242729c0c83f791ef24d26c29ccb356f0b3de00b26fe5867974eafd416ec68",
-    "12ada3f80b49ab02c4a5ac0adfc27653d78456aa744359352e5d095b62dc73b0",
     "22a9ed812ca5a105a6c71c42b2b087b85a7800b6163d7b78f44f7362881ac3e8",
     "d598bf13360b2bb5f94e8ada5108df3c70858d56f6b10b18aa7488c87dd3ecf1",
     "a6569b71ca882854fef4be8bcbf3e28d681f7e49447b4be00d5424bd8f461927",
@@ -4999,12 +4995,13 @@
     "5a351ea61ba7b8cdacf051e6ae628082c38003e9a9c53d4188b5999615d0421d",
     "36dccc3a1760037e5e6ae8174e690cf95823161b318c85e47643aa36b83bd660",
     "6d5c5738df8658e4610824d7992d6ae9f6dc7469823e9ee8adbd7b54850f381b",
-    "1d2ef5706b3788f12b15ba10d85d299a35a58d7a8987d92647749036a4e0ff3b"
+    "1d2ef5706b3788f12b15ba10d85d299a35a58d7a8987d92647749036a4e0ff3b",
+    "ac55060ec9c7725966418006f47c7a1e6eb11e174db420592c648092bdf4a194",
+    "73ee4f23ee7787e47bef14e95a52750411316a4702f67a2c78580f4b21a0dc33",
+    "b0968593bcfef2d0b7c76d5baba8939fa7718dc0bae87f17db9e0e2ada094332",
+    "976860ddce8db81b04328ff6c8f910a60b0b2ef0ce01a44aaf7c70b31d4fb3a6"
   ],
   "titles": [
-    "Korala records Rs. 42B imports,  collects Rs. 18.10B revenue",
-    "Clint Eastwood Was Hollywood’s Most Economical Director",
-    "From Music Lessons to Readings From an ‘Etsy Witch,’ 16 Last-Minute Gifts That Don’t Require Any Shipping",
     "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
     "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
     "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
@@ -5301,13 +5298,16 @@
     "Lamabagar crash ends veteran helicopter pilot Bimal Sapkota’s flying career",
     "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
     "Deluxe albums are keeping us hooked - for better or worse",
-    "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield"
+    "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+    "RSP Chair Lamichhane returns to Kathmandu",
+    "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
+    "Ruth Jones vows Gavin and Stacey will not return to screens"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 14,
-      "entertainment": 14,
-      "nepal": 14,
+      "gaming": 15,
+      "entertainment": 15,
+      "nepal": 15,
       "music": 4,
       "science": 2,
       "tech": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 140
+    "calls": 141
   }
 }
