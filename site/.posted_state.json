@@ -1,8 +1,5 @@
 {
   "seen": [
-    "977a6aca51c18642386b655d518d8d847614798acd3f551fe578575812489992",
-    "39acc733f959d473ada253b37c089812bb6e30dffc44f076b6df427d3561bcdd",
-    "c864ff376c756f7b2f3e0f33952c7e470ad53b2dd1319625cabfc07138302024",
     "50a1815909a3f7eb3c6447113e0a411e17543e22527b12b2e09dbebd94efd92e",
     "fadee8be4754478f124f6ba6b4e0350ff99be8d23d8b13fa6c57b4d250e61285",
     "1511c1c3c397eb5b26761fb921176f91da6bd33a963a03f21d0aa7d8c92a4f82",
@@ -4999,12 +4996,12 @@
     "d57ee52324591aeddc376221105777b3ebf066d6216173b3a750be141be025f3",
     "5d0251d6d6cade9323e7c47a437ec5cc4c690d34b495039cf5155313bdc612d3",
     "9f8c6ff99a6d1234bcf3f340056e3427dcd61958292a5eab8b8e6cd65022326c",
-    "8ac0eab93816540a2c707f29cfa9a1d742cfe92e9e3a83ed5acb6429567b2662"
+    "8ac0eab93816540a2c707f29cfa9a1d742cfe92e9e3a83ed5acb6429567b2662",
+    "a0de5e6d4160ad2c23054309f73c57dad8c479013869583274f0db6626cbc9d9",
+    "6e82bb48abff31521f60e2158bf1e1e91f75f602885fc93e10eec7018d6a5e90",
+    "dd18f15e7bc6ff2abf85d0751cba2d08129c3ba53b6ca5f8077a149cede9e5aa"
   ],
   "titles": [
-    "US AI regulations, from principles to (a lack of) actions",
-    "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
-    "PM Shah extends greetings on Yamari Punhi and Jyapu Diwas",
     "A sonnet for another machine",
     "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
     "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
@@ -5301,13 +5298,16 @@
     "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect",
     "Asia-Pacific ends 2026 on high cyber alert",
     "Historic Paris BHV department store closes after 170 years",
-    "Record rush to court before no-fault evictions ended"
+    "Record rush to court before no-fault evictions ended",
+    "‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig",
+    "Elephants worshiped at Chitwan Tourism Festival",
+    "5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 16,
-      "entertainment": 16,
-      "nepal": 16,
+      "gaming": 17,
+      "entertainment": 17,
+      "nepal": 17,
       "music": 4,
       "science": 2,
       "tech": 1,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 160
+    "calls": 161
   }
 }
