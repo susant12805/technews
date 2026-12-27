@@ -1,8 +1,5 @@
 {
   "seen": [
-    "2def20a12fb11689224dc9ffce791bd356ba4e4fb1b368075295040ee1705fa6",
-    "56d75353a314664ba784e290f18542508b1eaf663aab801c43e846cacc742512",
-    "ee40cbc90025c28fed1d09d87feaa965502939cf127aeadab22d7bfedf0c94ab",
     "c3fa0b8576ebf1bb26c80c7a1ff40c287875c991e522dcb0c946c77741970086",
     "0984068ac1884449b26887ff164d505d4d8dabe54ea0961fe7696f6582f70307",
     "5ba4485942eec35040466dc23c9e0761841bf9ec71df9e78738a0f02adc58d18",
@@ -4999,12 +4996,12 @@
     "e25d44907157f501819cfb67180269c67b362ab76e6afcc0cf3a2e89e4814a6a",
     "abf7fd7c871abb0c38b7a8b991353b4931a79d2cd91b7a0434307bc98555254d",
     "770d7f9cca48f8932e7242c3de6d1d85663ba15fdb901322efa93abd78c83672",
-    "c87baa1b2b483e2945a6241d9ec59bc4c0da60d2311a3fae6d3c34033ed6f5e2"
+    "c87baa1b2b483e2945a6241d9ec59bc4c0da60d2311a3fae6d3c34033ed6f5e2",
+    "64b744cc563066e1f7740b49006f80ef008a6a346f2ea325d013a1a4c379e069",
+    "4c466ba78e963e25a21de0ae51a380817659adbc8bd6e8356b1959f2d97fd291",
+    "fc81e83c9948289bf81d9a88a3a55bbc0eed4b8f7b97cba56ead9f33f18fd004"
   ],
   "titles": [
-    "Christmas in Low Earth Orbit",
-    "‘Werwulf’ Review: Robert Eggers Delivers a Lump of Christmas Coal With a Grainy, Grimy Gothic Nightmare",
-    "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "Supreme Court orders govt to manage obsolete vehicles within six months",
     "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack",
     "Claude is refusing to do a ton of math now",
@@ -5301,21 +5298,20 @@
     "Ask HN: What is with the whole stop reading code posts?",
     "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
     "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
-    "Ceasefire without closure 20 years later"
+    "Ceasefire without closure 20 years later",
+    "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
+    "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
+    "National Sports Council declares NOC general assembly illegal"
   ],
   "daily": {
-    "2026-12-26": {
-      "entertainment": 20,
-      "gaming": 20,
-      "nepal": 20,
-      "tech": 7,
-      "business": 2,
-      "music": 5,
-      "ai": 2
+    "2026-12-27": {
+      "gaming": 1,
+      "entertainment": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-26",
-    "calls": 200
+    "date": "2026-12-27",
+    "calls": 7
   }
 }
