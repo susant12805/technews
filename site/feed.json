@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-27T18:40:32.036996+00:00",
+  "updated": "2026-12-27T18:55:29.573825+00:00",
   "posts": [
+    {
+      "id": "4802b0d1fa08ce70e24e5be0a19024e2bce99cead5c3e1428c6f8006788d135c",
+      "created_at": "2026-12-27T18:55:29.573825+00:00",
+      "category": "tech",
+      "headline": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "summary": "https://tinyapps.org/ https://news.ycombinator.com/item?id=51073734",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://tinyapps.org/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4802b0d1fa08ce70e24e5be0a19024e2bce99cead5c3e1428c6f8006788d135c",
+      "source_title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-27T18:55:29.573825+00:00"
+    },
     {
       "id": "84d2d65f342e1f505bceb1bd362bf5eb6156a64323fd9550fab2172753bba6ff",
       "created_at": "2026-12-27T18:40:32.036996+00:00",
@@ -2435,22 +2450,6 @@
       "hot_since": "2026-12-25T21:05:25.170623+00:00",
       "headline_ne": "ह्याकर न्युजका प्रयोगकर्ताद्वारा एन्थ्रोपिकको डेटा प्रयोगसम्बन्धी गोपनीयता नीतिको विरोध",
       "summary_ne": "हालै एन्थ्रोपिकको गोपनीयता नीति (https://www.anthropic.com/legal/privacy) अध्ययन गर्दा, यसको खण्ड १० ले मेरा इनपुट र आउटपुटहरूबारे सेवाहरूको सुधार तथा अनुसन्धानका लागि (मोडेल तालिम बाहेक) भनिएको छ भने खण्ड २ ले अप्ट-आउट नगरेसम्म... एन्थ्रोपिक एआई मोडेलहरूलाई तालिम दिन र सुधार गर्न प्रयोग गरिने उल्लेख गरेको छ।"
-    },
-    {
-      "id": "73cbbf2e31e9bd20c66e17d47b994c14b7e43700009c36815cd5f7a44422b3a0",
-      "created_at": "2026-12-25T20:40:29.155774+00:00",
-      "category": "nepal",
-      "headline": "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027",
-      "summary": "KATHMANDU: Thamel, Kathmandu’s major tourism hub, has witnessed a growing influx of domestic and international tourists as Christmas and New Year 2027 approach. Known for its round-the-clock activities, Thamel has become increasingly vibrant with the arrival of the festive…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/25/580993/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/09/Tourists-in-thamel-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=73cbbf2e31e9bd20c66e17d47b994c14b7e43700009c36815cd5f7a44422b3a0",
-      "source_title": "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "क्रिसमस र सन् २०२७ को नयाँ वर्ष नजिकिँदै गर्दा थमेलमा पर्यटकको चाप बढेको छ",
-      "summary_ne": "काठमाडौँ: काठमाडौँको प्रमुख पर्यटन केन्द्र थमेलमा क्रिस्मस र सन् २०२७ को नयाँ वर्ष नजिकिँदै जाँदा आन्तरिक तथा बाह्य पर्यटकको आगमन बढ्दै गएको छ। २४ सै घण्टा खुला रहने र विभिन्न गतिविधि हुने क्षेत्रका रूपमा चिनिने थमेल उत्सवको आगमनसँगै झन् जीवन्त बन्दै गएको छ।"
     }
   ]
 }
