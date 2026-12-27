@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a6569b71ca882854fef4be8bcbf3e28d681f7e49447b4be00d5424bd8f461927",
-    "1016f9a2b1097407588b4b3535b03fcb83ec4a703bcdfc723eae65ac70065364",
-    "3dc38548930ab9a4bc8acf735588f24f42cfee0a18e1ca403c1151ab7d3a2f47",
-    "842ef9e7b689cf9916e06046369ebcf9de67150e599542886c2f6f55fc540bef",
     "518236bf41d4c8dce2b098d8786aa9d5330269f70e9cb07e8356970d8f0a0c05",
     "5ce1959b2faf99549666d804bf9ea6108a0590395689c2f1ec269cd2ecfa10dd",
     "c4edf539eef4135c7c6a5272b594fcffb88c91daa99bfc43d74c65dc6a24a496",
@@ -4999,12 +4995,13 @@
     "b0968593bcfef2d0b7c76d5baba8939fa7718dc0bae87f17db9e0e2ada094332",
     "976860ddce8db81b04328ff6c8f910a60b0b2ef0ce01a44aaf7c70b31d4fb3a6",
     "b6ab64d56fba4e555fc2c1a56cbd5e71c54960e984341fc2d7df72f0e8df5b94",
-    "5c96d92acd5fb86f3dcae38c372a7cc30fba4001783576680c43f91189cdc7b6"
+    "5c96d92acd5fb86f3dcae38c372a7cc30fba4001783576680c43f91189cdc7b6",
+    "88fd2f4c96d75dcbb3b9b139a8c1ca4a5feaeb84df507332b17bd4ff8b282f07",
+    "fdb1442a9156cc3b839cd35b52eb8eba2b615c4793a5a4981aa25fce8333a302",
+    "4f677a488c5b7f96b2e400cc131823796136aacb421e4594452796a5246272e5",
+    "e44e03a2b7a2a82c24281088e8893f6e298ac8cdd53c35c416a03db4743879cc"
   ],
   "titles": [
-    "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
-    "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "Light rain and snowfall likely in Himalayan regions",
     "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
     "You Can’t Be Hyperbolic Enough About Clint Eastwood",
@@ -5301,13 +5298,16 @@
     "RSP Chair Lamichhane returns to Kathmandu",
     "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
     "Ruth Jones vows Gavin and Stacey will not return to screens",
-    "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield"
+    "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+    "Nepali women’s cricket team to play T20 series in Bhutan",
+    "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 15,
-      "entertainment": 15,
-      "nepal": 15,
+      "gaming": 16,
+      "entertainment": 16,
+      "nepal": 16,
       "music": 4,
       "science": 2,
       "tech": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 150
+    "calls": 151
   }
 }
