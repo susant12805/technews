@@ -1,9 +1,5 @@
 {
   "seen": [
-    "522ebe6485bb816bc42cb92e5b11fa6fd1b59b28874c69cf18ab0aebd2d28f71",
-    "4ae87ec24df1c19e5cf5cd96fc1e7ea3aa00d243c35ada748581172f597c74c2",
-    "3455797df11a9565a400e8cf9b5bb027ad7bacfacc0660ddb4a960ae6bcb73b2",
-    "4d5f3d4ba916677411dd86253e1b0f65f23d0de4bc396a303aa9bc79e770dd93",
     "91e16b5377a8d16918db0b48ce10524414608386f52a2d5768b91110c6df83d0",
     "c0a2cd7ef1ec2bad68abf41723192307d5e092a15a144e57a179a30d3acb4ffc",
     "370ac90cd47f520cd829bde10daccb6230c2e01b2533a9ca7753ae852b12d069",
@@ -4999,12 +4995,13 @@
     "7e4211a5478155cc14742e09b9c30bb7f151518029fafb32803b1c32a49bb81e",
     "3f483554b01dc027a73508a8f455006eaad81fab206d879b45ad505ef15a88ce",
     "18cf98f34a4ac1279feab2e8656332dcd85c586fb9ad40517c17080e94382b7c",
-    "8f6a8caeaae5522c12712144283d14b06ef91bcb273cf102b3b91f03d1a93bf6"
+    "8f6a8caeaae5522c12712144283d14b06ef91bcb273cf102b3b91f03d1a93bf6",
+    "04273faf962271235f8c18c2f6507cc6eb0687831371426269772c529849a7e0",
+    "16c69fb19510dfec693172fda8400f43d54b2d31a8d090475698916b0f1ae2a5",
+    "fc0bff13b406a327f7b20cb6f4047afaf8d78412b70e93ad0a3c7cd556f999f8",
+    "a44838ebcb7c1cbf0d21cd38154a88b14875565b0b6f3d09bf44b9ee3bd6f498"
   ],
   "titles": [
-    "Listen to Dijon’s New Compilation Unfinished Bizness (2023ish-2025)",
-    "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-    "Jonathan Majors ‘Can’t Wait to Support’ and Watch ‘Avengers: Doomsday’ Despite Marvel Firing Him as Kang: ‘I’d Like to See How They Put It All Together’",
     "Foreign eyes on Nepal’s airports again",
     "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
     "Panteón Rococó Temporarily Bids Farewell to the Stage: ‘It’s Time to Enjoy What We’ve Harvested & Embrace What’s to Come’",
@@ -5301,19 +5298,22 @@
     "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
     "Government to form commission to investigate Dolakha helicopter crash",
     "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
-    "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later"
+    "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later",
+    "Minister Timilsina pledges to improve telecom and internet services in Doti",
+    "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
+    "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 11,
-      "entertainment": 11,
-      "nepal": 11,
+      "gaming": 12,
+      "entertainment": 12,
+      "nepal": 12,
       "music": 3,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 110
+    "calls": 111
   }
 }
