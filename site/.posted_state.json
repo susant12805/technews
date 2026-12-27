@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2c8454c7818875aae7ef17632ac3990832df520d6f1bafdd7cb7b7c441226ff0",
     "961a12e78c928b67e3bc549eddcc801494da30a09dca0e6169628cfd7fe3f521",
     "66e506b220d6bfb9a4edf2a0600c0634e12db70ca818bdc35df9d84fc65a9fd6",
     "5528362d628fabaa1464fa55b0bef57cebcb6792c250951d2cdd58b8231cb29e",
@@ -4999,10 +4998,10 @@
     "e43982b4dfff248c3de6d4e6c7ae814144ea91312a23258ad0c41e7dfd68bb18",
     "defa85b12c24d7e7e0ad4a7877de2ec80f89f9da520c1996636da5277ec2075c",
     "6b90e16685bd66a6fc61a4c2bf63d756f9655e9aae3c5035565b6796de95413e",
-    "2c7076e17a15ba97bb64d2bedaa7a26221716b2d95ca1760638a8796822428ae"
+    "2c7076e17a15ba97bb64d2bedaa7a26221716b2d95ca1760638a8796822428ae",
+    "90ef3c92a0bc204b700074e623c530e1a7086deb1ad299edaef1eac858a1062e"
   ],
   "titles": [
-    "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
     "Show HN: Tracking HN sentiment on AI labs and their models",
     "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
     "15 Ordinances presented in HoR",
@@ -5301,7 +5300,8 @@
     "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
     "Three bodies recovered in Simrik Air helicopter crash",
     "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
-    "Marvel is Officially Rebooting The Hulk in 2027"
+    "Marvel is Officially Rebooting The Hulk in 2027",
+    "John Scalzi chooses his favourite science-fiction novel"
   ],
   "daily": {
     "2026-12-27": {
@@ -5309,7 +5309,7 @@
       "entertainment": 8,
       "nepal": 8,
       "music": 2,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {
