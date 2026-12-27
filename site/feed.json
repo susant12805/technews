@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-27T15:50:36.529406+00:00",
+  "updated": "2026-12-27T16:00:38.987283+00:00",
   "posts": [
+    {
+      "id": "b6ab64d56fba4e555fc2c1a56cbd5e71c54960e984341fc2d7df72f0e8df5b94",
+      "created_at": "2026-12-27T16:00:38.987283+00:00",
+      "category": "business",
+      "headline": "TechCrunch Announces 21 Top Startups From Startup Battlefield",
+      "summary": "TechCrunch has released the full list of 21 top consumer, edtech, and social impact startups selected from thousands of Startup Battlefield applicants. The selected companies were highlighted for what makes them special in the annual pitch contest.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b6ab64d56fba4e555fc2c1a56cbd5e71c54960e984341fc2d7df72f0e8df5b94",
+      "source_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "976860ddce8db81b04328ff6c8f910a60b0b2ef0ce01a44aaf7c70b31d4fb3a6",
       "created_at": "2026-12-27T15:50:36.529406+00:00",
@@ -2434,23 +2448,6 @@
       "hot": false,
       "headline_ne": "सञ्चारमन्त्री डा. तिमिल्सिनाद्वारा जुम्लाका हुलाक र टेलिकम कार्यालयको निरीक्षण",
       "summary_ne": "जुम्ला, मङ्सिर २५: सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले हुलाक कार्यालय र नेप..."
-    },
-    {
-      "id": "9ebf4475e0494bb7998aa7c18e5cf9db547f001f1ee70f8f42bf2a352cf3a653",
-      "created_at": "2026-12-25T17:05:31.739607+00:00",
-      "category": "entertainment",
-      "headline": "Netflix Confirms 19 Scripted Series Returning in 2027",
-      "summary": "Netflix has announced that 19 of its scripted series will return with new seasons in 2027. The streamer revealed the lineup in a promotional spot released on December 25. The returning shows include popular titles such as Wednesday, One Piece, Untamed, The Watcher, and Forever.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/WEdnesday-One-Piece-Untamed.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9ebf4475e0494bb7998aa7c18e5cf9db547f001f1ee70f8f42bf2a352cf3a653",
-      "headline_ne": "नेटफ्लिक्सले २०२७ मा फर्किने १९ वटा शृङ्खलाहरूको पुष्टि गर्यो",
-      "summary_ne": "नेटफ्लिक्सले आफ्ना १९ वटा स्क्रिप्टेड शृङ्खलाहरू २०२७ मा नयाँ सत्रका साथ फर्किने घोषणा गरेको छ। स्टेमरले डिसेम्बर २५ मा जारी गरेको एक प्रवर्द्धनात्मक विज्ञापनमार्फत यो सूची सार्वजनिक गरेको हो। फर्किने कार्यक्रमहरूमा वेडनेसडे, वन पिस, अनटेम्ड, द वाचर र फरेभर जस्ता लोकप्रिय शीर्षकहरू समावेश छन्।",
-      "source_title": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-26T13:00:38.067752+00:00"
     }
   ]
 }

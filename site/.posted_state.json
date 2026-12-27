@@ -1,6 +1,5 @@
 {
   "seen": [
-    "22a9ed812ca5a105a6c71c42b2b087b85a7800b6163d7b78f44f7362881ac3e8",
     "d598bf13360b2bb5f94e8ada5108df3c70858d56f6b10b18aa7488c87dd3ecf1",
     "a6569b71ca882854fef4be8bcbf3e28d681f7e49447b4be00d5424bd8f461927",
     "1016f9a2b1097407588b4b3535b03fcb83ec4a703bcdfc723eae65ac70065364",
@@ -4999,10 +4998,10 @@
     "ac55060ec9c7725966418006f47c7a1e6eb11e174db420592c648092bdf4a194",
     "73ee4f23ee7787e47bef14e95a52750411316a4702f67a2c78580f4b21a0dc33",
     "b0968593bcfef2d0b7c76d5baba8939fa7718dc0bae87f17db9e0e2ada094332",
-    "976860ddce8db81b04328ff6c8f910a60b0b2ef0ce01a44aaf7c70b31d4fb3a6"
+    "976860ddce8db81b04328ff6c8f910a60b0b2ef0ce01a44aaf7c70b31d4fb3a6",
+    "b6ab64d56fba4e555fc2c1a56cbd5e71c54960e984341fc2d7df72f0e8df5b94"
   ],
   "titles": [
-    "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
     "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
     "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
     "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -5301,7 +5300,8 @@
     "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
     "RSP Chair Lamichhane returns to Kathmandu",
     "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
-    "Ruth Jones vows Gavin and Stacey will not return to screens"
+    "Ruth Jones vows Gavin and Stacey will not return to screens",
+    "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield"
   ],
   "daily": {
     "2026-12-27": {
@@ -5311,11 +5311,11 @@
       "music": 4,
       "science": 2,
       "tech": 1,
-      "business": 2
+      "business": 3
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 141
+    "calls": 142
   }
 }
