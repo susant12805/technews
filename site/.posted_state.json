@@ -1,8 +1,5 @@
 {
   "seen": [
-    "1f7486dbe225ff9258131ddf7d241f680629264bf0b0172eef72a364ad1d78ff",
-    "832e158576841374548c5683c45a7d4565c2bb56c670e8a590b7ef256f12d304",
-    "56bc36eb0cf1dad2303e0e1f3ba7cad6e07b5017811e550728493c6116b12cc9",
     "acb99a7abf79ef7781b451db35e6554a4e110558133b4af313e5494c950bb170",
     "2c8454c7818875aae7ef17632ac3990832df520d6f1bafdd7cb7b7c441226ff0",
     "961a12e78c928b67e3bc549eddcc801494da30a09dca0e6169628cfd7fe3f521",
@@ -4999,12 +4996,12 @@
     "23b179fc7860837bde9449bb64fe6e76dbe3c67991ca02fc0aaf187e77671ef2",
     "959e4d46c35f7bbb6305caee1a5168eeadc575b939ceb03944f87da0c67d6730",
     "f1a9b4893d9c67da717f19359eef3113be863d5e20a7d927b4db71ac95237442",
-    "dcd081e05a600c61d2e5d50e34360ff6ebe6db3dd25f607b9503e9accb6ad672"
+    "dcd081e05a600c61d2e5d50e34360ff6ebe6db3dd25f607b9503e9accb6ad672",
+    "e43982b4dfff248c3de6d4e6c7ae814144ea91312a23258ad0c41e7dfd68bb18",
+    "defa85b12c24d7e7e0ad4a7877de2ec80f89f9da520c1996636da5277ec2075c",
+    "6b90e16685bd66a6fc61a4c2bf63d756f9655e9aae3c5035565b6796de95413e"
   ],
   "titles": [
-    "Government tables 15 ordinances as opposition compels special session",
-    "Here’s Why Fans Think Rosalía’s Holiday Message Is a Reaction to Ex Rauw Alejandro Revealing He’s a Dad",
-    "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
     "Joe Russo Didn’t Direct ‘Avengers: Doomsday,’ But He’s Still Getting All Your Tweets About It",
     "Show HN: Tracking HN sentiment on AI labs and their models",
     "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
@@ -5301,19 +5298,22 @@
     "AI vs encryption – will our data be safe in 2027?",
     "Simrik Air helicopter crashes in Dolakha",
     "‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death",
-    "Batman's New Movie Makes a (Very) R-Rated Change from the Comics"
+    "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
+    "Three bodies recovered in Simrik Air helicopter crash",
+    "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+    "Marvel is Officially Rebooting The Hulk in 2027"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 7,
-      "entertainment": 7,
-      "nepal": 7,
+      "gaming": 8,
+      "entertainment": 8,
+      "nepal": 8,
       "music": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 70
+    "calls": 71
   }
 }
