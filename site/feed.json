@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T14:40:33.018222+00:00",
+  "updated": "2026-12-27T14:55:29.679216+00:00",
   "posts": [
+    {
+      "id": "a78bdad06e8349ff8e7961e06f24f53cf66e3bc03b540fa9ff56e264906c34f4",
+      "created_at": "2026-12-27T14:55:29.679216+00:00",
+      "category": "entertainment",
+      "headline": "Deluxe albums keep listeners hooked despite quality questions",
+      "summary": "Artists are adding new tracks to albums to keep audiences listening longer. However, some critics have raised questions regarding the overall quality of the music.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/59f9/live/ad4bf430-01d3-11f2-857b-116d6e26972c.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a78bdad06e8349ff8e7961e06f24f53cf66e3bc03b540fa9ff56e264906c34f4",
+      "headline_ne": "गुणस्तरमा प्रश्न उठे पनि डिलक्स एल्बमले श्रोतालाई आकर्षित गरिरहेको छ",
+      "summary_ne": "कलाकारहरूले श्रोतालाई लामो समयसम्म सुन्न आकर्षित गर्न एल्बमहरूमा नयाँ ट्र्याकहरू थपिरहेका छन्। यद्यपि, केही समीक्षकहरूले संगीतको समग्र गुणस्तरको बारेमा प्रश्न उठाएका छन्।",
+      "source_title": "Deluxe albums are keeping us hooked - for better or worse",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7ce3da43657fadf965b807c0c5b9d7f31d6069e3353685ade7b43e8293585f57",
       "created_at": "2026-12-27T14:40:33.018222+00:00",
@@ -2438,22 +2454,6 @@
       "source_title": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "7d1955d8a1e5933d4460e18444d117e8d0214275aab4e2e6f2ba021931614288",
-      "created_at": "2026-12-25T15:00:49.433296+00:00",
-      "category": "music",
-      "headline": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
-      "summary": "From holiday toy drives to musical gifts, Elena Rose, Jowell, Grupo Niche and more are spreading Christmas cheer across the Americas.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/latin/fuerza-regida-toy-giveaway-uplifting-moments-1236412632/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7d1955d8a1e5933d4460e18444d117e8d0214275aab4e2e6f2ba021931614288",
-      "source_title": "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फुएर्सा रेजिडाले सान बर्नार्डिनोमा ५,००० भन्दा बढी खेलौना बाँडे, ल्याटिन संगीतका अन्य प्रेरणादायी क्षणहरू",
-      "summary_ne": "हलिडे खेलौना वितरणदेखि सांगीतिक उपहारहरूसम्म, एलेना रोज, जोवेल, ग्रुुपो निचे लगायतका कलाकारहरूले अमेरिकाभर क्रिसमसको खुसी बाँडिरहेका छन्।"
     }
   ]
 }
