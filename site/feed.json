@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-27T18:15:41.981032+00:00",
+  "updated": "2026-12-27T18:26:01.699961+00:00",
   "posts": [
+    {
+      "id": "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
+      "created_at": "2026-12-27T18:26:01.699961+00:00",
+      "category": "tech",
+      "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "https://epoch.ai/data-insights/nvidia-euv-capacity-share https://news.ycombinator.com/item?id=51073598",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
+      "source_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-27T18:26:01.699961+00:00"
+    },
     {
       "id": "dd18f15e7bc6ff2abf85d0751cba2d08129c3ba53b6ca5f8077a149cede9e5aa",
       "created_at": "2026-12-27T18:15:41.981032+00:00",
@@ -2437,22 +2452,6 @@
       "hot_since": "2026-12-25T20:50:27.425907+00:00",
       "headline_ne": "क्रिसमस इभ बक्स अफिस: ‘एभेन्जर्स: डुम्सडे’ २४ मिलियन डलरसहित अग्रस्थानमा, ‘जुमान्जी ३’ ले प्रिभ्युमा ५६ लाख डलर कमायो",
       "summary_ne": "क्रिसमस इभमा ‘एभेन्जर्स: डुम्सडे’ ले बक्स अफिसमा वर्चस्व जमाएको छ। डिज्नीको यो मार्भल सिक्वेलले उत्तर अमेरिकासका ४,०२० हलबाट बिहीबार २४.२ मिलियन डलर संकलन गरेको छ। ‘डुम्सडे’ ले आफ्नो… को अनुमानित कमाइ ११५ मिलियनदेखि १३० मिलियन डलरका साथ अन्य फिल्महरूलाई सहजै पछि पार्नेछ।"
-    },
-    {
-      "id": "6408047e894c3809837db14c7bdc022ed9f4aa4dbe9363a83c2394b60f5a33b1",
-      "created_at": "2026-12-25T20:40:29.141941+00:00",
-      "category": "gaming",
-      "headline": "Disney Plus offers Marvel fans a break this Christmas",
-      "summary": "Disney Plus is giving Marvel fans a break for the holidays. The platform is offering relief with no new Marvel content currently scheduled.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/disney-plus-marvel-television-break-avengers-secret-wars/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-screenshot.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6408047e894c3809837db14c7bdc022ed9f4aa4dbe9363a83c2394b60f5a33b1",
-      "headline_ne": "डिसने प्लसले यस पटकको क्रिसमसमा मार्भल फ्यानहरूलाई विश्राम दिएको छ",
-      "summary_ne": "डिसने प्लसले यस चाडपर्वको अवसरमा मार्भल फ्यानहरूलाई विश्राम दिइरहेको छ। हाल कुनै नयाँ मार्भल सामग्री तालिकाबद्ध नगरिएको हुनाले यो विश्राम प्राप्त भएको हो।",
-      "source_title": "Disney Plus just gave Marvel fans the best Christmas present: a break",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

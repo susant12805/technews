@@ -1,7 +1,5 @@
 {
   "seen": [
-    "50a1815909a3f7eb3c6447113e0a411e17543e22527b12b2e09dbebd94efd92e",
-    "fadee8be4754478f124f6ba6b4e0350ff99be8d23d8b13fa6c57b4d250e61285",
     "1511c1c3c397eb5b26761fb921176f91da6bd33a963a03f21d0aa7d8c92a4f82",
     "cdafbbd58d4936cb25d2c9417285a7193967383c698b6daf450584d957e77c23",
     "b240daec5458a48cdba6813efd5344da0e4a72d65ff2cd5531b877fdb9116b67",
@@ -4999,10 +4997,11 @@
     "8ac0eab93816540a2c707f29cfa9a1d742cfe92e9e3a83ed5acb6429567b2662",
     "a0de5e6d4160ad2c23054309f73c57dad8c479013869583274f0db6626cbc9d9",
     "6e82bb48abff31521f60e2158bf1e1e91f75f602885fc93e10eec7018d6a5e90",
-    "dd18f15e7bc6ff2abf85d0751cba2d08129c3ba53b6ca5f8077a149cede9e5aa"
+    "dd18f15e7bc6ff2abf85d0751cba2d08129c3ba53b6ca5f8077a149cede9e5aa",
+    "460595537776b91b563a8f4732075e23584b49f6eabaef9d7be278c1f92f539b",
+    "dbca27bd2e6470b2816346b0f4916307b274fb182aaca3b9103f4ccd8fa8648c"
   ],
   "titles": [
-    "A sonnet for another machine",
     "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
     "Lizzo Reveals She Underwent Hair Transplant After Struggling With Traction Alopecia: ‘We’re Gonna Fill These Edges In, Honey’",
     "Neon vs. Opus: we measured what benchmarks can't tell you",
@@ -5301,7 +5300,8 @@
     "Record rush to court before no-fault evictions ended",
     "‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig",
     "Elephants worshiped at Chitwan Tourism Festival",
-    "5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV"
+    "5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV",
+    "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
   ],
   "daily": {
     "2026-12-27": {
@@ -5310,7 +5310,7 @@
       "nepal": 17,
       "music": 4,
       "science": 2,
-      "tech": 1,
+      "tech": 2,
       "business": 5,
       "ai": 1
     }
