@@ -1,9 +1,5 @@
 {
   "seen": [
-    "fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
-    "5f894bdb887a5fc263a618ad87dc28153d3e7feb9233641ea32d68ddf0795b65",
-    "22407ea86eed673aada4637a10b287b8e8abbaa18dcc8803373bdd14b71896c5",
-    "33e1b4fbf890031520593ec4367ed6d34413b1f5c55ea31a473bc3cc7c30ed11",
     "a4497c7fff268de637724643289ffc36f3a4d82838ce5444e07046e90e84c085",
     "42321c5346f5100b8ec91c3264505777dd655c1d1a176d8e2bf58d7f5a2e8578",
     "c1a038d9e94ca3d540ed88e0498d4f110b24c09adb2919ab0d68c39352fc65be",
@@ -4999,12 +4995,13 @@
     "f057c3a6de2c615f9ecad48cba5978be2a3918ce70ccf24307cd803ff28324da",
     "023b55647a48c504de359a868d1b4a05d59ff6addcaa3f775df9de1ff171ee59",
     "6d85af983a5be3ed973a635469883dc3da9d502e39765784ac3a0bbcf48628d3",
-    "5194fbd86f8d696276c0bda0a6a6b5aabec5f3e00aaf84615db9152bcf7c2772"
+    "5194fbd86f8d696276c0bda0a6a6b5aabec5f3e00aaf84615db9152bcf7c2772",
+    "3c9a7209ae6ed57f53f48cce4da8c2178f776269f8461fb9c38114506db3edad",
+    "b57e2b3d838bd3b35b856af9ea10c9a27e85ce7680f6f7ea6853b73d187beedc",
+    "0704065a7b4d0f8d569c12028594545a6064430bbc0c4ad1905cbb19f17a8b2a",
+    "30fa6ca79b709eabb8f192086e309daa494a34f541e0e77f88123ffa24c25313"
   ],
   "titles": [
-    "Govt tables various ordinances to House of Representatives",
-    "Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’",
-    "Inside Anthropic, AI agents run the show and humans try to catch up",
     "Leonardo DiCaprio Remembers His ‘J. Edgar’ Director Clint Eastwood: “A Legend And An Absolute Original”",
     "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
     "Arrest warrant issued against Hotel Himalaya chairman Nabin Tuladhar in Inam Sapkota case",
@@ -5301,18 +5298,21 @@
     "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
     "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
     "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
-    "Pokhara tourism entrepreneurs urge home minister to address industry concerns"
+    "Pokhara tourism entrepreneurs urge home minister to address industry concerns",
+    "Three killed in 19 road accidents across Kathmandu Valley",
+    "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+    "Netflix Officially Confirms New Twilight Series for Two Seasons"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 4,
-      "entertainment": 4,
-      "nepal": 4,
+      "gaming": 5,
+      "entertainment": 5,
+      "nepal": 5,
       "music": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 40
+    "calls": 41
   }
 }
