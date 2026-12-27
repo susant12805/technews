@@ -1,6 +1,52 @@
 {
-  "updated": "2026-12-27T02:20:30.282787+00:00",
+  "updated": "2026-12-27T02:40:37.909272+00:00",
   "posts": [
+    {
+      "id": "023b55647a48c504de359a868d1b4a05d59ff6addcaa3f775df9de1ff171ee59",
+      "created_at": "2026-12-27T02:40:37.909272+00:00",
+      "category": "nepal",
+      "headline": "Pokhara tourism entrepreneurs urge home minister to address industry concerns",
+      "summary": "POKHARA: Tourism entrepreneurs in Pokhara have urged Home Minister Sudan Gurung to address key challenges facing the tourism industry and create a more business-friendly environment. During a meeting with representatives of tourism-related organizations in Pokhara on Saturday…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/27/581130/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Sudan-Gurung-Pokhara-400x220.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=023b55647a48c504de359a868d1b4a05d59ff6addcaa3f775df9de1ff171ee59",
+      "source_title": "Pokhara tourism entrepreneurs urge home minister to address industry concerns",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "f057c3a6de2c615f9ecad48cba5978be2a3918ce70ccf24307cd803ff28324da",
+      "created_at": "2026-12-27T02:40:37.907483+00:00",
+      "category": "entertainment",
+      "headline": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One…",
+      "summary": "SPOILER ALERT: This article contains spoilers for the final season of “Emily in Paris,” now streaming on Netflix. “Emily in Paris” came to a close with its sixth and final season on Christmas Eve, but stars Lily Collins and Ashley Park already have plans in mind for a potential…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_30_03_03R_cda415.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f057c3a6de2c615f9ecad48cba5978be2a3918ce70ccf24307cd803ff28324da",
+      "source_title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-27T02:40:37.907483+00:00"
+    },
+    {
+      "id": "3b74bf9804cbada6ad805e4047493efd12e7402b49be7fab5f14d2ce8d52613d",
+      "created_at": "2026-12-27T02:40:37.905274+00:00",
+      "category": "gaming",
+      "headline": "Dentist Allows Patients to Trade Pokémon Cards for Root Canals",
+      "summary": "Dr. David Ochoa, a dental hygienist and Pokémon collector in central Mexico, has introduced a payment plan that lets patients trade Pokémon cards for dental procedures like root canals.",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+      "image": "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3b74bf9804cbada6ad805e4047493efd12e7402b49be7fab5f14d2ce8d52613d",
+      "headline_ne": "दन्तचिकित्सकले बिरामीहरूलाई रुट क्यानालको सट्टामा पोकेमोन कार्ड साट्न अनुमति दिए",
+      "summary_ne": "मध्य मेक्सिकोका दन्त चिकित्सक तथा पोकेमोन सङ्कलक डा. डेभिड ओचोआले आफ्नो क्लिनिकमा एक नयाँ भुक्तानी योजना ल्याएका छन्, जसअन्तर्गत बिरामीहरूले रुट क्यानाल जस्ता दन्त प्रक्रियाहरूको भुक्तानी पोकेमोन कार्डमार्फत गर्न सक्नेछन्।",
+      "source_title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-27T02:40:37.905274+00:00"
+    },
     {
       "id": "5ea3916cc318795e631735e55dd856374c745c8cb53cc428e7ed66c9505bc654",
       "created_at": "2026-12-27T02:20:30.282787+00:00",
@@ -2402,54 +2448,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-25T04:40:28.872026+00:00"
-    },
-    {
-      "id": "8f21feb1e3f7d39b698681f62fc0e7830aa886074753a3feb2da4639a8196bd0",
-      "created_at": "2026-12-25T02:40:33.577405+00:00",
-      "category": "music",
-      "headline": "Tragedy Khadafi, New York Rap Architect, Dies at 55",
-      "summary": "Tributes have since poured in from N.O.R.E., Havoc, and NYC Mayor Zohran Mamdani.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/tragedy-khadafi-death-new-york-rapper-dies-obituary-1236413117/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8f21feb1e3f7d39b698681f62fc0e7830aa886074753a3feb2da4639a8196bd0",
-      "source_title": "Tragedy Khadafi, New York Rap Architect, Dies at 55",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "न्युयोर्कका र्याप आर्किटेक्ट ट्रेजेडी खाडाफीको ५५ वर्षको उमेरमा निधन",
-      "summary_ne": "त्यसपछि एन.ओ.आर.ई., हाभोक र न्युयोर्कका मेयर जोहरान मामडानीलगायतले श्रद्धाञ्जली अर्पण गरेका छन्।"
-    },
-    {
-      "id": "fdf86c101cfdffbb4a6a2042e82c388f190196a5d186357604c5b80e962823cc",
-      "created_at": "2026-12-25T02:40:33.553012+00:00",
-      "category": "gaming",
-      "headline": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
-      "summary": "One of the greatest gangster movies ever made, Scarface, leaves Netflix at the end of the month.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/scarface-streaming-leaving-netflix-december-2026/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23985686/scarface.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fdf86c101cfdffbb4a6a2042e82c388f190196a5d186357604c5b80e962823cc",
-      "source_title": "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अल पचिनोको १०/१० रेटिङ भएको ८० को दशकको ग्याङ्स्टर थ्रिलर फिल्म स्ट्रिमिङबाट हट्दै",
-      "summary_ne": "अहिलेसम्म बनेका उत्कृष्ट ग्याङ्स्टर फिल्महरूमध्ये एक 'स्कारफेस' महिनाको अन्त्यमा नेटफ्लिक्सबाट हट्दैछ।"
-    },
-    {
-      "id": "a8a0f24a61045318ec3bdab7a8848c445267d8f1ff0fdd98b1a0f0b225966835",
-      "created_at": "2026-12-25T02:40:33.550536+00:00",
-      "category": "nepal",
-      "headline": "No uniformity in unpackaged milk prices, rates vary from dairy to dairy",
-      "summary": "Dairy operators say prices vary depending on milk fat, SNF content, quality, and processing and transportation costs.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/money/2026/12/25/no-uniformity-in-unpackaged-milk-prices-rates-vary-from-dairy-to-dairy",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb-1798162315.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a8a0f24a61045318ec3bdab7a8848c445267d8f1ff0fdd98b1a0f0b225966835",
-      "source_title": "No uniformity in unpackaged milk prices, rates vary from dairy to dairy",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "खुला दूधको मूल्यमा एकरूपता छैन, डेरीपिच्छे फरक-फरक दर",
-      "summary_ne": "दूधमा फ्याट, एसएनएफ (एसएनएफ) को मात्रा, गुणस्तर तथा प्रशोधन र ढुवानी लागतका आधारमा मूल्य फरक पर्ने डेरी सञ्चालकहरूले बताएका छन्।"
     }
   ]
 }

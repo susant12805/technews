@@ -1,8 +1,5 @@
 {
   "seen": [
-    "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
-    "6e720a665ec56d087e1ee86924c5959bb16e8bee84b3fa1eca18044464737fa5",
-    "0b0d8243fec72405269fdf44f739fe5b5e3aa992940f90901e91273e13780b82",
     "0f5975d39379200347075ff0ce3dc6b72c8a7dba584a7ef998d4399ae55a0f19",
     "16f3f13f8e757106a7c3f8d40c269f027f7bad01cd1c1c32a3125849162ddba8",
     "fa2a8308cb7db75217ef9fa9eb5b706234e0ca0cbde9219fea7183de76756bfa",
@@ -4999,12 +4996,12 @@
     "62481bad508bf08ee5fdc32e3ae47c06e3d03e40ef8a55c3f5023f19a93b3764",
     "3be41175596c1e30a2c194aa3554cff1ecc122257983bfa3d2f89bb5ac915d77",
     "23a5c21089c7b7e66f4ebf370560c28c38f12ae8c636f431158520c6a63c4dc0",
-    "5ea3916cc318795e631735e55dd856374c745c8cb53cc428e7ed66c9505bc654"
+    "5ea3916cc318795e631735e55dd856374c745c8cb53cc428e7ed66c9505bc654",
+    "3b74bf9804cbada6ad805e4047493efd12e7402b49be7fab5f14d2ce8d52613d",
+    "f057c3a6de2c615f9ecad48cba5978be2a3918ce70ccf24307cd803ff28324da",
+    "023b55647a48c504de359a868d1b4a05d59ff6addcaa3f775df9de1ff171ee59"
   ],
   "titles": [
-    "Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut",
-    "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
-    "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
     "Govt tables various ordinances to House of Representatives",
     "Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’",
     "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -5301,18 +5298,21 @@
     "Western low-pressure system to bring cloudy weather",
     "11 Ways Star Wars Proved It’s Far From Dead in 2026",
     "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
-    "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70"
+    "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
+    "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+    "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
+    "Pokhara tourism entrepreneurs urge home minister to address industry concerns"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 3,
-      "entertainment": 3,
-      "nepal": 3,
+      "gaming": 4,
+      "entertainment": 4,
+      "nepal": 4,
       "music": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 30
+    "calls": 31
   }
 }
