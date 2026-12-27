@@ -1,8 +1,5 @@
 {
   "seen": [
-    "a02f194cbe2f46e3529d2f576a52e9cc6ff2d47379646d26d2c60107d6a2c345",
-    "fb421a2d6db4fb54df0bc1eeddc557b89c72feff3310cae68424d76f54738752",
-    "e8eed9cdaf275303c2f54db788f958d300d66a366141f041a104c2750ccf3d2e",
     "95820852a0f863c60b775d7a875b10094aa4e7c86ef82d3c2bcbf0a921386aa4",
     "7b4ba74783456a630572674f4264ca23a3e0ae65f56967e9f24822b6a8496556",
     "dd3328d3d7bf3dee1e6ba90d312e0472885a007d8a94dd937b733cc619947ba1",
@@ -4999,12 +4996,12 @@
     "a92e7cbafeb2985b77796a8fc9b39da0e106554959360989a7a655d1a838fc42",
     "d4271fd825152ed52c69849126f7bb12a4bc927b5b04e545c41bdfb210e016e7",
     "5c38191ecb37c9eb5bafbf3c3d751590ba56a2211d689481766caab7ab03307f",
-    "100d22feddc7defd24589b0bb16f73589c98fa0691956686e720ca61a9d3b643"
+    "100d22feddc7defd24589b0bb16f73589c98fa0691956686e720ca61a9d3b643",
+    "5ef846a25e05f1796ffe97de3f56970f3a70063c319542f82701369342424c04",
+    "62481bad508bf08ee5fdc32e3ae47c06e3d03e40ef8a55c3f5023f19a93b3764",
+    "3be41175596c1e30a2c194aa3554cff1ecc122257983bfa3d2f89bb5ac915d77"
   ],
   "titles": [
-    "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-    "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "See the data behind our investigation of deaths at the border",
     "Researchers find many papers have randomly generated data",
     "Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut",
     "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
@@ -5301,18 +5298,21 @@
     "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
     "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
     "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction",
-    "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve"
+    "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+    "Western low-pressure system to bring cloudy weather",
+    "11 Ways Star Wars Proved It’s Far From Dead in 2026",
+    "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 2,
-      "entertainment": 2,
-      "nepal": 2,
+      "gaming": 3,
+      "entertainment": 3,
+      "nepal": 3,
       "music": 1
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 20
+    "calls": 21
   }
 }
