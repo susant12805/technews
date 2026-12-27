@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T08:41:07.706803+00:00",
+  "updated": "2026-12-27T09:01:14.945402+00:00",
   "posts": [
+    {
+      "id": "64a214ff7933ded094757d14387bb7e7bf04298a8051b7c622d79b38930d40a9",
+      "created_at": "2026-12-27T09:01:14.945402+00:00",
+      "category": "gaming",
+      "headline": "M. Night Shyamalan's Split is Leaving Netflix on January 1",
+      "summary": "M. Night Shyamalan’s film Split, featuring a performance by James McAvoy, is officially leaving Netflix on January 1. Viewers can watch the supervillain origin story on the platform before it departs.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/split-james-mcavoy-leaving-netflix-january-2027/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/10/MCDSPLI_EC100.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=64a214ff7933ded094757d14387bb7e7bf04298a8051b7c622d79b38930d40a9",
+      "headline_ne": "एम. नाइट श्यामलनको फिल्म 'स्प्लिट' जनवरी १ मा नेटफ्लिक्सबाट हट्दै",
+      "summary_ne": "एम. नाइट श्यामलनद्वारा निर्देशित र जेम्स म्याकाभोयको अभिनय रहेको 'स्प्लिट' फिल्म आगामी जनवरी १ मा नेटफ्लिक्सबाट हट्दैछ। यो सुपरभिलेन ओरिजिन कथा प्लेटफर्मबाट हटाउनु अघि दर्शकहरूले हेर्न सक्नेछन्।",
+      "source_title": "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4ae35ab878dd04ee0dc0b9ec4670fecb09e500e46590d01cdec9f38c405d1054",
       "created_at": "2026-12-27T08:41:07.706803+00:00",
@@ -2438,22 +2454,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-25T09:50:52.624129+00:00"
-    },
-    {
-      "id": "8bfe3b64c625887556f8733ed2db3c16b9efc05cfcc0f09557d01f033e822c22",
-      "created_at": "2026-12-25T09:05:26.418186+00:00",
-      "category": "gaming",
-      "headline": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
-      "summary": "Sci-fi miniseries that accomplish a lot within 12 or less episodes.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/8-sci-fi-miniseries-perfect-hook-first-episode/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/mv5bnwyzmda5mjqtzmnlns00nwrllwexmtqtogexowmwnjq2ntexxkeyxkfqcgc-_v1_.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8bfe3b64c625887556f8733ed2db3c16b9efc05cfcc0f09557d01f033e822c22",
-      "source_title": "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पहिलो एपिसोडबाटै आकर्षित गर्ने ८ उत्कृष्ट साइन्स-फिक्सन मिनिसिज",
-      "summary_ne": "साइन्स-फिक्सन मिनिसिज जसले १२ वा त्यसभन्दा कम एपिसोडमा धेरै कुरा समेटेका छन्।"
     }
   ]
 }

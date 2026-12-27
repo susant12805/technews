@@ -1,6 +1,5 @@
 {
   "seen": [
-    "b7df46a7e10bc766b6a3f7139a8569c96268cfef5009bd8f093df88da2909689",
     "ae31bd9b52c3cd1ef27dc47f20ab91f795ef96d5ef3e88e448e9e576cb37543e",
     "bad0ce466bcbf0b2d3760f581005003df0e6aacb45a49da40bef49f1493c4905",
     "e5ae2d595b61bb75eb9f813ef4123e8e6b206f66392601db8e839ca70a4af73c",
@@ -4999,10 +4998,10 @@
     "c58ac666e25590433dfbdccd58775396609143e0da598cf56249e51e80bdce94",
     "706bde41d5245a7bd58fff58441caa49f6d39aee639081c462af5d968623170e",
     "4ae35ab878dd04ee0dc0b9ec4670fecb09e500e46590d01cdec9f38c405d1054",
-    "66b748ac6285d674a6204e76a808881e917b7a02eaaa61e62f2ef1d92cdfa2de"
+    "66b748ac6285d674a6204e76a808881e917b7a02eaaa61e62f2ef1d92cdfa2de",
+    "64a214ff7933ded094757d14387bb7e7bf04298a8051b7c622d79b38930d40a9"
   ],
   "titles": [
-    "Justin Timberlake Previews an Unreleased Song in the Final Episode of ‘Timberlake’ Docuseries",
     "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "US-China trade truce extended by six months, Bessent says",
     "Meryl Streep Remembers Her ‘Bridges Of Madison County’ Co-Star & Director Clint Eastwood As “Singularly American Giant”",
@@ -5301,11 +5300,12 @@
     "John Scalzi chooses his favourite science-fiction novel",
     "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
     "Simrik Air releases names of four killed in Dolakha crash",
-    "Rare The Hobbit book found in Oxfam sells for £5,200"
+    "Rare The Hobbit book found in Oxfam sells for £5,200",
+    "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 8,
+      "gaming": 9,
       "entertainment": 9,
       "nepal": 9,
       "music": 3,
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 83
+    "calls": 84
   }
 }
