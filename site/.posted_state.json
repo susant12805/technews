@@ -1,7 +1,5 @@
 {
   "seen": [
-    "370ac90cd47f520cd829bde10daccb6230c2e01b2533a9ca7753ae852b12d069",
-    "4f9b28b0b20d99532c0a452f8018ea03bb4adcd781a7b96800fdf778853da35c",
     "8be501fd8bca355b7228e97ddef8d65afe53266655d241da39cf8abd38b7c497",
     "6174dbb245d94cbae9db4a31d592dd1f94c0937555ef5d7a265705f53cc28990",
     "8780ded483e3fead60131f70997a69e92fcbd789f58036f76b7e2573a0b34a3b",
@@ -4999,11 +4997,11 @@
     "fc0bff13b406a327f7b20cb6f4047afaf8d78412b70e93ad0a3c7cd556f999f8",
     "a44838ebcb7c1cbf0d21cd38154a88b14875565b0b6f3d09bf44b9ee3bd6f498",
     "e215725bd8437c820dcb1c4d96911b6b5a3cbaed0af0176f3253c8790db59d39",
-    "b2cbeeb5260c2054f2410879da96a72ef8b05334070c3bd01836339e93e5abb9"
+    "b2cbeeb5260c2054f2410879da96a72ef8b05334070c3bd01836339e93e5abb9",
+    "924d5db755a068f61518ec278cbbcf0c56d9fd6e41dda0effbf23d5c3e3efaac",
+    "aff78d6b9e3e34f1633fb18ae4ccc2b2a4b5a9eb070e45b641e46500ab73c1e1"
   ],
   "titles": [
-    "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
-    "Panteón Rococó Temporarily Bids Farewell to the Stage: ‘It’s Time to Enjoy What We’ve Harvested & Embrace What’s to Come’",
     "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
     "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
     "NRB announces foreign currency exchange rates for today",
@@ -5301,19 +5299,21 @@
     "Minister Timilsina pledges to improve telecom and internet services in Doti",
     "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
     "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
-    "Frank Ocean Shares a Belated Christmas Song With Taylor Russell"
+    "Frank Ocean Shares a Belated Christmas Song With Taylor Russell",
+    "Madhesh CM Yadav secures vote of confidence",
+    "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors"
   ],
   "daily": {
     "2026-12-27": {
-      "gaming": 12,
+      "gaming": 13,
       "entertainment": 12,
-      "nepal": 12,
+      "nepal": 13,
       "music": 4,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-27",
-    "calls": 120
+    "calls": 121
   }
 }
