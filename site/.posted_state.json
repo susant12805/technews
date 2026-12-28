@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0f3ec525b959ba10906124e461e519e36e1368c76c5f165d0ba4f73bd8cb027e",
-    "875dfdcbed162dd2c34167e81d18866dbb4fedf1891deaaa4a4ae59b3bb95214",
-    "b7dfc2088c8bfefa4f7caf6d93e153bf81cd5e0a75d897b59a02839c6bd7cbb5",
     "1c8ca487def5089e1f19b3822b401217ed4c5f5c22ed04a8ef8e1677520a8e81",
     "4d072d73ae752ba415830a3912fad868b796d2d6fa4fda386582c4dd3b4bafd1",
     "6ae152bead09f178a4fcc165eb7514aba61eb9a7c332dc19a43f4e49307d89c9",
@@ -4999,12 +4996,12 @@
     "d46ead7a07367c70d3e9e2b26fd496d822454e8f77c355ce8ee45e3a1c6ecca9",
     "5efc97feedcaab1ca2c9f20d1301dd3649f7053c22ffdfcdf0fe47dc33632292",
     "a7cce0cb5e9481a6fea7729c1461987be2d4eab2010db1a0c076bf929b51f489",
-    "24ff3761a4f77da4c75096d20ae5b3e775dde0608bfc26c2da99ed353a5ffbf2"
+    "24ff3761a4f77da4c75096d20ae5b3e775dde0608bfc26c2da99ed353a5ffbf2",
+    "1998579997627dd90e08803c13f3d6ea3236cee588e9fca5f7d11bb0cfd39df5",
+    "48fc7e198292b6a7f2bf0a67ad3cb739935858f39fa9ab34c30090fb513cee67",
+    "6e1dd6c33051623aeb5fc03b07cef69c1edbc8908418def662e16768b71b28aa"
   ],
   "titles": [
-    "Why tech made us feel insane this year",
-    "OpenAI has banned composing music in Codex",
-    "Rohit Paudel named ambassador for Under-19 Women’s T20 World Cup",
     "Glen Hansard commemorated in Christmas Eve busk",
     "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
     "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
@@ -5301,13 +5298,16 @@
     "DDC chartering the reform path: focuses on reducing arrears and expanding market reach",
     "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
     "How white and pink noise really affect your sleep and your brain",
-    "I'm Exhausted"
+    "I'm Exhausted",
+    "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
+    "Thapa urges to make special session of parliament meaningful",
+    "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 9,
-      "entertainment": 9,
-      "nepal": 9,
+      "gaming": 10,
+      "entertainment": 10,
+      "nepal": 10,
       "business": 2,
       "music": 1,
       "tech": 4,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 90
+    "calls": 91
   }
 }
