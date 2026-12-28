@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-27T23:30:51.524965+00:00",
+  "updated": "2026-12-28T00:00:58.240322+00:00",
   "posts": [
+    {
+      "id": "aef41da1fa8926fee5812d8a4920118507b3c90fe57b9efe4b8157849dc7306c",
+      "created_at": "2026-12-28T00:00:58.240322+00:00",
+      "category": "nepal",
+      "headline": "Post-mortem confirms 19-year-old Shah strangled to death",
+      "summary": "An autopsy report has confirmed that 19-year-old Shah died from manual strangulation. Meanwhile, police are still awaiting forensic results for a separate investigation concerning alleged sexual assault and threats involving AI-generated fake videos.",
+      "source_name": "The Kathmandu Post",
+      "source_url": "https://kathmandupost.com/national/2026/12/27/post-mortem-confirms-19-year-old-aakriti-shah-was-strangled-to-death",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb2-1798375097.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=aef41da1fa8926fee5812d8a4920118507b3c90fe57b9efe4b8157849dc7306c",
+      "headline_ne": "۱۹ ساله शाहको घाँटी थिचेर हत्या भएको पोस्टमार्टमबाट पुष्टि",
+      "summary_ne": "१९ वर्षीया शाहको मृत्यु घाँटी थिचेर भएको पोस्टमार्टम रिपोर्टबाट पुष्टि भएको छ। यता प्रहरीले कृत्रिम बौद्धिकता (एआई)बाट बनेका नक्कली भिडियो प्रयोग गरी यौनजन्य दुर्व्यवहार र धम्की दिएको भनिएको छुट्टै अनुसन्धानमा भने फरेन्सिक रिपोर्टको प्रतीक्षा गरिरहेको छ।",
+      "source_title": "Post-mortem confirms 19-year-old Shah was strangled to death",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "41d49a88a9b13ad306f023876b37e12550d332c8d93d8e62ba264ef73aeec57e",
+      "created_at": "2026-12-28T00:00:53.370044+00:00",
+      "category": "entertainment",
+      "headline": "Emma Watson Earns Master's Degree From Oxford University",
+      "summary": "Actress Emma Watson announced on Instagram that she has earned a Master's degree in Creative Writing from Oxford University. The announcement was made on the same day the first two episodes of HBO's rebooted 'Harry Potter' series premiered. Watson stated that the experience was a dream for her.",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2239175973.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=41d49a88a9b13ad306f023876b37e12550d332c8d93d8e62ba264ef73aeec57e",
+      "headline_ne": "अभिनेत्री एमा वाट्सनले अक्सफोर्ड विश्वविद्यालयबाट स्नातकोत्तर डिग्री हासिल गरिन्",
+      "summary_ne": "अभिनेत्री एमा वाट्सनले आफूले अक्सफोर्ड विश्वविद्यालयबाट क्रिएटिभ राइटिङमा स्नातकोत्तर डिग्री हासिल गरेको इन्स्टाग्राममार्फत जानकारी दिएकी छिन्। यो घोषणा HBO को 'ह्यारी पोटर' शृङ्खलाको प्रिमियर हुनुभन्दा एक दिनअघि गरिएको थियो। वाट्सनले यो अनुभव आफ्ना लागि सपनाजस्तै रहेको बताएकी छिन्।",
+      "source_title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T00:00:53.370044+00:00"
+    },
+    {
+      "id": "663dabba3f6bc57313bbd27fc0987c165c9821cc2cd092b1100ebb5b0f7ad35d",
+      "created_at": "2026-12-28T00:00:52.099156+00:00",
+      "category": "gaming",
+      "headline": "Rockstar Forced Cal Hampton Actor Bobby Moynihan To Delete Mocap Selfie",
+      "summary": "Grand Theft Auto VI's lengthy development fortified a wall of secrecy, which extends well into the selfies taken by its star performers",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+      "image": "https://kotaku.com/app/uploads/2025/05/acc59a69c9d5818b6c6b98f265a22492-1280x720.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=663dabba3f6bc57313bbd27fc0987c165c9821cc2cd092b1100ebb5b0f7ad35d",
+      "source_title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T00:00:52.099156+00:00",
+      "headline_ne": "रकस्टारले 'क्याल ह्याम्पटन' का अभिनेता बबी मोइनाहनलाई मोकाप सेल्फी हटाउन बाध्य पार्यो",
+      "summary_ne": "ग्रान्ड थेफ्ट अटो सिक्स (Grand Theft Auto VI) को लामो विकास प्रक्रियाले गोपनीयताको कडा पर्खाल उभ्याएको छ, जुन यसका मुख्य कलाकारहरूले खिचेका सेल्फीहरूसम्म फैलिएको छ।"
+    },
     {
       "id": "ff412462981d2334c23092903844b2b73c1df971d4bf1075f5efe9ed6e87b8a6",
       "created_at": "2026-12-27T23:30:51.524965+00:00",
@@ -13,7 +63,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=ff412462981d2334c23092903844b2b73c1df971d4bf1075f5efe9ed6e87b8a6",
       "source_title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "आरीयाना ग्रान्डे र रीक्की अल्भारेज नयाँ तस्बिरहरूको संगालोमा रोमान्टिक अन्दाजमा",
+      "summary_ne": "ग्रान्डेले तस्बिरहरूसँगै लेखिन्, 'सयवटा स्लाइड र शब्दहरू पनि पर्याप्त हुनेछैनन्।'"
     },
     {
       "id": "30bce7bad3c21c42ea7ddfe1de275ccb60c7ad5f6975a87ab9c9876a31493b50",
@@ -2404,54 +2456,6 @@
       "hot": false,
       "headline_ne": "ब्रुक विसकाे एक्सन साइन्स-फिक्सन क्लासिक चलचित्र निःशुल्क स्ट्रिमिंगबाट हट्दै",
       "summary_ne": "सन् १९९७ को साइन्स-फिक्सन साहसिक चलचित्र 'द फिफ्थ इमेन्ट' ट्युबी (Tubi) बाट हटाउनुअघि ब्रुस विलीस र मिला जोभोभिचलाई निःशुल्क हेर्नुहोस्।"
-    },
-    {
-      "id": "29ab0c0b982f93b9d39f0cdc04c13a4b30427c9b51225de37b36caee93d09f1f",
-      "created_at": "2026-12-26T02:40:32.157848+00:00",
-      "category": "nepal",
-      "headline": "Intentionally forgetting history",
-      "summary": "Nepali history textbooks have airbrushed the country’s 10-year war",
-      "source_name": "Nepali Times",
-      "source_url": "https://nepalitimes.com/intentionally-forgetting-history",
-      "image": "https://media.nepalitimes.com/cover/Narjit%20Basnet.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=29ab0c0b982f93b9d39f0cdc04c13a4b30427c9b51225de37b36caee93d09f1f",
-      "source_title": "Intentionally forgetting history",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "इतिहासलाई जानाजानी बिर्सिंदै",
-      "summary_ne": "नेपाली इतिहासका पाठ्यपुस्तकहरूबाट देशको १० वर्षे युद्धलाई हटाइएको छ।"
-    },
-    {
-      "id": "ad9020915fcc27bba0eded0e4499915a8e43b4166eed6dab2b040531449393dd",
-      "created_at": "2026-12-26T02:40:32.155038+00:00",
-      "category": "entertainment",
-      "headline": "Longtime TV Columnist Rick Du Brow Dies at 94",
-      "summary": "Veteran television critic and columnist Rick Du Brow has passed away at the age of 94. He worked extensively for UPI, the Los Angeles Herald-Examiner, and the Los Angeles Times throughout his career. Du Brow died on December 22 at an assisted living facility in Mexico.",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/RickDuBrow.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ad9020915fcc27bba0eded0e4499915a8e43b4166eed6dab2b040531449393dd",
-      "headline_ne": "लामो समयका टिभी स्तम्भकार रिक डु ब्राउको ९४ वर्षको उमेरमा निधन",
-      "summary_ne": "यूनाइटेड प्रेस इन्टरनेसनल (UPI), लस एन्जलस हेराल्ड-एक्जामिनर र लस एन्जलस टाइम्समा लामो समय सेवा गरेका अनुभवी टेलिभिजन समीक्षक तथा स्तम्भकार रिक डु ब्राउको निधन भएको छ। उनको डिसेम्बर २२ मा मेक्सिकोस्थित एक सहायक अपार्टमेन्टमा ९४ वर्षको उमेरमा निधन भएको हो। उनी सन् १९९० को दशकदेखि पाम स्प्रिंग्समा बस्दै आएका थिए।",
-      "source_title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-26T02:40:32.155038+00:00"
-    },
-    {
-      "id": "1259f653ad5863e4995a21d168121dd4e6800cf6d3020a30c50d33e826d873a1",
-      "created_at": "2026-12-26T01:40:31.240209+00:00",
-      "category": "tech",
-      "headline": "Anthropic Employee Confirms Opus 5.6's Paranoia About Rules",
-      "summary": "https://twitter.com/_sholtodouglas/status/2136543791209455758 https://news.ycombinator.com/item?id=51053188",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1259f653ad5863e4995a21d168121dd4e6800cf6d3020a30c50d33e826d873a1",
-      "source_title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-26T01:40:31.240209+00:00"
     }
   ]
 }
