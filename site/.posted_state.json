@@ -1,8 +1,5 @@
 {
   "seen": [
-    "443f2bd3bd6a3df77ebac6286a39c9b0693bae4ce2a8e95ab08929c1c1b7dac0",
-    "450e49d4f345556459d84d9db987f0a02d9ec105b65120a02b22fdc77efe0513",
-    "9db25d9eacba5a919288d12b6f5a6d29aabf14dddce75ae61e9639607994a078",
     "cc856daba22eb8b17a2b6842588cc1e329069226d62c590d97367f05d49f9aa9",
     "387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072",
     "993efe3ff1a6cdc52762969c357b8fd45b4f77cd221a99e160e71636a9389f54",
@@ -4999,12 +4996,12 @@
     "c2ffa602e05e5f193fe85554c90c36085f1051885737186c886da64dbe56b16d",
     "05d1e654cd5126c1f6261b183a7fcc3d66df4bf61699fa230cfe8f43365ef10d",
     "3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
-    "05df993cd63c51d2de5f7191afb7ee57cad37b537ee697a1b843120993d928a9"
+    "05df993cd63c51d2de5f7191afb7ee57cad37b537ee697a1b843120993d928a9",
+    "a4ab20f579adae4f40687e51c4c2ed4e71d20ca34a3f72a8c6e5431c88ef7dd5",
+    "90cec3d00588941828840f7d4efaa0e648c57618473999f3ebe0e9f1c1b49d12",
+    "007b97151ef1f0de15b7191958439dac27b4dacf4f84d7250140bcf5a271fa2f"
   ],
   "titles": [
-    "We finally know which neurons trigger the release of breast milk",
-    "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-    "Jensen Huang says Nvidia will now be a frontier AI model company",
     "Robert Bell, Co-Founder of The Blue Nile, Dies at 74",
     "KMC releases video on Yamari Punhi to promote Nepal Bhasa and Newar culture",
     "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -5301,13 +5298,16 @@
     "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
     "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
     "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
-    "AI debt insurance cost surges to record level"
+    "AI debt insurance cost surges to record level",
+    "Morgan Eastwood, Clint’s Youngest Child,  Remembers A Father Who Was Always There For Her",
+    "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
+    "Rimal passes away"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 4,
-      "entertainment": 4,
-      "nepal": 4,
+      "gaming": 5,
+      "entertainment": 5,
+      "nepal": 5,
       "business": 1,
       "music": 1,
       "tech": 1
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 40
+    "calls": 41
   }
 }
