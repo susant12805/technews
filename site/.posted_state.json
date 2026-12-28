@@ -1,7 +1,5 @@
 {
   "seen": [
-    "83e8dd027039c1f9347f75cc824e9b259a04bd06ceb31143ed852879b5bc2a9c",
-    "882ff16479fb1f159229ac6b84db6a34a99e8d3e76be00e9c1a82b306cd72d19",
     "2e65e6665450d658b76f0650ff2ce141b3f73671f77df26de9f4851f533d4054",
     "7c46197c88c04faeb692c90f795b2afbc4473dfef121a30447c037061cf087f6",
     "0eaea3246ad368af182678027ed4bc788d3178b7b3e3e0218f0f3be261b26d8a",
@@ -4999,10 +4997,11 @@
     "962b6ff0d75eb1ef706571be64835fe18c965a32f560d37785b98f9dbdd6330c",
     "456db5fcd4336ea591ee0c2d6d2961f63591ab6d83b8ba869644764d730454ee",
     "285409cb3a1a9e48272132cc375ec9612d64fe332af62d03854692f81ed7a694",
-    "1f9cbf386e503c2b0ccaa79e497888c2d582d1f84c5b11b4823386aa777a8d03"
+    "1f9cbf386e503c2b0ccaa79e497888c2d582d1f84c5b11b4823386aa777a8d03",
+    "5cab52185447013eea299e2e674452ad56d3941031a670047a4279837f885f1f",
+    "e6443627d00b7d4ccb10064e8b24732b057bf55ff2827d352749dd0b706c3591"
   ],
   "titles": [
-    "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece",
     "Giant airship company goes into administration",
     "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
     "Mutual goodwill and cultural harmony strengthen society, says Speaker Aryal",
@@ -5301,7 +5300,8 @@
     "Anthropic engineer confirms putting a trojan in Claude Desktop",
     "HoR to discuss pressing public issues today",
     "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
-    "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”"
+    "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+    "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,11 +5310,11 @@
       "nepal": 6,
       "business": 1,
       "music": 1,
-      "tech": 2
+      "tech": 3
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 58
+    "calls": 59
   }
 }

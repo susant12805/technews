@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-28T05:05:26.281128+00:00",
+  "updated": "2026-12-28T06:00:55.757356+00:00",
   "posts": [
+    {
+      "id": "5cab52185447013eea299e2e674452ad56d3941031a670047a4279837f885f1f",
+      "created_at": "2026-12-28T06:00:55.757356+00:00",
+      "category": "tech",
+      "headline": "Anthropic Engineer Argues Claude Should Be Allowed to Kill",
+      "summary": "https://twitter.com/nicodalporto/status/2137242152950452287 https://news.ycombinator.com/item?id=51079241",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5cab52185447013eea299e2e674452ad56d3941031a670047a4279837f885f1f",
+      "source_title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-28T06:00:55.757356+00:00"
+    },
     {
       "id": "8d61e44f9941901a7692b0306ff4f05a70f84d11139dc61f8568e8ed9e45eb64",
       "created_at": "2026-12-28T05:05:26.281128+00:00",
@@ -2439,23 +2454,6 @@
       "headline_ne": "कानूनी नोटिसपछि शाहरूख खानको फिल्म 'किंग' बाट दृश्य हटाइने, रनटाइम पनि घटाइयो",
       "summary_ne": "बलिउड अभिनेता शाहरूख खानको एक्सन थ्रिलर फिल्म 'किंग' हलमा रिलिज भएको दुई दिनपछि एउटा दृश्य हटाइने भएको छ। भारतीय सञ्चारमाध्यमहरूका अनुसार हिन्दूहरूको पर्व दुर्गापूजासँग सम्बन्धित एक लडाइँको दृश्यमा धार्मिक आपत्ति जनाइएएपछि यो निर्णय गरिएको हो। निर्देशक सिद्धार्थ आनन्द...",
       "hot_since": "2026-12-26T15:45:28.918049+00:00"
-    },
-    {
-      "id": "e323acd2c21050d049da8bec4867c4438716c8d34bf9c1733e64608a0bbb43b6",
-      "created_at": "2026-12-26T11:05:27.139210+00:00",
-      "category": "nepal",
-      "headline": "Kathmandu CDO Clarifies Prohibitory Order Continues Existing Practice",
-      "summary": "The District Administration Office in Kathmandu stated that Friday's prohibitory order applies solely to designated sensitive areas. Chief District Officer Ishwar Raj Poudel clarified in a press statement that the restrictions are a continuation of current security arrangements.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/26/581064/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2023/09/District-Administration-Office-Kathmandu-e1798247506458-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e323acd2c21050d049da8bec4867c4438716c8d34bf9c1733e64608a0bbb43b6",
-      "headline_ne": "काठमाडौँका सीडीओले निषेधाज्ञाले विद्यमान अभ्यासलाई निरन्तरता दिएको स्पष्ट पारे",
-      "summary_ne": "काठमाडौँ जिल्ला प्रशासन कार्यालयले शुक्रबार जारी गरिएको निषेधाज्ञा तोकिएका संवेदनशील क्षेत्रहरूमा मात्र लागू हुने र यो हालको सुरक्षा व्यवस्थाको निरन्तरता भएको स्पष्ट पारेको छ। प्रमुख जिल्ला अधिकारी ईश्वरराज पौडेलले शनिबार जारी गर्नुभएको प्रेस विज्ञप्तिमा सो कुरा उल्लेख छ।",
-      "source_title": "Prohibitory order continues existing practice: Kathmandu CDO",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-26T11:15:28.904798+00:00"
     }
   ]
 }
