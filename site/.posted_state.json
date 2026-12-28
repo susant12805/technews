@@ -1,10 +1,5 @@
 {
   "seen": [
-    "939a906a9d0526a9531cc552446e80917c90c8c91f1662a3b13f7933de934f73",
-    "8f026125fcb2dac63952942a3258a320fb1443b63d836a7a90090acd4d07eb4a",
-    "4927036322840d9b83ecfe357bc710d725d7a64b45b13e674a85514e83fef1cc",
-    "d146614a7ee638b5162a63be0b962088012f164f8722be87689f26c6a1ab42de",
-    "d37366384cd223290143889cf3e66285605eeffe99e96a23a0bb53d9062b5775",
     "3494c5222a97c901ab4080d1e024c93f51b66e1a277a912dc05f98754234c202",
     "891deaacad8ea0f4e55aecd5cdbb0321f23e64548be2e8ebe52939f867e99125",
     "3f211fa93f58155b8de838424ec45882d5edbe18f622fe315240baeb252f1772",
@@ -4999,12 +4994,14 @@
     "5101b288f1bb644b24c5689af361b678bd9d70dac101a31594846bcf9c6fa160",
     "f3d20b652a238b6af7fd833a564c930984ab66950ed8e93df7d7e13062f305e6",
     "ab347973caba398c8172196053c428ddceab67a74d45684fd21f69da6df2a306",
-    "7f1277872cdac045e71fb09be6081edd15ee05a907e902d691c2fa7a42e2aa0c"
+    "7f1277872cdac045e71fb09be6081edd15ee05a907e902d691c2fa7a42e2aa0c",
+    "866fd3140ee43c4f38e72276a37886e84ca1798b66c4f9ab26ab6da198bddfb3",
+    "6b62001479d20f910f44e1a1663b736f5a3a441e56f7e26ffaab01a33ba63f2d",
+    "246fdd65b03664c42b66af3f1c7f6220ab28a4802677a464a62ac49160150f30",
+    "3d4809be3afbdf00d081166b3142ec2ff06a8aac60577aa0abfea4b8a2e095a6",
+    "acde237eb57f471fd2c092f0f067da656b0ab127d51b01036bd345c3a3383d0d"
   ],
   "titles": [
-    "Glen Hansard commemorated in Christmas Eve busk",
-    "The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’",
-    "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
     "Merry Christmas!",
     "‘Doomsday’ Tying With ‘Brand New Day’ As Fastest To Half Billion At Domestic Box Office",
     "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
@@ -5301,13 +5298,16 @@
     "I'm Exhausted",
     "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
     "Thapa urges to make special session of parliament meaningful",
-    "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream"
+    "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
+    "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
+    "APF takes 14 Bangladeshi nationals into custody over illegal stay in Kathmandu",
+    "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 10,
-      "entertainment": 10,
-      "nepal": 10,
+      "gaming": 11,
+      "entertainment": 11,
+      "nepal": 11,
       "business": 2,
       "music": 1,
       "tech": 4,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 100
+    "calls": 101
   }
 }
