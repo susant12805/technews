@@ -1,10 +1,5 @@
 {
   "seen": [
-    "f330dac9f8542fca92c9ddd33d811fb9135bbcd00c6186f1b1725e1f30ed319d",
-    "c7fa38a917f05d7152aced81b5ac00187d171076588b7cfec351f0b22140667b",
-    "0d0819e99f43e28b1de7794d12ef3e8afd5fcb6f43aa7ec2ac27db5943cc35e7",
-    "25520548b30f01aca935cd936306dad87717015a93ec615fd1586121702697a8",
-    "9c0851c31e4731efc2b05d4686714b1939a7e96c8b9d31614e0a23559d39063d",
     "505938985f46da939780e69f17ee305e037b9567e6f1f5172073cb80a5774c3e",
     "b473c9a593dac8e43d1f0eecb7b86056f5dec13d64bc405372aaee7b484a1b1d",
     "86d6d1d514ab8916a72618113fe703015423c669a07dcc4060b56e39fd9ca684",
@@ -4999,12 +4994,14 @@
     "628ed74d2798d185a9178f1851c569f3e946a865e0be672ce5d95cba0d62e2e2",
     "23e6cd9d09c80872727b65305946daaac2879aad1d0371c299e867ec415ac34b",
     "9641fc787416141dd9ca0bddc375df3550a8fa44574dc2b91de7acfcbce6b69b",
-    "aa6780e2fc4117f0847e65e78f4ad9f7ddd87b38ae214477b0da74160b3c7596"
+    "aa6780e2fc4117f0847e65e78f4ad9f7ddd87b38ae214477b0da74160b3c7596",
+    "4c8b29edc84618cf49def02b40324ad6cf1e75a698c8f62d92229aa8ff2dcd50",
+    "df83873207300cb0d8261c2a0d93a54a20181a67e71feb508bd403f40991bece",
+    "41d7890b739086e4a36ec88eaa994116ec2c002a6c66af4dcfd3ab2b115e9c56",
+    "9a3984614981ed03f60066bd0d5bb3d54a967c3391beded7c352d75c53a0b80c",
+    "c6f63fd3fbc57ba84822dee0e2197c881cc8eaaf189bb0d80bb45764b8bb183f"
   ],
   "titles": [
-    "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
-    "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
-    "From Movie Tie-In to ‘Unprecedented’ Blockbuster: How Bing Crosby’s ‘White Christmas’ Conquered the Holidays",
     "Book-To-Movie Adaptations Coming Out In 2027",
     "Gold and silver prices increase in domestic market",
     "3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces",
@@ -5301,13 +5298,16 @@
     "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
     "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
     "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
-    "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits"
+    "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
+    "‘Dig’ Renewed For Season 2 At Peacock",
+    "Former chief justice Rana denies knowing Inam Sapkota, who describes him as close associate",
+    "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 16,
-      "entertainment": 16,
-      "nepal": 16,
+      "gaming": 17,
+      "entertainment": 17,
+      "nepal": 17,
       "business": 4,
       "music": 16,
       "tech": 12,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 160
+    "calls": 161
   }
 }
