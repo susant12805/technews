@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T17:20:29.326542+00:00",
+  "updated": "2026-12-28T17:25:34.145912+00:00",
   "posts": [
+    {
+      "id": "144cd59d2b45963d10fa13c965e50008b07d5e7c9d6cab7c39de6cff0535aad3",
+      "created_at": "2026-12-28T17:25:34.145912+00:00",
+      "category": "music",
+      "headline": "Country Star Jelly Roll Shares Sparring Workout Video",
+      "summary": "Country superstar Jelly Roll posted a video of his boxing sparring workout on Saturday. He also shared secrets about his branded protein shake during the update.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/country/jelly-roll-boxing-ring-workout-video-1236413806/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=144cd59d2b45963d10fa13c965e50008b07d5e7c9d6cab7c39de6cff0535aad3",
+      "headline_ne": "कन्ट्री स्टार जेली रोलले बक्सिङ वर्कआउटको भिडियो सार्वजनिक गरे",
+      "summary_ne": "कन्ट्री सुपरस्टार जेली रोलले शनिबार आफ्नो बक्सिङ स्पारिङ वर्कआउटको भिडियो साझा गरेका छन्। उनले सोही क्रममा आफ्नो ब्रान्डेड प्रोटिन शेकका रहस्यहरूसमेत बाँडेका छन्।",
+      "source_title": "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0f4cfdbe161125f0fafb2d89619b4c3357bb6203cba30887054b88a2cea884a0",
       "created_at": "2026-12-28T17:20:29.326542+00:00",
@@ -2421,22 +2437,6 @@
       "hot": false,
       "headline_ne": "नेटफ्लिक्सले दुई सिजनका लागि नयाँ 'ट्वाइलाइट' सिरिजको आधिकारिक पुष्टि गर्यो",
       "summary_ne": "एडवर्ड कल्लनको दृष्टिकोणबाट 'ट्वाइलाइट' को पुनःकथन गरिएको 'मिडनाइट सन' दुई सिजनको एनिमेटेड सिरिजको रूपमा नेटफ्लिक्समा आउँदैछ।"
-    },
-    {
-      "id": "0704065a7b4d0f8d569c12028594545a6064430bbc0c4ad1905cbb19f17a8b2a",
-      "created_at": "2026-12-27T03:50:31.526369+00:00",
-      "category": "entertainment",
-      "headline": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-      "summary": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere, British actor Ashley Bagley revealed that he stood in for Voldemort’s hand in the opening attack on Godric’s…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Harry-Potter_14141f.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0704065a7b4d0f8d569c12028594545a6064430bbc0c4ad1905cbb19f17a8b2a",
-      "source_title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘ह्यारी पोटर’ का भोल्डेमोर्टको हातका कलाकारले ब्याकस्टेज पोस्टमा मेकअप प्रक्रिया बारे खुलाए",
-      "summary_ne": "एचबीओले 'जसको नाम लिनुहुँदैन' का लागि अझै कलाकार छनोट गर्न बाँकी रहे पनि ह्यारी पोटरको पहिलो एपिसोडमा भोल्डेमोर्टको छोटो उपस्थिति रहेको थियो। सो शोको क्रिसमस प्रिमियरपछि बेलायती अभिनेता एस्ली बेग्लेGले गोड्रिक्स होलोमा भएको सुरुवाती आक्रमणमा उनले भोल्डेमोर्टको हातको भूमिका निर्वाह गरेको खुलाएका छन्।"
     }
   ]
 }

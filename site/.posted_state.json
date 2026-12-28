@@ -1,7 +1,5 @@
 {
   "seen": [
-    "139660e2ec0a214cb857d5b204c11f56ea134dbcd6c44e8970453857fd80c127",
-    "2a8c406b6397ff868a8956ebe4788e5d75f200917ca475f43794f32aa44ae9d9",
     "d0dad0dab83a9a3c0888bb8bdabb14beccc5f0a9114331102c43893103cd7761",
     "d87ad1244b6c1f570503f97129a2cd8e3228a735cf61255972bd6db8b73cfa0f",
     "e244013d4b7f4bfb120d3094d33380387c74e74a57e70748b648934e9af9fc65",
@@ -4999,10 +4997,11 @@
     "503fcba29f612abc782a90c83e856accf872dc4b72771bc95224226926732365",
     "feafd7718aed592ef885183736783980e608f225c96bad547190663a309f33cf",
     "9b9a12f1c043e769778c25cea0c0a810cfac362476b1963e8c1cc5b2f157f476",
-    "0f4cfdbe161125f0fafb2d89619b4c3357bb6203cba30887054b88a2cea884a0"
+    "0f4cfdbe161125f0fafb2d89619b4c3357bb6203cba30887054b88a2cea884a0",
+    "bbdafb58d1ce716b9392c1c8053488921e6b8528c6277692659158466f7d8a0f",
+    "144cd59d2b45963d10fa13c965e50008b07d5e7c9d6cab7c39de6cff0535aad3"
   ],
   "titles": [
-    "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
     "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
     "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
     "Christmas being marked today",
@@ -5301,7 +5300,8 @@
     "Pokhara comes alive as Street Festival kicks off in Lakeside",
     "A Modder Made Godzilla a Playable Characer in GTA 6",
     "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
-    "The Apple Watch Series 12 is back to its best price ahead of the new year"
+    "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’"
   ],
   "daily": {
     "2026-12-28": {
@@ -5309,13 +5309,13 @@
       "entertainment": 16,
       "nepal": 16,
       "business": 4,
-      "music": 12,
+      "music": 13,
       "tech": 12,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 153
+    "calls": 154
   }
 }
