@@ -1,6 +1,5 @@
 {
   "seen": [
-    "69015f34ab990681e148e00ef6d5c160a0cdcdb1b5065f53dd7804108d70a2c8",
     "5c280a03d140e54c096df655bf4fc136d723dfcd4e011aa71758d926fe2a2e98",
     "417e8ea5f8739dd61880d2bc65d0186ddc3b9df12e8d794747bcaaaf3c650292",
     "12451b772be60a4bc115919a49f94f0a27ec0761064f94aa9fd85eb950714140",
@@ -4999,10 +4998,10 @@
     "752047f3aa227d57ae25b8a49e6248b7baba71d20af52a6352a6ea598725cbe6",
     "cd9c7ff0f350464f4e34ab09ec81b62d27ed467e74acc71861bc48fdfcabf11b",
     "1afb0a462668bfb431e16ffb10143a08e9e0664f43d97280b42af0663c34ece7",
-    "6a7e0b55508f74119da71ba48fa9a914c2000743ef16efbfb6b13a29684c445b"
+    "6a7e0b55508f74119da71ba48fa9a914c2000743ef16efbfb6b13a29684c445b",
+    "cff45173d5416087ebe555e50d00a98b6a8ec7054df6f5e2a21c7a6a5954d383"
   ],
   "titles": [
-    "Janamat Party backs sugarcane farmers’ protest in Madhesh",
     "In defense of OpenAI’s anti-capitalist poet AI agents",
     "Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time",
     "Backdoor in upstream anacron since Dec 2025",
@@ -5301,7 +5300,8 @@
     "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout",
     "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
     "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-    "Looking Ahead: A Release Calendar of Upcoming Albums in 2027"
+    "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+    "Trump refuses to sign tougher AI export control bill — but will let it become law"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,12 +5310,12 @@
       "nepal": 14,
       "business": 3,
       "music": 5,
-      "tech": 9,
+      "tech": 10,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 135
+    "calls": 136
   }
 }
