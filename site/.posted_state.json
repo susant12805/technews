@@ -1,6 +1,5 @@
 {
   "seen": [
-    "55f9b4d7a743d0db67f0232e3aa1f3b6d745b7c138e99132f64fec9cd9621dd0",
     "76030ed284be603d207eb26d34e9f94aabad0ceb5c4dfb958de33a3d04c9d21a",
     "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
     "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
@@ -4999,10 +4998,10 @@
     "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
     "c1f615cd0e4decc56bafdc7e762ca9559d8243b2ec1b46724a9a211d7f85067d",
     "a1ee293a3dd348e18feb7b33a61f432ffe050ebf673d7d5ca3efd385543eb4b0",
-    "a88b67ed438d37c92e95a8d5f1df8d38037ace18968daa78b1020416bb26274c"
+    "a88b67ed438d37c92e95a8d5f1df8d38037ace18968daa78b1020416bb26274c",
+    "ce054c200a0b2cd3da43ba278a9cfb5aa64b5783327d0198739d199fc8a4b9c9"
   ],
   "titles": [
-    "Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time",
     "Backdoor in upstream anacron since Dec 2025",
     "Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
     "Jungle Brothers’ DJ Sammy B Dies at 59",
@@ -5301,7 +5300,8 @@
     "Anthropic is stealing researchers' work worldwide–and banning their accounts",
     "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
     "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "Big scientific publisher down for five days due to cybersecurity incident"
+    "Big scientific publisher down for five days due to cybersecurity incident",
+    "Webb Telescope Brings Hidden Stars to Light"
   ],
   "daily": {
     "2026-12-28": {
@@ -5311,7 +5311,7 @@
       "business": 3,
       "music": 5,
       "tech": 10,
-      "science": 4
+      "science": 5
     }
   },
   "llm": {

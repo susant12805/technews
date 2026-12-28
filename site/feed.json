@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T15:20:39.376460+00:00",
+  "updated": "2026-12-28T15:40:35.529080+00:00",
   "posts": [
+    {
+      "id": "ce054c200a0b2cd3da43ba278a9cfb5aa64b5783327d0198739d199fc8a4b9c9",
+      "created_at": "2026-12-28T15:40:35.529080+00:00",
+      "category": "science",
+      "headline": "Webb Telescope Brings Hidden Stars to Light",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ce054c200a0b2cd3da43ba278a9cfb5aa64b5783327d0198739d199fc8a4b9c9",
+      "source_title": "Webb Telescope Brings Hidden Stars to Light",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
       "created_at": "2026-12-28T15:20:39.376460+00:00",
@@ -2430,23 +2444,6 @@
       "hot": false,
       "headline_ne": "‘एभेन्जर्स: डुम्सडे’ का निर्देशकहरूले डूमविरुद्ध महिला एक्स-मेन किन पछाडि परे भनेर खुलाए",
       "summary_ne": "नयाँ चलचित्र ‘एभेन्जर्स: डुम्सडे’ मा महिला पात्रहरूलाई लिएर एउटा समस्या देखिएको छ। महिला एक्स-मेन हिरोहरू कहाँ थिए?"
-    },
-    {
-      "id": "4147d002b725607ed59252793f5fdd11a9353b5b2a4a62b54c94e88bc347da0a",
-      "created_at": "2026-12-26T21:50:36.563504+00:00",
-      "category": "entertainment",
-      "headline": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With…",
-      "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R7_Rec709_2p4gamma_6188x3240_20260831.0616962_R6_6b57ca.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4147d002b725607ed59252793f5fdd11a9353b5b2a4a62b54c94e88bc347da0a",
-      "source_title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "‘द फर्दर मिस-एडभेन्चर्स अफ क्लिफ बुथ’ मा ब्राड पिटलाई थप्पड हान्ने दृश्य र अभिनयका अन्य प्रसंगबारे एलिजाबेथ डेबिकी",
-      "summary_ne": "डेभिड फिनचरको फिल्म ‘द फर्दर मिस-एडभेन्चर्स अफ क्लिफ बुथ’ को दुई तिहाइ भाग सकिँदा भेराइटी पत्रिकाको पनि एक छोटो दृश्य (कमियो) देखिन्छ। ऐतिहासिक फक्स वेस्टउड भिलेज थिएटरमा हुने फिल्म प्रिमियरमा एलिजाबेथ डेबिकीद्वारा अभिनीत फेसनदार फिल्म समीक्षकबाट ट्यालेन्ट एजेन्ट बनेकी करेन क्रसबी सहभागी हुन्छिन् र उनी...",
-      "hot_since": "2026-12-27T13:10:27.268953+00:00"
     }
   ]
 }
