@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-28T03:10:34.354477+00:00",
+  "updated": "2026-12-28T03:41:32.962930+00:00",
   "posts": [
+    {
+      "id": "3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
+      "created_at": "2026-12-28T03:41:32.962930+00:00",
+      "category": "tech",
+      "headline": "AI debt insurance cost surges to record level",
+      "summary": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de https://news.ycombinator.com/item?id=51077249",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
+      "source_title": "AI debt insurance cost surges to record level",
+      "trend": 6,
+      "hot": true,
+      "hot_since": "2026-12-28T03:41:32.962930+00:00"
+    },
     {
       "id": "c2ffa602e05e5f193fe85554c90c36085f1051885737186c886da64dbe56b16d",
       "created_at": "2026-12-28T03:10:34.354477+00:00",
@@ -2444,23 +2459,6 @@
       "source_title": "Minister Dr Timilsina directs authorities to ensure effective public service",
       "trend": 2,
       "hot": false
-    },
-    {
-      "id": "336b02900048e687440ecd5e9338a2e2abd74629d327af1cf491ebcbbc6d0dee",
-      "created_at": "2026-12-26T07:25:30.565447+00:00",
-      "category": "entertainment",
-      "headline": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-      "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec. 22 at the age of 96, Francesca Eastwood wrote, “The best dad in the…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=336b02900048e687440ecd5e9338a2e2abd74629d327af1cf491ebcbbc6d0dee",
-      "source_title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "बुबा क्लिन्टलाई श्रद्धाञ्जली अर्पण गर्दै फ्रान्सेस्का इस्टवुड पनि दाजुदिदीहरूसँग जोडिए",
-      "summary_ne": "अभिनेत्री फ्रान्सेस्का इस्टवुडले हलिउडका चर्चित हस्ती आफ्ना बुबा क्लिन्ट इस्टवुडबिनाको पहिलो क्रिसमस एक भावुक इन्स्टाग्राम पोस्टमार्फत मनाएकी छिन्। गत डिसेम्बर २२ मा ९६ वर्षको उमेरमा क्लिन्ट इस्टवुडको निधन भएपछि आफ्नो पहिलो सार्वजनिक प्रतिक्रियामा फ्रान्सेस्काले लेखिन्, “संसारकै सर्वोत्कृष्ट बुबा...”",
-      "hot_since": "2026-12-26T09:40:42.635152+00:00"
     }
   ]
 }
