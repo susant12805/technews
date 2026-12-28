@@ -1,8 +1,5 @@
 {
   "seen": [
-    "b10497f6b258db3cee79c85664fbf650524e9c5c65751ffe88e2c869998774d9",
-    "508b4d65dc568ac7499f3b0c7b70418512b1d747a6653daac1a72f069e44b9f9",
-    "9aaa3714ce73d7126d38cbb6fd0357227840ca3e19df23203b05498194216ec6",
     "c2b995126112c90f9c86b05888a07ba6802ec8ed33b379805680dbd4a7168cc8",
     "2e5613330b69b392cc68e6594ed71e839f2442436bcba9b070216dfd8b3fd302",
     "7ab518db152b02800463cf550e3661305f7f49c69f35e0045449de911ac5b140",
@@ -4999,10 +4996,12 @@
     "1243c3c73c38e1b6c985dc3a91ddd65eb90670b893f41b1ebb406752e56dabac",
     "cb9ed846b27d18533bbc791cef9eb0c6b98539f30c8afcc0f075207372a92576",
     "0fbad5c91172156a5cb220dfa331966be4c4936b9e4f05d9cb2c734a62acfd94",
-    "ed042ea8b801ea2da62090d10d65bb0a861634292658dff53c097914ed5e956a"
+    "ed042ea8b801ea2da62090d10d65bb0a861634292658dff53c097914ed5e956a",
+    "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
+    "62467556bbc9ec0ec7c088da3c89f0010f1931673b3df0a1c4c8ae044b5ef039",
+    "582a9c02cd5b102198c9d7d6d85701addad1b521b443f2518a5c7a1ec8986a01"
   ],
   "titles": [
-    "Peace eludes the home of a soldier who died serving peace",
     "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
     "Where to Stream NBA Christmas Day Games Online",
     "Bhotekoshi floods: 23 remains of deceased handed over to families.",
@@ -5301,7 +5300,8 @@
     "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
     "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
     "US strikes Cuban military facility and naval shipyard in Havana, Trump says",
-    "Check if Claude's trojan ran on your device"
+    "Check if Claude's trojan ran on your device",
+    "AI’s gift to workers in 2027 could be more security holes to patch"
   ],
   "daily": {
     "2026-12-28": {
@@ -5312,11 +5312,11 @@
       "music": 20,
       "tech": 16,
       "science": 9,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 196
+    "calls": 197
   }
 }

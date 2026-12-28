@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T22:05:28.735747+00:00",
+  "updated": "2026-12-28T22:35:27.060944+00:00",
   "posts": [
+    {
+      "id": "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
+      "created_at": "2026-12-28T22:35:27.060944+00:00",
+      "category": "ai",
+      "headline": "AI May Increase Cybersecurity Threats and Demand for Security Workers",
+      "summary": "While artificial intelligence has not caused a job apocalypse, it is impacting junior programmers. The technology may ultimately create more demand for workers to defend against cyber threats and patch security holes by 2027.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
+      "headline_ne": "एआईले सुरक्षा खतरा र सुरक्षाकर्मीहरूको माग बढाउन सक्ने",
+      "summary_ne": "कृत्रिम बौद्धिकताले रोजगारीको संकट निम्त्याएको छैन तर यसले जुनियर प्रोग्रामरहरूलाई भने प्रभावित पारेको छ। सन् २०२७ सम्ममा यो प्रविधिले साइबर खतराहरू विरुद्ध लड्न र सुरक्षा कमजोरीहरू समाधान गर्न जनशक्तिསको माग अझ बढाउन सक्छ।",
+      "source_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b",
       "created_at": "2026-12-28T22:05:28.735747+00:00",
@@ -2417,23 +2433,6 @@
       "hot": false,
       "headline_ne": "रेलका यात्रुहरूलाई यात्रा नगर्न आग्रह, सेवाहरू 'अत्यधिक व्यस्त' हुने अपेक्षा",
       "summary_ne": "रेल अधिकारीहरूले सेवाहरू \"असाधारण रूपमा व्यस्त\" हुने बताएका छन्।"
-    },
-    {
-      "id": "eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
-      "created_at": "2026-12-27T13:36:24.972225+00:00",
-      "category": "tech",
-      "headline": "Japan selects 'gyurareru', meaning losing a job to AI, as word of the year",
-      "summary": "Japan has chosen 'gyurareru' as its word of the year. The term is used to describe the experience of losing your job to artificial intelligence.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.nippon.com/en/articles/-/58275",
-      "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=eff8738410548677860a159258e8c3340b1443f83de4860e2aa95db269d7e420",
-      "headline_ne": "जापानको वर्ष शब्द 'ग्युराजेरु' घोषित, यसको अर्थ एआईका कारण रोजगारी गुमाउनु हो",
-      "summary_ne": "जापानले 'ग्युराजेरु' लाई वर्षको शब्दको रूपमा चयन गरेको छ। यो शब्द कृत्रिम बौद्धिकता (एआई) का कारण रोजगारी गुमाउने अवस्थालाई वर्णन गर्न प्रयोग गरिन्छ।",
-      "source_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-27T13:36:24.972225+00:00"
     }
   ]
 }
