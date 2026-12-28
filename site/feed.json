@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T17:50:31.435389+00:00",
+  "updated": "2026-12-28T17:55:31.782012+00:00",
   "posts": [
+    {
+      "id": "9641fc787416141dd9ca0bddc375df3550a8fa44574dc2b91de7acfcbce6b69b",
+      "created_at": "2026-12-28T17:55:31.782012+00:00",
+      "category": "music",
+      "headline": "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
+      "summary": "Led by “All I Want for Christmas Is You,” carols claim the chart's top 49 spots.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/lists/mariah-carey-all-i-want-for-christmas-tops-hot-100-26-weeks/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9641fc787416141dd9ca0bddc375df3550a8fa44574dc2b91de7acfcbce6b69b",
+      "source_title": "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "23e6cd9d09c80872727b65305946daaac2879aad1d0371c299e867ec415ac34b",
       "created_at": "2026-12-28T17:50:31.435389+00:00",
@@ -2422,23 +2436,6 @@
       "hot": false,
       "headline_ne": "हालै फेला परेका डिजाइन कागजातहरूबाट 'गोल्डेनआई ००७' को सुरुवाती प्रस्ताव 'भर्चुअल कप' को नक्कल रहेको खुल्न आएको छ",
       "summary_ne": "कन्सोल सुटरले के गर्न सक्षम छ वा निन्टेन्डो ६४ को कन्ट्रोलर कसरी चल्छ भन्ने स्पष्ट ज्ञान नहुँदा, बोन्डको यो पोलिगोनाल डेब्यु सेगाको लाइट गन गेमजस्तै बन्न पुगेको थियो।"
-    },
-    {
-      "id": "7cfbc8aebdf5f9b45fb725c2b2a0e7321bc73d8399cab64f2c985ff7785fbe24",
-      "created_at": "2026-12-27T05:05:27.969755+00:00",
-      "category": "entertainment",
-      "headline": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
-      "summary": "Although Robert Eggers and Willem Dafoe scored a Christmas release date for their latest collab, it was far from the holiday classic they planned to make. The Werwulf co-writer/director recently revealed what happen to his adaptation of A Christmas Carol, which was set to star…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Robert-Eggers-Ebenezer.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7cfbc8aebdf5f9b45fb725c2b2a0e7321bc73d8399cab64f2c985ff7785fbe24",
-      "source_title": "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "रोबर्ट एगर्सले विलियम डाफोसँगको ‘ए क्रिसमस क्यारोल’ टाय वेस्ट र जोनी डिपले ‘पहिला नै बाजी मारेकाले’ रद्द भएको बताए",
-      "summary_ne": "यद्यपि रोबर्ट एगर्स र विलियम डाफोले उनीहरूको पछिल्लो सहकार्यका लागि क्रिसमस रिलिज मिति पक्का गरेका थिए, यो उनीहरूले बनाउने योजना बनाएको हलिडे क्लासिकभन्दा धेरै टाढा थियो। 'द वेरुवुल्फ' का सह-लेखक/निर्देशकले हालै 'ए क्रिसमस क्यारोल' को उनको रूपान्तरणलाई के भयो भन्ने खुलासा गरे, जसमा अभिनय गर्ने तय भएको थियो…",
-      "hot_since": "2026-12-27T06:35:21.723145+00:00"
     }
   ]
 }
