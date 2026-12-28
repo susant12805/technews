@@ -29,7 +29,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=54a1067bace669f93807723b3eccb956f1af3a9c1c82e297b02e1d8d76aab65a",
       "source_title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "अधिग्रहणदेखि अनुप्रयोगसम्म: सीएसडीए कार्यक्रमले कसरी व्यावसायिक उपग्रह डेटा मूल्याङ्कन गर्छ",
+      "summary_ne": "सीएसडीएको विषय विज्ञहरूको नेतृत्वमा हुने मूल्याङ्कन प्रक्रियाले व्यावसायिक उपग्रह डेटाको शुद्धता र उपयोगिताको विशेषज्ञ रूपमा मूल्याङ्कन हुने सुनिश्चित गर्छ।"
     },
     {
       "id": "84a981148db71c796e70f23d4106902cec4665206685d89317f52af24af3f91f",
@@ -84,8 +86,9 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2026/06/Pratibha-Rawal-400x220.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=7ca324ce85fe5046760ee5c448b0aa909cfeaa71d34d035b5cc3dacda6c100be",
       "source_title": "Govt committed to issuing land ownership certificates to landless people: Minister Rawal",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2026-12-28T16:05:24.914956+00:00"
     },
     {
       "id": "d221217932351ee07be4dd868c73b9cd64dfe2ff58b9ea57004b2578ce31006a",
@@ -357,8 +360,9 @@
       "headline_ne": "लेखकले इमेल इनबक्स व्यवस्थापनप्रति असन्तुष्टि व्यक्त गरेका छन्",
       "summary_ne": "बारम्बार आउने सन्देश र सदस्यताहरूका कारण इमेल इनबक्स व्यवस्थापन गर्नु थकाइलाग्दो काम बनेको छ। लेखकले इनबक्स व्यवस्थापन कृत्रिम बुद्धिमत्तालाई सुम्पिने समय नजिक आएको सुझाव दिएका छन्।",
       "source_title": "I’m ready to hand my inbox over to AI",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T16:05:24.914956+00:00"
     },
     {
       "id": "b2e8d56428e6f7ee2db27467b641c938aee0964d0046da1efc6feccba69cb38f",
