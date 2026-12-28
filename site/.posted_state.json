@@ -1,6 +1,5 @@
 {
   "seen": [
-    "bbd102e9143f8ab219f6b22995ecf4b045c02724b56d8d5eef31edfb21c62836",
     "dea0fdd6ae3896acbf852fcd1df06c1e65ffd2b06e2fd812e56ae3bf368d507a",
     "17b8b87acee7bfb529f57f39085b0c1d9857d24a84e2c6f05ba7fc6d945b3b50",
     "47f184e1bb16e4ece53c241ec3cf23c6557c03bb10392e6a4ed7a5875d147d0c",
@@ -4999,10 +4998,10 @@
     "f11e44634d4d6caabbd48e121551346cda6c52fc81d86b068b266cb5347a34f1",
     "bf1fc427f414102a495db97e770947b3debb38e6c77a0ed63b3d45cd3419016b",
     "84a981148db71c796e70f23d4106902cec4665206685d89317f52af24af3f91f",
-    "54a1067bace669f93807723b3eccb956f1af3a9c1c82e297b02e1d8d76aab65a"
+    "54a1067bace669f93807723b3eccb956f1af3a9c1c82e297b02e1d8d76aab65a",
+    "0ec5388c1ee11f971f6bf2d2a6c042ec79c9001a1c41b1cec82bcf401674eb35"
   ],
   "titles": [
-    "Everything We Loved In 2026 (That Wasn’t A Video Game)",
     "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
     "Nepal to witness cloudy weather, fog and snowfall in several areas",
     "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
@@ -5301,14 +5300,15 @@
     "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
     "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
     "A Complete List of BLACKPINK’s Solo Projects (So Far)",
-    "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data"
+    "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+    "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield"
   ],
   "daily": {
     "2026-12-28": {
       "gaming": 15,
       "entertainment": 15,
       "nepal": 15,
-      "business": 3,
+      "business": 4,
       "music": 7,
       "tech": 11,
       "science": 6
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 141
+    "calls": 142
   }
 }

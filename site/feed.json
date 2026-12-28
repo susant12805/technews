@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T15:56:42.858517+00:00",
+  "updated": "2026-12-28T16:01:35.430876+00:00",
   "posts": [
+    {
+      "id": "0ec5388c1ee11f971f6bf2d2a6c042ec79c9001a1c41b1cec82bcf401674eb35",
+      "created_at": "2026-12-28T16:01:35.430876+00:00",
+      "category": "business",
+      "headline": "TechCrunch Reveals Disrupt Startup Battlefield Selectees",
+      "summary": "TechCrunch has announced its selection of top startups for the Startup Battlefield pitch contest. The list features 200 companies spanning e-commerce, retail, marketing, advertising, entertainment, and media.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0ec5388c1ee11f971f6bf2d2a6c042ec79c9001a1c41b1cec82bcf401674eb35",
+      "headline_ne": "टेकक्रन्चले डिस्प्ट स्टार्टअप ब्याटलफिल्डका छनोट भएका कम्पनीहरू सार्वजनिक गर्‍यो",
+      "summary_ne": "टेकक्रन्चले स्टार्टअप ब्याटलफिल्ड पिच प्रतियोगिताका लागि शीर्ष स्टार्टअपहरूको छनोट घोषणा गरेको छ। यो सूचीमा ई-कमर्स, खुद्रा व्यापार, मार्केटिङ, विज्ञापन, मनोरञ्जन र मिडिया क्षेत्रका २०० कम्पनीहरू समेटिएका छन्।",
+      "source_title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "54a1067bace669f93807723b3eccb956f1af3a9c1c82e297b02e1d8d76aab65a",
       "created_at": "2026-12-28T15:56:42.858517+00:00",
@@ -2417,22 +2433,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-27T19:40:31.622384+00:00"
-    },
-    {
-      "id": "5f820c358d819b4a521460401aa96f91ff143d3a436b7b28c8fb9c974071ccbd",
-      "created_at": "2026-12-27T00:15:53.976318+00:00",
-      "category": "nepal",
-      "headline": "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction",
-      "summary": "Kathmandu Rayzrs, Surkhet Karnali and Birgunj picked Yogesh Gurung, Shankar Tharu and Nirajan Dhami, respectively, through a lucky draw.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/sports/2026/12/26/three-category-a-players-fetch-maximum-rs750-000-at-xtreme-nfl-auction",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/sports/nfl261220260721381000x01-1798271107.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5f820c358d819b4a521460401aa96f91ff143d3a436b7b28c8fb9c974071ccbd",
-      "source_title": "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एक्सट्रिम एनएफएल अक्सनमा 'ए' श्रेणीका तीन खेलाडीले अधिकतम ७ लाख ५० हजार रुपैयाँ पाए",
-      "summary_ne": "काठमाडौं रेजर्स, सुर्खेत कर्णाली र वीरगन्जले क्रमशः योगेश गुरुङ, शंकर थारू र निराजन धामीलाई लक्की ड्रमार्फत छनोट गरेका छन्।"
     }
   ]
 }
