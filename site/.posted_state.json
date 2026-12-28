@@ -1,7 +1,5 @@
 {
   "seen": [
-    "87893f5bf88122dda442b1b43b018524d4b22effddfc8b0b7c4d31e7051c3b28",
-    "8e7adc64f146910bf5dc03fd504926ee52502b4f852654bed7f70c263961c321",
     "1882f5e28251b1c93ffef1602e4615522501b894aa858c7563025b57776b941d",
     "617d0e3382b030b0cc8a5432807f1962aff31853534d0c348db7a465cdee16b1",
     "ba095bb78bc58613b73491401b401deab677e1d177641f6dad1e6bbb34dd409e",
@@ -4999,11 +4997,11 @@
     "78bc8134d0ed15bb77c377415bdd67a41d9745dd7736e3edf397075d3d68b935",
     "018aafb49a16e42e3851c20580c3e0d1f3063cb51e1ac161518102506086f3c0",
     "63293d51a7ce7764e7ae819e9fc28cedd064adbcef2ed6a9bf48313308d9c2a0",
-    "f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730"
+    "f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730",
+    "c90e3d466e2db4dc693452ebf353b8d41abac99cd5ec99573e23315bfdbdcdff",
+    "01733e69ea2847a027738dba9785a3e66904c76c7026f8c641eb043460fb2ae4"
   ],
   "titles": [
-    "3 Elite Shows To Watch on Netflix This Weekend",
-    "Jensen Huang and the dark side of the founder myth",
     "Two killed, four injured in Arghakhanchi jeep accident",
     "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
     "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
@@ -5301,7 +5299,9 @@
     "Mastodon’s Troy Sanders Breaks Down Band’s Finances: “The Bulk of Our Livelihood Comes from Merch”",
     "Nanda Bahadur Singh alleges Rs. 5 crore demanded for TU vice-chancellor post",
     "Can a word-guessing game keep AI under control?",
-    "Trump's attempts to prop up coal aren't working"
+    "Trump's attempts to prop up coal aren't working",
+    "Geoffrey Hinton wants open weights banned",
+    "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,13 +5310,13 @@
       "nepal": 19,
       "business": 4,
       "music": 19,
-      "tech": 14,
-      "science": 8,
+      "tech": 15,
+      "science": 9,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 185
+    "calls": 186
   }
 }
