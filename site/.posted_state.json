@@ -1,6 +1,5 @@
 {
   "seen": [
-    "37058d48d5121ee8dd211777b5245e132f8927f9c7694792045db1d03f339c15",
     "483c86c4163ddabda1b6d0ee507463f1d8670532ab1a1a536ef1072c3ae932ef",
     "1e252d9a481b682473439f0c4e7f754fa8ffa99e0713434cb36f06433a55dca7",
     "23c5efde19a15efc0d64942b847ec9898302fc43455dd093f2ad7835eca1b97a",
@@ -4999,10 +4998,10 @@
     "a87483e22b0e0a9fe9d9e59198196d762b9acf3c1568adc3b537b02a76ee2fa3",
     "e6d381042199416322ac84384e4bc89914adb9731436b2803b8fd57ba2e3773d",
     "cc074ad8c6d54f2d9d04acb2b26976ef7f78c01f99cda952b84c3b821c0c1dae",
-    "341679192bd1b8ebb838341a4435180d696d89a443bce41f17317befe22e08ea"
+    "341679192bd1b8ebb838341a4435180d696d89a443bce41f17317befe22e08ea",
+    "d6cdbc891cf399a82386b4986851af04a6ed74eb12b17b550335f9403ba014f6"
   ],
   "titles": [
-    "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
     "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
     "PM Shah, Indian counterpart Modi discuss implementation of state visit agreements",
     "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
@@ -5301,7 +5300,8 @@
     "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
     "Land administration services launched in 55 local governments",
     "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
-    "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races"
+    "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
+    "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud"
   ],
   "daily": {
     "2026-12-28": {
@@ -5309,13 +5309,13 @@
       "entertainment": 13,
       "nepal": 13,
       "business": 2,
-      "music": 3,
+      "music": 4,
       "tech": 8,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 128
+    "calls": 129
   }
 }
