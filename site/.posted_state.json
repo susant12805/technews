@@ -1,15 +1,5 @@
 {
   "seen": [
-    "76030ed284be603d207eb26d34e9f94aabad0ceb5c4dfb958de33a3d04c9d21a",
-    "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
-    "1d6d97387a99dea4a3b12724409e85a3e6332c06e0aa0bdecd93249a8c15372c",
-    "9d71440dbde09867a061665b8001abdf5bff502895cb109dfe802a7737c67bcd",
-    "f35330b392a322c750db83ca869d97427214adfce469fad1deea000c6c17c34f",
-    "e1c743b82270f4ec00cb941e87d141303f3f07cd24e9b7df8c2a97015495db29",
-    "074fea851931b1924d8b25cdd18993479667cc435cdf5bf70befa3bba564dd0f",
-    "66e1fcbd1bdebe078fcf803f439e42963cf7e821cf55a218565e2bad2779f837",
-    "ac03a276d813a498df9b73b869cc99e335be4bee104688cc9def267c0aa34500",
-    "e5b111eb12352958fe9308b86a6a9f1eb57248bce90bbf0007d81b6caaf85afc",
     "91576e37fdbaf17b97a616b6de668e1267717cd2bf8a64ab114d3b16befd33f3",
     "bbd102e9143f8ab219f6b22995ecf4b045c02724b56d8d5eef31edfb21c62836",
     "dea0fdd6ae3896acbf852fcd1df06c1e65ffd2b06e2fd812e56ae3bf368d507a",
@@ -4999,15 +4989,19 @@
     "c1f615cd0e4decc56bafdc7e762ca9559d8243b2ec1b46724a9a211d7f85067d",
     "a1ee293a3dd348e18feb7b33a61f432ffe050ebf673d7d5ca3efd385543eb4b0",
     "a88b67ed438d37c92e95a8d5f1df8d38037ace18968daa78b1020416bb26274c",
-    "ce054c200a0b2cd3da43ba278a9cfb5aa64b5783327d0198739d199fc8a4b9c9"
+    "ce054c200a0b2cd3da43ba278a9cfb5aa64b5783327d0198739d199fc8a4b9c9",
+    "489f52dbf238275ef74dcee9ee68c27c5bea212d445c36ba8a805e21b83634b3",
+    "61a019d1886f401bca77403079b2dfed3005fde93afb81fe6379f63eb6558828",
+    "d221217932351ee07be4dd868c73b9cd64dfe2ff58b9ea57004b2578ce31006a",
+    "7ca324ce85fe5046760ee5c448b0aa909cfeaa71d34d035b5cc3dacda6c100be",
+    "38e46b246834b1142aefc19f21ee9f8df537030357c8bc24ceed2f56ed6a09f1",
+    "d4272dc551ebccbead8f178b202c89783375bfe9dbfbd32c70d380f77ef87b89",
+    "ad94b4505c1ac1b4488264ab964a27fe453aab62a4f7cb0ddf2e74dc7231c43a",
+    "f11e44634d4d6caabbd48e121551346cda6c52fc81d86b068b266cb5347a34f1",
+    "bf1fc427f414102a495db97e770947b3debb38e6c77a0ed63b3d45cd3419016b",
+    "84a981148db71c796e70f23d4106902cec4665206685d89317f52af24af3f91f"
   ],
   "titles": [
-    "Backdoor in upstream anacron since Dec 2025",
-    "Marvel Showrunner Wants to Give Death Note the Prestige TV Treatment",
-    "Jungle Brothers’ DJ Sammy B Dies at 59",
-    "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
-    "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
-    "Christmas being celebrated today",
     "Norbert Putnam, Acclaimed Nashville Session Bassist and Producer, Dies at 84",
     "Everything We Loved In 2026 (That Wasn’t A Video Game)",
     "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
@@ -5301,21 +5295,27 @@
     "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
     "Trump refuses to sign tougher AI export control bill — but will let it become law",
     "Big scientific publisher down for five days due to cybersecurity incident",
-    "Webb Telescope Brings Hidden Stars to Light"
+    "Webb Telescope Brings Hidden Stars to Light",
+    "Bing Crosby Has the No. 1 Album in America",
+    "SomebodyGPT – Humans Replace AI",
+    "Govt committed to issuing land ownership certificates to landless people: Minister Rawal",
+    "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
+    "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
+    "A Complete List of BLACKPINK’s Solo Projects (So Far)"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 14,
-      "entertainment": 14,
-      "nepal": 14,
+      "gaming": 15,
+      "entertainment": 15,
+      "nepal": 15,
       "business": 3,
-      "music": 5,
-      "tech": 10,
+      "music": 7,
+      "tech": 11,
       "science": 5
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 140
+    "calls": 141
   }
 }
