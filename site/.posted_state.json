@@ -1,6 +1,5 @@
 {
   "seen": [
-    "0645d8b4f68057b5389ab2cadaeceb96134659c9b100997b15f8de50a644d747",
     "1423f80b9c12b741225943c1b796c0aa9d53c3fe9a51558d52e1e41719d3eb74",
     "c81bfeaeaca4b947ba021d3d95ee668243119713291cb0b94eeead05a05ad302",
     "895243c052ecc083d39d2a9052396a62fba1617ed6abb82446588f1c3aa59fd4",
@@ -4999,10 +4998,10 @@
     "393d1392e4441ab81960db1bc2cb06cb4a47f725899b4dc4ee3d38e1a0f082a2",
     "50a1d4668e6cef04c5988502edd76e28f713f06f32f9b403a6848595ab0fd204",
     "63a881c2d886f116594cea13cc13e1a4f49e5468ae216e8af6fcbf618fb0bd41",
-    "f065504364320f75ce1270d018952dd18c6ac22d2997cfeb653f0662b39f919d"
+    "f065504364320f75ce1270d018952dd18c6ac22d2997cfeb653f0662b39f919d",
+    "7e042a0bd3c3356f7a50aaaf887bfb5a7a3af5de2ce9b2e635e48aeeb7e1f0b8"
   ],
   "titles": [
-    "Shane MacGowan: The Drunk Poet Who Saved Christmas",
     "L.A. Lakers Sued By Charter Communications In Fight Over TV Network Spectrum SportsNet",
     "Why tech made us feel insane this year",
     "OpenAI has banned composing music in Codex",
@@ -5301,7 +5300,8 @@
     "Landmark approvals of psychedelic drugs expected in 2027",
     "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
     "DDC chartering the reform path: focuses on reducing arrears and expanding market reach",
-    "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’"
+    "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+    "How white and pink noise really affect your sleep and your brain"
   ],
   "daily": {
     "2026-12-28": {
@@ -5311,11 +5311,11 @@
       "business": 2,
       "music": 1,
       "tech": 3,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 83
+    "calls": 84
   }
 }

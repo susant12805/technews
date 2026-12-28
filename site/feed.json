@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T08:40:39.667767+00:00",
+  "updated": "2026-12-28T09:00:58.518362+00:00",
   "posts": [
+    {
+      "id": "7e042a0bd3c3356f7a50aaaf887bfb5a7a3af5de2ce9b2e635e48aeeb7e1f0b8",
+      "created_at": "2026-12-28T09:00:58.518362+00:00",
+      "category": "science",
+      "headline": "How White and Pink Noise Affect Sleep and the Brain",
+      "summary": "Many people use white noise to fall asleep, and recent research has shown promise for treating conditions like Alzheimer’s with pink noise. Columnist Helen Thomson explores how coloured noises can affect our brains, and when they might do more harm than good",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2605674-how-white-and-pink-noise-really-affect-your-sleep-and-your-brain/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324501725.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7e042a0bd3c3356f7a50aaaf887bfb5a7a3af5de2ce9b2e635e48aeeb7e1f0b8",
+      "source_title": "How white and pink noise really affect your sleep and your brain",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "63a881c2d886f116594cea13cc13e1a4f49e5468ae216e8af6fcbf618fb0bd41",
       "created_at": "2026-12-28T08:40:39.667767+00:00",
@@ -2436,22 +2450,6 @@
       "headline_ne": "बेल पावली र डानियल रिग्बीले नयाँ 'ह्यारी पोटर' शृङ्खलाको प्रिमियरबारे गरे कुराकानी",
       "summary_ne": "HBO को यस शृङ्खलाको पहिलो एपिसोड हृदयविदारक र आश्चर्यजनक रूपमा हास्यप्रधान रहेको बताउँदै पावली भन्छिन्, \"हामी उनीहरू जादुसँग किन यति धेरै डराउँछन् र पेटुनिया ह्यारीप्रति किन यति क्रूर छिन् भन्ने कुरालाई अझ गहिरो ढङ्गले केलाउने लक्ष्य राख्छौँ।\"",
       "hot_since": "2026-12-26T19:00:39.543890+00:00"
-    },
-    {
-      "id": "ee2abb8a01054166e3755816859180ee77dddea9cdca1b2ea07b0ff508482356",
-      "created_at": "2026-12-26T14:40:30.963252+00:00",
-      "category": "gaming",
-      "headline": "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
-      "summary": "Aerith's No Promises to Keep performance wasn't always part of Final Fantasy 7 Rebirth",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ff7-promises-to-keep.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ee2abb8a01054166e3755816859180ee77dddea9cdca1b2ea07b0ff508482356",
-      "source_title": "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "फायनल फेन्टासी ७ रिबर्थको एउटा सबैभन्दा प्रतिष्ठित दृश्य अन्तिम समयमा थपिएको थियो",
-      "summary_ne": "एरिसको 'नो प्रमिसिज टु किप' प्रस्तुति सधैँ फायनल फेन्टासी ७ रिबर्थको हिस्सा थिएन।"
     }
   ]
 }
