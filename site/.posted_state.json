@@ -1,11 +1,5 @@
 {
   "seen": [
-    "7c45a61bb696dd5a0f61f7f4fbd29b356d56803357d794fa4c2ca35c10eee215",
-    "099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd",
-    "a72c64a8a4c4b4e74d673dc37ac49d53f7fc61e6cdd40de83eb4f6c6a09fe38e",
-    "a57efec6a1e75b08204aaf59f03e3b0d2993d5f5504192ba6a6af2728eeabcef",
-    "e4763cf45753e0467eecda62da83ecd5aac6853cd70895d13ccd1f0ea980e19b",
-    "30f4ce2b7a6f18021d7aaca34996359d734c6f17676d57c8a8a0b9f0cba8a9df",
     "950040acbfd67d66cc3ebb4008af4097324a173a0439f54f144871b3d9482c24",
     "0c4f60e8a6166defb0a9b3237c049012c9d5d5bfb88435883bcf0743b5c45897",
     "491c6f112b1b0b9fe1207e9d5f4083a204d32f9170a4255d1e3faa9499d28eb3",
@@ -4999,14 +4993,15 @@
     "cc1fd4fee0f67c8d33283a5242e10b6f34dfde42eb9b5cde01688087010d5a53",
     "b0a25f471285ecf697aa803720eeedfba3e3c113e41c69c64ad8eda447481110",
     "49ddc422e2a7a75812ec9bab7bfb6c3dea4951c94adca78ba103f666aa8ebcb3",
-    "bb50e7e622e15ea3f5399e98a624579e48d4b4136400207cec90385544d9c705"
+    "bb50e7e622e15ea3f5399e98a624579e48d4b4136400207cec90385544d9c705",
+    "f81a7992e5f5829b94d34622a1960ce923003da176440d18743dd4d9f94a188a",
+    "5c01120bf17ee6f3024aaaffd9a577e74d546a2fe2c600e29342ff49931269af",
+    "845671c3f9d2d9f332368543e7624d349e99e009100ba2a5cdb42dd8dfbf0a5c",
+    "faee865106de78c6e570fe9a1ade6ce4fa25a38d4cb30fa18304f1ca368202ff",
+    "e3f5164dc58e21b4ae07b9946b78819c957a9d2181a824f7f0149bb2843142a4",
+    "550ae0d036f881a5657d0a4e23ac058cf15adba105a78d08136897119afef14a"
   ],
   "titles": [
-    "Gold and silver prices increase in domestic market",
-    "3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces",
-    "Opus had silently removed full protein sequences from our mutation SFT data",
-    "Minister Sita Badi undergoes successful surgery for gallstones",
-    "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
     "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
     "Former Nigeria captain Ahmed Musa to join Nepal Football League",
     "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
@@ -5301,21 +5296,26 @@
     "‘Dig’ Renewed For Season 2 At Peacock",
     "Former chief justice Rana denies knowing Inam Sapkota, who describes him as close associate",
     "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
-    "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’"
+    "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’",
+    "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
+    "Disney Under Fire After Plan Restrictions Block Streaming Away from Home",
+    "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits",
+    "Cholendra denies ties with Inam as charge sheet details alleged judicial manipulation"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 17,
-      "entertainment": 17,
-      "nepal": 17,
+      "gaming": 18,
+      "entertainment": 18,
+      "nepal": 18,
       "business": 4,
-      "music": 17,
-      "tech": 12,
+      "music": 18,
+      "tech": 13,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 170
+    "calls": 171
   }
 }
