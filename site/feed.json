@@ -189,8 +189,9 @@
       "headline_ne": "सुरक्षा घटनाका कारण ठूलो वैज्ञानिक प्रकाशन गृह पाँच दिनदेखि बन्द",
       "summary_ne": "साइबर सुरक्षासम्बन्धी घटनाका कारण एक ठूलो वैज्ञानिक प्रकाशन गृह पाँच दिनदेखि बन्द रहेको छ। हालसम्म समस्याको कारण वा सेवा पुनः सञ्चालनमा आउने समयबारे कुनै विवरण उपलब्ध गराइएको छैन।",
       "source_title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T16:45:28.204724+00:00"
     },
     {
       "id": "cff45173d5416087ebe555e50d00a98b6a8ec7054df6f5e2a21c7a6a5954d383",
