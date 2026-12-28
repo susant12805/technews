@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T13:25:29.898562+00:00",
+  "updated": "2026-12-28T14:00:45.618951+00:00",
   "posts": [
+    {
+      "id": "e6d381042199416322ac84384e4bc89914adb9731436b2803b8fd57ba2e3773d",
+      "created_at": "2026-12-28T14:00:45.618951+00:00",
+      "category": "music",
+      "headline": "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
+      "summary": "Seven songwriters will have to share one Oscar if \"Runway\" wins. Maybe they can ask the \"Golden\" crew how that's working out.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/awards/oscars-2027-original-song-original-score-rules-restrictions-1236413315/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e6d381042199416322ac84384e4bc89914adb9731436b2803b8fd57ba2e3773d",
+      "source_title": "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e40e5aae8d10bd5b50b5fd1b43c546f776b813f6a379f60906241fd7040b5080",
       "created_at": "2026-12-28T13:25:29.898562+00:00",
@@ -2435,22 +2449,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-26T19:25:30.799227+00:00"
-    },
-    {
-      "id": "8378dc11694ef6bd90565e811d4a6aeae7ca4bffee71f59070a31c536b622fe3",
-      "created_at": "2026-12-26T18:55:28.475905+00:00",
-      "category": "music",
-      "headline": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
-      "summary": "\"#1!! My favorite Christmas song of mine is…,\" she captioned a video of herself lip-syncing the 1994 classic.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8378dc11694ef6bd90565e811d4a6aeae7ca4bffee71f59070a31c536b622fe3",
-      "source_title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मारिया केरीले भनिन्— ‘अल आइ वाट फर क्रिसमस इज यु’ मेरो सबैभन्दा मनपर्ने चाडपर्वको गीत हो: ‘यसले मेरो जीवन नै बदल्यो’",
-      "summary_ne": "सन् १९९४ को यो चर्चित गीतमा ओठ मिलाउँदै गरेको आफ्नो भिडियो सेयर गर्दै उनले क्याप्सनमा लेखिन्, «नम्बर १!! मेरो आफ्नै मनपर्ने क्रिसमस गीत चाहिँ...»"
     }
   ]
 }
