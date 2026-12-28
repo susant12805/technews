@@ -1,6 +1,5 @@
 {
   "seen": [
-    "efde95b85116903f0cb4b4b21c6c5ed15f44bc2d61c5716dc53c9d26ce64b693",
     "8b9d9275a427f079bc4aa4a71ef268001d56b58eb8a157e2b521f93e82c5aa0d",
     "3e42b52a226e78af6b1ad9a14856156baaf6bd5ab80a1b6e29dcad91d898a28c",
     "0d72d815dfe4a531f249c57576f6ea9f4af6e6fd6391cc0c80593b46b1b93f9c",
@@ -4999,7 +4998,8 @@
     "2dbf985956460166f13babd4bf52b181466d99f930123bd00bdf473715c27bd6",
     "d4143183b2bf2d565f83814e3072ddbfb0d212d6b8cb367566e4ab2f7309333f",
     "663f61c0cb8fbb450a9c7297adea8334c23c899add3a8c7358cda456082691d1",
-    "c35101b40e23d40401d0bba1cb9ed39bd57bf40fd562be8ba13211b71b866fc3"
+    "c35101b40e23d40401d0bba1cb9ed39bd57bf40fd562be8ba13211b71b866fc3",
+    "c887723b00f4d05e3d4518115fb2095fe4800b8a9e459d4a0577fe20f5e8cc57"
   ],
   "titles": [
     "Two killed, four injured in Arghakhanchi jeep accident",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 188
+    "calls": 189
   }
 }
