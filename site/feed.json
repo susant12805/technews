@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T16:30:52.917536+00:00",
+  "updated": "2026-12-28T16:55:38.859929+00:00",
   "posts": [
+    {
+      "id": "bf9924ecb9d18c94abd0ca34bbcfcbb6f1d4819cb0bfa653eee156f63573bfce",
+      "created_at": "2026-12-28T16:55:38.859929+00:00",
+      "category": "music",
+      "headline": "Future Sued by Ex-Girlfriend Brittni Mealy for Alleged Rape and Domestic Violence",
+      "summary": "Brittni Mealy, a former partner of rapper Future and the mother of his son, filed a lawsuit against him on Christmas Eve. The legal complaint includes allegations of rape and domestic violence.",
+      "source_name": "RSS: News",
+      "source_url": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
+      "image": "https://media.pitchfork.com/photos/6b3291225fd4673937a2fb1e/master/pass/GettyImages-2303231042.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bf9924ecb9d18c94abd0ca34bbcfcbb6f1d4819cb0bfa653eee156f63573bfce",
+      "headline_ne": "फ्युचरविरुद्ध बलात्कार र घरेलु हिंसाको आरोपमा पूर्वप्रेमिकाद्वारा मुद्दा दायर",
+      "summary_ne": "ऱ्यापर फ्युचरकी पूर्वप्रेमिका तथा उनका छोराकी आमा ब्रिट्नी मीलीले क्रिसमस इभको दिन उनीविरुद्ध मुद्दा दायर गरेकी छन्। उक्त कानुनी उजुरीमा बलात्कार र घरेलु हिंसाको आरोप लगाइएको छ।",
+      "source_title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6ef8db0125a4dd4c4410923e3f7fe11449b2c7fb03bed82c5138ecf49952ab1e",
       "created_at": "2026-12-28T16:30:52.917536+00:00",
@@ -2429,22 +2445,6 @@
       "headline_ne": "जेम्स गार्नरकी छोरीले 'रकफोर्ड फाइल्स' रिबुटमा डेभिड बोरियानाजको 'उत्कृष्ट काम' को प्रशंसा गरिन्",
       "summary_ne": "जिम रकफोर्ड जेलबाट छुट्किएको ५० वर्षभन्दा बढी समयपछि, 'रकफोर्ड फाइल्स' को रिबुटले जेम्स गार्नरको आशीर्वाद पाएको छ। दिवंगत ओस्कर मनोनीत अभिनेताकी छोरी गिगी गार्नरले हालै खुलासा गरिन् कि उनले डेभिड बोरियानाजलाई चरित्रमा ढाल्न मद्दत गर्न 'रकफोर्डको प्रेरणाको स्रोत' को रूपमा काम गरिन्।",
       "hot_since": "2026-12-27T03:50:24.518981+00:00"
-    },
-    {
-      "id": "62481bad508bf08ee5fdc32e3ae47c06e3d03e40ef8a55c3f5023f19a93b3764",
-      "created_at": "2026-12-27T01:25:30.564052+00:00",
-      "category": "gaming",
-      "headline": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
-      "summary": "Star Wars may not be the juggernaut it used to be, but as 2026 proves, Lucasfilm is still capable of delivering wins for a galaxy far, far away.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/star-wars-2026-best-movies-shows-books-series/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/star-wars-1977-uk-poster-detail.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=62481bad508bf08ee5fdc32e3ae47c06e3d03e40ef8a55c3f5023f19a93b3764",
-      "source_title": "11 Ways Star Wars Proved It’s Far From Dead in 2026",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्टार वार्स मरेको छैन भन्ने प्रमाण दिने ११ तरिका",
-      "summary_ne": "स्टार वार्स पहिले जस्तो शक्तिशाली नभए पनि, सन् २०२६ ले प्रमाणित गरेझैं लुकासफिल्म टाढा-टाढाको ग्यालेक्सीका लागि अझै पनि सफलता दिलाउन सक्षम छ।"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "seen": [
-    "a4afc2c4dfef9fb358180a57bd38df6bf035950471edf2210e8e2e464f057f7b",
-    "2b279cf57a8e614a8e24077893026539543103241255809334ffbb35ae2a4883",
     "883a34156f94da0b2dbefb277acc0bdc932a5a57fa99a6ced4721592df144555",
     "90cfeb8860bffdbd80ea397526535f0780923d09a6875de3a167b82d70c40cba",
     "794ddedbb684305647fc31d779bb557ab24323ef9d51ab2ba4f4fc45fa80e78e",
@@ -4999,10 +4997,11 @@
     "e6b09a79cac3462a6d4fbf8a8e0886b2a6088cd170f897237c5eb09d7c87ca60",
     "a35ebfde241604a15250214bdacbcebe8251af5c8ba4ba45aa7ac67f26847e71",
     "3069d0019d3e2b1019fa44c059254eeda7038162bd40da8fc0d82b7447411418",
-    "6ef8db0125a4dd4c4410923e3f7fe11449b2c7fb03bed82c5138ecf49952ab1e"
+    "6ef8db0125a4dd4c4410923e3f7fe11449b2c7fb03bed82c5138ecf49952ab1e",
+    "d6b3a373cabcddf5bb63e4ae1cd4b8932704bdc2e2894c07af05d0226effdefb",
+    "bf9924ecb9d18c94abd0ca34bbcfcbb6f1d4819cb0bfa653eee156f63573bfce"
   ],
   "titles": [
-    "6 Magical Fantasy Masterpieces That Put 'Harry Potter' to Shame",
     "Brooks & Dunn Share Details About New Album: ‘It’s a Real Challenge to Figure Out What That Music’s Going to Be’",
     "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
     "No uniformity in unpackaged milk prices, rates vary from dairy to dairy",
@@ -5301,7 +5300,8 @@
     "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
     "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
     "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
-    "Alex Warren’s ‘Ordinary’ Breaks Record for Most Weeks at No. 1 on Adult Contemporary Chart"
+    "Alex Warren’s ‘Ordinary’ Breaks Record for Most Weeks at No. 1 on Adult Contemporary Chart",
+    "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence"
   ],
   "daily": {
     "2026-12-28": {
@@ -5309,13 +5309,13 @@
       "entertainment": 15,
       "nepal": 15,
       "business": 4,
-      "music": 9,
+      "music": 10,
       "tech": 11,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 149
+    "calls": 150
   }
 }
