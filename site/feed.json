@@ -1,6 +1,52 @@
 {
-  "updated": "2026-12-28T16:55:38.859929+00:00",
+  "updated": "2026-12-28T17:05:34.224429+00:00",
   "posts": [
+    {
+      "id": "9d660b424df221fa8ca0a64b3d8a8f8ed97405fa1d8dd95dac6d98ac74fc660e",
+      "created_at": "2026-12-28T17:05:34.224429+00:00",
+      "category": "nepal",
+      "headline": "Pokhara comes alive as Street Festival kicks off in Lakeside",
+      "summary": "Kaski, Dec. 28: Colourful decorations, lively streets and the promise of music, food and cultural celebrations have set...",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/90348",
+      "image": "https://risingnepaldaily.com/storage/media/114245/Dance-during-street-festival-in-pokhara.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9d660b424df221fa8ca0a64b3d8a8f8ed97405fa1d8dd95dac6d98ac74fc660e",
+      "source_title": "Pokhara comes alive as Street Festival kicks off in Lakeside",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "e0d4be73feda380e7e1b1beeef2d64df3226ad6a34bca21fa6d42ce09f95ef87",
+      "created_at": "2026-12-28T17:05:33.146930+00:00",
+      "category": "gaming",
+      "headline": "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out",
+      "summary": "PlayStation account-holders reportedly began receiving the updated Privacy Policy email on December 26th, even though it actually went into effect on September 29",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
+      "image": "https://kotaku.com/app/uploads/2026/12/Playstation-Logo-1280x720.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e0d4be73feda380e7e1b1beeef2d64df3226ad6a34bca21fa6d42ce09f95ef87",
+      "source_title": "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T17:05:33.146930+00:00"
+    },
+    {
+      "id": "968f30931957d6177af8880d16cbb63f5ed501218540b791b8e69b4b12747b48",
+      "created_at": "2026-12-28T17:05:33.144730+00:00",
+      "category": "entertainment",
+      "headline": "Marlin 'Boots' Southerland, 'Yellowstone' Actor and Cowboy, Dies at 80",
+      "summary": "Marlin 'Boots' Southerland, known for his work as an actor, stuntman, horseman, and cowboy on 'Yellowstone', has died at the age of 80. His daughter announced that he passed away peacefully on Christmas Day, December 25.",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-actor-1237259196/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Boots-Southerland-.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=968f30931957d6177af8880d16cbb63f5ed501218540b791b8e69b4b12747b48",
+      "headline_ne": "यलोस्टोनका अभिनेता तथा काउब्वाय मार्लिन ‘बुट्स’ साउथल्याण्डको ८० वर्षको उमेरमा निधन",
+      "summary_ne": "‘यलोस्टोन’ का अभिनेता, स्टन्टम्यान, घोडसवार र काउब्वाय मार्लिन ‘बुट्स’ साउथल्याण्डको ८० वर्षको उमेरमा निधन भएको छ। उनकी छोरीले डिसेम्बर २५ का दिन क्रिसमसको अवसरमा उनका पिताको शान्तपूर्वक निधन भएको घोषणा गरेकी छिन्।",
+      "source_title": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Actor Was 80",
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-28T17:05:33.144730+00:00"
+    },
     {
       "id": "bf9924ecb9d18c94abd0ca34bbcfcbb6f1d4819cb0bfa653eee156f63573bfce",
       "created_at": "2026-12-28T16:55:38.859929+00:00",
@@ -402,8 +448,9 @@
       "headline_ne": "गेम फ्रीकले पोकेमोन विन्ड्स एण्ड वेभ्सको विकास कार्य राम्ररी भइरहेको जनायो",
       "summary_ne": "क्रिसमसको समयमा गेमप्ले चुहिएपछि डेवलपर गेम फ्रीकले पोकेमोन विन्ड्स एण्ड वेभ्सको विकास कार्य राम्ररी अघि बढिरहेको बताएको छ। स्टुडियोले खेलहरू सन् २०२७ को निर्धारित समयमै आउने वा नआउने बारे भने पुष्टि गरेको छैन।",
       "source_title": "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-      "trend": 2,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T17:05:23.879259+00:00"
     },
     {
       "id": "5a5a3ce35c17703f7934de00cec9dfb7ac4c32f286b8643790e0566a3ef76ccf",
@@ -2394,57 +2441,6 @@
       "hot_since": "2026-12-27T02:40:37.907483+00:00",
       "headline_ne": "‘एमिली इन पेरिस’ का कलाकारहरू: खुसी जोडीहरूको भविष्य, ‘स्पर्श गर्ने’ क्षणहरूको पुनरावलोकन र विदाई — ‘हामी एक–अर्कासँग चञ्चल र नटखट थियौं...’",
       "summary_ne": "स्पोइलर चेतावनी: यो लेखमा नेटफ्लिक्समा स्ट्रिम भइरहेको «एमिली इन पेरिस» को अन्तिम सिजनका केही रहस्यहरू खुलाइएको छ। «एमिली इन पेरिस» क्रिस्मस इभका दिन आफ्नो छैटौं तथा अन्तिम सिजनसँगै सकिएको छ, तर मुख्य कलाकारहरू लिली कोलिन्स र एशली पार्कसँग सम्भावित भविष्यका लागि अहिले नै केही योजनाहरू छन्।"
-    },
-    {
-      "id": "3b74bf9804cbada6ad805e4047493efd12e7402b49be7fab5f14d2ce8d52613d",
-      "created_at": "2026-12-27T02:40:37.905274+00:00",
-      "category": "gaming",
-      "headline": "Dentist Allows Patients to Trade Pokémon Cards for Root Canals",
-      "summary": "Dr. David Ochoa, a dental hygienist and Pokémon collector in central Mexico, has introduced a payment plan that lets patients trade Pokémon cards for dental procedures like root canals.",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
-      "image": "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3b74bf9804cbada6ad805e4047493efd12e7402b49be7fab5f14d2ce8d52613d",
-      "headline_ne": "दन्तचिकित्सकले बिरामीहरूलाई रुट क्यानालको सट्टामा पोकेमोन कार्ड साट्न अनुमति दिए",
-      "summary_ne": "मध्य मेक्सिकोका दन्त चिकित्सक तथा पोकेमोन सङ्कलक डा. डेभिड ओचोआले आफ्नो क्लिनिकमा एक नयाँ भुक्तानी योजना ल्याएका छन्, जसअन्तर्गत बिरामीहरूले रुट क्यानाल जस्ता दन्त प्रक्रियाहरूको भुक्तानी पोकेमोन कार्डमार्फत गर्न सक्नेछन्।",
-      "source_title": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-27T02:40:37.905274+00:00"
-    },
-    {
-      "id": "5ea3916cc318795e631735e55dd856374c745c8cb53cc428e7ed66c9505bc654",
-      "created_at": "2026-12-27T02:20:30.282787+00:00",
-      "category": "music",
-      "headline": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
-      "summary": "The English drummer passed away following a brief illness. Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70 Alex Young",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/greg-roberts-big-audio-dynamite-dreadzone-drummer-dead/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Greg-Roberts.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5ea3916cc318795e631735e55dd856374c745c8cb53cc428e7ed66c9505bc654",
-      "source_title": "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "बिग अडियो डाइनामाइटर र ड्रेडजोनका ड्रमवादक ग्रेग रोबर्ट्सको ७० वर्षको उमेरमा निधन",
-      "summary_ne": "सामान्य बिरामीतापछि बेलायती ड्रमवादकको निधन भएको छ। बिग अडियो डाइनामाइटर र ड्रेडजोनका ड्रमवादक ग्रेग रोबर्ट्सको ७० वर्षको उमेरमा निधन भएको एलेक्स योङले जनाएका छन्।",
-      "hot_since": "2026-12-27T18:00:41.390676+00:00"
-    },
-    {
-      "id": "3be41175596c1e30a2c194aa3554cff1ecc122257983bfa3d2f89bb5ac915d77",
-      "created_at": "2026-12-27T01:25:30.565492+00:00",
-      "category": "entertainment",
-      "headline": "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
-      "summary": "More than 50 years after Jim Rockford was sprung from the clink, The Rockford Files reboot was blessed with the spirit of James Garner. The late Oscar-nominated actor’s daughter Gigi Garner recently revealed that she served as “a bit of a Rockford muse” for David Boreanaz as he…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/james-garner-daughter-praises-david-boreanaz-rockford-files-1237258929/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Rockford-Files-2-shot.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3be41175596c1e30a2c194aa3554cff1ecc122257983bfa3d2f89bb5ac915d77",
-      "source_title": "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "जेम्स गार्नरकी छोरीले 'रकफोर्ड फाइल्स' रिबुटमा डेभिड बोरियानाजको 'उत्कृष्ट काम' को प्रशंसा गरिन्",
-      "summary_ne": "जिम रकफोर्ड जेलबाट छुट्किएको ५० वर्षभन्दा बढी समयपछि, 'रकफोर्ड फाइल्स' को रिबुटले जेम्स गार्नरको आशीर्वाद पाएको छ। दिवंगत ओस्कर मनोनीत अभिनेताकी छोरी गिगी गार्नरले हालै खुलासा गरिन् कि उनले डेभिड बोरियानाजलाई चरित्रमा ढाल्न मद्दत गर्न 'रकफोर्डको प्रेरणाको स्रोत' को रूपमा काम गरिन्।",
-      "hot_since": "2026-12-27T03:50:24.518981+00:00"
     }
   ]
 }
