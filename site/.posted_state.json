@@ -1,7 +1,5 @@
 {
   "seen": [
-    "bf377310e32222ee1e9d162492d5636011b72f8a5bbc4558c3f608959e2783c1",
-    "8cb15b294d6cd3f16240633a259a61841afde2f03250292e35e61fe49d36e762",
     "4c12f39bd0c321eb04b4e4035c44ae26a063d5874e5e8acef662d6129e0c42ef",
     "372a2816380c342354fe86399f4af8655ec07306fc5089a3e2d166cb91bd5386",
     "6a18944593d38a7e83732b0d90da198424dc9a30b0b32e6c1c86e2c40dc87c4d",
@@ -4999,10 +4997,11 @@
     "d6cdbc891cf399a82386b4986851af04a6ed74eb12b17b550335f9403ba014f6",
     "dd5bfe3dea4b631ef4fc88dc655b674c46215345bb20f3499f1885a16c3b5828",
     "45a8953b511e53a42129ba7efd8601bf8699808471806021b034d34fed41f608",
-    "3131dc5ca25dfada28d12debf18cd59a4ff89cc814c640611f6579c4f3c22ca1"
+    "3131dc5ca25dfada28d12debf18cd59a4ff89cc814c640611f6579c4f3c22ca1",
+    "e79970045bdacf3548868a5a0341c2e314220d4b1ef00c4a6f5c35fff5a8721f",
+    "752047f3aa227d57ae25b8a49e6248b7baba71d20af52a6352a6ea598725cbe6"
   ],
   "titles": [
-    "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
     "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
     "10 Must-Play Co-Op Games for People With Real-Life Schedules",
     "Janamat Party backs sugarcane farmers’ protest in Madhesh",
@@ -5301,14 +5300,15 @@
     "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
     "Mehta in Dhaka for Khaleda Zia memorial",
     "Somehow, The Biggest Victim Of Character Assassination In Avengers: Doomsday Is Kate Bishop",
-    "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout"
+    "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout",
+    "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield"
   ],
   "daily": {
     "2026-12-28": {
       "gaming": 14,
       "entertainment": 14,
       "nepal": 14,
-      "business": 2,
+      "business": 3,
       "music": 4,
       "tech": 8,
       "science": 3
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 133
+    "calls": 134
   }
 }

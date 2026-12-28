@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T14:40:31.998992+00:00",
+  "updated": "2026-12-28T15:01:04.221585+00:00",
   "posts": [
+    {
+      "id": "752047f3aa227d57ae25b8a49e6248b7baba71d20af52a6352a6ea598725cbe6",
+      "created_at": "2026-12-28T15:01:04.221585+00:00",
+      "category": "business",
+      "headline": "TechCrunch Reveals 20 Top Cybersecurity, Government, Legal, and Regulatory Startups",
+      "summary": "TechCrunch has announced its selection of top cybersecurity, legal, and regulatory startups from the Startup Battlefield pitch contest. The annual event draws thousands of applicants, with the selected companies chosen for their unique offerings.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=752047f3aa227d57ae25b8a49e6248b7baba71d20af52a6352a6ea598725cbe6",
+      "headline_ne": "टेकक्रञ्चद्वारा शीर्ष साइबर सुरक्षा, सरकारी, कानुनी र नियामक स्टार्टअपहरूको घोषणा",
+      "summary_ne": "टेकक्रन्चले स्टार्टअप ब्याटलफिल्ड पिच प्रतियोगिताबाट शीर्ष साइबर सुरक्षा, कानुनी र नियामक स्टार्टअपहरूको चयन घोषणा गरेको छ। यस वार्षिक कार्यक्रममा हजारौं आवेदकहरू सहभागी हुन्छन्, जसमा छानिएका कम्पनीहरूलाई उनीहरूको विशिष्ट विशेषताहरूको आधारमा छनोट गरिएको हो।",
+      "source_title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "3131dc5ca25dfada28d12debf18cd59a4ff89cc814c640611f6579c4f3c22ca1",
       "created_at": "2026-12-28T14:40:31.998992+00:00",
@@ -2430,23 +2446,6 @@
       "hot_since": "2026-12-26T20:45:43.053550+00:00",
       "headline_ne": "डोडा क्याटले अप्रत्याशित रूपमा अप्रकाशित गीतहरूसहितको ‘गर्लजंक मिक्सटेप’ सार्वजनिक गरिन्: यहाँ सुन्नुहोस्",
       "summary_ne": "“यी सबै लिक भएका गीतहरू हुन्,” उनले इन्स्टाग्राममा लेखिन्।"
-    },
-    {
-      "id": "428d559a656a764dd2df427b2cb1a359831c5b742f7f8bf32464622434012f67",
-      "created_at": "2026-12-26T20:40:32.715426+00:00",
-      "category": "entertainment",
-      "headline": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
-      "summary": "'Werwulf,' 'Mr. Irrelevant' and 'Artificial' also opened in theaters over the festive frame.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=428d559a656a764dd2df427b2cb1a359831c5b742f7f8bf32464622434012f67",
-      "source_title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-26T20:40:32.715426+00:00",
-      "headline_ne": "‘जुमान्जी: ओपन वर्ल्ड’ ले २५ मिलियन डलरको क्रिसमस ओपनिङ डे रेकर्ड बनायो, ‘डुमडे’ शीर्ष स्थानमै कायम",
-      "summary_ne": "चाडपर्वको यसै समयमा ‘वेरवुल्फ’, ‘मिस्टर इरिलेभन्ट’ र ‘आर्टिफिसियल’ पनि हलहरूमा प्रदर्शनमा आएका छन्।"
     }
   ]
 }
