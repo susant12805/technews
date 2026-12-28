@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T15:15:34.463713+00:00",
+  "updated": "2026-12-28T15:20:39.376460+00:00",
   "posts": [
+    {
+      "id": "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
+      "created_at": "2026-12-28T15:20:39.376460+00:00",
+      "category": "science",
+      "headline": "Major scientific publisher remains offline for five days after security incident",
+      "summary": "A major scientific publisher has been down for five days following a cybersecurity incident. Currently, no details regarding the nature of the issue or a schedule for restoring access have been provided.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
+      "headline_ne": "सुरक्षा घटनाका कारण ठूलो वैज्ञानिक प्रकाशन गृह पाँच दिनदेखि बन्द",
+      "summary_ne": "साइबर सुरक्षासम्बन्धी घटनाका कारण एक ठूलो वैज्ञानिक प्रकाशन गृह पाँच दिनदेखि बन्द रहेको छ। हालसम्म समस्याको कारण वा सेवा पुनः सञ्चालनमा आउने समयबारे कुनै विवरण उपलब्ध गराइएको छैन।",
+      "source_title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "cff45173d5416087ebe555e50d00a98b6a8ec7054df6f5e2a21c7a6a5954d383",
       "created_at": "2026-12-28T15:15:34.463713+00:00",
@@ -2426,23 +2442,6 @@
       "headline_ne": "‘द फर्दर मिस-एडभेन्चर्स अफ क्लिफ बुथ’ मा ब्राड पिटलाई थप्पड हान्ने दृश्य र अभिनयका अन्य प्रसंगबारे एलिजाबेथ डेबिकी",
       "summary_ne": "डेभिड फिनचरको फिल्म ‘द फर्दर मिस-एडभेन्चर्स अफ क्लिफ बुथ’ को दुई तिहाइ भाग सकिँदा भेराइटी पत्रिकाको पनि एक छोटो दृश्य (कमियो) देखिन्छ। ऐतिहासिक फक्स वेस्टउड भिलेज थिएटरमा हुने फिल्म प्रिमियरमा एलिजाबेथ डेबिकीद्वारा अभिनीत फेसनदार फिल्म समीक्षकबाट ट्यालेन्ट एजेन्ट बनेकी करेन क्रसबी सहभागी हुन्छिन् र उनी...",
       "hot_since": "2026-12-27T13:10:27.268953+00:00"
-    },
-    {
-      "id": "004ddbda82224e9391b67e09aa5cdde5dafb20374069f16e3fcd676b00034cd4",
-      "created_at": "2026-12-26T21:40:29.716441+00:00",
-      "category": "tech",
-      "headline": "Ask HN: What is with the whole stop reading code posts?",
-      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”…",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://news.ycombinator.com/item?id=51063238",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=004ddbda82224e9391b67e09aa5cdde5dafb20374069f16e3fcd676b00034cd4",
-      "source_title": "Ask HN: What is with the whole stop reading code posts?",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-26T21:40:29.716441+00:00",
-      "headline_ne": "Ask HN: कोड पोस्टहरू पढ्न बन्द गर्ने यो रवैया के हो?",
-      "summary_ne": "संक्षेपमा भन्नुपдая, कोड भनेको कार्यक्रमको सबैभन्दा सटीक व्यवहार विनिर्देश (स्पेसिफिकेसन) हो। प्राकृतिक भाषाले यसको सटीक विकल्प दिन सक्दैन। हामीले कोड नलेखे पनि, कोड पढ्दा त्यहाँ के भइरहेको छ भन्ने कुराको सबैभन्दा राम्रो मानसिक खाका बन्छ। विगत ६ महिनायता 'प्रोग्रामिङ मरेको छ' भन्ने कुराले बजार भरिएको छ..."
     }
   ]
 }
