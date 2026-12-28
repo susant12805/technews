@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T15:51:52.914432+00:00",
+  "updated": "2026-12-28T15:56:42.858517+00:00",
   "posts": [
+    {
+      "id": "54a1067bace669f93807723b3eccb956f1af3a9c1c82e297b02e1d8d76aab65a",
+      "created_at": "2026-12-28T15:56:42.858517+00:00",
+      "category": "science",
+      "headline": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Survey%20cover%20and%20Atrain.jpg?w=746&#038;h=337&#038;fit=clip",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=54a1067bace669f93807723b3eccb956f1af3a9c1c82e297b02e1d8d76aab65a",
+      "source_title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "84a981148db71c796e70f23d4106902cec4665206685d89317f52af24af3f91f",
       "created_at": "2026-12-28T15:51:52.914432+00:00",
@@ -2419,22 +2433,6 @@
       "hot": false,
       "headline_ne": "एक्सट्रिम एनएफएल अक्सनमा 'ए' श्रेणीका तीन खेलाडीले अधिकतम ७ लाख ५० हजार रुपैयाँ पाए",
       "summary_ne": "काठमाडौं रेजर्स, सुर्खेत कर्णाली र वीरगन्जले क्रमशः योगेश गुरुङ, शंकर थारू र निराजन धामीलाई लक्की ड्रमार्फत छनोट गरेका छन्।"
-    },
-    {
-      "id": "27dd70087a0f9aac5f9f3672b01f1539a3b4011040fc2ed17a9c3d5dfabff3df",
-      "created_at": "2026-12-27T00:15:52.877861+00:00",
-      "category": "gaming",
-      "headline": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
-      "summary": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-retirement-plan.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=27dd70087a0f9aac5f9f3672b01f1539a3b4011040fc2ed17a9c3d5dfabff3df",
-      "source_title": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "नयाँ चलचित्रहरूलाई बिर्सनुहोस्, निकोलस केजको यो क्राइम थ्रिलर अहिले नेटफ्लिक्समा छाइरहेको छ",
-      "summary_ne": "निकोलस केजका धेरै यस्ता चलचित्रहरू छन् जसले अझ राम्रो सफलता पाउनुपर्थ्यो। तीमध्ये एउटाले अहिले नेटफ्लिक्समा स्ट्रिमिङ सफलता हासिल गरेको छ।"
     }
   ]
 }
