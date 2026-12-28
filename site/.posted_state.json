@@ -1,8 +1,5 @@
 {
   "seen": [
-    "483c86c4163ddabda1b6d0ee507463f1d8670532ab1a1a536ef1072c3ae932ef",
-    "1e252d9a481b682473439f0c4e7f754fa8ffa99e0713434cb36f06433a55dca7",
-    "23c5efde19a15efc0d64942b847ec9898302fc43455dd093f2ad7835eca1b97a",
     "bf377310e32222ee1e9d162492d5636011b72f8a5bbc4558c3f608959e2783c1",
     "8cb15b294d6cd3f16240633a259a61841afde2f03250292e35e61fe49d36e762",
     "4c12f39bd0c321eb04b4e4035c44ae26a063d5874e5e8acef662d6129e0c42ef",
@@ -4999,12 +4996,12 @@
     "e6d381042199416322ac84384e4bc89914adb9731436b2803b8fd57ba2e3773d",
     "cc074ad8c6d54f2d9d04acb2b26976ef7f78c01f99cda952b84c3b821c0c1dae",
     "341679192bd1b8ebb838341a4435180d696d89a443bce41f17317befe22e08ea",
-    "d6cdbc891cf399a82386b4986851af04a6ed74eb12b17b550335f9403ba014f6"
+    "d6cdbc891cf399a82386b4986851af04a6ed74eb12b17b550335f9403ba014f6",
+    "dd5bfe3dea4b631ef4fc88dc655b674c46215345bb20f3499f1885a16c3b5828",
+    "45a8953b511e53a42129ba7efd8601bf8699808471806021b034d34fed41f608",
+    "3131dc5ca25dfada28d12debf18cd59a4ff89cc814c640611f6579c4f3c22ca1"
   ],
   "titles": [
-    "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
-    "PM Shah, Indian counterpart Modi discuss implementation of state visit agreements",
-    "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
     "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
     "JISOO Announces Debut Solo Album Title and Release Date: ‘Before It All Comes Into Focus’",
     "10 Must-Play Co-Op Games for People With Real-Life Schedules",
@@ -5301,13 +5298,16 @@
     "Land administration services launched in 55 local governments",
     "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
     "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
-    "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud"
+    "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
+    "Mehta in Dhaka for Khaleda Zia memorial",
+    "Somehow, The Biggest Victim Of Character Assassination In Avengers: Doomsday Is Kate Bishop",
+    "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 13,
-      "entertainment": 13,
-      "nepal": 13,
+      "gaming": 14,
+      "entertainment": 14,
+      "nepal": 14,
       "business": 2,
       "music": 4,
       "tech": 8,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 130
+    "calls": 131
   }
 }
