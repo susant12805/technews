@@ -1,6 +1,5 @@
 {
   "seen": [
-    "d0dad0dab83a9a3c0888bb8bdabb14beccc5f0a9114331102c43893103cd7761",
     "d87ad1244b6c1f570503f97129a2cd8e3228a735cf61255972bd6db8b73cfa0f",
     "e244013d4b7f4bfb120d3094d33380387c74e74a57e70748b648934e9af9fc65",
     "8ed528f350b4f3deabc74c2766be6d2031109dee4b327ffa04a6c269decdbf9d",
@@ -4999,10 +4998,10 @@
     "9b9a12f1c043e769778c25cea0c0a810cfac362476b1963e8c1cc5b2f157f476",
     "0f4cfdbe161125f0fafb2d89619b4c3357bb6203cba30887054b88a2cea884a0",
     "bbdafb58d1ce716b9392c1c8053488921e6b8528c6277692659158466f7d8a0f",
-    "144cd59d2b45963d10fa13c965e50008b07d5e7c9d6cab7c39de6cff0535aad3"
+    "144cd59d2b45963d10fa13c965e50008b07d5e7c9d6cab7c39de6cff0535aad3",
+    "afa7453e3bcf7b9a18a53653a88def3052f4cdd6ae75f8eae944b8a42bcc3bfb"
   ],
   "titles": [
-    "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
     "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
     "Christmas being marked today",
     "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
@@ -5301,7 +5300,8 @@
     "A Modder Made Godzilla a Playable Characer in GTA 6",
     "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
     "The Apple Watch Series 12 is back to its best price ahead of the new year",
-    "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’"
+    "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
+    "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026"
   ],
   "daily": {
     "2026-12-28": {
@@ -5309,13 +5309,13 @@
       "entertainment": 16,
       "nepal": 16,
       "business": 4,
-      "music": 13,
+      "music": 14,
       "tech": 12,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 154
+    "calls": 155
   }
 }
