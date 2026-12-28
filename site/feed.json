@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T17:32:49.101308+00:00",
+  "updated": "2026-12-28T17:50:31.435389+00:00",
   "posts": [
+    {
+      "id": "23e6cd9d09c80872727b65305946daaac2879aad1d0371c299e867ec415ac34b",
+      "created_at": "2026-12-28T17:50:31.435389+00:00",
+      "category": "music",
+      "headline": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
+      "summary": "Preparations for the singer’s January concerts are underway following weeks of contractual and logistical uncertainty. Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations Pedro Camacho",
+      "source_name": "Consequence",
+      "source_url": "https://consequence.net/2026/12/shakira-brazilian-tour-moves-forward/",
+      "image": "https://consequence.net/wp-content/uploads/2026/12/Shakira-Brazilian-Tour-Moves-On.jpg?quality=80",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=23e6cd9d09c80872727b65305946daaac2879aad1d0371c299e867ec415ac34b",
+      "source_title": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "afa7453e3bcf7b9a18a53653a88def3052f4cdd6ae75f8eae944b8a42bcc3bfb",
       "created_at": "2026-12-28T17:32:49.101308+00:00",
@@ -252,10 +266,11 @@
       "image": "https://kotaku.com/app/uploads/2026/12/kordell-1280x720.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=f11e44634d4d6caabbd48e121551346cda6c52fc81d86b068b266cb5347a34f1",
       "source_title": "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "ग्रान्ड थेफ्ट अटो ६ का अभिनेता भन्छन्: म यो खेल्ने छैन, 'मेरो लागि यो समयको बर्बादी हो'",
-      "summary_ne": "माइकल जय ह्वाइटले खेलको चौथो अध्यायका खलपात्रमध्ये एक कोर्डेलको भूमिका निर्वाह गरेका छन्"
+      "summary_ne": "माइकल जय ह्वाइटले खेलको चौथो अध्यायका खलपात्रमध्ये एक कोर्डेलको भूमिका निर्वाह गरेका छन्",
+      "hot_since": "2026-12-28T17:50:26.909522+00:00"
     },
     {
       "id": "7ca324ce85fe5046760ee5c448b0aa909cfeaa71d34d035b5cc3dacda6c100be",
@@ -2424,23 +2439,6 @@
       "headline_ne": "रोबर्ट एगर्सले विलियम डाफोसँगको ‘ए क्रिसमस क्यारोल’ टाय वेस्ट र जोनी डिपले ‘पहिला नै बाजी मारेकाले’ रद्द भएको बताए",
       "summary_ne": "यद्यपि रोबर्ट एगर्स र विलियम डाफोले उनीहरूको पछिल्लो सहकार्यका लागि क्रिसमस रिलिज मिति पक्का गरेका थिए, यो उनीहरूले बनाउने योजना बनाएको हलिडे क्लासिकभन्दा धेरै टाढा थियो। 'द वेरुवुल्फ' का सह-लेखक/निर्देशकले हालै 'ए क्रिसमस क्यारोल' को उनको रूपान्तरणलाई के भयो भन्ने खुलासा गरे, जसमा अभिनय गर्ने तय भएको थियो…",
       "hot_since": "2026-12-27T06:35:21.723145+00:00"
-    },
-    {
-      "id": "2a5699e1fb0ec480d9f175458b54535cd8bf2820e602c77c4f13b0ac38fa5ed2",
-      "created_at": "2026-12-27T05:05:27.964824+00:00",
-      "category": "nepal",
-      "headline": "Government Committed to Expanding Telecommunication Infrastructure in Nepal",
-      "summary": "Minister for Information and Communications Dr. Bikram Timilsina stated the government is dedicated to building reliable telecom infrastructure for nationwide digital service delivery. He made the remarks during a recent visit to Karnali Province to assess telecommunication services.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/27/581114/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Bikram-Timilsina--400x220.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=2a5699e1fb0ec480d9f175458b54535cd8bf2820e602c77c4f13b0ac38fa5ed2",
-      "headline_ne": "सरकार दूरसञ्चार पूर्वाधार बलियो बनाउन प्रतिबद्ध रहेको मन्त्री तिमिल्सिनाको भनाइ",
-      "summary_ne": "सूचना तथा सञ्चारमन्त्री डा. बिक्रम तिमिल्सिना देशैभर डिजिटल सेवा विस्तारका लागि भरपर्दो दूरसञ्चार पूर्वाधार विकास गर्न सरकार प्रतिबद्ध रहेको बताएका छन्। उनले कर्णाली प्रदेशका विभिन्न जिल्लामा दूरसञ्चार सेवाको स्थिति अवलोकन गर्ने क्रममा सो कुरा बताएका हुन्।",
-      "source_title": "Govt committed to strengthening telecommunication infrastructure: Minister Timilsina",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-27T05:05:27.964824+00:00"
     }
   ]
 }

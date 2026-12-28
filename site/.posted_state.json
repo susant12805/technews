@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8c2df18285f95a8dd742dc05a6e5a2a70ebb17f91b10a393a1e3b21cf42d58d9",
     "5577ea37bdbcba7999e0b2a159ef8f8a79db3af81bc66cd87727b1075a99822e",
     "51ffce5ebad80416665cbc3e2fec820c5d7325b90b606ce245181b5340209534",
     "f330dac9f8542fca92c9ddd33d811fb9135bbcd00c6186f1b1725e1f30ed319d",
@@ -4999,10 +4998,10 @@
     "6e05433fadf2fa3f8a6a0dfbc950561a421ba1ab337d4932f74db7444d83cdbf",
     "d0dad0dab83a9a3c0888bb8bdabb14beccc5f0a9114331102c43893103cd7761",
     "ab3cbca33073224f22612ddb2d024826bf9196522c4df9ef883068f821e19af0",
-    "628ed74d2798d185a9178f1851c569f3e946a865e0be672ce5d95cba0d62e2e2"
+    "628ed74d2798d185a9178f1851c569f3e946a865e0be672ce5d95cba0d62e2e2",
+    "23e6cd9d09c80872727b65305946daaac2879aad1d0371c299e867ec415ac34b"
   ],
   "titles": [
-    "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
     "Christmas being marked today",
     "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
     "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
@@ -5301,7 +5300,8 @@
     "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
     "The Apple Watch Series 12 is back to its best price ahead of the new year",
     "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
-    "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026"
+    "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
+    "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations"
   ],
   "daily": {
     "2026-12-28": {
@@ -5309,7 +5309,7 @@
       "entertainment": 16,
       "nepal": 16,
       "business": 4,
-      "music": 14,
+      "music": 15,
       "tech": 12,
       "science": 6
     }
