@@ -1,8 +1,5 @@
 {
   "seen": [
-    "26edf30278d560a7202b1a1d4d2634496cce9106a9ae63ae5b415bb7f3946e67",
-    "19d747ca3ede618cb541b3a56e6f367176a7c7f8ae45c11c8f8be4046cc8115a",
-    "5da8072910ec7275c7dcf92826c4e433c0270414367a66592a1e249ba04cd9d5",
     "f0d8ab215bbcb4ec3fa9d3db9fbef5427aa3095eae63d6fd401e6bafac892c33",
     "bca5bf63b0e2abb5a0fdc4b83f572047b4127302576a709f33b6c5171d78106f",
     "ca6f96ff8138755d3bead207cf92d271e9c8d968c9ba61b4287ad11b436e2b6e",
@@ -4999,12 +4996,12 @@
     "a357d33196b81183c676c99729a41d8102fc0921bc50bc07cff4fa42cfe72493",
     "7998aa4757501d6d13b41d5933bd38ab47d227ec5cdcfbc415cd23fd89f9f89c",
     "4619a5ab907c3e49666503ac76c555b00956c43e3cb6692bb87efe5f21816a52",
-    "1265a94f1eed19cd23a215456828788dfa142bed4f7f8c3d259baa7f3e26cce8"
+    "1265a94f1eed19cd23a215456828788dfa142bed4f7f8c3d259baa7f3e26cce8",
+    "2bd8022c8b6e0e43fffee2e2fd6113e9ca12bd583f03225ada1def0083408f25",
+    "5fcf52e6427c8562815bd9af83b8c60b52d2690ccd7227e82861e2404d036a34",
+    "451c8d3c758d4a7247f1cc29a538fa8490e84df458c75486414d1a80129e79a5"
   ],
   "titles": [
-    "Shah, Modi discuss Nepal-India ties in telephone conversation",
-    "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "When HBO's New Harry Potter Series Officially Arrives on Christmas Day",
     "Celebrate nature's wild and wacky creatures with Animal Oddballs",
     "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
     "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
@@ -5301,13 +5298,16 @@
     "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
     "The Pixel Tag is almost the best Android tracker around",
     "The AI race to where?",
-    "The ambitious plan to catalogue all life on Earth through DNA barcoding"
+    "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+    "Dhrube the ‘Rowdy’ fitted with new satellite radio collar",
+    "‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through",
+    "Polygon's Sexiest (Digital) Man (Not) Alive 2026"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 11,
-      "entertainment": 11,
-      "nepal": 11,
+      "gaming": 12,
+      "entertainment": 12,
+      "nepal": 12,
       "business": 2,
       "music": 1,
       "tech": 6,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 110
+    "calls": 111
   }
 }
