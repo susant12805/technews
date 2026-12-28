@@ -1,6 +1,5 @@
 {
   "seen": [
-    "cc856daba22eb8b17a2b6842588cc1e329069226d62c590d97367f05d49f9aa9",
     "387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072",
     "993efe3ff1a6cdc52762969c357b8fd45b4f77cd221a99e160e71636a9389f54",
     "d49bafe92f8deb213fae1067acd880783e370432186cea3381a2f15dcc862239",
@@ -4999,10 +4998,10 @@
     "05df993cd63c51d2de5f7191afb7ee57cad37b537ee697a1b843120993d928a9",
     "a4ab20f579adae4f40687e51c4c2ed4e71d20ca34a3f72a8c6e5431c88ef7dd5",
     "90cec3d00588941828840f7d4efaa0e648c57618473999f3ebe0e9f1c1b49d12",
-    "007b97151ef1f0de15b7191958439dac27b4dacf4f84d7250140bcf5a271fa2f"
+    "007b97151ef1f0de15b7191958439dac27b4dacf4f84d7250140bcf5a271fa2f",
+    "35cba165aeed50bd50fb361f8a73df4447d0e560395b8f864f93b55d046d0a4f"
   ],
   "titles": [
-    "Robert Bell, Co-Founder of The Blue Nile, Dies at 74",
     "KMC releases video on Yamari Punhi to promote Nepal Bhasa and Newar culture",
     "Meta employees knew AI answers might ‘drive traffic away from publishers’",
     "Russell Brand’s Production Company Threatened With Closure",
@@ -5301,7 +5300,8 @@
     "AI debt insurance cost surges to record level",
     "Morgan Eastwood, Clint’s Youngest Child,  Remembers A Father Who Was Always There For Her",
     "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
-    "Rimal passes away"
+    "Rimal passes away",
+    "Anthropic engineer confirms putting a trojan in Claude Desktop"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,7 +5310,7 @@
       "nepal": 5,
       "business": 1,
       "music": 1,
-      "tech": 1
+      "tech": 2
     }
   },
   "llm": {
