@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e929e47aa70bb7580f541c1fe94fd1ab157923adcab248a583258b23fa57c45e",
     "7c45a61bb696dd5a0f61f7f4fbd29b356d56803357d794fa4c2ca35c10eee215",
     "099188dc1b6a776668185660094193d3b2b30ebd7eb845391246d8334abc97fd",
     "a72c64a8a4c4b4e74d673dc37ac49d53f7fc61e6cdd40de83eb4f6c6a09fe38e",
@@ -4999,10 +4998,10 @@
     "c6f63fd3fbc57ba84822dee0e2197c881cc8eaaf189bb0d80bb45764b8bb183f",
     "cc1fd4fee0f67c8d33283a5242e10b6f34dfde42eb9b5cde01688087010d5a53",
     "b0a25f471285ecf697aa803720eeedfba3e3c113e41c69c64ad8eda447481110",
-    "49ddc422e2a7a75812ec9bab7bfb6c3dea4951c94adca78ba103f666aa8ebcb3"
+    "49ddc422e2a7a75812ec9bab7bfb6c3dea4951c94adca78ba103f666aa8ebcb3",
+    "bb50e7e622e15ea3f5399e98a624579e48d4b4136400207cec90385544d9c705"
   ],
   "titles": [
-    "Book-To-Movie Adaptations Coming Out In 2027",
     "Gold and silver prices increase in domestic market",
     "3 Underrated Thrillers on Netflix That Are 10/10 Masterpieces",
     "Opus had silently removed full protein sequences from our mutation SFT data",
@@ -5301,7 +5300,8 @@
     "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
     "‘Dig’ Renewed For Season 2 At Peacock",
     "Former chief justice Rana denies knowing Inam Sapkota, who describes him as close associate",
-    "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI"
+    "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
+    "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’"
   ],
   "daily": {
     "2026-12-28": {
@@ -5309,13 +5309,13 @@
       "entertainment": 17,
       "nepal": 17,
       "business": 4,
-      "music": 16,
+      "music": 17,
       "tech": 12,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 165
+    "calls": 166
   }
 }
