@@ -1,8 +1,5 @@
 {
   "seen": [
-    "e9c4246cdb0aca033c72f465adb0e51e998a9bf7378ccb8e5f5237431d3fc89e",
-    "b0257acb4698f709a92e9d30e07d4aba55bba7f126bfe47239a703c5e4026a79",
-    "8bfa2f286535da049223fef62fa33da16bf29aa581ab8c407c1e20ca516e26fa",
     "34dd41960e68d2af062accf8ae42ccaff56816ec83de99b59421f14c542c21da",
     "84cddb4161993a0b7948b09abb588d5864922512b2838615dacf70ec783592d9",
     "463845d4fe6f97b4e350ccefbcfce180739b91bb4501e7a59402e760cc829f77",
@@ -4999,12 +4996,12 @@
     "685e3d160f100d5427f2eb813dabfc74ccc503ae1ce90476917e3b0832e83380",
     "28d5a71c21d07ba4fee060686c5e14d6046011a6511650d3a20e5eafb268d207",
     "e7827ab4e1805c0c9594a2f43d3b04abd8d755400632bd5fcdfe7daab5455790",
-    "2280bb37a1fce89a90bdf0021c3b177e07d02038194e1df9f7906fa9ae73f71a"
+    "2280bb37a1fce89a90bdf0021c3b177e07d02038194e1df9f7906fa9ae73f71a",
+    "47589334dfa150f6f729c6126b736fe852d8b8234751f41d7b1aa60a09ca392c",
+    "9229f3d1fbbb963fa981b3302258eaeda635db104fa0ce0a86ea319de07943a4",
+    "f04d9a64b56f698117ecc31c5aa33123a6fad4ea99c9c043642939bf666703d7"
   ],
   "titles": [
-    "'I feel like an alien' says Zoella as she returns to YouTube",
-    "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-    "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
     "Powderfinger Shares First Rehearsal Photo For 2027 Reunion Tour",
     "Popular to-do app Things now works with ChatGPT and Claude",
     "Eight arrested for harassing tourists in Thamel",
@@ -5301,13 +5298,16 @@
     "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
     "Flashback '26",
     "Steven Spielberg Officially Taking on New Genre for Next Movie",
-    "You don't need a receipt - your rights to return Christmas presents"
+    "You don't need a receipt - your rights to return Christmas presents",
+    "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
+    "Inam Sapkota probe: Police name former chief justice Rana as ‘shadow operator’ in court-fixing network",
+    "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 7,
-      "entertainment": 7,
-      "nepal": 7,
+      "gaming": 8,
+      "entertainment": 8,
+      "nepal": 8,
       "business": 2,
       "music": 1,
       "tech": 3
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 70
+    "calls": 71
   }
 }
