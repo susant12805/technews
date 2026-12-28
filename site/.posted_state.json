@@ -1,10 +1,5 @@
 {
   "seen": [
-    "dfac57f3c55fdf798bdcdd1f9723a78eae4dacaa1e1e88659e38f834908dd4cc",
-    "a6fbbe58dcb323ad6a69e8e0bb4939d5f6e159cebac00c2a4bccd8b0cd57eac3",
-    "afc284f3574b64fa5ec90be1a4d8be8dce6e3295142874be9bfdf1525b96dc29",
-    "3f65b7f2ca5ba44dfbbd98971613e76109021de0f155d7ba1a626255fbfe61c4",
-    "c8a95af2eb935950821ec43a1338c3c235604a96027bf5c837a915d89a34c640",
     "caab6ef16f0a10d69e66890c099775462c23ca74cf4d9bccc3d96552f370003b",
     "b50da4020daf45d1dbe05bb158b63a90d54c4df0e6131fe9355c410e743b9406",
     "eeb41496c1f975ca2932381fdfa37d407c4e4888bc54c75b545369a6de238ae9",
@@ -4999,13 +4994,14 @@
     "5b0c9ef24c7b23c839900d0e76f55f27de0b5197be5091d976342dd7dbf13bee",
     "0f01ad7c076667b55c43cffc28cdbea77ced8fc2bc4188d54bf6ba3e61820560",
     "54e26f838491972df5411dfaeb78aff13550eba030e2c6c1dfc558257cb96471",
-    "54e26f838491972df5411dfaeb78aff13550eba030e2c6c1dfc558257cb96471"
+    "54e26f838491972df5411dfaeb78aff13550eba030e2c6c1dfc558257cb96471",
+    "bad7454e9e2210b033cb5692df128804122c06b60636b055c0803d3da57875dc",
+    "c8233f560a1c2f72dc2dc71d91a85c50230826769ebf6a83991d3b13a5b68a5d",
+    "29bdb5bfe9a2ac08f270e0f74621eaceb4fe8ba639c1a93fe1eb841b6b2e0d5a",
+    "b8040445850b7fe6f1f47f46096deefb098873e6cc6159cf505a4d39b69e045b",
+    "20906dbb05deb4d6722748c996f210181d84d453e9c59f34a49552b2d2c44740"
   ],
   "titles": [
-    "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
-    "Parliamentary committee invites complaints against ambassador nominees",
-    "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
-    "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
     "Former Nigerian captain Musa arriving in Nepal to play NFC",
     "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
     "3 Elite Shows To Watch on Netflix This Weekend",
@@ -5301,15 +5297,19 @@
     "Cholendra denies ties with Inam as charge sheet details alleged judicial manipulation",
     "Scientists turned fish cells into lasers",
     "Major breach of Ansible's official registry",
-    "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+    "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
+    "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+    "Mastodon’s Troy Sanders Breaks Down Band’s Finances: “The Bulk of Our Livelihood Comes from Merch”",
+    "Nanda Bahadur Singh alleges Rs. 5 crore demanded for TU vice-chancellor post"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 18,
-      "entertainment": 18,
-      "nepal": 18,
+      "gaming": 19,
+      "entertainment": 19,
+      "nepal": 19,
       "business": 4,
-      "music": 18,
+      "music": 19,
       "tech": 14,
       "science": 7,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 180
+    "calls": 181
   }
 }
