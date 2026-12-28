@@ -1,8 +1,5 @@
 {
   "seen": [
-    "387e00ce4f74415cdcd742f5658f79bc93d35642de31aa5a701843d87063e072",
-    "993efe3ff1a6cdc52762969c357b8fd45b4f77cd221a99e160e71636a9389f54",
-    "d49bafe92f8deb213fae1067acd880783e370432186cea3381a2f15dcc862239",
     "4bd011792c5f09e676d6a454a99d923454092dd718a259806e9bf8c2310a6300",
     "40a53ab7da01198daf111dcf7f2c4970224d00a99bb3a9cb7c907018a44c7a43",
     "24751e47dc43c5ed7cca6fabe34595919f91e71595ae0afb43d319fa626d35f1",
@@ -4999,12 +4996,12 @@
     "a4ab20f579adae4f40687e51c4c2ed4e71d20ca34a3f72a8c6e5431c88ef7dd5",
     "90cec3d00588941828840f7d4efaa0e648c57618473999f3ebe0e9f1c1b49d12",
     "007b97151ef1f0de15b7191958439dac27b4dacf4f84d7250140bcf5a271fa2f",
-    "35cba165aeed50bd50fb361f8a73df4447d0e560395b8f864f93b55d046d0a4f"
+    "35cba165aeed50bd50fb361f8a73df4447d0e560395b8f864f93b55d046d0a4f",
+    "d78f13e3d52e7fca6949e0649eb20e0aa1ffecaabcf7320b9baea404a8b5a3ff",
+    "f24b294d6e958544ad198d7e63adeb74bb2b56ee26570718ee0edc0457621710",
+    "8d61e44f9941901a7692b0306ff4f05a70f84d11139dc61f8568e8ed9e45eb64"
   ],
   "titles": [
-    "KMC releases video on Yamari Punhi to promote Nepal Bhasa and Newar culture",
-    "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "Russell Brand’s Production Company Threatened With Closure",
     "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece",
     "Giant airship company goes into administration",
     "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
@@ -5301,13 +5298,16 @@
     "Morgan Eastwood, Clint’s Youngest Child,  Remembers A Father Who Was Always There For Her",
     "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
     "Rimal passes away",
-    "Anthropic engineer confirms putting a trojan in Claude Desktop"
+    "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "HoR to discuss pressing public issues today",
+    "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
+    "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 5,
-      "entertainment": 5,
-      "nepal": 5,
+      "gaming": 6,
+      "entertainment": 6,
+      "nepal": 6,
       "business": 1,
       "music": 1,
       "tech": 2
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 50
+    "calls": 51
   }
 }
