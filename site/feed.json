@@ -94,7 +94,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=23e6cd9d09c80872727b65305946daaac2879aad1d0371c299e867ec415ac34b",
       "source_title": "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "दुईवटा कन्सर्ट रद्द भए पनि शाकिराको विवादित ब्राजिली टुर अगाडि बढ्दै",
+      "summary_ne": "सातायताको सम्झौतागत र लजिस्टिकसम्बन्धी अनिश्चितताका बीच जनवरीमा हुने गायिकाका कन्सर्टहरूको तयारी भइरहेको छ। शाकिराको विवादित ब्राजिली टुर दुईवटा कन्सर्ट रद्द भए पनि अगाडि बढ्दैछ, पेड्रो कामाचो।"
     },
     {
       "id": "afa7453e3bcf7b9a18a53653a88def3052f4cdd6ae75f8eae944b8a42bcc3bfb",
@@ -1336,10 +1338,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/robert-pattinson-james-bond-teaser-007-film-2028.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=fe524308d4c9fab711158dcdcf94d0ca0aaae2ffe87d785c75efbefaf448150d",
       "source_title": "Robert Pattinson's James Bond Officially Has a New Role in Bond 26",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "रोबर्ट प्याटिन्सनको जेम्स बन्डले 'बन्ड २६' मा आधिकारिक रूपमा नयाँ भूमिका पाएको छ",
-      "summary_ne": "निर्देशक डेनिस भिल्लियोनेभले रोबर्ट प्याटिन्सनमा जेम्स बन्डको भूमिकाका लागि उपयुक्त ठानिएका विशेषताहरूको बारेमा कुरा गर्दै भनेका छन् — 'एक हत्यारा'।"
+      "summary_ne": "निर्देशक डेनिस भिल्लियोनेभले रोबर्ट प्याटिन्सनमा जेम्स बन्डको भूमिकाका लागि उपयुक्त ठानिएका विशेषताहरूको बारेमा कुरा गर्दै भनेका छन् — 'एक हत्यारा'।",
+      "hot_since": "2026-12-28T19:05:26.803401+00:00"
     },
     {
       "id": "18bf2ca7b82dd2e903d1ae9e2eddfac94577fd2848bf2307a3f0229504c2567b",
