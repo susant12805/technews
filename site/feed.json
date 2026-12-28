@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-28T09:00:58.518362+00:00",
+  "updated": "2026-12-28T09:40:33.491448+00:00",
   "posts": [
+    {
+      "id": "24ff3761a4f77da4c75096d20ae5b3e775dde0608bfc26c2da99ed353a5ffbf2",
+      "created_at": "2026-12-28T09:40:33.491448+00:00",
+      "category": "tech",
+      "headline": "I'm Exhausted",
+      "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary…",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51083345",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=24ff3761a4f77da4c75096d20ae5b3e775dde0608bfc26c2da99ed353a5ffbf2",
+      "source_title": "I'm Exhausted",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T09:40:33.491448+00:00"
+    },
     {
       "id": "7e042a0bd3c3356f7a50aaaf887bfb5a7a3af5de2ce9b2e635e48aeeb7e1f0b8",
       "created_at": "2026-12-28T09:00:58.518362+00:00",
@@ -2437,23 +2452,6 @@
       "source_title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43",
-      "created_at": "2026-12-26T14:45:34.487532+00:00",
-      "category": "entertainment",
-      "headline": "Bel Powley and Daniel Rigby Discuss New 'Harry Potter' Series Premiere",
-      "summary": "\"We really aim to interrogate a little bit more why they're so scared of magic, [and] why Petunia is so cruel to Harry,\" says Powley about the heart-wrenching — and surprisingly hilarious — first episode of the HBO series.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a8f4022870518aa15c75940c302a95be01966e7bbb4128eac4b54cacfddd0d43",
-      "source_title": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "बेल पावली र डानियल रिग्बीले नयाँ 'ह्यारी पोटर' शृङ्खलाको प्रिमियरबारे गरे कुराकानी",
-      "summary_ne": "HBO को यस शृङ्खलाको पहिलो एपिसोड हृदयविदारक र आश्चर्यजनक रूपमा हास्यप्रधान रहेको बताउँदै पावली भन्छिन्, \"हामी उनीहरू जादुसँग किन यति धेरै डराउँछन् र पेटुनिया ह्यारीप्रति किन यति क्रूर छिन् भन्ने कुरालाई अझ गहिरो ढङ्गले केलाउने लक्ष्य राख्छौँ।\"",
-      "hot_since": "2026-12-26T19:00:39.543890+00:00"
     }
   ]
 }
