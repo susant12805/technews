@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T02:40:34.031100+00:00",
+  "updated": "2026-12-28T02:55:29.725232+00:00",
   "posts": [
+    {
+      "id": "c324f4808337d4d9c29178a69d285b07214fcdd1c48c86cbbe565dc4e0bc5b15",
+      "created_at": "2026-12-28T02:55:29.725232+00:00",
+      "category": "business",
+      "headline": "Singapore Charges Megaspeed in Nvidia Chip Scandal",
+      "summary": "Singapore has become the first country to file charges against Megaspeed amid an ongoing scandal involving alleged chip smuggling. The firm is also facing scrutiny over a former executive's affair with Nvidia CEO Jensen Huang.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c324f4808337d4d9c29178a69d285b07214fcdd1c48c86cbbe565dc4e0bc5b15",
+      "headline_ne": "एनभिडिया चिप काण्डमा सिंगापुरले मेगास्पिडविरुद्ध मुद्दा दर्ता गर्यो",
+      "summary_ne": "कथित चिप तस्करी र पूर्व कार्यकारीको एनभिडियाका सीईओ जेन्सेन हुआङसँगको सम्बन्धलाई लिएर भइरहेको छानबिनका क्रममा सिंगापुर मेगास्पिडविरुद्ध अभियोग लगाउने पहिलो देश बनेको छ।",
+      "source_title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d2d613b7bdc53b1a3d2be9faed3a331394f2e3a096fbba093c00192051b4f0de",
       "created_at": "2026-12-28T02:40:34.031100+00:00",
@@ -2440,22 +2456,6 @@
       "source_title": "Chinese Cultural Centre holds photo exhibition in Kathmandu",
       "trend": 2,
       "hot": false
-    },
-    {
-      "id": "4af792994685fc2f8f04fc80de76f675306bc6eb12546db684ae68994fdf204b",
-      "created_at": "2026-12-26T06:15:33.666544+00:00",
-      "category": "gaming",
-      "headline": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
-      "summary": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
-      "image": "https://kotaku.com/app/uploads/2026/12/legoracers.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4af792994685fc2f8f04fc80de76f675306bc6eb12546db684ae68994fdf204b",
-      "source_title": "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रिलीजको करिब ३० वर्षपछि ‘लेगो रासर्स’ मा नयाँ ट्र्याकहरू थपिए",
-      "summary_ne": "सन् १९९९ को लोकप्रिय खेलको फ्यान-निर्मित संस्करण यसै वर्षको सुरुमा सार्वजनिक भएपछि, खेलका केही मूल विकासकर्ताहरूले चारवटा नयाँ कोर्सहरू थप्नका लागि सहकार्य गरेका छन्।"
     }
   ]
 }
