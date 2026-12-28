@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-28T21:50:31.615949+00:00",
+  "updated": "2026-12-28T22:05:28.735747+00:00",
   "posts": [
+    {
+      "id": "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b",
+      "created_at": "2026-12-28T22:05:28.735747+00:00",
+      "category": "tech",
+      "headline": "Tool released to check for Claude trojan on devices",
+      "summary": "A new tool has been released on GitHub allowing users to check if a specific Claude trojan has run on their device. The utility can be accessed via a repository created by LayoutXML.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "image": "https://opengraph.githubassets.com/140bbe385a55d7d0fb9d883f6f7429e514d532ff6d51b3d43d6ff6c9f198bb15/LayoutXML/Umber-Finch-check",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b",
+      "headline_ne": "डभाइसमा क्लाउड ट्रोजन जाँच गर्न नयाँ टूल सार्वजनिक",
+      "summary_ne": "प्रयोगकर्ताहरूले आफ्नो डभाइसमा विशेष क्लाउड ट्रोजन चलेको छ वा छैन भनेर जाँच गर्न मिल्ने नयाँ टूल गिटहबमा सार्वजनिक गरिएको छ। यो युटिलिटी LayoutXML द्वारा सिर्जना गरिएको रिपोजिटरीमार्फत प्राप्त गर्न सकिन्छ।",
+      "source_title": "Check if Claude's trojan ran on your device",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T22:05:28.735747+00:00"
+    },
     {
       "id": "065c5aa0412fdb3cb44e17527063da6f107f179ece4a290f10316a030e588f73",
       "created_at": "2026-12-28T21:50:31.615949+00:00",
@@ -2411,22 +2428,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-27T13:36:24.972225+00:00"
-    },
-    {
-      "id": "aff78d6b9e3e34f1633fb18ae4ccc2b2a4b5a9eb070e45b641e46500ab73c1e1",
-      "created_at": "2026-12-27T13:25:56.810261+00:00",
-      "category": "gaming",
-      "headline": "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors",
-      "summary": "'Avengers: Doomsday' has fans divided. And the Russo Brothers have spoken about the Director's Cut rumors.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/russo-brothers-avengers-doomsday-directors-cut/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers_-doomsday-doctor-doom.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=aff78d6b9e3e34f1633fb18ae4ccc2b2a4b5a9eb070e45b641e46500ab73c1e1",
-      "source_title": "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रुसो ब्रदर्सले 'एभेन्जर्स: डुम्सडे' को एक्सटेन्डेड कटसम्बन्धी अफवाह खारेज गरे",
-      "summary_ne": "'एभेन्जर्स: डुम्सडे' लाई लिएर फ्यानहरू विभाजित छन्। यसैबीच रुसो ब्रदर्सले डाइरेक्टर्स कटको अफवाहका बारेमा बोलेका छन्।"
     }
   ]
 }

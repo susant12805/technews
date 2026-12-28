@@ -1,6 +1,5 @@
 {
   "seen": [
-    "cf6489942c8babbf67eb52388691145307bdefc9c0cdb3b45944d022b1745ee5",
     "0c95bfcf4aa2cadaf2df7753bf889e265356cb548b6c5f2189caea1d2c4b6eb0",
     "44af956e8ed6c64e94caee937fb0610db119a2817371a6f08501339311ab8434",
     "ee894cd9b8704be6e76f73aa917b985f8023e8308e81a68239db4be7e645f707",
@@ -4999,10 +4998,10 @@
     "1ec36a9f8622de351ef39395055b204c5cffc15f0181eb07b11604ec691f018e",
     "56fe0b4261a37ee03a4b4e9acc8d3e45588eb4ddbf849f0bab54bdd4b0c91d16",
     "065c5aa0412fdb3cb44e17527063da6f107f179ece4a290f10316a030e588f73",
-    "e8863b258b30998c1c6e22556b0f5e1745ecc537a0980b87d42673d8331a6dc2"
+    "e8863b258b30998c1c6e22556b0f5e1745ecc537a0980b87d42673d8331a6dc2",
+    "0032b46613aaad4dca2cde6ad2fc1d0202acfbc72db82f09f4b31c1a6c52f43b"
   ],
   "titles": [
-    "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
     "Peace eludes the home of a soldier who died serving peace",
     "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
     "Where to Stream NBA Christmas Day Games Online",
@@ -5301,7 +5300,8 @@
     "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
     "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
     "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
-    "US strikes Cuban military facility and naval shipyard in Havana, Trump says"
+    "US strikes Cuban military facility and naval shipyard in Havana, Trump says",
+    "Check if Claude's trojan ran on your device"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,13 +5310,13 @@
       "nepal": 20,
       "business": 4,
       "music": 20,
-      "tech": 15,
+      "tech": 16,
       "science": 9,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 192
+    "calls": 193
   }
 }
