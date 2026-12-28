@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7c46197c88c04faeb692c90f795b2afbc4473dfef121a30447c037061cf087f6",
-    "0eaea3246ad368af182678027ed4bc788d3178b7b3e3e0218f0f3be261b26d8a",
-    "49d8f98cedca9b9d80ddd3c61ccaa943cf75954b8fce828a5740b79a3f0f55ee",
     "e9fd67e603f6fa0b5a16e2445bfd77dfbdb16e2aa7f702039490e4ba3adc4446",
     "041507331f8913f79650cf9950f47053816e06ed0e4d40e979792470668d6fc5",
     "1cbaa0020c84e0d0c98dd253e9605505f36eb8da075382e92f9bf15589120c32",
@@ -4999,12 +4996,12 @@
     "1f9cbf386e503c2b0ccaa79e497888c2d582d1f84c5b11b4823386aa777a8d03",
     "5cab52185447013eea299e2e674452ad56d3941031a670047a4279837f885f1f",
     "e6443627d00b7d4ccb10064e8b24732b057bf55ff2827d352749dd0b706c3591",
-    "3682006392da5e6cd0939d35fb978086713673996198d0510f2b3bc8049c0c9f"
+    "3682006392da5e6cd0939d35fb978086713673996198d0510f2b3bc8049c0c9f",
+    "e8460c7925b3654e60e208783cd46d1be14e4b9b790cccb515501dc85b75c784",
+    "252fa1a4d86f1597c8baa8cf868250006f7efcb22759053140e3c4e44f7a5c47",
+    "e51d7e9595f39d8bd6fd0b2a4f553655d33f460129826b27e3a85cc681759458"
   ],
   "titles": [
-    "Giant airship company goes into administration",
-    "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-    "Mutual goodwill and cultural harmony strengthen society, says Speaker Aryal",
     "This is why Saros matters",
     "'I feel like an alien' says Zoella as she returns to YouTube",
     "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
@@ -5301,13 +5298,16 @@
     "HoR to discuss pressing public issues today",
     "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
     "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-    "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
+    "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+    "Flashback '26",
+    "Steven Spielberg Officially Taking on New Genre for Next Movie"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 6,
-      "entertainment": 6,
-      "nepal": 6,
+      "gaming": 7,
+      "entertainment": 7,
+      "nepal": 7,
       "business": 1,
       "music": 1,
       "tech": 3
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 60
+    "calls": 61
   }
 }
