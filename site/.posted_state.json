@@ -1,8 +1,5 @@
 {
   "seen": [
-    "2e727026d62db4d4969481b7fbb1ed5380f8d0f961bc56cd746a1ec6cde2856f",
-    "36fa5a9db3dd785dc2ffe775e804a93a24867cf1b4acb7bacdc0b6c66a3bb485",
-    "cde300a8bdf19f38a6d89296c0f75b69a5690b8fdfb1a9dff4ae839461cb4c49",
     "a4c5559d526e7bc4642fb342b27f2213d8f1a566784c0cd5bd409cfdc5f4f5e1",
     "dba091e26113d8868c2484f996acffb65f9e1337756db92c743d86ab43a015d1",
     "470bd3620ab8c57f9f3c63b8fac157408c2572eb8231f3b6a04ad787cd764d4e",
@@ -4999,10 +4996,12 @@
     "a108e4d54d9c69248c737fb07d02ab64f9acff44b56bdcaf1128aab0cff6e5c7",
     "870d79dc22ff06de8d2a14d2d70546e306aa41fd645c844dd33eeaab28fb57d4",
     "abe46b3f02805685c231029b7d22c52bfbcd87814a60eb724fa686e2d5a01f7a",
-    "de410ea864d82a4acc0bb59b663041787717d6b3fd156a4dd9122b4688f0e500"
+    "de410ea864d82a4acc0bb59b663041787717d6b3fd156a4dd9122b4688f0e500",
+    "7454ec2c90fa615f1dd0929dfc9ac5c1125bd02f08c3089c9faa464bedc3390a",
+    "098daeb30475237df4602884fb9f0d66de04a45d9a6f025fe0f87a7fadbfd354",
+    "7caa7145fe19d928a5c9314c56ab1e6923d431565d6c0f7360e4f4d08f987039"
   ],
   "titles": [
-    "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
     "Where to Stream NBA Christmas Day Games Online",
     "Bhotekoshi floods: 23 remains of deceased handed over to families.",
     "Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
@@ -5301,7 +5300,8 @@
     "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
     "US strikes Cuban military facility and naval shipyard in Havana, Trump says",
     "Check if Claude's trojan ran on your device",
-    "AI’s gift to workers in 2027 could be more security holes to patch"
+    "AI’s gift to workers in 2027 could be more security holes to patch",
+    "Fraude – Anthropic Wall of Shame"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,7 +5310,7 @@
       "nepal": 20,
       "business": 4,
       "music": 20,
-      "tech": 16,
+      "tech": 17,
       "science": 9,
       "ai": 3
     }

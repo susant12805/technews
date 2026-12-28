@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-28T22:35:27.060944+00:00",
+  "updated": "2026-12-28T23:40:33.713465+00:00",
   "posts": [
+    {
+      "id": "7454ec2c90fa615f1dd0929dfc9ac5c1125bd02f08c3089c9faa464bedc3390a",
+      "created_at": "2026-12-28T23:40:33.713465+00:00",
+      "category": "tech",
+      "headline": "Fraude – Anthropic Wall of Shame",
+      "summary": "https://edison-land.github.io/fraude/?lang=en https://news.ycombinator.com/item?id=51093899",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://edison-land.github.io/fraude/?lang=en",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7454ec2c90fa615f1dd0929dfc9ac5c1125bd02f08c3089c9faa464bedc3390a",
+      "source_title": "Fraude – Anthropic Wall of Shame",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T23:40:33.713465+00:00"
+    },
     {
       "id": "107c36ddee9dc6cb572042743e3e66bc05092fc478d0506f811c05015fa8512a",
       "created_at": "2026-12-28T22:35:27.060944+00:00",
@@ -2421,22 +2436,6 @@
       "source_title": "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "100d83b27df883002f98a8b5b1325dd340ec4f50f474d2c8d4379e1b2dfd7233",
-      "created_at": "2026-12-27T13:36:24.981556+00:00",
-      "category": "business",
-      "headline": "Rail passengers urged not to travel as 'extremely busy' services expected",
-      "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=100d83b27df883002f98a8b5b1325dd340ec4f50f474d2c8d4379e1b2dfd7233",
-      "source_title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "रेलका यात्रुहरूलाई यात्रा नगर्न आग्रह, सेवाहरू 'अत्यधिक व्यस्त' हुने अपेक्षा",
-      "summary_ne": "रेल अधिकारीहरूले सेवाहरू \"असाधारण रूपमा व्यस्त\" हुने बताएका छन्।"
     }
   ]
 }
