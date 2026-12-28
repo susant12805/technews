@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T06:15:35.624992+00:00",
+  "updated": "2026-12-28T06:40:34.013075+00:00",
   "posts": [
+    {
+      "id": "685e3d160f100d5427f2eb813dabfc74ccc503ae1ce90476917e3b0832e83380",
+      "created_at": "2026-12-28T06:40:34.013075+00:00",
+      "category": "business",
+      "headline": "You don't need a receipt - your rights to return Christmas presents",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=685e3d160f100d5427f2eb813dabfc74ccc503ae1ce90476917e3b0832e83380",
+      "source_title": "You don't need a receipt - your rights to return Christmas presents",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e51d7e9595f39d8bd6fd0b2a4f553655d33f460129826b27e3a85cc681759458",
       "created_at": "2026-12-28T06:15:35.624992+00:00",
@@ -2437,23 +2451,6 @@
       "source_title": "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967",
-      "created_at": "2026-12-26T12:15:38.442278+00:00",
-      "category": "entertainment",
-      "headline": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
-      "summary": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5a8655fc88517db3c3917580f1c65f9623a63109927d0faaef7deeb932826967",
-      "source_title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "तीन तलाबाट खसेपछि बोजोमा सेन्ट जोनको लस एन्जलस फिर्ती: “म पहिले जस्ती छैन”",
-      "summary_ne": "मार्केटिङ कार्यकारी तथा 'रियल हाउसवाइभ्स अफ बेभर्ली हिल्स' की स्टारले ह्विलचेयरमा बसेर निजी विमानबाट बाहिर निस्कँदै गरेको भिडियो पोस्ट गरेकी छिन्।",
-      "hot_since": "2026-12-26T13:45:40.006257+00:00"
     }
   ]
 }

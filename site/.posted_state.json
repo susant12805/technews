@@ -1,7 +1,5 @@
 {
   "seen": [
-    "1cbaa0020c84e0d0c98dd253e9605505f36eb8da075382e92f9bf15589120c32",
-    "dbf4c12a0b2aeedfbd90cce94829a4c374c0bbe200b1a61a9f0758be14f5fbd0",
     "c53f5672a9cfe44a7043a9bf946e72a943982179f498b4762ed4becf85a44ad5",
     "c051341cba2b9369635c2c92821e82138b671c106339ce38a8a5d1a9d68ca911",
     "e9c4246cdb0aca033c72f465adb0e51e998a9bf7378ccb8e5f5237431d3fc89e",
@@ -4999,10 +4997,11 @@
     "252fa1a4d86f1597c8baa8cf868250006f7efcb22759053140e3c4e44f7a5c47",
     "e51d7e9595f39d8bd6fd0b2a4f553655d33f460129826b27e3a85cc681759458",
     "3de6c270acf7f984729af6e1334778e96970ac15bea9c5ad4705761554a6e695",
-    "5e3ac71194ad1bc414eb7900040a4052b87f4d0b47b596923efad8e5df5f19b7"
+    "5e3ac71194ad1bc414eb7900040a4052b87f4d0b47b596923efad8e5df5f19b7",
+    "685e3d160f100d5427f2eb813dabfc74ccc503ae1ce90476917e3b0832e83380",
+    "28d5a71c21d07ba4fee060686c5e14d6046011a6511650d3a20e5eafb268d207"
   ],
   "titles": [
-    "This is why Saros matters",
     "'I feel like an alien' says Zoella as she returns to YouTube",
     "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
     "Birmingham Airport Rejects Ozzy Osbourne Renaming Despite 80,000 Petition Signatures",
@@ -5301,14 +5300,15 @@
     "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
     "Flashback '26",
-    "Steven Spielberg Officially Taking on New Genre for Next Movie"
+    "Steven Spielberg Officially Taking on New Genre for Next Movie",
+    "You don't need a receipt - your rights to return Christmas presents"
   ],
   "daily": {
     "2026-12-28": {
       "gaming": 7,
       "entertainment": 7,
       "nepal": 7,
-      "business": 1,
+      "business": 2,
       "music": 1,
       "tech": 3
     }
