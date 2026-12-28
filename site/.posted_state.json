@@ -1,6 +1,5 @@
 {
   "seen": [
-    "b8c78fa40310b20a55f0ce9bf3e3e7dceb71f97d5779acd8ca49483dac3b8549",
     "a671af2f0c58adbb98921591a45c56f8a14ca3a3bdeaf40ff18b34ab0ead1caf",
     "2423fc920cb246c7d3697772176ffc9fa002f902a4b0c9f1c56132264de159bf",
     "da357ffc0982a1c13042e2aea04fb8bcf8c536e156af32a88a1f806ba246ddb9",
@@ -4999,10 +4998,10 @@
     "c59accf506bee734907d6c82757228091228dc8829f686e9e6404c1e042600c2",
     "4222c79ec18ca22de43887218e82308a12ddcfb767c8267a319b7c536ecefdf7",
     "d2d613b7bdc53b1a3d2be9faed3a331394f2e3a096fbba093c00192051b4f0de",
-    "c324f4808337d4d9c29178a69d285b07214fcdd1c48c86cbbe565dc4e0bc5b15"
+    "c324f4808337d4d9c29178a69d285b07214fcdd1c48c86cbbe565dc4e0bc5b15",
+    "c2ffa602e05e5f193fe85554c90c36085f1051885737186c886da64dbe56b16d"
   ],
   "titles": [
-    "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason",
     "Meta ordered to stop selling smart glasses in the Netherlands",
     "We finally know which neurons trigger the release of breast milk",
     "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
@@ -5301,14 +5300,16 @@
     "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
     "NRB announces foreign currency exchange rates for Monday",
     "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
-    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video"
   ],
   "daily": {
     "2026-12-28": {
       "gaming": 4,
       "entertainment": 4,
       "nepal": 4,
-      "business": 1
+      "business": 1,
+      "music": 1
     }
   },
   "llm": {
