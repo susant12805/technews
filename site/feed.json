@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T12:55:26.990507+00:00",
+  "updated": "2026-12-28T13:05:53.973637+00:00",
   "posts": [
+    {
+      "id": "5a5a3ce35c17703f7934de00cec9dfb7ac4c32f286b8643790e0566a3ef76ccf",
+      "created_at": "2026-12-28T13:05:53.973637+00:00",
+      "category": "tech",
+      "headline": "Writer expresses frustration with managing email inboxes",
+      "summary": "Managing an email inbox has become an exhausting chore due to recurring messages and subscriptions. The author suggests that the time is near to hand over inbox management to artificial intelligence.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5a5a3ce35c17703f7934de00cec9dfb7ac4c32f286b8643790e0566a3ef76ccf",
+      "headline_ne": "लेखकले इमेल इनबक्स व्यवस्थापनप्रति असन्तुष्टि व्यक्त गरेका छन्",
+      "summary_ne": "बारम्बार आउने सन्देश र सदस्यताहरूका कारण इमेल इनबक्स व्यवस्थापन गर्नु थकाइलाग्दो काम बनेको छ। लेखकले इनबक्स व्यवस्थापन कृत्रिम बुद्धिमत्तालाई सुम्पिने समय नजिक आएको सुझाव दिएका छन्।",
+      "source_title": "I’m ready to hand my inbox over to AI",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b2e8d56428e6f7ee2db27467b641c938aee0964d0046da1efc6feccba69cb38f",
       "created_at": "2026-12-28T12:55:26.990507+00:00",
@@ -2434,23 +2450,6 @@
       "hot": false,
       "headline_ne": "देशको छवि उच्च राख्न काम गर्नेछौँ: गृहमन्त्री",
       "summary_ne": "गण्डकी, पुस २६: गृहमन्त्री सुधन गुरुङले सरकारले देशको छवि उच्च राख्नका लागि काम गरिरहेको बताएका छन्।"
-    },
-    {
-      "id": "5aac6fae3a42d484eba916fee223cc115496a7d9c76d4ed1b26e0c1a3da82fde",
-      "created_at": "2026-12-26T18:15:32.867792+00:00",
-      "category": "gaming",
-      "headline": "IO Interactive Overhauled 007 First Light After Negative Feedback",
-      "summary": "Developer IO Interactive made major late-development changes to 007 First Light. The studio stated that the game's social-focused gameplay sections caused trouble prior to launch.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/007-first-light-development-overhaul/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5aac6fae3a42d484eba916fee223cc115496a7d9c76d4ed1b26e0c1a3da82fde",
-      "headline_ne": "नकारात्मक प्रतिक्रियापछि आइओ इन्टरएक्टिभले 007 फर्स्ट लाइटमा ठूलो फेरबदल गर्‍यो",
-      "summary_ne": "विकासकर्ता आइओ इन्टरएक्टिभले 007 फर्स्ट लाइटमा निर्माणको अन्तिम चरणमा ठूला परिवर्तनहरू गरेको छ। स्टुडियोले जनाए अनुसार खेलका सामाजिक–केन्द्रित गेमप्ले खण्डहरूले लन्चअघि समस्या उत्पन्न गरेका थिए।",
-      "source_title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-26T18:15:32.867792+00:00"
     }
   ]
 }

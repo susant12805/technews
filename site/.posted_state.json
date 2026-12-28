@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ca6f96ff8138755d3bead207cf92d271e9c8d968c9ba61b4287ad11b436e2b6e",
     "681e4184c41f340c98be910c1e839d120f78aaca01add87453392d12df929c80",
     "9c98632c49bc90633ef6c13dd4477fc72968844b10b3ece07a6770bdbae49964",
     "759dff0001cbc799ba9ffef4c1966b5262fc87d2a7f1ccb16597021bcf2d2352",
@@ -4999,10 +4998,10 @@
     "5fcf52e6427c8562815bd9af83b8c60b52d2690ccd7227e82861e2404d036a34",
     "451c8d3c758d4a7247f1cc29a538fa8490e84df458c75486414d1a80129e79a5",
     "9cddf240f6998b29f6b7a19daad0415ffda7892188244370af06c00f8117cdd6",
-    "b2e8d56428e6f7ee2db27467b641c938aee0964d0046da1efc6feccba69cb38f"
+    "b2e8d56428e6f7ee2db27467b641c938aee0964d0046da1efc6feccba69cb38f",
+    "5a5a3ce35c17703f7934de00cec9dfb7ac4c32f286b8643790e0566a3ef76ccf"
   ],
   "titles": [
-    "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
     "What time are the Infinite Hours in Fortnite Infinite Season 1?",
     "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
     "Two arrested with suspected brown heroin in Jhapa",
@@ -5301,7 +5300,8 @@
     "‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through",
     "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
     "The year AI broke our faith in the written world",
-    "After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery"
+    "After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery",
+    "I’m ready to hand my inbox over to AI"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,12 +5310,12 @@
       "nepal": 12,
       "business": 2,
       "music": 2,
-      "tech": 7,
+      "tech": 8,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 117
+    "calls": 118
   }
 }
