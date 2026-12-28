@@ -1,12 +1,5 @@
 {
   "seen": [
-    "3e42b52a226e78af6b1ad9a14856156baaf6bd5ab80a1b6e29dcad91d898a28c",
-    "0d72d815dfe4a531f249c57576f6ea9f4af6e6fd6391cc0c80593b46b1b93f9c",
-    "bdf47d3789460e8227c73f9c65d73fafb84e4f220bf3d0c4956686f82a0b0dec",
-    "12815399e321041877e357d46a7825d0a3f10ccd664d7170f41c9d05d8f1a5c9",
-    "74c1ed90055cbb08ce52f9b1b24a0344732d8dac034e311db3d62db4e1506f2a",
-    "38e34383ead4318451abefc55fd3fa8928c146f150d67b861bfe1cc537453018",
-    "5e1ed930f0a3dfba4d73ac685abc821e61c7786329703ac5e64fe94ab7e8688f",
     "46c5aa28c216c63bd6d05eb6b23f8789ca910fef90a7058d5d66a3208abf390a",
     "cf6489942c8babbf67eb52388691145307bdefc9c0cdb3b45944d022b1745ee5",
     "0c95bfcf4aa2cadaf2df7753bf889e265356cb548b6c5f2189caea1d2c4b6eb0",
@@ -4999,13 +4992,16 @@
     "663f61c0cb8fbb450a9c7297adea8334c23c899add3a8c7358cda456082691d1",
     "c35101b40e23d40401d0bba1cb9ed39bd57bf40fd562be8ba13211b71b866fc3",
     "c887723b00f4d05e3d4518115fb2095fe4800b8a9e459d4a0577fe20f5e8cc57",
-    "f4ff74dde6a4c4eba4a39093716a9f68b550022c9212fcb6f8d29a1ac447d0c3"
+    "f4ff74dde6a4c4eba4a39093716a9f68b550022c9212fcb6f8d29a1ac447d0c3",
+    "8dbb4bc7785303098c9890581c06f2c946dce3f3539b3c6a730341c991064544",
+    "21e598a5fdc59a222f0a1f56358488fa1ae93f67ddc8a39f65b82d1ef2b1ec3e",
+    "956b9b922392b7527c9005ac3a0b7c895c98b0b4d01ff06c9da5e813d1b8c316",
+    "c82684862f2bbc65eb8da31013bbbc05be665cfd52114cc3f40d55eac74f90bc",
+    "1ec36a9f8622de351ef39395055b204c5cffc15f0181eb07b11604ec691f018e",
+    "56fe0b4261a37ee03a4b4e9acc8d3e45588eb4ddbf849f0bab54bdd4b0c91d16",
+    "065c5aa0412fdb3cb44e17527063da6f107f179ece4a290f10316a030e588f73"
   ],
   "titles": [
-    "Two killed, four injured in Arghakhanchi jeep accident",
-    "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”",
-    "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
-    "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
     "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
     "Peace eludes the home of a soldier who died serving peace",
     "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
@@ -5301,15 +5297,19 @@
     "Can a word-guessing game keep AI under control?",
     "Trump's attempts to prop up coal aren't working",
     "Geoffrey Hinton wants open weights banned",
-    "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
+    "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
+    "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
+    "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
+    "US strikes Cuban military facility and naval shipyard in Havana, Trump says"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 19,
-      "entertainment": 19,
-      "nepal": 19,
+      "gaming": 20,
+      "entertainment": 20,
+      "nepal": 20,
       "business": 4,
-      "music": 19,
+      "music": 20,
       "tech": 15,
       "science": 9,
       "ai": 2
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 190
+    "calls": 191
   }
 }
