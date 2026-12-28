@@ -1,10 +1,5 @@
 {
   "seen": [
-    "759dff0001cbc799ba9ffef4c1966b5262fc87d2a7f1ccb16597021bcf2d2352",
-    "e3852cf6f4b851378806dff00a3769e19ddc0da5439469eb5eb80bb1145ac653",
-    "2711fa10022c73a4d793794212d10cdb4d5ad6fc9c7496571a9850a8c38f5785",
-    "2c2bb1467be7311785d1936f760fff9e63a20a09451cb242b3082bb6a2e22bec",
-    "b43a78d86dc23f991f41332be2d2ffd3d6dd28db1ea5ae14bb4c2285e03f89f8",
     "759f7d14a7f730d496919cd658c705b350b4a90aa6892ef03a298a8719c4e517",
     "165959a5dc85f74906177edf8023bdb8e432ef41bf097d48a95953df0bcdfb9a",
     "0b75f7e27d6c3b96ac0be9e5f11e18d06afd0e53259c233e41151202effa24dd",
@@ -4999,12 +4994,14 @@
     "b2e8d56428e6f7ee2db27467b641c938aee0964d0046da1efc6feccba69cb38f",
     "5a5a3ce35c17703f7934de00cec9dfb7ac4c32f286b8643790e0566a3ef76ccf",
     "229b775278f888d10c7d900bb38277159a0aad7a868c25be9c5b1d8c9e95ef34",
-    "0dedfcf6a7e464994fe2a9bdfb14694f307fe6daf303c66641f2753571c85573"
+    "0dedfcf6a7e464994fe2a9bdfb14694f307fe6daf303c66641f2753571c85573",
+    "c21c18db1d4e8babff6979a9ce1ef832750c832d6b71a9f4af46e8f4be22551d",
+    "304bc5a25002dc8f74628c2d8e6135838fc5ae38942f6e5ce762b1a995995a3f",
+    "11f6e74da3f711cee5cdb50477cd3af6cb0a07e19ab85847b626053455ee0fba",
+    "d8befe51e04402370644a09129b2501920cf2dacce6ccb30580c88d201fd7cf5",
+    "e40e5aae8d10bd5b50b5fd1b43c546f776b813f6a379f60906241fd7040b5080"
   ],
   "titles": [
-    "What time are the Infinite Hours in Fortnite Infinite Season 1?",
-    "2 Chainz Teases Two New Albums for 2027: ‘They’re Done’",
-    "Two arrested with suspected brown heroin in Jhapa",
     "The ‘Cliff Booth’ Novel Explains the Movie’s Biggest Mystery",
     "Final Fantasy Resonance's Producer Snuck a Beloved Recurring Character Into the Game Late in Development",
     "Noah Kahan’s ‘Live From the Great Divide’ Makes Chart-Topping Debut",
@@ -5301,13 +5298,16 @@
     "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
     "The year AI broke our faith in the written world",
     "After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery",
-    "I’m ready to hand my inbox over to AI"
+    "I’m ready to hand my inbox over to AI",
+    "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
+    "Land administration services launched in 55 local governments",
+    "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)"
   ],
   "daily": {
     "2026-12-28": {
-      "gaming": 12,
-      "entertainment": 12,
-      "nepal": 12,
+      "gaming": 13,
+      "entertainment": 13,
+      "nepal": 13,
       "business": 2,
       "music": 2,
       "tech": 8,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 120
+    "calls": 121
   }
 }
