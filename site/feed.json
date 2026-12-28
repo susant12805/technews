@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-28T11:05:32.268271+00:00",
+  "updated": "2026-12-28T12:01:03.116647+00:00",
   "posts": [
+    {
+      "id": "4619a5ab907c3e49666503ac76c555b00956c43e3cb6692bb87efe5f21816a52",
+      "created_at": "2026-12-28T12:01:03.116647+00:00",
+      "category": "science",
+      "headline": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+      "summary": "Almost 1.7 million animal species have had their DNA \"barcodes\" recorded in a digital registry – an initiative some researchers argue is vital for monitoring the loss of biodiversity due to climate change and human activity",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604455-the-ambitious-plan-to-catalogue-all-life-on-earth-through-dna-barcoding/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323731010.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4619a5ab907c3e49666503ac76c555b00956c43e3cb6692bb87efe5f21816a52",
+      "source_title": "The ambitious plan to catalogue all life on Earth through DNA barcoding",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "7998aa4757501d6d13b41d5933bd38ab47d227ec5cdcfbc415cd23fd89f9f89c",
+      "created_at": "2026-12-28T12:01:03.115466+00:00",
+      "category": "tech",
+      "headline": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7998aa4757501d6d13b41d5933bd38ab47d227ec5cdcfbc415cd23fd89f9f89c",
+      "source_title": "The AI race to where?",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "a357d33196b81183c676c99729a41d8102fc0921bc50bc07cff4fa42cfe72493",
+      "created_at": "2026-12-28T12:01:03.113956+00:00",
+      "category": "tech",
+      "headline": "Google finally releases its own Pixel Tag tracker hardware",
+      "summary": "Google has launched its own hardware tracker, the Pixel Tag, years after rivals like Apple and Tile entered the market. The device arrives following the launch of Google's Find Hub tracking network in April 2024.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a357d33196b81183c676c99729a41d8102fc0921bc50bc07cff4fa42cfe72493",
+      "headline_ne": "गुगलले अन्ततः आफ्नै पिक्सेल ट्याग ट्र्याकर हार्डवेयर सार्वजनिक गर्यो",
+      "summary_ne": "एप्पल र टाइल जस्ता प्रतिस्पर्धीहरू बजारमा आएको वर्षौं පසු गुगलले आफ्नो हार्डवेयर ट्र्याकर पिक्सेल ट्याग सार्वजनिक गरेको छ। यो यन्त्र गुगलको फाइन्ड हब ट्र्याक्युलिङ नेटवर्क २०२४ अप्रिलमा सुरु भएपछि आएको हो।",
+      "source_title": "The Pixel Tag is almost the best Android tracker around",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "acde237eb57f471fd2c092f0f067da656b0ab127d51b01036bd345c3a3383d0d",
       "created_at": "2026-12-28T11:05:32.268271+00:00",
@@ -2406,55 +2450,6 @@
       "headline_ne": "‘ह्यारी पोटर’ की स्टार बेल पाैलीले पेटुनिया र लिलीको सम्बन्ध, एम्मा कोरिनको प्रिन्सेस डायना विग र पहिलो एपिसोडको ‘एफ-बम’ का बारेमा कुरा गरिन्",
       "summary_ne": "स्पोइलर चेताउनी: यो समाचारमा HBO Max मा स्ट्रिमिङ भइरहेको \"ह्यारी पोटर एण्ड द फिलोसोफर स्टोन\" का पहिलो दुई एपिसोडका प्लट विवरणहरू समावेश छन्। HBO को नयाँ \"ह्यारी पोटर\" रूपान्तरणका अत्यधिक प्रतीक्षित पहिलो दुई एपिसोडहरू अन्ततः सार्वजनिक भएका छन्, जसले दर्शकहरूलाई...",
       "hot_since": "2026-12-27T05:30:37.450433+00:00"
-    },
-    {
-      "id": "580c1f101d225c9c1a2db8e9c54c0a6523771e1c4c8034d7a97edc54ed6a37ff",
-      "created_at": "2026-12-26T17:05:32.466537+00:00",
-      "category": "gaming",
-      "headline": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
-      "summary": "Footage of the upcoming Danganronpa began circulating online a month ahead of the game's release, threatening to spoil the high-stakes thriller for fans",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
-      "image": "https://kotaku.com/app/uploads/2026/12/danganleaks-1280x858.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=580c1f101d225c9c1a2db8e9c54c0a6523771e1c4c8034d7a97edc54ed6a37ff",
-      "source_title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "डंगनरोम्पा २×२ को लिकबारे स्पाइक चनसोफुटको मौताता भंग: ‘हामी थप कानुनी कारबाही गर्नेछौं’",
-      "summary_ne": "खेल सार्वजनिक हुनुभन्दा एक महिनाअघि नै आगामी डंगनरोम्पाको फुटेज अनलाइनमा फैलिन थालेको छ, जसले गर्दा प्रशंसकहरूका लागि उच्च स्तरको यो थ्रिलरको मज्जा किरकिरा हुने खतरा बढेको छ।"
-    },
-    {
-      "id": "6d460b602f8701d6278628590ba3254f60adaa412e0b2bf369a950106a8fae88",
-      "created_at": "2026-12-26T17:05:32.462710+00:00",
-      "category": "nepal",
-      "headline": "Prime Minister Shah, Rabi Lamichhane and officials visit Chitwan",
-      "summary": "Balendra Shah is visiting Chitwan privately, while RSP chair Rabi Lamichhane meets voters in the district's hill settlements. Two cabinet ministers are also currently visiting the district.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/26/pm-shah-rabi-lamichhane-and-senior-officials-in-chitwan",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/balen261220260630521000x0-1798269699.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6d460b602f8701d6278628590ba3254f60adaa412e0b2bf369a950106a8fae88",
-      "headline_ne": "प्रधानमन्त्री शाह, रवि लामछाने र अधिकारीहरू चितवनमा",
-      "summary_ne": "बालेन्द्र शाह चितवनको निजी भ्रमणमा हुनुहुन्छ भने रास्वपा सभापति रवि लामछानेले जिल्लाका पहाडी बस्तीहरूमा मतदाताहरूलाई भेट्दै हुनुहुन्छ। दुई मन्त्रीहरू पनि हाल चितवन भ्रमणमा हुनुहुन्छ।",
-      "source_title": "PM Shah, Rabi Lamichhane and senior officials in Chitwan",
-      "trend": 2,
-      "hot": false
-    },
-    {
-      "id": "e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130",
-      "created_at": "2026-12-26T16:50:32.350828+00:00",
-      "category": "tech",
-      "headline": "Software industry faces supply and demand imbalance as creation outpaces use",
-      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to…",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://news.ycombinator.com/item?id=51061881",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130",
-      "source_title": "Everyone is building something and no one is using anything",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-26T16:50:32.350828+00:00",
-      "headline_ne": "उत्पादन मागभन्दा बढी हुँदाफ्टवेयर उद्योग आपूर्ति र मागको असन्तुलनसँग जुद्दै",
-      "summary_ne": "अहिले सफ्टवेयर क्षेत्रमा आपूर्ति र मागको गम्भीर समस्या देखिएको छ। हरेक दिन हजारौं उत्कृष्ट प्रोजेक्टहरू सार्वजनिक भइरहेका छन्, तर ती कसैले पनि इन्स्टल गरेर प्रयोग गरेका छैनन्। एउटा विशेष समुदायको हिस्सा रहेका वा पहिले..."
     }
   ]
 }

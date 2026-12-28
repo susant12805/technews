@@ -1,8 +1,5 @@
 {
   "seen": [
-    "3f211fa93f58155b8de838424ec45882d5edbe18f622fe315240baeb252f1772",
-    "ca97d38fac01dc6070e631c263fe10a721748d33879ef34ac12dd9d5b25d9b2a",
-    "faa08e50f8a386e2c5450d3bba0c8731de2788814e73a8c791d84108637b3058",
     "fa89e5bffaae302c911ffa9a44743fcc0537b40721a56840a7ead6d75be0af20",
     "26edf30278d560a7202b1a1d4d2634496cce9106a9ae63ae5b415bb7f3946e67",
     "19d747ca3ede618cb541b3a56e6f367176a7c7f8ae45c11c8f8be4046cc8115a",
@@ -4999,12 +4996,12 @@
     "3d4809be3afbdf00d081166b3142ec2ff06a8aac60577aa0abfea4b8a2e095a6",
     "acde237eb57f471fd2c092f0f067da656b0ab127d51b01036bd345c3a3383d0d",
     "1a709fa0c989fdf8ced2cc45eae338d8666a5900ced2dd4dc09d86b3f16b3aaf",
-    "6d747c9a6d9653ff7f0329d714be39510f23eb6f0a0fa30824b489d4d47830e0"
+    "6d747c9a6d9653ff7f0329d714be39510f23eb6f0a0fa30824b489d4d47830e0",
+    "a357d33196b81183c676c99729a41d8102fc0921bc50bc07cff4fa42cfe72493",
+    "7998aa4757501d6d13b41d5933bd38ab47d227ec5cdcfbc415cd23fd89f9f89c",
+    "4619a5ab907c3e49666503ac76c555b00956c43e3cb6692bb87efe5f21816a52"
   ],
   "titles": [
-    "Merry Christmas!",
-    "‘Doomsday’ Tying With ‘Brand New Day’ As Fastest To Half Billion At Domestic Box Office",
-    "Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’",
     "Shah, Modi discuss Nepal-India ties in telephone conversation",
     "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
     "When HBO's New Harry Potter Series Officially Arrives on Christmas Day",
@@ -5301,7 +5298,10 @@
     "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
     "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
     "APF takes 14 Bangladeshi nationals into custody over illegal stay in Kathmandu",
-    "Kingdom Hearts 4 will finish development and launch in 2027, says co-director"
+    "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+    "The Pixel Tag is almost the best Android tracker around",
+    "The AI race to where?",
+    "The ambitious plan to catalogue all life on Earth through DNA barcoding"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,12 +5310,12 @@
       "nepal": 11,
       "business": 2,
       "music": 1,
-      "tech": 4,
-      "science": 2
+      "tech": 6,
+      "science": 3
     }
   },
   "llm": {
     "date": "2026-12-28",
-    "calls": 108
+    "calls": 109
   }
 }
