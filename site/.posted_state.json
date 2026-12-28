@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5ee67c8e5d9ce69b3b822192e2194996ed44260a582e015f75fa1c1a13b469cd",
     "b9e09f93b3e03c7e2c55884dee69c72401b44d46a889a09e4c646a2e56b5e656",
     "d5a5f6463b41be277570186b986f531293f617f2d278c4abc6d3dd32f2fe9d03",
     "cbeee56520199abfcdd35dd95ef5f255a8ddd7c780cb7aae3ae87b8d65786b6d",
@@ -4999,10 +4998,10 @@
     "8922a9675f59bf41d491780c9387e75e64d12602b6017753793d7d3c80e2d004",
     "b6d56cd2c3f3a451dc1e0deaa2a3836c706adbe6f4463d559fa9bc8aded037f0",
     "467e725de62746deed7572269425ff3c059ddfef6820f4ed65694288e51bf34d",
-    "9341a792b7701fa7a07888ec3c60ec192022c1aaf4fdff9314f2fc8123f3199f"
+    "9341a792b7701fa7a07888ec3c60ec192022c1aaf4fdff9314f2fc8123f3199f",
+    "5b0c9ef24c7b23c839900d0e76f55f27de0b5197be5091d976342dd7dbf13bee"
   ],
   "titles": [
-    "Former Nigeria captain Ahmed Musa to join Nepal Football League",
     "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
     "8 Near-Perfect Sci-Fi Miniseries that Hook You in the First Episode",
     "Parliamentary committee invites complaints against ambassador nominees",
@@ -5301,7 +5300,8 @@
     "A SpaceX Odyssey: Hacking the Starlink User Terminal",
     "Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits",
     "Cholendra denies ties with Inam as charge sheet details alleged judicial manipulation",
-    "Scientists turned fish cells into lasers"
+    "Scientists turned fish cells into lasers",
+    "Major breach of Ansible's official registry"
   ],
   "daily": {
     "2026-12-28": {
@@ -5310,7 +5310,7 @@
       "nepal": 18,
       "business": 4,
       "music": 18,
-      "tech": 13,
+      "tech": 14,
       "science": 7
     }
   },
