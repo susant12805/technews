@@ -1,9 +1,5 @@
 {
   "seen": [
-    "7f1ef560acab9b424af843857bc4f4111e8af5e7e3c22813b4ef17724ff2996c",
-    "be88a7a43802924de2621b61196bb4a28f7197e6cd11ef73280c6d02d9b83d58",
-    "32194aa0a1ed5ec5e42d2770d48d5ef6ac3156e566ce2227f9d4f746c874322e",
-    "76c33b41e2e95b622fdb4a9de7b11798578039b920318f7e165dbb123f7d9c6f",
     "139660e2ec0a214cb857d5b204c11f56ea134dbcd6c44e8970453857fd80c127",
     "2a8c406b6397ff868a8956ebe4788e5d75f200917ca475f43794f32aa44ae9d9",
     "d0dad0dab83a9a3c0888bb8bdabb14beccc5f0a9114331102c43893103cd7761",
@@ -4999,12 +4995,13 @@
     "e0d4be73feda380e7e1b1beeef2d64df3226ad6a34bca21fa6d42ce09f95ef87",
     "9d660b424df221fa8ca0a64b3d8a8f8ed97405fa1d8dd95dac6d98ac74fc660e",
     "03a243751a206fe90f2ce22b3ed54b0df308e01cc81d55b724c8d7ac770e8dc7",
-    "1628fdedef711f3fb33839faa242d5c0fa106ce8b5fe5cd30b6d5c63c866239f"
+    "1628fdedef711f3fb33839faa242d5c0fa106ce8b5fe5cd30b6d5c63c866239f",
+    "503fcba29f612abc782a90c83e856accf872dc4b72771bc95224226926732365",
+    "feafd7718aed592ef885183736783980e608f225c96bad547190663a309f33cf",
+    "9b9a12f1c043e769778c25cea0c0a810cfac362476b1963e8c1cc5b2f157f476",
+    "0f4cfdbe161125f0fafb2d89619b4c3357bb6203cba30887054b88a2cea884a0"
   ],
   "titles": [
-    "Al Pacino’s 10/10 ’80s Gangster Thriller Is Leaving Streaming",
-    "Tragedy Khadafi, New York Rap Architect, Dies at 55",
-    "Respect for each other’s faith and traditions is foundation of national unity: Vice President",
     "Bloodborne 2 Is Never Happening But An Alternative Officially Releases Next Month",
     "Brittany Snow On Why She Prefers Filming Intimate Scenes With Women: “You Feel Protected”",
     "Listen to DJ Sabrina the Teenage DJ’s New Three-Hour Album",
@@ -5301,7 +5298,10 @@
     "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
     "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Actor Was 80",
     "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out",
-    "Pokhara comes alive as Street Festival kicks off in Lakeside"
+    "Pokhara comes alive as Street Festival kicks off in Lakeside",
+    "A Modder Made Godzilla a Playable Characer in GTA 6",
+    "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
+    "The Apple Watch Series 12 is back to its best price ahead of the new year"
   ],
   "daily": {
     "2026-12-28": {
@@ -5309,8 +5309,8 @@
       "entertainment": 16,
       "nepal": 16,
       "business": 4,
-      "music": 10,
-      "tech": 11,
+      "music": 12,
+      "tech": 12,
       "science": 6
     }
   },
