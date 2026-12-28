@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-28T20:50:53.534871+00:00",
+  "updated": "2026-12-28T21:10:42.737197+00:00",
   "posts": [
+    {
+      "id": "f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730",
+      "created_at": "2026-12-28T21:10:42.737197+00:00",
+      "category": "science",
+      "headline": "Trump's attempts to prop up coal aren't working",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f348a95526f80240feff58ca2c7d48d5b48e3dac82cd0cf399c88420f090c730",
+      "source_title": "Trump's attempts to prop up coal aren't working",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "018aafb49a16e42e3851c20580c3e0d1f3063cb51e1ac161518102506086f3c0",
       "created_at": "2026-12-28T20:50:53.534871+00:00",
@@ -125,8 +139,9 @@
       "headline_ne": "वैज्ञानिकहरूले माछाका कोषहरूलाई लेजरमा बदले",
       "summary_ne": "शोधकर्ताहरूले माछाका कोषहरूलाई सफलतापूर्वक लेजरमा रूपान्तरण गरेका छन्। प्रक्रिया अगाडि वा पछाडि माछाको स्वभाव कस्तो थियो भन्ने बारेमा हालसम्म कुनै जानकारी आएको छैन।",
       "source_title": "Scientists turned fish cells into lasers",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-28T21:10:30.364869+00:00"
     },
     {
       "id": "e3f5164dc58e21b4ae07b9946b78819c957a9d2181a824f7f0149bb2843142a4",
@@ -2419,22 +2434,6 @@
       "headline_ne": "इटालियन चलचित्रकर्मी पियर पाओलो पासोलिनीको残酷 हत्याको ५१ वर्षपछि फेरि अनुसन्धान हुँदै",
       "summary_ne": "एक किशोरले स्वीकार गरेर पछि बयान फेरेका थिए। अभियोक्ताहरूले अहिले देशको सबैभन्दा कुख्यात अनसुलझिएको हत्याकाण्ड (कोल्ड केस) मध्ये एकको पुनः छानबिन गरिरहेका छन्।",
       "hot_since": "2026-12-27T20:30:33.799771+00:00"
-    },
-    {
-      "id": "54ebd895d2b55f4f01ae9d55d41357fc7c3a4c7559046f2dbc5b869dcd8b3b32",
-      "created_at": "2026-12-27T11:05:29.555081+00:00",
-      "category": "gaming",
-      "headline": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
-      "summary": "Kinji Fukasaku’s Battle Royale helped shape an entire video game genre. The brutal Japanese action thriller is free to watch on Tubi.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/battle-royale-action-movie-fortnite-free-on-tubi/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25098985/battle_royale.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=54ebd895d2b55f4f01ae9d55d41357fc7c3a4c7559046f2dbc5b869dcd8b3b32",
-      "source_title": "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "२६ वर्षअघि, एक क्रूर एक्शन थ्रिलरले चलचित्र र भिडियो गेमलाई सधैंको लागि बदल्यो",
-      "summary_ne": "किन्जी फुकसाकुको 'ब्याटल रोयल' ले पूरै भिडियो गेम विधालाई आकार दिन मद्दत गर्‍यो। यो क्रूर जापानी एक्शन थ्रिलर ट्युबी (Tubi) मा हेर्नका लागि निःशुल्क उपलब्ध छ।"
     }
   ]
 }
