@@ -1,10 +1,5 @@
 {
   "seen": [
-    "cb96362715e2b4dc9b9c788cf0e66aad51a5c9fd67da36b9e607492f9bf74adb",
-    "2df4114d1604beea736219d53425602bc4574b88153c4cc17cebe44d7375cacb",
-    "a17be22fd533460891a1496b085204dbebae1c8873204c7e62c7d2c9cde04047",
-    "b2df8cccf49b005048072b9826f16ce8524e7d7a2839748d8053d985944951eb",
-    "0abc849b27b9ba4001f4266ed27390e9f9bfe762b76d227f370c50de0ab17f83",
     "bd269cf93776c93bbc9e46553c9b93fe49386b539bd14b78acbdd27d91d98f15",
     "0f8bbf9f837822f2169e3c9316682a8f9192830dbe22332abd5186c0df718a76",
     "abc67e14b995a5b1862ceb9d9346ed0358f7e12f03dea22a3ed6b237a2ace3c1",
@@ -4999,13 +4994,14 @@
     "8e420f57325c0c1d5a62c3684ee442d9c54d9a776c29c6862ecf2ba0cf5cc29c",
     "e348331de84c7c6683270b0402273539000ded96f1c4a2f2fd1a8ffd21bb5c06",
     "77294fd068944534aed3f01b62e28f591e2302beb8ef821b251db12c0957f17b",
-    "a0cefe0d34f3a438a95bbf6972529d9c45654e4aafb04d517946dcc63719abb3"
+    "a0cefe0d34f3a438a95bbf6972529d9c45654e4aafb04d517946dcc63719abb3",
+    "767526b9e455fc66df13f67fb506a393dc486da76a0806be7f2646c95ea991f6",
+    "f370c472e90c33696176c3b237dc52d440ca6b4bfbd5c2f8d1a6059bbd9517a9",
+    "66d1988494d3c7d543a8556089934ecbafce0badb9a7f363b50729015a011254",
+    "fef40792f94b290d73c6494d79c2272dacb88cfe3ac1ba68c43a5a74fd10779a",
+    "1309a2e639458c7ba5ebdf0c8a52995c812381ad907e98fe00393a7d6dca9521"
   ],
   "titles": [
-    "Police arrest 41 Chinese and Malaysian nationals over suspected online fraud",
-    "2026 was the year AI pace-quitting became a thing",
-    "A look back at the European unicorns of 2026",
-    "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
     "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
     "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare",
     "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
@@ -5301,19 +5297,23 @@
     "THR’s Most Anticipated Books of 2027",
     "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
     "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba",
-    "Removing a fraud prevention test from Claude"
+    "Removing a fraud prevention test from Claude",
+    "Gold price rises by Rs 2,500 per tola in Nepali market",
+    "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
+    "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
+    "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 6,
-      "music": 6,
-      "gaming": 6,
-      "nepal": 6,
+      "entertainment": 7,
+      "music": 7,
+      "gaming": 7,
+      "nepal": 7,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 60
+    "calls": 61
   }
 }
