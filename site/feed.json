@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-29T13:26:23.535561+00:00",
+  "updated": "2026-12-29T14:00:42.333688+00:00",
   "posts": [
+    {
+      "id": "410813efb31a7a331ce8237fdf7f20e76086e51841e92e9fceda077f858209b5",
+      "created_at": "2026-12-29T14:00:42.333688+00:00",
+      "category": "tech",
+      "headline": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=410813efb31a7a331ce8237fdf7f20e76086e51841e92e9fceda077f858209b5",
+      "source_title": "PlayStation has been training AI on your personal data for months",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "34a2a7d0fa9c1b56b9ba25aa8f8a159fd82575c660f25bcd1c54ed02baff1dba",
+      "created_at": "2026-12-29T14:00:42.330095+00:00",
+      "category": "tech",
+      "headline": "A new app wants to redefine your relationship with phone calls",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the co-founders of Clicks, and it's designed to help you find more time for calls with the people you care…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=34a2a7d0fa9c1b56b9ba25aa8f8a159fd82575c660f25bcd1c54ed02baff1dba",
+      "source_title": "A new app wants to redefine your relationship with phone calls",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c436d85e6785686c8834f385e149b0a86cb111992b1060a22303ae85bf563bd0",
       "created_at": "2026-12-29T13:26:23.535561+00:00",
@@ -2417,38 +2445,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-28T06:15:35.615929+00:00"
-    },
-    {
-      "id": "5cab52185447013eea299e2e674452ad56d3941031a670047a4279837f885f1f",
-      "created_at": "2026-12-28T06:00:55.757356+00:00",
-      "category": "tech",
-      "headline": "Anthropic Engineer Argues Claude Should Be Allowed to Kill",
-      "summary": "https://twitter.com/nicodalporto/status/2137242152950452287 https://news.ycombinator.com/item?id=51079241",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=5cab52185447013eea299e2e674452ad56d3941031a670047a4279837f885f1f",
-      "source_title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-28T06:00:55.757356+00:00"
-    },
-    {
-      "id": "8d61e44f9941901a7692b0306ff4f05a70f84d11139dc61f8568e8ed9e45eb64",
-      "created_at": "2026-12-28T05:05:26.281128+00:00",
-      "category": "entertainment",
-      "headline": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-      "summary": "Joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.” Following the credits, the clip opens on a reptilian eyeball, and as…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/ROC_TLR4_Still_UHD_1.1.34.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8d61e44f9941901a7692b0306ff4f05a70f84d11139dc61f8568e8ed9e45eb64",
-      "source_title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T05:10:33.285022+00:00",
-      "headline_ne": "जो रुसोले स्पष्ट पारे ‘डुम्सडे’ को पोस्ट-क्रेडिट दृश्य: “अब स्थिति पागलपनपूर्ण हुनेछ”",
-      "summary_ne": "जो रुसोले बहुचर्चित चलचित्र 'एभेन्जर्स: डुम्सडे' को पोस्ट-क्रेडिट दृश्य र आगामी 'एभेन्जर्स: सिक्रेट्स वार्ज' सँग यसको सम्बन्धबारे केही कुरा स्पष्ट पारेका छन्। मुख्य कुरा यो छ: “अब स्थिति पागलपनपूर्ण हुनेछ।” क्रेडिट समाप्त भएपछि, उक्त क्लिपमा सरिसृप (रेप्टिलियन) वर्गको आँखाको नानीबाट दृष्य सुरु हुन्छ र..."
     }
   ]
 }

@@ -1,10 +1,5 @@
 {
   "seen": [
-    "eaece3eb70d3431ba1c1d977765d1216645431dd3c4eb82efacc66cde0828a65",
-    "69fe8d9dadeb569f5b8f465df483873ba1e5c03704148faa5f8272fbc4fa21b9",
-    "f36456e2c57cb788f4eea1b6a0db4fe48e97e49c2b883cb4f03e09282d0793db",
-    "b6634c5bc4fb7077df13bb82db9288d23f69448dd98d7ac7586b677062821012",
-    "8f232892d5166b830de497cdb0ad2601ffebf9fde2dab6c939dfc3da26ddf255",
     "35e4f8da7613bfd32efe4a53de18e47690a191964297ad4d0e8427922ef1f486",
     "8b02043df30c6c7873aa44aa549bed6fd219df1fdfff765433716edd69f30f4b",
     "91ac4191e094f0aa26c6c13c3cb1ad814ce73f03aacc86e69778129f343bc7b7",
@@ -4999,11 +4994,14 @@
     "27c8b5ddcdaf76a6c758e967320b5e4a49b3e3877031536097c5a3635a850428",
     "15b90b8f356ff2671d1edd5683199b5a0739d648aac1b010afac08c30621b4d6",
     "c436d85e6785686c8834f385e149b0a86cb111992b1060a22303ae85bf563bd0",
-    "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40"
+    "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40",
+    "bca18859e88e44ede53b9a481e1c2ef27577800a99f1f4ca3eba0a9c04321acd",
+    "61143574474330525ec690cf3b948a3dec11fb0d8bff6cfe759ca96366759e23",
+    "34a2a7d0fa9c1b56b9ba25aa8f8a159fd82575c660f25bcd1c54ed02baff1dba",
+    "e4bfe8d399264958a01dfbf20435f3f2698d3cf669e03bdfe6524ac50a4417b5",
+    "410813efb31a7a331ce8237fdf7f20e76086e51841e92e9fceda077f858209b5"
   ],
   "titles": [
-    "10 Classic Books That Are Page-Turners From Start to Finish",
-    "Prohibitory order continues existing practice: Kathmandu CDO",
     "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced",
     "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
     "Minister Lamsal directs immediate payment for completed projects",
@@ -5301,7 +5299,9 @@
     "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
     "Ordinances introduced to remove legal hurdles to investment, infrastructure development: Minister Gautam",
     "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
-    "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable"
+    "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
+    "A new app wants to redefine your relationship with phone calls",
+    "PlayStation has been training AI on your personal data for months"
   ],
   "daily": {
     "2026-12-29": {
@@ -5309,7 +5309,7 @@
       "music": 11,
       "gaming": 13,
       "nepal": 13,
-      "tech": 5,
+      "tech": 7,
       "science": 2,
       "business": 1
     }
