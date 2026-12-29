@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-29T14:40:32.591480+00:00",
+  "updated": "2026-12-29T15:10:56.772253+00:00",
   "posts": [
+    {
+      "id": "06faff96d109c16e45dff24e342a3df146b808062243a2217449fa3132184704",
+      "created_at": "2026-12-29T15:10:56.772253+00:00",
+      "category": "tech",
+      "headline": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "summary": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ https://news.ycombinator.com/item?id=51104011",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=06faff96d109c16e45dff24e342a3df146b808062243a2217449fa3132184704",
+      "source_title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-29T15:10:56.772253+00:00"
+    },
     {
       "id": "47eeecfc913ac03c323fbf772648ba270e611dd60ed4423d008cd9b8def3cff8",
       "created_at": "2026-12-29T14:40:32.591480+00:00",
@@ -2434,22 +2449,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-28T07:25:31.284508+00:00"
-    },
-    {
-      "id": "685e3d160f100d5427f2eb813dabfc74ccc503ae1ce90476917e3b0832e83380",
-      "created_at": "2026-12-28T06:40:34.013075+00:00",
-      "category": "business",
-      "headline": "You don't need a receipt - your rights to return Christmas presents",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=685e3d160f100d5427f2eb813dabfc74ccc503ae1ce90476917e3b0832e83380",
-      "source_title": "You don't need a receipt - your rights to return Christmas presents",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "तपाईलाई रसिद चाहिँदैन - क्रिसमसका उपहारहरू फिर्ता गर्ने तपाईका अधिकारहरू",
-      "summary_ne": "उपभोक्ताहरूसँग वस्तु फिर्ता गर्ने, साट्ने वा पैसा फिर्ता पाउने विभिन्न अधिकारहरू हुन्छन् - तर पसलहरूले वर्षको यस समयमा प्रायः थप सुविधा दिने गर्छन्।"
     }
   ]
 }

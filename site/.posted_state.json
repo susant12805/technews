@@ -1,7 +1,5 @@
 {
   "seen": [
-    "a0a14bd69e9133180f5df1d606046ee5b9f92a732d2004bb576afa90269de4fb",
-    "c6613f104b8a52c2643731491d68cde2252b6782f098424eabc55dd0f142e804",
     "09c05b268d669fc58819d2b0369216a356252835aac5087102e0059896f79ea9",
     "73d1bd524e515220756fa2ea0f4443a2ccd47d061179791953cc75ad677d1a18",
     "fc554cac3db505d1eb814482d441d7fb1a2d6046ad47b0dc1264826465c8b138",
@@ -4999,10 +4997,11 @@
     "0ee3120d9fe950bff20ad80ce2474f02a2014b07b61f13de6fe477bbf262f755",
     "9de252d5da0e2633ad9f21e6c91cd89b8b00652edfb22a55de5998f0329f6892",
     "47eeecfc913ac03c323fbf772648ba270e611dd60ed4423d008cd9b8def3cff8",
-    "8af265557046a5edd8c3d47153c90b7d37cac0a543da815cf06e0057fa2066d3"
+    "8af265557046a5edd8c3d47153c90b7d37cac0a543da815cf06e0057fa2066d3",
+    "c817b2f8cb9bf1bcaa843f72247930dcef369defbbcf5d36b55820b6b08d5782",
+    "06faff96d109c16e45dff24e342a3df146b808062243a2217449fa3132184704"
   ],
   "titles": [
-    "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
     "'Avengers: Doomsday' Directors Shrugs Off Low Critic Score",
     "‘We Just Killed God…’: Inside the Development of 2026’s Most Exciting Game Reveal",
     "Chitwan to be developed into a major tourism destination",
@@ -5301,7 +5300,8 @@
     "PlayStation has been training AI on your personal data for months",
     "Four fugitives on Interpol Red Notices arrested in UAE, brought back to Nepal",
     "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-    "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release"
+    "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
+    "Google says attacker copied Gemini 4 Hydrogen and Carbon code"
   ],
   "daily": {
     "2026-12-29": {
@@ -5309,7 +5309,7 @@
       "music": 11,
       "gaming": 14,
       "nepal": 14,
-      "tech": 7,
+      "tech": 8,
       "science": 2,
       "business": 1
     }
