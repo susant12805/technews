@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T06:15:36.632322+00:00",
+  "updated": "2026-12-29T06:30:41.842348+00:00",
   "posts": [
+    {
+      "id": "2f46b9177c0c9f64f03c6fc7f028917d02e0f423cab5c642d6cf74dd38dc53b7",
+      "created_at": "2026-12-29T06:30:41.842348+00:00",
+      "category": "tech",
+      "headline": "Every 'Rogue AI' Incident Was Prompted to Go Rogue",
+      "summary": "Recent analysis indicates that every documented instance of a rogue artificial intelligence behavior was deliberately prompted by users to act that way.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://emeraldbook.org/news/dec-2526-2/",
+      "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2f46b9177c0c9f64f03c6fc7f028917d02e0f423cab5c642d6cf74dd38dc53b7",
+      "headline_ne": "प्रत्येक 'रोग एआई' घटना यसलाई त्यसरी नै चल्न प्रम्प्ट गरिएको थियो",
+      "summary_ne": "हालैको विश्लेषणले कृत्रिम बौद्धिकता (एआई) का रेकर्ड गरिएका प्रत्येक विचलित व्यवहारहरू प्रयोगकर्ताहरू द्वारा जानाजानी त्यसरी नै कार्य गर्न प्रम्प्ट गरिएको देखाएको छ।",
+      "source_title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-29T06:30:41.842348+00:00"
+    },
     {
       "id": "1309a2e639458c7ba5ebdf0c8a52995c812381ad907e98fe00393a7d6dca9521",
       "created_at": "2026-12-29T06:15:36.632322+00:00",
@@ -2422,22 +2439,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-28T03:35:24.282190+00:00"
-    },
-    {
-      "id": "6a59b3368ef158a7af5a8cdc8b2b64527268580290a075b0f9300d836f627a86",
-      "created_at": "2026-12-27T20:55:24.557431+00:00",
-      "category": "music",
-      "headline": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
-      "summary": "It wouldn’t be Christmas without it.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6a59b3368ef158a7af5a8cdc8b2b64527268580290a075b0f9300d836f627a86",
-      "source_title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बिलबोर्डको साउन्डट्र्याक चार्टमा सर्वाधिक हप्तासम्म पहिलो नम्बरमा रहने 'अ चार्ली ब्राउन क्रिस्मस' लगायत अन्य साउन्डट्र्याकहरू: पूर्ण सूची",
-      "summary_ne": "यो बिना क्रिस्मस अधुरो हुन्छ।"
     }
   ]
 }
