@@ -63,7 +63,9 @@
       "source_title": "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
       "trend": 3,
       "hot": true,
-      "hot_since": "2026-12-29T06:15:36.613111+00:00"
+      "hot_since": "2026-12-29T06:15:36.613111+00:00",
+      "headline_ne": "नेटफ्लिक्सको ओस्कार दाबेदार फिल्म ‘ला बोला नेग्रा’ क्राइटेरिया कलेक्सनमा समावेश हुने",
+      "summary_ne": "फेडरिको गार्सिया लोर्काका कारण पुस्ताऔँदेखि जीवन जोडिएका तीन समलिंगी पुरुषको कथामा आधारित यो फिल्म सन् २०२७ मा ब्लु-रे र फोरकेमा रिलिज हुनेछ।"
     },
     {
       "id": "767526b9e455fc66df13f67fb506a393dc486da76a0806be7f2646c95ea991f6",
@@ -365,10 +367,11 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=f02d0f6becc04b12980de62765628bd880e910a9eaf10cc55518492df3efed32",
       "source_title": "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "माइली साइरसले म्याक्स मोरान्डो, विली रे साइरस र एलिजाबेथ हर्लीसँग मनाइन् क्रिस्मस",
-      "summary_ne": "हर्लीले इन्स्टाग्राममा परिवारको उत्सवका तस्बिरहरू सेयर गरेकी छिन्।"
+      "summary_ne": "हर्लीले इन्स्टाग्राममा परिवारको उत्सवका तस्बिरहरू सेयर गरेकी छिन्।",
+      "hot_since": "2026-12-29T06:45:29.269929+00:00"
     },
     {
       "id": "e096cd07e347b109469b6ef1948fe0bdb9f7e94215f0863b11bc810329695b57",
