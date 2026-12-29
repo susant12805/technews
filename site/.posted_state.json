@@ -1,11 +1,5 @@
 {
   "seen": [
-    "78eed3fce0acf058d5d9c13b4344d18263a0480bb4a94600b3f7dd1495883eb5",
-    "c40b3713bec146c6ad79389a26b71b164292d654905ae9230f4e24320a756349",
-    "f357c446c39d1925ee668efc3fa880f32d2f4c69d5398922c4d1627ffb6a71e7",
-    "131ae184b0b7d99ae8b9037b2606ba023cfbe3e947bef2cd0e6dec2e6e87a539",
-    "14be2c5812688549b8c1238f645224127064e74e6be7de7bbe24fd7fa3e78fc5",
-    "190641048158662d1315c9cf2dc6101d9eb3a920f3b1ed9d7597a17b7e42ab9f",
     "e5b7151e1ebd532bd8d527ec92f291162a07331e5f7268aab9baa35ab4000a9a",
     "1221c35482b8902bd32484e71be671a561d2668ff33a949151cbd809def51aab",
     "627cd109dae21bf73ab383f8ae5bc4478567775f0b070f1b0dc75d7ff05850d6",
@@ -4999,14 +4993,15 @@
     "d59606c37cba17f4e8073bdef14699bdbcd93f218b1b24891ab41408c711e094",
     "0356ee7762d0a67f7ee6b550d50943415c85eb06cc008ba944460689746688a5",
     "b633e342b150bf79b575a698aaa9b7466b29f1c460f069d4c153e8e0c2e87ab6",
-    "4ba11bb6d74992862a92a3a529f4030e1ea763686a6f04fadbbfeaa3ce18c18b"
+    "4ba11bb6d74992862a92a3a529f4030e1ea763686a6f04fadbbfeaa3ce18c18b",
+    "720a59ce923dc3e1f0cfb12106472750328effc3fde171d26a1bc26446598c8d",
+    "9b1ed13b45eab98e8fa52159790d60ba670db46987a21095dd34b61f4f24ec32",
+    "c4a5e875fbea48e0e5d30fb7da3bfce5850fe2bfe318e1b8ead970c462841a42",
+    "d58a433ec8e42486e0e5743faecdff9d8470ffaf6c63db21a1d2574358497e74",
+    "98c9d4ce3fa22a0a5d55819988cf40d648ac469e5f97f0920797299f3e36cf32",
+    "9029bbdd3760f7fef05a30e1eb93b9fa8432ae4b44833ef3309f03f1e5bda6c2"
   ],
   "titles": [
-    "Boxing Day sales off to steady start, early data suggests",
-    "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
-    "Ordinances introduced for national prosperity, not appointments: Home Minister Gurung",
-    "One Of Final Fantasy 7 Rebirth's Most Iconic Scenes Was A Last-Minute Addition",
-    "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
     "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
     "One killed in tiger attack in Kanchanpur",
     "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
@@ -5301,21 +5296,26 @@
     "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
     "Dramatic, Colorful Scene in Orion A",
     "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts",
-    "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More"
+    "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
+    "RSP forms seven sub-committees for local elections",
+    "Hold Onto Your Buttpants, Final Fantasy Tactics: Ivalice Chronicles Is Getting New Content In 2027",
+    "Zac Brown y Kendra Scott se separan tras siete meses de matrimonio",
+    "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
+    "AI will get cheaper to use, and pricier to build, in 2027"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 14,
-      "music": 13,
-      "gaming": 14,
-      "nepal": 14,
+      "entertainment": 15,
+      "music": 14,
+      "gaming": 15,
+      "nepal": 15,
       "tech": 8,
       "science": 3,
-      "business": 2
+      "business": 3
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 140
+    "calls": 141
   }
 }
