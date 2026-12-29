@@ -1,11 +1,5 @@
 {
   "seen": [
-    "425c63e9672768312690107f1cadcbe7af6206610eecde63fc5dc0524f01ebe3",
-    "3f5759f4b9850d56cb8421eea7e1f063bee62a456ea707659140ac334458d569",
-    "dc248464b454064943b812770c40ccd2aa412f60f9fb4ec6186fdf369f9db88a",
-    "a76e450c9406b6aca08e068e599e24af21c08177dbe69e52a44c179303302746",
-    "b870014b993269efd6e13ac379b35e01a9c98739acfa725a4f11485533092b60",
-    "5aaaada36bc0887c722b7efec91505a67f93970842391b7a965cb189c1bab323",
     "5c1a4cbdcdaf40e5b76cafd7287bba41ac74461b4d7c455b93fbc470295504ae",
     "f8cc592c4cc2c1b48423d90bcf5f80c852be8485b60cc3454c3b38ce13e9797b",
     "2c3e4a0c2dc1960c38bd9fc55066f37b30e733347c49e0f90fd0bd52c93c5f07",
@@ -4999,13 +4993,15 @@
     "f80f352f973e95ab7e2a15dec18a57013afcefa3a476419974dd599cdc34faec",
     "0ba3ba2908c833e0e4ff9e139a232ade1edfce3bc03d76a810c29cd69fe350e5",
     "50b9f959d0706e76add26d6021910b4f36c865c1870a3696c79bdbd386fce48f",
-    "de15d0468ffd87320547d19eaead93ec1615b4043c5642c92782b78c1b7c879a"
+    "de15d0468ffd87320547d19eaead93ec1615b4043c5642c92782b78c1b7c879a",
+    "ed2a0cbb144dccdf9960797dd7ec0ed60a13e41778e1f7036fa443a32a37f42a",
+    "af6121a4170f665c02341ce59caa0ea588b88aaa223a001ec88a7f56e007931e",
+    "413a06fd16cd2f164c1a79315625707f434c03a69bc355c24b570feeb132f757",
+    "75f7a162b08dba10503d4775ff29ab6dc1484ce09d28b469c4764e8be0710e07",
+    "05ab5f28bdf63e6b688f0e7a8bbfbb9fbdb791cf98f646ba31f70978a7ccc855",
+    "6715b961d45601c3f2d23bb7e24ad9e5fcb540fbcafe60f6148570daca531acf"
   ],
   "titles": [
-    "PM Balen drives himself to Chitwan, passes through Hetauda without fanfare",
-    "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-    "Beijing Rules in the Name of Global Influence",
-    "4 Fantasy RPGs Out in 2027 That Are Better Than Waiting For a New Dragon Age",
     "The 25 Best Switch 2 Games",
     "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
     "Arjundhara Municipality partners with organizations to expand healthcare services",
@@ -5301,19 +5297,23 @@
     "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
     "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
     "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
-    "Every \"rogue AI\" incident was prompted to go rogue"
+    "Every \"rogue AI\" incident was prompted to go rogue",
+    "Heavy snowfall blocks roads to Muktinath and Korala",
+    "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+    "PlayStation Is Now Getting Roasted Over Cardboard Boxes",
+    "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 7,
-      "music": 7,
-      "gaming": 7,
-      "nepal": 7,
+      "entertainment": 8,
+      "music": 8,
+      "gaming": 8,
+      "nepal": 8,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 70
+    "calls": 71
   }
 }
