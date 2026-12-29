@@ -1,9 +1,5 @@
 {
   "seen": [
-    "3d09648da070beb6f0ee66e5aaf4a0f2976cbbfe5fd5cb357e169dbe315b5056",
-    "a748e24dbb87247d189d71c34e039f559b86eff9c5c145b993ef1ab07a2ee86f",
-    "ebbf2ffa850fbe8f8125fd2285783e7f1e7832ab4791100b0a9121b7f43ba742",
-    "2fcd3e979585be483028e12c80b57aca31b40166a329af6fef1b0c2f991b4d77",
     "ac86885407cf06d512e4453c842b62c1eae7a6b11703f7231543c97e78333e86",
     "12555c35195860db6b4276fec0036408327fc063060f9d4a08c20ba545949482",
     "dec7987b1f753e6ad7e89807bbdd9c082a05546dca0e0d740a2f17637283d79a",
@@ -4999,13 +4995,13 @@
     "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
     "9429d06ab04cb99d218d8000a387af8cb06c34885cde5322ec4785ff3ab552ff",
     "db00a306f3523d91de4eae2a7cbe81762056fab95f2d83fca180b7e863701c06",
-    "dedc5a4cec03ea6927ca13e0cb3ea00205fffea6d16562dd8e41897a8d1fab9a"
+    "dedc5a4cec03ea6927ca13e0cb3ea00205fffea6d16562dd8e41897a8d1fab9a",
+    "8b85ab47729f9711c671dd7ec50d4f5fde91cc4682a5050764907cf8ea8506e4",
+    "ee0f6841167dbfa8d29373fc0200d1648263512593ceb0850034cd1319b3fdcb",
+    "37c36a8f974c9f05145f408262e5d02b40d5aa85d8356cbe2c4c737904b05a00",
+    "27c80e0bebbc63d9741d8924e8e3fcbcdddd44d857662b334a299ef1f04a25d4"
   ],
   "titles": [
-    "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
-    "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
-    "Hideshi Hino, Illustrious Horror Mangaka Who Charlie Sheen Called The FBI Over, Dies At 80",
-    "Expansion of transport infrastructure boosts marketing of local products: CM Acharya",
     "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
     "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
     "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
@@ -5301,14 +5297,18 @@
     "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
     "Farmers encouraged to sell paddy by getting good support price",
     "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More",
-    "Anthropic: The Terrible, Horrible, No Good, Bad Company"
+    "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+    "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
+    "Warhammer 40K RPG Dark Heresy Gets A Month-Long Delay And Fans Are Relieved",
+    "Opposition protests government’s move to end special session before proposals are discussed",
+    "Soulja Boy Arrested on Felony Drug Charges in Georgia"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 18,
-      "music": 18,
-      "gaming": 18,
-      "nepal": 18,
+      "entertainment": 19,
+      "music": 19,
+      "gaming": 19,
+      "nepal": 19,
       "tech": 10,
       "science": 4,
       "business": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 180
+    "calls": 181
   }
 }
