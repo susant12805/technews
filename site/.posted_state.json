@@ -1,9 +1,5 @@
 {
   "seen": [
-    "ac86885407cf06d512e4453c842b62c1eae7a6b11703f7231543c97e78333e86",
-    "12555c35195860db6b4276fec0036408327fc063060f9d4a08c20ba545949482",
-    "dec7987b1f753e6ad7e89807bbdd9c082a05546dca0e0d740a2f17637283d79a",
-    "e74b54e79f59e68e079aa287514d3be5dbfb20f7498bf110ef1c8bf4a77c056d",
     "db7b39d77422185a7e04febaa7279708f3d4472550ec9c6f9446b3e3c10f5a9c",
     "edaee978e1796a6aed9f204719f66adce8e6296f2b9c4169b2e93403a802401f",
     "bfcb64670742bacd59f3e19fe187e5eaf310a6da559da79b9943a5a323d55deb",
@@ -4999,11 +4995,13 @@
     "8b85ab47729f9711c671dd7ec50d4f5fde91cc4682a5050764907cf8ea8506e4",
     "ee0f6841167dbfa8d29373fc0200d1648263512593ceb0850034cd1319b3fdcb",
     "37c36a8f974c9f05145f408262e5d02b40d5aa85d8356cbe2c4c737904b05a00",
-    "27c80e0bebbc63d9741d8924e8e3fcbcdddd44d857662b334a299ef1f04a25d4"
+    "27c80e0bebbc63d9741d8924e8e3fcbcdddd44d857662b334a299ef1f04a25d4",
+    "e37a7ef576f088521cecb1ab3a1bb91fcbf7fcaa67e4fa5560aaa85273188ab8",
+    "27fc28df53624caf404ec1fc7bfd283c05a8988e856969bbb482e64bd01a72e8",
+    "27fc28df53624caf404ec1fc7bfd283c05a8988e856969bbb482e64bd01a72e8",
+    "aedbdae572fdea415c625892af18eb270b34b8789978effc06e2b0ac158dee19"
   ],
   "titles": [
-    "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
-    "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
     "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
     "Three arrested in Dhulikhel with over 80 kg of cannabis",
     "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -5301,7 +5299,9 @@
     "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
     "Warhammer 40K RPG Dark Heresy Gets A Month-Long Delay And Fans Are Relieved",
     "Opposition protests government’s move to end special session before proposals are discussed",
-    "Soulja Boy Arrested on Felony Drug Charges in Georgia"
+    "Soulja Boy Arrested on Felony Drug Charges in Georgia",
+    "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+    "XPeng CEO says humanoid robots could become more profitable than its cars"
   ],
   "daily": {
     "2026-12-29": {
@@ -5310,13 +5310,13 @@
       "gaming": 19,
       "nepal": 19,
       "tech": 10,
-      "science": 4,
+      "science": 5,
       "business": 4,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 181
+    "calls": 182
   }
 }
