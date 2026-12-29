@@ -1,11 +1,5 @@
 {
   "seen": [
-    "a91b1faf41aaa59ae799ff6b74c93b6b43263dcd630689479b3f4382b7f95424",
-    "d937d0e7afdc0445caf5fc6313656d8247c70106d0bf60ed93c55ecb070f6e59",
-    "b831f7779004bda7e823562550a3eba5a87c5bb6614f3548f7b2596554a1bf44",
-    "a7d05603025a479dcfa4d438856d72bc2ab58d293cf4d8cf0fe12ccd2f75479e",
-    "602e2687e6bc14b6be18f172bd6d4e9ea8b1e9263029725e8f35ff7d1968ec65",
-    "61d199eb6298450050fb205ba4bf5e37a1b1fab09577a01599d9fa5360071946",
     "6d7feb5915c512eccf0371d879ed8741d1675df472fbfc3d4e9a6b07e35c8bd2",
     "2db0dfbe5e9f76682b04bdb4776ee72c4eb4daadbdeb2c6b9f0cf2443de54b81",
     "db25ba9e5172f6729f9b53ca7da739a4615fa5dbf4d7f186e1819b9cd3f478c3",
@@ -4999,13 +4993,15 @@
     "f19f42ce90daae8366948e7cec8e6b14911620b665c0e3eaf49501cb7703c840",
     "8aba407771053c55d83a35daa587bf973c18b464c838a2dbd1ee5798de6ac952",
     "92df4471a4f9598b68586bd879cb778f1de4c70ac6816dfb992f75585e696e5b",
-    "a534b5eba850301432bad96e8244acbe759f159d886a4f79ec42d8bb11138a11"
+    "a534b5eba850301432bad96e8244acbe759f159d886a4f79ec42d8bb11138a11",
+    "7b2f319520cc6b27ae910094fc70c446bdf140488ebd9b70bc2c7dac9d313fa9",
+    "a3a3773eede5aedba0f78a54cf6598805deb885b02dee12e668afd2f9aaabc26",
+    "f69ba54a014afe4fbf9f1c6fbb6b81db05f95c8faa915c17b16b8907455d1760",
+    "66a1478b92a4cbc2407089d3d6599bd98855b26043d7d801e91be93afcd07e11",
+    "c09dcb5486bf679e0c6a735b36ee6cf27f44607f81ea491868118cb33f6c7736",
+    "6fe2668a51576ec0cfbd93aef9a4dfa542492b535941c3dde6fa5a15aa265dd8"
   ],
   "titles": [
-    "The 25 Best Switch 2 Games",
-    "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
-    "Arjundhara Municipality partners with organizations to expand healthcare services",
-    "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
     "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
     "Intentionally forgetting history",
     "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
@@ -5301,19 +5297,23 @@
     "Heavy snowfall blocks roads to Muktinath and Korala",
     "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
     "PlayStation Is Now Getting Roasted Over Cardboard Boxes",
-    "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time"
+    "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time",
+    "Government recommends ending special session, calls for regular session on January 4",
+    "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+    "Hollywood’s Most Notable Deaths of 2026",
+    "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 8,
-      "music": 8,
-      "gaming": 8,
-      "nepal": 8,
+      "entertainment": 9,
+      "music": 9,
+      "gaming": 9,
+      "nepal": 9,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 80
+    "calls": 81
   }
 }
