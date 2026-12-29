@@ -1,10 +1,5 @@
 {
   "seen": [
-    "9828fffcb5442a46093a3668873aff973a5b6e4fe8230a067d85f9f54b711703",
-    "74bddc19c6250c6a6e0dbafeec96bf6be14d67dd9a263f47ef3fc1b15806da60",
-    "4cb1fc83b963828271b801477d24ff092848eba9c18249cf0bb291a2b5bf9352",
-    "2284368f8298f059b0434afcdb0f223f91e4559d8815eb134e86d5a8e268cb80",
-    "d9f63f834e6821935c5875f4c8771198be7c30a634d7a352bb8a99edd1fc8e1d",
     "f077a696d1648fe989829e6ca4a6e972de93ad55ecdf4dc530059fb8721d2ee5",
     "943c5e21e1fbae6d511cbc25ffaaa4ffcab988ef70a387e1587c0a28235aabd2",
     "c944ff05a74c6f4bf6222df5cd9759c12ef88f9ee030038f7caf82809c76f5ce",
@@ -4999,13 +4994,14 @@
     "706638e60b1b831db8c40bd6a23f7908d405c346849f3f2e5745d47dbcd6007d",
     "16e655b5571bc21b535517e3858d5ea6c31b7dfdceb9816bd42a151b79f838fe",
     "adf4c5079720c44ee851f945a550e37a57509f756336419d96f3af6fe533dde6",
-    "4d464ee2b6d72c2ff5cde590fc83c74848d7e056194ccb94380879a24c6d0bc3"
+    "4d464ee2b6d72c2ff5cde590fc83c74848d7e056194ccb94380879a24c6d0bc3",
+    "588034746d4f2428b4b3c6e5753ad1456c7683c74b6eaf9a0110843bab18f779",
+    "8089a66d780179fb51e7d5bb528f2b2f0729c13f17969bab21c70f3728ac865a",
+    "9967679034f9eeb0bd60429237685ceb4ef10836612deb6cd7be928a1e756aa7",
+    "e096cd07e347b109469b6ef1948fe0bdb9f7e94215f0863b11bc810329695b57",
+    "f02d0f6becc04b12980de62765628bd880e910a9eaf10cc55518492df3efed32"
   ],
   "titles": [
-    "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
-    "Govt proposes visa-free entry and stay in Nepal for non-resident Nepalis",
-    "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir",
-    "5 Wild ‘Avengers: Doomsday’ Theories Marvel Fans Desperately Want to Believe",
     "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
     "Minister for Communications Dr Timilsina visits Postal and Telecom Offices in Jumla",
     "Harry Potter the TV Show Is a Poison Pill of Nostalgia",
@@ -5301,18 +5297,22 @@
     "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
     "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
     "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
-    "Opposition accuses government of undermining Parliament and concentrating power"
+    "Opposition accuses government of undermining Parliament and concentrating power",
+    "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
+    "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
+    "CIAA files corruption case against six individuals over Udayapur Cement machinery procurement",
+    "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 1,
-      "music": 1,
-      "gaming": 1,
-      "nepal": 1
+      "entertainment": 2,
+      "music": 2,
+      "gaming": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 10
+    "calls": 11
   }
 }
