@@ -1,8 +1,5 @@
 {
   "seen": [
-    "1369ab5ac6f24ad9ee3146256f3f1e37ed2e7918f22dded1bc3b9a547ac1cb1f",
-    "d2719e52b43a74db94e370cbd390f0e2f94574b0e985c3554ae693564006f8b8",
-    "95fd7e2c7ec12a68f6a79795e7436157cda2c00288c775129ded64a71eb6bf26",
     "78eed3fce0acf058d5d9c13b4344d18263a0480bb4a94600b3f7dd1495883eb5",
     "c40b3713bec146c6ad79389a26b71b164292d654905ae9230f4e24320a756349",
     "f357c446c39d1925ee668efc3fa880f32d2f4c69d5398922c4d1627ffb6a71e7",
@@ -4999,11 +4996,12 @@
     "90806f6335c933dbc3316657f7fef9cc4d43ed9cab5e34374455ae2e52d464c3",
     "13a54aec366f829cf0a9a113e91647e741ec80befccaeebfba573b11757932d9",
     "64a5817d4bf0081474d56818b95e0c40b225174510e18105e9a4fd1ebd423dc5",
-    "d59606c37cba17f4e8073bdef14699bdbcd93f218b1b24891ab41408c711e094"
+    "d59606c37cba17f4e8073bdef14699bdbcd93f218b1b24891ab41408c711e094",
+    "0356ee7762d0a67f7ee6b550d50943415c85eb06cc008ba944460689746688a5",
+    "b633e342b150bf79b575a698aaa9b7466b29f1c460f069d4c153e8e0c2e87ab6",
+    "4ba11bb6d74992862a92a3a529f4030e1ea763686a6f04fadbbfeaa3ce18c18b"
   ],
   "titles": [
-    "Chitwan to be developed into a major tourism destination",
-    "The scene that made them all STOP",
     "Boxing Day sales off to steady start, early data suggests",
     "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
     "Ordinances introduced for national prosperity, not appointments: Home Minister Gurung",
@@ -5301,12 +5299,14 @@
     "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
     "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
     "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-    "Dramatic, Colorful Scene in Orion A"
+    "Dramatic, Colorful Scene in Orion A",
+    "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts",
+    "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More"
   ],
   "daily": {
     "2026-12-29": {
       "entertainment": 14,
-      "music": 11,
+      "music": 13,
       "gaming": 14,
       "nepal": 14,
       "tech": 8,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 139
+    "calls": 140
   }
 }

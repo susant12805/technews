@@ -1,6 +1,37 @@
 {
-  "updated": "2026-12-29T15:40:44.068606+00:00",
+  "updated": "2026-12-29T15:45:43.082614+00:00",
   "posts": [
+    {
+      "id": "4ba11bb6d74992862a92a3a529f4030e1ea763686a6f04fadbbfeaa3ce18c18b",
+      "created_at": "2026-12-29T15:45:43.082614+00:00",
+      "category": "music",
+      "headline": "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
+      "summary": "From Venezuelan merenguetón to Dominican bachata and Mexican corridos, revisit the 12 acts we spotlighted this year.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/lists/aria-vega-latin-mafia-rainao-chuyin-latin-up-and-comers/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4ba11bb6d74992862a92a3a529f4030e1ea763686a6f04fadbbfeaa3ce18c18b",
+      "source_title": "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "0356ee7762d0a67f7ee6b550d50943415c85eb06cc008ba944460689746688a5",
+      "created_at": "2026-12-29T15:45:42.998522+00:00",
+      "category": "music",
+      "headline": "Billboard Charts Update Highlights for the Week",
+      "summary": "Billboard's music charts have updated with highlights featuring artists such as Bing Crosby, Mariah Carey, and Lady Gaga. All charts across the platform officially update every Tuesday.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/lists/bing-crosby-mariah-carey-lady-gaga-chart-highlights-jan-2/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0356ee7762d0a67f7ee6b550d50943415c85eb06cc008ba944460689746688a5",
+      "headline_ne": "बिलबोर्ड चार्ट्सको यस साताको हाइलाइटहरू सार्वजनिक",
+      "summary_ne": "बिलबोर्डका संगीत चार्टहरू अपडेट भएका छन्, जसमा बिंग क्रोस्बी, मारिया केरी र लेडी गागा जस्ता कलाकारहरू समेटिएका छन्। प्लेटफर्मका सबै चार्टहरू प्रत्येक मंगलबार अपडेट हुने गर्छन्।",
+      "source_title": "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-29T15:45:42.998522+00:00"
+    },
     {
       "id": "d59606c37cba17f4e8073bdef14699bdbcd93f218b1b24891ab41408c711e094",
       "created_at": "2026-12-29T15:40:44.068606+00:00",
@@ -2414,38 +2445,6 @@
       "hot": false,
       "headline_ne": "क्यामरूनमा कन्सर्टअघि रङ्गशालामा भागदौड हुँदा २० भन्दा बढीको मृत्यु",
       "summary_ne": "प्रत्यक्षदर्शीहरूका अनुसार कार्यक्रमस्थलको प्रवेशद्वारमा मानिसहरूले धकेलधकेल गर्न थालेपछि केही व्यक्ति लडेका र उनीहरू कुल्चिन पुगेका थिए।"
-    },
-    {
-      "id": "d95188c3b4a736498942ee079ec561cbaf622188425d42eb93608898611e6092",
-      "created_at": "2026-12-28T08:00:53.966029+00:00",
-      "category": "science",
-      "headline": "Landmark approvals of psychedelic drugs expected in 2027",
-      "summary": "A whole new avenue for helping people with treatment-resistant anxiety and depression could open up in the US in the coming year",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2604152-landmark-approvals-of-psychedelic-drugs-expected-in-2027/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_320197270.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d95188c3b4a736498942ee079ec561cbaf622188425d42eb93608898611e6092",
-      "source_title": "Landmark approvals of psychedelic drugs expected in 2027",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "साइकेडेलिक औषधिहरूको ऐतिहासिक स्वीकृति सन् २०२७ मा हुने अपेक्षा",
-      "summary_ne": "उपचार गर्न कठिन चिन्ता र डिप्रेसनबाट पीडित मानिसहरूलाई सहयोग गर्ने एउटा पूरै नयाँ बाटो आगामी वर्ष अमेरिकामा खुल्न सक्नेछ।"
-    },
-    {
-      "id": "f04d9a64b56f698117ecc31c5aa33123a6fad4ea99c9c043642939bf666703d7",
-      "created_at": "2026-12-28T07:25:36.040250+00:00",
-      "category": "gaming",
-      "headline": "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
-      "summary": "New Baldur’s Gate 3 book will explore Shadowheart’s past in an official prequel novel coming in 2027.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/baldurs-gate-3-shadowheart-prequel-book-2027-release-date/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25125512/shadowheart_new_outfit.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f04d9a64b56f698117ecc31c5aa33123a6fad4ea99c9c043642939bf666703d7",
-      "source_title": "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "बल्डर्स गेट ३ को प्रिक्वेल सन् २०२७ को जुनमा रिलिज हुने आधिकारिक घोषणा",
-      "summary_ne": "नयाँ बल्डर्स गेट ३ पुस्तकले सन् २०२७ मा आउने आधिकारिक प्रिक्वेल उपन्यासमा श्याडोहार्टको विगतको बारेमा खोजी गर्नेछ।"
     }
   ]
 }
