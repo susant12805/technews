@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29T15:10:56.772253+00:00",
+  "updated": "2026-12-29T15:36:41.908520+00:00",
   "posts": [
+    {
+      "id": "64a5817d4bf0081474d56818b95e0c40b225174510e18105e9a4fd1ebd423dc5",
+      "created_at": "2026-12-29T15:36:41.908520+00:00",
+      "category": "business",
+      "headline": "TechCrunch Highlights 31 Top Enterprise and HR Startups From Disrupt",
+      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+      "source_name": "Startups | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=64a5817d4bf0081474d56818b95e0c40b225174510e18105e9a4fd1ebd423dc5",
+      "source_title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "06faff96d109c16e45dff24e342a3df146b808062243a2217449fa3132184704",
       "created_at": "2026-12-29T15:10:56.772253+00:00",
@@ -2433,23 +2447,6 @@
       "hot": false,
       "headline_ne": "इनाम सापकोटा प्रकरण: अदालत सेटिङको जालोमा पूर्वप्रधानन्यायाधीश राणा ‘छायाँ सञ्चालक’ रहेको प्रहरीको निष्कर्ष",
       "summary_ne": "राणाले मुद्दाका पक्षहरूसँग सम्पर्क गर्न, विचाराधीन मुद्दाहरूलाई प्रभावित पार्न र रकम असुली गर्न इनाम सापकोटाको प्रयोग गरेको अनुसन्धान प्रतिवेदनमा आरोप लगाइएको छ। तर उनले कति रकम प्राप्त गरे वा खास किसिमका अदालतका आदेशहरू हात पार्न कस्तो भूमिका खेले भन्ने चाहिँ प्रतिवेदनले खुलाएको छैन।"
-    },
-    {
-      "id": "47589334dfa150f6f729c6126b736fe852d8b8234751f41d7b1aa60a09ca392c",
-      "created_at": "2026-12-28T07:25:31.284508+00:00",
-      "category": "entertainment",
-      "headline": "Jason Isaacs Reacts to Johnny Flynn Casting in Harry Potter Series",
-      "summary": "Jason Isaacs reacted to Johnny Flynn taking over the role of Lucius Malfoy in the upcoming Harry Potter series. Isaacs originally played the Malfoy family patriarch in the original film adaptations.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/jason-isaacs-reacts-johnny-flynn-lucius-malfoy-harry-potter-1236786184/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=47589334dfa150f6f729c6126b736fe852d8b8234751f41d7b1aa60a09ca392c",
-      "headline_ne": "ह्यारी पोटर शृङ्खलामा जोनी फ्लिनले लुसियस मल्फोइको भूमिका लिँदा जेसन इसाक्सको प्रतिक्रिया",
-      "summary_ne": "आगामी ह्यारी पोटर शृङ्खलामा जोनी फ्लिनले लुसियस मल्फोइको भूमिका सम्हाल्ने भएपछि जेसन इसाक्सले प्रतिक्रिया दिएका छन्। इसाक्सले मूल चलचित्र रूपान्तरणहरूमा मल्फोइ परिवारका कुलपतिको भूमिका निर्वाह गरेका थिए।",
-      "source_title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T07:25:31.284508+00:00"
     }
   ]
 }
