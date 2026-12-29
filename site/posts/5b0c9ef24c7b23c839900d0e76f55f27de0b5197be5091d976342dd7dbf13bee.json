@@ -11,5 +11,7 @@
   "source_title": "Major breach of Ansible's official registry",
   "trend": 3,
   "hot": true,
-  "hot_since": "2026-12-28T20:00:49.308034+00:00"
+  "hot_since": "2026-12-28T20:00:49.308034+00:00",
+  "headline_ne": "एन्सिबलको आधिकारिक रेजिस्ट्रीमा ठूलो सुरक्षा उल्लङ्घन",
+  "summary_ne": "https://lava.security/blog/ansible-galaxy-compromise र https://news.ycombinator.com/item?id=51090466"
 }
