@@ -1,6 +1,5 @@
 {
   "seen": [
-    "af043e1393f0cf3bcd6ebaebe3af030e6e71d6a47988eb45afa8221cf8ae7f8d",
     "813eac98e08ae6136236a7ad0c9f167163f57011eb36207bbad14780c5f98d76",
     "af577184073bfce8b899b0ce2265576adfff276de4f61cd0af32493735e2b69f",
     "bd8d62151719d79aa7bb0633dc4bacc7fe760cb5ba531b4ca892ebe8cf9ac84c",
@@ -4999,7 +4998,8 @@
     "54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1",
     "b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c",
     "4ba18e54e15e3f2b188d6729ecf46e546bcaa5a6254865bd60620c325f6ce779",
-    "dc133801dc5f7654ca3dd2b8b51bcc417b0a0e773a8790b96dcc9877b9866966"
+    "dc133801dc5f7654ca3dd2b8b51bcc417b0a0e773a8790b96dcc9877b9866966",
+    "37b7c787d55b20ed8bc6f9474c312d1e77fcf272d9a82ff3ebb540d87b70c126"
   ],
   "titles": [
     "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 117
+    "calls": 118
   }
 }
