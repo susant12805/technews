@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-29T22:45:51.391483+00:00",
+  "updated": "2026-12-29T23:25:29.392906+00:00",
   "posts": [
+    {
+      "id": "2db4cf3b9fa8c8377e1099a4f2a6105625429cbb44905360e5f4c576a269316b",
+      "created_at": "2026-12-29T23:25:29.392906+00:00",
+      "category": "ai",
+      "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2db4cf3b9fa8c8377e1099a4f2a6105625429cbb44905360e5f4c576a269316b",
+      "source_title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "86f0d9a90acb306dfdfda13c16ec2cb5e9a739f0d0a8aa58b2c530295a40ba77",
+      "created_at": "2026-12-29T23:25:29.297135+00:00",
+      "category": "tech",
+      "headline": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=86f0d9a90acb306dfdfda13c16ec2cb5e9a739f0d0a8aa58b2c530295a40ba77",
+      "source_title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098",
       "created_at": "2026-12-29T22:45:51.391483+00:00",
@@ -2413,38 +2441,6 @@
       "headline_ne": "ग्रान्ड थेफ्ट अटो ६ का अभिनेता भन्छन्: म यो खेल्ने छैन, 'मेरो लागि यो समयको बर्बादी हो'",
       "summary_ne": "माइकल जय ह्वाइटले खेलको चौथो अध्यायका खलपात्रमध्ये एक कोर्डेलको भूमिका निर्वाह गरेका छन्",
       "hot_since": "2026-12-28T17:50:26.909522+00:00"
-    },
-    {
-      "id": "7ca324ce85fe5046760ee5c448b0aa909cfeaa71d34d035b5cc3dacda6c100be",
-      "created_at": "2026-12-28T15:51:52.796485+00:00",
-      "category": "nepal",
-      "headline": "Govt committed to issuing land ownership certificates to landless people: Minister Rawal",
-      "summary": "KATHMANDU: Minister for Land Management, Cooperatives, Federal Affairs and General Administration Pratibha Rawal has reiterated the government’s commitment to expediting the distribution of land ownership certificates to landless people and squatters. Responding to lawmakers’…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/28/581325/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/06/Pratibha-Rawal-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7ca324ce85fe5046760ee5c448b0aa909cfeaa71d34d035b5cc3dacda6c100be",
-      "source_title": "Govt committed to issuing land ownership certificates to landless people: Minister Rawal",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-28T16:05:24.914956+00:00",
-      "headline_ne": "भूमिहीनलाई लालपुर्जा वितरण गर्न सरकार प्रतिबद्ध छ: मन्त्री रावल",
-      "summary_ne": "काठमाडौं: भूमि व्यवस्था, सहकारी, संघीय मामिला तथा सामान्य प्रशासनमन्त्री प्रतिभा रावलले भूमिहीन तथा सुकुम्बासीहरूलाई जग्गाधनी प्रमाणपूर्जा (लालपुर्जा) वितरण कार्यलाई तीब्रता दिने सरकारको प्रतिबद्धता दोहोर्याएकी छिन्। सांसदहरूको जिज्ञासाको जवाफ दिँदै..."
-    },
-    {
-      "id": "d221217932351ee07be4dd868c73b9cd64dfe2ff58b9ea57004b2578ce31006a",
-      "created_at": "2026-12-28T15:51:52.794896+00:00",
-      "category": "tech",
-      "headline": "SomebodyGPT – Humans Replace AI",
-      "summary": "https://somebodygpt.com/ https://news.ycombinator.com/item?id=51086663",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://somebodygpt.com/",
-      "image": "https://somebodygpt.com/og.png?v=2",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d221217932351ee07be4dd868c73b9cd64dfe2ff58b9ea57004b2578ce31006a",
-      "source_title": "SomebodyGPT – Humans Replace AI",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T15:51:52.794896+00:00"
     }
   ]
 }

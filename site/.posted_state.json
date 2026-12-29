@@ -1,8 +1,5 @@
 {
   "seen": [
-    "70da61836f2ccaecde42cb5526bb3562b1d30e377267e0e767464a67a1c99a11",
-    "aa3adc68ffce41f04c6e5a8aa984ee0513efeb43f85d1401eecbe47247902303",
-    "1678ab8dde7627fcdfb95d4f8d80a8aa7bdd2318697d82c3abe33f1642c82365",
     "af138dc56738005502692d5a8463e351b4489a136d34b959690a29a222f11266",
     "af138dc56738005502692d5a8463e351b4489a136d34b959690a29a222f11266",
     "81636c782624c19fbcde5ac22f5e62d1d18e23e8b26af24d69231e124023643f",
@@ -4999,11 +4996,12 @@
     "1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098",
     "ed209ca551b1ae0c0dc145952dd0b519a95682b119803c7e607d6ea6673609ee",
     "a90bf85bae76da074c39ef9e7dc1f411f58aa342f71412dd60480cb01fbae71d",
-    "b906e4fcfa6e698d7117f64d6eb285791177c6508901773edbacef1cc54bde3a"
+    "b906e4fcfa6e698d7117f64d6eb285791177c6508901773edbacef1cc54bde3a",
+    "86f0d9a90acb306dfdfda13c16ec2cb5e9a739f0d0a8aa58b2c530295a40ba77",
+    "2db4cf3b9fa8c8377e1099a4f2a6105625429cbb44905360e5f4c576a269316b",
+    "2db4cf3b9fa8c8377e1099a4f2a6105625429cbb44905360e5f4c576a269316b"
   ],
   "titles": [
-    "Ceasefire without closure 20 years later",
-    "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
     "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
     "National Sports Council declares NOC general assembly illegal",
     "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
@@ -5301,7 +5299,9 @@
     "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
     "Five parties including NCP, JSP oppose US attack on Cuba",
     "Kenneth Shepard’s Top 10 Games Of 2026",
-    "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+    "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "We dug, we pestered, we published: our favorite scoops of 2026"
   ],
   "daily": {
     "2026-12-29": {
@@ -5309,10 +5309,10 @@
       "music": 20,
       "gaming": 20,
       "nepal": 20,
-      "tech": 11,
+      "tech": 12,
       "science": 6,
       "business": 4,
-      "ai": 2
+      "ai": 3
     }
   },
   "llm": {
