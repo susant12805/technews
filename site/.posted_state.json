@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7135c0b46873f61fb46ec9ac8a3ca77e7688a1894af461416686d1e74358320b",
     "dbc7803a362370d6a00cd4c7a7bc38e7b8a3c5cf8729a442cb82a54125f641cd",
     "bbdc05adedc7448f176f8ce6ab46bdd7d30da6cce865d958f706b08926957d2c",
     "b89ceed4b5875c5f52376242ab09e194535344deff064a771ef9b9305616938d",
@@ -4999,7 +4998,8 @@
     "8758e8229bf4c110655af97c96793f65d1c39ec061badfd75909e4655d21947f",
     "21022bb6a336fa501dc3e5e0e3c92305cb0fe9d395a8d9a5d7d11f775b7535df",
     "21022bb6a336fa501dc3e5e0e3c92305cb0fe9d395a8d9a5d7d11f775b7535df",
-    "7fe297aeb7809d882a4590761cddef6b31c8891e07713af7ab8e052cfa7feebd"
+    "7fe297aeb7809d882a4590761cddef6b31c8891e07713af7ab8e052cfa7feebd",
+    "eb38f4030a2b0e16cab57ec72de66df124ab9ec2fb3a612e6acc0578911c819f"
   ],
   "titles": [
     "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 143
+    "calls": 144
   }
 }
