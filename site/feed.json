@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29T21:50:38.817563+00:00",
+  "updated": "2026-12-29T22:45:51.391483+00:00",
   "posts": [
+    {
+      "id": "1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098",
+      "created_at": "2026-12-29T22:45:51.391483+00:00",
+      "category": "tech",
+      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times. In a recording obtained by the…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098",
+      "source_title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f97955fd279ba4e1060e080d6d79b8e6e3e0fcf67a9e8a06eb91da95e8ac7415",
       "created_at": "2026-12-29T21:50:38.817563+00:00",
@@ -2428,23 +2442,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-28T15:51:52.794896+00:00"
-    },
-    {
-      "id": "489f52dbf238275ef74dcee9ee68c27c5bea212d445c36ba8a805e21b83634b3",
-      "created_at": "2026-12-28T15:51:52.223733+00:00",
-      "category": "music",
-      "headline": "Bing Crosby Lands First No. 1 Album in Decades",
-      "summary": "Bing Crosby's Ultimate Christmas compilation has reached No. 1 on the Billboard 200. This marks his first chart-topping album in nearly six decades.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/bing-crosby-ultimate-christmas-no-1-album/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Bing-Crosby-Ultimate-Christmas-CD.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=489f52dbf238275ef74dcee9ee68c27c5bea212d445c36ba8a805e21b83634b3",
-      "headline_ne": "बिंग क्रोस्बीको दशकौंपछि पहिलो नम्बर १ एल्बम बन्यो",
-      "summary_ne": "बिंग क्रोस्बीको 'अल्तिमट क्रिष्टमस' संकलन बिलबोर्ड २०० को पहिलो नम्बरमा पुगेको छ। करिब छ दशकमा उनको यो पहिलो नम्बर १ एल्बम हो।",
-      "source_title": "Bing Crosby Has the No. 1 Album in America",
-      "trend": 7,
-      "hot": true,
-      "hot_since": "2026-12-28T15:51:52.223733+00:00"
     }
   ]
 }
