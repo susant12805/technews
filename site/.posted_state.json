@@ -1,9 +1,5 @@
 {
   "seen": [
-    "0383595eec0134739dd03615d019cff3e807492bc3c04d537206bb5926462b43",
-    "f53da362055f8cedb51798ad3ca9b2b07507f4e828e75c3e81809c60174427a8",
-    "aca9324069f97c062ae0daba0bb6042fe57731965a4ef152afc63422298478a9",
-    "7f71da16968ec609e10d20dfbbcdebc5367613acbe27213a75b1e070fdf1b56a",
     "b875421639614678ec34e3efcb228a35c1a539c1449b312ce01e10217c8ded34",
     "ac630c6d0abfb72bdb91365541e87b61532159be5c7ea3fcf958f6817a1348c7",
     "d07aeae4385936143b166a7d75278e8f72bf59ae9a4dda6670993b93bd93af60",
@@ -4999,13 +4995,13 @@
     "fa18aabb1398dc4503bffdb3dcd9ab701226e7f1e477809a1cb549348b10e3fc",
     "5a5dc135ab0897627c021bc9d8ab667e51f2a4d8f2790b545fd9b91ce157c301",
     "e761e3d14d0e1316ec930fe716ea39035c7211ef968d733b4c6537b705536737",
-    "02b26457ad3370b83eb9786609bc6ebf2e17aefde2bda0822f4e6d4006cee0f1"
+    "02b26457ad3370b83eb9786609bc6ebf2e17aefde2bda0822f4e6d4006cee0f1",
+    "117752a2b954214fc9eef92d2bf9b6f982524dc7f728a1390af71f389e87cb83",
+    "b1a42402c096fa9276982e11fffd401338e6f2448db5abd3115e6205f7fcc49a",
+    "327f8542865cc5dc8dfc2f7b247cfd8283853765cb99a6412926975ec4c79b45",
+    "35a44c8553b9eec0890745ea84372b8ee40020939bda1fd0c5586984c8669f8a"
   ],
   "titles": [
-    "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
-    "Intentionally forgetting history",
-    "Bruce Willis’ Action Sci-Fi Cult Classic Is About to Disappear From Free Streaming",
-    "Citizenship certificates distributed to 340 Chepang individuals in Chitwan’s Ichhakamana",
     "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
     "6 Upcoming Steam Games to Wishlist After Christmas",
     "Tipper truck driver arrested for misbehaving with woman",
@@ -5301,19 +5297,23 @@
     "Government recommends ending special session, calls for regular session on January 4",
     "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
     "Hollywood’s Most Notable Deaths of 2026",
-    "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode"
+    "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
+    "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
+    "Parliamentary committee’s tenure extended by one month",
+    "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
+    "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 9,
-      "music": 9,
-      "gaming": 9,
-      "nepal": 9,
+      "entertainment": 10,
+      "music": 10,
+      "gaming": 10,
+      "nepal": 10,
       "tech": 2
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 90
+    "calls": 91
   }
 }
