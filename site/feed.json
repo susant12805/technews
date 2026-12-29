@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-29T12:15:30.028130+00:00",
+  "updated": "2026-12-29T13:00:49.828145+00:00",
   "posts": [
+    {
+      "id": "4ba18e54e15e3f2b188d6729ecf46e546bcaa5a6254865bd60620c325f6ce779",
+      "created_at": "2026-12-29T13:00:49.828145+00:00",
+      "category": "tech",
+      "headline": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4ba18e54e15e3f2b188d6729ecf46e546bcaa5a6254865bd60620c325f6ce779",
+      "source_title": "A guide to Congress’ big plans for Big Tech",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c",
+      "created_at": "2026-12-29T13:00:49.826575+00:00",
+      "category": "tech",
+      "headline": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c",
+      "source_title": "Claude’s office suite is a logical step toward workplace slopification",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1",
       "created_at": "2026-12-29T12:15:30.028130+00:00",
@@ -2415,38 +2443,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-28T03:51:28.612531+00:00"
-    },
-    {
-      "id": "90cec3d00588941828840f7d4efaa0e648c57618473999f3ebe0e9f1c1b49d12",
-      "created_at": "2026-12-28T03:51:18.060620+00:00",
-      "category": "gaming",
-      "headline": "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
-      "summary": "Will someone on tech support please help the ‘Say So’ songstress log back in?",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/doja-cat-is-unloading-on-square-enix-your-website-is-so-garbage-2001013923",
-      "image": "https://kotaku.com/app/uploads/2026/12/dojafortnite-1280x849.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=90cec3d00588941828840f7d4efaa0e648c57618473999f3ebe0e9f1c1b49d12",
-      "source_title": "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T03:51:18.060620+00:00"
-    },
-    {
-      "id": "a4ab20f579adae4f40687e51c4c2ed4e71d20ca34a3f72a8c6e5431c88ef7dd5",
-      "created_at": "2026-12-28T03:51:18.055618+00:00",
-      "category": "entertainment",
-      "headline": "Morgan Eastwood Recalls Clint Eastwood Being an Attentive Father",
-      "summary": "Clint Eastwood acknowledged that by the time his youngest child, Morgan, was born in 1996, he had become a much better father. Morgan remembered her Oscar-winning father as a parent who was always there for her.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/morgan-eastwood.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a4ab20f579adae4f40687e51c4c2ed4e71d20ca34a3f72a8c6e5431c88ef7dd5",
-      "headline_ne": "मोर्गन क्लिनिस्टवुड आफ्ना बुबा सधैं साथमा रहेको सम्झन्छिन्",
-      "summary_ne": "क्लिनिस्टवुडले सन् १९९६ मा आफ्नी कान्छी छोरी मोर्गनको जन्म हुँदा आफू धेरै राम्रो बुबा भइसकेको बताएका थिए। मोर्गनले उनका अस्कर विजेता बुबा सधैं आफ्नो साथमा रहने अभिभावक भएको सम्झना गरिन्।",
-      "source_title": "Morgan Eastwood, Clint’s Youngest Child,  Remembers A Father Who Was Always There For Her",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T03:51:18.055618+00:00"
     }
   ]
 }

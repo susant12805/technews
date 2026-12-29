@@ -1,8 +1,5 @@
 {
   "seen": [
-    "7d8b333cbf6ca39399268ae9c061dbe62df5ee0b34b61a5f25aeae56e4cf6b15",
-    "670ef1c5ca3b7914876e803a8f5fe0377b9fba5c785d281aa0801efe16da7ce5",
-    "f35ce9a49c7863ff29ad4d268decd99eabb6fa57416d20dd064cab0ec7c8a001",
     "af043e1393f0cf3bcd6ebaebe3af030e6e71d6a47988eb45afa8221cf8ae7f8d",
     "813eac98e08ae6136236a7ad0c9f167163f57011eb36207bbad14780c5f98d76",
     "af577184073bfce8b899b0ce2265576adfff276de4f61cd0af32493735e2b69f",
@@ -4999,11 +4996,12 @@
     "e920f7c1f735afb500b8dfbf9d6069ae0a6978f227ebfc28bd25fdbe694a1fc1",
     "3bfd8824304c2f454b9e24be12e69dc71bdebf7f2a937f9b177c8df3eabaa064",
     "d15413f6f32024efdc5aaffbadab92c3d46cc1dc40b280c6df27d83b718bf44c",
-    "54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1"
+    "54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1",
+    "b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c",
+    "4ba18e54e15e3f2b188d6729ecf46e546bcaa5a6254865bd60620c325f6ce779",
+    "dc133801dc5f7654ca3dd2b8b51bcc417b0a0e773a8790b96dcc9877b9866966"
   ],
   "titles": [
-    "Minister Dr Timilsina directs authorities to ensure effective public service",
-    "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
     "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
     "Woman’s body recovered in Trishuli four months after floods",
     "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
@@ -5301,7 +5299,9 @@
     "The first in-body CRISPR treatment is expected to be approved soon",
     "Federal Parliament session summoned for January 4",
     "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
-    "My favourite moment of the year was the worst part of GTA 6"
+    "My favourite moment of the year was the worst part of GTA 6",
+    "Claude’s office suite is a logical step toward workplace slopification",
+    "A guide to Congress’ big plans for Big Tech"
   ],
   "daily": {
     "2026-12-29": {
@@ -5309,13 +5309,13 @@
       "music": 10,
       "gaming": 12,
       "nepal": 12,
-      "tech": 3,
+      "tech": 5,
       "science": 2,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 116
+    "calls": 117
   }
 }
