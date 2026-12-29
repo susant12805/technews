@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29T15:36:41.908520+00:00",
+  "updated": "2026-12-29T15:40:44.068606+00:00",
   "posts": [
+    {
+      "id": "d59606c37cba17f4e8073bdef14699bdbcd93f218b1b24891ab41408c711e094",
+      "created_at": "2026-12-29T15:40:44.068606+00:00",
+      "category": "science",
+      "headline": "Dramatic, Colorful Scene in Orion A",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d59606c37cba17f4e8073bdef14699bdbcd93f218b1b24891ab41408c711e094",
+      "source_title": "Dramatic, Colorful Scene in Orion A",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "64a5817d4bf0081474d56818b95e0c40b225174510e18105e9a4fd1ebd423dc5",
       "created_at": "2026-12-29T15:36:41.908520+00:00",
@@ -122,10 +136,11 @@
       "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/vice_city_13-1.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=c436d85e6785686c8834f385e149b0a86cb111992b1060a22303ae85bf563bd0",
       "source_title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "प्ले स्टेसनको विवादित २०२६ वर्षको अन्त्य अविश्वसनीय रूपमा ठूलो जितसँगै भयो",
-      "summary_ne": "सोनीले भौतिक गेमहरू बन्द गर्‍यो र 'वुल्भिन' तथा 'मराथन' मा गल्ती गर्‍यो, तर हातमा 'जीटीए ६' भएका कारण यी कुनै पनि कुराले फरक पार्न सकेन।"
+      "summary_ne": "सोनीले भौतिक गेमहरू बन्द गर्‍यो र 'वुल्भिन' तथा 'मराथन' मा गल्ती गर्‍यो, तर हातमा 'जीटीए ६' भएका कारण यी कुनै पनि कुराले फरक पार्न सकेन।",
+      "hot_since": "2026-12-29T15:40:27.428722+00:00"
     },
     {
       "id": "15b90b8f356ff2671d1edd5683199b5a0739d648aac1b010afac08c30621b4d6",
@@ -2431,22 +2446,6 @@
       "hot": false,
       "headline_ne": "बल्डर्स गेट ३ को प्रिक्वेल सन् २०२७ को जुनमा रिलिज हुने आधिकारिक घोषणा",
       "summary_ne": "नयाँ बल्डर्स गेट ३ पुस्तकले सन् २०२७ मा आउने आधिकारिक प्रिक्वेल उपन्यासमा श्याडोहार्टको विगतको बारेमा खोजी गर्नेछ।"
-    },
-    {
-      "id": "9229f3d1fbbb963fa981b3302258eaeda635db104fa0ce0a86ea319de07943a4",
-      "created_at": "2026-12-28T07:25:36.020962+00:00",
-      "category": "nepal",
-      "headline": "Inam Sapkota probe: Police name former chief justice Rana as ‘shadow operator’ in court-fixing network",
-      "summary": "Investigation report alleges Rana used Inam Sapkota to approach litigants, influence pending cases and collect money, but does not specify the amounts he received or his role in securing particular court orders.",
-      "source_name": "The Kathmandu Post",
-      "source_url": "https://kathmandupost.com/national/2026/12/28/police-name-former-chief-justice-rana-as-shadow-operator-in-alleged-court-fixing-network",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/inamandcholendraRGB1500x1000-1798419058.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9229f3d1fbbb963fa981b3302258eaeda635db104fa0ce0a86ea319de07943a4",
-      "source_title": "Inam Sapkota probe: Police name former chief justice Rana as ‘shadow operator’ in court-fixing network",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "इनाम सापकोटा प्रकरण: अदालत सेटिङको जालोमा पूर्वप्रधानन्यायाधीश राणा ‘छायाँ सञ्चालक’ रहेको प्रहरीको निष्कर्ष",
-      "summary_ne": "राणाले मुद्दाका पक्षहरूसँग सम्पर्क गर्न, विचाराधीन मुद्दाहरूलाई प्रभावित पार्न र रकम असुली गर्न इनाम सापकोटाको प्रयोग गरेको अनुसन्धान प्रतिवेदनमा आरोप लगाइएको छ। तर उनले कति रकम प्राप्त गरे वा खास किसिमका अदालतका आदेशहरू हात पार्न कस्तो भूमिका खेले भन्ने चाहिँ प्रतिवेदनले खुलाएको छैन।"
     }
   ]
 }
