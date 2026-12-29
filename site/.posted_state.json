@@ -1,11 +1,5 @@
 {
   "seen": [
-    "b7ecfa58cc0a1184ce1921be02c0c61c34150b0fdc65bcd8f7e972a052033bb6",
-    "12f8a90463cd95187f489fde6667fd81889b7946a321d901f17a8ad1ce46e5f7",
-    "d07834eb3d561c9210d3e3314faa5df7893738c66f1541e095ef4fcc465a8bfc",
-    "e3ae08760fe899c91cea37e4600353eec2e058d67b404c13d4fddbf5d1ec309f",
-    "842edc405c2116f4f055796233690a3e9a299742db9ee0aefd4972498bac0cff",
-    "10afb8d0f62f5a270c391a8e2a3c10c6f87a187cdea08c3402218191ba612cd1",
     "7174c38e5993a4e76954f4d51eccf89d09b9788fd20b654388d108fd4dc9ece1",
     "b0c527d2920671e9a45a46f9ac127ae95cfdaba2b78534a3c49698bc2cf34b50",
     "9828fffcb5442a46093a3668873aff973a5b6e4fe8230a067d85f9f54b711703",
@@ -4999,13 +4993,15 @@
     "3691085f6f36f6775768576635393c8f92051dab9126a74563437f0119845af3",
     "3b5f37356bf369335e9085c91a5816a6e14d24d4a455b333487ea5f416a6e841",
     "652a4aba1d58ad4934e07f792506547f6fcf6b651391d6d5cb8f65108b1db3e5",
-    "2d4035e2447a13dc112065f02f4c83b632783e03af9f5df22f56911424167847"
+    "2d4035e2447a13dc112065f02f4c83b632783e03af9f5df22f56911424167847",
+    "3651b2c6869fdf0dbb5e52067d9ae7bdba21ca2cbd55b45c0b448832a5dbedd3",
+    "ca80275148ea868fa643fa1629b931d0df7bc7e4e3cc62016a6e1a0e3870f062",
+    "4c995e411d4f8c4fb423a17da190f16c2d58d2a1d59cb5079345be3393e93085",
+    "05c0d27c397507e52a9f61bfbbdc9415e5d79044c3d0258a6c56f46d49c6c540",
+    "706638e60b1b831db8c40bd6a23f7908d405c346849f3f2e5745d47dbcd6007d",
+    "16e655b5571bc21b535517e3858d5ea6c31b7dfdceb9816bd42a151b79f838fe"
   ],
   "titles": [
-    "Where to Stream NBA Christmas Day Games Online",
-    "Bhotekoshi floods: 23 remains of deceased handed over to families.",
-    "Say Goodbye to Brad Pitt’s 123-Minute Sci-Fi Masterpiece on Netflix",
-    "Fuerza Regida Gives Away Over 5,000 Toys in San Bernardino & More Uplifting Moments in Latin Music",
     "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
     "Govt proposes visa-free entry and stay in Nepal for non-resident Nepalis",
     "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir",
@@ -5301,22 +5297,22 @@
     "US strikes Cuban military facility and naval shipyard in Havana, Trump says",
     "Check if Claude's trojan ran on your device",
     "AI’s gift to workers in 2027 could be more security holes to patch",
-    "Fraude – Anthropic Wall of Shame"
+    "Fraude – Anthropic Wall of Shame",
+    "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+    "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
+    "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
+    "Opposition accuses government of undermining Parliament and concentrating power"
   ],
   "daily": {
-    "2026-12-28": {
-      "gaming": 20,
-      "entertainment": 20,
-      "nepal": 20,
-      "business": 4,
-      "music": 20,
-      "tech": 17,
-      "science": 9,
-      "ai": 3
+    "2026-12-29": {
+      "entertainment": 1,
+      "music": 1,
+      "gaming": 1,
+      "nepal": 1
     }
   },
   "llm": {
-    "date": "2026-12-28",
-    "calls": 200
+    "date": "2026-12-29",
+    "calls": 8
   }
 }
