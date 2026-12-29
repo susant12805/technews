@@ -1,10 +1,5 @@
 {
   "seen": [
-    "326a71848ec31c6ae9991ff201839d2fabe769f920892715c18a8375a2ebb8c8",
-    "08b0d25372ef5790292a82b573c70296000e1754fd14b69398e4c4b1e5d4176c",
-    "869fa455e7140053469a5a5777209b67dd4ef843229cfdcb2c38fe64f7e9809e",
-    "a25a390014575121a274260694ae07b56dc20cd4ca69af0734753d7ddb19d156",
-    "982330989c09ddf43623c378a06492563f4bcc80862ffa17b1e36c55caca1256",
     "1198a2c92ea8347548d66b31c9c8d3372fe297d9d44c7f70a1c2c891e23584e7",
     "d851301e4ed37fa9740448995d5ab4d4f50353a37a087d05121cf4c817f9e15f",
     "00a6a41e3362bc4220d3d3bd02b3edbefed6773ff85dd93b4b873d69a387f6a6",
@@ -4999,12 +4994,14 @@
     "f8adc220c90b65839fc1c900659225557ad1dbde90d93bc89e22b6dbe88ccc70",
     "3ce4bfa5d888f04e40f957f9b01f1d4e7baf828e35acf313c9311b3ebebddfd1",
     "0561f7669e4ce805ff53bcc8ce9e92d2d485fa0dcc377ae52ca756a63973528c",
-    "2a4f32d3ce82adc9d06afde7399e0be5051f70b33ef2b564a334d3c0ca05a58e"
+    "2a4f32d3ce82adc9d06afde7399e0be5051f70b33ef2b564a334d3c0ca05a58e",
+    "7e6614d3671c2c2ab7ede4e11c41d9e0bf465400c14ecda72b43a4855285d712",
+    "f14fc05cf3a5c0795b5f020cdd1a4d20e8c1de54f463a3acf725dcb0f80d26af",
+    "7d96ebc725b567e8b1d1eb88b7fed494ec3aa16b4b55d7ea09b390998c2ac195",
+    "6866bca7af272e6871f02ca9d1cfc19772954e5858013de6cef51086acc10950",
+    "05e4910b8483db1b4ac26597d1d1cf186279a7c289cbddedd4543848f650fbcf"
   ],
   "titles": [
-    "6 Upcoming Steam Games to Wishlist After Christmas",
-    "Tipper truck driver arrested for misbehaving with woman",
-    "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
     "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
     "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
     "Senior citizens are a source of inspiration: Vice President Yadav",
@@ -5301,20 +5298,23 @@
     "Parliamentary committee’s tenure extended by one month",
     "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
     "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
-    "Intercepting cancer allows us to stop the disease before it even starts"
+    "Intercepting cancer allows us to stop the disease before it even starts",
+    "Kalapani, Lipulekh and Limpiyadhura are integral parts of Nepal: Finance Minister Wagle",
+    "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+    "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 10,
+      "entertainment": 11,
       "music": 10,
-      "gaming": 10,
-      "nepal": 10,
+      "gaming": 11,
+      "nepal": 11,
       "tech": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 100
+    "calls": 101
   }
 }
