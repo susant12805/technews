@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-29T21:15:36.065912+00:00",
+  "updated": "2026-12-29T21:50:38.817563+00:00",
   "posts": [
+    {
+      "id": "f97955fd279ba4e1060e080d6d79b8e6e3e0fcf67a9e8a06eb91da95e8ac7415",
+      "created_at": "2026-12-29T21:50:38.817563+00:00",
+      "category": "gaming",
+      "headline": "Kenneth Shepard’s Top 10 Games Of 2026",
+      "summary": "Does the movie theater app on my phone count as a game?",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/best-games-2026-saros-pokemon-pokopia-gta-6-2001014557",
+      "image": "https://kotaku.com/app/uploads/2026/12/sarostopimage-1280x720.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f97955fd279ba4e1060e080d6d79b8e6e3e0fcf67a9e8a06eb91da95e8ac7415",
+      "source_title": "Kenneth Shepard’s Top 10 Games Of 2026",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "e0ca26e45bafe1170c6210dd0ec7cdc70728f0dd98a4335e0a64c6aca634696a",
+      "created_at": "2026-12-29T21:50:38.809231+00:00",
+      "category": "nepal",
+      "headline": "Five parties including NCP, JSP oppose US attack on Cuba",
+      "summary": "By TRN Online, Kathmandu, Dec 29: Five leftist parties of Nepal including the Nepali Communist Party (NCP) and Janata Sa...",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/90399",
+      "image": "https://risingnepaldaily.com/storage/media/114301/NCP.jfif",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e0ca26e45bafe1170c6210dd0ec7cdc70728f0dd98a4335e0a64c6aca634696a",
+      "source_title": "Five parties including NCP, JSP oppose US attack on Cuba",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "641a9ef2838d2de3fb0421cedfca5bd61ed6ddf5fdbe48c1d4a562ccefd21c17",
+      "created_at": "2026-12-29T21:50:37.630874+00:00",
+      "category": "music",
+      "headline": "SZA and Travis Scott Release New Music Video",
+      "summary": "\"Here’s to 2027,\" she wrote on IG. \"Let’s see what else we got on the hard drive.\"",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=641a9ef2838d2de3fb0421cedfca5bd61ed6ddf5fdbe48c1d4a562ccefd21c17",
+      "source_title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "d10c88ee1143e7cb2450b166b3f981bd56cc35b64cf38907115dc66f2698f263",
       "created_at": "2026-12-29T21:15:36.065912+00:00",
@@ -2397,55 +2439,6 @@
       "trend": 7,
       "hot": true,
       "hot_since": "2026-12-28T15:51:52.223733+00:00"
-    },
-    {
-      "id": "ce054c200a0b2cd3da43ba278a9cfb5aa64b5783327d0198739d199fc8a4b9c9",
-      "created_at": "2026-12-28T15:40:35.529080+00:00",
-      "category": "science",
-      "headline": "Webb Telescope Brings Hidden Stars to Light",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars…",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ce054c200a0b2cd3da43ba278a9cfb5aa64b5783327d0198739d199fc8a4b9c9",
-      "source_title": "Webb Telescope Brings Hidden Stars to Light",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "वेब टेलिस्कोपले लुकेका ताराहरू प्रकाशमा ल्यायो",
-      "summary_ne": "साना मगेल्यानिक क्लाउडमा रहेको एनजीसी ६०२ नामक तारा गुच्छालाई नासाको जेम्स वेब स्पेस टेलिस्कोपले डिसेम्बर १८ को यस तस्बिरमा समेटेको छ। हाइड्रोजन ग्यासका दुई वटा गोलाहरू एकअर्कासँग ठोक्किएपछि करिब ८० लाख वर्षअघि यो क्षेत्रमा तारा निर्माणको प्रक्रिया सुरु भएको सम्भावना छ। पहिलो ताराहरू..."
-    },
-    {
-      "id": "a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
-      "created_at": "2026-12-28T15:20:39.376460+00:00",
-      "category": "science",
-      "headline": "Major scientific publisher remains offline for five days after security incident",
-      "summary": "A major scientific publisher has been down for five days following a cybersecurity incident. Currently, no details regarding the nature of the issue or a schedule for restoring access have been provided.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=a8a5b10d9ee9313f471bf9808fed74320041ba92a29f38f8d1496b1ddc8ddd3f",
-      "headline_ne": "सुरक्षा घटनाका कारण ठूलो वैज्ञानिक प्रकाशन गृह पाँच दिनदेखि बन्द",
-      "summary_ne": "साइबर सुरक्षासम्बन्धी घटनाका कारण एक ठूलो वैज्ञानिक प्रकाशन गृह पाँच दिनदेखि बन्द रहेको छ। हालसम्म समस्याको कारण वा सेवा पुनः सञ्चालनमा आउने समयबारे कुनै विवरण उपलब्ध गराइएको छैन।",
-      "source_title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T16:45:28.204724+00:00"
-    },
-    {
-      "id": "cff45173d5416087ebe555e50d00a98b6a8ec7054df6f5e2a21c7a6a5954d383",
-      "created_at": "2026-12-28T15:15:34.463713+00:00",
-      "category": "tech",
-      "headline": "Trump refuses to sign AI export control bill",
-      "summary": "President Donald Trump stated he will not sign a bill limiting China's access to advanced AI chips, calling the legislation misguided. However, he will allow the measure to become law without his signature.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cff45173d5416087ebe555e50d00a98b6a8ec7054df6f5e2a21c7a6a5954d383",
-      "headline_ne": "ट्रम्पद्वारा एआई निर्यात नियन्त्रण विधेयकमा हस्ताक्षर गर्न अस्वीकार",
-      "summary_ne": "राष्ट्रपति डोनाल्ड ट्रम्पले चीनको उन्नत एआई चिपहरूमा पहुँच सीमित गर्ने विधेयकमा हस्ताक्षर नगर्ने बताएका छन् र यसलाई गलत कदम भनेका छन्। तथापि, उनले यस विधेयकलाई आफ्नो हस्ताक्षरविना नै कानुन बन्न दिने भएका छन्।",
-      "source_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

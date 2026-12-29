@@ -1,9 +1,5 @@
 {
   "seen": [
-    "372ed3155ea723c852f18dec2d9ca3e322573bd3654b0479fcacc203a74cc725",
-    "b53a605fcf82ca8b10e2e53cd67bc6ffbd940d4c92bb451dabf0031ecaa27f41",
-    "e12deed1463a1628ce44036094d6cb04e22567b28f31c9e9d234b090e8d632f9",
-    "77ed39752305d0dfdf491c78bd3fc9f67252f53215651158887d502079bf2505",
     "5a3b949686d7daca78758fed8eb2efd800682073e8ea47c7823ebe8f8efe63ba",
     "73da16ac52ecb2e22d6c02365b3888daf63d4b99c23f5461d57654cd7cc66af0",
     "c7fd705ee5c3d392634206743e7a7d0dfb1285bb4708c307c32b21c0c3eed7af",
@@ -4999,12 +4995,13 @@
     "8a2f9e2fb28534863ffc4e61fe211aac4579e50c68e9500c9d078c3cbbdfb67b",
     "c23602e5282de5ae8a2cc97c04a48bf6cdc18ba69794a124527836a9eba7f2bc",
     "124e652b244193b556280726c0681efb83f3178c0a66c6c586ede6745a67cff6",
-    "40ca5041fcdd22aeb1fc9d4a6cdb0abc4909d8507a19794b8c2758eeaf103831"
+    "40ca5041fcdd22aeb1fc9d4a6cdb0abc4909d8507a19794b8c2758eeaf103831",
+    "641a9ef2838d2de3fb0421cedfca5bd61ed6ddf5fdbe48c1d4a562ccefd21c17",
+    "e0ca26e45bafe1170c6210dd0ec7cdc70728f0dd98a4335e0a64c6aca634696a",
+    "b3b48a9e8b3c43f26af92fea8f515b6d8f32e1d2e28cb5a30419af8c4d2451f1",
+    "f97955fd279ba4e1060e080d6d79b8e6e3e0fcf67a9e8a06eb91da95e8ac7415"
   ],
   "titles": [
-    "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "Ask HN: What is with the whole stop reading code posts?",
-    "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
     "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
     "Ceasefire without closure 20 years later",
     "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
@@ -5301,14 +5298,17 @@
     "RFK Jr. may have exacerbated partisan polarization on antidepressants",
     "XPeng CEO says humanoid robots could become more profitable than its cars",
     "NASA Awards Program Analysis, Support Services Contract",
-    "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’"
+    "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
+    "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
+    "Five parties including NCP, JSP oppose US attack on Cuba",
+    "Kenneth Shepard’s Top 10 Games Of 2026"
   ],
   "daily": {
     "2026-12-29": {
       "entertainment": 20,
-      "music": 19,
-      "gaming": 19,
-      "nepal": 19,
+      "music": 20,
+      "gaming": 20,
+      "nepal": 20,
       "tech": 10,
       "science": 6,
       "business": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 190
+    "calls": 191
   }
 }
