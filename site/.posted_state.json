@@ -1,9 +1,5 @@
 {
   "seen": [
-    "bd8d62151719d79aa7bb0633dc4bacc7fe760cb5ba531b4ca892ebe8cf9ac84c",
-    "69dc302c7268f4b8ba584f5f548f56cd80a3f2831379ece162a14496651de541",
-    "ba02639ac9a979e0875d0142ea53c27fd75c63375f7bad813b752f86795f2753",
-    "a5bdc1895be73b3dedff68eba5ef85bbfe43bf1e948f227f60f4ba3cd0741c0f",
     "1cc6fcf2d2f8b79c28300773bba9c6d0fd2187f208ef0db18e4a44a77a33b28f",
     "eaece3eb70d3431ba1c1d977765d1216645431dd3c4eb82efacc66cde0828a65",
     "69fe8d9dadeb569f5b8f465df483873ba1e5c03704148faa5f8272fbc4fa21b9",
@@ -4999,12 +4995,13 @@
     "dc133801dc5f7654ca3dd2b8b51bcc417b0a0e773a8790b96dcc9877b9866966",
     "37b7c787d55b20ed8bc6f9474c312d1e77fcf272d9a82ff3ebb540d87b70c126",
     "171338382bfeea8a9826616425c082d54a5b5af24b6287c3a635660f1f88dda2",
-    "91f3b58d252a8a207d9857b755faf79f0818a11a16cad37ce0b31e4120b7be10"
+    "91f3b58d252a8a207d9857b755faf79f0818a11a16cad37ce0b31e4120b7be10",
+    "8ec8fbdd0827937823e48c10ea88b99a32776e8ecfbc0219935b2f8bedf29f3f",
+    "27c8b5ddcdaf76a6c758e967320b5e4a49b3e3877031536097c5a3635a850428",
+    "15b90b8f356ff2671d1edd5683199b5a0739d648aac1b010afac08c30621b4d6",
+    "c436d85e6785686c8834f385e149b0a86cb111992b1060a22303ae85bf563bd0"
   ],
   "titles": [
-    "Woman’s body recovered in Trishuli four months after floods",
-    "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
-    "Evil Attractor States in LLMs",
     "10 Classic Books That Are Page-Turners From Start to Finish",
     "Prohibitory order continues existing practice: Kathmandu CDO",
     "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced",
@@ -5301,14 +5298,17 @@
     "My favourite moment of the year was the worst part of GTA 6",
     "Claude’s office suite is a logical step toward workplace slopification",
     "A guide to Congress’ big plans for Big Tech",
-    "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’"
+    "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
+    "Ordinances introduced to remove legal hurdles to investment, infrastructure development: Minister Gautam",
+    "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
+    "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 12,
+      "entertainment": 13,
       "music": 11,
-      "gaming": 12,
-      "nepal": 12,
+      "gaming": 13,
+      "nepal": 13,
       "tech": 5,
       "science": 2,
       "business": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 120
+    "calls": 121
   }
 }
