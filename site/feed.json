@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T11:05:28.632748+00:00",
+  "updated": "2026-12-29T11:15:37.210590+00:00",
   "posts": [
+    {
+      "id": "5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1",
+      "created_at": "2026-12-29T11:15:37.210590+00:00",
+      "category": "tech",
+      "headline": "Anthropic Removes Claude Desktop Feature That Silently Scanned Devices",
+      "summary": "Anthropic has removed a silent device-scanning module from its Claude Desktop app following user backlash. The undisclosed feature, dubbed \"Umber Finch,\" was discovered by a developer who found it performed 153 native system queries.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1",
+      "headline_ne": "एन्थ्रोपिकले डिभाइस स्क्यान गर्ने क्लड डेस्कटप फिचर हटायो",
+      "summary_ne": "प्रयोगकर्ताहरूको विरोधपछि एन्थ्रोपिकले आफ्नो क्लड डेस्कटप एपबाट डिभाइसको जानकारी लुकाएर संकलन गर्ने फिचर हटाएको छ। 'अम्बर फिन्च' भनिने उक्त अज्ञात फिचर एक विकासकर्ताद्वारा पत्ता लगाइएको थियो जसले कम्प्युटरमा १५३ वटा नेटिभ सिस्टम क्वेरीहरू चलाएको पाइएको थियो।",
+      "source_title": "Anthropic removes Claude feature that silently scanned your devices",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "05e4910b8483db1b4ac26597d1d1cf186279a7c289cbddedd4543848f650fbcf",
       "created_at": "2026-12-29T11:05:28.632748+00:00",
@@ -2427,23 +2443,6 @@
       "hot": false,
       "headline_ne": "नेपाल राष्ट्र बैंकले सोमबारका लागि विदेशी मुद्राको विनिमय दर सार्वजनिक गर्‍यो",
       "summary_ne": "काठमाडौँ: नेपाल राष्ट्र बैंक (NRB) ले सोमबारका लागि विदेशी मुद्राको विनिमय दर सार्वजनिक गरेको छ। केन्द्रीय बैंकका अनुसार एक अमेरिकी डलरको खरिद दर १४८.४० रुपैयाँ र बिक्री दर १४९.०० रुपैयाँ तोकिएको छ। एक युरोको खरिद दर..."
-    },
-    {
-      "id": "c59accf506bee734907d6c82757228091228dc8829f686e9e6404c1e042600c2",
-      "created_at": "2026-12-28T02:40:34.017884+00:00",
-      "category": "entertainment",
-      "headline": "Kit Harington Avoids Commenting on J.K. Rowling Controversy",
-      "summary": "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K. Rowling’s controversial beliefs regarding the transgender community, which is that he actually won’t be discussing the matter at all, or at…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2272789827.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c59accf506bee734907d6c82757228091228dc8829f686e9e6404c1e042600c2",
-      "source_title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T02:40:34.017884+00:00",
-      "headline_ne": "किट हरिंग्टनले जे.के. रोलिङको विवादमा टिप्पणी गर्न अस्वीकार गरे",
-      "summary_ne": "HBO को 'ह्यारी पोटर' टेलिभिजन शृङ्खलाको सिजन २ मा गिल्डरय लक्हार्टको भूमिकामा देखिन लागेका किट हरिंग्टनले ट्रान्सजेन्डर समुदायप्रतिको लेखक जे.के. रोलिङको विवादित विचारका बारेमा एउटा वक्तव्य जारी गरेका छन्, जसको सार उनी यो विषयमा पटक्कै कुरा गर्ने छैनन् भन्ने हो।"
     }
   ]
 }

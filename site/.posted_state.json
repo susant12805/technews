@@ -1,7 +1,5 @@
 {
   "seen": [
-    "1198a2c92ea8347548d66b31c9c8d3372fe297d9d44c7f70a1c2c891e23584e7",
-    "d851301e4ed37fa9740448995d5ab4d4f50353a37a087d05121cf4c817f9e15f",
     "00a6a41e3362bc4220d3d3bd02b3edbefed6773ff85dd93b4b873d69a387f6a6",
     "4cf2bc723fe0d01cebffdd9efabc7c3b2a09ac1a6932370cee6e52a0ec3bfd3d",
     "5e5f434acdabfe9fb80461ed03d651162aed065bfa551b1bccc497aa69535183",
@@ -4999,10 +4997,11 @@
     "f14fc05cf3a5c0795b5f020cdd1a4d20e8c1de54f463a3acf725dcb0f80d26af",
     "7d96ebc725b567e8b1d1eb88b7fed494ec3aa16b4b55d7ea09b390998c2ac195",
     "6866bca7af272e6871f02ca9d1cfc19772954e5858013de6cef51086acc10950",
-    "05e4910b8483db1b4ac26597d1d1cf186279a7c289cbddedd4543848f650fbcf"
+    "05e4910b8483db1b4ac26597d1d1cf186279a7c289cbddedd4543848f650fbcf",
+    "4d9efa885c446bc56f2849c17663178e120c999ab789d2dc61b3a11952bcdacc",
+    "5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1"
   ],
   "titles": [
-    "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
     "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
     "Senior citizens are a source of inspiration: Vice President Yadav",
     "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
@@ -5301,7 +5300,8 @@
     "Intercepting cancer allows us to stop the disease before it even starts",
     "Kalapani, Lipulekh and Limpiyadhura are integral parts of Nepal: Finance Minister Wagle",
     "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
-    "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise"
+    "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
+    "Anthropic removes Claude feature that silently scanned your devices"
   ],
   "daily": {
     "2026-12-29": {
@@ -5309,12 +5309,12 @@
       "music": 10,
       "gaming": 11,
       "nepal": 11,
-      "tech": 2,
+      "tech": 3,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 102
+    "calls": 103
   }
 }
