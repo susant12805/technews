@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-29T20:45:38.640728+00:00",
+  "updated": "2026-12-29T21:10:52.875244+00:00",
   "posts": [
+    {
+      "id": "cf2888090249b79cc1153034dea8f7c31487ea583086dc506c2f41351cf5ff60",
+      "created_at": "2026-12-29T21:10:52.875244+00:00",
+      "category": "science",
+      "headline": "NASA Awards Program Analysis, Support Services Contract",
+      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=cf2888090249b79cc1153034dea8f7c31487ea583086dc506c2f41351cf5ff60",
+      "source_title": "NASA Awards Program Analysis, Support Services Contract",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "aedbdae572fdea415c625892af18eb270b34b8789978effc06e2b0ac158dee19",
       "created_at": "2026-12-29T20:45:38.640728+00:00",
@@ -2424,23 +2438,6 @@
       "hot": false,
       "headline_ne": "अगाडि हेर्दा: सन् २०२७ मा आउने सांगीतिक एल्बमहरूको तालिका",
       "summary_ne": "संगीतकर्मीहरूले आफ्ना नयाँ परियोजनाहरूको घोषणा गरेसँगै हामी यो सूची अद्यावधिक गर्नेछौं, त्यसैले पछिल्लो रिलिज मितिहरूको लागि यसलाई हेर्दै गर्नुहोला!"
-    },
-    {
-      "id": "cd9c7ff0f350464f4e34ab09ec81b62d27ed467e74acc71861bc48fdfcabf11b",
-      "created_at": "2026-12-28T15:05:32.956045+00:00",
-      "category": "tech",
-      "headline": "Anthropic Accused of Using Researchers' Work and Banning Accounts",
-      "summary": "Reports on social media allege that AI company Anthropic is using researchers' work globally while simultaneously banning their user accounts. Discussion on the issue has emerged on platforms including Hacker News.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cd9c7ff0f350464f4e34ab09ec81b62d27ed467e74acc71861bc48fdfcabf11b",
-      "headline_ne": "एन्थ्रॉपिकमाथि अनुसन्धानकर्ताहरूको काम प्रयोग गरेको र खाता बन्द गरेको आरोप",
-      "summary_ne": "एआई कम्पनी एन्थ्रॉपिकले विश्वभरका अनुसन्धानकर्ताहरूको काम प्रयोग गर्नुका साथै उनीहरूको प्रयोगकर्ता खाताहरू बन्द गरिरहेको सामाजिक सञ्जालमा आरोप लगाइएको छ। यस विषयमा ह्याकर न्युज लगायतका प्लेटफर्महरूमा पनि चर्चा भएको छ।",
-      "source_title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T15:05:32.956045+00:00"
     }
   ]
 }
