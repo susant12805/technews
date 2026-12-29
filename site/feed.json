@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-29T12:00:43.764749+00:00",
+  "updated": "2026-12-29T12:15:30.028130+00:00",
   "posts": [
+    {
+      "id": "54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1",
+      "created_at": "2026-12-29T12:15:30.028130+00:00",
+      "category": "gaming",
+      "headline": "My favourite moment of the year was the worst part of GTA 6",
+      "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/gta-6-best-of-2026",
+      "image": "https://assetsio.gnwcdn.com/gta-6-best-of-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1",
+      "source_title": "My favourite moment of the year was the worst part of GTA 6",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "d15413f6f32024efdc5aaffbadab92c3d46cc1dc40b280c6df27d83b718bf44c",
+      "created_at": "2026-12-29T12:15:30.024670+00:00",
+      "category": "entertainment",
+      "headline": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
+      "summary": "Hiam Abbass (“Succession”) and Sofia Asir (“Moonknight”) have teamed for “Song of the Birds” from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari. The sci-fi short — set in Gaza in 2048 — reunites the pair following their appearance together in Annemarie Jacir’s 2025…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Abbass-Asir.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d15413f6f32024efdc5aaffbadab92c3d46cc1dc40b280c6df27d83b718bf44c",
+      "source_title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "e920f7c1f735afb500b8dfbf9d6069ae0a6978f227ebfc28bd25fdbe694a1fc1",
+      "created_at": "2026-12-29T12:15:30.011321+00:00",
+      "category": "nepal",
+      "headline": "Federal Parliament Session Summoned for January 4",
+      "summary": "President Ram Chandra Paudel has summoned both houses of the Federal Parliament for January 4 at 2:00 PM. The session will take place at the Federal Parliament Building in Singha Durbar, according to the Office of the President.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/29/581438/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/09/ramchandra-paudel-rashtra-ka-naam-maa-sambodhan-e1797253925443-400x220.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e920f7c1f735afb500b8dfbf9d6069ae0a6978f227ebfc28bd25fdbe694a1fc1",
+      "headline_ne": "संघीय संसद्को अधिवेशन पुस ४ गतेलाई आह्वान",
+      "summary_ne": "राष्ट्रपति रामचन्द्र पौडेलले संघीय संसद्का दुवै सदनको अधिवेशन पुस ४ गते दिउँसो २:०० बजेका लागि आह्वान गर्नुभएको छ। राष्ट्रपति कार्यालयका अनुसार सो अधिवेशन सिंहदरबारस्थित संघीय संसद् भवनमा बस्नेछ।",
+      "source_title": "Federal Parliament session summoned for January 4",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "20430afa41440434da76ddb0e9343fd8a3fcb06a71c882bc6273c1a3bd6c36e0",
       "created_at": "2026-12-29T12:00:43.764749+00:00",
@@ -2398,54 +2442,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-28T03:51:18.055618+00:00"
-    },
-    {
-      "id": "3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
-      "created_at": "2026-12-28T03:41:32.962930+00:00",
-      "category": "tech",
-      "headline": "AI debt insurance cost surges to record level",
-      "summary": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de https://news.ycombinator.com/item?id=51077249",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3cfe295f23021aa834e6fae876695410ce719f7ec3e12bd2c26b1baf95b1959d",
-      "source_title": "AI debt insurance cost surges to record level",
-      "trend": 6,
-      "hot": true,
-      "hot_since": "2026-12-28T03:41:32.962930+00:00"
-    },
-    {
-      "id": "c2ffa602e05e5f193fe85554c90c36085f1051885737186c886da64dbe56b16d",
-      "created_at": "2026-12-28T03:10:34.354477+00:00",
-      "category": "music",
-      "headline": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
-      "summary": "\"Berlin, Berlin. Out Now,\" Styles posted on social media Sunday (Dec. 27).",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c2ffa602e05e5f193fe85554c90c36085f1051885737186c886da64dbe56b16d",
-      "source_title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "ह्यारी स्टाइल्सले अकस्मात् सार्वजनिक गरे ‘बर्लिन, बर्लिन’ भिडियो",
-      "summary_ne": "स्टाइल्सले आइतबार (डिसेम्बर २७) सामाजिक सञ्जालमा लेख्दै भने, \"बर्लिन, बर्लिन। अहिले सार्वजनिक भयो।\"",
-      "hot_since": "2026-12-28T15:31:10.007992+00:00"
-    },
-    {
-      "id": "c324f4808337d4d9c29178a69d285b07214fcdd1c48c86cbbe565dc4e0bc5b15",
-      "created_at": "2026-12-28T02:55:29.725232+00:00",
-      "category": "business",
-      "headline": "Singapore Charges Megaspeed in Nvidia Chip Scandal",
-      "summary": "Singapore has become the first country to file charges against Megaspeed amid an ongoing scandal involving alleged chip smuggling. The firm is also facing scrutiny over a former executive's affair with Nvidia CEO Jensen Huang.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c324f4808337d4d9c29178a69d285b07214fcdd1c48c86cbbe565dc4e0bc5b15",
-      "headline_ne": "एनभिडिया चिप काण्डमा सिंगापुरले मेगास्पिडविरुद्ध मुद्दा दर्ता गर्यो",
-      "summary_ne": "कथित चिप तस्करी र पूर्व कार्यकारीको एनभिडियाका सीईओ जेन्सेन हुआङसँगको सम्बन्धलाई लिएर भइरहेको छानबिनका क्रममा सिंगापुर मेगास्पिडविरुद्ध अभियोग लगाउने पहिलो देश बनेको छ।",
-      "source_title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

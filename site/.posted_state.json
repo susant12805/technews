@@ -1,9 +1,5 @@
 {
   "seen": [
-    "093ee8ac2d5cda0da1f3a95428bcd2233038957687119e18cb22626aa7a33766",
-    "f4999aeb84282faed76b4c79635ac6b8c8ce9a2df950218489d92ae9442dd9bc",
-    "51412954da14c3db9ef5e19c6aaf698adf180785a6e0a05cfb2237c7bda0c9cd",
-    "8cb1b84a460e52f44bb6a0f6159a331e3710387703da8753df213dc13412d293",
     "7d8b333cbf6ca39399268ae9c061dbe62df5ee0b34b61a5f25aeae56e4cf6b15",
     "670ef1c5ca3b7914876e803a8f5fe0377b9fba5c785d281aa0801efe16da7ce5",
     "f35ce9a49c7863ff29ad4d268decd99eabb6fa57416d20dd064cab0ec7c8a001",
@@ -4999,12 +4995,13 @@
     "b0a03eb6cb41adb4d637691500113baf84f7043648f163ca866b733dfc3422af",
     "20430afa41440434da76ddb0e9343fd8a3fcb06a71c882bc6273c1a3bd6c36e0",
     "197790bfb527e37fb06de874cec59df971096f93244ebb478237bed3fa96b175",
-    "a3b636f6a7a3c26c21b5574a89ed0bf7797aadce48645e720d6df7ef01ecb5d2"
+    "a3b636f6a7a3c26c21b5574a89ed0bf7797aadce48645e720d6df7ef01ecb5d2",
+    "e920f7c1f735afb500b8dfbf9d6069ae0a6978f227ebfc28bd25fdbe694a1fc1",
+    "3bfd8824304c2f454b9e24be12e69dc71bdebf7f2a937f9b177c8df3eabaa064",
+    "d15413f6f32024efdc5aaffbadab92c3d46cc1dc40b280c6df27d83b718bf44c",
+    "54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1"
   ],
   "titles": [
-    "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
-    "Chinese Cultural Centre holds photo exhibition in Kathmandu",
-    "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
     "Minister Dr Timilsina directs authorities to ensure effective public service",
     "Robert Downey Jr. Shares Doctor Doom’s Christmas List, Which May Hint At Superheroes Set To Join ‘Secret Wars’",
     "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
@@ -5301,14 +5298,17 @@
     "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
     "Anthropic removes Claude feature that silently scanned your devices",
     "Discounter retailer Poundstretcher on brink of administration",
-    "The first in-body CRISPR treatment is expected to be approved soon"
+    "The first in-body CRISPR treatment is expected to be approved soon",
+    "Federal Parliament session summoned for January 4",
+    "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
+    "My favourite moment of the year was the worst part of GTA 6"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 11,
+      "entertainment": 12,
       "music": 10,
-      "gaming": 11,
-      "nepal": 11,
+      "gaming": 12,
+      "nepal": 12,
       "tech": 3,
       "science": 2,
       "business": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 110
+    "calls": 111
   }
 }
