@@ -1,10 +1,5 @@
 {
   "seen": [
-    "5626bb3a7fbedce6ba2d17947818bb74d6edce65686c8cf53d697e7cba790386",
-    "bbd511e731be4f80770bf129f143df31b4e5d0619328b4ad68edc88b47e9bb73",
-    "28b6e60539671c33118886cbba21ba4db967a3f04ea91e037567344c24e16a30",
-    "652fdc23267390700f314b2872de5bd581d9af464c246ddd45bc27abb19ec8cb",
-    "6901bcaaaff1f00a9dec7be23b169330d96522561ed97cee790166192a24048e",
     "7095ea031401b6b7a17996a21cd492f7465e76b2da82b25a7e492ec3f3f913e9",
     "678c3b05650357393335be4b11bb8d5293fb7ad95aac28bc94e5fa97bab72d04",
     "7619d599d1206f6f34848c128ee4dd4d59a2a16e5d70331feae4f6ea957d6b8a",
@@ -4999,13 +4994,14 @@
     "95ba247340cf48dc5e6a82923cc910695defff6f957b3c1eef8e11290713b7de",
     "cd491adbda9c3df49235087c3bdee34f531356527ae23cccd1b9bd403794d333",
     "c7688df59e1bd2e90c8ca7ab36d5f6493191262039169210013f6f32910c248b",
-    "f2ab2c90e8cf5b5bf679138881c6c94853800742f3921bfbed1260c26490b9dd"
+    "f2ab2c90e8cf5b5bf679138881c6c94853800742f3921bfbed1260c26490b9dd",
+    "a0918b54801f42f8d08906e7fea2a6ad2afe3560acc7059192e2be24d0499552",
+    "07c87aabfa518f21a58695080da520f251d8125c1de970a5a121dd306e3df448",
+    "76fbcbf4cf1c5f4deafa709202be12972ba5c98e8f43d074a9597300b82ed363",
+    "34c80de33b28f005faf3ff3ae309daa95c25a404ef200a4300f0d9280c3e2f1b",
+    "8e420f57325c0c1d5a62c3684ee442d9c54d9a776c29c6862ecf2ba0cf5cc29c"
   ],
   "titles": [
-    "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027",
-    "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-    "China warns of global economic chaos over US chip law",
-    "Bruce Willis' wife calls for US dementia registry",
     "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
     "Police arrest 41 Chinese and Malaysian nationals over suspected online fraud",
     "2026 was the year AI pace-quitting became a thing",
@@ -5301,18 +5297,22 @@
     "Jeff Deutchman Exiting President Post At Neon",
     "Prof Nanda Bahadur Singh questioned over Rs 5 crore bribery allegation",
     "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
-    "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead"
+    "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead",
+    "Nepal expresses concern over US attack on Cuba",
+    "THR’s Most Anticipated Books of 2027",
+    "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
+    "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 5,
-      "music": 5,
-      "gaming": 5,
-      "nepal": 5
+      "entertainment": 6,
+      "music": 6,
+      "gaming": 6,
+      "nepal": 6
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 50
+    "calls": 51
   }
 }
