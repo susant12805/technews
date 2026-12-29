@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T13:00:49.828145+00:00",
+  "updated": "2026-12-29T13:10:53.948107+00:00",
   "posts": [
+    {
+      "id": "171338382bfeea8a9826616425c082d54a5b5af24b6287c3a635660f1f88dda2",
+      "created_at": "2026-12-29T13:10:53.948107+00:00",
+      "category": "music",
+      "headline": "Noah Kahan Thanks Fans in Year-End Letter Reflecting on 2026",
+      "summary": "Singer Noah Kahan published an end-of-year letter expressing gratitude to his fans. He reviewed his achievements in 2026, including a Rolling Stone cover story, a song for the Hunger Games soundtrack, and a performance on SNL.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/pop/noah-kahan-thanks-fans-2026-end-of-year-letter-1236414334/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=171338382bfeea8a9826616425c082d54a5b5af24b6287c3a635660f1f88dda2",
+      "headline_ne": "नोआ काहानले वर्षको अन्त्यमा पत्र लेख्दै प्रशंसकहरूलाई धन्यवाद दिए",
+      "summary_ne": "गायक नोआ काहानले आफ्ना प्रशंसकहरूप्रति कृतज्ञता व्यक्त गर्दै वर्षको अन्त्यमा एक पत्र प्रकाशित गरेका छन्। उनले रोलिङ स्टोनको कभर स्टोरी, हंगर गेम्स साउन्डट्र्याकका लागि गीत र एसएनएलमा प्रस्तुतिसहित सन् २०२६ का आफ्ना उपलब्धिहरूको समीक्षा गरेका छन्।",
+      "source_title": "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "4ba18e54e15e3f2b188d6729ecf46e546bcaa5a6254865bd60620c325f6ce779",
       "created_at": "2026-12-29T13:00:49.828145+00:00",
@@ -2430,21 +2446,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-28T03:55:55.902851+00:00"
-    },
-    {
-      "id": "007b97151ef1f0de15b7191958439dac27b4dacf4f84d7250140bcf5a271fa2f",
-      "created_at": "2026-12-28T03:51:28.612531+00:00",
-      "category": "nepal",
-      "headline": "Rimal passes away",
-      "summary": "By A Staff Reporter, Kathmandu, Dec. 28: Engineer and artist Shankar Nath Rimal, who gave Nepal’s national flag its mode...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/90323",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=007b97151ef1f0de15b7191958439dac27b4dacf4f84d7250140bcf5a271fa2f",
-      "source_title": "Rimal passes away",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T03:51:28.612531+00:00"
     }
   ]
 }

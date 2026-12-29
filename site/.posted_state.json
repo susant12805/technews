@@ -1,6 +1,5 @@
 {
   "seen": [
-    "813eac98e08ae6136236a7ad0c9f167163f57011eb36207bbad14780c5f98d76",
     "af577184073bfce8b899b0ce2265576adfff276de4f61cd0af32493735e2b69f",
     "bd8d62151719d79aa7bb0633dc4bacc7fe760cb5ba531b4ca892ebe8cf9ac84c",
     "69dc302c7268f4b8ba584f5f548f56cd80a3f2831379ece162a14496651de541",
@@ -4999,10 +4998,10 @@
     "b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c",
     "4ba18e54e15e3f2b188d6729ecf46e546bcaa5a6254865bd60620c325f6ce779",
     "dc133801dc5f7654ca3dd2b8b51bcc417b0a0e773a8790b96dcc9877b9866966",
-    "37b7c787d55b20ed8bc6f9474c312d1e77fcf272d9a82ff3ebb540d87b70c126"
+    "37b7c787d55b20ed8bc6f9474c312d1e77fcf272d9a82ff3ebb540d87b70c126",
+    "171338382bfeea8a9826616425c082d54a5b5af24b6287c3a635660f1f88dda2"
   ],
   "titles": [
-    "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
     "Woman’s body recovered in Trishuli four months after floods",
     "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
     "Evil Attractor States in LLMs",
@@ -5301,12 +5300,13 @@
     "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
     "My favourite moment of the year was the worst part of GTA 6",
     "Claude’s office suite is a logical step toward workplace slopification",
-    "A guide to Congress’ big plans for Big Tech"
+    "A guide to Congress’ big plans for Big Tech",
+    "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’"
   ],
   "daily": {
     "2026-12-29": {
       "entertainment": 12,
-      "music": 10,
+      "music": 11,
       "gaming": 12,
       "nepal": 12,
       "tech": 5,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 118
+    "calls": 119
   }
 }
