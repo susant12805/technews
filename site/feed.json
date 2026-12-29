@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T11:15:37.210590+00:00",
+  "updated": "2026-12-29T11:40:34.979111+00:00",
   "posts": [
+    {
+      "id": "696ad47df451b270c123af883c6498ae416707f887fd95120df9b90593b001e9",
+      "created_at": "2026-12-29T11:40:34.979111+00:00",
+      "category": "business",
+      "headline": "Poundstretcher Faces Administration Amid Efforts to Find Owner",
+      "summary": "Discount retailer Poundstretcher is on the brink of administration, according to BBC News. The firm currently has 10 business days of breathing room from its creditors while efforts to find a new owner continue.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=696ad47df451b270c123af883c6498ae416707f887fd95120df9b90593b001e9",
+      "headline_ne": "नयाँ मालिकको खोजी भइरहेका बेला पाउन्डस्ट्रेटा पनि संकटमा",
+      "summary_ne": "बिबिसी न्युजका अनुसार डिस्काउन्ट खुद्रा বিক्रेता पाउन्डस्ट्रेटा संकटको नजिक पुगेको छ। नयाँ मालिक फेला पार्ने प्रयास जारी रहँदा फर्मले हाल आफ्ना ऋणदाताहरूबाट १० दिनको समय पाएको छ।",
+      "source_title": "Discounter retailer Poundstretcher on brink of administration",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1",
       "created_at": "2026-12-29T11:15:37.210590+00:00",
@@ -2430,22 +2446,6 @@
       "hot": false,
       "headline_ne": "स्यामुएल एल ज्याक्सनको आर-रेटेड १०५ मिनेटको यो विपत्तिप्रधान चलचित्र अब आधिकारिक रूपमा निःशुल्क हेर्न पाइने",
       "summary_ne": "प्लूटो टिभीमा हाल निःशुल्क उपलब्ध, 'स्नेक्स अन ए प्लेन' स्यामुएल एल ज्याक्सनको उत्कृष्ट अभिनयका कारण अझै पनि एक रमाइलो र अचम्मको विपत्तिप्रधान चलचित्रको रूपमा रहेको छ।"
-    },
-    {
-      "id": "4222c79ec18ca22de43887218e82308a12ddcfb767c8267a319b7c536ecefdf7",
-      "created_at": "2026-12-28T02:40:34.028060+00:00",
-      "category": "nepal",
-      "headline": "NRB announces foreign currency exchange rates for Monday",
-      "summary": "KATHMANDU: Nepal Rastra Bank (NRB) has announced the foreign currency exchange rates for Monday. According to the central bank, the buying rate for one US dollar has been fixed at Rs 148.40 and the selling rate at Rs 149.00. The buying rate for one European euro stands at Rs…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/28/581226/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2022/07/dollar-1536x1004-1-640x360.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4222c79ec18ca22de43887218e82308a12ddcfb767c8267a319b7c536ecefdf7",
-      "source_title": "NRB announces foreign currency exchange rates for Monday",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "नेपाल राष्ट्र बैंकले सोमबारका लागि विदेशी मुद्राको विनिमय दर सार्वजनिक गर्‍यो",
-      "summary_ne": "काठमाडौँ: नेपाल राष्ट्र बैंक (NRB) ले सोमबारका लागि विदेशी मुद्राको विनिमय दर सार्वजनिक गरेको छ। केन्द्रीय बैंकका अनुसार एक अमेरिकी डलरको खरिद दर १४८.४० रुपैयाँ र बिक्री दर १४९.०० रुपैयाँ तोकिएको छ। एक युरोको खरिद दर..."
     }
   ]
 }
