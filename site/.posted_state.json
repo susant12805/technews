@@ -1,9 +1,5 @@
 {
   "seen": [
-    "c944ff05a74c6f4bf6222df5cd9759c12ef88f9ee030038f7caf82809c76f5ce",
-    "c3f4e56d75e6ab8948a5cac0f169be65eb14d1f0fbad9d7b468e0d50007f7a07",
-    "eedcf95eef83ed90c1db7e7d5adeb3531f36dd6bec810e554a7a9b1aa7552fe0",
-    "c2523be54e5eed8706c7cd8d220daf8c7e3ea47fc3fe70bf250d15bb5fcb271d",
     "f2944333fc3d4fb90aaba1a22b581afca2c6f38c53f450ac794b6571dacb6003",
     "624b23a927cc9374a082fb33be75dcb3764f8a4ae81f510bf8aedc374d335209",
     "5bbdcb7ea144f6eb640910568f6ca7a1fe00249199bb5bf0ecf7ee47e84573cf",
@@ -4999,13 +4995,13 @@
     "e096cd07e347b109469b6ef1948fe0bdb9f7e94215f0863b11bc810329695b57",
     "f02d0f6becc04b12980de62765628bd880e910a9eaf10cc55518492df3efed32",
     "35306329021d606356fabfcdcc10636ab0b7218cd06533e775bba83bbdd9a5a5",
-    "fd497eff2ae686b5a9bfed0eab695339f9bf17149b9da8d4bb190bb70b489146"
+    "fd497eff2ae686b5a9bfed0eab695339f9bf17149b9da8d4bb190bb70b489146",
+    "9bbcd9039e9c59ffb175e6e5e5c739a75e673a1bb2f82a04f88f60fce008b208",
+    "7aaf35ac55a160e6ef2bdf5dad36ab9a52aba4d1ac6eb2d6f1cc81efbe0937d2",
+    "468f45bf631930e4a7d72e3cc6c6c1a1ae090d0ee82f1e73e21ec64f8957c75f",
+    "7dace06dd545d36b5f750d9358891b803ba81de462b6ea5ccd9fc8cec22c9caa"
   ],
   "titles": [
-    "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
-    "Minister for Communications Dr Timilsina visits Postal and Telecom Offices in Jumla",
-    "Harry Potter the TV Show Is a Poison Pill of Nostalgia",
-    "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
     "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
     "Minister Dr Timilsina directs to immediately address telecom-related problems",
     "Gary Larson's 10 Greatest Far Side Comics, Ranked",
@@ -5301,18 +5297,22 @@
     "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
     "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
     "CIAA files corruption case against six individuals over Udayapur Cement machinery procurement",
-    "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley"
+    "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley",
+    "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands",
+    "Govt to fix inflation-driving structures: Minister Wagle",
+    "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
+    "Billboard’s Music Industry Events Calendar"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 2,
-      "music": 2,
-      "gaming": 2,
-      "nepal": 2
+      "entertainment": 3,
+      "music": 3,
+      "gaming": 3,
+      "nepal": 3
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 20
+    "calls": 21
   }
 }
