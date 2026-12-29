@@ -1,9 +1,5 @@
 {
   "seen": [
-    "ef2f0eeb98dd3b199e832999a6b0260a2b25ff5ea2ac2dee5b4e2c6b6af67020",
-    "1adf1bb5cb01b5606e459d37560e386e927548bbd735de37ab4e1cb57490ac5e",
-    "870a275cc927dc8841dc5db514863f8bd43c59a0580fc1675b40fb8346d2994f",
-    "df4d3142799ca707dbb2016d766f84aa595ecd81b0b1dd63412e71e03d35991d",
     "2e64f284ff60430b3c4404d172d396724329b0297bf8a8431a7c09b0ab25b512",
     "8723e0815a91877e220d1e5feff919fa23cead472bf237f741fc94dd5fa0271a",
     "394475ebb23c8637e4f02fd4e6fceb3a88f4e066f93eabff1029539d0aaf8934",
@@ -4999,13 +4995,13 @@
     "03065ba63c12c47010362b50ce2737aa7e854f8a5cfac31b0bbdff22a6e8ecb7",
     "060936728e4e6983f3fcb58203c622a5b703867321c29ad9a19592f0adb6b72c",
     "49f9e3791135b5ac546698da977b3fe0ebf8fa4c5eb9ac5150fb5bd1905bae80",
-    "b632104c08e37fb8886a90dfdb5ac78d5f8fb8501393f1a2333e6f823ebe4987"
+    "b632104c08e37fb8886a90dfdb5ac78d5f8fb8501393f1a2333e6f823ebe4987",
+    "31a222736e1fc6c05cbf44d63bee509e898340932143ef4d20e2e8db16a9a980",
+    "e2ad354140707fb95653d23443ed40e117bf277a22f970cd20407d20b9417b58",
+    "d9412aa8f25a6277543ecb3a2d48f1abe4d91cfcdbad1e9b2c72cfd9a882303b",
+    "e2ac26c80ce838f61b05b130aa076e5547effb2c6aebf7ca7bbed4b43ca842d3"
   ],
   "titles": [
-    "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
-    "Will work to uphold nation's image, Home Minister says",
-    "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
     "Study finds AI chatbots abandon safe medical advice when users push back",
     "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
     "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
@@ -5301,14 +5297,18 @@
     "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
     "Central Zoo to become a national benchmark: Minister Chaudhary",
     "Travis Barker Wishes Daughter Alabama a Happy 21st Bday: ‘I’m So Lucky I Get to Be Your Dad’",
-    "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel"
+    "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+    "Diddy’s Prison Release Date Moves Up to First Week of 2028",
+    "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
+    "Farmers encouraged to sell paddy by getting good support price",
+    "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 17,
-      "music": 17,
-      "gaming": 17,
-      "nepal": 17,
+      "entertainment": 18,
+      "music": 18,
+      "gaming": 18,
+      "nepal": 18,
       "tech": 9,
       "science": 4,
       "business": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 170
+    "calls": 171
   }
 }
