@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T11:40:34.979111+00:00",
+  "updated": "2026-12-29T12:00:43.764749+00:00",
   "posts": [
+    {
+      "id": "20430afa41440434da76ddb0e9343fd8a3fcb06a71c882bc6273c1a3bd6c36e0",
+      "created_at": "2026-12-29T12:00:43.764749+00:00",
+      "category": "science",
+      "headline": "First in-body CRISPR treatment expected to be approved soon",
+      "summary": "Gene-editing cells directly inside the body is expected to receive approval soon. This approach will allow a wider range of conditions to be treated simply and affordably.",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2604176-the-first-in-body-crispr-treatment-is-expected-to-be-approved-soon/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324209806.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=20430afa41440434da76ddb0e9343fd8a3fcb06a71c882bc6273c1a3bd6c36e0",
+      "headline_ne": "शरीरभित्रै गर्ने पहिलो CRISPR उपचार चाँडै अनुमोदन हुने अपेक्षा",
+      "summary_ne": "शरीरभित्रै कोषहरूको जिन सम्पादन (जिन-एडिटिङ) गर्ने प्रविधि छिट्टै अनुमोदन हुने अपेक्षा गरिएको छ। यस विधिबाट तुलनात्मक रूपमा सरल र सुलभ तरिकाले धेरै प्रकारका स्वास्थ्य अवस्थाको उपचार गर्न सकिनेछ।",
+      "source_title": "The first in-body CRISPR treatment is expected to be approved soon",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "696ad47df451b270c123af883c6498ae416707f887fd95120df9b90593b001e9",
       "created_at": "2026-12-29T11:40:34.979111+00:00",
@@ -2430,22 +2446,6 @@
       "source_title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "d2d613b7bdc53b1a3d2be9faed3a331394f2e3a096fbba093c00192051b4f0de",
-      "created_at": "2026-12-28T02:40:34.031100+00:00",
-      "category": "gaming",
-      "headline": "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
-      "summary": "Now free on Pluto TV, Snakes on a Plane remains a gloriously absurd disaster movie thanks to Samuel L. Jackson’s creative conviction.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/snakes-on-a-plane-20th-anniversary-pluto-tv-free-streaming/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/snakes-on-a-plane.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d2d613b7bdc53b1a3d2be9faed3a331394f2e3a096fbba093c00192051b4f0de",
-      "source_title": "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "स्यामुएल एल ज्याक्सनको आर-रेटेड १०५ मिनेटको यो विपत्तिप्रधान चलचित्र अब आधिकारिक रूपमा निःशुल्क हेर्न पाइने",
-      "summary_ne": "प्लूटो टिभीमा हाल निःशुल्क उपलब्ध, 'स्नेक्स अन ए प्लेन' स्यामुएल एल ज्याक्सनको उत्कृष्ट अभिनयका कारण अझै पनि एक रमाइलो र अचम्मको विपत्तिप्रधान चलचित्रको रूपमा रहेको छ।"
     }
   ]
 }

@@ -1,7 +1,5 @@
 {
   "seen": [
-    "aaa9305c4bc781e42ff3f3e850adad012d22aae48aae6be1eaac6b97bb374d29",
-    "de14440b1980d61c3df03cd5c5219ca613a1564679e310fbbe89c1f41ec8124a",
     "b511336c7ae372820ab5cd6ddf3ebd85fba683004b20245e53e395ad6c47e3df",
     "2710cc8e4a700f3788676ab955073ab49ed5d468bf212fc8c866f290b0de95d7",
     "093ee8ac2d5cda0da1f3a95428bcd2233038957687119e18cb22626aa7a33766",
@@ -4999,10 +4997,11 @@
     "269c5c2a3478702ac73c878686e1ffec4356a7146717a01a507de366e56d6bae",
     "696ad47df451b270c123af883c6498ae416707f887fd95120df9b90593b001e9",
     "5f564af77ac5a22e787a801c770a55409ff961ebbca2ae2dea13509fbecb41dd",
-    "5bbedd7247b96f14705f4dcfd4a5fa59c11cd562e560b2c36fe0bd5628b3231c"
+    "5bbedd7247b96f14705f4dcfd4a5fa59c11cd562e560b2c36fe0bd5628b3231c",
+    "b0a03eb6cb41adb4d637691500113baf84f7043648f163ca866b733dfc3422af",
+    "20430afa41440434da76ddb0e9343fd8a3fcb06a71c882bc6273c1a3bd6c36e0"
   ],
   "titles": [
-    "Senior citizens are a source of inspiration: Vice President Yadav",
     "Lego Racers Receives Brand New Tracks Nearly 30 Years After Release",
     "Chinese Cultural Centre holds photo exhibition in Kathmandu",
     "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
@@ -5301,7 +5300,8 @@
     "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
     "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
     "Anthropic removes Claude feature that silently scanned your devices",
-    "Discounter retailer Poundstretcher on brink of administration"
+    "Discounter retailer Poundstretcher on brink of administration",
+    "The first in-body CRISPR treatment is expected to be approved soon"
   ],
   "daily": {
     "2026-12-29": {
@@ -5310,12 +5310,12 @@
       "gaming": 11,
       "nepal": 11,
       "tech": 3,
-      "science": 1,
+      "science": 2,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 108
+    "calls": 109
   }
 }
