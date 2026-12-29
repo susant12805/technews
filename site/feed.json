@@ -45,7 +45,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=e2ad354140707fb95653d23443ed40e117bf277a22f970cd20407d20b9417b58",
       "source_title": "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "‘स्काइर-म्यान: ब्रान्ड न्यु डे’ को नेटफ्लिक्स एक्सटेन्डेड कटलाई दर्शकबाट मिश्रित प्रतिक्रिया",
+      "summary_ne": "‘स्काइर-म्यान: ब्रान्ड न्यु डे’ को एक्सटेन्डेड कट आज नेटफ्लिक्समा रिलिज भएको छ र यसलाई दर्शकबाट मिश्रित प्रतिक्रिया प्राप्त भएको छ।"
     },
     {
       "id": "31a222736e1fc6c05cbf44d63bee509e898340932143ef4d20e2e8db16a9a980",
@@ -77,8 +79,9 @@
       "headline_ne": "हाइड्रोमा soaked स्पन्जको मद्दतले १३ मिटर तल खसाउँदा पनि अण्डा सुरक्षित",
       "summary_ne": "हाइड्रोमा भिजाइएको स्पन्जको प्रयोग गर्दा १३ मिटरको उचाइबाट खसाइएको अण्डा ६ मध्ये ५ पटक पहेँलो भागसहित सुरक्षित रह्यो।",
       "source_title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-29T19:50:29.685847+00:00"
     },
     {
       "id": "6f91a2ca4a4e12076833d427848384ac15a28d88f629e27dc3596db5faa5f7c3",
