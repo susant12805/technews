@@ -1,9 +1,5 @@
 {
   "seen": [
-    "850204c7f1439894e47d9098a29f3aaf7547f80fbbf5d04f93861d8680644e81",
-    "3c67c1b3069186be20c2d42be5ffff61b3a92f404655a34b97fccb77b8ee563d",
-    "8daffbfec861922eaf2de90b0263a1b3db84d991cb6b77a6ca77768010cfa977",
-    "94d795464459a2bf6dc6a73ddb567882f75c218456589f66716289b5f9a82e92",
     "20c6a17d423e5e3121d350ae16de1f4240ede5316e87ef4996bcb708ba97361c",
     "02adbc6a7bbb8b9bd8aa30e72f2bc5e7ba1f5f832c603e23f738921715f77d07",
     "5626bb3a7fbedce6ba2d17947818bb74d6edce65686c8cf53d697e7cba790386",
@@ -4999,13 +4995,13 @@
     "9f852b36ada3df03d5c7ae37c39e5fd3b2665ff32966028842d1606e58a9c849",
     "3d733a27b31cfd78b11f4cda0d9bcbb6245983f5eaa9b32d5d9cb90c716ed057",
     "f5571ff771a5bea249f2b08c4409222fdfe912868e682b0ccccdf09dab3dafca",
-    "78ba087d65f6d475a62bef388424370a266c8fb694916e5f6149503d1b6eef30"
+    "78ba087d65f6d475a62bef388424370a266c8fb694916e5f6149503d1b6eef30",
+    "7e826de4a48346f274c5b5d04e7d33c7d391cb414d75f6b569c227318fd00f4f",
+    "b18d34891959fd2014d3063c9ad417fbd887a9fc26c55b4d7a7630767ea9e7d2",
+    "95ba247340cf48dc5e6a82923cc910695defff6f957b3c1eef8e11290713b7de",
+    "cd491adbda9c3df49235087c3bdee34f531356527ae23cccd1b9bd403794d333"
   ],
   "titles": [
-    "Strictly Come Dancing crowns its Christmas champions",
-    "Pokhara Street Festival to welcome New Year 2027, targets 500,000 visitors",
-    "Disney Plus just gave Marvel fans the best Christmas present: a break",
-    "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
     "Thamel witnesses surge in tourist arrivals ahead of Christmas and New Year 2027",
     "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
     "China warns of global economic chaos over US chip law",
@@ -5301,18 +5297,22 @@
     "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
     "Economic Digest: A Snapshot of Nepal’s Business News",
     "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
-    "The 17 Biggest Video Game Disappointments Of 2026"
+    "The 17 Biggest Video Game Disappointments Of 2026",
+    "Jeff Deutchman Exiting President Post At Neon",
+    "Prof Nanda Bahadur Singh questioned over Rs 5 crore bribery allegation",
+    "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
+    "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 4,
-      "music": 4,
-      "gaming": 4,
-      "nepal": 4
+      "entertainment": 5,
+      "music": 5,
+      "gaming": 5,
+      "nepal": 5
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 40
+    "calls": 41
   }
 }
