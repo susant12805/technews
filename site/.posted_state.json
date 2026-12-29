@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7095ea031401b6b7a17996a21cd492f7465e76b2da82b25a7e492ec3f3f913e9",
     "678c3b05650357393335be4b11bb8d5293fb7ad95aac28bc94e5fa97bab72d04",
     "7619d599d1206f6f34848c128ee4dd4d59a2a16e5d70331feae4f6ea957d6b8a",
     "cb96362715e2b4dc9b9c788cf0e66aad51a5c9fd67da36b9e607492f9bf74adb",
@@ -4999,10 +4998,10 @@
     "07c87aabfa518f21a58695080da520f251d8125c1de970a5a121dd306e3df448",
     "76fbcbf4cf1c5f4deafa709202be12972ba5c98e8f43d074a9597300b82ed363",
     "34c80de33b28f005faf3ff3ae309daa95c25a404ef200a4300f0d9280c3e2f1b",
-    "8e420f57325c0c1d5a62c3684ee442d9c54d9a776c29c6862ecf2ba0cf5cc29c"
+    "8e420f57325c0c1d5a62c3684ee442d9c54d9a776c29c6862ecf2ba0cf5cc29c",
+    "e348331de84c7c6683270b0402273539000ded96f1c4a2f2fd1a8ffd21bb5c06"
   ],
   "titles": [
-    "Christopher Nolan's 2014 Modern Sci-Fi Classic Is Getting an Unexpected New Release",
     "Police arrest 41 Chinese and Malaysian nationals over suspected online fraud",
     "2026 was the year AI pace-quitting became a thing",
     "A look back at the European unicorns of 2026",
@@ -5301,18 +5300,20 @@
     "Nepal expresses concern over US attack on Cuba",
     "THR’s Most Anticipated Books of 2027",
     "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
-    "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba"
+    "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba",
+    "Removing a fraud prevention test from Claude"
   ],
   "daily": {
     "2026-12-29": {
       "entertainment": 6,
       "music": 6,
       "gaming": 6,
-      "nepal": 6
+      "nepal": 6,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 51
+    "calls": 52
   }
 }
