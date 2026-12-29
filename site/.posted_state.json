@@ -1,10 +1,5 @@
 {
   "seen": [
-    "5bbdcb7ea144f6eb640910568f6ca7a1fe00249199bb5bf0ecf7ee47e84573cf",
-    "9f86fc52524b41673c5b75f52c8b5b96fb557990ed95d7db9a8dece20401f34e",
-    "594a1337e5787c3511109631a66ac60e9255a821f83d318916dc0f87591c6664",
-    "e53d4842b47eccb17447ea6014eda2cac39ac790d26b57a9df9f8fc12d75c7cd",
-    "c915c2b80f855f0796f6947d1c10d4e2d23005e23c2edadb0b53b0c5b90c3c5d",
     "29b07a9029c8bee2437857273f77a47ee40b41b05ba602462011690b719fc704",
     "850204c7f1439894e47d9098a29f3aaf7547f80fbbf5d04f93861d8680644e81",
     "3c67c1b3069186be20c2d42be5ffff61b3a92f404655a34b97fccb77b8ee563d",
@@ -4999,13 +4994,14 @@
     "468f45bf631930e4a7d72e3cc6c6c1a1ae090d0ee82f1e73e21ec64f8957c75f",
     "7dace06dd545d36b5f750d9358891b803ba81de462b6ea5ccd9fc8cec22c9caa",
     "79aab32570dac3a930ef1a1c975b6f74dd4d3e681885d812d3328ed1472926fd",
-    "0c107aae24c009364a37aa12bb7686fd00b94dd4014b632be6c86e9bfcb3535f"
+    "0c107aae24c009364a37aa12bb7686fd00b94dd4014b632be6c86e9bfcb3535f",
+    "58dbb804969a190e6cd7d2ea89e92de450c85a22e249d152f9ce929d61b94a92",
+    "046d291c9d13e69d8ed4845c0ff57a6c8e93d9658566eb484d26c3db98fe357f",
+    "9f852b36ada3df03d5c7ae37c39e5fd3b2665ff32966028842d1606e58a9c849",
+    "3d733a27b31cfd78b11f4cda0d9bcbb6245983f5eaa9b32d5d9cb90c716ed057",
+    "f5571ff771a5bea249f2b08c4409222fdfe912868e682b0ccccdf09dab3dafca"
   ],
   "titles": [
-    "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
-    "Minister Dr Timilsina directs to immediately address telecom-related problems",
-    "Gary Larson's 10 Greatest Far Side Comics, Ranked",
-    "Even 2026's Gentlest Video Game Had to Kill Its Darlings",
     "Strictly Come Dancing crowns its Christmas champions",
     "Pokhara Street Festival to welcome New Year 2027, targets 500,000 visitors",
     "Disney Plus just gave Marvel fans the best Christmas present: a break",
@@ -5301,18 +5297,22 @@
     "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands",
     "Govt to fix inflation-driving structures: Minister Wagle",
     "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
-    "Billboard’s Music Industry Events Calendar"
+    "Billboard’s Music Industry Events Calendar",
+    "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
+    "Economic Digest: A Snapshot of Nepal’s Business News",
+    "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
+    "The 17 Biggest Video Game Disappointments Of 2026"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 3,
-      "music": 3,
-      "gaming": 3,
-      "nepal": 3
+      "entertainment": 4,
+      "music": 4,
+      "gaming": 4,
+      "nepal": 4
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 30
+    "calls": 31
   }
 }
