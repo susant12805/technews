@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e5b7151e1ebd532bd8d527ec92f291162a07331e5f7268aab9baa35ab4000a9a",
     "1221c35482b8902bd32484e71be671a561d2668ff33a949151cbd809def51aab",
     "627cd109dae21bf73ab383f8ae5bc4478567775f0b070f1b0dc75d7ff05850d6",
     "ae0439fdc4cf50648c174fea981b03a82c17360fe17002964b714d51266f3a29",
@@ -4999,10 +4998,10 @@
     "c4a5e875fbea48e0e5d30fb7da3bfce5850fe2bfe318e1b8ead970c462841a42",
     "d58a433ec8e42486e0e5743faecdff9d8470ffaf6c63db21a1d2574358497e74",
     "98c9d4ce3fa22a0a5d55819988cf40d648ac469e5f97f0920797299f3e36cf32",
-    "9029bbdd3760f7fef05a30e1eb93b9fa8432ae4b44833ef3309f03f1e5bda6c2"
+    "9029bbdd3760f7fef05a30e1eb93b9fa8432ae4b44833ef3309f03f1e5bda6c2",
+    "8758e8229bf4c110655af97c96793f65d1c39ec061badfd75909e4655d21947f"
   ],
   "titles": [
-    "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
     "One killed in tiger attack in Kanchanpur",
     "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
     "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
@@ -5301,12 +5300,13 @@
     "Hold Onto Your Buttpants, Final Fantasy Tactics: Ivalice Chronicles Is Getting New Content In 2027",
     "Zac Brown y Kendra Scott se separan tras siete meses de matrimonio",
     "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
-    "AI will get cheaper to use, and pricier to build, in 2027"
+    "AI will get cheaper to use, and pricier to build, in 2027",
+    "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]"
   ],
   "daily": {
     "2026-12-29": {
       "entertainment": 15,
-      "music": 14,
+      "music": 15,
       "gaming": 15,
       "nepal": 15,
       "tech": 8,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 141
+    "calls": 142
   }
 }
