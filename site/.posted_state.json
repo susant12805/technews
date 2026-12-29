@@ -1,7 +1,5 @@
 {
   "seen": [
-    "72446c82d0dc4808901f5ea1cffefe41949eb8c6383c91491bce23df8824f8f3",
-    "14c8af52ee51891c6a9b39f17479a849eecdff0ca518055d6a59883b3e19ad35",
     "372ed3155ea723c852f18dec2d9ca3e322573bd3654b0479fcacc203a74cc725",
     "b53a605fcf82ca8b10e2e53cd67bc6ffbd940d4c92bb451dabf0031ecaa27f41",
     "e12deed1463a1628ce44036094d6cb04e22567b28f31c9e9d234b090e8d632f9",
@@ -4999,7 +4997,9 @@
     "d10c88ee1143e7cb2450b166b3f981bd56cc35b64cf38907115dc66f2698f263",
     "b0bb2b9bdbe28577edc4324da37501ec625c9fe8878ec7e7d2cf1205c394ddfb",
     "8a2f9e2fb28534863ffc4e61fe211aac4579e50c68e9500c9d078c3cbbdfb67b",
-    "c23602e5282de5ae8a2cc97c04a48bf6cdc18ba69794a124527836a9eba7f2bc"
+    "c23602e5282de5ae8a2cc97c04a48bf6cdc18ba69794a124527836a9eba7f2bc",
+    "124e652b244193b556280726c0681efb83f3178c0a66c6c586ede6745a67cff6",
+    "40ca5041fcdd22aeb1fc9d4a6cdb0abc4909d8507a19794b8c2758eeaf103831"
   ],
   "titles": [
     "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 189
+    "calls": 190
   }
 }
