@@ -1,6 +1,5 @@
 {
   "seen": [
-    "5c1a4cbdcdaf40e5b76cafd7287bba41ac74461b4d7c455b93fbc470295504ae",
     "f8cc592c4cc2c1b48423d90bcf5f80c852be8485b60cc3454c3b38ce13e9797b",
     "2c3e4a0c2dc1960c38bd9fc55066f37b30e733347c49e0f90fd0bd52c93c5f07",
     "157522e8de9b10b3b1234a4ad77ed2a9415e4180dc14b0d3405514bcd1c5e861",
@@ -4999,7 +4998,8 @@
     "413a06fd16cd2f164c1a79315625707f434c03a69bc355c24b570feeb132f757",
     "75f7a162b08dba10503d4775ff29ab6dc1484ce09d28b469c4764e8be0710e07",
     "05ab5f28bdf63e6b688f0e7a8bbfbb9fbdb791cf98f646ba31f70978a7ccc855",
-    "6715b961d45601c3f2d23bb7e24ad9e5fcb540fbcafe60f6148570daca531acf"
+    "6715b961d45601c3f2d23bb7e24ad9e5fcb540fbcafe60f6148570daca531acf",
+    "edb3ba0367168ac6864de5f37605de029c1dcd9b2ebea2db6efe10dad8dfb57c"
   ],
   "titles": [
     "The 25 Best Switch 2 Games",
@@ -5314,6 +5314,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 71
+    "calls": 72
   }
 }
