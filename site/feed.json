@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T19:25:34.397979+00:00",
+  "updated": "2026-12-29T19:55:34.131720+00:00",
   "posts": [
+    {
+      "id": "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
+      "created_at": "2026-12-29T19:55:34.131720+00:00",
+      "category": "tech",
+      "headline": "Critique Article Targets Anthropic's Business Practices",
+      "summary": "An online article published by Osano criticizes artificial intelligence company Anthropic, labeling its practices as harmful. The piece has generated discussion on the Hacker News platform.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://osano.ai/words/anthropic-is-evil",
+      "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
+      "headline_ne": "सलोचनात्मक लेखले एन्थ्रोपिकको व्यावसायिक अभ्यासहरूलाई निशाना बनायो",
+      "summary_ne": "ओसानोद्वारा प्रकाशित एक अनलाइन लेखले कृत्रिम बौद्धिकता कम्पनी एन्थ्रोपिकको आलोचना गरेको छ र यसका अभ्यासहरूलाई हानिकारक भनेको छ। यस लेखले ह्याकर न्युज प्लेटफर्ममा छलफल जन्माएको छ।",
+      "source_title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-29T19:55:34.131720+00:00"
+    },
     {
       "id": "e2ac26c80ce838f61b05b130aa076e5547effb2c6aebf7ca7bbed4b43ca842d3",
       "created_at": "2026-12-29T19:25:34.397979+00:00",
@@ -2428,22 +2445,6 @@
       "hot": false,
       "headline_ne": "ओस्कारको संगीत विधामा छन् कडा नियम: यस्तो छ २०२७ को दौडमा यसको प्रभाव",
       "summary_ne": "यदि 'रनवे' ले जित्यो भने सातजना गीतकारले एउटै ओस्कार साझा गर्नुपर्नेछ। हुनसक्छ उनीहरूले 'गोल्डेन' टिमलाई सोध्न सक्छन् कि यो कसरी काम गरिरहेको छ।"
-    },
-    {
-      "id": "e40e5aae8d10bd5b50b5fd1b43c546f776b813f6a379f60906241fd7040b5080",
-      "created_at": "2026-12-28T13:25:29.898562+00:00",
-      "category": "entertainment",
-      "headline": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia…",
-      "summary": "Malaysian actor Lee Sinje and Taiwan’s Caitlin Fang are playing a mother and her child in “The Daughter,” a Chinese-language body horror film that is now in production in Perak, Malaysia. It is the first feature from writer-director Guan Tian. The two actors, both winners at…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-Daughter.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e40e5aae8d10bd5b50b5fd1b43c546f776b813f6a379f60906241fd7040b5080",
-      "source_title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘द साइ’ की स्टार ली सिनजे र ‘अमेरिकन गर्ल’ की अभिनेत्री क्याटलिन फ्यांग बडी हрорर फिल्म ‘द डटर’ मा सहकार्य गर्दै, मलेसियामा सुटिङ हुँदै",
-      "summary_ne": "मलेसियाली अभिनेत्री ली सिनजे र ताइवानकी क्याटलिन फ्यांगले चिनियाँ भाषाको बडी हрорर फिल्म ‘द डटर’ मा आमा र छोरीको भूमिका निर्वाह गर्दैछन्, जसको अहिले मलेसियाको पेराकमा निर्माण भइरहेको छ। लेखक तथा निर्देशक गुआन टियानको यो पहिलो फिचर फिल्म हो। यी दुवै अभिनेता..."
     }
   ]
 }
