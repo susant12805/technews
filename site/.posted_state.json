@@ -1,6 +1,5 @@
 {
   "seen": [
-    "1ef23561dbaa911e09ecd213fa128c13274118f57a26abf662b5043645f71054",
     "d5e882c2e37f5f7bf0de1d78c49ce7bf4c85c0eea7fff0e12a13d69c481db0ec",
     "ef2f0eeb98dd3b199e832999a6b0260a2b25ff5ea2ac2dee5b4e2c6b6af67020",
     "1adf1bb5cb01b5606e459d37560e386e927548bbd735de37ab4e1cb57490ac5e",
@@ -4999,7 +4998,8 @@
     "c72f9d0df8ea6cc2ebbc65c94ef4b40d83fedb60354e0990caee2c4bdc5a514c",
     "ddf3415b2b7ff2f035cb27965438639bebdc06e8b3e0e58101bcfba39c8e7b92",
     "03065ba63c12c47010362b50ce2737aa7e854f8a5cfac31b0bbdff22a6e8ecb7",
-    "060936728e4e6983f3fcb58203c622a5b703867321c29ad9a19592f0adb6b72c"
+    "060936728e4e6983f3fcb58203c622a5b703867321c29ad9a19592f0adb6b72c",
+    "49f9e3791135b5ac546698da977b3fe0ebf8fa4c5eb9ac5150fb5bd1905bae80"
   ],
   "titles": [
     "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 168
+    "calls": 169
   }
 }
