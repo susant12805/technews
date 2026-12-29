@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ac630c6d0abfb72bdb91365541e87b61532159be5c7ea3fcf958f6817a1348c7",
     "d07aeae4385936143b166a7d75278e8f72bf59ae9a4dda6670993b93bd93af60",
     "af81c32a719d7f803e58b07e5cc5e2d655d80267b92499466bbe3816e8d56448",
     "2bd0dd0e30b9f55b96b0830bd4eac2214dd70e54188e9f9f87b4ecd2f8007211",
@@ -4999,10 +4998,10 @@
     "b1a42402c096fa9276982e11fffd401338e6f2448db5abd3115e6205f7fcc49a",
     "327f8542865cc5dc8dfc2f7b247cfd8283853765cb99a6412926975ec4c79b45",
     "35a44c8553b9eec0890745ea84372b8ee40020939bda1fd0c5586984c8669f8a",
-    "a78e868fd8e189fb5412f0230b64e7405d9160b20ae4f8c52cfd7eb459d70616"
+    "a78e868fd8e189fb5412f0230b64e7405d9160b20ae4f8c52cfd7eb459d70616",
+    "4361b33eaeb854dab3fcedb65ed1574c29d3b50a2f0eebc478c61566ea498324"
   ],
   "titles": [
-    "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
     "6 Upcoming Steam Games to Wishlist After Christmas",
     "Tipper truck driver arrested for misbehaving with woman",
     "Jamie Lee Curtis Shares Holiday Message Inspired By Her Troubled Character on ‘The Bear’: “Try To Stay Clear Of The Chaos”",
@@ -5301,7 +5300,8 @@
     "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
     "Parliamentary committee’s tenure extended by one month",
     "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
-    "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’"
+    "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
+    "Intercepting cancer allows us to stop the disease before it even starts"
   ],
   "daily": {
     "2026-12-29": {
@@ -5309,7 +5309,8 @@
       "music": 10,
       "gaming": 10,
       "nepal": 10,
-      "tech": 2
+      "tech": 2,
+      "science": 1
     }
   },
   "llm": {
