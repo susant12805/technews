@@ -1,11 +1,5 @@
 {
   "seen": [
-    "5d174d44d374436f9067d0822d959b95af8537d3c1e0176b39dc6f9fafbf9e84",
-    "3c193a73d6ef0d927824213dd13104e0b300d8a74845dd59e196271aefea9889",
-    "b72e56dcc1981d2c2290b1ca635ca513894550087a6cc80fb065a826ec8a9968",
-    "105e100e97ed87df89c3776ebadcfdcd1216eea5e3b3d149b168078d9574d8cb",
-    "e5e8a830582bcebf7ed3653db3328ad4d992903bee09854b0f29dc6db3fde933",
-    "ac80027f6e43a31e01e906de54e7f673b41bf7ae4fbb126171900d13237c5697",
     "112b079c815ba6bede57bb8e4d864dd823bd751198a7165319c6b9421f5e8975",
     "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
     "cc280349f52849c2e21c2db60e9153c7e1eaf35f3c3430b13e15934f2c80543f",
@@ -4999,13 +4993,15 @@
     "19721ec26dd5804c75490a11c78ddc759519ca3dbcee052681b2684448bbfe28",
     "61cb26a3c5bd041122883c61147a03cd367438a2274651fdc814fa76426a7ae5",
     "265b24aa35d16422f33ffc223cc2676165dc3c084d772eb18bb8b158d913abdf",
-    "13c8a9c6d9b367a3ba70c8acb948c6d9d17a7daa059df7862f789833085c4098"
+    "13c8a9c6d9b367a3ba70c8acb948c6d9d17a7daa059df7862f789833085c4098",
+    "36c035845581f6f0ebfae455e85036cc193d89892cabd7f3b926c1ca00645b74",
+    "5ec192f20437f818e7526cb7b7f526d913f7e3a4e56b77cbb324da14574409d6",
+    "034281d67157b96865555eee17faf5aa2651a2124d01bcabe18a779058d9ae22",
+    "85d518926fcb7eb6f573f0c9cf9d4981acbcfd86e4dbe7087a3610bee20556cc",
+    "7f9fd95a02ef9ef37242e64784e98e72646a6a7993d27aa92968ca72dc791ed9",
+    "6f91a2ca4a4e12076833d427848384ac15a28d88f629e27dc3596db5faa5f7c3"
   ],
   "titles": [
-    "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
-    "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
-    "China Cancels Traveling Production of Hamilton",
-    "Using Opus 5.6? Check your projects/skills with another provider immediately",
     "Doja Cat Releases GIRLJUNK MIXTAPE Featuring Unreleased Material",
     "Frontier AI arrives in laptop-sized open models approximately 11 months later",
     "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
@@ -5301,14 +5297,18 @@
     "Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho",
     "NEPSE drops 19.98 points to close at 2,556",
     "An Interesting Detail From Avengers: Doomsday Is Only Explained In A Random Lego Video",
-    "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial"
+    "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial",
+    "‘Doomsday’ Has Robust Second Monday Of $21M+, Ahead Of ‘Spider-Man: Brand New Day’ – Box Office",
+    "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
+    "Central Zoo to become a national benchmark: Minister Chaudhary",
+    "Travis Barker Wishes Daughter Alabama a Happy 21st Bday: ‘I’m So Lucky I Get to Be Your Dad’"
   ],
   "daily": {
     "2026-12-29": {
-      "entertainment": 16,
-      "music": 16,
-      "gaming": 16,
-      "nepal": 16,
+      "entertainment": 17,
+      "music": 17,
+      "gaming": 17,
+      "nepal": 17,
       "tech": 9,
       "science": 3,
       "business": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 160
+    "calls": 161
   }
 }
