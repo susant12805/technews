@@ -1,8 +1,5 @@
 {
   "seen": [
-    "1221c35482b8902bd32484e71be671a561d2668ff33a949151cbd809def51aab",
-    "627cd109dae21bf73ab383f8ae5bc4478567775f0b070f1b0dc75d7ff05850d6",
-    "ae0439fdc4cf50648c174fea981b03a82c17360fe17002964b714d51266f3a29",
     "7135c0b46873f61fb46ec9ac8a3ca77e7688a1894af461416686d1e74358320b",
     "dbc7803a362370d6a00cd4c7a7bc38e7b8a3c5cf8729a442cb82a54125f641cd",
     "bbdc05adedc7448f176f8ce6ab46bdd7d30da6cce865d958f706b08926957d2c",
@@ -4999,11 +4996,12 @@
     "d58a433ec8e42486e0e5743faecdff9d8470ffaf6c63db21a1d2574358497e74",
     "98c9d4ce3fa22a0a5d55819988cf40d648ac469e5f97f0920797299f3e36cf32",
     "9029bbdd3760f7fef05a30e1eb93b9fa8432ae4b44833ef3309f03f1e5bda6c2",
-    "8758e8229bf4c110655af97c96793f65d1c39ec061badfd75909e4655d21947f"
+    "8758e8229bf4c110655af97c96793f65d1c39ec061badfd75909e4655d21947f",
+    "21022bb6a336fa501dc3e5e0e3c92305cb0fe9d395a8d9a5d7d11f775b7535df",
+    "21022bb6a336fa501dc3e5e0e3c92305cb0fe9d395a8d9a5d7d11f775b7535df",
+    "7fe297aeb7809d882a4590761cddef6b31c8891e07713af7ab8e052cfa7feebd"
   ],
   "titles": [
-    "One killed in tiger attack in Kanchanpur",
-    "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
     "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
     "Lost our home in Georgia to eminent domain for a data center",
     "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow",
@@ -5301,7 +5299,9 @@
     "Zac Brown y Kendra Scott se separan tras siete meses de matrimonio",
     "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
     "AI will get cheaper to use, and pricier to build, in 2027",
-    "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]"
+    "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]",
+    "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "The 18 top logistics and industrial startups from Disrupt Startup Battlefield"
   ],
   "daily": {
     "2026-12-29": {
@@ -5311,11 +5311,12 @@
       "nepal": 15,
       "tech": 8,
       "science": 3,
-      "business": 3
+      "business": 4,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-29",
-    "calls": 142
+    "calls": 143
   }
 }
