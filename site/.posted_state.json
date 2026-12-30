@@ -1,6 +1,5 @@
 {
   "seen": [
-    "498e9ced532af0e64b674bc760cc450e21b42bc1f7434356d14fdfed5a8c2140",
     "1da3d1e09a188309d31143f39dbd08f325777e0e34a09dc4b92f32bae1749f18",
     "86787385a7baabf16b52ca61ac28c18b9f02561fd6da223919b890ac82d4e5ed",
     "4f581df63b6590c3aa99038c6f186a0ff2ca584b6916758abbc5a3584edc805b",
@@ -4999,10 +4998,10 @@
     "919a40386388bc615350d154f10858c5a394450f30c0dc7e5b5dc6d73da4cf72",
     "70c1e2f068567e22d59a392bc8185a0e377d620e6e34bf8f2aa512d0abf2b5f3",
     "763979368563bb02d32621f326be022344b993045ba9ddac23a4ee4090d2888f",
-    "aff70e750b05b477af9e9997fb66902ff88973ee08b714c5ac42bd71056b7a8c"
+    "aff70e750b05b477af9e9997fb66902ff88973ee08b714c5ac42bd71056b7a8c",
+    "6786eb116754e9ca52901609f5672f87dfbe63d6770e639190483f13396e23b0"
   ],
   "titles": [
-    "Three Category A players fetch maximum Rs750,000 at Xtreme NFL auction",
     "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
     "Western low-pressure system to bring cloudy weather",
     "11 Ways Star Wars Proved It’s Far From Dead in 2026",
@@ -5301,18 +5300,20 @@
     "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
     "Charge sheet filed against 50 over alleged irregularities at DDC",
     "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
-    "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition"
+    "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
+    "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
   ],
   "daily": {
     "2026-12-30": {
       "gaming": 1,
       "nepal": 1,
       "entertainment": 1,
-      "music": 1
+      "music": 1,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 8
+    "calls": 10
   }
 }
