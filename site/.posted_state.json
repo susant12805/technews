@@ -1,10 +1,5 @@
 {
   "seen": [
-    "96faa508b0e30813b50f2c7436506d8fbc1cdd73d65af8588c8afd4f9b72ef60",
-    "68e169364fed64d1d81bce0bf9b1936a74e8d13bc98cb3485193ff69821daec6",
-    "7d0663516f01ef11ea53f552441966f26d0abea3087cf5de56c5d690dd1d2e97",
-    "e45331ebf5ba8cb9df68a3a0b200622f4bf3ce662e352db04943f14601b0158a",
-    "24f9350fcfdcd5e4ddbcad4c33cc60d147ece34ab787ba5748172d7269a2eaa4",
     "6109e116e6bd814477bd286b1c8c02cf84ecb58775390b62f83333e3683beeff",
     "00268788e0ef916bef5e9e14f7b7c310ccf470c78b2b50e2ad1b3b37b203564b",
     "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
@@ -4999,13 +4994,14 @@
     "8a2935d0c7574c2dccbb11891a4981331e1db555a873da08a1928fddda75202e",
     "34b2fb8a8e2601a927d9b7ae87ceb6d81b975938e9899acc1cccab606940bb94",
     "eafa85c713d15eed53ca00b554ebbc8f3e3a27c2f9db74adb7c90189765eb8d7",
-    "59acb723d8695c5fda03964a89ec30f366b4151a951527992e3033b20a316b27"
+    "59acb723d8695c5fda03964a89ec30f366b4151a951527992e3033b20a316b27",
+    "65fade8783bf38d6aa3f4cddc3d9eb8587032d785300e42c265e6154b59e3d74",
+    "8e06779a4d9ad2cc157ca37344e36e44c985ae64bcf50dbcaa60b8d8b3f5118c",
+    "78baf89d7b7974f420536e93c8d472b7d7d86f6c0b63c066b0fcf14f1f84f1f6",
+    "57f02eeb7e52c42e361987cb0ccc81a5037939e80531e4882f779f1ded20e2c9",
+    "0ca94dfbafed8c369bc0121a49665c5e0ac071a7047aeed3d661d5a459290ca5"
   ],
   "titles": [
-    "Greg Roberts, Drummer of Big Audio Dynamite and Dreadzone, Dead at 70",
-    "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
-    "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
-    "Pokhara tourism entrepreneurs urge home minister to address industry concerns",
     "Three killed in 19 road accidents across Kathmandu Valley",
     "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
     "Netflix Officially Confirms New Twilight Series for Two Seasons",
@@ -5301,19 +5297,23 @@
     "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
     "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software",
     "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
-    "US Embassy issues demonstration alert as protests loom in Kathmandu"
+    "US Embassy issues demonstration alert as protests loom in Kathmandu",
+    "Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist",
+    "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
+    "US defends Cuba strike amid condemnation from China and Russia at UN",
+    "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 2,
-      "nepal": 2,
-      "entertainment": 2,
-      "music": 2,
+      "gaming": 3,
+      "nepal": 3,
+      "entertainment": 3,
+      "music": 3,
       "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 20
+    "calls": 21
   }
 }
