@@ -1,6 +1,5 @@
 {
   "seen": [
-    "65e1e3f366edc65d917bb810567922c62ad00924dcbeb32a95933589de65ae57",
     "78d488d7377376eaa8e0212405e1bbb49352b0128101aa115df5ebb48769d08a",
     "18522b0b43c71411d381d6024a58ebf2d0b82737ee30f58261c45d5fe849bf88",
     "e4aa936c6f743ba45b8999ee9d1d88ac2f234af860820788a7eaa6470522e9a3",
@@ -4999,7 +4998,8 @@
     "edc48a1155e1ea4734f8aee21ae82c15f7ed8b7a0fb8821203ef3b4403b8e71d",
     "746d785579f9dcff22096d9dc8489c14a40d24d574ddb2d60ce6d8937802172b",
     "fefd681cce3979bfcde582f5426b8352e6868494b569fa6c02f5ca7a6c81dba5",
-    "2d1808c8c9bc5af146f8e319e3332082e25157e827f23df40ef52276d2f4e840"
+    "2d1808c8c9bc5af146f8e319e3332082e25157e827f23df40ef52276d2f4e840",
+    "3aac6cf0805cb4069430c5c35517772fd8dd5e48b385ac05b936841bcfe46e03"
   ],
   "titles": [
     "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 68
+    "calls": 69
   }
 }
