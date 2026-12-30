@@ -1,9 +1,5 @@
 {
   "seen": [
-    "e939e6e343ac415bcac2510df20f4759794452328cb109b6080614edb326bdc3",
-    "89e1613e66853261bbd690d67e9d7f3501df8a3c8f82be6ce2bea20619fc5910",
-    "a2a09232f232cfcfee8122e4f16040217e08051c8af573f71ed927dc705a4d94",
-    "e4ba2c6fb4fe75c124e54dacae943afb2d80f9d42514d70462348dda92067edd",
     "c7046932ea310732b2c4670cefefbe3ecaf38102edeca8db7bbd8a5217e33b67",
     "48bcd55778e85c64b2d97db21767ac7761ef712f045ad60279a6a517628b19dc",
     "eb2b0aa833650f72feab692cb9e68f39bb0ce28c541207794c468030a111ede3",
@@ -4999,12 +4995,13 @@
     "ecbd58b4b41f8106f99df10fe34686ffbab989d8822007d0b3381d8c0de1ac75",
     "322d886384b2f02169df2163e3db37b284116d76b47916b1fb34e0d9fe4ce200",
     "ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721",
-    "8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734"
+    "8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734",
+    "4296b5b2fafeb4900b755d2d9625c0420d7c853ff882a14dfd50e598d01237c7",
+    "e792ec1f6469bee7ed1957fd3d061f605d4b8f8fb8c312654569d5e1fc34a324",
+    "df8dc28d25aa032c0852d1033cea8ce8f5d427a625503e5d5d42935c49d47f31",
+    "0ba83895f38b1782160b34551b9d6e8aaecfd6eba1219fb02a7045eab6a6614b"
   ],
   "titles": [
-    "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-    "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-    "Home Minister Gurung receives update on security situation in Gandaki",
     "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
     "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
@@ -5301,13 +5298,16 @@
     "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off",
     "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
     "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-    "Google’s Gemini AI code breach is being investigated by the FBI"
+    "Google’s Gemini AI code breach is being investigated by the FBI",
+    "Nepali tiles receive Indian quality certification, opening export opportunities",
+    "The Dumbest Video Game Discourses of 2026",
+    "Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 13,
-      "nepal": 13,
-      "entertainment": 13,
+      "gaming": 14,
+      "nepal": 14,
+      "entertainment": 14,
       "music": 10,
       "ai": 1,
       "business": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 130
+    "calls": 131
   }
 }
