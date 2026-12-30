@@ -1,12 +1,5 @@
 {
   "seen": [
-    "00645ae8ebd4cfcea7458bc76a207a1ab7f129c28464a5f5c7742f211216580e",
-    "9d9c40700d616ae649273070a073f2e6155cb27ad5d9714e7e94026339bb8588",
-    "8e79a6861aa347371f69228a0915303166294ab05b509603497a24c162e4be6d",
-    "4976b872d0fd04853931b7998542c8982551ece62d5c9860528aa5c035b8bfe8",
-    "011107cbb7b9664c006e680e1f862b5f111ef3eaed5a9ee4362d0ca8e69f9174",
-    "5324fadc3be8d02d380e3ad3ac8580af83aae2f1e36eaccadc9b4f48d9435749",
-    "9b28da7e23c154f2b60c289c747b75214f16a4e0ff17b0ec1ae04e0c35c672cf",
     "1aa87b19f4069a0d411fb52476f571ce6cb5bb387ce58c24d635524934b74296",
     "560da67daac59f10b0fd2627b093fdea2ed68634961026370af23a992bfaae93",
     "f0cb8d9e52638f9062bca190ea75bf8c98c77d85b0fcec9ccf9e5e8ae290fd9a",
@@ -4999,14 +4992,16 @@
     "a3952c02a74486091f384c82c9b43f3491cad9b1d462d8e234f3dd0d467e1629",
     "dad85e551b9796935103752271c85b83888fdecf7bc4a4a681448b892e6ed378",
     "0c33e5b94be3f50ed8ad1cd3c7fc220379bba9b831c358881f07faff8e3d2a6c",
-    "e1b6ac87736e7e72fda93ae16839a3434cedafc7400dcc11f20f7e1894ca6de1"
+    "e1b6ac87736e7e72fda93ae16839a3434cedafc7400dcc11f20f7e1894ca6de1",
+    "d9355361bd738c3dd5d26e71bfb3dcae4b23d51c2987a99f598cdabd3e91cbe7",
+    "37719a45dee8dbcda8f7cd41d286dee0d57857aeb9df5cf8c094ead80bc556e2",
+    "77d46e047e8f331e5f965515eeb59475bdb41eb93eae8be0eeeeb55b83ec1142",
+    "ee172968e8369ae8454a6f0753c647742ff06be339fc278129d217f0080d9ea2",
+    "4c77a5d37d8aae90cdbd240ec9e75192660acc4aa58b3e1ca200e22a4c3b3d6b",
+    "ef13f578d656179c02b6dd72bb00d74cd7aeb0bc8f2229ca431da098915ad3f7",
+    "846da5bf475379c4b41972e03231b789e0d617a2d54ae4d9583a566858d1eb2d"
   ],
   "titles": [
-    "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
-    "Rimal passes away",
-    "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "HoR to discuss pressing public issues today",
-    "32 Years Later, Star Trek's Most Important Movie Is Officially Free on Streaming",
     "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
     "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
     "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
@@ -5301,22 +5296,27 @@
     "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
     "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
     "SpaceX covertly used Anthropic AI to train Grok",
-    "The Trump Administration doesn't have a science policy; it has four"
+    "The Trump Administration doesn't have a science policy; it has four",
+    "Sidney Kimmel Dies: Film Producer, Fashion Mogul & Philanthropist Was 98",
+    "Finance Minister warns of strict tax enforcement from January 15",
+    "Scientology ‘Speedrunner’ Charged With Hate Crime Over Social Media Stunt",
+    "2026 NASA Engineering & Safety Center Honor Awards",
+    "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 18,
-      "nepal": 18,
-      "entertainment": 18,
-      "music": 18,
+      "gaming": 19,
+      "nepal": 19,
+      "entertainment": 19,
+      "music": 19,
       "ai": 1,
       "business": 6,
       "tech": 12,
-      "science": 7
+      "science": 8
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 180
+    "calls": 181
   }
 }
