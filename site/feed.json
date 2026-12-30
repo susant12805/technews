@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T18:15:43.237774+00:00",
+  "updated": "2026-12-30T18:35:41.399761+00:00",
   "posts": [
+    {
+      "id": "28164b2aad8fdf2cef762bf87ce7224c5669df0184643652611573d162eb72b6",
+      "created_at": "2026-12-30T18:35:41.399761+00:00",
+      "category": "tech",
+      "headline": "An intuitive and visual guide explains how large language models work",
+      "summary": "https://www.jonathanlhuang.com/llms/ https://news.ycombinator.com/item?id=51120884",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.jonathanlhuang.com/llms/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=28164b2aad8fdf2cef762bf87ce7224c5669df0184643652611573d162eb72b6",
+      "headline_ne": "ठूला भाषा मोडेलहरूले कसरी काम गर्छन् भन्नेबारे एक सहज र दृश्य गाइड",
+      "summary_ne": "एक नयाँ अनलाइन स्रोतले ठूला भाषा मोडेलहरूको आन्तरिक कार्यप्रणालीको दृश्य र सहज व्याख्या प्रदान गरेको छ। यो गाइड अनलाइनमा साझा गरिएको लिङ्क मार्फत उपलब्ध छ।",
+      "source_title": "How LLMs work, an intuitive and visual guide",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-30T18:35:41.399761+00:00"
+    },
     {
       "id": "7c41eb183e701c196b675e7e6b47100b203e49ca28f4bea42cd47a81e2ad1c06",
       "created_at": "2026-12-30T18:15:43.237774+00:00",
@@ -2430,22 +2447,6 @@
       "hot": false,
       "headline_ne": "रेसिडेन्ट इभिल रिक्वेमका निर्माता फ्रान्चाइजका थप पात्रहरूको कथा भन्न चाहन्छन्",
       "summary_ne": "निर्माता मासातो कुमाजावा एक यस्तो भविष्यको कल्पना गर्छन् जहाँ नयाँ पात्रहरूको कथाले रेसिडेन्ट इभिलको आकर्षण बाहिर ल्याउनेछ।"
-    },
-    {
-      "id": "7d96ebc725b567e8b1d1eb88b7fed494ec3aa16b4b55d7ea09b390998c2ac195",
-      "created_at": "2026-12-29T11:05:28.624661+00:00",
-      "category": "entertainment",
-      "headline": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
-      "summary": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027. In a statement, Schiff quoted “The Princess Bride” to make the point that the bill can be revived.…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
-      "image": "https://variety.com/wp-content/uploads/2026/10/Adam-Schiff-Film-TV-Revitalization-Act.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7d96ebc725b567e8b1d1eb88b7fed494ec3aa16b4b55d7ea09b390998c2ac195",
-      "source_title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "आडम शिफले २०२७ मा हलिउड कर छुटसम्बन्धी विधेयक पुनः ल्याउने प्रतिबद्धता जनाए",
-      "summary_ne": "अमेरिकी चलचित्र र टेलिभिजन निर्माणका लागि बहुअरब डलरको प्रोत्साहनसम्बन्धी प्रस्तावमाथि कुनै निर्णय नगरी कंग्रेसले २०२६ को कार्यकाल समाप्त गर्‍यो। तर सिनेटर आडम शिफले मंगलबार यो प्रयास २०२७ मा फेरि सुरु हुने बताएका छन्। एक विज्ञप्ति जारी गर्दै शिफले उक्त विधेयकलाई ब्युँताउन सकिन्छ भन्ने कुरा प्रष्ट पार्न 'द प्रिन्सेस ब्राइड' चलचित्रको संवाद उद्धृत गरेका छन्।"
     }
   ]
 }

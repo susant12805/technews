@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2b92f94e910c5e1e83addbb8956ea6eee77a448c120659f08bcd06c8e4247030",
     "adc6757a08da35e59e2dc63da666da6c358c80e9f974cee9a83aa9d5ad2cb253",
     "40ae386e61efb6c7adb5e8c69d2e8d8a158bd8b782301990a1da273205613fbb",
     "3e663f3b5f92ab50649576598e2153ddde63f45c557471015c9d848653552c50",
@@ -4999,10 +4998,10 @@
     "742ea34092f9bef2050d1bd797747436661138a4227330a7edc4fd5d2c321cd9",
     "7c41eb183e701c196b675e7e6b47100b203e49ca28f4bea42cd47a81e2ad1c06",
     "531308ac73c684e3c4b2c32422987da5877f5a1588f8368508a491ede0cfe049",
-    "222bf6488e27452ecea41acee8fdf330d5eed2dbcaa6d8d2e55ceb59a20bdf85"
+    "222bf6488e27452ecea41acee8fdf330d5eed2dbcaa6d8d2e55ceb59a20bdf85",
+    "28164b2aad8fdf2cef762bf87ce7224c5669df0184643652611573d162eb72b6"
   ],
   "titles": [
-    "Robert Pattinson's James Bond Officially Has a New Role in Bond 26",
     "Security tightened at Kolkata Airport ahead of Sheikh Hasina’s anticipated return to Bangladesh",
     "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
     "NRB announces foreign currency exchange rates for Monday",
@@ -5301,7 +5300,8 @@
     "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
     "‘Doomsday’ At $1.6B WW Is Third-Highest YTD; ‘Dune 3’ Hits $400M+ Worldwide Ahead Of ‘Dune 2’ – Box Office Update",
     "Rebekah Valentine’s Top 10 Games Of 2026",
-    "Government capable of bringing prosperity to the country: Home Minister"
+    "Government capable of bringing prosperity to the country: Home Minister",
+    "How LLMs work, an intuitive and visual guide"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,12 +5311,12 @@
       "music": 17,
       "ai": 1,
       "business": 6,
-      "tech": 10,
+      "tech": 11,
       "science": 4
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 163
+    "calls": 164
   }
 }
