@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ee6ad5a0daa5872872fcd8b7e16c773710d6b354ab705c2e7d46b8ff9c117428",
     "e939e6e343ac415bcac2510df20f4759794452328cb109b6080614edb326bdc3",
     "89e1613e66853261bbd690d67e9d7f3501df8a3c8f82be6ce2bea20619fc5910",
     "a2a09232f232cfcfee8122e4f16040217e08051c8af573f71ed927dc705a4d94",
@@ -4999,10 +4998,10 @@
     "e7052aa63187f2f2230add675f055a4b0744b578744c3eff92f35beb0262dade",
     "ecbd58b4b41f8106f99df10fe34686ffbab989d8822007d0b3381d8c0de1ac75",
     "322d886384b2f02169df2163e3db37b284116d76b47916b1fb34e0d9fe4ce200",
-    "ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721"
+    "ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721",
+    "8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734"
   ],
   "titles": [
-    "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
     "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
     "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
     "Home Minister Gurung receives update on security situation in Gandaki",
@@ -5301,7 +5300,8 @@
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
     "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off",
     "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
-    "SwitchBot’s new AI Art Frame made me rethink color E Ink"
+    "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+    "Google’s Gemini AI code breach is being investigated by the FBI"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,7 +5311,7 @@
       "music": 10,
       "ai": 1,
       "business": 4,
-      "tech": 7,
+      "tech": 8,
       "science": 3
     }
   },
