@@ -1,8 +1,5 @@
 {
   "seen": [
-    "48bcd55778e85c64b2d97db21767ac7761ef712f045ad60279a6a517628b19dc",
-    "eb2b0aa833650f72feab692cb9e68f39bb0ce28c541207794c468030a111ede3",
-    "7e59e70a06ebf79619945231e319b7853fd8b8b6a91e1ef0e09b541ce2f8e346",
     "454c1a6080b4d980ec7bd0eae85b0dc33ff1605f839f4891d57905f9c925a342",
     "94cf12313f70d53c630516ada5e0d3c865e6d02f7166d246e0cb831c05d69d27",
     "eee363d187dd3fd90a700e46856dc418398890ca1d4a2a618009d9305ea1dd94",
@@ -4999,11 +4996,12 @@
     "e792ec1f6469bee7ed1957fd3d061f605d4b8f8fb8c312654569d5e1fc34a324",
     "df8dc28d25aa032c0852d1033cea8ce8f5d427a625503e5d5d42935c49d47f31",
     "0ba83895f38b1782160b34551b9d6e8aaecfd6eba1219fb02a7045eab6a6614b",
-    "102a4389d96c081f07887dc73d739652f9e0baf7ed53fcb579d1195a92919a04"
+    "102a4389d96c081f07887dc73d739652f9e0baf7ed53fcb579d1195a92919a04",
+    "5434a11bc4f4e287e75918456c314a8bc6f44959bc4afaf80a241f2ea9370cf6",
+    "7213a7e97255505dddd7d43a0fcf5c204f389b3328a3863bc975bb104d7db331",
+    "8d63cb3f561577088edd696b3aaf2a03c0f54998297667801c7f452cdf233cea"
   ],
   "titles": [
-    "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
     "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
     "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
     "Woman arrested with counterfeit currency in Kathmandu",
@@ -5301,22 +5299,24 @@
     "Nepali tiles receive Indian quality certification, opening export opportunities",
     "The Dumbest Video Game Discourses of 2026",
     "Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027",
-    "Beating Neural Nets with Code"
+    "Beating Neural Nets with Code",
+    "The Defining Moments for Reparto Music in 2026",
+    "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield"
   ],
   "daily": {
     "2026-12-30": {
       "gaming": 14,
       "nepal": 14,
       "entertainment": 14,
-      "music": 10,
+      "music": 11,
       "ai": 1,
-      "business": 4,
+      "business": 5,
       "tech": 9,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 133
+    "calls": 134
   }
 }
