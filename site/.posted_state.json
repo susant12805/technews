@@ -1,7 +1,5 @@
 {
   "seen": [
-    "afff6d00b7070fbc0c92df5f478a35fed49ef63dae31b529666b458e38c7152e",
-    "9d5126d864ba81b80001584eeaf7f9ead2e84220873bdf1302ca6f2d43edd7de",
     "cefe780e6a2b2a4a3b5911afa95dd87407cfb21a7a6c9b2803aa5b3ecf97aa8a",
     "56ba65643610ce38b0e35cbfea0aed36890817a2f3fcbdbf86711f6288d1045a",
     "ba9a2980a260c0c0a13466966c63a78405bfcd9f12eabdc5e987ba5a06d5d30b",
@@ -4999,10 +4997,11 @@
     "28164b2aad8fdf2cef762bf87ce7224c5669df0184643652611573d162eb72b6",
     "c6ed2008a782fa072630cd85a784726239016001cbc8bdec1eb747be783ece4a",
     "1c1f392bc2954c3655bf41924776f04f407aae44d6eecf8a255c61011783823e",
-    "49186fd809468ac6e226430f7675017f21a421fe078fa3981c0ee15266eb99f1"
+    "49186fd809468ac6e226430f7675017f21a421fe078fa3981c0ee15266eb99f1",
+    "0a025fe7f63e07f7f879563647cb7e4607e468ba8955923771a95d8fee7a018c",
+    "e8f330877bcfaa6066e1d2ad40f96cbe4a235850cfccdbb290a434ee12a74bfe"
   ],
   "titles": [
-    "Security tightened at Kolkata Airport ahead of Sheikh Hasina’s anticipated return to Bangladesh",
     "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
     "NRB announces foreign currency exchange rates for Monday",
     "Samuel L. Jackson’s R-Rated 105-Minute Disaster Movie Is Officially Free to Stream",
@@ -5301,7 +5300,8 @@
     "‘Doomsday’ At $1.6B WW Is Third-Highest YTD; ‘Dune 3’ Hits $400M+ Worldwide Ahead Of ‘Dune 2’ – Box Office Update",
     "Rebekah Valentine’s Top 10 Games Of 2026",
     "Government capable of bringing prosperity to the country: Home Minister",
-    "How LLMs work, an intuitive and visual guide"
+    "How LLMs work, an intuitive and visual guide",
+    "TB 26-11: Woven Fabric for Use in a High Oxygen Environment"
   ],
   "daily": {
     "2026-12-30": {
@@ -5312,7 +5312,7 @@
       "ai": 1,
       "business": 6,
       "tech": 11,
-      "science": 4
+      "science": 5
     }
   },
   "llm": {
