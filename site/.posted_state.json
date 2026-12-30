@@ -1,6 +1,5 @@
 {
   "seen": [
-    "f89bb08cab69c1e8bb35757babef1e102cf0985e33594cefd3cb2f06b8a07fc4",
     "4c03467fcd7e9b951db2738d93572085e6d1aa0644be8f4747606daa6f662961",
     "12544cecd119f0026239b19b3095647387b900ed408471f68442a6d0debc2337",
     "5f930032ad1f6d45538c44f48e7e0ee3b620d2e3c048aa7e5a2974b582fcf607",
@@ -4999,10 +4998,10 @@
     "879a412689f786e09bbbdca79083483537aa653bcbe0ee6ad3c2cda4c52696b5",
     "883136570bdb24c819a54f4873c34d35be56fbc9fd6ccf8ce1f680ac76f6b5cf",
     "14738793786b6dacece720cda52f636d056cc91bb712ce1dc221cdf38d410e3d",
-    "3490bd1d89ccca9b17bc60fdd1cd8bdcedff12fa9013c1247b3af32e4d19efb9"
+    "3490bd1d89ccca9b17bc60fdd1cd8bdcedff12fa9013c1247b3af32e4d19efb9",
+    "0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5"
   ],
   "titles": [
-    "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
     "Ruth Jones vows Gavin and Stacey will not return to screens",
     "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
     "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
@@ -5301,7 +5300,8 @@
     "Snowfall blocks Mid-Hill Highway along Baglung–Rukum section",
     "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
     "7 Greatest Werewolf Horror Movies of All Time",
-    "Google pulls yet another Pixel AI feature that it hyped at launch"
+    "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "The year AI hacked it all"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,12 +5311,12 @@
       "music": 9,
       "ai": 1,
       "business": 3,
-      "tech": 3,
+      "tech": 4,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 108
+    "calls": 109
   }
 }

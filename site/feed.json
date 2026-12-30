@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T11:05:28.867394+00:00",
+  "updated": "2026-12-30T12:00:46.423728+00:00",
   "posts": [
+    {
+      "id": "0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5",
+      "created_at": "2026-12-30T12:00:46.423728+00:00",
+      "category": "tech",
+      "headline": "2026 Brought Numerous AI Security Disasters and Fixes",
+      "summary": "The year 2026 marked a period of frequent artificial intelligence security disasters. Cybersecurity issues and disclosures emerged continuously throughout the year, alongside efforts to stop them.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5",
+      "headline_ne": "सन् २०२६ मा धेरै एआई सुरक्षा विपत्ति र समाधानहरू देखिए",
+      "summary_ne": "सन् २०२६ लाई कृत्रिम बौद्धिकता (एआई) सुरक्षा विपत्तिहरूको वर्षको रूपमा चिन्हित गरियो। वर्षभरि साइबर सुरक्षासम्बन्धी समस्याहरू र खुलासाहरू लगातार बाहिर आए, साथै ती समस्याहरू रोक्ने प्रयासहरू पनि भए।",
+      "source_title": "The year AI hacked it all",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "883136570bdb24c819a54f4873c34d35be56fbc9fd6ccf8ce1f680ac76f6b5cf",
       "created_at": "2026-12-30T11:05:28.867394+00:00",
@@ -2432,23 +2448,6 @@
       "headline_ne": "माइली साइरसले म्याक्स मोरान्डो, विली रे साइरस र एलिजाबेथ हर्लीसँग मनाइन् क्रिस्मस",
       "summary_ne": "हर्लीले इन्स्टाग्राममा परिवारको उत्सवका तस्बिरहरू सेयर गरेकी छिन्।",
       "hot_since": "2026-12-29T06:45:29.269929+00:00"
-    },
-    {
-      "id": "e096cd07e347b109469b6ef1948fe0bdb9f7e94215f0863b11bc810329695b57",
-      "created_at": "2026-12-29T00:15:31.440187+00:00",
-      "category": "nepal",
-      "headline": "CIAA files corruption case against six individuals over Udayapur Cement machinery procurement",
-      "summary": "KATHMANDU: The Commission for the Investigation of Abuse of Authority (CIAA) has filed a charge sheet at the Special Court in Kathmandu against six individuals, including the then General Manager of Udayapur Cement Industries Limited, over alleged irregularities that resulted…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/29/581336/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2019/09/ciaa-640x360.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e096cd07e347b109469b6ef1948fe0bdb9f7e94215f0863b11bc810329695b57",
-      "source_title": "CIAA files corruption case against six individuals over Udayapur Cement machinery procurement",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "उदयपुर सिमेन्टको मेसिनरी खरिदमा अनियमितता गरेको आरोपमा ६ जजना विरुद्ध अख्तियारद्वारा भ्रष्टाचार मुद्दा दायर",
-      "summary_ne": "काठमाडौँ: अख्तियार दुरुपयोग अनुसन्धान आयोगले उदयपुर सिमेन्ट इण्डस्ट्रिज लिमिटेडका तत्कालीन महाप्रबन्धकसहित ६ जनामाथि भ्रष्टाचार गरेको आरोपमा काठमाडौँस्थित विशेष अदालतमा आरोपपत्र दायर गरेको छ।",
-      "hot_since": "2026-12-29T03:55:39.506660+00:00"
     }
   ]
 }
