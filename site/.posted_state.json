@@ -1,6 +1,5 @@
 {
   "seen": [
-    "31e3acbf382070b979709b264f86a99664eb5c1c8a056896e18b8b214c4e2b7e",
     "43cf5d5be32e1eb0a2a876199d3412f20778b502636c2e46e557bca2be2c9326",
     "53b09869d2deba8a5acec2aa95052ffed6a8d345f35ce9e7eb82ef0a4097a249",
     "f436d6e8cfef1480d472c47cf3f8ee33417d9077ae6394b6bd60ddc182994727",
@@ -4999,10 +4998,10 @@
     "bbf3a4bb51a2310036da39db6e33f4a801ee31b776af6b55323775b2ae395ae4",
     "26197a1c79eb05d9032538894ee640f9980e99eaed828e1a0188fe8b5b1311b4",
     "ea642145f92ad8ae0e4534f669813f41b5bb9927c28e480e0ba0617c621c6038",
-    "ccb23c6d6f7c363057decd4d3ed09374fe45095e5cf1eda2b322669127a461c4"
+    "ccb23c6d6f7c363057decd4d3ed09374fe45095e5cf1eda2b322669127a461c4",
+    "8e2978aa97799b49a83a855a61b778f0c4e48a403603ae9a2089633c6899a7eb"
   ],
   "titles": [
-    "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
     "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
     "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
@@ -5301,14 +5300,15 @@
     "Korala road comes into operation after 24 hours",
     "Patti Smith: Year of Horses Coming to Theaters in February 2027",
     "Snowy Chicago",
-    "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date"
+    "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
+    "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart"
   ],
   "daily": {
     "2026-12-30": {
       "gaming": 15,
       "nepal": 15,
       "entertainment": 15,
-      "music": 14,
+      "music": 15,
       "ai": 1,
       "business": 6,
       "tech": 10,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 149
+    "calls": 150
   }
 }
