@@ -1,9 +1,5 @@
 {
   "seen": [
-    "1478e8524322ca3eee359900cafd1f37690a556263a33a96c8e4dd40ba8b54c1",
-    "1a0a7c942c5c180756af67709b0adf61129c94990bb37d4a5201b341f8b3ec1e",
-    "41662e5aecd5b067d63cb06ee05d62fdfef18c30ae404f14307269ef79dc1f09",
-    "5085980f99ddc5d7ba29bceb56333fab217bb0e6d3da7a0c1def036ccb24f5a2",
     "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564",
     "047c12a4b764056e578aa7f1e964d395d65dbe9a573b634362585564a5fdf564",
     "577bcfd6340fcccbaeff98ec93575fb6dbf2bff63224900f36c4f7559ce98d3c",
@@ -4999,13 +4995,13 @@
     "8b04e9b7f310fd5fc6b579cc0b3e5eeff3114044f903676204f7ad34aad0f2ff",
     "faad978e6e8e6848978df9d7dd4024528a89a10b43757d7c160d4e6c2f93e855",
     "85789a8c49fb453d52e090b764d256f16fc4b01233bca8ad1640e337bb96d532",
-    "baca2b7d9f90a958cea2e21e16b2ff49b15dc8d6404b53ed9974fd4951d44c1b"
+    "baca2b7d9f90a958cea2e21e16b2ff49b15dc8d6404b53ed9974fd4951d44c1b",
+    "ca6069dc41ab3f80082f87316fcc41acdac806b0dce7a8d428129ff9392ed198",
+    "6fb0bf143387601f49374b2aa726a261fe2ac8647742b9011f09eddd1b875b6a",
+    "c145522e6868f851bca524564006f004b28e5267bf95f22e99ea22d5f6dcbbc0",
+    "197ea2d1ded59ebcd209ab8a49c6e55d1bf5802c70899f87cc913929b88f66fa"
   ],
   "titles": [
-    "AI vs encryption – will our data be safe in 2027?",
-    "Simrik Air helicopter crashes in Dolakha",
-    "‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death",
-    "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
     "Three bodies recovered in Simrik Air helicopter crash",
     "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
     "Marvel is Officially Rebooting The Hulk in 2027",
@@ -5301,20 +5297,24 @@
     "Tamu Lhosar being celebrated today",
     "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
     "J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online",
-    "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater"
+    "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+    "Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: ‘I Won’t Abandon Tools That Help Our Team’",
+    "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
+    "Second National Mushroom Day being observed across Nepal today",
+    "Disney Teases New Carousel of Progress Voiced By Bryan Cranston"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 4,
-      "nepal": 4,
-      "entertainment": 4,
-      "music": 4,
+      "gaming": 5,
+      "nepal": 5,
+      "entertainment": 5,
+      "music": 5,
       "ai": 1,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 40
+    "calls": 41
   }
 }
