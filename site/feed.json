@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-30T15:16:14.463084+00:00",
+  "updated": "2026-12-30T15:40:40.033550+00:00",
   "posts": [
+    {
+      "id": "22fd0c9c006e0e74e018e246eab45f0d86550b35abb3181b7c9f031121685f5e",
+      "created_at": "2026-12-30T15:40:40.033550+00:00",
+      "category": "business",
+      "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=22fd0c9c006e0e74e018e246eab45f0d86550b35abb3181b7c9f031121685f5e",
+      "source_title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953",
       "created_at": "2026-12-30T15:16:14.463084+00:00",
@@ -2426,22 +2440,6 @@
       "headline_ne": "रोजर वाटरर्स, गार्बेज, इमिलियो इस्टेफान लगायतले क्युमाथि अमेरिकी आक्रमणको प्रतिक्रिया दिए, केहीको निन्दा त केहीको समर्थन",
       "summary_ne": "संगीतिक कलाकारहरूले सामाजिक सञ्जालमार्फत सैन्य कारबाहीप्रति आफ्ना विभिन्न धारणा व्यक्त गरेका छन्।",
       "hot_since": "2026-12-30T02:40:24.977361+00:00"
-    },
-    {
-      "id": "fef40792f94b290d73c6494d79c2272dacb88cfe3ac1ba68c43a5a74fd10779a",
-      "created_at": "2026-12-29T06:15:36.630367+00:00",
-      "category": "gaming",
-      "headline": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
-      "summary": "Titanium Court developer AP Thomson explains how the quirky indie was built in short spurts that defined its design.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/titanium-court-ap-thomson-interview/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/04/titanium-court-puzzle-close-up.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fef40792f94b290d73c6494d79c2272dacb88cfe3ac1ba68c43a5a74fd10779a",
-      "source_title": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "यस वर्षको उत्कृष्टमध्येको एक इन्डी गेम मुख्यतया ४० मिनेटको अन्तरालमा निर्माण गरिएको थियो",
-      "summary_ne": "'टाइटानियम कोर्ट' का विकासकर्ता एपी थोम्पसनले यो अनौठो इन्डी गेमलाई कसरी छोटो समयका टुक्राहरूमा बनाइयो र त्यसले यसको डिजाइनलाई कसरी परिभाषित गर्‍यो भन्ने बारेमा स्पष्ट पारेका छन्।"
     }
   ]
 }

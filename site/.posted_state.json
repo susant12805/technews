@@ -1,7 +1,5 @@
 {
   "seen": [
-    "db204e37c7ba58732c125d46cecb7f6f25bd65c5a15fb05cf17147396c5319af",
-    "657c09a744f4c458fa569e1a035411d3c2f16001aae6afc609ba3ea8500dea35",
     "26a966abece1ded74fc9ee60cf00c6c96a3f4b907a1ef50a022359a5aac7cb4d",
     "0a8596349611c77903bb990b4bc407bf7350ec6968077f64e45e26c9b5bd9558",
     "22b058baff40aa02d75f220cf90bd4f830cbc9e181b99afe42a2aea0e05a31b2",
@@ -4999,10 +4997,11 @@
     "085f906f7bbb6c48a2a0cb6e34e67296e43c2225534d27f748b0a599192580cc",
     "6ce1b1e8ebfcb858d0a2a496075071d5961d31c6c974a0792c3fe14fb26d54b4",
     "8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953",
-    "ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae"
+    "ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae",
+    "22fd0c9c006e0e74e018e246eab45f0d86550b35abb3181b7c9f031121685f5e",
+    "abdceff32b3e1f275acb1a64da352b6447e73662e92c5aa21d40d20eedf90fed"
   ],
   "titles": [
-    "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
     "Woman arrested with counterfeit currency in Kathmandu",
     "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
     "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
@@ -5301,7 +5300,8 @@
     "Beating Neural Nets with Code",
     "The Defining Moments for Reparto Music in 2026",
     "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-    "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’"
+    "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
+    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
   ],
   "daily": {
     "2026-12-30": {
@@ -5310,7 +5310,7 @@
       "entertainment": 14,
       "music": 12,
       "ai": 1,
-      "business": 5,
+      "business": 6,
       "tech": 9,
       "science": 3
     }
