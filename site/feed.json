@@ -1,6 +1,63 @@
 {
-  "updated": "2026-12-30T16:55:30.489606+00:00",
+  "updated": "2026-12-30T17:05:47.853685+00:00",
   "posts": [
+    {
+      "id": "8cd3924c3818a19f586571853ba63f634b2cd2b22be2654fb95cfdf9be10a3bc",
+      "created_at": "2026-12-30T17:05:47.853685+00:00",
+      "category": "gaming",
+      "headline": "It’s Wild Watching Steam Become Useless In Real Time",
+      "summary": "Over 65 percent of the nearly 400 new games added to Steam in a recent two-day period included AI disclosures",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/its-wild-watching-steam-become-useless-in-real-time-2001014839",
+      "image": "https://kotaku.com/app/uploads/2026/12/man-sad-steam-1280x720.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8cd3924c3818a19f586571853ba63f634b2cd2b22be2654fb95cfdf9be10a3bc",
+      "source_title": "It’s Wild Watching Steam Become Useless In Real Time",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "3c963b0e3dcb6b32a7fd7f90faae1624c95c567b261d0358b59c1f5dc452b260",
+      "created_at": "2026-12-30T17:05:47.852534+00:00",
+      "category": "music",
+      "headline": "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
+      "summary": "The 2004 track earns its best streaming week and gives both MF DOOM and Madlib a first entry.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/chart-beat/madvillian-mf-doom-all-caps-chart-debut-avengers-doomsday-1236414958/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3c963b0e3dcb6b32a7fd7f90faae1624c95c567b261d0358b59c1f5dc452b260",
+      "source_title": "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "9653f93bef849b675a2d875cd4ad4d7416bce067289ce0e13fab89ca14390786",
+      "created_at": "2026-12-30T17:05:47.845133+00:00",
+      "category": "nepal",
+      "headline": "Govt takes tough stance against smuggling, revenue leakage: Minister Wagle",
+      "summary": "BANKE: Finance Minister Dr Swarnim Wagle said the government has adopted a tough stance against illegal imports and revenue leakage. During his inspection of the Inland Revenue Office and Nepalgunj Customs Office on Wednesday, the Minister said the government had adopted a…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2026/30/581608/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Swarnim-Wagle-3-e1798644986280-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9653f93bef849b675a2d875cd4ad4d7416bce067289ce0e13fab89ca14390786",
+      "source_title": "Govt takes tough stance against smuggling, revenue leakage: Minister Wagle",
+      "trend": 2,
+      "hot": false
+    },
+    {
+      "id": "bd6d8e45e1cf0ea9357caf935b0e7c97e2e2343b40fead802e9c6cb16426eeeb",
+      "created_at": "2026-12-30T17:05:47.841567+00:00",
+      "category": "entertainment",
+      "headline": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
+      "summary": "Women accounted for just 12% of directors working on the 250 top-grossing domestic films of 2026, according to a report from the Center for the Study of Women in Television and Film at San Diego State University. That figure is down from 13% in 2025 and 18% in 2022. The…",
+      "source_name": "Variety",
+      "source_url": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/22-The-Invite.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bd6d8e45e1cf0ea9357caf935b0e7c97e2e2343b40fead802e9c6cb16426eeeb",
+      "source_title": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-30T17:05:47.841567+00:00"
+    },
     {
       "id": "8e2978aa97799b49a83a855a61b778f0c4e48a403603ae9a2089633c6899a7eb",
       "created_at": "2026-12-30T16:55:30.489606+00:00",
@@ -271,10 +328,11 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "post_url": "https://tech.susantgyawali.com.np/?slug=8fc32d8966601f43d36d540948b4ea82ece801097652a03e8e9e186dcd531734",
       "source_title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "गुगलको जेमिनी एआई कोड सुरक्षा उल्लङ्घनको एफबीआईद्वारा अनुसन्धान",
-      "summary_ne": "भर्खरै सार्वजनिक गरिएका दुईवटा जेमिनी एआई मोडलहरूको कोड ह्याकरहरूले चोर्न सफल भएको गुगलविरुद्धको साइबर आक्रमणको एफबीआईले अनुसन्धान गरिरहेको बताइएको छ। 'मामिलाको जानकारी राख्ने एक व्यक्ति' लाई उद्धृत गर्दै फाइनान्सियल टाइम्सले जनाएअनुसार गुगलले यो समस्या समाधानका लागि उक्त निकायसँग सहकार्य गरिरहेको छ।"
+      "summary_ne": "भर्खरै सार्वजनिक गरिएका दुईवटा जेमिनी एआई मोडलहरूको कोड ह्याकरहरूले चोर्न सफल भएको गुगलविरुद्धको साइबर आक्रमणको एफबीआईले अनुसन्धान गरिरहेको बताइएको छ। 'मामिलाको जानकारी राख्ने एक व्यक्ति' लाई उद्धृत गर्दै फाइनान्सियल टाइम्सले जनाएअनुसार गुगलले यो समस्या समाधानका लागि उक्त निकायसँग सहकार्य गरिरहेको छ।",
+      "hot_since": "2026-12-30T17:05:42.025136+00:00"
     },
     {
       "id": "ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721",
@@ -289,8 +347,9 @@
       "headline_ne": "स्विचबटले नयाँ एआई आर्ट फ्रेम सार्वजनिक गर्यो",
       "summary_ne": "स्विचबटले रङ्गीन इ-इङ्क डिस्प्लेसहितको आफ्नो दोस्रो पुस्ताको एआई आर्ट फ्रेम सार्वजनिक गरेको छ। यसअघि मन्द रङ्गीन इ-इङ्क स्क्रिन मन नपराउने एक समिक्षकले नयाँ उपकरणले आफ्नो दृष्टिकोण बदलेको बताएका छन्।",
       "source_title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-30T17:05:42.025136+00:00"
     },
     {
       "id": "322d886384b2f02169df2163e3db37b284116d76b47916b1fb34e0d9fe4ce200",
@@ -2376,72 +2435,6 @@
       "hot": false,
       "headline_ne": "डिज्नीले २०२६ को आफ्नै ठूलो टेलिभिजन सफलता गुमाउने खतरामा",
       "summary_ne": "फेब्रुअरी २०२६ को 'द मपेट शो' विशेष कार्यक्रम निकै सफल भएको थियो, तर पनि डिज्नीले अहिलेसम्म यसको रिबुटलाई किन अनुमति दिएको छैन?"
-    },
-    {
-      "id": "b1a42402c096fa9276982e11fffd401338e6f2448db5abd3115e6205f7fcc49a",
-      "created_at": "2026-12-29T09:52:04.145193+00:00",
-      "category": "nepal",
-      "headline": "Parliamentary committee’s tenure extended by one month",
-      "summary": "KATHMANDU: The tenure of the Parliamentary Special Committee on Climate Change in the Himalayas and Disasters in the Bhote Koshi-Trishuli region has been extended by one month. The House of Representatives unanimously approved the proposal to extend the committee’s tenure…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/29/581397/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/DP-Aryal-2-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b1a42402c096fa9276982e11fffd401338e6f2448db5abd3115e6205f7fcc49a",
-      "source_title": "Parliamentary committee’s tenure extended by one month",
-      "trend": 4,
-      "hot": true,
-      "headline_ne": "संसदीय समितिको म्याद एक महिना थपियो",
-      "summary_ne": "काठमाडौं: हिमालमा जलवायु परिवर्तन तथा भोटेकोशी–त्रिशूली क्षेत्रका विपद्थरीबको संसदीय विशेष समितिको म्याद एक महिना थपिएको छ। प्रतिनिधि सभाले समितिको म्याद थप गर्ने प्रस्तावलाई सर्वसम्मतिले अनुमोदन गरेको छ...",
-      "hot_since": "2026-12-29T11:25:27.791573+00:00"
-    },
-    {
-      "id": "117752a2b954214fc9eef92d2bf9b6f982524dc7f728a1390af71f389e87cb83",
-      "created_at": "2026-12-29T09:52:04.143245+00:00",
-      "category": "entertainment",
-      "headline": "Lucasfilm Boss Dave Filoni Denies Recycling 'Star Wars' Characters",
-      "summary": "Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects. Filoni, who was promoted to the position from chief creative officer in January, is deeply involved with…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/",
-      "image": "https://variety.com/wp-content/uploads/2026/08/ahsoka.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=117752a2b954214fc9eef92d2bf9b6f982524dc7f728a1390af71f389e87cb83",
-      "source_title": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-29T09:52:04.143245+00:00",
-      "headline_ne": "लुकासफिल्मका प्रमुख डेभ फिलोनीले 'स्टार वार्स' का पात्रहरूलाई बारम्बार प्रयोग गरेको आरोप अस्वीकार गरे",
-      "summary_ne": "लुकासफिल्मका अध्यक्ष तथा मुख्य सिर्जनात्मक अधिकारी डेभ फिलोनीले फ्रान्चाइजीका विभिन्न परियोजनाहरूमा उही 'स्टार वार्स' पात्रहरूलाई बारम्बार दोहोर्याएर प्रयोग गरिरहेको दाबीको प्रतिवाद गरेका छन्। जनवरीमा मुख्य सिर्जनात्मक अधिकारीबाट अध्यक्ष पदमा पदोन्नति भएका फिलोनी..."
-    },
-    {
-      "id": "6fe2668a51576ec0cfbd93aef9a4dfa542492b535941c3dde6fa5a15aa265dd8",
-      "created_at": "2026-12-29T08:40:36.760153+00:00",
-      "category": "gaming",
-      "headline": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
-      "summary": "Ripley, Sharp Objects, and The Night Of are taut miniseries that understand the gap between show and tell.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/patterson-sharp-objects-finale-1.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6fe2668a51576ec0cfbd93aef9a4dfa542492b535941c3dde6fa5a15aa265dd8",
-      "source_title": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "पहिलो एपिसोडमै बाँधिराख्ने ८ उत्कृष्ट थ्रिलर मिनिसिज",
-      "summary_ne": "'रिप्ली', 'शार्प अब्जेक्ट्स' र 'द नाइट अफ' जस्ता कसिला मिनिसिजहरूले देखाउनु र बताउनुबीचको भिन्नतालाई राम्ररी बुझेका छन्।"
-    },
-    {
-      "id": "c09dcb5486bf679e0c6a735b36ee6cf27f44607f81ea491868118cb33f6c7736",
-      "created_at": "2026-12-29T08:40:36.730961+00:00",
-      "category": "entertainment",
-      "headline": "Hollywood’s Most Notable Deaths of 2026",
-      "summary": "Dolly Parton, Clint Eastwood, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c09dcb5486bf679e0c6a735b36ee6cf27f44607f81ea491868118cb33f6c7736",
-      "source_title": "Hollywood’s Most Notable Deaths of 2026",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "सन् २०२६ मा हलिउडले गुमाएका चर्चित व्यक्तित्वहरू",
-      "summary_ne": "डolly Parton, Clint Eastwood, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan र Michael Caine लगायतका मनोरञ्जन क्षेत्रका हस्तीहरूलाई यस वर्ष हलिउडले गुमाएको छ।"
     }
   ]
 }

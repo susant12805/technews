@@ -1,12 +1,5 @@
 {
   "seen": [
-    "43cf5d5be32e1eb0a2a876199d3412f20778b502636c2e46e557bca2be2c9326",
-    "53b09869d2deba8a5acec2aa95052ffed6a8d345f35ce9e7eb82ef0a4097a249",
-    "f436d6e8cfef1480d472c47cf3f8ee33417d9077ae6394b6bd60ddc182994727",
-    "4d6ba56914578f88520ed6cbcbfa5bdec3db546707860f2a66a4d336f1f21327",
-    "9f6a0a052eae3872701aec44b72509dd8fbe05b4bc2db19aae9dda5fcde42e13",
-    "858d249b10c1f2ee493061fae25a6fdee9090afb7cebd2b6c115d1732cc4bebc",
-    "0bc835283dd7bf6f8203800e936f1ec6be6e1b4068f403b4861aeb8f867cf3af",
     "6743103aa9292569b6e23a166f3d3991145124a714f3f8e5b9b7ac113c817f21",
     "164d0b330c4f285fc76ade5de55eddd9e00d1cda0e021bcc1475741b6edbf3f5",
     "152c3ce2f90cb282a726846886cde7f7dec99c1cff83329323289617d539e5bd",
@@ -4999,13 +4992,16 @@
     "26197a1c79eb05d9032538894ee640f9980e99eaed828e1a0188fe8b5b1311b4",
     "ea642145f92ad8ae0e4534f669813f41b5bb9927c28e480e0ba0617c621c6038",
     "ccb23c6d6f7c363057decd4d3ed09374fe45095e5cf1eda2b322669127a461c4",
-    "8e2978aa97799b49a83a855a61b778f0c4e48a403603ae9a2089633c6899a7eb"
+    "8e2978aa97799b49a83a855a61b778f0c4e48a403603ae9a2089633c6899a7eb",
+    "f9de402cc0d7229be2946a69c1d98efb549224bc506f9dab5444d2a0999455d4",
+    "2976134af3fd739d469b075d64f34af8a7f3bc91c7ba10204c7597684ae1208d",
+    "bd6d8e45e1cf0ea9357caf935b0e7c97e2e2343b40fead802e9c6cb16426eeeb",
+    "9653f93bef849b675a2d875cd4ad4d7416bce067289ce0e13fab89ca14390786",
+    "edbae2b9e43a673ca59b2444130d7fcd10fe3962dda4a98c08314b1df5786c1a",
+    "3c963b0e3dcb6b32a7fd7f90faae1624c95c567b261d0358b59c1f5dc452b260",
+    "8cd3924c3818a19f586571853ba63f634b2cd2b22be2654fb95cfdf9be10a3bc"
   ],
   "titles": [
-    "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
-    "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
-    "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
-    "Post-mortem confirms 19-year-old Shah was strangled to death",
     "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office",
     "You Can Marry As Many People As You Want In Fable As Long As You Can Afford All Of The Divorces",
     "Two urgent public importance motions to be presented in House on Monday",
@@ -5301,14 +5297,18 @@
     "Patti Smith: Year of Horses Coming to Theaters in February 2027",
     "Snowy Chicago",
     "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
-    "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart"
+    "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart",
+    "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
+    "Govt takes tough stance against smuggling, revenue leakage: Minister Wagle",
+    "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
+    "It’s Wild Watching Steam Become Useless In Real Time"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 15,
-      "nepal": 15,
-      "entertainment": 15,
-      "music": 15,
+      "gaming": 16,
+      "nepal": 16,
+      "entertainment": 16,
+      "music": 16,
       "ai": 1,
       "business": 6,
       "tech": 10,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 150
+    "calls": 151
   }
 }
