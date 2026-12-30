@@ -1,6 +1,5 @@
 {
   "seen": [
-    "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
     "b5fa129c89fe820111789bdd51c8332e79ed171b9f263002ac53083bf9de329d",
     "424e281eebf5f3277c1cd49973ceac5f1a272c0289190928632a3b389d6ba597",
     "298dab46f33e680a31dd626930a5e8d785e18ee6d8d09c64d1915d776fca09d4",
@@ -4999,10 +4998,10 @@
     "7ab920b4c68309131bcfc8c4bda6d35f75029df584510f6d34e511b4b2e1706c",
     "d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821",
     "70992636db4d4274f0bbdfa37432be51363fc21e513e7ad368696011950efcc7",
-    "43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d"
+    "43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
+    "b8a6f79d53479c8270427b890a428fe3b074d247756ac7f7ffda49f485e1a542"
   ],
   "titles": [
-    "Historic Paris BHV department store closes after 170 years",
     "Record rush to court before no-fault evictions ended",
     "‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig",
     "Elephants worshiped at Chitwan Tourism Festival",
@@ -5301,7 +5300,8 @@
     "The surprising truth about how much protein you really need",
     "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
     "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-    "Smart gadget vendors made dumb devices feel smart in 2026"
+    "Smart gadget vendors made dumb devices feel smart in 2026",
+    "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'"
   ],
   "daily": {
     "2026-12-30": {
@@ -5310,13 +5310,13 @@
       "entertainment": 12,
       "music": 9,
       "ai": 1,
-      "business": 3,
+      "business": 4,
       "tech": 6,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 119
+    "calls": 120
   }
 }
