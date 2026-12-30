@@ -1,9 +1,5 @@
 {
   "seen": [
-    "b5fa129c89fe820111789bdd51c8332e79ed171b9f263002ac53083bf9de329d",
-    "424e281eebf5f3277c1cd49973ceac5f1a272c0289190928632a3b389d6ba597",
-    "298dab46f33e680a31dd626930a5e8d785e18ee6d8d09c64d1915d776fca09d4",
-    "dbf968afd9cc379e8481fde6292e07a65f7f619b5d55c60467a79479620a4a80",
     "017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37",
     "f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82",
     "91d5170e7ab46327c0aeaeb7aebea4df992e2e55ed820a66c695728bf248d744",
@@ -4999,12 +4995,13 @@
     "d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821",
     "70992636db4d4274f0bbdfa37432be51363fc21e513e7ad368696011950efcc7",
     "43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
-    "b8a6f79d53479c8270427b890a428fe3b074d247756ac7f7ffda49f485e1a542"
+    "b8a6f79d53479c8270427b890a428fe3b074d247756ac7f7ffda49f485e1a542",
+    "8dd5c10595499867e1f57996619dd4eef28b6681aee69fceafb59ffafd4b6ed3",
+    "9f392f05056bc7a8636ab443c8c4c86d8ba7e7e732f9bccfe46b936d6253c979",
+    "c94bac1ba151f825870151cd1e3c5bf4de6ebe3696a488df40df56f8607dcb90",
+    "e7052aa63187f2f2230add675f055a4b0744b578744c3eff92f35beb0262dade"
   ],
   "titles": [
-    "Record rush to court before no-fault evictions ended",
-    "‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig",
-    "Elephants worshiped at Chitwan Tourism Festival",
     "5 Essential ‘X-Files’ Episodes to Watch Before the Sci-Fi Classic Leaves Pluto TV",
     "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
     "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
@@ -5301,13 +5298,16 @@
     "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
     "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "Smart gadget vendors made dumb devices feel smart in 2026",
-    "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'"
+    "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+    "Floodlight installation at Gautam Buddha Cricket Stadium to begin this fiscal year",
+    "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+    "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 12,
-      "nepal": 12,
-      "entertainment": 12,
+      "gaming": 13,
+      "nepal": 13,
+      "entertainment": 13,
       "music": 9,
       "ai": 1,
       "business": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 120
+    "calls": 121
   }
 }
