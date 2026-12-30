@@ -1,11 +1,5 @@
 {
   "seen": [
-    "19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329",
-    "19da22fe1ca90469864dee21df80f691dc96942d291349a29580ba2a78321329",
-    "ec219d9a0f532eed8a0e83ffacea5c2aa991f37f735b6e2ecf7f12a9c9f9cec9",
-    "fc51d7de7eca77c40a921644e7bca2d9466cfb2f5f3c81b58dbd0c7763de560a",
-    "d09ba5229e416129022c401953bc27854afff274e105df5f8a70f3fe9eafe311",
-    "d0a15ff3c6fad3b198eb485aacf6b47a448a4eacac17d77d7149cb9856e2578b",
     "5132bb3fa0f65a308a1bb3ab8a1f81e203644d10d46152a68af9fca0e110848f",
     "e07d90c23d4600db586059ec6a6aebd355096382d5dd5f2b3d6466077538ce2b",
     "422dfe395ce837c11034e3a7a5310f884a7abe32ef3bb05c0a3cb1f17e7eea02",
@@ -4999,13 +4993,15 @@
     "93be99a61526971a8e676a20c820225961dd6f8e88605472582889b1d3fabf4b",
     "fdf329b938b193b8126a4bc399ab0293ffb03ac7a329cd73259b796085a2594b",
     "0785c6a7677e08cf9406544341c4c8436bf59482b6f23d412f8ca72dc336dc8f",
-    "552c0ae5b98dca6200c2476a0042513dba2bf4ea55a6d5ed5c799bc692cc774b"
+    "552c0ae5b98dca6200c2476a0042513dba2bf4ea55a6d5ed5c799bc692cc774b",
+    "e51999b3b5abf0121ef259b86012e7b251607882088e56b12e47813d56691616",
+    "93aef5760b54bac48a2353e1e78a39d3adf26a9d5638dda9457e8552784c49fb",
+    "4489259a3aa47506c85b55184c4c5039e1e1b8bdc1eafbdf9e00d1e9b2eeec61",
+    "dd30824e96681da17b914effc071993315bd1fe4793ef731fe0adbf0f26c2565",
+    "82ea87e9fd3669112b59d768d294dfae25126c02af7e683f429d8232b1f3c84a",
+    "7a2d0a3acb04c285a5b32336b1cd6e3cfdb45bf05a19cd294e1008fa90992da2"
   ],
   "titles": [
-    "Simrik Air releases names of four killed in Dolakha crash",
-    "Rare The Hobbit book found in Oxfam sells for £5,200",
-    "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
-    "Single ward in Myagdi sells oranges worth over Rs 2 million",
     "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
     "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
     "Government to form commission to investigate Dolakha helicopter crash",
@@ -5301,14 +5297,18 @@
     "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
     "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
     "6 Modern Fantasy Books That Rival The Lord of the Rings",
-    "ConfusedTCP: Linux remote kernel memory corruption on default configuration"
+    "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
+    "Dhulikhel–Khawa road section reopens from today",
+    "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’",
+    "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 6,
-      "nepal": 6,
-      "entertainment": 6,
-      "music": 6,
+      "gaming": 7,
+      "nepal": 7,
+      "entertainment": 7,
+      "music": 7,
       "ai": 1,
       "business": 2,
       "tech": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 60
+    "calls": 61
   }
 }
