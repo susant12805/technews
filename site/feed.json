@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-30T19:50:34.588194+00:00",
+  "updated": "2026-12-30T20:10:36.317836+00:00",
   "posts": [
+    {
+      "id": "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24",
+      "created_at": "2026-12-30T20:10:36.317836+00:00",
+      "category": "tech",
+      "headline": "SpaceX covertly used Anthropic AI to train Grok",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... https://news.ycombinator.com/item",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24",
+      "source_title": "SpaceX covertly used Anthropic AI to train Grok",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-30T20:10:36.317836+00:00"
+    },
     {
       "id": "7f54bf699954e8087974215644865aeefc7997a01d032f7aac3bc41489f95d3c",
       "created_at": "2026-12-30T19:50:34.588194+00:00",
@@ -2434,22 +2449,6 @@
       "headline_ne": "क्लाउडको अफिस सुइट कार्यस्थलको 'स्लोपिरेसन' तर्फको एक स्वाभाविक कदम हो",
       "summary_ne": "गुगल डक्सको क्लाउड संस्करणले पूर्ण रूपमा अर्थ राख्छ। यदि तपाईं कामको समयमा क्लाउडसँग धेरै समय बिताउनुहुन्छ, र म त्यस्ता मानिसहरूलाई चिन्छु जो यो गर्छन्, भने च्याटबटसँगै सेयर गर्न मिल्ने कागजातहरू बनाउनका लागि एउटा सजिलो ठाउँ किन नहुने? तर क्लाउड प्रयोग गर्ने प्रयास गर्दा मलाई एउटा अनौठो कुराले झस्काइरह्यो...",
       "hot_since": "2026-12-29T17:25:29.965999+00:00"
-    },
-    {
-      "id": "54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1",
-      "created_at": "2026-12-29T12:15:30.028130+00:00",
-      "category": "gaming",
-      "headline": "My favourite moment of the year was the worst part of GTA 6",
-      "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/gta-6-best-of-2026",
-      "image": "https://assetsio.gnwcdn.com/gta-6-best-of-2026-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=54e82fb808de5f0a79040c7b7542f9e74d647a2699135b28303d3df054b535d1",
-      "source_title": "My favourite moment of the year was the worst part of GTA 6",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "वर्षभरिको मेरो मनपर्ने क्षण GTA ६ को सबैभन्दा नराम्रो भाग थियो",
-      "summary_ne": "सन् २०२६ को अन्त्यसँगै, यूरोगामरले गएका १२ महिनाका हाम्रा केही मनपर्ने भिडियो गेमका क्षणहरूलाई समेट्दै उत्कृष्ट रिलिजहरूको अर्को वर्षको उत्सव मनाइरहेको छ। आज, क्रिसले आफूलाई रमाइलो किसिमले दुखी बनाउने खेलपछिको एउटा अंशको बचाउ गरेका छन्। थप पढ्नुहोस्"
     }
   ]
 }

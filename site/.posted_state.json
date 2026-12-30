@@ -1,6 +1,5 @@
 {
   "seen": [
-    "b9382a098cc3bf6a4ce4f2c8bd65db7b148d11674939101e4bfc472e184bd153",
     "3694788a963a4193960b5027a1fcec4947e8219fc8d7e1b7f63a2b7f61074569",
     "1330b8885a8523f516383827259db260e058e8e4e23f3889a5ebd0904e614ba9",
     "6f559a1bdd37637bb4db538692a56278a2e99dee61706bcb7415581b0b073ace",
@@ -4999,10 +4998,10 @@
     "d17c042d9128dd1ca74f34e53103ca5ecef4b4c124cdb453ed3c721809b8e28f",
     "7f54bf699954e8087974215644865aeefc7997a01d032f7aac3bc41489f95d3c",
     "af99dce184e33601060365c51d9a22c708be6ae2085700ca8bb96a0fb4b02aff",
-    "c6a8dd356dd923acc4ece85a53a53cb2fa4ff86c3a31590e9c6455c1f7861ab4"
+    "c6a8dd356dd923acc4ece85a53a53cb2fa4ff86c3a31590e9c6455c1f7861ab4",
+    "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24"
   ],
   "titles": [
-    "AI debt insurance cost surges to record level",
     "Morgan Eastwood, Clint’s Youngest Child,  Remembers A Father Who Was Always There For Her",
     "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
     "Rimal passes away",
@@ -5301,7 +5300,8 @@
     "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
     "Siddhartha Rana clinches gold in international karate competition",
     "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
-    "NASA’s Artemis III Short Stack Tanking Test Countdown Explained"
+    "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "SpaceX covertly used Anthropic AI to train Grok"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,12 +5311,12 @@
       "music": 18,
       "ai": 1,
       "business": 6,
-      "tech": 11,
+      "tech": 12,
       "science": 6
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 176
+    "calls": 177
   }
 }
