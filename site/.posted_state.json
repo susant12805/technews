@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e6c4c1f1d4828379ca327671b3c7aed5bb0afcf86d06a0cf825748efb30369ce",
     "6b739b35c982b5369184496feb974adb72a3463e6f5a00d2c38e5089aa7eb787",
     "e0a0b512ee60dd1d4ca68f33bf90d87227d184a7ee7a7223d0399df98b51c2f9",
     "8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2",
@@ -4999,10 +4998,10 @@
     "ea7a7f00406ff40d955816aea779447ae5a4eec2b67a6a90143efed17d3b9dbe",
     "b911d873ad2b9ec8ea1d3a5602a7361027b44c9a7d2ab224dfe4643058d5e0e1",
     "76f9ebe499c4bf7c59bdb77cd1fc2e121748bada896aece19db9c00a224705b0",
-    "bdc6c0839a8e53f84b32dcfef4073226b9300f8a8a89f169a7be4d3cc62ec03c"
+    "bdc6c0839a8e53f84b32dcfef4073226b9300f8a8a89f169a7be4d3cc62ec03c",
+    "8d33de1e93dd8e5df4a843602b83524e7822a84836410acc19546df4f4a76cd0"
   ],
   "titles": [
-    "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
     "Netflix Officially Confirms New Twilight Series for Two Seasons",
     "Govt committed to strengthening telecommunication infrastructure: Minister Timilsina",
     "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
@@ -5301,7 +5300,8 @@
     "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
     "US defends Cuba strike amid condemnation from China and Russia at UN",
     "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
-    "Google says cutting-edge AI code stolen in Christmas hack"
+    "Google says cutting-edge AI code stolen in Christmas hack",
+    "India's biggest corporate feuds that went public in 2026"
   ],
   "daily": {
     "2026-12-30": {
@@ -5310,11 +5310,11 @@
       "entertainment": 3,
       "music": 3,
       "ai": 1,
-      "business": 1
+      "business": 2
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 29
+    "calls": 30
   }
 }
