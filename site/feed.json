@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T14:00:46.013735+00:00",
+  "updated": "2026-12-30T14:05:39.671057+00:00",
   "posts": [
+    {
+      "id": "ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721",
+      "created_at": "2026-12-30T14:05:39.671057+00:00",
+      "category": "tech",
+      "headline": "SwitchBot Unveils Second-Generation AI Art Frame",
+      "summary": "SwitchBot has introduced its second-generation AI Art Frame featuring a color E Ink display. A reviewer who previously disliked muted color E Ink screens noted that the new device changed their perspective.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ad66a668ea4722baedb2ca51edb96dfb1ca6d5a6f0c62ab26641fc72de70e721",
+      "headline_ne": "स्विचबटले नयाँ एआई आर्ट फ्रेम सार्वजनिक गर्यो",
+      "summary_ne": "स्विचबटले रङ्गीन इ-इङ्क डिस्प्लेसहितको आफ्नो दोस्रो पुस्ताको एआई आर्ट फ्रेम सार्वजनिक गरेको छ। यसअघि मन्द रङ्गीन इ-इङ्क स्क्रिन मन नपराउने एक समिक्षकले नयाँ उपकरणले आफ्नो दृष्टिकोण बदलेको बताएका छन्।",
+      "source_title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "322d886384b2f02169df2163e3db37b284116d76b47916b1fb34e0d9fe4ce200",
       "created_at": "2026-12-30T14:00:46.013735+00:00",
@@ -2427,23 +2443,6 @@
       "hot": false,
       "headline_ne": "टम्बलरले ह्यारी पोटरको एचबीओ शोको विरोध गर्दै 'ग्रिल्ड चिज' लाई ट्रेन्डिङमा ल्यायो",
       "summary_ne": "#ग्रिल्ड चिज #गोन्चारोभ"
-    },
-    {
-      "id": "95ba247340cf48dc5e6a82923cc910695defff6f957b3c1eef8e11290713b7de",
-      "created_at": "2026-12-29T03:50:31.201451+00:00",
-      "category": "music",
-      "headline": "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
-      "summary": "Whether you need ideas, inspiration or a list of supplies, consider this your guide to creating a vision board worthy of displaying.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/product-recommendations/how-to-make-a-vision-board-1235575874/",
-      "image": "https://www.billboard.com/wp-content/uploads/2024/01/2027-vision-board-book.jpg?w=942&amp;h=623&amp;crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=95ba247340cf48dc5e6a82923cc910695defff6f957b3c1eef8e11290713b7de",
-      "source_title": "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "सन् २०२७ का लागि भिजन बोर्ड कसरी बनाउने: नयाँ वर्षमा आफ्ना लक्ष्यहरू पूरा गर्न उत्कृष्ट तस्बिरहरू, उद्धरणहरू र पुस्तकहरू",
-      "summary_ne": "तपाईलाई विचार, प्रेरणा वा सामग्रीहरूको सूची जे चाहियो bनि, यसलाई प्रदर्शन गर्न लायक भिजन बोर्ड बनाउने तपाईंको मार्गनिर्देशન मान्नुहोस्।",
-      "hot_since": "2026-12-29T17:10:25.158969+00:00"
     }
   ]
 }
