@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T13:00:44.054020+00:00",
+  "updated": "2026-12-30T13:10:31.058283+00:00",
   "posts": [
+    {
+      "id": "43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
+      "created_at": "2026-12-30T13:10:31.058283+00:00",
+      "category": "tech",
+      "headline": "Smart gadget vendors added unnecessary tech to basic appliances in 2026",
+      "summary": "Opinion coverage notes that smart gadget vendors pushed software and connectivity onto basic devices like refrigerators in 2026. Commentators argue that essential appliances should remain functional without needing constant software updates.",
+      "source_name": "Ars Technica",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
+      "headline_ne": "स्मार्ट ग्याजेट विक्रेताहरूले २०२६ मा आधारभूत उपकरणहरूमा अनावश्यक प्रविधि थपे",
+      "summary_ne": "सन् २०२६ मा स्मार्ट ग्याजेट विक्रेताहरूले फ्रिज जस्ता आधारभूत उपकरणहरूमा सफ्टवेयर र कनेक्टिभिटी जोडेको विचारमा उल्लेख गरिएको छ। विश्लेषकहरूको तर्क छ कि अत्यावश्यक उपकरणहरू निरन्तर सफ्टवेयर अपडेट बिना पनि कार्य गर्न सक्षम हुनुपर्छ।",
+      "source_title": "Smart gadget vendors made dumb devices feel smart in 2026",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821",
       "created_at": "2026-12-30T13:00:44.054020+00:00",
@@ -2430,23 +2446,6 @@
       "hot": false,
       "headline_ne": "आर्थिक डाइजेस्ट: नेपालका व्यापारिक समाचारहरूको एक झलक",
       "summary_ne": "काठमाडौं: इकोनोमिक डाइजेस्टले नेपालका प्रमुख व्यापारिक घटनाक्रमहरूको संक्षिप्त तर विस्तृत सार प्रस्तुत गर्दछ, जुन स्पष्ट र सहज रूपमा प्रस्तुत गरिएको छ। नेपालको आर्थिक परिदृश्यले मिश्रित तस्बिर प्रस्तुत गरेको छ, जसमा प्रशस्त बैंकिङ तरलता र बढ्दो डिजिटल विशेषताहरू रहेका छन्..."
-    },
-    {
-      "id": "58dbb804969a190e6cd7d2ea89e92de450c85a22e249d152f9ce929d61b94a92",
-      "created_at": "2026-12-29T02:40:37.120982+00:00",
-      "category": "entertainment",
-      "headline": "Daniel Lillford, Trailer Park Boys Actor, Dies on Christmas Day",
-      "summary": "Character actor Daniel Lillford, known for playing Private and Colonel Leslie Dancer on Trailer Park Boys, has died. The official site for the Canadian mockumentary sitcom confirmed his passing on Christmas Day. He also appeared on television shows such as Diggstown.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Daniel-Lillford-.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=58dbb804969a190e6cd7d2ea89e92de450c85a22e249d152f9ce929d61b94a92",
-      "headline_ne": "ट्रेलर पार्क ब्वाइजका अभिनेता ड्यानियल लिलफोर्डको क्रिसमसको दिन निधन",
-      "summary_ne": "ट्रेलर पार्क ब्वाइज र डिग््सटाउन जस्ता शोहरूमा अभिनय गरेका चरित्र अभिनेता ड्यानियल लिलफोर्डको निधन भएको छ। क्यानाडाली मकुमेन्ट्री सिटकम ट्रेलर पार्क ब्वाइजको आधिकारिक साइटले क्रिसमसको दिन उनको निधन भएको पुष्टि गरेको छ।",
-      "source_title": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-29T02:40:37.120982+00:00"
     }
   ]
 }
