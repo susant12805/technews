@@ -1,8 +1,5 @@
 {
   "seen": [
-    "3a08a2350950ebacd1be9098a78f51e46bdebe77b44057b87dc3afb4877fee19",
-    "bd568d54950471c4425924f779645310d0e9f42c1b161915634e553750c8ee43",
-    "71529b447758c48f40dc5740e262a4a35f2bfc0a4be97d31015ef68aef970785",
     "6ab7b10a8de68f05db1a87ae091057a35b4b9ae847b7c77208033e088369e556",
     "ce768026cff07aa41906921d2ac774d55f4f39a3cae4d694b4e08f5a64aa1414",
     "9528641177d2cb236c50b3e6c214598660b617b967a044f327fb741baf89c1aa",
@@ -4999,12 +4996,12 @@
     "687451acebb8cba2464d5313407f22b3406335be15721dd262e5afcb90e6505b",
     "6cbcf375318448523079bf30648c476428f6413c5d9366ea67bdd078e02f1d08",
     "d1de8b83d2638d503f29eb21a7da77a441e74c22d2ae6bee2f4d37bee84881ea",
-    "532348a3597c8f015106904fb17d4b6b68e07c8c2afe5ff93358c184838bfdc9"
+    "532348a3597c8f015106904fb17d4b6b68e07c8c2afe5ff93358c184838bfdc9",
+    "105a564d3217db4c463b55f2f495b95a9212f0161f43c01e267705287a09de53",
+    "c3d6b6d527ce0bdb4940b5d80c93fe0496637db09a957700ceb9cb163dd38a91",
+    "2fae8841a5af4d54f14564f6af535dec6a4556ec134b046268e67e1e8a40d39a"
   ],
   "titles": [
-    "Rail passengers urged not to travel as 'extremely busy' services expected",
-    "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
-    "Lamabagar crash ends veteran helicopter pilot Bimal Sapkota’s flying career",
     "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
     "Deluxe albums are keeping us hooked - for better or worse",
     "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
@@ -5301,13 +5298,16 @@
     "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
     "Avengers: Doomsday Is Getting A Commentary Track From The Men Whose Every Word Has Made Fans Angrier About The Movie",
     "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
-    "The best new popular-science books of January 2027"
+    "The best new popular-science books of January 2027",
+    "Indian Ambassador Dalela calls on Chief Election Commissioner Karki",
+    "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
+    "'Giant of Northern Soul' Russ Winstanley dies"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 9,
-      "nepal": 9,
-      "entertainment": 9,
+      "gaming": 10,
+      "nepal": 10,
+      "entertainment": 10,
       "music": 9,
       "ai": 1,
       "business": 3,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 90
+    "calls": 91
   }
 }
