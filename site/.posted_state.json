@@ -1,6 +1,5 @@
 {
   "seen": [
-    "26a966abece1ded74fc9ee60cf00c6c96a3f4b907a1ef50a022359a5aac7cb4d",
     "0a8596349611c77903bb990b4bc407bf7350ec6968077f64e45e26c9b5bd9558",
     "22b058baff40aa02d75f220cf90bd4f830cbc9e181b99afe42a2aea0e05a31b2",
     "ef4518cc6582bef2691dffb5dc1a220abfc95bda2a853acab5a809ff087bdd5e",
@@ -4999,10 +4998,10 @@
     "8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953",
     "ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae",
     "22fd0c9c006e0e74e018e246eab45f0d86550b35abb3181b7c9f031121685f5e",
-    "abdceff32b3e1f275acb1a64da352b6447e73662e92c5aa21d40d20eedf90fed"
+    "abdceff32b3e1f275acb1a64da352b6447e73662e92c5aa21d40d20eedf90fed",
+    "16a96d1370c9cc204e916cd934e4fc8c33ba910e1f7f96988d25e197dec292f1"
   ],
   "titles": [
-    "Woman arrested with counterfeit currency in Kathmandu",
     "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
     "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
     "Turns Out People Really Did Want a Sexier Wuthering Heights — It’s Officially One of the Biggest Movies of 2026",
@@ -5301,7 +5300,8 @@
     "The Defining Moments for Reparto Music in 2026",
     "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
     "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
-    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
+    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+    "Show HN: Websites that closed for the holidays for security reasons"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,12 +5311,12 @@
       "music": 12,
       "ai": 1,
       "business": 6,
-      "tech": 9,
+      "tech": 10,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 139
+    "calls": 140
   }
 }

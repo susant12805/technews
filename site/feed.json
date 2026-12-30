@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T15:40:40.033550+00:00",
+  "updated": "2026-12-30T15:45:56.538622+00:00",
   "posts": [
+    {
+      "id": "16a96d1370c9cc204e916cd934e4fc8c33ba910e1f7f96988d25e197dec292f1",
+      "created_at": "2026-12-30T15:45:56.538622+00:00",
+      "category": "tech",
+      "headline": "Websites that closed for the holidays for security reasons",
+      "summary": "A new blog post discusses websites that temporarily shut down over the holidays due to security concerns. The topic was shared on Hacker News.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "image": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=16a96d1370c9cc204e916cd934e4fc8c33ba910e1f7f96988d25e197dec292f1",
+      "headline_ne": "सुरक्षा कारणले छुट्टिका समयमा बन्द भएका वेबसाइटहरू",
+      "summary_ne": "एउटा नयाँ ब्लग पोस्टमा सुरक्षासम्बन्धी चिन्ताका कारण छुट्टिका समयमा अस्थायी रूपमा बन्द भएका वेबसाइटहरूप्रति चर्चा गरिएको छ। यो विषय ह्याकर न्युजमा साझा गरिएको थियो।",
+      "source_title": "Show HN: Websites that closed for the holidays for security reasons",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-30T15:45:56.538622+00:00"
+    },
     {
       "id": "22fd0c9c006e0e74e018e246eab45f0d86550b35abb3181b7c9f031121685f5e",
       "created_at": "2026-12-30T15:40:40.033550+00:00",
@@ -2423,23 +2440,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-29T06:30:41.842348+00:00"
-    },
-    {
-      "id": "1309a2e639458c7ba5ebdf0c8a52995c812381ad907e98fe00393a7d6dca9521",
-      "created_at": "2026-12-29T06:15:36.632322+00:00",
-      "category": "music",
-      "headline": "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
-      "summary": "Musicians expressed their various positions on the military operation in social media statements.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/cuba-attack-stars-react-roger-waters-garbage-tom-morello-1236414004/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1309a2e639458c7ba5ebdf0c8a52995c812381ad907e98fe00393a7d6dca9521",
-      "source_title": "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "रोजर वाटरर्स, गार्बेज, इमिलियो इस्टेफान लगायतले क्युमाथि अमेरिकी आक्रमणको प्रतिक्रिया दिए, केहीको निन्दा त केहीको समर्थन",
-      "summary_ne": "संगीतिक कलाकारहरूले सामाजिक सञ्जालमार्फत सैन्य कारबाहीप्रति आफ्ना विभिन्न धारणा व्यक्त गरेका छन्।",
-      "hot_since": "2026-12-30T02:40:24.977361+00:00"
     }
   ]
 }
