@@ -1,6 +1,5 @@
 {
   "seen": [
-    "630278ed1c5b202055d7bdf84ac287152750befa9a55a5744fce2a29b80f502f",
     "a01e36501d484d35a3f8d292a127e1f77064d966e0c794895f4a1082d87220de",
     "1db805ea4c4d5f9d7196eb755ad3902a66a6ded59f602766dfe7f3effcd28f93",
     "4afe2b25691b344b74435f5f50179c017a58e3ef43e187515f7efa500d814e35",
@@ -4999,10 +4998,10 @@
     "c990b185b83d553effeb3c0fc1f50e0de3dd6d83c3b47c477cf5c54cd5498f32",
     "cc23ba930729efe7c3871f5fa20812fc2f9f880d4deece9da107c8a472633ecf",
     "22172f25ca7ea68155d2c748ed4669ade6aaa3921554d4e90332a16a66a34203",
-    "f341eaa75ea2b0892936460657e0a065e3de8ff549f5aa9975ef23a38a9c5dc3"
+    "f341eaa75ea2b0892936460657e0a065e3de8ff549f5aa9975ef23a38a9c5dc3",
+    "3cd0c7f6f67636f0e132fe41766e273b46827ab7a128a7b8cf85d1ff491eb13b"
   ],
   "titles": [
-    "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
     "Rail passengers urged not to travel as 'extremely busy' services expected",
     "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
     "Lamabagar crash ends veteran helicopter pilot Bimal Sapkota’s flying career",
@@ -5301,7 +5300,8 @@
     "Festivals inspire efforts to build a civilized, progressive society: Speaker Aryal",
     "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
     "Avengers: Doomsday Is Getting A Commentary Track From The Men Whose Every Word Has Made Fans Angrier About The Movie",
-    "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks"
+    "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
+    "The best new popular-science books of January 2027"
   ],
   "daily": {
     "2026-12-30": {
@@ -5312,11 +5312,11 @@
       "ai": 1,
       "business": 3,
       "tech": 2,
-      "science": 1
+      "science": 2
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 83
+    "calls": 84
   }
 }
