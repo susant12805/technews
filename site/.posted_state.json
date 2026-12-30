@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c9c485f1fe4f486dff91ec3434cb8593f82538125eeb582cb92ce5199b4da734",
     "1b6ca158b05a965b0c5a533b9e1dfe2378f1e76fcd828499358d9381da88d738",
     "f3897ee25abe007bff37aacb74bc2a1a143f4cabb8c371633bb06b8517e5bc78",
     "04c8c8133a788d4203a327e07f7eeb024f71714e63dd5702637bdeda9048e4e6",
@@ -4999,7 +4998,8 @@
     "abfcc2a7116cec65db1bc3a3451234c5e09f69e9fa357d102a576663d3392d76",
     "f22ac45e61ef9b340da02ae33fbf695292ed3532ef02ee513ff56230ceecbaa3",
     "210d0c8da334923944f37e2cc57d0fb6f5b05bdaff78732ad67d383e8d847d19",
-    "f40729808068bc2319c654ed33738ea8a8ed8ab83d24016bbf6402049fb98deb"
+    "f40729808068bc2319c654ed33738ea8a8ed8ab83d24016bbf6402049fb98deb",
+    "c990b185b83d553effeb3c0fc1f50e0de3dd6d83c3b47c477cf5c54cd5498f32"
   ],
   "titles": [
     "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 81
+    "calls": 82
   }
 }
