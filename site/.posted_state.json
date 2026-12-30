@@ -1,7 +1,5 @@
 {
   "seen": [
-    "97eca2b4e87b990845f63f29ea5a1648fa5a691b98de15733c16dbad82eeb92d",
-    "fa3ddd3ac4fdcf83982486d9757f03ea576c0f36386eac74d431a6ecc19ac2bc",
     "dc2375790e15020b6d67ace9516b3e8b72870956eb64892b988b4c6d92d25a6e",
     "b9382a098cc3bf6a4ce4f2c8bd65db7b148d11674939101e4bfc472e184bd153",
     "3694788a963a4193960b5027a1fcec4947e8219fc8d7e1b7f63a2b7f61074569",
@@ -4999,10 +4997,11 @@
     "813d7a79a9ab97f474c241b41cfe532a9fb4669fb588804e8fdb031b2910801b",
     "fd0d210a1bb6907318eb3b095d7804dec238d171a6bb405df667350bdd87515e",
     "ad60fd09ffa9a4c51383aee92aa6f2245bf574dd9c8e046bb5eef69b221234f0",
-    "d17c042d9128dd1ca74f34e53103ca5ecef4b4c124cdb453ed3c721809b8e28f"
+    "d17c042d9128dd1ca74f34e53103ca5ecef4b4c124cdb453ed3c721809b8e28f",
+    "7f54bf699954e8087974215644865aeefc7997a01d032f7aac3bc41489f95d3c",
+    "af99dce184e33601060365c51d9a22c708be6ae2085700ca8bb96a0fb4b02aff"
   ],
   "titles": [
-    "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
     "AI debt insurance cost surges to record level",
     "Morgan Eastwood, Clint’s Youngest Child,  Remembers A Father Who Was Always There For Her",
     "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
@@ -5301,7 +5300,8 @@
     "NYC Gay Bar Receives Death Threats After Airing ‘Harry Potter’ Series: ‘The Outrage Was Not Something We Were Equipped to Fully Handle’",
     "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
     "Siddhartha Rana clinches gold in international karate competition",
-    "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More"
+    "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
+    "NASA’s Artemis III Short Stack Tanking Test Countdown Explained"
   ],
   "daily": {
     "2026-12-30": {
@@ -5312,11 +5312,11 @@
       "ai": 1,
       "business": 6,
       "tech": 11,
-      "science": 5
+      "science": 6
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 173
+    "calls": 174
   }
 }

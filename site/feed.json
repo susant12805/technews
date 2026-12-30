@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T19:25:30.576808+00:00",
+  "updated": "2026-12-30T19:50:34.588194+00:00",
   "posts": [
+    {
+      "id": "7f54bf699954e8087974215644865aeefc7997a01d032f7aac3bc41489f95d3c",
+      "created_at": "2026-12-30T19:50:34.588194+00:00",
+      "category": "science",
+      "headline": "NASA Prepares for Artemis III Short Stack Tanking Test",
+      "summary": "NASA's launch team at the Kennedy Space Center is preparing for a short stack tanking test ahead of the Artemis III mission. The upcoming mission will send four astronauts to test rendezvous and docking objectives in low Earth orbit.",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=7f54bf699954e8087974215644865aeefc7997a01d032f7aac3bc41489f95d3c",
+      "headline_ne": "नासाले आर्टेमिस ३ का लागि ट्याङ्किङ परीक्षणको तयारी गर्दै",
+      "summary_ne": "आर्टेमिस ३ मिशनअघि नासाको केनेडी स्पेस सेन्टरको प्रक्षेपण टोलीले सर्ट स्ट्याक ट्याङ्किङ परीक्षणको तयारी गरिरहेको छ। आगामी मिशनले चार अन्तरिक्ष यात्रीहरूलाई तल्लो पृथ्वी कक्षमा मिलन र डकिङ उद्देश्यहरूको परीक्षण गर्न पठाउनेछ।",
+      "source_title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "ad60fd09ffa9a4c51383aee92aa6f2245bf574dd9c8e046bb5eef69b221234f0",
       "created_at": "2026-12-30T19:25:30.576808+00:00",
@@ -2430,22 +2446,6 @@
       "hot": false,
       "headline_ne": "वर्षभरिको मेरो मनपर्ने क्षण GTA ६ को सबैभन्दा नराम्रो भाग थियो",
       "summary_ne": "सन् २०२६ को अन्त्यसँगै, यूरोगामरले गएका १२ महिनाका हाम्रा केही मनपर्ने भिडियो गेमका क्षणहरूलाई समेट्दै उत्कृष्ट रिलिजहरूको अर्को वर्षको उत्सव मनाइरहेको छ। आज, क्रिसले आफूलाई रमाइलो किसिमले दुखी बनाउने खेलपछिको एउटा अंशको बचाउ गरेका छन्। थप पढ्नुहोस्"
-    },
-    {
-      "id": "d15413f6f32024efdc5aaffbadab92c3d46cc1dc40b280c6df27d83b718bf44c",
-      "created_at": "2026-12-29T12:15:30.024670+00:00",
-      "category": "entertainment",
-      "headline": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
-      "summary": "Hiam Abbass (“Succession”) and Sofia Asir (“Moonknight”) have teamed for “Song of the Birds” from BAFTA-nominated British-Lebanese filmmaker Naaman Azhari. The sci-fi short — set in Gaza in 2048 — reunites the pair following their appearance together in Annemarie Jacir’s 2025…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Abbass-Asir.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d15413f6f32024efdc5aaffbadab92c3d46cc1dc40b280c6df27d83b718bf44c",
-      "source_title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "गाजाको पृष्ठभूमिमा बन्ने साइन्स फिक्सन फिल्म ‘सङ अफ द बर्ड्स’ मा हियाम अब्बास र सोफिया आसिरको पुनर्मिलन (विशेष)",
-      "summary_ne": "‘सक्सेसन’ की हियाम अब्बास र ‘मुननाइट’ की सोफिया आसिर BAFTA-मनोनित ब्रिटिश-लेबनिज फिल्म निर्माता नाअमान अजहारीको फिल्म ‘सङ अफ द बर्ड्स’ मा सहकार्य गरेका छन्। सन् २०४८ को गाजाको पृष्ठभूमिमा आधारित यस साइन्स फिक्सन सर्ट फिल्ममा अन्नमारी जासिरको २०२५ को..."
     }
   ]
 }
