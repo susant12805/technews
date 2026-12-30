@@ -1,6 +1,5 @@
 {
   "seen": [
-    "eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe",
     "ba66ff6f9756cfb4eb0b128f397ffce8023f38cbd36e9901c22bb308c00b44e5",
     "262bf506e3e1dae9622e476fb7031c3d2c8c25cde59e426baece687562b392ab",
     "4009cd96dd72937025034d39b617c46eaeb7f660099f62532cbcb24464ecd96f",
@@ -4999,10 +4998,10 @@
     "8bdc7f82f30cb0f39ab737f625bafec4c51076ab6e48eef87a7ee8f55a9bc9d2",
     "6b69ccdc5d5a25f1d645653ce86017a6de4ac3b42fbc57270c75f79f4155892f",
     "e0b71015426e4fdb7ef3aad45b8126fa9dfa9a3aab5c3d7e6ed6a28fbfe69598",
-    "7ab920b4c68309131bcfc8c4bda6d35f75029df584510f6d34e511b4b2e1706c"
+    "7ab920b4c68309131bcfc8c4bda6d35f75029df584510f6d34e511b4b2e1706c",
+    "d59403fd4f355a26146a132c29932c1a968db00a147d3240b8276c983dc3f821"
   ],
   "titles": [
-    "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect",
     "Asia-Pacific ends 2026 on high cyber alert",
     "Historic Paris BHV department store closes after 170 years",
     "Record rush to court before no-fault evictions ended",
@@ -5301,7 +5300,8 @@
     "Arrest warrant issued against Rudra Pandey in ‘fake PhD’ case",
     "‘Friday the 13th’ Franchise Owners Take a Machete to Paramount’s Math in Latest Lawsuit",
     "The surprising truth about how much protein you really need",
-    "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
+    "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
+    "Nvidia funded an explosion of AI companies — now it might leave them hanging"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,12 +5311,12 @@
       "music": 9,
       "ai": 1,
       "business": 3,
-      "tech": 4,
+      "tech": 5,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 116
+    "calls": 117
   }
 }
