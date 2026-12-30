@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a4009982fc7aa6089f84a6e0aecf8c02d0e0132bc5b96db60a522c685a69dd15",
-    "35ad90370b10a99618cc14551da149dd6acfcf14a1bde508eb6556b627ec122f",
-    "781254ae8a583c24c1504dd9777d9d4393be25615d3bd26091be0f213236fa68",
-    "e1eff517ba0d3c9098d8b4cd5d9558ade8bedb04222a7120e9e8fac5114584f2",
     "e853a649188ba25972fd5d27cfab8330397d33b30af43af9a6a626367283af19",
     "7d3e87263e4025f6988d74779b44c087f99ef7288fdeb235d06afdb223643f22",
     "dad492f0ae2f218f51777fb69709bfa3da28d97b369af43a52b01777d623c5ea",
@@ -4999,12 +4995,13 @@
     "d7c83657f96deec9d8cf48ef7a55b54896c62aebd7cbb8b3d380290590974482",
     "8c60dc8316af5b4dbbf64a7196b096a71f95d1cddfb792aa1f75a609bbe19b19",
     "929464bbf0e2a77a43c7f91cb7e3d1cbce88ac5898c5f341b11df9a6cef18398",
-    "a4e490a8bbe65532bd47bcfe2805cf642e485f5350780e5fec0160c557600fab"
+    "a4e490a8bbe65532bd47bcfe2805cf642e485f5350780e5fec0160c557600fab",
+    "ca05d1fc9a48009c8815e1ab2f1ec784622c590a8d5c08fe7720b2b4b0ec21dc",
+    "cb93f19b7eda4eced38092f2bc4e6b7afa80be4c26a7a3d5670d2b8c6e340276",
+    "69ca269e7d87f1f8a67e389552a871ee897a1494208f909eaccc5e17d1df6995",
+    "879a412689f786e09bbbdca79083483537aa653bcbe0ee6ad3c2cda4c52696b5"
   ],
   "titles": [
-    "Don't Expect A Metaphor: ReFantazio Follow Up Announcement Anytime Soon",
-    "Deluxe albums are keeping us hooked - for better or worse",
-    "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
     "RSP Chair Lamichhane returns to Kathmandu",
     "8 Most Entertaining Sci-Fi Books of the 21st Century That Are Impossible to Put Down",
     "Ruth Jones vows Gavin and Stacey will not return to screens",
@@ -5301,13 +5298,16 @@
     "The best new popular-science books of January 2027",
     "Indian Ambassador Dalela calls on Chief Election Commissioner Karki",
     "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
-    "'Giant of Northern Soul' Russ Winstanley dies"
+    "'Giant of Northern Soul' Russ Winstanley dies",
+    "Snowfall blocks Mid-Hill Highway along Baglung–Rukum section",
+    "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
+    "7 Greatest Werewolf Horror Movies of All Time"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 10,
-      "nepal": 10,
-      "entertainment": 10,
+      "gaming": 11,
+      "nepal": 11,
+      "entertainment": 11,
       "music": 9,
       "ai": 1,
       "business": 3,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 100
+    "calls": 101
   }
 }
