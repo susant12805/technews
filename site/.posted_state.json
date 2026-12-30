@@ -1,7 +1,5 @@
 {
   "seen": [
-    "6109e116e6bd814477bd286b1c8c02cf84ecb58775390b62f83333e3683beeff",
-    "00268788e0ef916bef5e9e14f7b7c310ccf470c78b2b50e2ad1b3b37b203564b",
     "cf030aa2cfc262793e89031280fccf9b7f86f14f6bdb99e00a2b249626653ad3",
     "12667a7f88fae0aa3de26271661376db0d050b87759dc8bf48ba55014ccb8139",
     "56319aa00d46f599499f866614ea7d5c121a2cf7a4445aeea7efea82cd88b544",
@@ -4999,10 +4997,11 @@
     "8e06779a4d9ad2cc157ca37344e36e44c985ae64bcf50dbcaa60b8d8b3f5118c",
     "78baf89d7b7974f420536e93c8d472b7d7d86f6c0b63c066b0fcf14f1f84f1f6",
     "57f02eeb7e52c42e361987cb0ccc81a5037939e80531e4882f779f1ded20e2c9",
-    "0ca94dfbafed8c369bc0121a49665c5e0ac071a7047aeed3d661d5a459290ca5"
+    "0ca94dfbafed8c369bc0121a49665c5e0ac071a7047aeed3d661d5a459290ca5",
+    "ca8471ef906928b7e30b72c541cfd4f76548d82690a8794625f797a494e7c226",
+    "a1714ff69b8230692892cd5dbf54aa4343d935749b060b2f1c6293988670c9cf"
   ],
   "titles": [
-    "Three killed in 19 road accidents across Kathmandu Valley",
     "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
     "Netflix Officially Confirms New Twilight Series for Two Seasons",
     "Govt committed to strengthening telecommunication infrastructure: Minister Timilsina",
@@ -5301,7 +5300,8 @@
     "Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist",
     "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
     "US defends Cuba strike amid condemnation from China and Russia at UN",
-    "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027"
+    "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
+    "Google says cutting-edge AI code stolen in Christmas hack"
   ],
   "daily": {
     "2026-12-30": {
@@ -5309,7 +5309,8 @@
       "nepal": 3,
       "entertainment": 3,
       "music": 3,
-      "ai": 1
+      "ai": 1,
+      "business": 1
     }
   },
   "llm": {
