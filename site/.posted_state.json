@@ -1,10 +1,5 @@
 {
   "seen": [
-    "3694788a963a4193960b5027a1fcec4947e8219fc8d7e1b7f63a2b7f61074569",
-    "1330b8885a8523f516383827259db260e058e8e4e23f3889a5ebd0904e614ba9",
-    "6f559a1bdd37637bb4db538692a56278a2e99dee61706bcb7415581b0b073ace",
-    "32c9963c0c0ba864c2f1dd85b5a136ce31a723c82db2982cdd6bb47fe7128553",
-    "5045fbf9a02194edaec8d4aade8cf44d8e502c1c8744e2910a4db117876666bb",
     "3a1bb78adf825d5d76afc16a2ad91bd2f2910907fc4526ca708778690f7ed114",
     "c9f54deffb6a4231516a3128ac0cf97221ba28f87597a49d6c157b43e6a2961a",
     "b5d4e8f8fad73591dd81ba7cb2624246677afda879cf8a2257ce170becf7a320",
@@ -4999,10 +4994,14 @@
     "7f54bf699954e8087974215644865aeefc7997a01d032f7aac3bc41489f95d3c",
     "af99dce184e33601060365c51d9a22c708be6ae2085700ca8bb96a0fb4b02aff",
     "c6a8dd356dd923acc4ece85a53a53cb2fa4ff86c3a31590e9c6455c1f7861ab4",
-    "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24"
+    "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24",
+    "970f7df8b5ea3b5966952d58f9b6323072b6283b34fe43750455bb5204012f3e",
+    "8dfd2ca20040ca11fbb69ee4e7c722824f3a8303bc3c45d1ba696d1c10a1c691",
+    "868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
+    "868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
+    "a3952c02a74486091f384c82c9b43f3491cad9b1d462d8e234f3dd0d467e1629"
   ],
   "titles": [
-    "Morgan Eastwood, Clint’s Youngest Child,  Remembers A Father Who Was Always There For Her",
     "Doja Cat Is Unloading On Square Enix: ‘Your Website Is So Garbage’",
     "Rimal passes away",
     "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -5301,7 +5300,8 @@
     "Siddhartha Rana clinches gold in international karate competition",
     "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
     "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-    "SpaceX covertly used Anthropic AI to train Grok"
+    "SpaceX covertly used Anthropic AI to train Grok",
+    "The Trump Administration doesn't have a science policy; it has four"
   ],
   "daily": {
     "2026-12-30": {
@@ -5312,11 +5312,11 @@
       "ai": 1,
       "business": 6,
       "tech": 12,
-      "science": 6
+      "science": 7
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 177
+    "calls": 178
   }
 }

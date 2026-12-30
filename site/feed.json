@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T20:10:36.317836+00:00",
+  "updated": "2026-12-30T20:15:45.844281+00:00",
   "posts": [
+    {
+      "id": "868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
+      "created_at": "2026-12-30T20:15:45.844281+00:00",
+      "category": "science",
+      "headline": "Trump Administration Has Four Distinct Science Policies",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
+      "headline_ne": "ट्रम्प प्रशासनसँग चारवटा भिन्न विज्ञान नीतिहरू छन्",
+      "summary_ne": "ट्रम्प प्रशासनको विज्ञानप्रतिको दृष्टिकोणमा एकीकृत रणनीतिको अभाव छ र यसले चारवटा फरक नीतिहरू सञ्चालन गरिरहेको छ। एक विश्लेषण अनुसार, यसले प्रशासनको विज्ञानप्रतिको दृष्टिकोणलाई आवश्यकभन्दा बढी अन्योलपूर्ण बनाएको छ।",
+      "source_title": "The Trump Administration doesn't have a science policy; it has four",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "45196804f947b137674601ee5073e9a5921fa8a06949b6ea8664b2f57e387f24",
       "created_at": "2026-12-30T20:10:36.317836+00:00",
@@ -2432,23 +2448,6 @@
       "hot": false,
       "headline_ne": "ठूला प्रविधि कम्पनीहरूसँग सम्बन्धित कांग्रेसका ठूला योजनाहरूको एक मार्गदर्शिका",
       "summary_ne": "सन् २०२६ को मध्यावधि चुनावमा डेमोक्रेट्सहरूले ठूला प्रविधि (बिग टेक) र कृत्रिम बौद्धिकता (एआई) नियमनका बारेमा ठूला कुरा गरेका थिए। जनवरी ३ मा आउँदा उनीहरूले ती योजनाहरूलाई कार्यान्वयनमा ल्याउने अवसर पाउनेछन्। यो चुनाव जवाफदेहिता र वहन क्षमतासम्बन्धी सन्देशहरूद्वारा प्रभावित थियो, जसमध्ये केही..."
-    },
-    {
-      "id": "b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c",
-      "created_at": "2026-12-29T13:00:49.826575+00:00",
-      "category": "tech",
-      "headline": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b693adb911cd1e4fee1bf142674f370c03ee06e7a89281d3ecb94becbc4b672c",
-      "source_title": "Claude’s office suite is a logical step toward workplace slopification",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "क्लाउडको अफिस सुइट कार्यस्थलको 'स्लोपिरेसन' तर्फको एक स्वाभाविक कदम हो",
-      "summary_ne": "गुगल डक्सको क्लाउड संस्करणले पूर्ण रूपमा अर्थ राख्छ। यदि तपाईं कामको समयमा क्लाउडसँग धेरै समय बिताउनुहुन्छ, र म त्यस्ता मानिसहरूलाई चिन्छु जो यो गर्छन्, भने च्याटबटसँगै सेयर गर्न मिल्ने कागजातहरू बनाउनका लागि एउटा सजिलो ठाउँ किन नहुने? तर क्लाउड प्रयोग गर्ने प्रयास गर्दा मलाई एउटा अनौठो कुराले झस्काइरह्यो...",
-      "hot_since": "2026-12-29T17:25:29.965999+00:00"
     }
   ]
 }
