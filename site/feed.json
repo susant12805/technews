@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T16:47:39.327142+00:00",
+  "updated": "2026-12-30T16:50:35.182656+00:00",
   "posts": [
+    {
+      "id": "ea642145f92ad8ae0e4534f669813f41b5bb9927c28e480e0ba0617c621c6038",
+      "created_at": "2026-12-30T16:50:35.182656+00:00",
+      "category": "music",
+      "headline": "Patti Smith 'Year of Horses' Documentary Sets Theatrical Release",
+      "summary": "Magnolia Pictures has scheduled the theatrical release of the Steven Sebring-directed documentary 'Year of Horses' for February 12, 2027.",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/patti-smith-year-of-horses.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ea642145f92ad8ae0e4534f669813f41b5bb9927c28e480e0ba0617c621c6038",
+      "headline_ne": "पटी स्मिथको 'इयर अफ हर्सिज' वृत्तचित्रको हल प्रदर्शन मिति तय",
+      "summary_ne": "म्याग्नोलिया पिक्चरले स्टिभन सेब्रिङद्वारा निर्देशित 'इयर अफ हर्सिज' वृत्तचित्र २०२७ फेब्रुअरी १२ मा हलमा प्रदर्शन गर्ने भएको छ।",
+      "source_title": "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "4e965e7dd870f6d8fcc56e63b774c3f345bd9d3207a664a8198ab24fe1e0c1fe",
       "created_at": "2026-12-30T16:47:39.327142+00:00",
@@ -2426,23 +2442,6 @@
       "hot": false,
       "headline_ne": "ओलिभिया रोड्रिगोले ‘टेक मि होम (फोर क्रिष्टमस)’ मार्फत बिलबोर्ड चार्टमा रचे इतिहास",
       "summary_ne": "यो गीत 'हट रक एन्ड अल्टरनेटिभ सङ्ग्स्' र 'हट अल्टरनेटिभ सङ्ग्स्' दुवै चार्टको शीर्ष स्थानमा पुग्ने पहिलो पर्वसम्बन्धी (हलिडे) ट्र्याक बनेको छ।"
-    },
-    {
-      "id": "7b2f319520cc6b27ae910094fc70c446bdf140488ebd9b70bc2c7dac9d313fa9",
-      "created_at": "2026-12-29T08:40:36.687805+00:00",
-      "category": "nepal",
-      "headline": "Nepal Government Recommends Ending Special Parliament Session",
-      "summary": "Kathmandu, December 29 The government has recommended that the special session of Parliament be ended. A Cabinet meeting held a short while ago decided to make the recommendation to President Ramchandra Paudel, a minister told Onlinekhabar. The minister said the government has…",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/government-calls-for-regular-session.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Cabinet-Meeting-Push-14-1024x601-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7b2f319520cc6b27ae910094fc70c446bdf140488ebd9b70bc2c7dac9d313fa9",
-      "source_title": "Government recommends ending special session, calls for regular session on January 4",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-29T08:40:36.687805+00:00",
-      "headline_ne": "नेपाल सरकारद्वारा संसद्को विशेष अधिवेशन अन्त्य गर्न सिफारिस",
-      "summary_ne": "काठमाडौँ, डिसेम्बर २९: सरकारले संसद्को विशेष अधिवेशन अन्त्य गर्न सिफारिस गरेको छ। केही समयअघि बसेको मन्त्रिपरिषद् बैठकले राष्ट्रपति रामचन्द्र पौडेलसमक्ष उक्त सिफारिस गर्ने निर्णय गरेको एक मन्त्रीले अनलाइनखबरलाई बताएका छन्। मन्त्रीले सरकारले..."
     }
   ]
 }

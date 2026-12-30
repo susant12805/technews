@@ -1,9 +1,5 @@
 {
   "seen": [
-    "759628e0666a2a3543ae3f88b1bce5ebd4a70a81a924951ae136aa91a5bce0a9",
-    "681c5148919b0e9eaf2c5fc118f26b72a6807a22eab132f9b88594af43b23c79",
-    "5901a5808d69b0029002d876d67d1950d398da64a58619b88c9b923ca88a72df",
-    "4722c22fe97da4fd335c730262318334f9af47b8b33cb616ce025f3b67617470",
     "31e3acbf382070b979709b264f86a99664eb5c1c8a056896e18b8b214c4e2b7e",
     "43cf5d5be32e1eb0a2a876199d3412f20778b502636c2e46e557bca2be2c9326",
     "53b09869d2deba8a5acec2aa95052ffed6a8d345f35ce9e7eb82ef0a4097a249",
@@ -4999,10 +4995,13 @@
     "dac000e8675be6e875fa8f0c2cee3d344fbc1c52e716cd406659fe8f16e0cb7a",
     "e65508c15c10af308014272804f157992d3b8df116cbf9c3df61c9df1b4c6a7e",
     "cd63fa2b987b98f3d5692a9e6705fa48c18854ad1f178f9f576dadd6ae8c1b02",
-    "4e965e7dd870f6d8fcc56e63b774c3f345bd9d3207a664a8198ab24fe1e0c1fe"
+    "4e965e7dd870f6d8fcc56e63b774c3f345bd9d3207a664a8198ab24fe1e0c1fe",
+    "bbf3a4bb51a2310036da39db6e33f4a801ee31b776af6b55323775b2ae395ae4",
+    "26197a1c79eb05d9032538894ee640f9980e99eaed828e1a0188fe8b5b1311b4",
+    "ea642145f92ad8ae0e4534f669813f41b5bb9927c28e480e0ba0617c621c6038",
+    "ccb23c6d6f7c363057decd4d3ed09374fe45095e5cf1eda2b322669127a461c4"
   ],
   "titles": [
-    "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
     "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
@@ -5301,14 +5300,15 @@
     "New Dune film to be released in China despite cancellation of premiere",
     "Korala road comes into operation after 24 hours",
     "Patti Smith: Year of Horses Coming to Theaters in February 2027",
-    "Snowy Chicago"
+    "Snowy Chicago",
+    "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date"
   ],
   "daily": {
     "2026-12-30": {
       "gaming": 15,
       "nepal": 15,
       "entertainment": 15,
-      "music": 13,
+      "music": 14,
       "ai": 1,
       "business": 6,
       "tech": 10,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 148
+    "calls": 149
   }
 }
