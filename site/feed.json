@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T15:02:03.859952+00:00",
+  "updated": "2026-12-30T15:16:14.463084+00:00",
   "posts": [
+    {
+      "id": "8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953",
+      "created_at": "2026-12-30T15:16:14.463084+00:00",
+      "category": "music",
+      "headline": "Musician Zach Bryan Expecting First Child With Wife Samantha Leonard",
+      "summary": "Musician Zach Bryan is expecting his first child with his wife, Samantha Leonard. The couple previously married in a private ceremony in San Sebastian, Spain, last December.",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/ZB-baby.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953",
+      "headline_ne": "संगीतकार ज्याक ब्रायन र उनकी पत्नीले पहिलो सन्तान जन्माउँदै",
+      "summary_ne": "संगीतकार ज्याक ब्रायन र उनकी पत्नी सामन्था लियोनार्डले आफ्नो पहिलो सन्तानको अपेक्षा गरिरहेका छन्। यो दम्पतीले गत डिसेम्बरमा स्पेनको सान सेबास्टियनमा एक निजी समारोहबीच विवाह गरेका थिए।",
+      "source_title": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8d63cb3f561577088edd696b3aaf2a03c0f54998297667801c7f452cdf233cea",
       "created_at": "2026-12-30T15:02:03.859952+00:00",
@@ -2420,23 +2436,6 @@
       "hot": false,
       "headline_ne": "यस वर्षको उत्कृष्टमध्येको एक इन्डी गेम मुख्यतया ४० मिनेटको अन्तरालमा निर्माण गरिएको थियो",
       "summary_ne": "'टाइटानियम कोर्ट' का विकासकर्ता एपी थोम्पसनले यो अनौठो इन्डी गेमलाई कसरी छोटो समयका टुक्राहरूमा बनाइयो र त्यसले यसको डिजाइनलाई कसरी परिभाषित गर्‍यो भन्ने बारेमा स्पष्ट पारेका छन्।"
-    },
-    {
-      "id": "66d1988494d3c7d543a8556089934ecbafce0badb9a7f363b50729015a011254",
-      "created_at": "2026-12-29T06:15:36.613111+00:00",
-      "category": "entertainment",
-      "headline": "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
-      "summary": "The film, which follows three gay men whose lives are linked across generations by Federico García Lorca, will be released on Blu-Ray and 4K in 2027.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=66d1988494d3c7d543a8556089934ecbafce0badb9a7f363b50729015a011254",
-      "source_title": "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-29T06:15:36.613111+00:00",
-      "headline_ne": "नेटफ्लिक्सको ओस्कार दाबेदार फिल्म ‘ला बोला नेग्रा’ क्राइटेरिया कलेक्सनमा समावेश हुने",
-      "summary_ne": "फेडरिको गार्सिया लोर्काका कारण पुस्ताऔँदेखि जीवन जोडिएका तीन समलिंगी पुरुषको कथामा आधारित यो फिल्म सन् २०२७ मा ब्लु-रे र फोरकेमा रिलिज हुनेछ।"
     }
   ]
 }

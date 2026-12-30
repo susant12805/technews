@@ -1,6 +1,5 @@
 {
   "seen": [
-    "97d6f0422bf9615e73e63a8d3d67cd658cf8e3dd09e52d70ddff60d1391361d2",
     "9efc9e57042f7e3993bc718a8a329c4a09e8597b3fba839485709d5534f50987",
     "db204e37c7ba58732c125d46cecb7f6f25bd65c5a15fb05cf17147396c5319af",
     "657c09a744f4c458fa569e1a035411d3c2f16001aae6afc609ba3ea8500dea35",
@@ -4999,10 +4998,10 @@
     "8d63cb3f561577088edd696b3aaf2a03c0f54998297667801c7f452cdf233cea",
     "56975834e6dcd32bed0c03e4e20621bd44c9394e1bd64c5db110005b403adc20",
     "085f906f7bbb6c48a2a0cb6e34e67296e43c2225534d27f748b0a599192580cc",
-    "6ce1b1e8ebfcb858d0a2a496075071d5961d31c6c974a0792c3fe14fb26d54b4"
+    "6ce1b1e8ebfcb858d0a2a496075071d5961d31c6c974a0792c3fe14fb26d54b4",
+    "8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953"
   ],
   "titles": [
-    "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
     "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
     "Woman arrested with counterfeit currency in Kathmandu",
     "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
@@ -5301,14 +5300,15 @@
     "Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027",
     "Beating Neural Nets with Code",
     "The Defining Moments for Reparto Music in 2026",
-    "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield"
+    "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’"
   ],
   "daily": {
     "2026-12-30": {
       "gaming": 14,
       "nepal": 14,
       "entertainment": 14,
-      "music": 11,
+      "music": 12,
       "ai": 1,
       "business": 5,
       "tech": 9,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 135
+    "calls": 136
   }
 }
