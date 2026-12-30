@@ -1,12 +1,5 @@
 {
   "seen": [
-    "18522b0b43c71411d381d6024a58ebf2d0b82737ee30f58261c45d5fe849bf88",
-    "e4aa936c6f743ba45b8999ee9d1d88ac2f234af860820788a7eaa6470522e9a3",
-    "9490a49c9d0c66f78bcefee861445a10e0ff9910ba9a02e49ab91d6553da3dc5",
-    "2d30cc7578d235a2028c250cb5d4285adeb799029000f40e7a94fb46224b964c",
-    "0b13fcdeacb74b876a02d3a91328b03a5b9ef74aecace726dfd6069d6fce83e5",
-    "e1427eef23f6387d1de5cb3c3419dc144e2729d2f491707bf5f6c8b41399cb49",
-    "4271e9b04344db46f16a22e4b75fd066e4c501ea60842f9a8435556ab4da7638",
     "c433937da0a60b19e4a6610aa5eddbd4845c05821c2f977aeebd2213b3dc4786",
     "041daa7fc85cb0d2bc86791185a725114dba7ac11a058e12fcb678a54a266fed",
     "021d8d08959d25872f0710e5078687a18c888277b6fb41bf5256f73991c42bbf",
@@ -4999,15 +4992,16 @@
     "fefd681cce3979bfcde582f5426b8352e6868494b569fa6c02f5ca7a6c81dba5",
     "2d1808c8c9bc5af146f8e319e3332082e25157e827f23df40ef52276d2f4e840",
     "3aac6cf0805cb4069430c5c35517772fd8dd5e48b385ac05b936841bcfe46e03",
-    "038704d3fa03a2e4833011f6bb6daba44993c9090e2a8d11c46b3c09ea22cfff"
+    "038704d3fa03a2e4833011f6bb6daba44993c9090e2a8d11c46b3c09ea22cfff",
+    "c8efe2911f1bdcc04c254663d305081eb1e527e2495aca08cb823893976c2b6c",
+    "c8c4d7fcfaf9b36ef70e7ec9fd89c78f7d879edfe682eb00805b5504ad3e96f7",
+    "e52a4a3c001cd6f724d6ad19cf20fbbcac4ceecf396361de09d39512241349bc",
+    "e50ba9401c7c8664ed97bc23e8f7472aa61bf58213cd45b307187d8ed5cfcb8f",
+    "c695a92080892ec725541c8431f3d48e06364cdbc91a757413a0e4678aa12f7f",
+    "c71337f1dedeba0bd0d1fd33431fac25a72c8b09ed783c4efa34edfcb5183aa8",
+    "a67198520b60e91593b1aafc41d6f846180d808f1ef6a5b19307f8c3ad36882c"
   ],
   "titles": [
-    "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
-    "Government to form commission to investigate Dolakha helicopter crash",
-    "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
-    "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later",
-    "Minister Timilsina pledges to improve telecom and internet services in Doti",
-    "The 10 Best Sci-Fi Movies Not Set in Space, Ranked",
     "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
     "Frank Ocean Shares a Belated Christmas Song With Taylor Russell",
     "Madhesh CM Yadav secures vote of confidence",
@@ -5301,22 +5295,28 @@
     "Dhulikhel–Khawa road section reopens from today",
     "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’",
     "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
-    "AI super-hackers will make masses of small attacks possible in 2027"
+    "AI super-hackers will make masses of small attacks possible in 2027",
+    "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+    "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "RSP launches nationwide grassroots campaign across all 77 districts",
+    "The end of the world? Why some experts are worried - and others aren't",
+    "Every kid had this experience",
+    "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 7,
-      "nepal": 7,
-      "entertainment": 7,
-      "music": 7,
+      "gaming": 8,
+      "nepal": 8,
+      "entertainment": 8,
+      "music": 8,
       "ai": 1,
-      "business": 2,
-      "tech": 1,
+      "business": 3,
+      "tech": 2,
       "science": 1
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 70
+    "calls": 71
   }
 }
