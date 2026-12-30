@@ -1,10 +1,5 @@
 {
   "seen": [
-    "7d838e607d1bc132ab58700fe6305b03ad964a94db3e6cfb275cc2670214b9b8",
-    "fbb25add940a8968007cd45fb212c8ce3fb96009342f0e41454082cde123caa9",
-    "5880b524ced9c6f779b619ea05e7648a67fbf36f09ffc42ca62f39fb44401e08",
-    "33560fc84faa383a9e3cee26c3edfd0a1d71547e3729cef5beeba787fe13aa74",
-    "11ef95ff670bb277983f5c8f903f503f847904943477fce6db171da516deb44b",
     "c9c485f1fe4f486dff91ec3434cb8593f82538125eeb582cb92ce5199b4da734",
     "1b6ca158b05a965b0c5a533b9e1dfe2378f1e76fcd828499358d9381da88d738",
     "f3897ee25abe007bff37aacb74bc2a1a143f4cabb8c371633bb06b8517e5bc78",
@@ -4999,13 +4994,14 @@
     "fd71bc02b7643656d875662ebf304dc7562005e32dc08b9173c59d4fb7d7a28a",
     "6fe0f4abbe8c642f54e2e18467258ca8084cb2ec39ab101cdc52363a886a9b42",
     "64097935d1203ba46d7a19b5e6d176c1e25342bd512f3afd1894eeaccd8c1d01",
-    "af28de62a689a856ee17952fdb89d3ddd6e4596cb285c8fae293b0ef79a527b2"
+    "af28de62a689a856ee17952fdb89d3ddd6e4596cb285c8fae293b0ef79a527b2",
+    "a7e11e16be5c989caab4e034e779ab2c22fc44a40ab319a3ca44f371ab76f7a9",
+    "abfcc2a7116cec65db1bc3a3451234c5e09f69e9fa357d102a576663d3392d76",
+    "f22ac45e61ef9b340da02ae33fbf695292ed3532ef02ee513ff56230ceecbaa3",
+    "210d0c8da334923944f37e2cc57d0fb6f5b05bdaff78732ad67d383e8d847d19",
+    "f40729808068bc2319c654ed33738ea8a8ed8ab83d24016bbf6402049fb98deb"
   ],
   "titles": [
-    "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
-    "Frank Ocean Shares a Belated Christmas Song With Taylor Russell",
-    "Madhesh CM Yadav secures vote of confidence",
-    "Russo Brothers Debunk 'Avengers: Doomsday' Extended Cut Rumors",
     "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
     "Rail passengers urged not to travel as 'extremely busy' services expected",
     "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
@@ -5301,14 +5297,18 @@
     "RSP launches nationwide grassroots campaign across all 77 districts",
     "The end of the world? Why some experts are worried - and others aren't",
     "Every kid had this experience",
-    "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1"
+    "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1",
+    "Festivals inspire efforts to build a civilized, progressive society: Speaker Aryal",
+    "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
+    "Avengers: Doomsday Is Getting A Commentary Track From The Men Whose Every Word Has Made Fans Angrier About The Movie",
+    "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 8,
-      "nepal": 8,
-      "entertainment": 8,
-      "music": 8,
+      "gaming": 9,
+      "nepal": 9,
+      "entertainment": 9,
+      "music": 9,
       "ai": 1,
       "business": 3,
       "tech": 2,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 80
+    "calls": 81
   }
 }
