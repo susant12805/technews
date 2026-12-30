@@ -1,11 +1,5 @@
 {
   "seen": [
-    "6b739b35c982b5369184496feb974adb72a3463e6f5a00d2c38e5089aa7eb787",
-    "e0a0b512ee60dd1d4ca68f33bf90d87227d184a7ee7a7223d0399df98b51c2f9",
-    "8725bbb278fe29296c6d0762665df35cb8ade8df9962aa8d7ac2e9d8c34942b2",
-    "cc535f30f7ef69696b4d77af3dd834b1840439e79843607d1cd1526302e8092d",
-    "6fcd670705490e5590ec9548e68a0fa0bbe994301f32453aa95e3a3a90ea2050",
-    "6332600c9860cb7e6a28f265e95e7f877a550e2fa298173936acaf77d349e882",
     "01eb3d304f435d29f91802164f855b9cae3007b9fc3818e5cb4c23cca8044479",
     "2f8c999fa5c28ff53626d2a5a3dcea9dfafe2916e5b696df08ab11abdd262056",
     "ad65e2ff09e2b1e2387f966dd357afa21fd159e1d70b77fd9afbeda985b0bb87",
@@ -4999,13 +4993,15 @@
     "b911d873ad2b9ec8ea1d3a5602a7361027b44c9a7d2ab224dfe4643058d5e0e1",
     "76f9ebe499c4bf7c59bdb77cd1fc2e121748bada896aece19db9c00a224705b0",
     "bdc6c0839a8e53f84b32dcfef4073226b9300f8a8a89f169a7be4d3cc62ec03c",
-    "8d33de1e93dd8e5df4a843602b83524e7822a84836410acc19546df4f4a76cd0"
+    "8d33de1e93dd8e5df4a843602b83524e7822a84836410acc19546df4f4a76cd0",
+    "8287e62c50dfbb8f6a2c155e61981b3b916e36d57abe8982a5db0d5691afc5e5",
+    "def19286c9e2c90faac72bc170dadea25db82cf824f17885c7e2dcc962250cbd",
+    "85dd8c198d39ac6f9e8c03526210c4571c099dde693810fa96d3f67e69589bfc",
+    "785dc69f8739fb016231008137d9b95b934e4d142f7478040ced86aacf222c7d",
+    "63ae6e4315c466b6ef46a12a21ee5144813a16c01ba557a7a654baf7da3eb424",
+    "8b04e9b7f310fd5fc6b579cc0b3e5eeff3114044f903676204f7ad34aad0f2ff"
   ],
   "titles": [
-    "Netflix Officially Confirms New Twilight Series for Two Seasons",
-    "Govt committed to strengthening telecommunication infrastructure: Minister Timilsina",
-    "Robert Eggers Says His & Willem Dafoe’s ‘A Christmas Carol’ Was Shelved Because Ti West & Johnny Depp “Beat Us To It”",
-    "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
     "AI vs encryption – will our data be safe in 2027?",
     "Simrik Air helicopter crashes in Dolakha",
     "‘Yellowjackets’ Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van’s Relationship “Collapse,” Coming Out To Molly Ringwald & Covering Up [SPOILER]’s Death",
@@ -5301,20 +5297,24 @@
     "US defends Cuba strike amid condemnation from China and Russia at UN",
     "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
     "Google says cutting-edge AI code stolen in Christmas hack",
-    "India's biggest corporate feuds that went public in 2026"
+    "India's biggest corporate feuds that went public in 2026",
+    "Tamu Lhosar being celebrated today",
+    "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
+    "J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online",
+    "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 3,
-      "nepal": 3,
-      "entertainment": 3,
-      "music": 3,
+      "gaming": 4,
+      "nepal": 4,
+      "entertainment": 4,
+      "music": 4,
       "ai": 1,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 30
+    "calls": 31
   }
 }
