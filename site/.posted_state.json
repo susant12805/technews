@@ -1,11 +1,5 @@
 {
   "seen": [
-    "12544cecd119f0026239b19b3095647387b900ed408471f68442a6d0debc2337",
-    "5f930032ad1f6d45538c44f48e7e0ee3b620d2e3c048aa7e5a2974b582fcf607",
-    "489a031f507dd2fd1450ea7635d130d9cb4c9edb3aae161f06427785544783f9",
-    "1c25f1cc213e27956064ec0dcccb09466dc50718d308131cf7f347e2623c7a48",
-    "446eb411de6aa7c5f2d99b24b0ac95a5294154c281157ac9f94e0bcbb535d083",
-    "110c50a2957af24efc083d14f0f86abe2b6ca8ecc2a7c1c2ee274db75158c3e0",
     "53b1e2d87ee21bc4123fb32b0787e78e26cda57a16d7002ecb15873f96356749",
     "eeeca2275ef3b042e75b90cab44850568efcbaad857dd0ee8104ab53c75dc0fe",
     "ba66ff6f9756cfb4eb0b128f397ffce8023f38cbd36e9901c22bb308c00b44e5",
@@ -4999,13 +4993,15 @@
     "14738793786b6dacece720cda52f636d056cc91bb712ce1dc221cdf38d410e3d",
     "3490bd1d89ccca9b17bc60fdd1cd8bdcedff12fa9013c1247b3af32e4d19efb9",
     "0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5",
-    "da75935d44115504efcc6accd04dbce43aa5a7a7eb213c3d2e6f91b1e7cbffd9"
+    "da75935d44115504efcc6accd04dbce43aa5a7a7eb213c3d2e6f91b1e7cbffd9",
+    "05705b87d29037aeaa4806078e9ccedabeaabe17a1a2f2b5472f996213e45186",
+    "1c43b541d9294acd604ee1368342901b029f4266cf8da2d82cbf3523c7cbfbfd",
+    "7a2a47d54a0ac04420994cd29f5808457da2c2076750283b9eeaee3847429cf1",
+    "8bdc7f82f30cb0f39ab737f625bafec4c51076ab6e48eef87a7ee8f55a9bc9d2",
+    "6b69ccdc5d5a25f1d645653ce86017a6de4ac3b42fbc57270c75f79f4155892f",
+    "e0b71015426e4fdb7ef3aad45b8126fa9dfa9a3aab5c3d7e6ed6a28fbfe69598"
   ],
   "titles": [
-    "Ruth Jones vows Gavin and Stacey will not return to screens",
-    "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-    "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
-    "Nepali women’s cricket team to play T20 series in Bhutan",
     "Batgirl’s Canceled Movie Villain Is Getting a Second Chance — And It’s Not Where You’d Expect",
     "Asia-Pacific ends 2026 on high cyber alert",
     "Historic Paris BHV department store closes after 170 years",
@@ -5301,22 +5297,26 @@
     "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
     "7 Greatest Werewolf Horror Movies of All Time",
     "Google pulls yet another Pixel AI feature that it hyped at launch",
-    "The year AI hacked it all"
+    "The year AI hacked it all",
+    "Arrest warrant issued against Rudra Pandey in ‘fake PhD’ case",
+    "‘Friday the 13th’ Franchise Owners Take a Machete to Paramount’s Math in Latest Lawsuit",
+    "The surprising truth about how much protein you really need",
+    "Queen's Domain, a very big hole, and the brilliant moment that changed everything"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 11,
-      "nepal": 11,
-      "entertainment": 11,
+      "gaming": 12,
+      "nepal": 12,
+      "entertainment": 12,
       "music": 9,
       "ai": 1,
       "business": 3,
       "tech": 4,
-      "science": 2
+      "science": 3
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 110
+    "calls": 111
   }
 }
