@@ -1,9 +1,5 @@
 {
   "seen": [
-    "031d4df4c0253964a8962ca17e44621b33968e409be6cd34e56775830fecc776",
-    "f5de4ff8fac3324484188f3a9541574dec7e34bf3e38e2d1e145a081a53735a6",
-    "b8966fb961926374cef7a6a3cf022bbee3f4fd43e331c491f59e1b9cda514157",
-    "26b4c08d9bca874f54790c5ce3d3ff60a9b1e0383ca5bbe280635885bb7a5ae3",
     "9ae3c4655869b60ce07a778cc1035054223bb74870d4f26517fd074f1d2fa4f5",
     "91b66e654533e65259eb28d8620075d5f8c110203ddee2f5cd283c3280f6cd48",
     "a894a8967ae817681e2b1c2fe6da80ccc12ba8d695bc7e1ced4fe59126af22ce",
@@ -4999,13 +4995,13 @@
     "ae737365361c3f92b7d9aea6a88e0dd34ef1622e50ce00e53dfd1f186fd148d4",
     "b87fd77e4c61b65ef19ee307698fd3746eecc8c20cca965838df8424a497fe7a",
     "871b2efadfce577487ce59e28b2d895ae70406afe7fed5ce27cf59b5fad551a0",
-    "09d8fd2f3130e5a2b5461d81f63a0685b15c48a94df3af052be14a342dea0f68"
+    "09d8fd2f3130e5a2b5461d81f63a0685b15c48a94df3af052be14a342dea0f68",
+    "f7b306d1c2981fc63507ffe8afa5179548a39eee513aa2e6afa90d3098dfb43d",
+    "04be37051d71092683d5b7cd5a7568ad18cfbb22a2ff1ae4b305cd63f51df783",
+    "344f9a31b4e32934149f62be96189b30baa996f4eaf1e89b1cb04df81b9c0ae3",
+    "a84f63c71a62c5c29803c2b5447f48eacb7a62ed8a8c955ebeb8a693d067d71d"
   ],
   "titles": [
-    "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
-    "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-    "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
-    "Flashback '26",
     "Steven Spielberg Officially Taking on New Genre for Next Movie",
     "You don't need a receipt - your rights to return Christmas presents",
     "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
@@ -5301,14 +5297,18 @@
     "Finance Minister warns of strict tax enforcement from January 15",
     "Scientology ‘Speedrunner’ Charged With Hate Crime Over Social Media Stunt",
     "2026 NASA Engineering & Safety Center Honor Awards",
-    "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’"
+    "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’",
+    "The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)",
+    "‘Harry Potter’ Conjures Up Best-Ever Series Debut Ratings for Canada’s Crave Streamer",
+    "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026",
+    "Two arrested over cryptocurrency transactions worth Rs 556.7 million"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 19,
-      "nepal": 19,
-      "entertainment": 19,
-      "music": 19,
+      "gaming": 20,
+      "nepal": 20,
+      "entertainment": 20,
+      "music": 20,
       "ai": 1,
       "business": 6,
       "tech": 12,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 190
+    "calls": 191
   }
 }
