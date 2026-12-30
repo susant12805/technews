@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c7046932ea310732b2c4670cefefbe3ecaf38102edeca8db7bbd8a5217e33b67",
     "48bcd55778e85c64b2d97db21767ac7761ef712f045ad60279a6a517628b19dc",
     "eb2b0aa833650f72feab692cb9e68f39bb0ce28c541207794c468030a111ede3",
     "7e59e70a06ebf79619945231e319b7853fd8b8b6a91e1ef0e09b541ce2f8e346",
@@ -4999,10 +4998,10 @@
     "4296b5b2fafeb4900b755d2d9625c0420d7c853ff882a14dfd50e598d01237c7",
     "e792ec1f6469bee7ed1957fd3d061f605d4b8f8fb8c312654569d5e1fc34a324",
     "df8dc28d25aa032c0852d1033cea8ce8f5d427a625503e5d5d42935c49d47f31",
-    "0ba83895f38b1782160b34551b9d6e8aaecfd6eba1219fb02a7045eab6a6614b"
+    "0ba83895f38b1782160b34551b9d6e8aaecfd6eba1219fb02a7045eab6a6614b",
+    "102a4389d96c081f07887dc73d739652f9e0baf7ed53fcb579d1195a92919a04"
   ],
   "titles": [
-    "Vindictus: Defying Fate Team Surprised by Western Love of Beautiful Characters",
     "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
     "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
@@ -5301,7 +5300,8 @@
     "Google’s Gemini AI code breach is being investigated by the FBI",
     "Nepali tiles receive Indian quality certification, opening export opportunities",
     "The Dumbest Video Game Discourses of 2026",
-    "Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027"
+    "Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027",
+    "Beating Neural Nets with Code"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,12 +5311,12 @@
       "music": 10,
       "ai": 1,
       "business": 4,
-      "tech": 8,
+      "tech": 9,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 132
+    "calls": 133
   }
 }

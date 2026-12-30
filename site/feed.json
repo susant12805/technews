@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-30T14:40:36.162876+00:00",
+  "updated": "2026-12-30T14:56:35.482022+00:00",
   "posts": [
+    {
+      "id": "102a4389d96c081f07887dc73d739652f9e0baf7ed53fcb579d1195a92919a04",
+      "created_at": "2026-12-30T14:56:35.482022+00:00",
+      "category": "tech",
+      "headline": "Beating Neural Nets with Code Discussed on Hacker News",
+      "summary": "A discussion on Hacker News highlights an article exploring how code can outperform neural networks. The post references an online write-up detailing the approach.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "image": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=102a4389d96c081f07887dc73d739652f9e0baf7ed53fcb579d1195a92919a04",
+      "headline_ne": "हकर न्युजमा कोडमार्फत न्युरल नेटलाई पछि पार्ने विषयमा चर्चा",
+      "summary_ne": "न्युरल नेटवर्कभन्दा कोड कसरी उत्कृष्ट हुन सक्छ भन्ने विषयको लेखलाई हकर न्युजमा चर्चा गरिएको छ। उक्त पोस्टले यस तरिकाको बारेमा विस्तृत जानकारी दिने अनलाइन लेखलाई सन्दर्भित गरेको छ।",
+      "source_title": "Beating Neural Nets with Code",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-30T14:56:35.482022+00:00"
+    },
     {
       "id": "0ba83895f38b1782160b34551b9d6e8aaecfd6eba1219fb02a7045eab6a6614b",
       "created_at": "2026-12-30T14:40:36.162876+00:00",
@@ -2421,23 +2438,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-29T05:10:50.941964+00:00"
-    },
-    {
-      "id": "8e420f57325c0c1d5a62c3684ee442d9c54d9a776c29c6862ecf2ba0cf5cc29c",
-      "created_at": "2026-12-29T05:05:32.825560+00:00",
-      "category": "music",
-      "headline": "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba",
-      "summary": "The musicians spoke out after President Trump ordered the overnight strikes on Cuba. Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba Heavy Consequence Staff",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/roger-waters-tom-morello-shirley-manson-condemn-us-strikes-cuba/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Roger-Waters-Tom-Morello-Shirley-Manson.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8e420f57325c0c1d5a62c3684ee442d9c54d9a776c29c6862ecf2ba0cf5cc29c",
-      "source_title": "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "रोजर वाटरर्स, टम मोरेलो र शर्ले म्यान्सनद्वारा क्युवामाथिको अमेरिकी सैन्य आक्रमणको निन्दा",
-      "summary_ne": "राष्ट्रपति ट्रम्पले क्युवामाथि रात्रिकालीन सैन्य आक्रमणको आदेश दिएपछि यी सङ्गीतकारहरूले विरोध जनाएका छन्। रोजर वाटरर्स, टम मोरेलो र शर्ले म्यान्सनद्वारा क्युवामाथिको अमेरिकी सैन्य आक्रमणको निन्दा — हेभी कन्सिक्वेन्स स्टाफ।",
-      "hot_since": "2026-12-29T23:20:25.759876+00:00"
     }
   ]
 }
