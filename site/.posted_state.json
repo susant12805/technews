@@ -1,7 +1,5 @@
 {
   "seen": [
-    "8302c39a4e06895451943c724e8cf09b199c01ed38ba64e3a4bce24f37d75d97",
-    "bb85c811b80d096fb50ab5011e8d5de270d9ada98171b61bdba921eb2b83bd2d",
     "65e1e3f366edc65d917bb810567922c62ad00924dcbeb32a95933589de65ae57",
     "78d488d7377376eaa8e0212405e1bbb49352b0128101aa115df5ebb48769d08a",
     "18522b0b43c71411d381d6024a58ebf2d0b82737ee30f58261c45d5fe849bf88",
@@ -4999,10 +4997,11 @@
     "7a2d0a3acb04c285a5b32336b1cd6e3cfdb45bf05a19cd294e1008fa90992da2",
     "5ad45c35bd99e8b0e81554a606f8b599dca3c9a6c7be0233a46efc898cc7c853",
     "edc48a1155e1ea4734f8aee21ae82c15f7ed8b7a0fb8821203ef3b4403b8e71d",
-    "746d785579f9dcff22096d9dc8489c14a40d24d574ddb2d60ce6d8937802172b"
+    "746d785579f9dcff22096d9dc8489c14a40d24d574ddb2d60ce6d8937802172b",
+    "fefd681cce3979bfcde582f5426b8352e6868494b569fa6c02f5ca7a6c81dba5",
+    "2d1808c8c9bc5af146f8e319e3332082e25157e827f23df40ef52276d2f4e840"
   ],
   "titles": [
-    "'Calvin and Hobbes' Best Bully Quote Is Still Among the Wisest in Comic Strip History",
     "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
     "Government to form commission to investigate Dolakha helicopter crash",
     "26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever",
@@ -5301,7 +5300,8 @@
     "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
     "Dhulikhel–Khawa road section reopens from today",
     "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’",
-    "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027"
+    "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
+    "AI super-hackers will make masses of small attacks possible in 2027"
   ],
   "daily": {
     "2026-12-30": {
@@ -5311,11 +5311,12 @@
       "music": 7,
       "ai": 1,
       "business": 2,
-      "tech": 1
+      "tech": 1,
+      "science": 1
     }
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 66
+    "calls": 67
   }
 }
