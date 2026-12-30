@@ -1,6 +1,5 @@
 {
   "seen": [
-    "946f77863881597663462f1fd8c9909bd77daea2ae8d18b4b57dd504b55af740",
     "009bcc28a43735f1ddb8487250c1bf6969427e0adeb324616c7152ba6cb38a3e",
     "5019510f23fb386df06bb72bc8afe56cce3f1bb773493be61b2cf3b3c1e508df",
     "d2b86d200c492f9efa6fe0570c8bf1d1942b91047348a9bb4cf14b23d9774524",
@@ -4999,10 +4998,10 @@
     "885955172030438338a7eaf4565170461fdf7eb3d3b9a9b244975aad1fe1d7c1",
     "bb0ab882ce74d6492538cc96d36d596b4a9b9822ccbaeea2772f61ac1f8921b1",
     "bc5f509e946c55343780801d871d21052235cb7675838c84d7c10a410d4b88d3",
-    "ec9bf80875df6dbd64b62ff7059301ef728e61d07996c857df54a7c8b4189627"
+    "ec9bf80875df6dbd64b62ff7059301ef728e61d07996c857df54a7c8b4189627",
+    "93be99a61526971a8e676a20c820225961dd6f8e88605472582889b1d3fabf4b"
   ],
   "titles": [
-    "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
     "Simrik Air releases names of four killed in Dolakha crash",
     "Rare The Hobbit book found in Oxfam sells for £5,200",
     "James McAvoy’s 117-Minute Supervillain Origin Story Is Officially Leaving Netflix",
@@ -5301,7 +5300,8 @@
     "Westerly winds to bring cloudy skies today",
     "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
     "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
-    "6 Modern Fantasy Books That Rival The Lord of the Rings"
+    "6 Modern Fantasy Books That Rival The Lord of the Rings",
+    "ConfusedTCP: Linux remote kernel memory corruption on default configuration"
   ],
   "daily": {
     "2026-12-30": {
@@ -5310,7 +5310,8 @@
       "entertainment": 6,
       "music": 6,
       "ai": 1,
-      "business": 2
+      "business": 2,
+      "tech": 1
     }
   },
   "llm": {

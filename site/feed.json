@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-30T05:05:31.227412+00:00",
+  "updated": "2026-12-30T05:50:33.429464+00:00",
   "posts": [
+    {
+      "id": "93be99a61526971a8e676a20c820225961dd6f8e88605472582889b1d3fabf4b",
+      "created_at": "2026-12-30T05:50:33.429464+00:00",
+      "category": "tech",
+      "headline": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "summary": "https://www.openwall.com/lists/oss-security/2026/12/29/9 https://news.ycombinator.com/item?id=51109304",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=93be99a61526971a8e676a20c820225961dd6f8e88605472582889b1d3fabf4b",
+      "source_title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-30T05:50:33.429464+00:00"
+    },
     {
       "id": "63343bdc99882e41067e53b3b184e497e4040cc927b723d29cc69f1dcc699a97",
       "created_at": "2026-12-30T05:05:31.227412+00:00",
@@ -2438,23 +2453,6 @@
       "hot_since": "2026-12-28T20:00:49.308034+00:00",
       "headline_ne": "एन्सिबलको आधिकारिक रेजिस्ट्रीमा ठूलो सुरक्षा उल्लङ्घन",
       "summary_ne": "https://lava.security/blog/ansible-galaxy-compromise र https://news.ycombinator.com/item?id=51090466"
-    },
-    {
-      "id": "b6d56cd2c3f3a451dc1e0deaa2a3836c706adbe6f4463d559fa9bc8aded037f0",
-      "created_at": "2026-12-28T19:40:37.657613+00:00",
-      "category": "science",
-      "headline": "Scientists Turn Fish Cells Into Lasers",
-      "summary": "Researchers have successfully converted fish cells into lasers. There is currently no word on whether the fish were ill-tempered before or after the process.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b6d56cd2c3f3a451dc1e0deaa2a3836c706adbe6f4463d559fa9bc8aded037f0",
-      "headline_ne": "वैज्ञानिकहरूले माछाका कोषहरूलाई लेजरमा बदले",
-      "summary_ne": "शोधकर्ताहरूले माछाका कोषहरूलाई सफलतापूर्वक लेजरमा रूपान्तरण गरेका छन्। प्रक्रिया अगाडि वा पछाडि माछाको स्वभाव कस्तो थियो भन्ने बारेमा हालसम्म कुनै जानकारी आएको छैन।",
-      "source_title": "Scientists turned fish cells into lasers",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-28T21:10:30.364869+00:00"
     }
   ]
 }
