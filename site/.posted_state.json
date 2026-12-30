@@ -1,10 +1,5 @@
 {
   "seen": [
-    "0a8596349611c77903bb990b4bc407bf7350ec6968077f64e45e26c9b5bd9558",
-    "22b058baff40aa02d75f220cf90bd4f830cbc9e181b99afe42a2aea0e05a31b2",
-    "ef4518cc6582bef2691dffb5dc1a220abfc95bda2a853acab5a809ff087bdd5e",
-    "5a31115e3e394e2910782c4fc908e721cc2bc34fb88975f17829d7fc800d0499",
-    "69a3eb0c7d21bae1b88fb98c621e57988f3ac29ed67850c08bf63822cf11c15c",
     "d7c31040d8666c204a552508999dc58f0049238bf3d56e3c4cfe8aade690456c",
     "050e26727ca72b08e7c915c0734e368f30a80b4c16b4d8d0da3c4c16c07f1128",
     "759628e0666a2a3543ae3f88b1bce5ebd4a70a81a924951ae136aa91a5bce0a9",
@@ -4999,13 +4994,14 @@
     "ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae",
     "22fd0c9c006e0e74e018e246eab45f0d86550b35abb3181b7c9f031121685f5e",
     "abdceff32b3e1f275acb1a64da352b6447e73662e92c5aa21d40d20eedf90fed",
-    "16a96d1370c9cc204e916cd934e4fc8c33ba910e1f7f96988d25e197dec292f1"
+    "16a96d1370c9cc204e916cd934e4fc8c33ba910e1f7f96988d25e197dec292f1",
+    "0d11643b6e22854690383fb01fc81896c30c0ade62bfdbfe0ce1dac852779ec9",
+    "1afc445574e60860d86f9e6d3180e84f8b806d4ac5208033f7682caf44b7d3a1",
+    "bf6429b9d01c6a780a90252d03ab494bbbbdb63427b657e57d38423b3397fa17",
+    "dac000e8675be6e875fa8f0c2cee3d344fbc1c52e716cd406659fe8f16e0cb7a",
+    "e65508c15c10af308014272804f157992d3b8df116cbf9c3df61c9df1b4c6a7e"
   ],
   "titles": [
-    "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
-    "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
-    "Turns Out People Really Did Want a Sexier Wuthering Heights — It’s Officially One of the Biggest Movies of 2026",
-    "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50",
     "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief",
     "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -5301,14 +5297,18 @@
     "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
     "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
     "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "Show HN: Websites that closed for the holidays for security reasons"
+    "Show HN: Websites that closed for the holidays for security reasons",
+    "Vibe-Coded Website Steals 6 Years Of Work From Beloved Game UI Database: ‘I Won’t Lie, This Felt Like A Knife In My Chest’",
+    "New Dune film to be released in China despite cancellation of premiere",
+    "Korala road comes into operation after 24 hours",
+    "Patti Smith: Year of Horses Coming to Theaters in February 2027"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 14,
-      "nepal": 14,
-      "entertainment": 14,
-      "music": 12,
+      "gaming": 15,
+      "nepal": 15,
+      "entertainment": 15,
+      "music": 13,
       "ai": 1,
       "business": 6,
       "tech": 10,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 140
+    "calls": 141
   }
 }
