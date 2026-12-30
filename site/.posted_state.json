@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a31709bc3e2586faf64ad82d4a5ce4f2df1075114d1d119b3ef3c4215e971fe6",
-    "67f3b679384f157bd5641949e6a62ebe4bafdcae751801e1f88b41cc2cce3f47",
-    "43ec023b2a6ce9621024573f755fef33a3011c4fb1c2de85f206f7ce51e46166",
-    "7b9fe1c9cbcd04b5ab3534d887fe493b7f0128bd262ab2882d4b181272561bd2",
     "370aed8573fa73de3f07b1ceec6f1633dd488aae02a9eedcdf257a459f10e995",
     "99d716394adb40f2e293e3a4aecff9301271dba1574e9e8c6ce9325b98c40e11",
     "2b92f94e910c5e1e83addbb8956ea6eee77a448c120659f08bcd06c8e4247030",
@@ -4999,13 +4995,13 @@
     "8cd3924c3818a19f586571853ba63f634b2cd2b22be2654fb95cfdf9be10a3bc",
     "c34483b2bce8e5b48e7c9e2115128658eba1ddcd5db3df1a3ce92da4f4974f6c",
     "24d1962f3baeff16d19b8eb791ff3f9d176fd889bebc7c283c09dcab5a5f94c0",
-    "14b6e0c5af3e65e46e88b1944422a521ddf69198ef8736bd0ff952eeee7000c2"
+    "14b6e0c5af3e65e46e88b1944422a521ddf69198ef8736bd0ff952eeee7000c2",
+    "7b96da63cad49c52abf55c0341574e74c5d68e273d264ba0fad6d731b82f922d",
+    "3e54c1b7305a8b3c1351254a53e770cc060ccc7b5f6ee59d7af31bb45e1a2406",
+    "742ea34092f9bef2050d1bd797747436661138a4227330a7edc4fd5d2c321cd9",
+    "7c41eb183e701c196b675e7e6b47100b203e49ca28f4bea42cd47a81e2ad1c06"
   ],
   "titles": [
-    "‘Artificial’ Models A Top Limited Opening, Sold-Out Screenings; ‘The Debut’ Sings In Wide Release — Specialty Box Office",
-    "You Can Marry As Many People As You Want In Fable As Long As You Can Afford All Of The Divorces",
-    "Two urgent public importance motions to be presented in House on Monday",
-    "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
     "Robert Pattinson's James Bond Officially Has a New Role in Bond 26",
     "Security tightened at Kolkata Airport ahead of Sheikh Hasina’s anticipated return to Bangladesh",
     "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
@@ -5301,14 +5297,18 @@
     "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
     "Govt takes tough stance against smuggling, revenue leakage: Minister Wagle",
     "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
-    "It’s Wild Watching Steam Become Useless In Real Time"
+    "It’s Wild Watching Steam Become Useless In Real Time",
+    "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
+    "‘Doomsday’ At $1.6B WW Is Third-Highest YTD; ‘Dune 3’ Hits $400M+ Worldwide Ahead Of ‘Dune 2’ – Box Office Update",
+    "Rebekah Valentine’s Top 10 Games Of 2026",
+    "Government capable of bringing prosperity to the country: Home Minister"
   ],
   "daily": {
     "2026-12-30": {
-      "gaming": 16,
-      "nepal": 16,
-      "entertainment": 16,
-      "music": 16,
+      "gaming": 17,
+      "nepal": 17,
+      "entertainment": 17,
+      "music": 17,
       "ai": 1,
       "business": 6,
       "tech": 10,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-30",
-    "calls": 160
+    "calls": 161
   }
 }
