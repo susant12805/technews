@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T12:35:29.890358+00:00",
+  "updated": "2026-12-31T13:00:50.737286+00:00",
   "posts": [
+    {
+      "id": "168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603",
+      "created_at": "2026-12-31T13:00:50.737286+00:00",
+      "category": "tech",
+      "headline": "The Verge Reflects on Art, Technology, and Culture in 2026",
+      "summary": "The Verge reviews cultural and technological trends of 2026, touching on topics including data centers, Apple's anniversary, and AI developments. Staff collaborated on unique creative projects such as a 3D-printed Gadsden snake and consuming a Trump phone.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603",
+      "headline_ne": "द भर्जले २०२६ का कला, प्रविधि र संस्कृतिमाथि गर्‍यो समीक्षा",
+      "summary_ne": "द भर्जले डाटा सेन्टर, एप्पलको वार्षिकोत्सव र एआई विकासलगायतका विषय समेट्दै २०२६ का सांस्कृतिक तथा प्राविधिक प्रवृत्तिहरूको समीक्षा गरेको छ। टोलीले थ्रीडी प्रिन्टेड ग्याड्सडेन सर्प र ट्रम्प फोन खानेजस्ता रचनात्मक परियोजनाहरूमा सहकार्य गरेको थियो।",
+      "source_title": "2026: a year in art on The Verge",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
       "created_at": "2026-12-31T12:35:29.890358+00:00",
@@ -2446,23 +2462,6 @@
       "hot_since": "2026-12-30T02:40:32.767920+00:00",
       "headline_ne": "अर्को स्तर: २०२७ र त्यसपछि चलचित्र तथा टिभीमा आउँदैछन् भिडियो गेम रूपान्तरणहरू",
       "summary_ne": "मारियो, लुइगी र सोनिक चलचित्रका स्टार बनिसकेपछि—र स्ट्रिट फाइटर, मोर्टल कोम्बैट र रेजिडेन्ट इभिलले आफ्ना भिडियो गेम संसारलाई पर्दामा ल्याएपछि— स्टुडियो, निर्माता र लेखकहरू थुप्रै नयाँ रूपान्तरणहरूसँगै अर्को स्तरमा अगाडि बढिरहेका छन्। फ Fallout को सफलतापछि..."
-    },
-    {
-      "id": "8287e62c50dfbb8f6a2c155e61981b3b916e36d57abe8982a5db0d5691afc5e5",
-      "created_at": "2026-12-30T02:40:32.765763+00:00",
-      "category": "nepal",
-      "headline": "Gurung Community Celebrates Tamu Lhosar Today",
-      "summary": "The Gurung community is celebrating Tamu Lhosar today on Poush 15. The festival marks the transition from the old year to the New Year with traditional festivities.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/30/581493/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2019/12/01_cover_tamu_lhosar-e1735519314654-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8287e62c50dfbb8f6a2c155e61981b3b916e36d57abe8982a5db0d5691afc5e5",
-      "headline_ne": "गुरुङ समुदायले आज तमु ल्होसार मनाउँदै",
-      "summary_ne": "गुरुङ समुदायले आज पौष १५ गते तमु ल्होसार मनाइरहेका छन्। यो पर्वले पुरानो वर्षको बिदाइ र परम्परागत उत्सवका साथ नयाँ वर्षको स्वागतको संकेत गर्दछ।",
-      "source_title": "Tamu Lhosar being celebrated today",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-30T02:40:32.765763+00:00"
     }
   ]
 }
