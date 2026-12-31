@@ -1,13 +1,5 @@
 {
   "seen": [
-    "54991189bcbe34c3084ceed06b65158dd740143402e0b7c9273fddda16603ca4",
-    "332813687e0fc04d5a9ed5fddb0f00a1d063860cfc3ea5424bf2ef8c6e86f0cc",
-    "a9b7459154a6e3978d27783c312ab5ad093a1c9c2452f45bbebe66c4f7b5f483",
-    "38568ab6ed9978ad658132c0faafd87225ac5556db1be409b16b914de91b65bf",
-    "dda3c401f921486e5dfa5a99b1e2ff4cd82e57de495be2a806a3d7ab25df2b87",
-    "64db11d62dcd39921556b9e6fef1db4e3a748d42e92b8340f55bebe3ab5c4f52",
-    "398d468f851bb4ba6a7064193a12c75d34c9ef8ff716c9cc66a5c5ed4b6b383c",
-    "547d997156905f8b98cb06db981aeb759d88f6d2387fd7e85093c547f4989a5b",
     "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
     "bea33eb4f56255f8969428202f50d2a7b0a1b73841d1baab812f5dcfacc05c8e",
     "82f44d52d93b20774b7738a6fde3f7021257f26c42be1771dfc3c38d601eadc3",
@@ -4999,13 +4991,17 @@
     "52ceba3ed2f7b7b6d7257890072c7ba80e44affa80278d140b88a161540a9e20",
     "f4f89bbae7306c58b7e0fe1c718d20e35c51eed4ad2967064d54de1a136544e4",
     "f36bfa8a83dfd0b8003ae47a600b98d429a6ae0775aae9a15b147b2b4b8c8745",
-    "8a2011381e96d9e0caef49ddfe185baa3fc652e4b69e5c5b59ce51b8e581283f"
+    "8a2011381e96d9e0caef49ddfe185baa3fc652e4b69e5c5b59ce51b8e581283f",
+    "840fdca91aa862d0a8dae9c20fde7b03d4042182562e7daa0d649482a49eac0e",
+    "c68f362a938690ecfa566331dc85be2afcb8ec195f28e9139f696e7c689ff516",
+    "a7fdd644733bf61c944b8a0097ab8d17aab1309e01905324e6f76e6397ad589b",
+    "20fe3a1219c24f6c910e749040193f805a0fc2f3b9208956cfa696e6fd46b8f5",
+    "7bac1c170fabb11d0ef682aae9b2602c922043e82f06b30010cc5e77133ebde1",
+    "a152708fd53ccac3162a092adde43da1fd2de2173fb51bcaf0a9d3ecbbc2cae5",
+    "9d71074200ed20ac6b957091dc9fbff9c5cae62cd66b0e1aa90776f2f853fb15",
+    "b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817"
   ],
   "titles": [
-    "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
-    "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
-    "Opposition accuses government of undermining Parliament and concentrating power",
-    "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
     "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
     "CIAA files corruption case against six individuals over Udayapur Cement machinery procurement",
     "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley",
@@ -5301,14 +5297,18 @@
     "A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
     "Zara Larsson Addresses Street Fight Rumors After Video Goes Viral: ‘I Can’t Help Myself’",
     "10 Worst Movies of 2026, According to Metacritic",
-    "The AI graveyard: a running list of projects and startups that didn’t make it"
+    "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
+    "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
+    "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
+    "Political leadership responsible for delays in Fast Track construction: Minister Lamsal"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 17,
-      "nepal": 17,
-      "music": 17,
-      "gaming": 17,
+      "entertainment": 18,
+      "nepal": 18,
+      "music": 18,
+      "gaming": 18,
       "business": 8,
       "tech": 8,
       "science": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 170
+    "calls": 171
   }
 }
