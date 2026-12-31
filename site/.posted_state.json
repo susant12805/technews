@@ -1,9 +1,5 @@
 {
   "seen": [
-    "6e8372986f92f2281f7ca49f8faf318b107983b8d41fac08c13df9002fb66b4c",
-    "d36e36cd8f4c946d0adf84b966aabffb847e95ed9cab7895b6132e412582c90a",
-    "ce0d7a77068cd1b3e1960f02266fe8a3e51db0a59dc3b16f420fcc9a21f01da7",
-    "a2eb26cd40fb67a781207ce2d7747d92afd7240a030ffa0761bdeb96f3d4b65c",
     "6452f76d8882052b0caa15eb1238fc5009e9950fe55d5b3f49e13d7cf7220c07",
     "dd16c86f2cc189eabd9d9f4cd5acbd121b0ade29f0eb478e222216a01510d990",
     "edb7b44da4dd14c7b270916a7224f4f950b6fa7035994a6fde666d1786257110",
@@ -4999,13 +4995,13 @@
     "023e28495a55c3f631fe4ac474f71b679993f8ca3afe99ae6d6b628fef7c6c75",
     "73ebbbf613d115ba954b7cb52356d2f049abf335b9d74456aa780d7e9da238cd",
     "9c4a1948c2297881d4af988a2eff9c028b10f90e2c676160bfbc9f48613162f9",
-    "a9bb8718d103af4c394370db3d35a47fc8bc4beb0cf85b82825eeea6a10feba5"
+    "a9bb8718d103af4c394370db3d35a47fc8bc4beb0cf85b82825eeea6a10feba5",
+    "ba947325f8358a40b9434f96c84659a530da6a3b7ecba0d03b0c129224d994ee",
+    "4cc5ae01ca99785c6db1b21f2f557b5e763cff3bda578d83deebe261bc9585eb",
+    "3c66f5b4457bfbf7e5457cdd4bb4ba5a9460d259b80a93fefaa7974ff54a4889",
+    "e48de8303ad0a67e8a61abeae9681b74d314b43b6acf8d092c8a4dd656a049f0"
   ],
   "titles": [
-    "Economic Digest: A Snapshot of Nepal’s Business News",
-    "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
-    "The 17 Biggest Video Game Disappointments Of 2026",
-    "Jeff Deutchman Exiting President Post At Neon",
     "Prof Nanda Bahadur Singh questioned over Rs 5 crore bribery allegation",
     "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
     "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead",
@@ -5301,14 +5297,18 @@
     "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
     "The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’",
     "Speaker consults with parliamentary Special Committee on Disaster monitoring",
-    "River-1-Base: 2.66T-parameter open-weight model"
+    "River-1-Base: 2.66T-parameter open-weight model",
+    "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+    "Andy Cohen Is Engaged to Kevin Sobieski",
+    "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
+    "Human trafficking concerns prompt stricter visit visa checks at Tribhuvan International Airport"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 19,
-      "nepal": 19,
-      "music": 19,
-      "gaming": 19,
+      "entertainment": 20,
+      "nepal": 20,
+      "music": 20,
+      "gaming": 20,
       "business": 8,
       "tech": 11,
       "science": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 190
+    "calls": 191
   }
 }
