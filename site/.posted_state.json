@@ -1,11 +1,5 @@
 {
   "seen": [
-    "4c9466f415921dd0e655c78a6a2d4317bb121022526d144b3bb39daf45c0557c",
-    "c3f152321e87530682b04841944675824ff96b9e42ab3a853b3982710a992bc6",
-    "112359e9734d3741bcdafb9812aaa2f6487ebd8ed99911dadf117e6d46b9cebf",
-    "96435874825de85f658ffcb45ae5ad358829fc3402197fde8fb83fb6933e6f3e",
-    "493567804705720e1aad0656c34c56a3687ab78d00ebf4d687e733dc395a944b",
-    "2afe524385090565d114f55f0ed28fded4b8d802231300a1fd951185d62ad060",
     "a25cf005e887ebdb109b5a9f5c2bb9098df22d65bcf7a41d1387e8b15dd2a859",
     "0bfc8a15ae741d0d0e6b607626d3940cd2e289f3eb449a65dd512f7042b48a04",
     "3026c97b0e6ba32bd654aaa56946a203076919f0f613b8b30fe854200018284b",
@@ -4999,13 +4993,15 @@
     "e681fa02979704aeb607b7484413ebc1f347b37d9bf83d10e0ddc828f47ab0e5",
     "028844dfbec70cd44aa664505adab31d082697805e3b9f80b14706157a7e5dcd",
     "35dee327d9480ff01abb55c9a06a710c91aedef18b0c4afd2069f56a0ddff698",
-    "dff4e22b06481fdbc74d0b2ac478e3016e9b4a8a43c5ad651a56970df52b8685"
+    "dff4e22b06481fdbc74d0b2ac478e3016e9b4a8a43c5ad651a56970df52b8685",
+    "e2c12ffff6cc9de55b7dfad335635bcc1308abe23662cd63e5fbb6d40d893365",
+    "1abc5887c4b03c0c5b0ccd4dc726192ff944c1511e9cd0e7f03c268054e33d64",
+    "5315c0f91c7cbad0f8671bcc6ba8de9b8cc018e6678b3c14237f8208d7e208b4",
+    "6b1a485e3422bd0329dbba4a65fef65151ea55a7442238442fe50a0b58f8d3ef",
+    "165a1b4f64e1bb6a68734fe8a40700ff22b52acd23c2b69e4494d5c8c5b02048",
+    "0173cf46ed369237efd5679eac10d49b35d29aeca1e1293f094ffe6441d6d02e"
   ],
   "titles": [
-    "Steven Spielberg Officially Taking on New Genre for Next Movie",
-    "You don't need a receipt - your rights to return Christmas presents",
-    "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
-    "Inam Sapkota probe: Police name former chief justice Rana as ‘shadow operator’ in court-fixing network",
     "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
     "Landmark approvals of psychedelic drugs expected in 2027",
     "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
@@ -5301,22 +5297,22 @@
     "The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)",
     "‘Harry Potter’ Conjures Up Best-Ever Series Debut Ratings for Canada’s Crave Streamer",
     "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026",
-    "Two arrested over cryptocurrency transactions worth Rs 556.7 million"
+    "Two arrested over cryptocurrency transactions worth Rs 556.7 million",
+    "James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
+    "Corrupt individuals increasingly fearful of government’s actions: Home Minister Gurung",
+    "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
+    "That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking"
   ],
   "daily": {
-    "2026-12-30": {
-      "gaming": 20,
-      "nepal": 20,
-      "entertainment": 20,
-      "music": 20,
-      "ai": 1,
-      "business": 6,
-      "tech": 12,
-      "science": 8
+    "2026-12-31": {
+      "entertainment": 1,
+      "nepal": 1,
+      "music": 1,
+      "gaming": 1
     }
   },
   "llm": {
-    "date": "2026-12-30",
-    "calls": 200
+    "date": "2026-12-31",
+    "calls": 8
   }
 }
