@@ -1,8 +1,5 @@
 {
   "seen": [
-    "2603559ada030ae105f01cf02d07d98fa9ad4a4ca9241e24d54a282ab5e727ec",
-    "f6bdd8b936ee76c568050105aa0c470046ee3490a79f3df3fbfcb268974dfa44",
-    "c7e757b5203699bc23bd60257d3cc7d654c52a7ee30b114be90da9578ae322a0",
     "fa4d369b92b68943e67c7972d20ffccdc48d98b34abcfa21943be75c9639da85",
     "a829c0756d1e8bb80d7c309d8c0b4efc5d675d4510b812cea72497076694292f",
     "3291ee15e11164e43a34be2e3375805897b34f86de245c84a73dd8ac2f1ae8a8",
@@ -4999,11 +4996,12 @@
     "47af0c5c21c014893e40a4a3f2e03c925b8acba049a8f7b237513aa9fb6b2fef",
     "94c91c97e441176f4258461d8ea124614d6d6ca75254dd8eb03999e6899d2cab",
     "f9b0858c14c9e6153455d81782d2c7e1a9ae34dd905a92e3eb293288d5f38695",
-    "868d8377dc25b4ec453866d3b8d0b6a1e5814c0565a9c85a3cea81ad087cc9c7"
+    "868d8377dc25b4ec453866d3b8d0b6a1e5814c0565a9c85a3cea81ad087cc9c7",
+    "d59d8da9730c08063c2dde9169659a8a492cc2ca8b0e6410e889c3b5d2556bf2",
+    "36fd1114491cb793d4627695247ee828a1171b9b3d00f285c95c22416999e737",
+    "8f82df9df57110ca8e3906540a4679e96960d81eb85958bb20d62749447d998c"
   ],
   "titles": [
-    "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
     "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
     "Mastodon’s Troy Sanders Breaks Down Band’s Finances: “The Bulk of Our Livelihood Comes from Merch”",
     "Nanda Bahadur Singh alleges Rs. 5 crore demanded for TU vice-chancellor post",
@@ -5301,21 +5299,23 @@
     "Why has the US banned Chinese cars?",
     "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
     "NEPSE declines 17.76 points as turnover falls to Rs 4.14 billion",
-    "Remembering Celebrities Who Died in 2026"
+    "Remembering Celebrities Who Died in 2026",
+    "ChatGPT Desktop uploads local code with training and analytics off",
+    "9 Songs Released in 2026 That Should Be Your Mantra for the New Year"
   ],
   "daily": {
     "2026-12-31": {
       "entertainment": 15,
       "nepal": 15,
-      "music": 11,
+      "music": 12,
       "gaming": 15,
       "business": 7,
-      "tech": 6,
+      "tech": 7,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 141
+    "calls": 142
   }
 }
