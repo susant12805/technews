@@ -1,6 +1,5 @@
 {
   "seen": [
-    "2a036258511904daa5961e38431db363a403414593790c76c5a160e60f242a2b",
     "b8b1c8cc08c722d9958e1152184ea0082a8b99b8bf172d20c4acbe4e60922d49",
     "dc3f47e2ec758430229e0742e1eaa2d367a0f94e91202a1db3ad99333158281d",
     "2192d886286342d237d0a553c150a5f0cad171522569739b5b808886c8e33e9a",
@@ -4999,10 +4998,10 @@
     "d2b3e4608614c27995c826a6aae757c3b5af308e8ad6e6d9d4f0fc229c5abaaa",
     "ba0378fe700bb13edf56b0d82443eb61673da667fc9275e3ffa990c9c995b978",
     "712be3ac5507bc149081783bf6154b0839e1042d6685bb540de86afb58edc605",
-    "a5f464b9fa9f455ae1e64bcc37170ee13e33d12e6ae2f1cae249a06b80837c14"
+    "a5f464b9fa9f455ae1e64bcc37170ee13e33d12e6ae2f1cae249a06b80837c14",
+    "6cc16fc44870869276cbf50b95576f716f5c2106a6f50686af8616d6c42d2716"
   ],
   "titles": [
-    "Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits",
     "Cholendra denies ties with Inam as charge sheet details alleged judicial manipulation",
     "Scientists turned fish cells into lasers",
     "Major breach of Ansible's official registry",
@@ -5301,7 +5300,8 @@
     "‘Grand unified theory’ of maths may have been partly solved by AI",
     "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
     "‘Pegasus 3’ Leads 2026 China Box Office as Market Falls by a Third Without a ‘Ne Zha 2’-Sized Hit",
-    "Cameron Winter on Next Solo Album: “I Need to Finish It First”"
+    "Cameron Winter on Next Solo Album: “I Need to Finish It First”",
+    "Why has the US banned Chinese cars?"
   ],
   "daily": {
     "2026-12-31": {
@@ -5309,13 +5309,13 @@
       "nepal": 14,
       "music": 11,
       "gaming": 14,
-      "business": 6,
+      "business": 7,
       "tech": 6,
       "science": 3
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 136
+    "calls": 137
   }
 }

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T14:55:31.029009+00:00",
+  "updated": "2026-12-31T15:25:39.527522+00:00",
   "posts": [
+    {
+      "id": "6cc16fc44870869276cbf50b95576f716f5c2106a6f50686af8616d6c42d2716",
+      "created_at": "2026-12-31T15:25:39.527522+00:00",
+      "category": "business",
+      "headline": "Why has the US banned Chinese cars?",
+      "summary": "The US has implemented a ban on Chinese cars, raising questions about whether these vehicles are more advanced than American-made options or if state subsidies make them cheaper.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6cc16fc44870869276cbf50b95576f716f5c2106a6f50686af8616d6c42d2716",
+      "headline_ne": "अमेरिकाले किन चिनियाँ कारहरूमा प्रतिबन्ध लगायो?",
+      "summary_ne": "अमेरिकाले चिनियाँ कारहरूमा प्रतिबन्ध लगाएको छ, जसले यी सवारी साधनहरू अमेरिकी उत्पादनहरूभन्दा बढी उन्नत छन् वा राज्यको अनुदानले सस्तो बनाइएको छ भन्ने प्रश्न उठाएको छ।",
+      "source_title": "Why has the US banned Chinese cars?",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "712be3ac5507bc149081783bf6154b0839e1042d6685bb540de86afb58edc605",
       "created_at": "2026-12-31T14:55:31.029009+00:00",
@@ -2442,22 +2458,6 @@
       "hot": false,
       "headline_ne": "द लर्ड अफ द रिङ्ग्सलाई टक्कर दिने ६ आधुनिक काल्पनिक पुस्तकहरू",
       "summary_ne": "ब्रान्डन स्यान्डरसनका विशाल महाकाव्यहरूदेखि लिएर महत्वाकांक्षी नयाँ काल्पनिक संसारहरूसम्म, यी छ वटा शृङ्खलाहरूले 'द लर्ड अफ द रिङ्ग्स' लाई कडा टक्कर दिएका छन्।"
-    },
-    {
-      "id": "42f78494e9f5e1e36af641a7836f0cc0922cc5b4c463c1c4f95772a91f39dc13",
-      "created_at": "2026-12-30T05:05:31.224634+00:00",
-      "category": "music",
-      "headline": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
-      "summary": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’\" said Cain",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/journey-feud-ends.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=42f78494e9f5e1e36af641a7836f0cc0922cc5b4c463c1c4f95772a91f39dc13",
-      "source_title": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "पत्नीहरूको मध्यस्थताले अन्त्य भयो ‘जर्नी’ का निल शोन र जोनाथन केनबीचको तिक्तता",
-      "summary_ne": "केनले भने, 'उनीहरूले हामीलाई कुराकानीका लागि एक ठाउँमा ल्याए र भने, “यी सबै फ्यानहरूलाई हेर्नुहोस्। के तपाईंहरू एक-अर्काप्रति घृणा राखेरै बस्ने हो त?’”"
     }
   ]
 }
