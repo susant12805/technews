@@ -1,9 +1,5 @@
 {
   "seen": [
-    "88df4e14ba9fefb445e926f2d56fb64c8c73bb76282a8252d22e06db1f05966e",
-    "2b63d323ad695fe81fb6420488a152e990c155f9debb13ae621791c24b82b0cd",
-    "b63372badf6926ecfa93044c1325684ee389a89ef768ad379230b00c03b5aa39",
-    "a1a3354677f62343112c9f5389350a731308869396a33756467e1b79c415956f",
     "6a56f766ef28d043fef375bb0673fd3228eab8011e43a0c7aa04f41296fa682b",
     "afe76e65272a854f0524e4a4b05b73fd5ceb4c2fd2de8e8cb23caeb1ae5b68c1",
     "7974e3ae81e63ad0ab60805908340a69852da9bd3714d8260adf6f14fdc1372e",
@@ -4999,12 +4995,13 @@
     "4844f6882943fb7f87793c1cb721eafab91e6f79d183da4f9c63c420ba05e612",
     "d6da1f75ced862066da878518053457c681dc6de384f8d984036be430637b678",
     "bcc4fc34a5dbee6d76a33df8f44662f88f851b9951c50c823391227db51bceba",
-    "224be1a7eaa81a2ce5fd07103e8527e1d62090b0cc15c70aec1a67b08af32dac"
+    "224be1a7eaa81a2ce5fd07103e8527e1d62090b0cc15c70aec1a67b08af32dac",
+    "4477b4b24295a3c2590ceb973dd1a74755e246f5f4395ff691dbaa09abbddfa3",
+    "5779fc9dfbf2ee5360f37006b6d2981e7ab6ba028a1a36a6126dafcf02316e7d",
+    "8cf9dcf1d04699f5727650a3110a0eb0ad43df266f91abc1cf897bbe51e7775c",
+    "6bb300652d2c6a3978a0b9bd32dba27f8ab1760aa56ec5693e05ade465d3b608"
   ],
   "titles": [
-    "Alex Warren’s ‘Ordinary’ Breaks Record for Most Weeks at No. 1 on Adult Contemporary Chart",
-    "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
-    "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Actor Was 80",
     "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out",
     "Pokhara comes alive as Street Festival kicks off in Lakeside",
     "A Modder Made Godzilla a Playable Characer in GTA 6",
@@ -5301,14 +5298,17 @@
     "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
     "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
     "WhatsApp's metadata collection undermines end-to-end encryption",
-    "10 Fantasy Books That Are Page-Turners From Start to Finish"
+    "10 Fantasy Books That Are Page-Turners From Start to Finish",
+    "PM’s Natural Disaster Relief Fund renamed",
+    "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+    "5 Greatest Fantasy Movies of 2001, Ranked"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 10,
-      "nepal": 10,
+      "entertainment": 11,
+      "nepal": 11,
       "music": 9,
-      "gaming": 10,
+      "gaming": 11,
       "business": 5,
       "tech": 3,
       "science": 2
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 100
+    "calls": 101
   }
 }
