@@ -1,7 +1,5 @@
 {
   "seen": [
-    "30050edf320be4bb64041a4f92a2dab0bac4707ce2bde39303dbe67534580f04",
-    "6fde2b2928d021a3107691e0d53784238900a3dbaec5fd24e19140e56f273e9c",
     "dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e",
     "7c07111475bfc4bec555e2a4e4c3db18de17b8454350a269c58437613dc0fdc2",
     "3df8d938b39d748481cf3b42c03ea43e3bfaf9854630e719903ba7d5c23e9a14",
@@ -4999,10 +4997,11 @@
     "f1ae40b8f953705dd003e95f19dd7923a3d6189b43100148be6ebc69bfb1417e",
     "3f1565351946c671a1275ac916cca8330cf4dc1c468d388adba259ef07e00ea4",
     "408d520b03518a4270f31e1aba53294a93d2c31946654deb1822c4af943ad9fa",
-    "b7838c6d93689164d75411e6659d23e74499de27d629608345262442dae978e6"
+    "b7838c6d93689164d75411e6659d23e74499de27d629608345262442dae978e6",
+    "a1dfd0cc104b248bd6a8f2a3f95fbc0f04863a2aa18e981c604b6fb048b2669d",
+    "2d49ece9193f64c555aa679fab593bd72eef78e06e7789ff787fe3b430ec2266"
   ],
   "titles": [
-    "Pokhara comes alive as Street Festival kicks off in Lakeside",
     "A Modder Made Godzilla a Playable Characer in GTA 6",
     "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
     "The Apple Watch Series 12 is back to its best price ahead of the new year",
@@ -5301,7 +5300,8 @@
     "PM’s Natural Disaster Relief Fund renamed",
     "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
     "5 Greatest Fantasy Movies of 2001, Ranked",
-    "2026’s biggest power play"
+    "2026’s biggest power play",
+    "From Gucci to Lululemon: How a boss's blunder can hurt a business"
   ],
   "daily": {
     "2026-12-31": {
@@ -5309,7 +5309,7 @@
       "nepal": 11,
       "music": 9,
       "gaming": 11,
-      "business": 5,
+      "business": 6,
       "tech": 4,
       "science": 2
     }

@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T12:00:44.341481+00:00",
+  "updated": "2026-12-31T12:13:00.113857+00:00",
   "posts": [
+    {
+      "id": "a1dfd0cc104b248bd6a8f2a3f95fbc0f04863a2aa18e981c604b6fb048b2669d",
+      "created_at": "2026-12-31T12:13:00.113857+00:00",
+      "category": "business",
+      "headline": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9853/live/28b6cd60-0509-11f2-83aa-1be806eb3ef7.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a1dfd0cc104b248bd6a8f2a3f95fbc0f04863a2aa18e981c604b6fb048b2669d",
+      "source_title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f1ae40b8f953705dd003e95f19dd7923a3d6189b43100148be6ebc69bfb1417e",
       "created_at": "2026-12-31T12:00:44.341481+00:00",
@@ -2445,23 +2459,6 @@
       "hot": false,
       "headline_ne": "संयुक्त राष्ट्रसंघमा चीन र रूसको कडा आलोचनाबीच अमेरिकाद्वारा क्युवा आक्रमणको बचाउ",
       "summary_ne": "न्युयोर्क: संयुक्त राष्ट्रसंघीय सुरक्षा परिषद्को आकस्मिक बैठकमा चीन र रूसबाट कडा आलोचना भए पनि संयुक्त राष्ट्रसंघले क्युवामाथिको आफ्नो सैन्य कारबाहीको बचाउ गरेको छ। अमेरिकाले क्यारिबियन राष्ट्रले बढ्दो आक्रामक सैन्य खतरा पैदा गरिरहेको अडาน राखेको छ। दुवै देशले…"
-    },
-    {
-      "id": "78baf89d7b7974f420536e93c8d472b7d7d86f6c0b63c066b0fcf14f1f84f1f6",
-      "created_at": "2026-12-30T01:25:27.890371+00:00",
-      "category": "entertainment",
-      "headline": "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
-      "summary": "The ratings snapshot for 2026 looks much the way it did in 2025: Fox News will top the cable news numbers, and ABC News will come out ahead in total viewers, each by wide margins. But beneath the figures, there has been some movement, including NBC Nightly News narrowing the…",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/",
-      "image": "https://deadline.com/wp-content/uploads/2026/07/tv-ratings.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=78baf89d7b7974f420536e93c8d472b7d7d86f6c0b63c066b0fcf14f1f84f1f6",
-      "source_title": "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "सन् २०२६ का ब्रोडकास्ट तथा केबल समाचारको रेटिङ निष्कर्ष: फक्स र एबिसी पहिलो स्थानमा, केही प्रतिस्पर्धीहरूको पनि उल्लेखनीय वृद्धि",
-      "summary_ne": "सन् २०२६ को रेटिङको चित्र सन् २०२५ कै जस्तो देखिएको छ: फक्स न्युजले केबल समाचारको संख्यामा शीर्ष स्थान हासिल गर्नेछ भने एबिसी न्युजले कुल दर्शकका आधारमा ठूलो अन्तरले अग्रता लिनेछ। तर तथ्यांकको पछाडि केही फेरबदलहरू भएका छन्, जसमा एनबिसी नाइटली न्युजले अन्तर घटाएको छ...",
-      "hot_since": "2026-12-30T11:15:27.072765+00:00"
     }
   ]
 }
