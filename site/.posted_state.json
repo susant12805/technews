@@ -1,6 +1,5 @@
 {
   "seen": [
-    "6cc151b6f98b08faffa201ca3dd790c26ba15693fc63aed2bb037a6c3c3f4f66",
     "b16062a822e5e1f9d78f69ee39312bd4fe3b25eea400902893fa00eff26043ba",
     "656755a354f25f14133e5672d48f2d2fc6d3a66ac02bd1277fdb97f4c3b97990",
     "34d4d1daae05f636059058a0ed86585c664f412e0a6f2911e89bf9d495f294f3",
@@ -4999,10 +4998,10 @@
     "e6cb8730f0730e0c0937fbac71ff3fd37ba9564b62d33e39f8fabe7a17b0f369",
     "b2b321e149bd31de83c3c5141e081d98ef471d66b84b2f3f51db81cc76260634",
     "0d58acfc7ce44a8e69d734f1561694c120c821e1aa7355fc31c766880fbd93d8",
-    "67e8f34fae832708f7004ffb2248119f4dae5853799dc219d22ab0f58ec66577"
+    "67e8f34fae832708f7004ffb2248119f4dae5853799dc219d22ab0f58ec66577",
+    "4e639be27f944fb519ae9982f20d7a9bbbc70f3f5795634bbda790c411aa4fe1"
   ],
   "titles": [
-    "Bing Crosby Has the No. 1 Album in America",
     "SomebodyGPT – Humans Replace AI",
     "Govt committed to issuing land ownership certificates to landless people: Minister Rawal",
     "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
@@ -5301,7 +5300,8 @@
     "12 Latin Songs to Ring in the New Year",
     "USG Follow-Up Joint Statement on Post Quantum Cryptography",
     "Pig-organ transplants are gaining momentum like never before",
-    "Household energy bills forecast to fall in spring - but by just 1%"
+    "Household energy bills forecast to fall in spring - but by just 1%",
+    "Bet365 boss gets £276m payout but profits fall"
   ],
   "daily": {
     "2026-12-31": {
@@ -5309,13 +5309,13 @@
       "nepal": 8,
       "music": 8,
       "gaming": 8,
-      "business": 4,
+      "business": 5,
       "tech": 2,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 78
+    "calls": 79
   }
 }

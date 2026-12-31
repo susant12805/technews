@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T08:15:32.051600+00:00",
+  "updated": "2026-12-31T08:25:30.148846+00:00",
   "posts": [
+    {
+      "id": "4e639be27f944fb519ae9982f20d7a9bbbc70f3f5795634bbda790c411aa4fe1",
+      "created_at": "2026-12-31T08:25:30.148846+00:00",
+      "category": "business",
+      "headline": "Bet365 Boss Denise Coates Receives £276m Payout as Profits Fall",
+      "summary": "Bet365 founder Denise Coates has received a payout of £276m. This financial reward comes as the gambling firm's profits dropped by approximately 50%.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4e639be27f944fb519ae9982f20d7a9bbbc70f3f5795634bbda790c411aa4fe1",
+      "headline_ne": "नाफमा गिरावट आए पनि बेट३६५ का प्रमुखलाई २७६ मिलियन पाउन्ड भुक्तानी",
+      "summary_ne": "सन् २००० मा कम्पनी स्थापना गरेकी डेनिस कोट्सले २७६ मिलियन पाउन्ड भुक्तानी प्राप्त गरेकी छिन्। जुवा फर्मको नाफा करिब ५० प्रतिशतले घटिरहेको समयमा यो भुक्तानी आएको हो।",
+      "source_title": "Bet365 boss gets £276m payout but profits fall",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "b2b321e149bd31de83c3c5141e081d98ef471d66b84b2f3f51db81cc76260634",
       "created_at": "2026-12-31T08:15:32.051600+00:00",
@@ -2444,23 +2460,6 @@
       "hot": false,
       "headline_ne": "ट्रम्पको क्युवामाथिको आक्रमणले प्रमुख ऊर्जा ढुवानी मार्गहरू जोखिममा",
       "summary_ne": "यस साता क्युवाली सैन्य अड्डाहरूमाथि ट्रम्प प्रशासनले गरेको आक्रमणले प्रमुख तेल र ग्यास ढुवानी मार्गहरूको सुरक्षालाई अचानक अन्योलमा पारेको छ। अमेरिका विद्युत् र तताउन प्रयोग हुने तरलता प्राकृतिक ग्यास (LNG) को विश्वको सबैभन्दा ठूलो निर्यातक हो, र यसको लगभग सबै…"
-    },
-    {
-      "id": "1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098",
-      "created_at": "2026-12-29T22:45:51.391483+00:00",
-      "category": "tech",
-      "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports the New York Times. In a recording obtained by the…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=1e753c59111cefed5683a344a784b4fd1473c55a743a7d4afa12b0ec9f25a098",
-      "source_title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "मेटाका एआई प्रमुखले मानिसहरूलाई ‘मूर्ख’ भने, एआईपछिको समाजमा मानिसले काम नगर्ने भविष्यवाणी",
-      "summary_ne": "न्युयोर्क टाइम्सको रिपोर्ट अनुसार मेटाका २९ वर्षीय एआई प्रमुख एलेक्जान्ड्र वाङले यस वर्ष एक निजी कार्यक्रममा स्टार्टअप संस्थापकहरूलाई सम्बोधन गर्दै आफ्नो र अन्य कम्पनीहरूले विकास गरिरहेको एआईले कुनै बिन्दुमा मानिसको क्षमतालाई «स्पष्ट रूपमा» उछिनेको बताए। प्राप्त अडियो रेकर्डिङअनुसार...",
-      "hot_since": "2026-12-30T06:10:29.235687+00:00"
     }
   ]
 }
