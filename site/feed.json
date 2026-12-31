@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T19:25:26.640908+00:00",
+  "updated": "2026-12-31T19:30:36.188421+00:00",
   "posts": [
+    {
+      "id": "3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855",
+      "created_at": "2026-12-31T19:30:36.188421+00:00",
+      "category": "ai",
+      "headline": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855",
+      "source_title": "AI is coming up with math that even experts find strange",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "9d71074200ed20ac6b957091dc9fbff9c5cae62cd66b0e1aa90776f2f853fb15",
       "created_at": "2026-12-31T19:25:26.640908+00:00",
@@ -2435,23 +2449,6 @@
       "source_title": "The year AI hacked it all",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "883136570bdb24c819a54f4873c34d35be56fbc9fd6ccf8ce1f680ac76f6b5cf",
-      "created_at": "2026-12-30T11:05:28.867394+00:00",
-      "category": "tech",
-      "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel…",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=883136570bdb24c819a54f4873c34d35be56fbc9fd6ccf8ce1f680ac76f6b5cf",
-      "source_title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "गुगलले लन्चका बेला अत्यधिक प्रचार गरेको अर्को पिक्सेल एआई फिचर हटाउँदै",
-      "summary_ne": "गत वर्ष पिक्सेल १० मा सार्वजनिक भएपछि गुगलले राम्रा तस्बिर खिच्न सहयोग गर्ने उद्देश्यले तयार पारिएको 'क्यामेरा कोच' (Camera Coach) फिचर हटाउने भएको छ। पिक्सेल प्रयोगकर्ताहरूलाई पठाइएको इमेलमा गुगलले पिक्सेल १० र पिक्सेल… को क्यामेरा एपबाट 'क्यामेरा कोच' स्वतः हटाइने जनाएको छ।",
-      "hot_since": "2026-12-30T16:25:24.712449+00:00"
     }
   ]
 }

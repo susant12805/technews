@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e81222d1930030d56abfa0c16857c0f4533a922cfd8b569c89adb186a4e8ebd5",
     "bea33eb4f56255f8969428202f50d2a7b0a1b73841d1baab812f5dcfacc05c8e",
     "82f44d52d93b20774b7738a6fde3f7021257f26c42be1771dfc3c38d601eadc3",
     "7acc138d4f15516a6b3237e57fa2012752f7c73e1ca573bc1dd296a8fb0c7a18",
@@ -4999,10 +4998,10 @@
     "7bac1c170fabb11d0ef682aae9b2602c922043e82f06b30010cc5e77133ebde1",
     "a152708fd53ccac3162a092adde43da1fd2de2173fb51bcaf0a9d3ecbbc2cae5",
     "9d71074200ed20ac6b957091dc9fbff9c5cae62cd66b0e1aa90776f2f853fb15",
-    "b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817"
+    "b7a8ebb1a76e555ee074bc8120a14f64f0702dfee4edff7c157b2a436e332817",
+    "3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855"
   ],
   "titles": [
-    "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
     "CIAA files corruption case against six individuals over Udayapur Cement machinery procurement",
     "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley",
     "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands",
@@ -5301,7 +5300,8 @@
     "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
     "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
     "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
-    "Political leadership responsible for delays in Fast Track construction: Minister Lamsal"
+    "Political leadership responsible for delays in Fast Track construction: Minister Lamsal",
+    "AI is coming up with math that even experts find strange"
   ],
   "daily": {
     "2026-12-31": {
@@ -5312,7 +5312,7 @@
       "business": 8,
       "tech": 8,
       "science": 4,
-      "ai": 1
+      "ai": 2
     }
   },
   "llm": {
