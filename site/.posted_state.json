@@ -1,10 +1,5 @@
 {
   "seen": [
-    "e35cdc890010d07944ba17c4035b71c42a194d1e6d69fbfd3fb4d652f80cb961",
-    "e4cc1ed8c45fa55dc426013ef0aed39057d7368dfc4b0d8b1c9fb90b031c3c23",
-    "57ddc1361a21d770ef055ec283dadab2eb815de295e7805d502bea26d6300af8",
-    "834ffefe26e830f88d307c9245844ce86da6a972236de2dcd42bcef764d132bc",
-    "984053df56f4e264a894f17245f145038779f88d6fd7db2d1bd21880d8fbcc8c",
     "d509c6c2d72b4a5f9e75bff4856815040d99eeccd511cebde2216569ed4bc591",
     "11981b8415852214dd9d7cbd0acf9b750d913280f4d7a7b156f0f6ee9d461659",
     "c98bea15ddf8155eca4576440e80a750927ff15a796e4f5efc67bf42f41fe137",
@@ -4999,13 +4994,14 @@
     "0d5a818458977a4b07de072051da35666d28f35798f74f3c03c9ec9ccc71377b",
     "2f94a9b552825cacee034fa7f6eab4387b431404d946055ed1e7bc37e388b5ab",
     "0579597d382d6fc4014100f8acb035e146fbc6d7291c4a0867b607fcc3f11538",
-    "b9e878d9f409446891fcdce1b122f6e8e2bb895d6ffd62326e7ee53926b8d146"
+    "b9e878d9f409446891fcdce1b122f6e8e2bb895d6ffd62326e7ee53926b8d146",
+    "9f30174f61ac873d743778917a2bf832e083bcaeb49fc750770b88cda4a91714",
+    "406b1301e4dd1e6f7cfcd993002c7f2e409dc0b83a70f8758e8f4d112329986d",
+    "00f39591058d13eeacd157ebc997c532922bedd93a4f87ff135261246c39a63f",
+    "2a4352ce6e73e5cb050ccceba201a87e78431ab9f8835c8b61042b0b1291808e",
+    "127e73b470487b4f1c3f03e2be6f63ccb615bc0a268190d253019252a929752b"
   ],
   "titles": [
-    "How white and pink noise really affect your sleep and your brain",
-    "I'm Exhausted",
-    "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
-    "Thapa urges to make special session of parliament meaningful",
     "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
     "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
     "APF takes 14 Bangladeshi nationals into custody over illegal stay in Kathmandu",
@@ -5301,19 +5297,23 @@
     "Babai lifting project moves closer to resolving Tulsipur’s drinking water shortage",
     "All gang hideout locations in GTA 6",
     "Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order the New Restoration Now",
-    "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on"
+    "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
+    "Nepal tops international karate championship with 16 gold medals",
+    "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
+    "Neil Young Plots “Canada United Tour”"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 2,
-      "nepal": 2,
-      "music": 2,
-      "gaming": 2,
+      "entertainment": 3,
+      "nepal": 3,
+      "music": 3,
+      "gaming": 3,
       "business": 1
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 20
+    "calls": 21
   }
 }
