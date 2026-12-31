@@ -1,6 +1,5 @@
 {
   "seen": [
-    "15192b221ddbcae2e87ee2414670616d562603425e10d29ada55f717d2c10705",
     "cbaa67801c9f11d558e934c31e4c68f8c6e887a2b1c1293ab930f2d4d97b3e7a",
     "26a76f050ca67f4c1af3344e0ef6b501d9d20b469d6a9f7d057a16d86c1b8de0",
     "3dcb49502c3171159bf18389eddc228a0bbbb7a1a3f06151122542d0357861b0",
@@ -4999,10 +4998,10 @@
     "0f23bbb9e7578be3c87149b1801984900df2b91a4bb7061fab6de8eef9b448c5",
     "47dadae86a9bb2b2eef7db982be2ec12928b80d5b77200dbe434f6e560c6ba20",
     "ddc869534da9d92332cbbc0c9b7d6c50e84838355a5487045c933658e640f969",
-    "55f884d080b237251b59cf8cfe73d383e1a237d389860b0478d1da26c65d690c"
+    "55f884d080b237251b59cf8cfe73d383e1a237d389860b0478d1da26c65d690c",
+    "d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0"
   ],
   "titles": [
-    "Trump refuses to sign tougher AI export control bill — but will let it become law",
     "Big scientific publisher down for five days due to cybersecurity incident",
     "Webb Telescope Brings Hidden Stars to Light",
     "Bing Crosby Has the No. 1 Album in America",
@@ -5301,7 +5300,8 @@
     "India renews approval for Nepal to import 1,004 MW of electricity until March 31",
     "‘The Wire’ Reunion Shoot Dispute Escalates as Harlem Building’s Attorney Pushes Back",
     "Marvel's Ghost Rider Reboot Officially Casts Its Villain",
-    "12 Latin Songs to Ring in the New Year"
+    "12 Latin Songs to Ring in the New Year",
+    "USG Follow-Up Joint Statement on Post Quantum Cryptography"
   ],
   "daily": {
     "2026-12-31": {
@@ -5310,7 +5310,7 @@
       "music": 8,
       "gaming": 8,
       "business": 3,
-      "tech": 1,
+      "tech": 2,
       "science": 1
     }
   },

@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-31T07:25:34.681579+00:00",
+  "updated": "2026-12-31T07:45:34.498862+00:00",
   "posts": [
+    {
+      "id": "d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0",
+      "created_at": "2026-12-31T07:45:34.498862+00:00",
+      "category": "tech",
+      "headline": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "summary": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ https://news.ycombinator.com/item?id=51125217",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0",
+      "source_title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T07:45:34.498862+00:00"
+    },
     {
       "id": "ddc869534da9d92332cbbc0c9b7d6c50e84838355a5487045c933658e640f969",
       "created_at": "2026-12-31T07:25:34.681579+00:00",
@@ -2447,22 +2462,6 @@
       "hot": false,
       "headline_ne": "नेपाल कम्युनिष्ट पार्टी (नेकपा) र जसपालगायत पाँच दलद्वारा क्युवामाथі अमेरिकी आक्रमणको विरोध",
       "summary_ne": "टीआरएन अनलाइन, काठमाडौं, पुस १४: नेपाल कम्युनिष्ट पार्टी (नेकपा) र जनता समाजवादी पार्टी (जसपा) लगायत नेपालका पाँच वामपंथ दलले क्युवामाथі भएको अमेरिकी आक्रमणको विरोध गरेका छन्।"
-    },
-    {
-      "id": "641a9ef2838d2de3fb0421cedfca5bd61ed6ddf5fdbe48c1d4a562ccefd21c17",
-      "created_at": "2026-12-29T21:50:37.630874+00:00",
-      "category": "music",
-      "headline": "SZA and Travis Scott Release New Music Video",
-      "summary": "\"Here’s to 2027,\" she wrote on IG. \"Let’s see what else we got on the hard drive.\"",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=641a9ef2838d2de3fb0421cedfca5bd61ed6ddf5fdbe48c1d4a562ccefd21c17",
-      "source_title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "एसजेए र ट्राभिस स्कटद्वारा नयाँ सांगीतिक भिडियो सार्वजनिक",
-      "summary_ne": "\"२०२७ को नाममा,\" उनले इन्स्टाग्राममा लेखिन्। \"हेरौं, हाम्रो हार्ड ड्राइभमा अरू के बाँकी छ।\""
     }
   ]
 }
