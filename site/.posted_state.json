@@ -1,11 +1,5 @@
 {
   "seen": [
-    "dc3f47e2ec758430229e0742e1eaa2d367a0f94e91202a1db3ad99333158281d",
-    "2192d886286342d237d0a553c150a5f0cad171522569739b5b808886c8e33e9a",
-    "b3cba180a81f7dd03301d7bd39cf4e1a8525e6f4a703ff02d770cc497762f6cd",
-    "2c12ab9a54e66c0145c9e9bd3e1ecb99ebd7cb36e0968c6971b775b32123860c",
-    "7024ba41c9f556f33facf52fbf064f6515bf41ff28783086239f26234e2bb3d9",
-    "4d9f06e7ea42ba22de3937b089fbf6134e974d436469daad4ec623b1f44c2808",
     "374255469edca02ed677b718b4363ce989fe8eb60f28bdebb7087afdd3018a3d",
     "2603559ada030ae105f01cf02d07d98fa9ad4a4ca9241e24d54a282ab5e727ec",
     "f6bdd8b936ee76c568050105aa0c470046ee3490a79f3df3fbfcb268974dfa44",
@@ -4999,12 +4993,15 @@
     "712be3ac5507bc149081783bf6154b0839e1042d6685bb540de86afb58edc605",
     "a5f464b9fa9f455ae1e64bcc37170ee13e33d12e6ae2f1cae249a06b80837c14",
     "6cc16fc44870869276cbf50b95576f716f5c2106a6f50686af8616d6c42d2716",
-    "b3c26f3e27925974b8fec7413da95ecd6b0340efb0019a809d942ccf6a1f6d49"
+    "b3c26f3e27925974b8fec7413da95ecd6b0340efb0019a809d942ccf6a1f6d49",
+    "ec993307a0ac0e7614251521d91837225f8276b08e0dde0060817bc5b0be53ac",
+    "746a938ec5bf1a32bff183e09db4e242aeda20323c3896bcf61f9829b8169dd8",
+    "5ed5771c0712cff02b4e517cf1dab52d187b15b85b85cf6998523efae01d445a",
+    "47af0c5c21c014893e40a4a3f2e03c925b8acba049a8f7b237513aa9fb6b2fef",
+    "94c91c97e441176f4258461d8ea124614d6d6ca75254dd8eb03999e6899d2cab",
+    "f9b0858c14c9e6153455d81782d2c7e1a9ae34dd905a92e3eb293288d5f38695"
   ],
   "titles": [
-    "Cholendra denies ties with Inam as charge sheet details alleged judicial manipulation",
-    "Scientists turned fish cells into lasers",
-    "Major breach of Ansible's official registry",
     "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
     "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
@@ -5301,14 +5298,17 @@
     "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
     "‘Pegasus 3’ Leads 2026 China Box Office as Market Falls by a Third Without a ‘Ne Zha 2’-Sized Hit",
     "Cameron Winter on Next Solo Album: “I Need to Finish It First”",
-    "Why has the US banned Chinese cars?"
+    "Why has the US banned Chinese cars?",
+    "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+    "NEPSE declines 17.76 points as turnover falls to Rs 4.14 billion",
+    "Remembering Celebrities Who Died in 2026"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 14,
-      "nepal": 14,
+      "entertainment": 15,
+      "nepal": 15,
       "music": 11,
-      "gaming": 14,
+      "gaming": 15,
       "business": 7,
       "tech": 6,
       "science": 3
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 140
+    "calls": 141
   }
 }
