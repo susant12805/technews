@@ -1,7 +1,5 @@
 {
   "seen": [
-    "29605f7420fde5a25435e207541cb5f62d66460d6f191e5d952c5d265e0a6e57",
-    "47012cb6681a5784e77a0a4cf515ced996aa4a52ed86bc4fc27f178436593ba1",
     "3a3680370b9a59dfee492a02d660f292fd232bdd74d0e420189efeb155fc971d",
     "25f8d3cf917b712a7c8868d9ee8a69174dcfc66b80ac9664c589330e41600100",
     "00eb50c42761d40a6437c35b045ca9e986cce09d47d038624b26cd8395e39895",
@@ -4999,10 +4997,11 @@
     "fea542faf781289d1a63ccb804a67f403f006660bdf19d1025d89e337b0541eb",
     "00c49af0e1fd73b85549e834999cd0d00989282422aff02088ed1fc0af7b7b87",
     "2ec48b936c3bbfd7c3cf52d5869f93806a3821b390e0545430d0b673b05ceadf",
-    "2fe4b865b7636286fa1359915b73b99fac1719960d918d2058d0e134d83d6ea6"
+    "2fe4b865b7636286fa1359915b73b99fac1719960d918d2058d0e134d83d6ea6",
+    "34babaa6ed0c752203c72f60bf4a3902c03f15f6f3ecc16a6d7ad0090286ac65",
+    "14d1b111c80c90fd4c9d2a204cf1a647a2e2c44877bce0b6d5c9dd72532e4faf"
   ],
   "titles": [
-    "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
     "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
     "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
     "Mehta in Dhaka for Khaleda Zia memorial",
@@ -5301,7 +5300,8 @@
     "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
     "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
     "North Korea’s Kim Jong Un vows to expand nuclear arsenal",
-    "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe"
+    "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe",
+    "Counting Down to 2027: One"
   ],
   "daily": {
     "2026-12-31": {
@@ -5310,7 +5310,8 @@
       "music": 6,
       "gaming": 6,
       "business": 3,
-      "tech": 1
+      "tech": 1,
+      "science": 1
     }
   },
   "llm": {
