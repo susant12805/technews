@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T03:51:47.239558+00:00",
+  "updated": "2026-12-31T04:25:39.109305+00:00",
   "posts": [
+    {
+      "id": "41623f2ea231444b240295b1a5410f5b68ea4f281b74112c12742e046e4d5985",
+      "created_at": "2026-12-31T04:25:39.109305+00:00",
+      "category": "tech",
+      "headline": "Anthropic Replaces Spyware Umber Finch With Glistening Summit",
+      "summary": "Anthropic has reportedly replaced the tool known as Umber Finch with a new one called Glistening Summit. User discussions on platforms like Reddit and Hacker News highlight the transition between the two tools.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=41623f2ea231444b240295b1a5410f5b68ea4f281b74112c12742e046e4d5985",
+      "headline_ne": "एन्थ्रोपिकले स्पाइवेयर अम्बर फिन्चको स्थानमा ग्लिसर्निङ समिट ल्यायो",
+      "summary_ne": "एन्थ्रोपिकले अम्बर फिन्च भनिने टुललाई हटाएर ग्लिसर्निङ समिट नामक नयाँ टुल ल्याएको छ। रेडिट र ह्याकर न्युजजस्ता प्लेटफर्महरूमा भएका प्रयोगकर्ताका छलफलहरूले यी दुई टुलहरूबीचको परिवर्तनलाई उजागर गरेका छन्।",
+      "source_title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T04:25:39.109305+00:00"
+    },
     {
       "id": "523731cb45a91adfe23ecfcd83fc6665644366cd227d3537877746c8ac5d8561",
       "created_at": "2026-12-31T03:51:47.239558+00:00",
@@ -2447,23 +2464,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-29T19:50:29.685847+00:00"
-    },
-    {
-      "id": "6f91a2ca4a4e12076833d427848384ac15a28d88f629e27dc3596db5faa5f7c3",
-      "created_at": "2026-12-29T18:15:59.856724+00:00",
-      "category": "music",
-      "headline": "Travis Barker Wishes Daughter Alabama a Happy 21st Bday: ‘I’m So Lucky I Get to Be Your Dad’",
-      "summary": "The Blink-182 drummer posted a series of pics on Monday (Dec. 28) of himself and Alabama throughout the years.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/travis-barker-wishes-daughter-alabama-happy-21st-birthday-1236414499/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6f91a2ca4a4e12076833d427848384ac15a28d88f629e27dc3596db5faa5f7c3",
-      "source_title": "Travis Barker Wishes Daughter Alabama a Happy 21st Bday: ‘I’m So Lucky I Get to Be Your Dad’",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "ट्राभिस बार्करले छोरी अलाबामालाई २१औँ जन्मदिनको शुभकामना दिए: 'म तिम्रो बाबा बन्न पाउँदा धेरै भाग्यमानी छु'",
-      "summary_ne": "ब्लिंक-१८२ का ड्रमरले सोमबार (डिसेम्बर २८) मा विभिन्न वर्षहरूमा आफू र अलाबामासँगै रहेका तस्बिरहरूको शृङ्खला पोस्ट गरेका छन्।",
-      "hot_since": "2026-12-30T17:20:26.209926+00:00"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e4f4112fd48b66fa8bf58c691ad02e27765bb3cca27da31e2c632923439936ed",
     "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
     "fd0a271ff97ebfedbb33b4b30cda99616f6db7373e6414373943e34b0d19b8e1",
     "08969ce5cd0e14cee717aef3d9ec1171aebba0842cccd9361d6eba78faf55481",
@@ -4999,10 +4998,10 @@
     "19dcc864564f6e5f6944f14ce29e164ca8f4db3f9f3a1d5dae2116f9571935e9",
     "e28d472a9a1c6ae0ea6d1565c198d603e30dc57f1f7e4d99c1f97c7c1785fca6",
     "523731cb45a91adfe23ecfcd83fc6665644366cd227d3537877746c8ac5d8561",
-    "95b86d49d0dce82b0ea514aa37517682a6441b2096771f922150e2370bf7190e"
+    "95b86d49d0dce82b0ea514aa37517682a6441b2096771f922150e2370bf7190e",
+    "41623f2ea231444b240295b1a5410f5b68ea4f281b74112c12742e046e4d5985"
   ],
   "titles": [
-    "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
     "The year AI broke our faith in the written world",
     "After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery",
     "I’m ready to hand my inbox over to AI",
@@ -5301,7 +5300,8 @@
     "Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees",
     "TotalBiscuit’s Widow Condems Twitch’s ‘Ghoulish’ New Lootbox-Style Emotes Based On Her Deceased Husband’s Likeness [Update]",
     "The Who Are Working on a New Album",
-    "Man arrested in Sunsari with suspected brown sugar"
+    "Man arrested in Sunsari with suspected brown sugar",
+    "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
   ],
   "daily": {
     "2026-12-31": {
@@ -5309,11 +5309,12 @@
       "nepal": 5,
       "music": 5,
       "gaming": 5,
-      "business": 2
+      "business": 2,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 45
+    "calls": 46
   }
 }
