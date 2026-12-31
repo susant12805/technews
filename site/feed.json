@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-31T19:30:36.188421+00:00",
+  "updated": "2026-12-31T19:45:30.317728+00:00",
   "posts": [
+    {
+      "id": "ee6c3cb13cdbab53b979f7a69e521e032268bc52966eb20df795e31707ea952f",
+      "created_at": "2026-12-31T19:45:30.317728+00:00",
+      "category": "tech",
+      "headline": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "summary": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ https://news.ycombinator.com/item?id=51133791",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ee6c3cb13cdbab53b979f7a69e521e032268bc52966eb20df795e31707ea952f",
+      "source_title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T19:45:30.317728+00:00"
+    },
     {
       "id": "3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855",
       "created_at": "2026-12-31T19:30:36.188421+00:00",
@@ -44,8 +59,9 @@
       "image": "https://media.pitchfork.com/photos/6b33fd12e8bb82b1fe7ed4cb/master/pass/GettyImages-2255666843.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=7bac1c170fabb11d0ef682aae9b2602c922043e82f06b30010cc5e77133ebde1",
       "source_title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
-      "trend": 2,
-      "hot": false
+      "trend": 5,
+      "hot": true,
+      "hot_since": "2026-12-31T19:45:25.064860+00:00"
     },
     {
       "id": "20fe3a1219c24f6c910e749040193f805a0fc2f3b9208956cfa696e6fd46b8f5",
@@ -2437,22 +2453,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-30T12:17:43.699139+00:00"
-    },
-    {
-      "id": "0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5",
-      "created_at": "2026-12-30T12:00:46.423728+00:00",
-      "category": "tech",
-      "headline": "2026 Brought Numerous AI Security Disasters and Fixes",
-      "summary": "The year 2026 marked a period of frequent artificial intelligence security disasters. Cybersecurity issues and disclosures emerged continuously throughout the year, alongside efforts to stop them.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0663f045dc6f9026c94bc8becf25557f4e966d51da565a8a2e89d1c24efbaad5",
-      "headline_ne": "सन् २०२६ मा धेरै एआई सुरक्षा विपत्ति र समाधानहरू देखिए",
-      "summary_ne": "सन् २०२६ लाई कृत्रिम बौद्धिकता (एआई) सुरक्षा विपत्तिहरूको वर्षको रूपमा चिन्हित गरियो। वर्षभरि साइबर सुरक्षासम्बन्धी समस्याहरू र खुलासाहरू लगातार बाहिर आए, साथै ती समस्याहरू रोक्ने प्रयासहरू पनि भए।",
-      "source_title": "The year AI hacked it all",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
