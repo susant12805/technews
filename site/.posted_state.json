@@ -1,10 +1,5 @@
 {
   "seen": [
-    "dfedc909c9b7423879306518df8359bae8520a7dd21b3c5b47d919d76363d63e",
-    "7c07111475bfc4bec555e2a4e4c3db18de17b8454350a269c58437613dc0fdc2",
-    "3df8d938b39d748481cf3b42c03ea43e3bfaf9854630e719903ba7d5c23e9a14",
-    "8cf059131ded8004e668d4e56ea934500f72a253e3996c4ef48a0d5dd424d2b5",
-    "964aeea99a4008c2bccf11ac02a22078849811f7267d049404fb3bba82b0edfd",
     "e30eb851c771d6c8463aeead8e88e1d312bce571776e5089068021770ed53827",
     "f6b24df84cdde436db4f4bc563e968a744ba79bedd1a1f1d724a53ffe0580ad8",
     "67cd78c81311c9676bbc4a93e7e49cf22b9cad68190e123a1cc617364fcfb8fc",
@@ -4999,12 +4994,14 @@
     "408d520b03518a4270f31e1aba53294a93d2c31946654deb1822c4af943ad9fa",
     "b7838c6d93689164d75411e6659d23e74499de27d629608345262442dae978e6",
     "a1dfd0cc104b248bd6a8f2a3f95fbc0f04863a2aa18e981c604b6fb048b2669d",
-    "2d49ece9193f64c555aa679fab593bd72eef78e06e7789ff787fe3b430ec2266"
+    "2d49ece9193f64c555aa679fab593bd72eef78e06e7789ff787fe3b430ec2266",
+    "b8a67af1e79ba82f1d5467ab67a74ed6b477733b34d9589f8631d651268c3683",
+    "46bfac12a4cfe7aeaf3922e330aaac4316043440b0aa61f5094ed51242c0eff4",
+    "a75000fdd35c38a83a335923b7d6689c5a4f86170230170d993b46d56c4a911c",
+    "700919a54b80208ee14f235c8ec153ddddb907aa3342d33a9514c9df29836cda",
+    "08d273fd13a5c9de12accf2e27d190d945a5defd1bc37ed33a46a596caf7b9cb"
   ],
   "titles": [
-    "A Modder Made Godzilla a Playable Characer in GTA 6",
-    "Anika Nilles Gives Rundown of Her RUSH Drum Kit, Keeps Neil Peart’s Sticks Nearby at Every Show",
-    "The Apple Watch Series 12 is back to its best price ahead of the new year",
     "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
     "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
     "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
@@ -5301,14 +5298,17 @@
     "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
     "5 Greatest Fantasy Movies of 2001, Ranked",
     "2026’s biggest power play",
-    "From Gucci to Lululemon: How a boss's blunder can hurt a business"
+    "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+    "Trump signs law banning Chinese vehicle sales in US until 2042, announces 15% copper tariff",
+    "‘La Bola Negra’ Leads Spain’s 2026 Box Office to 35% Surge as Local Films Hit All-Time High",
+    "9 Gaming New Year's Resolutions You Might Actually Keep in 2027"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 11,
-      "nepal": 11,
+      "entertainment": 12,
+      "nepal": 12,
       "music": 9,
-      "gaming": 11,
+      "gaming": 12,
       "business": 6,
       "tech": 4,
       "science": 2
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 110
+    "calls": 111
   }
 }
