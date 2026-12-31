@@ -1,7 +1,5 @@
 {
   "seen": [
-    "be6c64c0d8e45c26a0c6c1614276628a7db5d04cca2e5035b8e003b165434578",
-    "c833829ce9caecca1eb1c63ceadb7d3a4680d10c01527888d02a3cf66056fef8",
     "d2135b30af8ae889badb660f3fb63aae37b16ea4996bdde716242dfaddbfccc3",
     "83ab4eac165c3f2090334818096961544ca891e6180ab5c1515c1b1af52abf78",
     "9759ec3e047414fa09476951424365d0c776b963cbd5444f685b82f2e7d1f16c",
@@ -4999,10 +4997,11 @@
     "2b41b5155999f8c669b35221e038117c26a34832cf480fa05755dc1abc0e2228",
     "3aa25372870f7a3516476704cb14c2b1ba0deda4770b888f139e69a3a6eaa473",
     "b7fec998196e1161484941ae1305c0cc203c16a38ae20fe6d637eb76e6719972",
-    "6fd1133a7f884fc32055d860329eabfc2bd9e5c76cc40b9e1169d70537334ce6"
+    "6fd1133a7f884fc32055d860329eabfc2bd9e5c76cc40b9e1169d70537334ce6",
+    "4689512ebb61f960be6af1dae9c4f0b2e7daaef162064d433de070131a715ac2",
+    "6d27551caca933060fb2715dc794714e8e81592c30cac19d080c3badc809f6d8"
   ],
   "titles": [
-    "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
     "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
     "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
     "Opposition accuses government of undermining Parliament and concentrating power",
@@ -5301,7 +5300,8 @@
     "Nepal welcomes record 1.22 million foreign tourists in 2026",
     "A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
     "Zara Larsson Addresses Street Fight Rumors After Video Goes Viral: ‘I Can’t Help Myself’",
-    "10 Worst Movies of 2026, According to Metacritic"
+    "10 Worst Movies of 2026, According to Metacritic",
+    "The AI graveyard: a running list of projects and startups that didn’t make it"
   ],
   "daily": {
     "2026-12-31": {
@@ -5311,11 +5311,12 @@
       "gaming": 17,
       "business": 8,
       "tech": 8,
-      "science": 4
+      "science": 4,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 163
+    "calls": 164
   }
 }
