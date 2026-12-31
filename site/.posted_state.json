@@ -1,6 +1,5 @@
 {
   "seen": [
-    "6452f76d8882052b0caa15eb1238fc5009e9950fe55d5b3f49e13d7cf7220c07",
     "dd16c86f2cc189eabd9d9f4cd5acbd121b0ade29f0eb478e222216a01510d990",
     "edb7b44da4dd14c7b270916a7224f4f950b6fa7035994a6fde666d1786257110",
     "ab402e77084387c424af300e75047ce8233fc9e31460a794eaace8661922fe2b",
@@ -4999,7 +4998,8 @@
     "ba947325f8358a40b9434f96c84659a530da6a3b7ecba0d03b0c129224d994ee",
     "4cc5ae01ca99785c6db1b21f2f557b5e763cff3bda578d83deebe261bc9585eb",
     "3c66f5b4457bfbf7e5457cdd4bb4ba5a9460d259b80a93fefaa7974ff54a4889",
-    "e48de8303ad0a67e8a61abeae9681b74d314b43b6acf8d092c8a4dd656a049f0"
+    "e48de8303ad0a67e8a61abeae9681b74d314b43b6acf8d092c8a4dd656a049f0",
+    "9961d5efa119ee3995ba2ac47db8724a127861d58192331073b3be92bd3db183"
   ],
   "titles": [
     "Prof Nanda Bahadur Singh questioned over Rs 5 crore bribery allegation",
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 191
+    "calls": 192
   }
 }
