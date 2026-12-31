@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-31T17:55:47.882720+00:00",
+  "updated": "2026-12-31T18:10:32.499044+00:00",
   "posts": [
+    {
+      "id": "371d4dbb0460d513725594688516710736a50cfe1d4e0ea103e7c4357d535c92",
+      "created_at": "2026-12-31T18:10:32.499044+00:00",
+      "category": "tech",
+      "headline": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "summary": "https://f-droid.org/packages/org.chromium.chrome.fdroid/ https://news.ycombinator.com/item?id=51129807",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "image": "https://f-droid.org/repo/org.chromium.chrome.fdroid/en-US/icon_9dQ9ZD8dzbpA6nz0T2g0IacZWMNIC4FzX5xQ_91Fg24=.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=371d4dbb0460d513725594688516710736a50cfe1d4e0ea103e7c4357d535c92",
+      "source_title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T18:10:32.499044+00:00"
+    },
     {
       "id": "22f4483aac813a014664e60c8b26b7c87c54e82dd9c65c6a4effaf08fdec2038",
       "created_at": "2026-12-31T17:55:47.882720+00:00",
@@ -2445,23 +2460,6 @@
       "hot": false,
       "headline_ne": "एभेन्जर्स: डुम्सडेमा यस्ता व्यक्तिहरूको कमेन्टरी ट्र्याक रहनेछ, जसको हरेक शब्दले फिल्मप्रति फ्यानहरूलाई झन् रिसाएको छ",
       "summary_ne": "'तिमीलाई यो मन पर्यो?' 'त्यति धेरै छैन'"
-    },
-    {
-      "id": "f22ac45e61ef9b340da02ae33fbf695292ed3532ef02ee513ff56230ceecbaa3",
-      "created_at": "2026-12-30T08:40:44.455884+00:00",
-      "category": "entertainment",
-      "headline": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
-      "summary": "“Dune: Part Three” will open in mainland China on Dec. 31 as planned, an official notice has confirmed, ending nearly two weeks of uncertainty after advance screenings and the film’s Beijing premiere were canceled amid a row over costume designer Jacqueline West’s remarks…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDDUPA_WB127.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f22ac45e61ef9b340da02ae33fbf695292ed3532ef02ee513ff56230ceecbaa3",
-      "source_title": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
-      "trend": 5,
-      "hot": true,
-      "headline_ne": "दलाई लामा विवादका बाबजुद ‘ड्युन: पार्ट थ्री’ चीनमा निर्धारित समयमै प्रदर्शन हुने",
-      "summary_ne": "कस्ट्युम डिजाइनर ज्याक्लिन वेस्टको टिप्पणीलाई लिएर उत्पन्न विवादका कारण अग्रिम स्क्रिनिङ र बेइजिङ प्रिमियर रद्दीकरणपछि सिर्जना भएको लगभग दुई साताको अनिश्चितताको अन्त्य गर्दै ‘ड्युन: पार्ट थ्री’ आगामी डिसेम्बर ३१ मा मुख्यभूमि चीनमा निर्धारित समयमै प्रदर्शन हुने एक आधिकारिक सूचनामार्फत पुष्टि भएको छ।",
-      "hot_since": "2026-12-30T12:35:26.160279+00:00"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "seen": [
-    "3ba506ed22e3b9baecbc78064577e5d700f0d68d61a62ef5740d70534b4eb3d9",
     "b68feb48aa2a71ebfa1d77d68deb5d0be8585ca9eb4d19d7bdfd884af5608618",
     "d3804e2b5adb739fce5d8a3a75d127c6ac04dd3552b1ca09aaeaf913a9620912",
     "b827c50a7456b365e039a8d82ded704d85b8d25d3b4d5d35c2ceca9a6443e2dd",
@@ -4999,10 +4998,10 @@
     "796d39dd1a67182bc9cf151f2e96b73c0f177b0c7fd4ee155ae62287dbe9892a",
     "6f96516459c3089de5f5e889a251be84e4c428a8799516df9d925b103af217b0",
     "22f4483aac813a014664e60c8b26b7c87c54e82dd9c65c6a4effaf08fdec2038",
-    "87bba189cb5c5a98c30206c00b11d945ac363f72d95b0817d7fb8bf7a3fccb3b"
+    "87bba189cb5c5a98c30206c00b11d945ac363f72d95b0817d7fb8bf7a3fccb3b",
+    "371d4dbb0460d513725594688516710736a50cfe1d4e0ea103e7c4357d535c92"
   ],
   "titles": [
-    "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
     "US strikes Cuban military facility and naval shipyard in Havana, Trump says",
     "Check if Claude's trojan ran on your device",
     "AI’s gift to workers in 2027 could be more security holes to patch",
@@ -5301,7 +5300,8 @@
     "Zack Zwiezen’s Top 10 Games Of 2026",
     "‘Pendulum’ Examines the Darkness Inside a Hippie Cult. Director Mark Heyman Grew Up Watching His Parents Live It",
     "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
-    "What’s Up: January 2027 Skywatching Tips from NASA"
+    "What’s Up: January 2027 Skywatching Tips from NASA",
+    "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid"
   ],
   "daily": {
     "2026-12-31": {
@@ -5310,7 +5310,7 @@
       "music": 16,
       "gaming": 16,
       "business": 8,
-      "tech": 7,
+      "tech": 8,
       "science": 4
     }
   },
