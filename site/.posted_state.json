@@ -1,6 +1,5 @@
 {
   "seen": [
-    "0bac597507fc9191fa85d6648ac13c00b9e824ec0c41313ed636ecbe5e4f4ef0",
     "0a17058fedcca8553f37f17ab201792464d902a16ba39a6cb36b0099b272cb11",
     "2a036258511904daa5961e38431db363a403414593790c76c5a160e60f242a2b",
     "b8b1c8cc08c722d9958e1152184ea0082a8b99b8bf172d20c4acbe4e60922d49",
@@ -4999,10 +4998,10 @@
     "e830da33a620a03bbb300ab033dcf200fd7b7b715fd0ce32bb7bd5334ffc44a2",
     "e1647cd7a9f2881594fcfb43736b0e11b2902eab7d0074591550ddb24ec52a1f",
     "d2b3e4608614c27995c826a6aae757c3b5af308e8ad6e6d9d4f0fc229c5abaaa",
-    "ba0378fe700bb13edf56b0d82443eb61673da667fc9275e3ffa990c9c995b978"
+    "ba0378fe700bb13edf56b0d82443eb61673da667fc9275e3ffa990c9c995b978",
+    "712be3ac5507bc149081783bf6154b0839e1042d6685bb540de86afb58edc605"
   ],
   "titles": [
-    "A SpaceX Odyssey: Hacking the Starlink User Terminal",
     "Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits",
     "Cholendra denies ties with Inam as charge sheet details alleged judicial manipulation",
     "Scientists turned fish cells into lasers",
@@ -5301,13 +5300,14 @@
     "Supreme Court postpones hearings in honour of senior advocate Tuladhar",
     "‘Grand unified theory’ of maths may have been partly solved by AI",
     "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
-    "‘Pegasus 3’ Leads 2026 China Box Office as Market Falls by a Third Without a ‘Ne Zha 2’-Sized Hit"
+    "‘Pegasus 3’ Leads 2026 China Box Office as Market Falls by a Third Without a ‘Ne Zha 2’-Sized Hit",
+    "Cameron Winter on Next Solo Album: “I Need to Finish It First”"
   ],
   "daily": {
     "2026-12-31": {
       "entertainment": 14,
       "nepal": 14,
-      "music": 10,
+      "music": 11,
       "gaming": 14,
       "business": 6,
       "tech": 6,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 132
+    "calls": 133
   }
 }
