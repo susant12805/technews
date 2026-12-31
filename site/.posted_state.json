@@ -1,9 +1,5 @@
 {
   "seen": [
-    "65d083320dca37de2f43772d6c15f189074cefe6287ad03bdb3c6ad091505aef",
-    "eaf0444475a5f74f30d489cde409d4175ea1caaed9f297166246101a0029b8bf",
-    "5ffd8b25d53aed38dec7ba141d4d855e0e238537426cc73576611bd40f7d2643",
-    "f0026e261d542c885af2ea51213254be893755eae77615737e4164b5e3374079",
     "7ec12726a2ebf7540da5425ee393ff4bbfc699d9fa492f68e339f6d37b0ccd26",
     "c81598cfb837194af4f40326ae1e850de5937b3d85ec4dded21def23b3512523",
     "f9de558c5610d080f657d70cb0424ffc310f7f3f522723ac213e81df66902f57",
@@ -4999,13 +4995,13 @@
     "8680b37e7647b63b2c45c3071ac5ff33eade44b5c643e30125d9a24497917ecc",
     "12c7f70e663b6dbd0c94238e520920d80769e91ae23806e52283801a39fb2de8",
     "527fc1b0897283603151d71128e17a6b7f06aa7219b4e57affda43d9b9b2ac79",
-    "036f38d19fca60bb440ef582312f4b3868220914c39f67ac8767d84819fc3f72"
+    "036f38d19fca60bb440ef582312f4b3868220914c39f67ac8767d84819fc3f72",
+    "db8fdcefe6a6648f627d7b7006a3813fbb74526a975b4e8e70a891b2295d5214",
+    "e6f2c331c79136cfaa9d7dd729589c54bad3dd0561c4da2951664430eca949b4",
+    "be796c4017fbab430dd21f356e332b710a52a8a43ff96c808e766a9068b87e3d",
+    "f81dd066f1787811a92524bc79c925d0cda2f088c32acb40e41cc9641ba22d6c"
   ],
   "titles": [
-    "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands",
-    "Govt to fix inflation-driving structures: Minister Wagle",
-    "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
-    "Billboard’s Music Industry Events Calendar",
     "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
     "Economic Digest: A Snapshot of Nepal’s Business News",
     "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
@@ -5301,14 +5297,18 @@
     "Political leadership responsible for delays in Fast Track construction: Minister Lamsal",
     "AI is coming up with math that even experts find strange",
     "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-    "Every new Democrat in the House has campaign money from people at Anthropic"
+    "Every new Democrat in the House has campaign money from people at Anthropic",
+    "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+    "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
+    "The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’",
+    "Speaker consults with parliamentary Special Committee on Disaster monitoring"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 18,
-      "nepal": 18,
-      "music": 18,
-      "gaming": 18,
+      "entertainment": 19,
+      "nepal": 19,
+      "music": 19,
+      "gaming": 19,
       "business": 8,
       "tech": 10,
       "science": 4,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 180
+    "calls": 181
   }
 }
