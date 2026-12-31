@@ -1,11 +1,5 @@
 {
   "seen": [
-    "b878a246bba7e739f1b80ac0d272e3942d2bfea4d6535023fc38bb9ed0725cfc",
-    "a31ad5ae97cd0da2009087fce3aa8329de8971197122da265cec45e00b898645",
-    "21319fd9f28c925fb10e344ae22859fd0abd8265f7ed14ceb6030eed5e4f0294",
-    "9d18fbd7bc8a187093f5472bcbf0edf51e5f75711a5a743d5fbddbd154a64434",
-    "923353c1307e9707882b709fb6a4d92da2b0fb4a16e0dd81792b7aa296010285",
-    "3a6de0ba27d2abd0aa6e48274e51f5dfff2166054de976dd39cf8a7f8feb982c",
     "0ce2ec645c041ea8e4bf9d7537d0a4168c26b3dae00b9b2c054eb1ce8f131daa",
     "e4f4112fd48b66fa8bf58c691ad02e27765bb3cca27da31e2c632923439936ed",
     "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
@@ -4999,13 +4993,15 @@
     "1c3509c8e61a8cd8e0d543ceefb593a2f149d76625177899b5412caf7c95e3ac",
     "6b32a816968f82f4ede1a3640b358d8dee9a1c28494cc7db6e1b466e8b4d4286",
     "fe8fa888e0eedb52b8e28361719344104f410a8956e0a029f4c2cfba4555c10a",
-    "1b65dcbad45665c6760855bbc22adc87858bc886e3f1e15a0fb6b1b574aab215"
+    "1b65dcbad45665c6760855bbc22adc87858bc886e3f1e15a0fb6b1b574aab215",
+    "0deaf3fa13ba8c3aff9d84822f37e9c033852bba48f7e8218d404a5884b799f5",
+    "7b4de9a87946cfc44edb10fd651dcbf8e2f3a2678eb89de6bcdecd156b0f2b24",
+    "c7df548aaf920869b181637c3d77a95e9cd9d6c15975dba4486981bedbc01c4a",
+    "19dcc864564f6e5f6944f14ce29e164ca8f4db3f9f3a1d5dae2116f9571935e9",
+    "e28d472a9a1c6ae0ea6d1565c198d603e30dc57f1f7e4d99c1f97c7c1785fca6",
+    "523731cb45a91adfe23ecfcd83fc6665644366cd227d3537877746c8ac5d8561"
   ],
   "titles": [
-    "The AI race to where?",
-    "The ambitious plan to catalogue all life on Earth through DNA barcoding",
-    "Dhrube the ‘Rowdy’ fitted with new satellite radio collar",
-    "‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through",
     "Polygon's Sexiest (Digital) Man (Not) Alive 2026",
     "The year AI broke our faith in the written world",
     "After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery",
@@ -5301,19 +5297,23 @@
     "‘The Wire’ Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement",
     "PS Plus Free Monthly Games For January 2027 Include A Standalone Version Of Ghost Of Yōtei’s Excellent Multiplayer Mode",
     "Gurung community welcomes Sheep Year",
-    "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting"
+    "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
+    "Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees",
+    "TotalBiscuit’s Widow Condems Twitch’s ‘Ghoulish’ New Lootbox-Style Emotes Based On Her Deceased Husband’s Likeness [Update]",
+    "The Who Are Working on a New Album",
+    "Man arrested in Sunsari with suspected brown sugar"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 4,
-      "nepal": 4,
-      "music": 4,
-      "gaming": 4,
+      "entertainment": 5,
+      "nepal": 5,
+      "music": 5,
+      "gaming": 5,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 40
+    "calls": 41
   }
 }
