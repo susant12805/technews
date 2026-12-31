@@ -1,10 +1,5 @@
 {
   "seen": [
-    "fd671826eb713a3a09b3cc895792868db5b53ed0c98ef12574f65e7381c8d06e",
-    "ba4e01a2d5855440a69f74b2ddc82ce723ca10225a7bf2ca6a3878338492df3c",
-    "046196fa0203564dbba5b6d76d8fed9f16eb7cda49ee4ac1888a63b24e7d8679",
-    "06cb171ceec971ef2970429b2eb3daf96390ef0f58cde5f09a9d2ff4fb95e1b0",
-    "529f5ddf5c0d8d714de4b0dce748b339dfddffdcaaacb5a32c34ec5cb0360f18",
     "802be6fef7615b856cf39f8512912f156c4ddf041dfbae0e1f8a835d73b2a771",
     "c24b20f00d1d08177d5b3a1699d62450a0cc0fbb6e70cfa9a9157fb3896257d4",
     "bf66ba873470eedbcbcc4434373a6cae309a3cfa34d75b8ffac5306eaa1d2a91",
@@ -4999,13 +4994,14 @@
     "53c5535606e461eccef18eb9a8a38af1829332d5a58b3c175e3415a90edf9421",
     "0574c65b252db219f11b0ccd2069acdf15541adde1c81b6b10455107a16def01",
     "7f87a0a57d6ce3e662b1e0e4c1e1f4d2b61082d88785414bfd41f8c116c2edbe",
-    "11fd08c1957c2318434f67d9d1b066280d4a28386527fbe752d9ab943e88ad88"
+    "11fd08c1957c2318434f67d9d1b066280d4a28386527fbe752d9ab943e88ad88",
+    "9cde93505ec38ccb9652983d39c2682c09f59a71e875b646cdbd0b7af14facef",
+    "dd07a0de9a9597fa81fa4695c8154ac6aaf9ef96359a737eda4392dfbed8611e",
+    "283339ec4cf5fb5342cefd7e465c6f6373d5035b7228df8af627876d1923ac04",
+    "4cdd196d622f92f09a499ff1b780a634c5b1bddf37575904d577b284bd027893",
+    "6befe49fc7bcd35616f1765e53c9f84555e65046357984c40be30f7042f2a98f"
   ],
   "titles": [
-    "Trump's attempts to prop up coal aren't working",
-    "Geoffrey Hinton wants open weights banned",
-    "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-    "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
     "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
     "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
     "US strikes Cuban military facility and naval shipyard in Havana, Trump says",
@@ -5301,14 +5297,18 @@
     "Krist Novoselic Laments Socialism’s Rise in America: “It’s a Hipster Thing”",
     "Nearly 190 new unicorns were minted in 2026 — here they are",
     "Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Years After Bat-Biting Incident",
-    "John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’"
+    "John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’",
+    "Special Court sets Rs 10m bail for former PM Madhav Nepal",
+    "Zack Zwiezen’s Top 10 Games Of 2026",
+    "‘Pendulum’ Examines the Darkness Inside a Hippie Cult. Director Mark Heyman Grew Up Watching His Parents Live It",
+    "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 15,
-      "nepal": 15,
-      "music": 15,
-      "gaming": 15,
+      "entertainment": 16,
+      "nepal": 16,
+      "music": 16,
+      "gaming": 16,
       "business": 8,
       "tech": 7,
       "science": 3
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 150
+    "calls": 151
   }
 }
