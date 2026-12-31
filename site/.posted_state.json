@@ -1,7 +1,5 @@
 {
   "seen": [
-    "cc301d4a3127a39a23c1f6f3e7552143989dd3b305cfbe70a16f23f1eabf6218",
-    "196bd4687cc7f8eb7b51f2685e243266fadb2c9c83b7edce3c3b28883758965e",
     "a15e849e01896130227d46c8070ef2e8db6af9d5868b2970b35e7e2a43109659",
     "4017e5d58f59d08b0a337ac1d51b9f0dddf909b4c98a8c270693b662fee22f98",
     "c27aaa17c1a94b62b9b6009f07edee744dfc2b4793b721983d4d6503c5e5820c",
@@ -4999,10 +4997,11 @@
     "e71c628e8f9d1686f934f0475164b9c8a606bf73e58f36dcad9608d9b6b09f36",
     "ac69769c81e83f9b9257d0bd7eb7e8cd0ce10854f752e7f996545295131c1448",
     "4851e902efd8dfed182123b56aa26a2c516abfcb6dc5be3ff7c1436c7fa6d6f4",
-    "6616a9c870d84f7da240c2885785dd525f40ec37c7c417516d3a3a9776d2446e"
+    "6616a9c870d84f7da240c2885785dd525f40ec37c7c417516d3a3a9776d2446e",
+    "f7c4c819bb9b836c9199cb79954bc1219ff89cd62caadff7a749b3a42dabf477",
+    "db443d8cf42e45682057e4917465a8aa80e92707494cf4f0b2bf95e2472edc83"
   ],
   "titles": [
-    "Miley Cyrus Spends Christmas With Maxx Morando, Billy Ray Cyrus & Elizabeth Hurley",
     "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror #2’ Ended Up in His Hands",
     "Govt to fix inflation-driving structures: Minister Wagle",
     "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
@@ -5301,7 +5300,8 @@
     "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
     "Political leadership responsible for delays in Fast Track construction: Minister Lamsal",
     "AI is coming up with math that even experts find strange",
-    "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History"
+    "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "Every new Democrat in the House has campaign money from people at Anthropic"
   ],
   "daily": {
     "2026-12-31": {
@@ -5310,13 +5310,13 @@
       "music": 18,
       "gaming": 18,
       "business": 8,
-      "tech": 9,
+      "tech": 10,
       "science": 4,
       "ai": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 175
+    "calls": 176
   }
 }

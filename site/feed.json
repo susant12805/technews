@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T19:45:30.317728+00:00",
+  "updated": "2026-12-31T20:05:26.534898+00:00",
   "posts": [
+    {
+      "id": "f7c4c819bb9b836c9199cb79954bc1219ff89cd62caadff7a749b3a42dabf477",
+      "created_at": "2026-12-31T20:05:26.534898+00:00",
+      "category": "tech",
+      "headline": "Every new House Democrat received campaign money from Anthropic affiliates",
+      "summary": "Data shows that every newly elected Democrat in the U.S. House of Representatives has received campaign contributions from individuals associated with AI company Anthropic. The findings highlight the growing political financial network surrounding artificial intelligence companies.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "image": "https://opengraph.githubassets.com/fd31080f480f4517e88756d51b34ee50692d4a7fb04e7d7a6f622ff6e44abad1/kevinnbass/anthropic-political-money-and-network",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f7c4c819bb9b836c9199cb79954bc1219ff89cd62caadff7a749b3a42dabf477",
+      "headline_ne": "हाउसका प्रत्येक नयाँ डेमोक्रेटले एन्थ्रोपिकका व्यक्तिहरूबाट चुनावी चन्दा पाएका छन्",
+      "summary_ne": "डाटाले देखाएको अनुसार अमेरिकी प्रतिनिधि सभाका प्रत्येक नव निर्वाचित डेमोक्रेटले एआई कम्पनी एन्थ्रोपिकसँग आबद्ध व्यक्तिहरूबाट चुनावी आर्थिक सहयोग प्राप्त गरेका छन्। यी तथ्याङ्कले कृत्रिम बौद्धिकता कम्पनीहरूसँग जोडिएको बढ्दो राजनीतिक वित्तीय सञ्जाललाई प्रकाश पार्छ।",
+      "source_title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T20:05:26.534898+00:00"
+    },
     {
       "id": "ee6c3cb13cdbab53b979f7a69e521e032268bc52966eb20df795e31707ea952f",
       "created_at": "2026-12-31T19:45:30.317728+00:00",
@@ -2438,23 +2455,6 @@
       "hot_since": "2026-12-30T12:17:43.751871+00:00",
       "headline_ne": "‘फ्राइडे द १३थ’ फ्रान्चाइजका मालिकहरूले पछिल्लो मुद्दामा प्यारमाउन्टको हिसाबकिताबमाथि उठाए प्रश्न",
       "summary_ne": "उजुरीमा स्ट्रिमिङ बापतको रकमलाई होम भिडियोको रूपमा गलत तरिकाले वर्गीकरण गरिएको र स्टुडियोले ८० प्रतिशत रकम राखेको दाबी गरिएको छ।"
-    },
-    {
-      "id": "05705b87d29037aeaa4806078e9ccedabeaabe17a1a2f2b5472f996213e45186",
-      "created_at": "2026-12-30T12:17:43.699139+00:00",
-      "category": "nepal",
-      "headline": "Arrest warrant issued against Rudra Pandey over fake PhD case",
-      "summary": "The Kathmandu District Court has issued an arrest warrant for Rudra Pandey regarding a fake PhD case. The warrant was requested by the Cyber Bureau, which has received four complaints against him. Pandey is currently reported to be in the United States.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/30/581578/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/Rudra-Pandey-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=05705b87d29037aeaa4806078e9ccedabeaabe17a1a2f2b5472f996213e45186",
-      "headline_ne": "नक्कली पीएचडी प्रकरणमा रुद्र पाण्डेविरुद्ध पक्राउ पुर्जी जारी",
-      "summary_ne": "नक्कली पीएचडी प्रकरणको अनुसन्धानका लागि काठमाडौं जिल्ला अदालतले रुद्र पाण्डेविरुद्ध पक्राउ पुर्जी जारी गरेको छ। साइबर बюроको अनुरोधमा मंगਲवार सो पुर्जी जारी गरिएको हो। पाण्डेविरुद्ध चारवटा उजुरी परेका छन् र उनी हाल संयुक्त राज्य अमेरिकामा रहेको बताइएको छ।",
-      "source_title": "Arrest warrant issued against Rudra Pandey in ‘fake PhD’ case",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-30T12:17:43.699139+00:00"
     }
   ]
 }
