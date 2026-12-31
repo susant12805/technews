@@ -1,11 +1,5 @@
 {
   "seen": [
-    "f4e6bb080cea5f0b5a76861297778959dfa179baaa169f9dec2359e85d95c3aa",
-    "45298932fe9702ac5501c3816e8d1c1cb52740f2d7911e0f67f231d693fb24ed",
-    "db08036cc4c72488623bf70349d39f97dc79092c4396ff1fe17f2ca3c1e2a7bc",
-    "a96ec7ee5bf9c6a4ca1065f01aa76f179ea9a59f6126932588744ab6734565c7",
-    "019c96289fbc2a809386fc86ef11cf8bab7635c674c694c7d31e113472edba8c",
-    "7aa5e2c1ca33e22cd31cce1532d926d2139b5f41aa9e96c01387d6a870153cd7",
     "0740590dc89e0427ad3b675888196250c76f565c03d61851bd4227531a0c8ddf",
     "15192b221ddbcae2e87ee2414670616d562603425e10d29ada55f717d2c10705",
     "cbaa67801c9f11d558e934c31e4c68f8c6e887a2b1c1293ab930f2d4d97b3e7a",
@@ -4999,13 +4993,15 @@
     "cc71038beedccebc2a291b4edc7f72bd3bcc47644f45ff5dad7b60546dc4c3a1",
     "f248aa147f6c8950d74e015c6f3afb54d7415bc3e9cf6bfaec935678cdbd2297",
     "8bc3d43c40fd7944e39f05975301d106ef0ca3d26de569b7863483fab6beea5c",
-    "28ba680f197105d81fd21e2ce0203cd611de5437c983a44d7793f5ae54387d53"
+    "28ba680f197105d81fd21e2ce0203cd611de5437c983a44d7793f5ae54387d53",
+    "c73f8a3dd0eda5a51d36644924e8d78733eb0e91c831d754cb8c2a4cc6aba3ce",
+    "630b61fb8f26876664d05e91d262c147f6f29abd2fe7f81b6b940077903f82e1",
+    "cf1e01fe3544a033b74ffc003b9d9976812577ca5a09e1070d14e60a946ceb33",
+    "0f23bbb9e7578be3c87149b1801984900df2b91a4bb7061fab6de8eef9b448c5",
+    "47dadae86a9bb2b2eef7db982be2ec12928b80d5b77200dbe434f6e560c6ba20",
+    "ddc869534da9d92332cbbc0c9b7d6c50e84838355a5487045c933658e640f969"
   ],
   "titles": [
-    "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout",
-    "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-    "Anthropic is stealing researchers' work worldwide–and banning their accounts",
-    "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
     "Trump refuses to sign tougher AI export control bill — but will let it become law",
     "Big scientific publisher down for five days due to cybersecurity incident",
     "Webb Telescope Brings Hidden Stars to Light",
@@ -5301,14 +5297,18 @@
     "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
     "Nepal in 2026: A Year of Transformation, Tragedy and Hope",
     "Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming",
-    "Shihad Saluted With New Zealand’s Order of Merit"
+    "Shihad Saluted With New Zealand’s Order of Merit",
+    "India renews approval for Nepal to import 1,004 MW of electricity until March 31",
+    "‘The Wire’ Reunion Shoot Dispute Escalates as Harlem Building’s Attorney Pushes Back",
+    "Marvel's Ghost Rider Reboot Officially Casts Its Villain",
+    "12 Latin Songs to Ring in the New Year"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 7,
-      "nepal": 7,
-      "music": 7,
-      "gaming": 7,
+      "entertainment": 8,
+      "nepal": 8,
+      "music": 8,
+      "gaming": 8,
       "business": 3,
       "tech": 1,
       "science": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 70
+    "calls": 71
   }
 }
