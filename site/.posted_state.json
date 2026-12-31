@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a25cf005e887ebdb109b5a9f5c2bb9098df22d65bcf7a41d1387e8b15dd2a859",
-    "0bfc8a15ae741d0d0e6b607626d3940cd2e289f3eb449a65dd512f7042b48a04",
-    "3026c97b0e6ba32bd654aaa56946a203076919f0f613b8b30fe854200018284b",
-    "99495a53732bb454b745f5136b72692c7ce0aa04e443e2fad9077058579c5d8e",
     "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836",
     "bc5548a956c1c11d845bcd3caa68aedc96383e96afdbbacdde9f8c442c10403b",
     "1a3643620c0c5f4dffb9dd51ed57526f645d2b1884fd1923ed040796cbb412b0",
@@ -4999,13 +4995,13 @@
     "5315c0f91c7cbad0f8671bcc6ba8de9b8cc018e6678b3c14237f8208d7e208b4",
     "6b1a485e3422bd0329dbba4a65fef65151ea55a7442238442fe50a0b58f8d3ef",
     "165a1b4f64e1bb6a68734fe8a40700ff22b52acd23c2b69e4494d5c8c5b02048",
-    "0173cf46ed369237efd5679eac10d49b35d29aeca1e1293f094ffe6441d6d02e"
+    "0173cf46ed369237efd5679eac10d49b35d29aeca1e1293f094ffe6441d6d02e",
+    "8e3a00b8e71da0f2fea987c8eae0d21bf7daf856ec29543922e3711ffae0cf01",
+    "986618ec2c3431f3d155f761a4886e212819b82e504f96534bc5ad0a1be35465",
+    "57899034d045cc67659f4ee803c82ecade29f92f46829751884eb1bcdae80b94",
+    "eb1d3fe566432eccf5d9be475c674e6dfca9210040512721f638ce5bf210047d"
   ],
   "titles": [
-    "Baldur's Gate 3 Prequel Officially Announced for June 2027 Release",
-    "Landmark approvals of psychedelic drugs expected in 2027",
-    "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "DDC chartering the reform path: focuses on reducing arrears and expanding market reach",
     "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
     "How white and pink noise really affect your sleep and your brain",
     "I'm Exhausted",
@@ -5301,18 +5297,22 @@
     "James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
     "Corrupt individuals increasingly fearful of government’s actions: Home Minister Gurung",
     "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
-    "That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking"
+    "That Jurassic Park Survival Horror Game Is Still Coming As CEO Admits He’s ‘A Little Frustrated’ By How Long It’s Taking",
+    "Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’",
+    "Babai lifting project moves closer to resolving Tulsipur’s drinking water shortage",
+    "All gang hideout locations in GTA 6",
+    "Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order the New Restoration Now"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 1,
-      "nepal": 1,
-      "music": 1,
-      "gaming": 1
+      "entertainment": 2,
+      "nepal": 2,
+      "music": 2,
+      "gaming": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 10
+    "calls": 11
   }
 }
