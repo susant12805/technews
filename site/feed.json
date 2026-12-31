@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T16:41:01.692052+00:00",
+  "updated": "2026-12-31T16:50:50.403240+00:00",
   "posts": [
+    {
+      "id": "11fd08c1957c2318434f67d9d1b066280d4a28386527fbe752d9ab943e88ad88",
+      "created_at": "2026-12-31T16:50:50.403240+00:00",
+      "category": "music",
+      "headline": "John Legend Mourns Father's Death in Heartbreaking Tribute",
+      "summary": "Musician John Legend has shared a tribute following the death of his father. The news follows the passing of Chrissy Teigen's father in June.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=11fd08c1957c2318434f67d9d1b066280d4a28386527fbe752d9ab943e88ad88",
+      "headline_ne": "जोन लेजेन्डले बुबाको निधनमा शोक व्यक्त गरे",
+      "summary_ne": "संगीतकार जोन लेजेन्डले आफ्ना बुबाको निधनपछि एक सन्देशमार्फत शोक व्यक्त गरेका छन्। यो समाचार क्रिसी टेगेनका बुबाको जुनमा भएको निधनको महिनाौंपछि आएको हो।",
+      "source_title": "John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "7f87a0a57d6ce3e662b1e0e4c1e1f4d2b61082d88785414bfd41f8c116c2edbe",
       "created_at": "2026-12-31T16:41:01.692052+00:00",
@@ -2446,21 +2462,6 @@
       "headline_ne": "रास्वपाले ७७ वटै जिल्लामा देशव्यापी जनस्तरको अभियान सुरु गर्यो",
       "summary_ne": "काठमाडौँ: सत्ता साझेदार राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) ले आजबाट ‘हामी आउँदैछौँ; टोल टोलमा रास्वपा’ भन्ने नारासहित देशव्यापी जनस्तरको अभियान सुरु गरेको छ। आगामी २०२७ जनवरी १४ सम्म सञ्चालन हुने यस अभियानको उद्देश्य...",
       "hot_since": "2026-12-30T08:05:24.786013+00:00"
-    },
-    {
-      "id": "c8c4d7fcfaf9b36ef70e7ec9fd89c78f7d879edfe682eb00805b5504ad3e96f7",
-      "created_at": "2026-12-30T07:25:30.849533+00:00",
-      "category": "tech",
-      "headline": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "summary": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 https://news.ycombinator.com/item?id=51114459",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c8c4d7fcfaf9b36ef70e7ec9fd89c78f7d879edfe682eb00805b5504ad3e96f7",
-      "source_title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-30T07:25:30.849533+00:00"
     }
   ]
 }
