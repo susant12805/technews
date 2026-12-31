@@ -1,7 +1,5 @@
 {
   "seen": [
-    "543431770cd546c96c2cd216a2d1ee44752b4b9a939a2437a6b4cf4e809e1038",
-    "700cd202248a0ed7c9c98eae2bce2a817db5353280ca92651ad559f27e40283b",
     "4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946",
     "6cc151b6f98b08faffa201ca3dd790c26ba15693fc63aed2bb037a6c3c3f4f66",
     "b16062a822e5e1f9d78f69ee39312bd4fe3b25eea400902893fa00eff26043ba",
@@ -4999,10 +4997,11 @@
     "d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0",
     "d87939b9318d76a0f362c3ca1328347c8ba4e6eb1b17212ab8dde79b0d92648e",
     "b09888d70055b78d00147eb38d6f3e76d15d8648476e0a214c5222f3944626cc",
-    "e6cb8730f0730e0c0937fbac71ff3fd37ba9564b62d33e39f8fabe7a17b0f369"
+    "e6cb8730f0730e0c0937fbac71ff3fd37ba9564b62d33e39f8fabe7a17b0f369",
+    "b2b321e149bd31de83c3c5141e081d98ef471d66b84b2f3f51db81cc76260634",
+    "0d58acfc7ce44a8e69d734f1561694c120c821e1aa7355fc31c766880fbd93d8"
   ],
   "titles": [
-    "Webb Telescope Brings Hidden Stars to Light",
     "Bing Crosby Has the No. 1 Album in America",
     "SomebodyGPT – Humans Replace AI",
     "Govt committed to issuing land ownership certificates to landless people: Minister Rawal",
@@ -5301,7 +5300,8 @@
     "Marvel's Ghost Rider Reboot Officially Casts Its Villain",
     "12 Latin Songs to Ring in the New Year",
     "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-    "Pig-organ transplants are gaining momentum like never before"
+    "Pig-organ transplants are gaining momentum like never before",
+    "Household energy bills forecast to fall in spring - but by just 1%"
   ],
   "daily": {
     "2026-12-31": {
@@ -5309,13 +5309,13 @@
       "nepal": 8,
       "music": 8,
       "gaming": 8,
-      "business": 3,
+      "business": 4,
       "tech": 2,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 77
+    "calls": 78
   }
 }

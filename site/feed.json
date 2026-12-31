@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T08:00:44.551115+00:00",
+  "updated": "2026-12-31T08:15:32.051600+00:00",
   "posts": [
+    {
+      "id": "b2b321e149bd31de83c3c5141e081d98ef471d66b84b2f3f51db81cc76260634",
+      "created_at": "2026-12-31T08:15:32.051600+00:00",
+      "category": "business",
+      "headline": "Household energy bills forecast to fall by just 1% in spring",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b2b321e149bd31de83c3c5141e081d98ef471d66b84b2f3f51db81cc76260634",
+      "source_title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d87939b9318d76a0f362c3ca1328347c8ba4e6eb1b17212ab8dde79b0d92648e",
       "created_at": "2026-12-31T08:00:44.551115+00:00",
@@ -2447,23 +2461,6 @@
       "headline_ne": "मेटाका एआई प्रमुखले मानिसहरूलाई ‘मूर्ख’ भने, एआईपछिको समाजमा मानिसले काम नगर्ने भविष्यवाणी",
       "summary_ne": "न्युयोर्क टाइम्सको रिपोर्ट अनुसार मेटाका २९ वर्षीय एआई प्रमुख एलेक्जान्ड्र वाङले यस वर्ष एक निजी कार्यक्रममा स्टार्टअप संस्थापकहरूलाई सम्बोधन गर्दै आफ्नो र अन्य कम्पनीहरूले विकास गरिरहेको एआईले कुनै बिन्दुमा मानिसको क्षमतालाई «स्पष्ट रूपमा» उछिनेको बताए। प्राप्त अडियो रेकर्डिङअनुसार...",
       "hot_since": "2026-12-30T06:10:29.235687+00:00"
-    },
-    {
-      "id": "f97955fd279ba4e1060e080d6d79b8e6e3e0fcf67a9e8a06eb91da95e8ac7415",
-      "created_at": "2026-12-29T21:50:38.817563+00:00",
-      "category": "gaming",
-      "headline": "Kenneth Shepard’s Top 10 Games Of 2026",
-      "summary": "Does the movie theater app on my phone count as a game?",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/best-games-2026-saros-pokemon-pokopia-gta-6-2001014557",
-      "image": "https://kotaku.com/app/uploads/2026/12/sarostopimage-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f97955fd279ba4e1060e080d6d79b8e6e3e0fcf67a9e8a06eb91da95e8ac7415",
-      "source_title": "Kenneth Shepard’s Top 10 Games Of 2026",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "केनेथ शेपर्डका २०२६ का १० उत्कृष्ट खेलहरू",
-      "summary_ne": "मेरो फोनमा भएको चलचित्र घरको एपलाई खेल मान्न सकिन्छ त?",
-      "hot_since": "2026-12-30T04:15:46.608747+00:00"
     }
   ]
 }
