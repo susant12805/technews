@@ -1,6 +1,5 @@
 {
   "seen": [
-    "dff4674b4927998c40bd164b6bdce2a9efe59f6172cac364c4977dd1595a5cff",
     "ff4a5221e469d500d0599bb79f542f576ad1895c01c76ed600b8cac20a3e6b25",
     "e35cdc890010d07944ba17c4035b71c42a194d1e6d69fbfd3fb4d652f80cb961",
     "e4cc1ed8c45fa55dc426013ef0aed39057d7368dfc4b0d8b1c9fb90b031c3c23",
@@ -4999,10 +4998,10 @@
     "5e7c3712e74a3d7db6d3368d1faf00651eb54668d31ce12482585c9888718034",
     "3f5565af2f0afc731ebe8f3d4ce4c89ed090bdcbf8a2944759f38ae7de2aad8d",
     "0d5a818458977a4b07de072051da35666d28f35798f74f3c03c9ec9ccc71377b",
-    "2f94a9b552825cacee034fa7f6eab4387b431404d946055ed1e7bc37e388b5ab"
+    "2f94a9b552825cacee034fa7f6eab4387b431404d946055ed1e7bc37e388b5ab",
+    "0579597d382d6fc4014100f8acb035e146fbc6d7291c4a0867b607fcc3f11538"
   ],
   "titles": [
-    "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
     "How white and pink noise really affect your sleep and your brain",
     "I'm Exhausted",
     "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
@@ -5301,18 +5300,20 @@
     "Woody Allen Rejects Idea He Married His Daughter, Explains His ‘Nastiness’ in Wild Interview: ‘I Have No Excuse Except That I’m a Rotten Human Being’",
     "Babai lifting project moves closer to resolving Tulsipur’s drinking water shortage",
     "All gang hideout locations in GTA 6",
-    "Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order the New Restoration Now"
+    "Beavis and Butt-head Do America Does 4K Ultra HD: Pre-order the New Restoration Now",
+    "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on"
   ],
   "daily": {
     "2026-12-31": {
       "entertainment": 2,
       "nepal": 2,
       "music": 2,
-      "gaming": 2
+      "gaming": 2,
+      "business": 1
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 18
+    "calls": 19
   }
 }

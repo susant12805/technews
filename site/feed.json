@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T00:15:34.639224+00:00",
+  "updated": "2026-12-31T01:11:45.586249+00:00",
   "posts": [
+    {
+      "id": "0579597d382d6fc4014100f8acb035e146fbc6d7291c4a0867b607fcc3f11538",
+      "created_at": "2026-12-31T01:11:45.586249+00:00",
+      "category": "business",
+      "headline": "Britain Faces Energy Security Questions and Rising Costs",
+      "summary": "Questions are being raised regarding Britain's energy security. Concerns also focus on the increasing cost of the energy system.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0579597d382d6fc4014100f8acb035e146fbc6d7291c4a0867b607fcc3f11538",
+      "headline_ne": "बेलायतमा ऊर्जा सुरक्षा र बढ्दो लागतलाई लिएर प्रश्न उठाइयो",
+      "summary_ne": "बेलायतको ऊर्जा सुरक्षालाई लिएर प्रश्नहरू उठाइएका छन्। यसको ऊर्जा प्रणालीको बढ्दो लागतमा पनि चिन्ता केन्द्रित छ।",
+      "source_title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "eb1d3fe566432eccf5d9be475c674e6dfca9210040512721f638ce5bf210047d",
       "created_at": "2026-12-31T00:15:34.639224+00:00",
@@ -2445,22 +2461,6 @@
       "hot": false,
       "headline_ne": "पेड्रो पास्कलको गे रोमान्सदेखि बिली एलिशको चलचित्र डेब्यूटसम्मः २०२७ का महोत्सवकै आकर्षण बन्न सक्ने ७८ चलचित्रहरू",
       "summary_ne": "नयाँ वर्ष नजिकिँदै गर्दा, बर्लिनलेदेखि सुरु भएर २०२७ मा चलचित्र महोत्सवहरूमा देखिने अपेक्षा गरिएका चलचित्रहरूको डेडलाइनको अन्तर्राष्ट्रिय चलचित्र टोलीको वार्षिक सूची यहाँ प्रस्तुत छ। सधैँझैँ, हामीले सुटिङ सुरु भइसकेका वा निर्माण चरणमा रहेका चलचित्रहरूलाई प्राथमिकता दिएका छौँ।"
-    },
-    {
-      "id": "d58a433ec8e42486e0e5743faecdff9d8470ffaf6c63db21a1d2574358497e74",
-      "created_at": "2026-12-29T15:51:40.805937+00:00",
-      "category": "music",
-      "headline": "Zac Brown y Kendra Scott se separan tras siete meses de matrimonio",
-      "summary": "El cantante de música country y la diseñadora de joyas se casaron en una ceremonia privada en Grecia en mayo.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/country/zac-brown-kendra-scott-se-separan-tras-7-meses-matrimonio-1236414394/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d58a433ec8e42486e0e5743faecdff9d8470ffaf6c63db21a1d2574358497e74",
-      "source_title": "Zac Brown y Kendra Scott se separan tras siete meses de matrimonio",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "जाक ब्राउन र केन्द्र स्कट विवाहको सात महिनापछि छुट्टिए",
-      "summary_ne": "कन्ट्री संगीत गायक र गरगहना डिजाइनरले मे महिनामा ग्रीसको एक निजी समारोहमा विवाह गरेका थिए।"
     }
   ]
 }
