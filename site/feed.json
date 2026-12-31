@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T07:45:34.498862+00:00",
+  "updated": "2026-12-31T08:00:44.551115+00:00",
   "posts": [
+    {
+      "id": "d87939b9318d76a0f362c3ca1328347c8ba4e6eb1b17212ab8dde79b0d92648e",
+      "created_at": "2026-12-31T08:00:44.551115+00:00",
+      "category": "science",
+      "headline": "Pig-organ transplants are gaining momentum like never before",
+      "summary": "Three pig kidney transplant trials will start, or accelerate, in 2027, which may mean it isn't long before the procedure is routine",
+      "source_name": "New Scientist",
+      "source_url": "https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322770680.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d87939b9318d76a0f362c3ca1328347c8ba4e6eb1b17212ab8dde79b0d92648e",
+      "source_title": "Pig-organ transplants are gaining momentum like never before",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "d8445d4493de016076030f42154e948a68c5080366608f0e5a44a5493689cda0",
       "created_at": "2026-12-31T07:45:34.498862+00:00",
@@ -2446,22 +2460,6 @@
       "headline_ne": "केनेथ शेपर्डका २०२६ का १० उत्कृष्ट खेलहरू",
       "summary_ne": "मेरो फोनमा भएको चलचित्र घरको एपलाई खेल मान्न सकिन्छ त?",
       "hot_since": "2026-12-30T04:15:46.608747+00:00"
-    },
-    {
-      "id": "e0ca26e45bafe1170c6210dd0ec7cdc70728f0dd98a4335e0a64c6aca634696a",
-      "created_at": "2026-12-29T21:50:38.809231+00:00",
-      "category": "nepal",
-      "headline": "Five parties including NCP, JSP oppose US attack on Cuba",
-      "summary": "By TRN Online, Kathmandu, Dec 29: Five leftist parties of Nepal including the Nepali Communist Party (NCP) and Janata Sa...",
-      "source_name": "The Rising Nepal",
-      "source_url": "https://risingnepaldaily.com/news/90399",
-      "image": "https://risingnepaldaily.com/storage/media/114301/NCP.jfif",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e0ca26e45bafe1170c6210dd0ec7cdc70728f0dd98a4335e0a64c6aca634696a",
-      "source_title": "Five parties including NCP, JSP oppose US attack on Cuba",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "नेपाल कम्युनिष्ट पार्टी (नेकपा) र जसपालगायत पाँच दलद्वारा क्युवामाथі अमेरिकी आक्रमणको विरोध",
-      "summary_ne": "टीआरएन अनलाइन, काठमाडौं, पुस १४: नेपाल कम्युनिष्ट पार्टी (नेकपा) र जनता समाजवादी पार्टी (जसपा) लगायत नेपालका पाँच वामपंथ दलले क्युवामाथі भएको अमेरिकी आक्रमणको विरोध गरेका छन्।"
     }
   ]
 }
