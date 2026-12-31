@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T01:25:48.897674+00:00",
+  "updated": "2026-12-31T01:45:28.546434+00:00",
   "posts": [
+    {
+      "id": "2439b1307edcd9846891d5db63de951d1b8dbd8f5aa850bb21aa4070aca49f28",
+      "created_at": "2026-12-31T01:45:28.546434+00:00",
+      "category": "business",
+      "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2439b1307edcd9846891d5db63de951d1b8dbd8f5aa850bb21aa4070aca49f28",
+      "source_title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "127e73b470487b4f1c3f03e2be6f63ccb615bc0a268190d253019252a929752b",
       "created_at": "2026-12-31T01:25:48.897674+00:00",
@@ -2442,22 +2456,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-29T16:30:59.099877+00:00"
-    },
-    {
-      "id": "7fe297aeb7809d882a4590761cddef6b31c8891e07713af7ab8e052cfa7feebd",
-      "created_at": "2026-12-29T16:06:16.436701+00:00",
-      "category": "business",
-      "headline": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "source_name": "Startups | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7fe297aeb7809d882a4590761cddef6b31c8891e07713af7ab8e052cfa7feebd",
-      "source_title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "डि्रप्ट स्टार्टअप ब्याटलफिल्डका १८ उत्कृष्ट लजिस्टिक्स र औद्योगिक स्टार्टअपहरू",
-      "summary_ne": "हरेक वर्ष टेकक्रन्चको स्टार्टअप ब्याटलफिल्ड पिच प्रतियोगितामा हजारौँ आवेदकहरू सहभागी हुन्छन्। यहाँ स्टार्टअप ब्याटलफिल्ड २०० बाट छनोट भएका १८ वटा लजिस्टिक्स र औद्योगिक स्टार्टअपहरूको पूर्ण सूची र तिनीहरूको विशेषतासहितको विवरण प्रस्तुत गरिएको छ।"
     }
   ]
 }

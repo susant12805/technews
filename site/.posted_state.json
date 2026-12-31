@@ -1,6 +1,5 @@
 {
   "seen": [
-    "11981b8415852214dd9d7cbd0acf9b750d913280f4d7a7b156f0f6ee9d461659",
     "c98bea15ddf8155eca4576440e80a750927ff15a796e4f5efc67bf42f41fe137",
     "59b8cfc32984a4abda7487b8ea15fb730ea6fc5bb0c658e5a37f88e25a8deae1",
     "a0781e43a11d9ee67d52046c0dd77a801ab6170bed475f8adc8c3ed87a257999",
@@ -4999,10 +4998,10 @@
     "00f39591058d13eeacd157ebc997c532922bedd93a4f87ff135261246c39a63f",
     "2a4352ce6e73e5cb050ccceba201a87e78431ab9f8835c8b61042b0b1291808e",
     "127e73b470487b4f1c3f03e2be6f63ccb615bc0a268190d253019252a929752b",
-    "84a430e4c345b03aef6402f4f51ce85ff0e7ce1c8ae90abc7b7e124e9a7cdf8d"
+    "84a430e4c345b03aef6402f4f51ce85ff0e7ce1c8ae90abc7b7e124e9a7cdf8d",
+    "2439b1307edcd9846891d5db63de951d1b8dbd8f5aa850bb21aa4070aca49f28"
   ],
   "titles": [
-    "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
     "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
     "APF takes 14 Bangladeshi nationals into custody over illegal stay in Kathmandu",
     "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
@@ -5301,7 +5300,8 @@
     "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
     "Nepal tops international karate championship with 16 gold medals",
     "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
-    "Neil Young Plots “Canada United Tour”"
+    "Neil Young Plots “Canada United Tour”",
+    "Australian supermarket giant Woolworths says cyber-attack cost it $647m"
   ],
   "daily": {
     "2026-12-31": {
@@ -5309,7 +5309,7 @@
       "nepal": 3,
       "music": 3,
       "gaming": 3,
-      "business": 1
+      "business": 2
     }
   },
   "llm": {
