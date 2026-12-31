@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=f81dd066f1787811a92524bc79c925d0cda2f088c32acb40e41cc9641ba22d6c",
       "source_title": "Speaker consults with parliamentary Special Committee on Disaster monitoring",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "सभսक र आपतकालीन अनुगमनसम्बन्धी विशेष संसदीय समितिबीच छलफल",
+      "summary_ne": "काठमाडौँ: राष्ट्रिय सभाअन्तर्गतको भोटेकोशी र कालीगण्डकी करिडोरको विपद् व्यवस्थापनसम्बन्धी अध्ययन तथा अनुगमन विशेष समितिका पदाधिकारीहरूले बिहीबार सभामुख डोलप्रसाद (डिपी) अर्यालसँग भेटवार्ता गरेका छन्। भेटका क्रममा सभामुखलाई समितिको कामकारबाहीबारे जानकारी गराइएको थियो।"
     },
     {
       "id": "be796c4017fbab430dd21f356e332b710a52a8a43ff96c808e766a9068b87e3d",
@@ -409,10 +411,11 @@
       "image": "https://consequence.net/wp-content/uploads/2026/12/Krist-Novoselic.jpeg?quality=80",
       "post_url": "https://tech.susantgyawali.com.np/?slug=53c5535606e461eccef18eb9a8a38af1829332d5a58b3c175e3415a90edf9421",
       "source_title": "Krist Novoselic Laments Socialism’s Rise in America: “It’s a Hipster Thing”",
-      "trend": 0,
-      "hot": false,
+      "trend": 5,
+      "hot": true,
       "headline_ne": "क्रिस्ट नोभोसेलिकले अमेरिकामा समाजवादको बढ्दो प्रभावप्रति चिन्ता व्यक्त गरे: 'यो हिपस्टर प्रवृत्ति हो'",
-      "summary_ne": "वाशिंगटन राज्यमा क्यास्केड पार्टीको नेतृत्व गर्दै आएका निर्वानाका पूर्व बास वादकले केआईआरओ न्युजरेडियोमा अन्तर्वार्ता दिने क्रममा समाजवादका जोखिमहरूको बारेमा कुरा गरेका छन्।"
+      "summary_ne": "वाशिंगटन राज्यमा क्यास्केड पार्टीको नेतृत्व गर्दै आएका निर्वानाका पूर्व बास वादकले केआईआरओ न्युजरेडियोमा अन्तर्वार्ता दिने क्रममा समाजवादका जोखिमहरूको बारेमा कुरा गरेका छन्।",
+      "hot_since": "2026-12-31T20:45:24.661280+00:00"
     },
     {
       "id": "36fd1114491cb793d4627695247ee828a1171b9b3d00f285c95c22416999e737",
