@@ -1,10 +1,5 @@
 {
   "seen": [
-    "b68feb48aa2a71ebfa1d77d68deb5d0be8585ca9eb4d19d7bdfd884af5608618",
-    "d3804e2b5adb739fce5d8a3a75d127c6ac04dd3552b1ca09aaeaf913a9620912",
-    "b827c50a7456b365e039a8d82ded704d85b8d25d3b4d5d35c2ceca9a6443e2dd",
-    "5115bc51451d3a5b895168c529a7d52a0d049305d131e9fec1338036eae7c8ce",
-    "5a5136b0a598497990e552ac0583ab9602853bafa9871d1e2035d603c7b7bb7a",
     "99cd28fa8d955d7c6598c7f7246a630ea6a9d4f4647c190683ba752560626570",
     "be6c64c0d8e45c26a0c6c1614276628a7db5d04cca2e5035b8e003b165434578",
     "c833829ce9caecca1eb1c63ceadb7d3a4680d10c01527888d02a3cf66056fef8",
@@ -4999,13 +4994,14 @@
     "6f96516459c3089de5f5e889a251be84e4c428a8799516df9d925b103af217b0",
     "22f4483aac813a014664e60c8b26b7c87c54e82dd9c65c6a4effaf08fdec2038",
     "87bba189cb5c5a98c30206c00b11d945ac363f72d95b0817d7fb8bf7a3fccb3b",
-    "371d4dbb0460d513725594688516710736a50cfe1d4e0ea103e7c4357d535c92"
+    "371d4dbb0460d513725594688516710736a50cfe1d4e0ea103e7c4357d535c92",
+    "94c3843ed7a122935263541a17950071b95ff6fc3af185a03b624aa45fd90202",
+    "fc1383c7d85b19b555f28e2d8dc07d7ef9c7fab3cccf78bf7de2179b0fbdf814",
+    "2b41b5155999f8c669b35221e038117c26a34832cf480fa05755dc1abc0e2228",
+    "3aa25372870f7a3516476704cb14c2b1ba0deda4770b888f139e69a3a6eaa473",
+    "b7fec998196e1161484941ae1305c0cc203c16a38ae20fe6d637eb76e6719972"
   ],
   "titles": [
-    "US strikes Cuban military facility and naval shipyard in Havana, Trump says",
-    "Check if Claude's trojan ran on your device",
-    "AI’s gift to workers in 2027 could be more security holes to patch",
-    "Fraude – Anthropic Wall of Shame",
     "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
     "Frankie Valli’s Brother Recalls Their Final Conversation: ‘He Was Really Suffering’",
     "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
@@ -5301,14 +5297,18 @@
     "‘Pendulum’ Examines the Darkness Inside a Hippie Cult. Director Mark Heyman Grew Up Watching His Parents Live It",
     "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
     "What’s Up: January 2027 Skywatching Tips from NASA",
-    "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid"
+    "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "Nepal welcomes record 1.22 million foreign tourists in 2026",
+    "A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
+    "Zara Larsson Addresses Street Fight Rumors After Video Goes Viral: ‘I Can’t Help Myself’",
+    "10 Worst Movies of 2026, According to Metacritic"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 16,
-      "nepal": 16,
-      "music": 16,
-      "gaming": 16,
+      "entertainment": 17,
+      "nepal": 17,
+      "music": 17,
+      "gaming": 17,
       "business": 8,
       "tech": 8,
       "science": 4
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 160
+    "calls": 161
   }
 }
