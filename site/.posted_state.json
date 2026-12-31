@@ -1,9 +1,5 @@
 {
   "seen": [
-    "fd0a271ff97ebfedbb33b4b30cda99616f6db7373e6414373943e34b0d19b8e1",
-    "08969ce5cd0e14cee717aef3d9ec1171aebba0842cccd9361d6eba78faf55481",
-    "a44414c3c31bca5e4ac7fcd58d8455bbbabb416f6a27be650786bc1629bf9fba",
-    "5a0c7473cbca506218c988b482934b5adcf1b19a137736ded1d2187a0991ed2b",
     "29e3d816a63d379e926d54d06df379534dc265ee0b8fd22bfc99179fefcea92f",
     "29605f7420fde5a25435e207541cb5f62d66460d6f191e5d952c5d265e0a6e57",
     "47012cb6681a5784e77a0a4cf515ced996aa4a52ed86bc4fc27f178436593ba1",
@@ -4999,13 +4995,13 @@
     "523731cb45a91adfe23ecfcd83fc6665644366cd227d3537877746c8ac5d8561",
     "95b86d49d0dce82b0ea514aa37517682a6441b2096771f922150e2370bf7190e",
     "41623f2ea231444b240295b1a5410f5b68ea4f281b74112c12742e046e4d5985",
-    "d67f178c42aef0d961f6fedc02cbed04403c91436dc5c0aa8375a3c50856812b"
+    "d67f178c42aef0d961f6fedc02cbed04403c91436dc5c0aa8375a3c50856812b",
+    "341e4d5bb10236183d6687d7022b0ab82c2542793d3f1203b074ff6a77b575b6",
+    "fea542faf781289d1a63ccb804a67f403f006660bdf19d1025d89e337b0541eb",
+    "00c49af0e1fd73b85549e834999cd0d00989282422aff02088ed1fc0af7b7b87",
+    "2ec48b936c3bbfd7c3cf52d5869f93806a3821b390e0545430d0b673b05ceadf"
   ],
   "titles": [
-    "After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery",
-    "I’m ready to hand my inbox over to AI",
-    "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
-    "Land administration services launched in 55 local governments",
     "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
     "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
     "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
@@ -5301,20 +5297,24 @@
     "The Who Are Working on a New Album",
     "Man arrested in Sunsari with suspected brown sugar",
     "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-    "Trump signs legislation to ban Chinese cars from US market"
+    "Trump signs legislation to ban Chinese cars from US market",
+    "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
+    "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
+    "North Korea’s Kim Jong Un vows to expand nuclear arsenal",
+    "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 5,
-      "nepal": 5,
-      "music": 5,
-      "gaming": 5,
+      "entertainment": 6,
+      "nepal": 6,
+      "music": 6,
+      "gaming": 6,
       "business": 3,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 50
+    "calls": 51
   }
 }
