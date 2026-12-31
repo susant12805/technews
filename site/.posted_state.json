@@ -1,8 +1,5 @@
 {
   "seen": [
-    "e30eb851c771d6c8463aeead8e88e1d312bce571776e5089068021770ed53827",
-    "f6b24df84cdde436db4f4bc563e968a744ba79bedd1a1f1d724a53ffe0580ad8",
-    "67cd78c81311c9676bbc4a93e7e49cf22b9cad68190e123a1cc617364fcfb8fc",
     "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
     "4d90c5641de0eab464753aa8f5edc3506bc01508d82bfe0f6177ba697b1a5ee9",
     "b62ff25ddf42694f7dd16a36caa89fc12b29e84f6f00a1e267c7462d73a31105",
@@ -4999,10 +4996,12 @@
     "46bfac12a4cfe7aeaf3922e330aaac4316043440b0aa61f5094ed51242c0eff4",
     "a75000fdd35c38a83a335923b7d6689c5a4f86170230170d993b46d56c4a911c",
     "700919a54b80208ee14f235c8ec153ddddb907aa3342d33a9514c9df29836cda",
-    "08d273fd13a5c9de12accf2e27d190d945a5defd1bc37ed33a46a596caf7b9cb"
+    "08d273fd13a5c9de12accf2e27d190d945a5defd1bc37ed33a46a596caf7b9cb",
+    "e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
+    "304663f90218babfab8f11651cde5b21ee3bf886fb22d3a228bf4ac858e6709f",
+    "968ee84490c7b6bb40d08d68af5a23ebb9c0d671f2f889ddc66bc2d0f2b2b220"
   ],
   "titles": [
-    "Jelly Roll Seeks Redemption in Boxing Ring After Weight Loss Setback: ‘Let’s Get That Work, Baby!’",
     "The Year in Charts: Billboard’s Top 5 Female Latin Artists of 2026",
     "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
     "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
@@ -5301,7 +5300,8 @@
     "From Gucci to Lululemon: How a boss's blunder can hurt a business",
     "Trump signs law banning Chinese vehicle sales in US until 2042, announces 15% copper tariff",
     "‘La Bola Negra’ Leads Spain’s 2026 Box Office to 35% Surge as Local Films Hit All-Time High",
-    "9 Gaming New Year's Resolutions You Might Actually Keep in 2027"
+    "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
+    "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
   ],
   "daily": {
     "2026-12-31": {
@@ -5310,12 +5310,12 @@
       "music": 9,
       "gaming": 12,
       "business": 6,
-      "tech": 4,
+      "tech": 5,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 112
+    "calls": 114
   }
 }

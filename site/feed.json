@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T12:15:38.678794+00:00",
+  "updated": "2026-12-31T12:35:29.890358+00:00",
   "posts": [
+    {
+      "id": "e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
+      "created_at": "2026-12-31T12:35:29.890358+00:00",
+      "category": "tech",
+      "headline": "Sri Lankan Academy Trains Hundreds to Spread AI Hate in Britain",
+      "summary": "An academy in Sri Lanka is training hundreds of people to flood Britain with racist, AI-generated content. The training operations have continued despite ongoing reports.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
+      "headline_ne": "श्रीलङ्काली एकेडेमीले बेलायतमा एआई घृणा फैलाउन सयौंलाई तालिम दिँदै",
+      "summary_ne": "श्रीलङ्काको एक एकेडेमीले बेलायतमा जातिवादी एआई-उत्पादित सामग्री फैलाउन सयौं व्यक्तिहरूलाई तालिम दिइरहेको छ। रिपोर्टहरूका बाबजुद पनि यो तालिम सञ्चालन जारी रहेको छ।",
+      "source_title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T12:35:29.890358+00:00"
+    },
     {
       "id": "700919a54b80208ee14f235c8ec153ddddb907aa3342d33a9514c9df29836cda",
       "created_at": "2026-12-31T12:15:38.678794+00:00",
@@ -29,7 +46,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=a75000fdd35c38a83a335923b7d6689c5a4f86170230170d993b46d56c4a911c",
       "source_title": "‘La Bola Negra’ Leads Spain’s 2026 Box Office to 35% Surge as Local Films Hit All-Time High",
       "trend": 2,
-      "hot": false
+      "hot": false,
+      "headline_ne": "स्पेनको बक्स अफिसमा 'ला बोला नेग्रा' को वर्चस्व: २०२६ मा ३५ प्रतिशतले वृद्धि, स्थानीय चलचित्रले बनाए कीर्तिमान",
+      "summary_ne": "रेन्ट्र्याक स्पेनले बिहीबार घोषणा गरे अनुसार २०२६ मा स्पेनको बक्स अफिस ३५ प्रतिशतले बढेर ६१३ करोड यूरो (६६२.० मिलियन अमेरिकी डलर) पुगेको छ। २०२५ को तुलनामा कुल दर्शक संख्या पनि ३१ प्रतिशतले बढेर ८५.५ मिलियन पुगेको छ। स्पेनी सिनेमाले २०२६ मा आफ्नो इतिहासमै सबैभन्दा ठूलो सामूहिक बक्स अफिस सफलता हासिल गरेको छ।"
     },
     {
       "id": "46bfac12a4cfe7aeaf3922e330aaac4316043440b0aa61f5094ed51242c0eff4",
@@ -2440,22 +2459,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-30T02:40:32.765763+00:00"
-    },
-    {
-      "id": "8d33de1e93dd8e5df4a843602b83524e7822a84836410acc19546df4f4a76cd0",
-      "created_at": "2026-12-30T02:30:43.798365+00:00",
-      "category": "business",
-      "headline": "India's Tata and TVS Groups Face Public Boardroom Disputes",
-      "summary": "Two of India's respected conglomerates, the Tata and TVS groups, are currently navigating well-publicized boardroom disputes. These corporate feuds have recently gone public.",
-      "source_name": "BBC News",
-      "source_url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fa9/live/0c5aaec0-0360-11f2-b462-6bbda1ac84cb.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8d33de1e93dd8e5df4a843602b83524e7822a84836410acc19546df4f4a76cd0",
-      "headline_ne": "भारतका टाटा र टीभीएस समूह सार्वजनिक रूपमा बोर्डरूम विवादमा",
-      "summary_ne": "भारतका प्रतिष्ठित कर्पोरेट समूहहरूमध्ये टाटा र टीभीएस समूहहरू हाल सार्वजनिक रूपमा चर्चामा आएका बोर्डरूम विवादहरूको सामना गरिरहेका छन्। यी कर्पोरेट विवादहरू हालै सार्वजनिक भएका छन्।",
-      "source_title": "India's biggest corporate feuds that went public in 2026",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
