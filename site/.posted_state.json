@@ -1,8 +1,5 @@
 {
   "seen": [
-    "8a7adf472a16028189963854fd36d5444306eb6e27f97c5a9cc0ca192398aba5",
-    "3087069858687facca5e81425bc0903cb7fa31d07fee63f625ad02b062c7636f",
-    "9b2c675b0fd649289d85ef63f8a443648162be558d8f6494a4e1223668f1b05a",
     "116b7ac17e9c3fdd5b814c54d6e57ce4e10dc67def013fef55ee2d3f9b7dfd86",
     "cd2d380c62dc5876c003e13923aa211f8324bb77ec3ad53b16cebe1889566a93",
     "19715c9ca789dd73c05259df0c8331dc9b7f5c7815dd582d1361054608b2bffb",
@@ -4999,11 +4996,12 @@
     "14afdcd98b4385a4f09a58fed310b15e420d01d40af2c075bdbe650e0890b3c3",
     "98ad62763fecad1b0f0624015f20405af4f432e93812229f6f0ade4934851758",
     "9cf2eef894a9584714b2ce5e41004d8a11fb616de9cff4932a260e5ac6c00d0f",
-    "fd0a73d0cd031947dcb38a08acb9f63cac1e5638699b10c4f02ee880e7cf7136"
+    "fd0a73d0cd031947dcb38a08acb9f63cac1e5638699b10c4f02ee880e7cf7136",
+    "db12e7d24674b346a06df909ec371cd27117e9329bcf74e60a6a79f01abe10c9",
+    "57304763abbc9deb2ce48b9a16f6c11b1695efbdebaf7f48256b22e293069bd7",
+    "92aa27e1fd93ff502a87494190c85244c1770102ec455845ec8ce4095cef7245"
   ],
   "titles": [
-    "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
-    "A Complete List of BLACKPINK’s Solo Projects (So Far)",
     "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
     "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
     "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
@@ -5301,12 +5299,14 @@
     "Bet365 boss gets £276m payout but profits fall",
     "SEE to start on 11 March 2027",
     "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
-    "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’"
+    "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
+    "CAAN’s role vital in developing and managing aviation sector: Minister Paudel",
+    "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 9,
-      "nepal": 9,
+      "entertainment": 10,
+      "nepal": 10,
       "music": 9,
       "gaming": 8,
       "business": 5,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 89
+    "calls": 91
   }
 }
