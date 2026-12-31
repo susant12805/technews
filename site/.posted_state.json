@@ -1,9 +1,5 @@
 {
   "seen": [
-    "a0781e43a11d9ee67d52046c0dd77a801ab6170bed475f8adc8c3ed87a257999",
-    "d6a59f6c55578bb66b9ed3cd7601416a20b8e80e33b40b1075cf6e70a71aed5d",
-    "4afac764f5709605c1af4b2a7400787a6b987f67f649487026e8cef059a713f7",
-    "71b135d99987d40efc3b55e474e46727b02c3ad86c63e1f796c0edee077fc33f",
     "af57031715d9905a022d0a8518183611b2827f12455a3b0fc5f2c11e95b2e859",
     "76380e48551a18eb6726dbb3aeaad3afa38e5b404ee15fc35edd935a928d50d4",
     "b878a246bba7e739f1b80ac0d272e3942d2bfea4d6535023fc38bb9ed0725cfc",
@@ -4999,13 +4995,13 @@
     "84a430e4c345b03aef6402f4f51ce85ff0e7ce1c8ae90abc7b7e124e9a7cdf8d",
     "2439b1307edcd9846891d5db63de951d1b8dbd8f5aa850bb21aa4070aca49f28",
     "0a41645808cebe9cd56eae34d2ce6fb0331a90d0976caf7bd3c35022bded1724",
-    "86f5216b904da41dd48d8fde9c1e738238b3847318f205e0444181bd3b4e7987"
+    "86f5216b904da41dd48d8fde9c1e738238b3847318f205e0444181bd3b4e7987",
+    "258154afb3094b85ea396b8b219bec8c4541d17172e072c1fae037adc26b0c1c",
+    "c1f0decd99363addd67292ce958af393640811b22b8b7baef47847c5c3c5ff3e",
+    "1c3509c8e61a8cd8e0d543ceefb593a2f149d76625177899b5412caf7c95e3ac",
+    "6b32a816968f82f4ede1a3640b358d8dee9a1c28494cc7db6e1b466e8b4d4286"
   ],
   "titles": [
-    "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
-    "APF takes 14 Bangladeshi nationals into custody over illegal stay in Kathmandu",
-    "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
-    "The Pixel Tag is almost the best Android tracker around",
     "The AI race to where?",
     "The ambitious plan to catalogue all life on Earth through DNA barcoding",
     "Dhrube the ‘Rowdy’ fitted with new satellite radio collar",
@@ -5301,19 +5297,23 @@
     "Nepal tops international karate championship with 16 gold medals",
     "The Blood of Dawnwalker’s Timer Is Here To Stay, but It Could Look Very Different in Future Games",
     "Neil Young Plots “Canada United Tour”",
-    "Australian supermarket giant Woolworths says cyber-attack cost it $647m"
+    "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "‘The Wire’ Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement",
+    "PS Plus Free Monthly Games For January 2027 Include A Standalone Version Of Ghost Of Yōtei’s Excellent Multiplayer Mode",
+    "Gurung community welcomes Sheep Year",
+    "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 3,
-      "nepal": 3,
-      "music": 3,
-      "gaming": 3,
+      "entertainment": 4,
+      "nepal": 4,
+      "music": 4,
+      "gaming": 4,
       "business": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 30
+    "calls": 31
   }
 }
