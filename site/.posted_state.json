@@ -1,10 +1,5 @@
 {
   "seen": [
-    "4c624a55489f7cc9f5f03a9ba530fda7b52e8850c89af1da88b8aa98cb98a954",
-    "b0c79f1dab57ca92ec4e991c8a3422b74df15151c8d1060b0a26f075764c1116",
-    "dbe205099109363569f4f7795368ba68fb69138714c17b3041ea14cfb9122d68",
-    "b71bb743845400dc77519de70e3b43c089e1eaa42b8ba640f1d623cf80a8a025",
-    "32a23887096e5f72665203694f16a363ebfb0b329484c09c61a8bcf42a66a5b5",
     "0f096e9a0f2ca6b6a20ade2741d4634b6878a744eb203150f4a9901393da6446",
     "62dfcf8615f5283e4f52de2bffac8a422c5a1f0fd094bac9c382e740bd0360ae",
     "eba117ee6ff33d13938c785a3afb937f596c7bc73125e71b0c62a4942ef2f579",
@@ -4999,12 +4994,14 @@
     "968ee84490c7b6bb40d08d68af5a23ebb9c0d671f2f889ddc66bc2d0f2b2b220",
     "168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603",
     "a7c2b48e80ac757d199550846bea5aa45212c40bdf7f39d3e9518ed6550a567f",
-    "697064f7e36e1e377d40ec7717712b16f23d4b5feac193b7cf5195aa01f99113"
+    "697064f7e36e1e377d40ec7717712b16f23d4b5feac193b7cf5195aa01f99113",
+    "8da608b47b6d4beb1976526cfb806b0b367192c05c330de7886f31c38227fcf8",
+    "3db366da73b5f703eedd17869ea346c781a828ea92597e45bfaf8f7f4622aab9",
+    "e3da1e3d69cb37caa9f771d2f73a02e1cd915e4c972b93ef327f7d41207f818c",
+    "e6686f7b1441c38dc59801d8b793b1c0bb8740623b3079dced0ad51ddc53a750",
+    "740e5af19dfcb5120cc7ee9f73a680ba11f39acabd6bd31cf6ade37e8c2d6c9d"
   ],
   "titles": [
-    "Shakira’s Troubled Brazilian Tour Moves Forward Despite Two Concert Cancellations",
-    "Mariah Carey’s ‘Christmas’ Is No. 1 on Hot 100 for 26th Week Amid Record Blizzard of Holiday Hits",
-    "‘Dig’ Renewed For Season 2 At Peacock",
     "Former chief justice Rana denies knowing Inam Sapkota, who describes him as close associate",
     "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
     "Ethel Cain Slams Lana Del Rey Over Rumored ‘All About Ethel’ Diss Song: ‘Most Embarrassing Thing I’ve Ever Heard’",
@@ -5301,14 +5298,17 @@
     "‘La Bola Negra’ Leads Spain’s 2026 Box Office to 35% Surge as Local Films Hit All-Time High",
     "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
     "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-    "2026: a year in art on The Verge"
+    "2026: a year in art on The Verge",
+    "Finance Ministry directed to promote domestic industries",
+    "Susan Boyle Says She Wants to Sing James Bond Theme",
+    "The 10 Upcoming Winter 2027 Anime You Should Be Most Excited For"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 12,
-      "nepal": 12,
+      "entertainment": 13,
+      "nepal": 13,
       "music": 9,
-      "gaming": 12,
+      "gaming": 13,
       "business": 6,
       "tech": 6,
       "science": 2
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 120
+    "calls": 121
   }
 }
