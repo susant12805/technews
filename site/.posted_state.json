@@ -1,6 +1,5 @@
 {
   "seen": [
-    "6401ce6dc21174103c210df90f9efbdec8758110d3fe29b1a689376be9fc5288",
     "9f98ad6076cba962ab72fef057211f6f0918b7cd735bcfdb7c65f8c264ccce11",
     "fd671826eb713a3a09b3cc895792868db5b53ed0c98ef12574f65e7381c8d06e",
     "ba4e01a2d5855440a69f74b2ddc82ce723ca10225a7bf2ca6a3878338492df3c",
@@ -4999,10 +4998,10 @@
     "4ad8c4722ab936197a333498954429a17ba76688ddbba291b895379f6225bb69",
     "f33815781430c7d00134038c4387d09b70478f75cdda215e72e0a4ff47cbacd5",
     "53c5535606e461eccef18eb9a8a38af1829332d5a58b3c175e3415a90edf9421",
-    "0574c65b252db219f11b0ccd2069acdf15541adde1c81b6b10455107a16def01"
+    "0574c65b252db219f11b0ccd2069acdf15541adde1c81b6b10455107a16def01",
+    "7f87a0a57d6ce3e662b1e0e4c1e1f4d2b61082d88785414bfd41f8c116c2edbe"
   ],
   "titles": [
-    "Nanda Bahadur Singh alleges Rs. 5 crore demanded for TU vice-chancellor post",
     "Can a word-guessing game keep AI under control?",
     "Trump's attempts to prop up coal aren't working",
     "Geoffrey Hinton wants open weights banned",
@@ -5301,13 +5300,14 @@
     "ChatGPT Desktop uploads local code with training and analytics off",
     "9 Songs Released in 2026 That Should Be Your Mantra for the New Year",
     "Krist Novoselic Laments Socialism’s Rise in America: “It’s a Hipster Thing”",
-    "Nearly 190 new unicorns were minted in 2026 — here they are"
+    "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Years After Bat-Biting Incident"
   ],
   "daily": {
     "2026-12-31": {
       "entertainment": 15,
       "nepal": 15,
-      "music": 13,
+      "music": 14,
       "gaming": 15,
       "business": 8,
       "tech": 7,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 147
+    "calls": 148
   }
 }
