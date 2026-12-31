@@ -1,13 +1,5 @@
 {
   "seen": [
-    "48dca8410a46db70857ee3c78c4b261c78324dbd89606663b1013adf2f39b81c",
-    "d9680d025abc3315eff40f1f03ca305b5938e5fd8dc8063d2c612adc56bd131f",
-    "702295d202587eb357534e953e7014efcc7b36a6a9ace9f737e1d62b65d3645f",
-    "1261dbb67b6a458fcfe8b86e32e6f762a56e9777a6773c0fa28186cd1c7c7a3a",
-    "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
-    "c06b206ec2b35c8bd3ecdb536d13d6fbbf1f0d1f1da2f8149e51eb9dd68b5bb7",
-    "0dc66abecc3acabce1a584e6a1599d77a1682a43fdbec0360718465819b4af2e",
-    "9c80450af744dc06b5cf9aa1796c56b6cc1e558c805a520f55440e3106282b2c",
     "509a09f02ddfa8fe3f9fceced6a2033c71ad27d977a7ad57ed6bfc0b07d44559",
     "3d5e43fc476f8332d2a2f9ff25d0c934c987832d9d4cd74906cb70b5faa5a9bf",
     "a0b5e9705f5de4b8acf02cbfd8c57c6e4b7e0a080d7fc7128cee516e7f12a1d4",
@@ -4999,10 +4991,17 @@
     "b338a9cd7b0e6dfe1178823e19574cfae2825a70f527608ca88e6f8c4653d869",
     "21608d43479fac81eb5516f53634c3c14e8c06f468bfcdb8613c53fa1d507213",
     "1f60ce703b63ce3ee34c8aec69aedc71427b8cd75cfefbd59a9f10c205612043",
-    "5f8e45453203d5d5c1069e95a74268f8983c2e63ae101a5a36ff411e5257fe77"
+    "5f8e45453203d5d5c1069e95a74268f8983c2e63ae101a5a36ff411e5257fe77",
+    "37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce",
+    "96275ef59da5b33826472f3845a60ff4ae598f6850425b58063eb0ed31b641f1",
+    "2683a0108e43d1b313d8a5c85c6602a1b95772bc874329d137febbc34d82c079",
+    "d87b0fd9892475602f875c3a202f5f0ef86d5e924ec4de4e5993cc65b117d473",
+    "c052e607ecfe3590665b395a8819fa516d74056a3bf584de9a80e52707cda95e",
+    "8dc20d602ab8245f5fadba44acb3d024cb551efdbae839c81f1efd2b51dd56ce",
+    "df768f71a8d38ef7ac97c5fae6ef3844e25be1f79d51b05f90ada985d4861203",
+    "1d9ab120089c7c38fb87b4278f0ee26d2587e42610061bf719a29b0eab00cc55"
   ],
   "titles": [
-    "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
     "Economic Digest: A Snapshot of Nepal’s Business News",
     "Suki Ewers, Mazzy Star Founding Member and Instrumentalist, Has Died",
     "The 17 Biggest Video Game Disappointments Of 2026",
@@ -5301,7 +5300,8 @@
     "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
     "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
     "The 5th Element Festival 2027 Canceled: ‘Moving Forward at This Time Would Compromise the Experience We Envisioned’",
-    "Speaker consults with parliamentary Special Committee on Disaster monitoring"
+    "Speaker consults with parliamentary Special Committee on Disaster monitoring",
+    "River-1-Base: 2.66T-parameter open-weight model"
   ],
   "daily": {
     "2026-12-31": {
@@ -5310,7 +5310,7 @@
       "music": 19,
       "gaming": 19,
       "business": 8,
-      "tech": 10,
+      "tech": 11,
       "science": 4,
       "ai": 2
     }

@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-31T20:40:26.598029+00:00",
+  "updated": "2026-12-31T21:10:54.028356+00:00",
   "posts": [
+    {
+      "id": "37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce",
+      "created_at": "2026-12-31T21:10:54.028356+00:00",
+      "category": "tech",
+      "headline": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "https://river.ai/river-1-base https://news.ycombinator.com/item?id=51136885",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://river.ai/river-1-base",
+      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce",
+      "source_title": "River-1-Base: 2.66T-parameter open-weight model",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T21:10:54.028356+00:00"
+    },
     {
       "id": "f81dd066f1787811a92524bc79c925d0cda2f088c32acb40e41cc9641ba22d6c",
       "created_at": "2026-12-31T20:40:26.598029+00:00",
@@ -2444,23 +2459,6 @@
       "source_title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
-      "created_at": "2026-12-30T13:10:31.058283+00:00",
-      "category": "tech",
-      "headline": "Smart gadget vendors added unnecessary tech to basic appliances in 2026",
-      "summary": "Opinion coverage notes that smart gadget vendors pushed software and connectivity onto basic devices like refrigerators in 2026. Commentators argue that essential appliances should remain functional without needing constant software updates.",
-      "source_name": "Ars Technica",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=43df610a2608fcd6f897f8bcc8827e60c4629bde3a5fdace09be7ce128748d6d",
-      "headline_ne": "स्मार्ट ग्याजेट विक्रेताहरूले २०२६ मा आधारभूत उपकरणहरूमा अनावश्यक प्रविधि थपे",
-      "summary_ne": "सन् २०२६ मा स्मार्ट ग्याजेट विक्रेताहरूले फ्रिज जस्ता आधारभूत उपकरणहरूमा सफ्टवेयर र कनेक्टिभिटी जोडेको विचारमा उल्लेख गरिएको छ। विश्लेषकहरूको तर्क छ कि अत्यावश्यक उपकरणहरू निरन्तर सफ्टवेयर अपडेट बिना पनि कार्य गर्न सक्षम हुनुपर्छ।",
-      "source_title": "Smart gadget vendors made dumb devices feel smart in 2026",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-30T14:30:53.957036+00:00"
     }
   ]
 }
