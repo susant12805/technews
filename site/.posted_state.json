@@ -1,7 +1,5 @@
 {
   "seen": [
-    "116b7ac17e9c3fdd5b814c54d6e57ce4e10dc67def013fef55ee2d3f9b7dfd86",
-    "cd2d380c62dc5876c003e13923aa211f8324bb77ec3ad53b16cebe1889566a93",
     "19715c9ca789dd73c05259df0c8331dc9b7f5c7815dd582d1361054608b2bffb",
     "03013f773b7f54aed2d463320432ed7b180dab9f7902c28ce80156f7ead59cca",
     "6f0c6962b38f9d97eaf0a43b770ac76c4a88b554689933d3a2addcda7f678220",
@@ -4999,10 +4997,11 @@
     "fd0a73d0cd031947dcb38a08acb9f63cac1e5638699b10c4f02ee880e7cf7136",
     "db12e7d24674b346a06df909ec371cd27117e9329bcf74e60a6a79f01abe10c9",
     "57304763abbc9deb2ce48b9a16f6c11b1695efbdebaf7f48256b22e293069bd7",
-    "92aa27e1fd93ff502a87494190c85244c1770102ec455845ec8ce4095cef7245"
+    "92aa27e1fd93ff502a87494190c85244c1770102ec455845ec8ce4095cef7245",
+    "61e18ce11806bcadec2822801bac9cd78f7f0be3559ccb1d3b12db7e629c5652",
+    "78df63c0cbfa21d35ac339768ef4761d90391dbb3eba656d5606999e4aad56e7"
   ],
   "titles": [
-    "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
     "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
     "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
     "Alex Warren’s ‘Ordinary’ Breaks Record for Most Weeks at No. 1 on Adult Contemporary Chart",
@@ -5301,14 +5300,15 @@
     "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
     "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
     "CAAN’s role vital in developing and managing aviation sector: Minister Paudel",
-    "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief"
+    "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
+    "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
   ],
   "daily": {
     "2026-12-31": {
       "entertainment": 10,
       "nepal": 10,
       "music": 9,
-      "gaming": 8,
+      "gaming": 9,
       "business": 5,
       "tech": 2,
       "science": 2
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 91
+    "calls": 92
   }
 }
