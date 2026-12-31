@@ -1,10 +1,5 @@
 {
   "seen": [
-    "614cdcfa2c6d4773419ee9ea7d9ae85a1e1791dea545bf21611f717c4957eeeb",
-    "aa34628d7840f8b12eda30cf697cb7463db6ab6f74c82d11b100a918e5354b06",
-    "93dd9503e3edf3854cf6335dabf624dd06e1c1cc3be2df42bb9f28250b7ada00",
-    "1b562a92c0524c39ebbaad82040e1bc5e7ec291dc66c4db6d02c37cd5a6c81ec",
-    "522699c57b0f6dd9c61a465ce894d7d6bc15025479b1616fcdb646d5f9c115a0",
     "97bac3bfa563549ab81facc6da9e96f608bce258cf42f67ac798fc7f60682dfe",
     "ff99b9b35d81deadd2ba46e00e13d6fb8c4958c5a9a54e60f688fe5f90e6d580",
     "939628dde2afaf5e90f193141fc8ee312a6efac9a0aa7e2e94386cac15495027",
@@ -4999,13 +4994,14 @@
     "14d1b111c80c90fd4c9d2a204cf1a647a2e2c44877bce0b6d5c9dd72532e4faf",
     "54c92baafde4ceffa75c5b1920a00143ba9b7365f8ccbfaa66b4c1bbac356d35",
     "9c8e5a70290fde0f62321eab2e069a7683b5496cdb5e85f88af0131ab24c29b1",
-    "6b6bb48ae338762655796adb3e8ed3b4327f557a41b5101c66a6fa28df16679d"
+    "6b6bb48ae338762655796adb3e8ed3b4327f557a41b5101c66a6fa28df16679d",
+    "7b676ee85bafb8221a0af488653b96eeff68271a8ddba72c099ba0d98fcd3726",
+    "6c1efbcc1f717a61014e8ec7abef848f7368409f571a713d711b3b12b57f1531",
+    "67f73cdedeac495b06bfac8691abba89466891c9334630b6da3366fd419d79ab",
+    "cfb5a8b00ded28065fcc50e6fb12d39205238219c79f1dfa827295af9b4be98b",
+    "cc71038beedccebc2a291b4edc7f72bd3bcc47644f45ff5dad7b60546dc4c3a1"
   ],
   "titles": [
-    "The Oscars Have Strict Rules in the Music Categories. Here’s How They Are Impacting the 2027 Races",
-    "Lana Del Rey’s Leaked Ethel Cain Diss Track Reignites Feud",
-    "Mehta in Dhaka for Khaleda Zia memorial",
-    "Somehow, The Biggest Victim Of Character Assassination In Avengers: Doomsday Is Kate Bishop",
     "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout",
     "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
     "Anthropic is stealing researchers' work worldwide–and banning their accounts",
@@ -5301,14 +5297,18 @@
     "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
     "North Korea’s Kim Jong Un vows to expand nuclear arsenal",
     "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe",
-    "Counting Down to 2027: One"
+    "Counting Down to 2027: One",
+    "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
+    "Nepal in 2026: A Year of Transformation, Tragedy and Hope",
+    "Matt Damon's Blockbuster Space Survival Story Is About to Leave Free Streaming",
+    "Shihad Saluted With New Zealand’s Order of Merit"
   ],
   "daily": {
     "2026-12-31": {
-      "entertainment": 6,
-      "nepal": 6,
-      "music": 6,
-      "gaming": 6,
+      "entertainment": 7,
+      "nepal": 7,
+      "music": 7,
+      "gaming": 7,
       "business": 3,
       "tech": 1,
       "science": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 60
+    "calls": 61
   }
 }
