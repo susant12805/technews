@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-31T13:25:32.507179+00:00",
+  "updated": "2026-12-31T14:17:58.823385+00:00",
   "posts": [
+    {
+      "id": "551d4bddc18f28466189dba953fa1219e1ef5cffc6ea5db5313608d716f6b9b9",
+      "created_at": "2026-12-31T14:17:58.823385+00:00",
+      "category": "music",
+      "headline": "Sting on the Harmonies That Inspire Him: The Beach Boys and the Beatles ‘Were My Professors’",
+      "summary": "The Police bassist spotlights classic tracks by the Beach Boys, Bob Marley, and Charles Mingus, as well as favorites from his own catalogs",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/sting-my-life-10-songs-video-interview-1235685341/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/sting-my-life-in-10-songs.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=551d4bddc18f28466189dba953fa1219e1ef5cffc6ea5db5313608d716f6b9b9",
+      "source_title": "Sting on the Harmonies That Inspire Him: The Beach Boys and the Beatles ‘Were My Professors’",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "740e5af19dfcb5120cc7ee9f73a680ba11f39acabd6bd31cf6ade37e8c2d6c9d",
       "created_at": "2026-12-31T13:25:32.507179+00:00",
@@ -2445,23 +2459,6 @@
       "hot_since": "2026-12-30T03:50:30.577760+00:00",
       "headline_ne": "कोनन ओ'ब्रायनले विलेम डाफोएप्रतिको नक्कली सेलिब्रेटी विवादलाई लिएर मागे माफी: 'यो एउटा अनौठो मोड थियो'",
       "summary_ne": "कमियनले डाफोएलाई उनीहरूको बनावटी 'विवाद' बारे भने, 'मैले यसलाई थप बढायौँ र हरेक रात दर्शकहरूमाझ यस विषयमा थोरै कुरा गर्ने गर्दथें।'"
-    },
-    {
-      "id": "ca6069dc41ab3f80082f87316fcc41acdac806b0dce7a8d428129ff9392ed198",
-      "created_at": "2026-12-30T03:50:30.561532+00:00",
-      "category": "gaming",
-      "headline": "Twitch Racing Game Plummets to 11-Percent Positive Rating on Steam Over AI Use",
-      "summary": "The Twitch-integrated racing game Marbles on Stream has seen its Steam rating drop to 11 percent positive amid a fan boycott. Players are protesting the game's use of artificial intelligence for seasonal artwork and loading screens.",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/twitch-racing-game-plummets-to-just-11-percent-positive-rating-on-steam-after-embracing-ai-i-wont-abandon-tools-that-help-our-team-2001014500",
-      "image": "https://kotaku.com/app/uploads/2026/12/marbles-1280x706.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ca6069dc41ab3f80082f87316fcc41acdac806b0dce7a8d428129ff9392ed198",
-      "headline_ne": "एआई प्रयोग गरेपछि स्ट्रिममा ‘मार्बल्स अन स्ट्रिम’ खेलको रेटिङ ११ प्रतिशतमा झर्यो",
-      "summary_ne": "सिजनल आर्टवर्कदेखि लोडिङ स्क्रिनसम्म कृत्रिम बौद्धिकता (एआई) को प्रयोग गरेपछि ट्विच–इन्टिग्रेटेड रेसिङ गेम 'मार्बल्स अन स्ट्रिम' को स्टिम रेटिङ घटेर ११ प्रतिशत सकारात्मकमा झरेको छ। यस विषयमा फ्यानहरूले खेलको बहिष्कार गरिरहेका छन्।",
-      "source_title": "Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: ‘I Won’t Abandon Tools That Help Our Team’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-30T03:50:30.561532+00:00"
     }
   ]
 }
