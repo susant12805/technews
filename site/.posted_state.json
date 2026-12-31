@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
     "fd0a271ff97ebfedbb33b4b30cda99616f6db7373e6414373943e34b0d19b8e1",
     "08969ce5cd0e14cee717aef3d9ec1171aebba0842cccd9361d6eba78faf55481",
     "a44414c3c31bca5e4ac7fcd58d8455bbbabb416f6a27be650786bc1629bf9fba",
@@ -4999,10 +4998,10 @@
     "e28d472a9a1c6ae0ea6d1565c198d603e30dc57f1f7e4d99c1f97c7c1785fca6",
     "523731cb45a91adfe23ecfcd83fc6665644366cd227d3537877746c8ac5d8561",
     "95b86d49d0dce82b0ea514aa37517682a6441b2096771f922150e2370bf7190e",
-    "41623f2ea231444b240295b1a5410f5b68ea4f281b74112c12742e046e4d5985"
+    "41623f2ea231444b240295b1a5410f5b68ea4f281b74112c12742e046e4d5985",
+    "d67f178c42aef0d961f6fedc02cbed04403c91436dc5c0aa8375a3c50856812b"
   ],
   "titles": [
-    "The year AI broke our faith in the written world",
     "After Surviving Stroke, The Killers Guitarist Dave Keuning Set to Undergo Heart Surgery",
     "I’m ready to hand my inbox over to AI",
     "Game Freak says Pokémon Winds and Waves development is \"going strong\" as gameplay leaks over Christmas",
@@ -5301,7 +5300,8 @@
     "TotalBiscuit’s Widow Condems Twitch’s ‘Ghoulish’ New Lootbox-Style Emotes Based On Her Deceased Husband’s Likeness [Update]",
     "The Who Are Working on a New Album",
     "Man arrested in Sunsari with suspected brown sugar",
-    "Anthropic replaced the spyware Umber Finch with another: Glistening Summit"
+    "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "Trump signs legislation to ban Chinese cars from US market"
   ],
   "daily": {
     "2026-12-31": {
@@ -5309,12 +5309,12 @@
       "nepal": 5,
       "music": 5,
       "gaming": 5,
-      "business": 2,
+      "business": 3,
       "tech": 1
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 46
+    "calls": 47
   }
 }
