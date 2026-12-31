@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-31T10:01:42.750796+00:00",
+  "updated": "2026-12-31T10:25:24.298944+00:00",
   "posts": [
+    {
+      "id": "ec979d25bf1273e5a57fe69bc7115129622414a4e75b40541dd3da956c701635",
+      "created_at": "2026-12-31T10:25:24.298944+00:00",
+      "category": "tech",
+      "headline": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "summary": "A new analysis highlights how the collection of metadata by WhatsApp undermines its end-to-end encryption. The report points out privacy risks associated with the data being gathered.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "image": "https://symbolic.software/og/post_hu_bdea773d9dde08fb.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ec979d25bf1273e5a57fe69bc7115129622414a4e75b40541dd3da956c701635",
+      "headline_ne": "हवाट्सएपको मेटाडाटा सङ्कलनले इन्ड-ट्यु-इन्ड इन्क्रिप्सनलाई कमजोर बनाउँछ",
+      "summary_ne": "एक नयाँ विश्लेषणले हवाट्सएपद्वारा गरिने मेटाडाटाको सङ्कलनले यसको इन्ड-ट्यु-इन्ड इन्क्रिप्सनलाई कसरी कमजोर बनाउँछ भन्ने कुरा प्रकाश पारेको छ। प्रतिवेदनले सङ्कलन भइरहेको डाटासँग सम्बन्धित गोपनीयताका जोखिमहरूतर्फ औंल्याएको छ।",
+      "source_title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2026-12-31T10:25:24.298944+00:00"
+    },
     {
       "id": "78df63c0cbfa21d35ac339768ef4761d90391dbb3eba656d5606999e4aad56e7",
       "created_at": "2026-12-31T10:01:42.750796+00:00",
@@ -2446,23 +2463,6 @@
       "hot_since": "2026-12-30T00:15:56.981230+00:00",
       "headline_ne": "सेथ रोगनकी आमाले फिल्म समीक्षालाई लिएर जोइस क्यारोल ओट्सको गरिन् आलोचना",
       "summary_ne": "जोइस क्यारोल ओट्स आफ्ना साहित्यिक कृृतिका लागि प्रशंसित होलिन्, तर फिल्म समीक्षाका कारण उनले शत्रु कमाएकी छिन्। एक्स (X) मा चलचित्रबारे आफ्नो विचार व्यक्त गर्ने गरेकी लेखिका ओट्सले डिसेम्बर २८ मा 'द इन्भाइट' फिल्मको बारेमा लेखेकी थिइन्। ओलिभिया वाइल्ड निर्देशित उक्त फिल्ममा स्वयं वाइल्ड, सेथ रोगन, पेनेलोपे क्रुज र..."
-    },
-    {
-      "id": "6786eb116754e9ca52901609f5672f87dfbe63d6770e639190483f13396e23b0",
-      "created_at": "2026-12-30T00:05:30.750592+00:00",
-      "category": "ai",
-      "headline": "Meta's Chief AI Officer Paints Private Picture Diverging From Public Narrative",
-      "summary": "Meta has presented a positive public narrative regarding artificial intelligence. However, its chief AI officer has privately shared a different perspective.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6786eb116754e9ca52901609f5672f87dfbe63d6770e639190483f13396e23b0",
-      "headline_ne": "मेटाका प्रमुख एआई अधिकारीले सार्वजनिक कथाभन्दा फरक निजी चित्र प्रस्तुत गरेका छन्",
-      "summary_ne": "मेटाले कृत्रिम बुद्धिमत्ताको बारेमा सकारात्मक सार्वजनिक कथा प्रस्तुत गरेको छ। यद्यपि, यसका प्रमुख एआई अधिकारीले व्यक्तिगत रूपमा भिन्न दृष्टिकोण साझा गरेका छन्।",
-      "source_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-30T01:05:44.349330+00:00"
     }
   ]
 }

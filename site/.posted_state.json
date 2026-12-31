@@ -1,6 +1,5 @@
 {
   "seen": [
-    "03013f773b7f54aed2d463320432ed7b180dab9f7902c28ce80156f7ead59cca",
     "6f0c6962b38f9d97eaf0a43b770ac76c4a88b554689933d3a2addcda7f678220",
     "6c7fe556d7fb1a1e6b828f082b87b382c5980548d122c3a825e9484a0ab94972",
     "8db163875ef76b14efa34f6d4f82bbadf7ff98acc8357002a838d8f4ebc07f72",
@@ -4999,10 +4998,10 @@
     "92aa27e1fd93ff502a87494190c85244c1770102ec455845ec8ce4095cef7245",
     "61e18ce11806bcadec2822801bac9cd78f7f0be3559ccb1d3b12db7e629c5652",
     "78df63c0cbfa21d35ac339768ef4761d90391dbb3eba656d5606999e4aad56e7",
-    "fc150d009f54807a91903318cff20005f549fc38059cee0de6f28e8acbb4e360"
+    "fc150d009f54807a91903318cff20005f549fc38059cee0de6f28e8acbb4e360",
+    "ec979d25bf1273e5a57fe69bc7115129622414a4e75b40541dd3da956c701635"
   ],
   "titles": [
-    "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
     "Nine Days on Sampling Bob Dylan and “Absolutely (Story of a Girl)” & Matt Hansen on the Deluxe Edition of Orchid",
     "Alex Warren’s ‘Ordinary’ Breaks Record for Most Weeks at No. 1 on Adult Contemporary Chart",
     "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence",
@@ -5301,7 +5300,8 @@
     "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
     "CAAN’s role vital in developing and managing aviation sector: Minister Paudel",
     "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
-    "We cannot allow Grand Theft Auto 6 to be the last game of its kind"
+    "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+    "WhatsApp's metadata collection undermines end-to-end encryption"
   ],
   "daily": {
     "2026-12-31": {
@@ -5310,12 +5310,12 @@
       "music": 9,
       "gaming": 9,
       "business": 5,
-      "tech": 2,
+      "tech": 3,
       "science": 2
     }
   },
   "llm": {
     "date": "2026-12-31",
-    "calls": 95
+    "calls": 96
   }
 }
