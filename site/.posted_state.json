@@ -1,8 +1,5 @@
 {
   "seen": [
-    "42167409d519f2dbb1edcee3d78bb48ca3c9562325d10d02c9a4dbd681fe0805",
-    "e03642c0e30006854bd791be00e8755d7dd83b11c02a62b094969c8131baaf1d",
-    "8b1840ca10ec03a5319e5ed4917014f2ab7dc6937873ed77734698f0d5572cd7",
     "0922d5942e708c42ca5a488a1d43f46574fc6814a79f34bb48ec9278d14fa54b",
     "0ccb56fc4a5ee965228592a97847db6fd1fb5cda784eaf034896e1ce9249727e",
     "c79212e0cdf4c5f50ee24fc40fee3b8336e495585568568e64494659785c19c1",
@@ -4999,11 +4996,12 @@
     "e81de4f9dffa7ac426719543e5301a5483b279cfdd881da94f2f2bdeeafc7c18",
     "c612b1584f61c2ded930999fa4f9bb6b2494a44067765e16df93ecc0e5776e39",
     "5116a42e15ff9587a9e3e48d39ee31af8f4b1c0e575155c56abc3c5dfa6a7a79",
-    "978018df6b670f5555d77034cdfc4189fe0bb2c9f8d39774097d4112990d030f"
+    "978018df6b670f5555d77034cdfc4189fe0bb2c9f8d39774097d4112990d030f",
+    "b97f1ffcdd5755ca92aa22384a8387f8fd3d89e916f95849683375f2088a0177",
+    "9f1a4a5ecb9de8ef61fc552f80d7754ee8591a73b7325ac92eb521648db83880",
+    "404c9b9cea3df80f86711473638bd02d1efb2654d7a9e5a611280f7e63804f61"
   ],
   "titles": [
-    "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-    "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
     "Dramatic, Colorful Scene in Orion A",
     "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts",
     "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
@@ -5301,13 +5299,15 @@
     "Nepal records highest-ever tourist arrivals in 2026",
     "Why the 2027 total solar eclipse will be especially spectacular",
     "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
-    "The 50 Most Anticipated Games of 2027"
+    "The 50 Most Anticipated Games of 2027",
+    "Prof. Dr. Hemnath Joshi appointed Acting Vice-Chancellor of Shaheed Dashrath Chand Health Science University",
+    "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 9,
-      "entertainment": 10,
-      "nepal": 10,
+      "entertainment": 11,
+      "nepal": 11,
       "music": 7,
       "tech": 3,
       "science": 4,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 100
+    "calls": 101
   }
 }
