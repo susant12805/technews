@@ -1,11 +1,5 @@
 {
   "seen": [
-    "731ed56bb795e80b7694962f905868bf9df05e2a0632beab25da7f8d2c08b6e5",
-    "d50f002e9bda88591cbd2d909794293119a8a95e743724bb848f9547e6152799",
-    "1e9c496d856df7d4e4e54765ee947b30c92e422f40852e24022bb71de821cb2b",
-    "14494f1ffd9a1fccb78ffa0734ef426e76b3a4ee9420aedb5ad88e32840c0fd5",
-    "c2031fcb092d7236441c142e1ae328041b94922faf04bd08dec0b035a253956e",
-    "f8ce6468699592a71db8ec4c7cfe49701b7bb2adbab6d5090a08f14e97281494",
     "c933a2533a49210957ed318e9e43c027006970acc918741e16811bf23341188b",
     "df826b4c3ac259af6ead544595e46d64f68e6e41016443ec95e539e8ee6c5e4c",
     "668d6d607762999f559cb585530aa4013b2bb083d010b91240ec0b69905ca5e6",
@@ -4999,13 +4993,15 @@
     "8b910147550b926ab95736a59335434571164ebd43957edab720645dd4784095",
     "d5ad31fd76dc3808baba7c3f118c2d9a203fb4c6eba80102c0377cffc28a91bd",
     "48c3bb31c66e22fa655dc5361e2b2a25371215e28c86c238cea4fd996396913d",
-    "74cefcf0f3da4971ff28cdbc9a462aee69e5e128621978b88456108f1f38b578"
+    "74cefcf0f3da4971ff28cdbc9a462aee69e5e128621978b88456108f1f38b578",
+    "84f6e2fc5456fafe540388a4d6893c4f0255f51f2cbe87a507a6e98a6e1eeef2",
+    "41010f95bb5744dddf14a0bd2da35edc1e2403900ce93e6316365595e18423a0",
+    "350b6db44fba5762faa877308602ba4e3e55129a305cecd1bfb331872c6265a0",
+    "0e14720e775f210b8543afde72789142db39656db42a5ea67bd9c5957797b84e",
+    "beaf9f1e31b2214b36365d8a0f68a1277fde0e290a38e7cf7dd3d0e4020a0d28",
+    "8444f0a9710912949d95138a4c241227b8334a5c4a10c6e222bc404dffb8e4b2"
   ],
   "titles": [
-    "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
-    "PlayStation Is Now Getting Roasted Over Cardboard Boxes",
-    "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time",
-    "Government recommends ending special session, calls for regular session on January 4",
     "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
     "Hollywood’s Most Notable Deaths of 2026",
     "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
@@ -5301,19 +5297,23 @@
     "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
     "Partly cloudy conditions likely in hilly regions today",
     "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
-    "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It"
+    "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
+    "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+    "42 landless squatters to receive land ownership certificates by mid-January",
+    "Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance",
+    "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 3,
-      "entertainment": 3,
-      "nepal": 3,
-      "music": 3,
+      "gaming": 4,
+      "entertainment": 4,
+      "nepal": 4,
+      "music": 4,
       "tech": 1
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 30
+    "calls": 31
   }
 }
