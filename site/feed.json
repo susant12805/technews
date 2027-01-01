@@ -78,7 +78,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=fb3776cef9f2aa550de6bb4b20ce1236bda6d3131971f740d6191b9a68f371b6",
       "source_title": "Inam Sapkota sent to judicial custody, two granted bail",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "इनाम सापकोटा पुर्पक्षका लागि थुनामा, दुई जनालाई धरौटीमा छाड्न आदेश",
+      "summary_ne": "काठमाडौं: काठमाडौं जिल्ला अदालतले सम्पत्ति शुद्धीकरण र बैंकिङ कसूरको अभियोग लागेका इनाम सापकोटालाई मुद्दाको किनारा नलागेसम्म पुर्पक्षका लागि थुनामा पठाउन आदेश दिएको छ। अन्य दुई प्रतिवादीहरू सुशील भट्ट र महेश श्रेष्ठलाई भने धरौटीमा रिहा गरिएको छ।"
     },
     {
       "id": "9fd5c130fa263036ca6bbe550b54612d81f9540aebc299b5c703f70c11462bb9",
@@ -323,10 +325,11 @@
       "image": "https://i.imgur.com/2HpFicp.png",
       "post_url": "https://tech.susantgyawali.com.np/?slug=7a6410f8219be2c505951b20a9adfc57b40ec8c0fd69e53306c41d52e7589357",
       "source_title": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "जो जो ज्याज पियानोवादक इमेट कोहेनसंग इन्गेज्ड: 'आउट: ब्वाइफ्रेन्ड, इन: फियान्से'",
-      "summary_ne": "गायिकाले नयाँ वर्षको इभमा यो खुसीको खबर साझा गरेकी छिन्।"
+      "summary_ne": "गायिकाले नयाँ वर्षको इभमा यो खुसीको खबर साझा गरेकी छिन्।",
+      "hot_since": "2027-01-01T22:25:16.684724+00:00"
     },
     {
       "id": "2b6b127cd35e5f0220541a52d53c6a904b30c04ae53ebf596fa6eb9b10f85b57",
