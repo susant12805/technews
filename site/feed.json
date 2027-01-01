@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T18:50:28.454146+00:00",
+  "updated": "2027-01-01T19:10:28.599143+00:00",
   "posts": [
+    {
+      "id": "d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761",
+      "created_at": "2027-01-01T19:10:28.599143+00:00",
+      "category": "science",
+      "headline": "Exotic quantum vortexes can be modeled using soap bubbles",
+      "summary": "Researchers found that the mathematics describing a soap solution flowing past an obstacle matches quantum behavior. This allows soap bubbles to be used to model exotic quantum vortexes.",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761",
+      "headline_ne": "साबुनका फोका प्रयोग गरेर अनौठा क्वान्टम भर्टिस मोडल गर्न सकिने",
+      "summary_ne": "अवरोध पार गरेर बग्ने साबुनको झोल वर्णन गर्ने गणित क्वान्टम व्यवहारसँग मिल्दोजुल्दो रहेको अनुसन्धानकर्ताहरूले पत्ता लगाएका छन्। यसले अनौठा क्वान्टम भर्टिस मोडल गर्न साबुनका फोकाहरू प्रयोग गर्न अनुमति दिन्छ।",
+      "source_title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "40df58faa15bc3a743bf8f6d32ca94064548e77228d1f4730badc3f2164d2dcb",
       "created_at": "2027-01-01T18:50:28.454146+00:00",
@@ -2444,22 +2460,6 @@
       "hot": false,
       "headline_ne": "घरेलु ऊर्जा बिलमा वसन्तयाममा मात्र १ प्रतिशतले घट्ने प्रक्षेपण",
       "summary_ne": "ऊर्जा परामर्शदाता फर्म कर्न्वाल इन्साइटले जनवरीमा भएको तीव्र वृद्धिसँगै लागत उच्च रहने भविष्यवाणी गरेको छ।"
-    },
-    {
-      "id": "d87939b9318d76a0f362c3ca1328347c8ba4e6eb1b17212ab8dde79b0d92648e",
-      "created_at": "2026-12-31T08:00:44.551115+00:00",
-      "category": "science",
-      "headline": "Pig-organ transplants are gaining momentum like never before",
-      "summary": "Three pig kidney transplant trials will start, or accelerate, in 2027, which may mean it isn't long before the procedure is routine",
-      "source_name": "New Scientist",
-      "source_url": "https://www.newscientist.com/article/2601706-pig-organ-transplants-are-gaining-momentum-like-never-before/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322770680.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d87939b9318d76a0f362c3ca1328347c8ba4e6eb1b17212ab8dde79b0d92648e",
-      "source_title": "Pig-organ transplants are gaining momentum like never before",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सुँगुरको अंग प्रत्यारोपणले पहिलो पटक यति तिब्र गति लिइरहेको छ",
-      "summary_ne": "सन् २०२७ मा सुँगुरको मिर्गौला प्रत्यारोपणका तीनवटा परीक्षणहरू सुरु हुने वा गति लिनेछन्, जसको अर्थ यो प्रक्रिया नियमित बन्न अब धेरै समय नलाग्न सक्छ।"
     }
   ]
 }

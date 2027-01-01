@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c52ae781e5db0379131ee81ace8de2bc70ad734eb740f1bca8480c0b211de626",
     "7e2b9ac08bbba88abf0f41945e0d096bf463072aa20ad2c7c87804e2f18c7a05",
     "cfe3a24fe01589d839730838f87cadeefff3e5846f3337321020588319fea105",
     "6911cef3a5f91b0a188b1ec50999f9ea6f3bfeb843de92b8c400425ad5623616",
@@ -4999,10 +4998,10 @@
     "7a6410f8219be2c505951b20a9adfc57b40ec8c0fd69e53306c41d52e7589357",
     "40df58faa15bc3a743bf8f6d32ca94064548e77228d1f4730badc3f2164d2dcb",
     "da50d1c33a455c11e53aa54198a96ce1aa6725641140b0bd1518c88116833b30",
-    "d1f44498052e9c1d62ead66123de47b4474e6a5b0a67aa4d471caba22c5c9bfe"
+    "d1f44498052e9c1d62ead66123de47b4474e6a5b0a67aa4d471caba22c5c9bfe",
+    "d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761"
   ],
   "titles": [
-    "Five parties including NCP, JSP oppose US attack on Cuba",
     "Kenneth Shepard’s Top 10 Games Of 2026",
     "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
     "Trump’s strikes on Cuba put key energy shipping routes at risk",
@@ -5301,7 +5300,8 @@
     "Dadeldhura schools record 5,500 dropouts in three years",
     "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
     "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
-    "TRELLIS.3"
+    "TRELLIS.3",
+    "Exotic quantum vortexes can be modeled with soap bubbles"
   ],
   "daily": {
     "2027-01-01": {
@@ -5310,13 +5310,13 @@
       "nepal": 17,
       "music": 17,
       "tech": 10,
-      "science": 5,
+      "science": 6,
       "business": 2,
       "ai": 1
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 168
+    "calls": 169
   }
 }
