@@ -1,9 +1,5 @@
 {
   "seen": [
-    "3a85bddc52e6b55310a0e79b208bdde3d7b2a598bbbf6932cb32d4183e5b9c47",
-    "bf81f85f80fb0163437bf6593fc8fe0dd7cfb461e0dd4e598b1f1d767b1b8367",
-    "c078c6b604de9ebdb7ec6311c4de6ee967a680808dd0e336427cbb789b8ee3a4",
-    "c7642dfa5fe105f39c52a4b800965c8a8b474072b5d7141bd38ca5eb5a2de944",
     "4ce95d176c6cd156125d90f9c247dcdd6697287de203af8ff73003045d655c27",
     "8f02912c44664508e589b6377ed4d2002b5e4de74444d3488a42344d8cf5b9e3",
     "10f138ffd75174fc8a71867b06d23688ac4b316759a6d58c5db59afbacf66d3c",
@@ -4999,13 +4995,13 @@
     "dfdce0165ba5a48d1566ce94ff382474c4a4448bdafccb732d6304de037da671",
     "15372f75db46864ebf1dbe3d20cc682482068fdd4e15213b40893d4027938b43",
     "0733a73a72bc1d0e64a1dbdcbc13085d0452f7e1fd9bff0a4489c2545fadc836",
-    "a5cf46f52e9a6883f8283b826dd758a5b7668d2b51fe74a20e94dde3fd04f217"
+    "a5cf46f52e9a6883f8283b826dd758a5b7668d2b51fe74a20e94dde3fd04f217",
+    "1b30ed37ed2e6469e929747d73b521e53e33d36c5d0423aa79e5d32e1316ffaa",
+    "97b6a8ace1b764c4207a707cb75b2cd7e83d7bcb9c7b8a242de1106a9be169cb",
+    "9d20f305eb4aaf5b7bcafd2e2ed1e75289fd892718ecb5fa4c48d537221b92c4",
+    "367f1e71a966fa9ac4caac5112716e5e3578dcf4525ae3ac00e9ee34efdfee91"
   ],
   "titles": [
-    "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
-    "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
-    "Parliamentary committee’s tenure extended by one month",
-    "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
     "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
     "Intercepting cancer allows us to stop the disease before it even starts",
     "Kalapani, Lipulekh and Limpiyadhura are integral parts of Nepal: Finance Minister Wagle",
@@ -5301,14 +5297,18 @@
     "Lainey Wilson Announces New Album ‘Golden West’ & Single ‘Ride All Night’ Ahead of New Year’s Eve Performance",
     "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
     "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
-    "Trump raises US auto tariffs on Canada in trade war escalation"
+    "Trump raises US auto tariffs on Canada in trade war escalation",
+    "Cameras installed in high-risk areas to monitor tiger movements",
+    "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
+    "Music Executives & Other Behind-the-Scenes Players We Lost in 2026",
+    "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 4,
-      "entertainment": 4,
-      "nepal": 4,
-      "music": 4,
+      "gaming": 5,
+      "entertainment": 5,
+      "nepal": 5,
+      "music": 5,
       "tech": 1,
       "science": 1,
       "business": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 40
+    "calls": 41
   }
 }
