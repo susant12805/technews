@@ -1,8 +1,5 @@
 {
   "seen": [
-    "960478d20199c652913151cff1202c37c4e900f12ba8081463ef79997bef9a46",
-    "bc20fff3debfd9bb68acd39b624e8a7aff4846bb2d6b34664ebbb7916e6b7da2",
-    "a3b97266aa27099fc1788a7f06f11064cda78ad8f6b778b2fc331221974608ae",
     "70b942d1c3c24cab0a3ed466fb7bd12c6b5844f7dc7991f8c4cb3a5279aa3fcd",
     "47fe3cdccbf2d0c80653433648aa50ae70ff607d5d5b1334aa85c5ecfdf0393a",
     "2a26528de0413ae3858ed59f9a19f50694276b9495b3f89139229b791f1cb31e",
@@ -4999,11 +4996,12 @@
     "42c48e8cc18219932b2d9827f0d7453924132b6cd940830833fa72627d18fe76",
     "f278cc717215dd2f49e43b4f66aa170e30f4e231c417ef9defbdf80d9da45c0f",
     "b396999d697dd8ae74617de94a555031c504227881d5c614056c4f092cea63b4",
-    "f5c3bd0675389c9ed80571ff89f990d740ba792f55eeb610a61af9930f26bcd7"
+    "f5c3bd0675389c9ed80571ff89f990d740ba792f55eeb610a61af9930f26bcd7",
+    "b1ffe4e17c9447f187946a544c07510dd8da218a91f140b7941cabf233c028d5",
+    "8b809e5c21b1c1295acb82f8ccf2fb693d5acb4681d08cc8079289f024929f58",
+    "5fc3582052d01a0706268be9a0f098c1991fc454d5b32e7a4e7d070a072258cd"
   ],
   "titles": [
-    "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
-    "My favourite moment of the year was the worst part of GTA 6",
     "Claude’s office suite is a logical step toward workplace slopification",
     "A guide to Congress’ big plans for Big Tech",
     "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
@@ -5301,13 +5299,15 @@
     "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
     "Chinese national dies after drowning in Fewa Lake",
     "They KEEP asking him to say this...",
-    "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’"
+    "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
+    "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
+    "Gold price falls by Rs 600 per tola, silver remains unchanged"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 7,
-      "entertainment": 7,
-      "nepal": 7,
+      "entertainment": 8,
+      "nepal": 8,
       "music": 7,
       "tech": 2,
       "science": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 70
+    "calls": 71
   }
 }
