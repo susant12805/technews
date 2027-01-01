@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T18:00:40.352573+00:00",
+  "updated": "2027-01-01T18:05:47.213454+00:00",
   "posts": [
+    {
+      "id": "36acc1d6577328877e2890c3523b3bec6c94a709cc83ddf346504304fc9df211",
+      "created_at": "2027-01-01T18:05:47.213454+00:00",
+      "category": "tech",
+      "headline": "Google Raises Pixel 11 Smartphone Prices by Up to $350",
+      "summary": "Google has increased prices across its Pixel 11 lineup, with the 512GB model rising from $1,019 to $1,099. The Pixel 11 Pro models are impacted the most, including a price jump for the base 256GB version.",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=36acc1d6577328877e2890c3523b3bec6c94a709cc83ddf346504304fc9df211",
+      "headline_ne": "गुगलले पिक्सेल ११ स्मार्टफोनको मूल्य ३५० डलरसम्म बढाएको छ",
+      "summary_ne": "गुगलले आफ्नो पिक्सेल ११ लाइनअपमा मूल्य वृद्धि गरेको छ, जस अन्तर्गत ५१२ जीबी मोडलको मूल्य १०१९ डलरबाट बढेर १०९९ डलर पुगेको छ। पिक्सेल ११ प्रो मोडलहरू मूल्य वृद्धिबाट सबैभन्दा बढी प्रभावित भएका छन्।",
+      "source_title": "Google raises Pixel 11 prices by up to $350",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "e6b9c48d9144cf0445aeff1f6d683de165aa348edd8d3ed620f7b00391126e4d",
       "created_at": "2027-01-01T18:00:40.352573+00:00",
@@ -2445,23 +2461,6 @@
       "hot_since": "2026-12-31T07:25:34.519733+00:00",
       "headline_ne": "‘द वायर’ का कलाकारहरूको पुनर्मिलन सुटिङसम्बन्धी विवाद चर्कियो, हार्लमस्थित भवनका वकिलले गरे प्रतिवाद",
       "summary_ne": "कन्डोमिनियमका वकिलले छायांकन टोलीले 'कहिल्यै पनि उचित प्रबन्ध गर्ने प्रयास नगरेको' बताएका छन् भने कलाकारहरूले एक भाडामा बस्ने व्यक्तिले अनुमति दिएको दाबी गरेका छन्।"
-    },
-    {
-      "id": "c73f8a3dd0eda5a51d36644924e8d78733eb0e91c831d754cb8c2a4cc6aba3ce",
-      "created_at": "2026-12-31T07:25:34.462103+00:00",
-      "category": "nepal",
-      "headline": "India Renews Approval for Nepal to Import 1,004 MW of Electricity",
-      "summary": "India's Central Electricity Authority has renewed Nepal's approval to import 1,004 megawatts of electricity until March 31. The permission, granted through four separate letters on December 30, covers electricity imports across four transmission lines.",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/india-renews-approval-for-nepal-to-import-1004-mw-of-electricity-until-march-31.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/prasaran-line_dhalkebar-Loharpatti.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=c73f8a3dd0eda5a51d36644924e8d78733eb0e91c831d754cb8c2a4cc6aba3ce",
-      "headline_ne": "भारतद्वारा नेपाललाई १,००४ मेगावाट बिजुली आयात गर्न दिइएको अनुमति नवीकरण",
-      "summary_ne": "भारतको केन्द्रीय विद्युत् प्राधिकरणले नेपाललाई १,००४ मेगावाट बिजुली आयात गर्न दिएको अनुमति मार्च ३१ सम्मका लागि नवीकरण गरेको छ। डिसेम्बर ३० मा चारवटा पत्र पठाउँदै चारवटा प्रसारण लाइनमार्फत बिजुली आयात गर्ने अनुमति दिइएको हो।",
-      "source_title": "India renews approval for Nepal to import 1,004 MW of electricity until March 31",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-31T07:25:34.462103+00:00"
     }
   ]
 }
