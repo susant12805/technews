@@ -1,7 +1,5 @@
 {
   "seen": [
-    "1e6987e4c9050fd3d680a825cc84dc53cae7eec62a4d07f93364aa0c2c77bd38",
-    "6fdfc295b6bb1fcaa102a487c134a584256d7f38c5a03852eda5bdbf664aec77",
     "f4d134a368ded5719432043e490fc2d5107aed23fa23b6caccd1c5928f32608b",
     "b9607d8d5cb242be04a1c3ea470e8de9564fd681a2a9e2626a5c2b351e71c43a",
     "ddf42f6602af5c5f39a61593ef73d37852a019cbb7cef6b07aab8bb1e7af4a62",
@@ -4999,11 +4997,11 @@
     "0f8798606dd7febff1aa30a0187921593ddd46207ae9dd83db7354f7c5e03f31",
     "afc862b82a915cc426ac6090e99f65d638f3a3edfd4e432e1283b03e7ef0b33c",
     "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
-    "2f7a7f7a7b92f62a14ef70ab8881699df4052661aead890fcc4babfbab2ad82b"
+    "2f7a7f7a7b92f62a14ef70ab8881699df4052661aead890fcc4babfbab2ad82b",
+    "157fcd0abf98ac3c4db7ae2d735700f89ff0d2d4e0410434f588be81559c0672",
+    "e81de4f9dffa7ac426719543e5301a5483b279cfdd881da94f2f2bdeeafc7c18"
   ],
   "titles": [
-    "Four fugitives on Interpol Red Notices arrested in UAE, brought back to Nepal",
-    "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
     "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
     "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
     "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
@@ -5301,21 +5299,23 @@
     "The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry",
     "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
     "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-    "Nepal records highest-ever tourist arrivals in 2026"
+    "Nepal records highest-ever tourist arrivals in 2026",
+    "Why the 2027 total solar eclipse will be especially spectacular",
+    "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\""
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 7,
+      "gaming": 8,
       "entertainment": 10,
       "nepal": 10,
       "music": 7,
       "tech": 3,
-      "science": 3,
+      "science": 4,
       "business": 2
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 91
+    "calls": 92
   }
 }
