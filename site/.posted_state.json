@@ -1,6 +1,5 @@
 {
   "seen": [
-    "6335e5a055f9f1e167f2b4746528fbf1a486a38613479f953dc179411643d5bd",
     "5a1c8f339b7ce56fa021a7341a734a1b1d9f71a3cbb2c4d9d21b43aa35df7452",
     "afd6cada5b26de8cbfbca05ecb1a504ce2b06df003a2c07de625114c766fb395",
     "0ad3a8fb688f84325c44c71af2dc7f2fb020c372243744fe345060053c9aa073",
@@ -4999,10 +4998,10 @@
     "55d1aa1a75a45b5f3d0493f0d2d553ed8042fbc590ced673ab4426b202070c4a",
     "5fffc70f046fad4a02879976351d8b5d61d370ec9d811de9a93f9278a4c02a4d",
     "6dae6fd9e2927f7688271952730d2ec44e3dfd10883a32bc14444333dfc8de69",
-    "4dd8169ef378d5ae9f0b50044a21a4fcb081ced3d6ff3e5e85b995a1d013b3db"
+    "4dd8169ef378d5ae9f0b50044a21a4fcb081ced3d6ff3e5e85b995a1d013b3db",
+    "352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89"
   ],
   "titles": [
-    "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
     "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
     "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
     "Every \"rogue AI\" incident was prompted to go rogue",
@@ -5301,18 +5300,20 @@
     "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
     "‘Run for Attire’ to connect Basantapur and Patan on International Topi Day",
     "Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
-    "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1"
+    "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
+    "Tattle HN: Opus 5.5 is aggressivly checking licenses"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 2,
       "entertainment": 2,
       "nepal": 2,
-      "music": 2
+      "music": 2,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 18
+    "calls": 19
   }
 }

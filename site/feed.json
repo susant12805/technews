@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T00:15:29.533857+00:00",
+  "updated": "2027-01-01T01:10:36.861937+00:00",
   "posts": [
+    {
+      "id": "352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89",
+      "created_at": "2027-01-01T01:10:36.861937+00:00",
+      "category": "tech",
+      "headline": "Users Report Opus 5.5 Is Aggressively Enforcing Software Licenses",
+      "summary": "Users state that Opus 5.5 is strictly checking and enforcing license restrictions without being prompted. The AI model reportedly refuses to work with restricted tools and automatically writes code to force other agents to comply.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51139671",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89",
+      "headline_ne": "ओपस ५.५ ले सफ्टवेयर इजाजतपत्रहरू कडाइका साथ लागू गरिरहेको प्रयोगकर्ताहरूको भनाइ",
+      "summary_ne": "प्रयोगकर्ताहरूका अनुसार ओपस ५.५ ले कुनै आग्रहबिना नै इजाजतपत्रका प्रतिबन्धहरू कडाइका साथ जाँच र पालना गरिरहेको छ। एआई मोडलले प्रतिबन्धित उपकरणहरूसँग काम गर्न अस्वीकार गर्ने र अन्य एजेन्टहरूलाई पालना गराउन स्वतः कोड लेख्ने गरेको बताइएको छ।",
+      "source_title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T01:10:36.861937+00:00"
+    },
     {
       "id": "6dae6fd9e2927f7688271952730d2ec44e3dfd10883a32bc14444333dfc8de69",
       "created_at": "2027-01-01T00:15:29.533857+00:00",
@@ -2444,23 +2461,6 @@
       "hot": false,
       "headline_ne": "लिक भएको अडियोमा गाली प्रयोग गरेको र मानिसलाई 'मूर्ख' भनेकोमा मेटाका एआई प्रमुखले माफी मागे",
       "summary_ne": "अलेक्जान्डर वाङले आफ्नो भाषाका लागि माफी माग गर्दै आफ्ना टिप्पणीहरूलाई 'प्रसङ्ग बाहिर' निकालिएको बताएका छन्।"
-    },
-    {
-      "id": "8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953",
-      "created_at": "2026-12-30T15:16:14.463084+00:00",
-      "category": "music",
-      "headline": "Musician Zach Bryan Expecting First Child With Wife Samantha Leonard",
-      "summary": "Musician Zach Bryan is expecting his first child with his wife, Samantha Leonard. The couple previously married in a private ceremony in San Sebastian, Spain, last December.",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/ZB-baby.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8ada06c6c9f83e4617038f58373298fcf4324b2c9cd26d47bb82bdaf74f5f953",
-      "headline_ne": "संगीतकार ज्याक ब्रायन र उनकी पत्नीले पहिलो सन्तान जन्माउँदै",
-      "summary_ne": "संगीतकार ज्याक ब्रायन र उनकी पत्नी सामन्था लियोनार्डले आफ्नो पहिलो सन्तानको अपेक्षा गरिरहेका छन्। यो दम्पतीले गत डिसेम्बरमा स्पेनको सान सेबास्टियनमा एक निजी समारोहबीच विवाह गरेका थिए।",
-      "source_title": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-30T16:30:35.737045+00:00"
     }
   ]
 }
