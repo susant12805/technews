@@ -1,7 +1,5 @@
 {
   "seen": [
-    "3816aedf3847929c4d7b451ae869470d5d1e4d533f3caba94585acdf195bcefd",
-    "70641598976769b6a0ef191aead636b203b560b86f086ab9bdeb4d25d082132c",
     "82b239111ada4b376faf3a4b6e5b0470adcdd6b7352f67e6b6abd91eed431cef",
     "d6d024dea3bee417bc8b95665962d52f0a4332f4eb1a8d04965b3146b2e88e9f",
     "96a4885e6432950133ed84029a6bebb3378f6ce5a63aaf1d745095af6b5b40b6",
@@ -4999,11 +4997,11 @@
     "b06f7f9e3e4c46b9068b24a705e6611104678a4536cd2c6a49f8ad8facf044c6",
     "c661db02f408c7a173c8ac937db06e2825304926c62af56fc6f31858ff4f30cb",
     "811445aa1db6ab037cc9dcee408c4b5387fa34abcb59ccfa4363928281300d98",
-    "bf4014f7c9612e359b00dcfab916eb5f0935efeb967419681e5053fa466ce55d"
+    "bf4014f7c9612e359b00dcfab916eb5f0935efeb967419681e5053fa466ce55d",
+    "a6777cbc6d3d2f43fb0ebedb3352f6919977706286b552eb857326c10524a2c6",
+    "bc15eca64f74fa1c0954436fc54c71bcb5c908396def69623a0558719fc05bef"
   ],
   "titles": [
-    "Cannes Wish List: 17 Films We Hope to See, From Martin Scorsese and Ang Lee to Justine Triet, Damien Chazelle, Frank Ocean, Todd Haynes, Bradley Cooper and Bong Joon Ho",
-    "NEPSE drops 19.98 points to close at 2,556",
     "An Interesting Detail From Avengers: Doomsday Is Only Explained In A Random Lego Video",
     "Ye Hit With $439,000 Final Judgment After ‘Hurricane’ Copyright Infringement Trial",
     "‘Doomsday’ Has Robust Second Monday Of $21M+, Ahead Of ‘Spider-Man: Brand New Day’ – Box Office",
@@ -5301,14 +5299,16 @@
     "Journey Play New Year’s Rockin’ Eve, First Gig Since Deen Castronovo’s Passing",
     "Consequence Turns 20",
     "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
-    "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More"
+    "27 No. 27 Hot 100 Hits for ‘27: Dolly Parton, Britney Spears, Beyoncé & More",
+    "Raye Closes Out the Year With Plenty of ‘Joy’ on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+    "How to Join the Vindictus: Defying Fate Open Beta Test"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 10,
+      "gaming": 11,
       "entertainment": 13,
       "nepal": 13,
-      "music": 12,
+      "music": 13,
       "tech": 5,
       "science": 4,
       "business": 2
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 129
+    "calls": 130
   }
 }
