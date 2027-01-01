@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T15:51:04.355493+00:00",
+  "updated": "2027-01-01T16:00:39.230183+00:00",
   "posts": [
+    {
+      "id": "4d7a162c8dec8876c44a6b3a240c75a457e05049ed307d25902f16ed528b52bf",
+      "created_at": "2027-01-01T16:00:39.230183+00:00",
+      "category": "tech",
+      "headline": "Anthropic users cannot change their personal account email addresses",
+      "summary": "A Hacker News user discovered that personal Anthropic accounts cannot change their associated email addresses due to system design. Users who lose access to their email must delete their account, create a new one, and re-import data.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51145835",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4d7a162c8dec8876c44a6b3a240c75a457e05049ed307d25902f16ed528b52bf",
+      "headline_ne": "एन्थ्रोपिक प्रयोगकर्ताहरूले आफ्नो व्यक्तिगत खाताको इमेल ठेगाना परिवर्तन गर्न सक्दैनन्",
+      "summary_ne": "सिस्टमको डिजाइनका कारण व्यक्तिगत एन्थ्रोपिक खाताहरूसँग जोडिएको इमेल ठेगाना परिवर्तन गर्न नमिल्ने एक ह्याकर न्युज प्रयोगकर्ताले पत्ता लगाएका छन्। इमेलमा पहुँच गुमाउने प्रयोगकर्ताहरूले खाता हटाएर नयाँ बनाउनुपर्ने र डाटा पुन: आयात गर्नुपर्ने हुन्छ।",
+      "source_title": "Tell HN: You can't ever change your Anthropic email",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T16:00:39.230183+00:00"
+    },
     {
       "id": "496355bf802e7c329c7665cee8c05221d1534a0e2f488d5b69fc98e84d23cc8d",
       "created_at": "2027-01-01T15:51:04.355493+00:00",
@@ -2437,23 +2454,6 @@
       "hot": false,
       "headline_ne": "ग्रामी प्रर्दशनपछि माइली साइरसले खोलाइन् आकर्षक बाहुको रहस्य: यहाँ किनमेल गर्नुहोस्",
       "summary_ne": "हामीमध्ये धेरैजसो नयाँ वर्षको लागि फिटनेस लक्ष्यहरू बनाइरहेका बेला, माइली साइरसले हामीलाई उनको एक मनपर्ने कसरतको बारेमा बताइरहेकी छिन्।"
-    },
-    {
-      "id": "341e4d5bb10236183d6687d7022b0ab82c2542793d3f1203b074ff6a77b575b6",
-      "created_at": "2026-12-31T05:05:33.064944+00:00",
-      "category": "entertainment",
-      "headline": "Peter Walker, Marlboro Man and Actor, Dies at 99",
-      "summary": "Peter Walker, known as the Marlboro Man and for his roles in film, television, and Broadway, has died at the age of 99. His career included appearances on 'Father Knows Best,' 'Valerie,' and 'Somerset.'",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/peter-walker-dead-marlboro-man-broadway-twilight-zone-1236787665/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=341e4d5bb10236183d6687d7022b0ab82c2542793d3f1203b074ff6a77b575b6",
-      "headline_ne": "मार्लबोरो म्यान र अभिनेता पिटर वाकरको ९९ वर्षको उमेरमा निधन",
-      "summary_ne": "चलचित्र, टेलिभिजन र ब्रोडवेमा अभिनय गरेका तथा मार्लबोरो म्यानका रूपमा चिनिने पिटर वाकरको ९९ वर्षको उमेरमा निधन भएको छ। उनको अभिनय यात्रामा 'फादर नोज बेस्ट', 'भ्यालेरी' र 'सोमरसेट' जस्ता कार्यक्रमहरू समावेश थिए।",
-      "source_title": "Peter Walker, Marlboro Man and Actor in Film, Television and Broadway, Dies at 99",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T05:05:33.064944+00:00"
     }
   ]
 }

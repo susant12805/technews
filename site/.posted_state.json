@@ -1,9 +1,5 @@
 {
   "seen": [
-    "362e10b0fb61c1b1fde5fd7ac69dddcf0783587778e67f9e83e7d5e5606c1955",
-    "80bbcc4976ff72baa34c11197c73f10f94792a116ea8c28eeade7dbbc666b394",
-    "82bc624518aa2416c7f7235af6914d5a37925235032ac58a803a81b7754712b6",
-    "cd42fbedba097cdbd0cd7051e6213dbb0c659f82c03cd92736ed6e4b94e49191",
     "84e4bf662eb99d4d852152524f211eb82fe9222c0bd978b2639cd0a46833ace2",
     "156b64e757400e9ce6a929474198389ff6ba14b908ec29c0fb548e01563e8739",
     "baa02c293b43036f509e7819f6b6437e8e52c2e4c5bbc652eef126b78c63f8ff",
@@ -4999,10 +4995,13 @@
     "6b7faf2fa3d671c0e0c6d1895c644404c02942916072cdf0bdcbae873efce9ee",
     "43db916e285f4f0896c389e0d345b931ce09c7552487a056bfd7b1eead5b67e8",
     "cb3d52f326891a43a6d5b4038078d473e0c3f34b0c7c91c2e47d6eb0b3d28192",
-    "496355bf802e7c329c7665cee8c05221d1534a0e2f488d5b69fc98e84d23cc8d"
+    "496355bf802e7c329c7665cee8c05221d1534a0e2f488d5b69fc98e84d23cc8d",
+    "4d7a162c8dec8876c44a6b3a240c75a457e05049ed307d25902f16ed528b52bf",
+    "21b288a58f8b7281d48182e7938cc3585097389f5b7b2ffc7ea7af51f8a49179",
+    "8154472fbf0ef58765d5317d29093ec35c1c16a916dc2861361ae884591dd800",
+    "889e65f49a10f5c2a06d7e3f5dadcc8f15fd09826a222f8241d6a7bda50e82b7"
   ],
   "titles": [
-    "Diddy’s Prison Release Date Moves Up to First Week of 2028",
     "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
     "Farmers encouraged to sell paddy by getting good support price",
     "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More",
@@ -5301,7 +5300,8 @@
     "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
     "Prime Minister’s Office unveils details of government’s two-week progress",
     "European Film & TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right",
-    "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73"
+    "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
+    "Tell HN: You can't ever change your Anthropic email"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,13 +5309,13 @@
       "entertainment": 15,
       "nepal": 15,
       "music": 15,
-      "tech": 5,
+      "tech": 6,
       "science": 4,
       "business": 2
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 141
+    "calls": 142
   }
 }

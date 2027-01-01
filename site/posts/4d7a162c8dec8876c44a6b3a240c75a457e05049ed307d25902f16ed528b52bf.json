@@ -1,0 +1,17 @@
+{
+  "id": "4d7a162c8dec8876c44a6b3a240c75a457e05049ed307d25902f16ed528b52bf",
+  "created_at": "2027-01-01T16:00:39.230183+00:00",
+  "category": "tech",
+  "headline": "Anthropic users cannot change their personal account email addresses",
+  "summary": "A Hacker News user discovered that personal Anthropic accounts cannot change their associated email addresses due to system design. Users who lose access to their email must delete their account, create a new one, and re-import data.",
+  "source_name": "Hacker News: Front Page",
+  "source_url": "https://news.ycombinator.com/item?id=51145835",
+  "image": null,
+  "post_url": "https://tech.susantgyawali.com.np/?slug=4d7a162c8dec8876c44a6b3a240c75a457e05049ed307d25902f16ed528b52bf",
+  "headline_ne": "एन्थ्रोपिक प्रयोगकर्ताहरूले आफ्नो व्यक्तिगत खाताको इमेल ठेगाना परिवर्तन गर्न सक्दैनन्",
+  "summary_ne": "सिस्टमको डिजाइनका कारण व्यक्तिगत एन्थ्रोपिक खाताहरूसँग जोडिएको इमेल ठेगाना परिवर्तन गर्न नमिल्ने एक ह्याकर न्युज प्रयोगकर्ताले पत्ता लगाएका छन्। इमेलमा पहुँच गुमाउने प्रयोगकर्ताहरूले खाता हटाएर नयाँ बनाउनुपर्ने र डाटा पुन: आयात गर्नुपर्ने हुन्छ।",
+  "source_title": "Tell HN: You can't ever change your Anthropic email",
+  "trend": 3,
+  "hot": true,
+  "hot_since": "2027-01-01T16:00:39.230183+00:00"
+}
