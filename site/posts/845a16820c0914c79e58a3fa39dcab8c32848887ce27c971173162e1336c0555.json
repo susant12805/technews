@@ -11,5 +11,7 @@
   "source_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
   "trend": 3,
   "hot": true,
-  "hot_since": "2027-01-01T09:50:31.542925+00:00"
+  "hot_since": "2027-01-01T09:50:31.542925+00:00",
+  "headline_ne": "एनालाइटिक्स अफ गर्दा पनि कोडेक्स डेक्सटपले कच्चा गिट डिफ्स एनालाइटिक्समा पठाउने गरेको खुलासा",
+  "summary_ne": "https://github.com/openai/codex/issues/71902 र https://news.ycombinator.com/item?id=51143884"
 }
