@@ -1,6 +1,21 @@
 {
-  "updated": "2027-01-01T16:25:26.582505+00:00",
+  "updated": "2027-01-01T17:00:40.706859+00:00",
   "posts": [
+    {
+      "id": "305f5cdf70e89d4140c085c25cde61fae6577828096032b341e636ac3283e4dc",
+      "created_at": "2027-01-01T17:00:40.706859+00:00",
+      "category": "gaming",
+      "headline": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+      "summary": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/public-domain-list-2027/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/dracula_-prince-of-darkness-1966-original-trailer-hd-1080p-2-10-screenshot.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=305f5cdf70e89d4140c085c25cde61fae6577828096032b341e636ac3283e4dc",
+      "source_title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T17:00:40.706859+00:00"
+    },
     {
       "id": "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
       "created_at": "2027-01-01T16:25:26.582505+00:00",
@@ -1078,8 +1093,9 @@
       "headline_ne": "च्यापेल रोआन्ले आफ्नो दोस्रो एल्बमको ८० प्रतिशत काम पूरा भएको बताइन्",
       "summary_ne": "गायिका च्यापेल रोआन्ले आफूले लेखकको अवरोधलाई पार गरेको र आफ्नो दोस्रो एल्बमको ८० प्रतिशत काम लेखिसकिएको बताएकी छिन्। कठिन समयपछि फेरि खुसी हुन थालेकाले रमाइलो गीतहरू बनाउन धेरै सजिलो भएको उनले उल्लेख गरिन्।",
       "source_title": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T17:00:36.694069+00:00"
     },
     {
       "id": "bc20ec7426f2a9afc725d78dcb4e67ad648879edf61b6fa9cc5109422885e3e8",
@@ -2444,22 +2460,6 @@
       "headline_ne": "퀸즈 도메인 २ नबन्ने, तर विकासकर्ताहरूले सोही ब्रह्माण्डमा 'रेसिडेन्ट इभिल' जस्तो खेल बनाउन चाहेको बताए",
       "summary_ne": "कोटाकुमा पूरा समाचार पढ्नुहोस्।",
       "hot_since": "2026-12-31T07:00:37.298037+00:00"
-    },
-    {
-      "id": "00c49af0e1fd73b85549e834999cd0d00989282422aff02088ed1fc0af7b7b87",
-      "created_at": "2026-12-31T05:05:33.071627+00:00",
-      "category": "nepal",
-      "headline": "North Korea’s Kim Jong Un vows to expand nuclear arsenal",
-      "summary": "PYONGYANG: North Korean leader Kim Jong Un has vowed to further expand the country’s nuclear arsenal and permanently cement its status as a nuclear weapons state, citing US military actions against sovereign countries, including Cuba, as evidence of the need to strengthen…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/31/581631/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2020/04/Kim_Jong_Un_Reuters.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=00c49af0e1fd73b85549e834999cd0d00989282422aff02088ed1fc0af7b7b87",
-      "source_title": "North Korea’s Kim Jong Un vows to expand nuclear arsenal",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "उत्तर कोरियाली नेता किम जोंग उनद्वारा आणविक शस्त्रागार विस्तार गर्ने प्रतिबद्धता",
-      "summary_ne": "प्योङयाङ: उत्तर कोरियाली नेता किम जोंग उनले क्युबालगायत सार्वभौम देशहरूविरुद्ध अमेरिकी सैन्य कारबाहीलाई आफ्नो देशको रक्षा बल सुदृढ गर्नुपर्ने प्रमाणको रूपमा औंल्याउँदै देशको आणविक शस्त्रागारलाई थप विस्तार गर्ने र आणविक हतियार सम्पन्न राष्ट्रको रूपमा आफ्नो स्थितिलाई स्थायी रूपमा बलियो बनाउने प्रतिबद्धता व्यक्त गरेका छन्।"
     }
   ]
 }
