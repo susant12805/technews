@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T20:40:28.060758+00:00",
+  "updated": "2027-01-01T20:55:50.029100+00:00",
   "posts": [
+    {
+      "id": "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
+      "created_at": "2027-01-01T20:55:50.029100+00:00",
+      "category": "tech",
+      "headline": "Show HN faces new challenges and frustrations in the AI era",
+      "summary": "An analysis explores the changing dynamics and frustrations experienced by creators sharing their projects on Show HN during the AI era. The discussion highlights the impact of artificial intelligence on community feedback and project visibility.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://timjansen.id/p/feed/post/21",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
+      "headline_ne": "एआई युगमा सो एचएनले नयाँ चुनौती र असन्तुष्टिहरूको सामना गर्दै",
+      "summary_ne": "एआई युगमा सो एचएन (Show HN) मा आफ्ना प्रोजेक्टहरू साझा गर्ने सिर्जनाकर्ताहरूले अनुभव गरेका परिवर्तनशील गतिशीलता र असन्तुष्टिहरूको विश्लेषण गरिएको छ। यस छलफलले समुदायको प्रतिक्रिया र प्रोजेक्टको दृश्यतामा कृत्रिम बौद्धिकताको प्रभावलाई उजागर गरेको छ।",
+      "source_title": "The frustrations of Show HN in the AI age",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T20:55:50.029100+00:00"
+    },
     {
       "id": "fec40bfe119579348092f3e0c7e17645445606a40bd80a76422f9364af872344",
       "created_at": "2027-01-01T20:40:28.060758+00:00",
@@ -2445,23 +2462,6 @@
       "hot": false,
       "headline_ne": "शुरुदेखि अन्त्यसम्मै पढेर नछोडी नहुने १० फेन्टासी पुस्तकहरू",
       "summary_ne": "ब्रान्डन स्यान्डरसनको 'मिस्टबोर्न' र म्याट डिनिम्यानको 'डन्जन क्रलर कार्ल' त्यस्ता फेन्टासी पुस्तकहरू हुन्, जसलाई तपाईले एकपटक हातमा लिएपछि तल राख्नै सक्नुहुन्न।"
-    },
-    {
-      "id": "ec979d25bf1273e5a57fe69bc7115129622414a4e75b40541dd3da956c701635",
-      "created_at": "2026-12-31T10:25:24.298944+00:00",
-      "category": "tech",
-      "headline": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "summary": "A new analysis highlights how the collection of metadata by WhatsApp undermines its end-to-end encryption. The report points out privacy risks associated with the data being gathered.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "image": "https://symbolic.software/og/post_hu_bdea773d9dde08fb.png",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ec979d25bf1273e5a57fe69bc7115129622414a4e75b40541dd3da956c701635",
-      "headline_ne": "हवाट्सएपको मेटाडाटा सङ्कलनले इन्ड-ट्यु-इन्ड इन्क्रिप्सनलाई कमजोर बनाउँछ",
-      "summary_ne": "एक नयाँ विश्लेषणले हवाट्सएपद्वारा गरिने मेटाडाटाको सङ्कलनले यसको इन्ड-ट्यु-इन्ड इन्क्रिप्सनलाई कसरी कमजोर बनाउँछ भन्ने कुरा प्रकाश पारेको छ। प्रतिवेदनले सङ्कलन भइरहेको डाटासँग सम्बन्धित गोपनीयताका जोखिमहरूतर्फ औंल्याएको छ।",
-      "source_title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T10:25:24.298944+00:00"
     }
   ]
 }

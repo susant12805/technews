@@ -1,6 +1,5 @@
 {
   "seen": [
-    "906235db29f4b3d22049d3e7ac2efe89a0429dd7dbc57a25331b77bae72f2c51",
     "dce2dfad3c075fd9a0d30c8c3f799b610c31fc1d1471a2d4d27ac86101a1462e",
     "84bd4150fa3b8e28588a82604b7937a9090f88ead09939d11f9299fa00d05c14",
     "6339ef9e4c9341e4765e8c44f1a7da91ceecfda0572c5d37f7bf40facd4ad0fc",
@@ -4999,10 +4998,10 @@
     "a009a557eb0919383d8a30f8b2fa2d02b01b46be9385b018ade64cc6ef63b33e",
     "c3e9819617e076ed32f96ebfdfd6f722fc577b6cf9e960812a848c593ad011fc",
     "fec40bfe119579348092f3e0c7e17645445606a40bd80a76422f9364af872344",
-    "9e36ff274fe7825627a0b51cc821813db53b8332f4657f54ded2a5ac6720ac0d"
+    "9e36ff274fe7825627a0b51cc821813db53b8332f4657f54ded2a5ac6720ac0d",
+    "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624"
   ],
   "titles": [
-    "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
     "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software",
     "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
@@ -5301,7 +5300,8 @@
     "Ask HN: What career will you switch to when AI replaces developers?",
     "Netflix’s New Releases Coming in January 2027",
     "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
-    "2027: The year of municipalities"
+    "2027: The year of municipalities",
+    "The frustrations of Show HN in the AI age"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 19,
       "nepal": 19,
       "music": 19,
-      "tech": 12,
+      "tech": 13,
       "science": 6,
       "business": 2,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 182
+    "calls": 183
   }
 }
