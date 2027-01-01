@@ -1,9 +1,5 @@
 {
   "seen": [
-    "4bb10b91d649b5c276d04b9adbfca71f5635f755c95f834effbff4a0559c0782",
-    "7591b83434588bd92213a53ce2d142736112f674ea7d22943fa2668ed791580b",
-    "76d06fa76fec3c6df6a1bd1b8dc3c2358c4c739ae8aa9016d417a5d66831b5f3",
-    "78269def7a045b01850cd866e2b4c338d64d244ce121d3118273fd4930dfc81e",
     "0346d22e01bced7c5bd093d08bef306c1729ad49cb5ca76bcc4a4eb68e232543",
     "beef818b234b4d6ae321e922aaea8776decf848caf56094670101c18f5341921",
     "c1aa953965fec142c08e148d996cde235fca4fb05e9c08db27e3ecceac40dc29",
@@ -4999,12 +4995,13 @@
     "9fd5c130fa263036ca6bbe550b54612d81f9540aebc299b5c703f70c11462bb9",
     "fb3776cef9f2aa550de6bb4b20ce1236bda6d3131971f740d6191b9a68f371b6",
     "9cbd923803d6a33a16ccfeff93070aa974c8600ff1cb40c9a2ec9a1a0df8a336",
-    "28d4f3d9b294b4ecb8c4ce9d17d50df6512d9ab5531daa7cd87dd92b755bcefe"
+    "28d4f3d9b294b4ecb8c4ce9d17d50df6512d9ab5531daa7cd87dd92b755bcefe",
+    "b7c7ef1c4427efcfc26f6cdb73ec94943c9cca9ea84f0250d907201f399263e6",
+    "d390e113a18889ae9a7ae0fdfd53bc7eaf18c3f703d46b766015a0b52e196c63",
+    "2884fd76efba5cd7b8ca7a4d319043a7e744b11f97cd1c054ab6ebc8527544c6",
+    "d19e269d59fe8c3f3105f12857c8c78e23a4425d7f6cea9adfb3a1bd82516873"
   ],
   "titles": [
-    "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
-    "US defends Cuba strike amid condemnation from China and Russia at UN",
-    "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
     "Google says cutting-edge AI code stolen in Christmas hack",
     "India's biggest corporate feuds that went public in 2026",
     "Tamu Lhosar being celebrated today",
@@ -5301,15 +5298,18 @@
     "SpaceX takes ownership of all inputs to Grok",
     "TV Premiere Dates 2027: The Complete Guide",
     "Inam Sapkota sent to judicial custody, two granted bail",
-    "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler"
+    "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler",
+    "Newer Claude seems more willing to implement user tracking",
+    "Every Free Game on Steam Right Now (Jan. 1-7)",
+    "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 13,
+      "gaming": 15,
       "entertainment": 20,
       "nepal": 20,
       "music": 20,
-      "tech": 15,
+      "tech": 16,
       "science": 6,
       "business": 2,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 191
+    "calls": 192
   }
 }
