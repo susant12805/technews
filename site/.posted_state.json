@@ -1,9 +1,5 @@
 {
   "seen": [
-    "e22aeb20866daf72d75a4929cd3a363b3c23edc4f094e2ce7f5216d54328a0ee",
-    "80181a6147b8f1270cab672ed077ab4b8aaa0fc881afb6ab601e40a442660c0a",
-    "4c1706b5e9bfc1f6331e693a231cf670cea84b538e71c364310d1d13c79b6503",
-    "6eeefd6a00e47fa5146923bca28331511153c77544d93feeddebba0febe1a813",
     "4bb10b91d649b5c276d04b9adbfca71f5635f755c95f834effbff4a0559c0782",
     "7591b83434588bd92213a53ce2d142736112f674ea7d22943fa2668ed791580b",
     "76d06fa76fec3c6df6a1bd1b8dc3c2358c4c739ae8aa9016d417a5d66831b5f3",
@@ -4999,12 +4995,13 @@
     "a96bccb46a8cb911abdc88cb6e08ab1fa1aff0893dbc13a3fd88a957ac62d07a",
     "b51d4c040bbc3c0d09250b3e4062821a759162d112967b09adc4712ceeca897c",
     "832073b3621029b978be2106583339cb4e5f390b57a978f409d445d63a554bd1",
-    "80a5a0d7447dfba4616ea57d19e6c003ffd8d6fd27849e7b4e99be029ab69af9"
+    "80a5a0d7447dfba4616ea57d19e6c003ffd8d6fd27849e7b4e99be029ab69af9",
+    "9fd5c130fa263036ca6bbe550b54612d81f9540aebc299b5c703f70c11462bb9",
+    "fb3776cef9f2aa550de6bb4b20ce1236bda6d3131971f740d6191b9a68f371b6",
+    "9cbd923803d6a33a16ccfeff93070aa974c8600ff1cb40c9a2ec9a1a0df8a336",
+    "28d4f3d9b294b4ecb8c4ce9d17d50df6512d9ab5531daa7cd87dd92b755bcefe"
   ],
   "titles": [
-    "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
-    "US Embassy issues demonstration alert as protests loom in Kathmandu",
-    "Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist",
     "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
     "US defends Cuba strike amid condemnation from China and Russia at UN",
     "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
@@ -5301,14 +5298,17 @@
     "2027: The year of municipalities",
     "The frustrations of Show HN in the AI age",
     "Plaud says a hacker may have accessed your private recordings and conversations",
-    "SpaceX takes ownership of all inputs to Grok"
+    "SpaceX takes ownership of all inputs to Grok",
+    "TV Premiere Dates 2027: The Complete Guide",
+    "Inam Sapkota sent to judicial custody, two granted bail",
+    "London’s New Year’s Eve Show Pays Tribute to Dolly Parton, Bonnie Tyler"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 13,
-      "entertainment": 19,
-      "nepal": 19,
-      "music": 19,
+      "entertainment": 20,
+      "nepal": 20,
+      "music": 20,
       "tech": 15,
       "science": 6,
       "business": 2,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 190
+    "calls": 191
   }
 }
