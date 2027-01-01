@@ -1,7 +1,5 @@
 {
   "seen": [
-    "eb26914fd5ba4bafcaf92674fb0728fb6521d12e9d974960b625ac97b4e10925",
-    "f5212ac4c47e7b8b34dd5430a9f33f5245a4f37bf33170713269c636a8e6e435",
     "ef04ca34f15957afccc309d74a976f006088d9314b1a9e4dc3887d606bf02a45",
     "6eb88b02a201cd9c67762a84b8176de02642da3e03cb667e1748b1e14308721e",
     "3dc512f6ed40f90206f521d0beedf3cf6cf7b557a7be4d4d56922a9282e0b0d2",
@@ -4999,10 +4997,11 @@
     "1f5bec269e65c0fc6f3587acbbeb8bbddd01c6cc5aa1936f711a7e6911cb8876",
     "442b81b634417f3256fc3b6f6769056ecbff28bb690a940861e6d39e34ed4d90",
     "11c72b24d4063b2e4741c40ca8af4cf1076f77fd89508ffdb9e915957cfc7cf1",
-    "3b0991e1f2548a3cf82d1736680c62b0fe32e78685ef324f309163a88e1a7780"
+    "3b0991e1f2548a3cf82d1736680c62b0fe32e78685ef324f309163a88e1a7780",
+    "059862907a51dd629b6af5e2504373fbf9eb1d2a72e545095fe00ba8ad445350",
+    "0dc90b3e92a098915206c0ec22b9b1900213d822c46597576bb15cd9e1d1ce70"
   ],
   "titles": [
-    "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
     "Central Zoo to become a national benchmark: Minister Chaudhary",
     "Travis Barker Wishes Daughter Alabama a Happy 21st Bday: ‘I’m So Lucky I Get to Be Your Dad’",
     "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
@@ -5301,11 +5300,12 @@
     "How to Join the Vindictus: Defying Fate Open Beta Test",
     "Nagdhunga-Piplamod road to remain closed for four days",
     "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
-    "Otto Benson Drops New Batch of Pocket Loops"
+    "Otto Benson Drops New Batch of Pocket Loops",
+    "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 11,
+      "gaming": 12,
       "entertainment": 14,
       "nepal": 14,
       "music": 14,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 133
+    "calls": 134
   }
 }

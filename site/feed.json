@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T14:40:50.689267+00:00",
+  "updated": "2027-01-01T15:00:41.398878+00:00",
   "posts": [
+    {
+      "id": "0dc90b3e92a098915206c0ec22b9b1900213d822c46597576bb15cd9e1d1ce70",
+      "created_at": "2027-01-01T15:00:41.398878+00:00",
+      "category": "gaming",
+      "headline": "Adam Wingard's Sci-Fi Thriller Streaming on HBO Max",
+      "summary": "Director Adam Wingard's most recent horror-thriller may still find its footing.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/onslaught-4.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0dc90b3e92a098915206c0ec22b9b1900213d822c46597576bb15cd9e1d1ce70",
+      "source_title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "11c72b24d4063b2e4741c40ca8af4cf1076f77fd89508ffdb9e915957cfc7cf1",
       "created_at": "2027-01-01T14:40:50.689267+00:00",
@@ -2439,22 +2453,6 @@
       "hot": false,
       "headline_ne": "सुनसरीमा शङ्कास्पद ब्राउन सुगरसहित एक पुरुष पक्राउ",
       "summary_ne": "सुनसरी: प्रहरीले सुनसरी जिल्लाबाट लागूऔषध ब्राउन सुगरजस्तो देखिने शङ्कास्पद पदार्थसहित एक पुरुषलाई पक्राउ गरेको छ। पक्राउ पर्नेमा बराहक्षेत्र नगरपालिका–१ का २९ वर्षीय राजेश गदाल रहेका छन्। इलाका प्रहरी कार्यालयको टोलीले..."
-    },
-    {
-      "id": "e28d472a9a1c6ae0ea6d1565c198d603e30dc57f1f7e4d99c1f97c7c1785fca6",
-      "created_at": "2026-12-31T03:51:47.236314+00:00",
-      "category": "music",
-      "headline": "The Who Are Working on a New Album",
-      "summary": "Pete Townshend reveals the band has signed a record deal for a new project due out in spring 2027. The Who Are Working on a New Album Alex Young",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/the-who-new-album/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/The-Who.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e28d472a9a1c6ae0ea6d1565c198d603e30dc57f1f7e4d99c1f97c7c1785fca6",
-      "source_title": "The Who Are Working on a New Album",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "द हू नयाँ एल्बममा काम गर्दै",
-      "summary_ne": "पीट टाउनसेण्डले ब्याण्डले सन् २०२७ को वसन्त ऋतुमा रिलिज हुने नयाँ प्रोजेक्टका लागि रेकर्ड सम्झौता गरेको खुलासा गरेका छन्। द हू नयाँ एल्बममा काम गर्दैछन् - एलेक्स योङ"
     }
   ]
 }
