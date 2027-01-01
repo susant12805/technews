@@ -1,11 +1,5 @@
 {
   "seen": [
-    "3c37f5bacf1697b358c7c3e66b9109cd40ba3c9c330380529ab10c7f17dc03af",
-    "49f59cf45b79c94943e21fbb02c863bbbfeccac61847f981789c456cdb31cf9b",
-    "7873299b65719dc75c96ecf3bf80623eb8947abb54294ff9c2792914bfc5802f",
-    "1cb960e432a61ebb9324c05dd287a964f9c99737ade04ac39c0780752fed81a4",
-    "4585ec5ff7b7e2383ec9e7a8750f8d7a01ed33d5877aa353179c86673f38e81f",
-    "3b41e40d17cc1ed66ea01b249810d3dad008b7859a27a9ee2230c61a4777b15f",
     "192a90b79cec51bf09b286da73925a3ab691557936f543a94d6a67a696849eb5",
     "913329c644ea2ead3a0a7eb318d3973f033c921612247a292730faa62d4ea452",
     "a9c456a3b56e835a632bb5a5c3ae9094b50d83dfc0b918125aa362df7d9135fa",
@@ -4999,13 +4993,15 @@
     "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
     "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
     "b0892b93f86da777318d84fe8afa705837795017e2fda0c69f4d5df3e95792c9",
-    "305f5cdf70e89d4140c085c25cde61fae6577828096032b341e636ac3283e4dc"
+    "305f5cdf70e89d4140c085c25cde61fae6577828096032b341e636ac3283e4dc",
+    "caba067faa3569d5b621ec6d5ee49c1460bafc10979206b51c6fe69d6cf5535a",
+    "21f3d23eb9ff988e4e5bfa79e2caa04564f66fdebe3a8e0e37e2b79b5e813157",
+    "1dcc55cbc0498f58084f25b4e2bba29ee243a1b18dc9a15b466b9876ba0d4ec7",
+    "4f8e4f7bf4bd086e6e53a4ff753427b8faf828ed762297fd520d1b47f319748b",
+    "84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210",
+    "5ec7ce393d658d776861041a72ac5a8d5d87807ad9a7d978f58fb3fd77f2237b"
   ],
   "titles": [
-    "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More",
-    "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-    "Barry Cutler, the Parrot Man on ‘Days of Our Lives,’ Dies at 79",
-    "Warhammer 40K RPG Dark Heresy Gets A Month-Long Delay And Fans Are Relieved",
     "Opposition protests government’s move to end special session before proposals are discussed",
     "Soulja Boy Arrested on Felony Drug Charges in Georgia",
     "RFK Jr. may have exacerbated partisan polarization on antidepressants",
@@ -5301,21 +5297,25 @@
     "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
     "Tell HN: You can't ever change your Anthropic email",
     "Meet the NSA's top secret hidden figures: the Queens of Code",
-    "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027"
+    "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+    "The Great Authors We’ve Lost to Social Media",
+    "Fifteen bodies to be exhumed in Chitwan",
+    "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 13,
-      "entertainment": 15,
-      "nepal": 15,
-      "music": 15,
-      "tech": 6,
+      "entertainment": 16,
+      "nepal": 16,
+      "music": 16,
+      "tech": 7,
       "science": 5,
       "business": 2
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 150
+    "calls": 151
   }
 }
