@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=c0a3e7d017ce4e56e9b443df096a1142c5ad27d5d62bb40363eac9be788776b5",
       "source_title": "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "लाना डेल रेले नयाँ एकल गीत 'युभ गट अ फ्रेन्ड' र यो उनको 'सबैभन्दा मनपर्ने' हुनुको कारण खुलाइन्",
+      "summary_ne": "स्टोभको सहवर्ती एल्बमको शीर्षक गीत जनवरी १४ मा आउनेछ।"
     },
     {
       "id": "ca85aca194ded8442c68691bc604a32ece1b3a5bc76cafdd4f4f7109c2b124b2",
@@ -42,8 +44,9 @@
       "headline_ne": "पोखराको फेवातालमा डुबेर एक चिनियाँ नागरिकको मृत्यु",
       "summary_ne": "पोखराको फेवातालमा डुबेर २८ वर्षीय एक चिनियाँ नागरिकको मृत्यु भएको छ। घटनामा अर्का एक चिनियाँ पर्यटकलाई भने जीवितै उद्धार गरिएको छ।",
       "source_title": "Chinese national dies after drowning in Fewa Lake",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2027-01-01T06:20:26.806155+00:00"
     },
     {
       "id": "18b40f50a98ea440b8557898dad86af4a90c10366c5fa33979ea3176e9b0b587",
