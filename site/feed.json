@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T17:15:29.677700+00:00",
+  "updated": "2027-01-01T18:00:40.352573+00:00",
   "posts": [
+    {
+      "id": "e6b9c48d9144cf0445aeff1f6d683de165aa348edd8d3ed620f7b00391126e4d",
+      "created_at": "2027-01-01T18:00:40.352573+00:00",
+      "category": "ai",
+      "headline": "How to reclaim control of your social media feed",
+      "summary": "Users who are tired of their social media feeds but not ready to quit entirely can take steps to regain control. These actions allow people to make their feeds work for them again.",
+      "source_name": "AI News & Artificial Intelligence | TechCrunch",
+      "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e6b9c48d9144cf0445aeff1f6d683de165aa348edd8d3ed620f7b00391126e4d",
+      "headline_ne": "आफ्नो सामाजिक सञ्जाल फिडलाई पुनः नियन्त्रणमा कसरी लिने",
+      "summary_ne": "आफ्नो सामाजिक सञ्जाल फिडबाट थकित भएका तर पूर्ण रूपमा छाड्न तयार नभएका प्रयोगकर्ताहरूले नियन्त्रण पुनप्राप्त गर्न कदम चाल्न सक्छन्। यी उपायहरूले मानिसहरूलाई आफ्नो फिडलाई फेरि आफ्नै तरिकाले काम गराउन मद्दत गर्दछ।",
+      "source_title": "How to regain control of your feed if you’re sticking with social media",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "718b10187c81967eadbd68735b88338d9dcb6c463f81f798bc2f894b4e9b3b38",
       "created_at": "2027-01-01T17:15:29.677700+00:00",
@@ -2446,22 +2462,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-31T07:25:34.462103+00:00"
-    },
-    {
-      "id": "cc71038beedccebc2a291b4edc7f72bd3bcc47644f45ff5dad7b60546dc4c3a1",
-      "created_at": "2026-12-31T06:15:28.102399+00:00",
-      "category": "music",
-      "headline": "Shihad Saluted With New Zealand’s Order of Merit",
-      "summary": "“To be recognized by our own country, and to receive it together, means more than we can easily put into words,\" reads a statement from the band.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=cc71038beedccebc2a291b4edc7f72bd3bcc47644f45ff5dad7b60546dc4c3a1",
-      "source_title": "Shihad Saluted With New Zealand’s Order of Merit",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "शिख्ड न्युजिल्यान्डको 'अर्डर अफ मेरिट' बाट सम्मानित",
-      "summary_ne": "ब्यान्डले जारी गरेको विज्ञप्तिमा भनिएको छ, 'आफ्नै देशबाट सम्मानित हुनु र सँगै यो पुरस्कार पाउनु भनेको शब्दमा व्यक्त गर्न नसकिनेसम्मको ठूलो कुरा हो।'"
     }
   ]
 }

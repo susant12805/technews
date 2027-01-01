@@ -1,7 +1,5 @@
 {
   "seen": [
-    "913329c644ea2ead3a0a7eb318d3973f033c921612247a292730faa62d4ea452",
-    "a9c456a3b56e835a632bb5a5c3ae9094b50d83dfc0b918125aa362df7d9135fa",
     "1a0ecd6653cf4963553b1245a1f2eb657c1249b998e2be06d31e90ab8b3b94e6",
     "9bdee9af7fa3eb535b4cb758dbddd8a0352f31aec72c1c65a0c9333c0f6e3c87",
     "6fe721788eb9113fc1cee33eccbe64a36091c4172831be9accb89847d32c34d6",
@@ -4999,10 +4997,11 @@
     "4f8e4f7bf4bd086e6e53a4ff753427b8faf828ed762297fd520d1b47f319748b",
     "84992e71ae9fb1443ab546729297dc653b2d94e607aebc76d54cb3f338c72210",
     "5ec7ce393d658d776861041a72ac5a8d5d87807ad9a7d978f58fb3fd77f2237b",
-    "718b10187c81967eadbd68735b88338d9dcb6c463f81f798bc2f894b4e9b3b38"
+    "718b10187c81967eadbd68735b88338d9dcb6c463f81f798bc2f894b4e9b3b38",
+    "e6b9c48d9144cf0445aeff1f6d683de165aa348edd8d3ed620f7b00391126e4d",
+    "fe31985628bb2e6688f3b6eaa3bb4007024d3126860b3132cf4b7362ba20b987"
   ],
   "titles": [
-    "Soulja Boy Arrested on Felony Drug Charges in Georgia",
     "RFK Jr. may have exacerbated partisan polarization on antidepressants",
     "XPeng CEO says humanoid robots could become more profitable than its cars",
     "NASA Awards Program Analysis, Support Services Contract",
@@ -5301,7 +5300,8 @@
     "Fifteen bodies to be exhumed in Chitwan",
     "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
     "Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’",
-    "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)"
+    "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+    "How to regain control of your feed if you’re sticking with social media"
   ],
   "daily": {
     "2027-01-01": {
@@ -5311,11 +5311,12 @@
       "music": 16,
       "tech": 8,
       "science": 5,
-      "business": 2
+      "business": 2,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 158
+    "calls": 159
   }
 }
