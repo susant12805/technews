@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T02:40:26.999661+00:00",
+  "updated": "2027-01-01T03:10:28.251188+00:00",
   "posts": [
+    {
+      "id": "dfdce0165ba5a48d1566ce94ff382474c4a4448bdafccb732d6304de037da671",
+      "created_at": "2027-01-01T03:10:28.251188+00:00",
+      "category": "science",
+      "headline": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "summary": "A On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science…",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa/",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=dfdce0165ba5a48d1566ce94ff382474c4a4448bdafccb732d6304de037da671",
+      "source_title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8444f0a9710912949d95138a4c241227b8334a5c4a10c6e222bc404dffb8e4b2",
       "created_at": "2027-01-01T02:40:26.999661+00:00",
@@ -2445,22 +2459,6 @@
       "hot_since": "2026-12-30T17:05:47.841567+00:00",
       "headline_ne": "सन् २०२६ का सर्वाधिक कमाउने २५० चलचित्रमा महिला निर्देशकको हिस्सा १२ प्रतिशत मात्र, २०२२ को तुलनामा ६ प्रतिशतले घट्यो",
       "summary_ne": "स्याडिएगो स्टेट युनिभर्सिटीस्थित सेन्टर फर द स्टडी अफ वुमन इन टेलिभिजन एन्ड फिल्मको प्रतिवेदन अनुसार सन् २०२६ का सर्वाधिक कमाउने २५० घरेलु चलचित्रमा निर्देशन गर्ने महिलाहरूको हिस्सा मात्र १२ प्रतिशत रहेको छ। यो आँकडा २०२५ मा १३ प्रतिशत र २०२२ मा १८ प्रतिशत थियो।"
-    },
-    {
-      "id": "8e2978aa97799b49a83a855a61b778f0c4e48a403603ae9a2089633c6899a7eb",
-      "created_at": "2026-12-30T16:55:30.489606+00:00",
-      "category": "music",
-      "headline": "Bruno Mars' 'I Just Might' Breaks Hot R&B Songs Record",
-      "summary": "Bruno Mars' single \"I Just Might\" has broken the record for the most weeks at No. 1 on the Hot R&B Songs chart. It passes The Weeknd's \"Blinding Lights\" to set the new mark.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/chart-beat/bruno-mars-just-might-number-1-record-hot-rb-songs-chart-1236414955/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=8e2978aa97799b49a83a855a61b778f0c4e48a403603ae9a2089633c6899a7eb",
-      "headline_ne": "ब्रुनो मार्सको 'आइ जस्ट माइट' ले हट आर एन्ड बी सङ्गीत चार्टमा रेकर्ड ब्रेक गर्‍यो",
-      "summary_ne": "ब्रुनो मार्सको एकल गीत \"आइ जस्ट माइट\" ले हट आर एन्ड बी सङ्गीत चार्टको पहिलो नम्बरमा सबैभन्दा बढी साता बिताउने रेकर्ड तोडेको छ। यो गीतले द विकेन्डको \"ब्लाइन्डिङ लाइट्स\" लाई पछि पार्दै नयाँ रेकर्ड कायम गरेको हो।",
-      "source_title": "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
