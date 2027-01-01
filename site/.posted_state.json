@@ -1,6 +1,5 @@
 {
   "seen": [
-    "e820a6c6ec78a3737a622826ef40fe4d3106d6749d4a714dcea9a7a734fab0c2",
     "a55cff2093314902c3c0e27c71048cfb2b5b87270214b29d4e0733e5fef60132",
     "07e94ad32eeeb17dcaed716d5c3738e8d708778e086eb3c215122633d6defcfc",
     "2370802904862f5374523dbb92a0dd130da449656066b65d5363a06c3b497f2e",
@@ -4999,7 +4998,8 @@
     "c6cf19176e7c882de2ed9508b1baf7ca480f3629787c5ddf763e4369faf2ad62",
     "b3e062adcfaabc208d679d588ab3edf6a0c8006d5fe31c9ccc74792ae5f9693a",
     "7d43ffea5491a182cdb666c1d31c9001fc1eb189305f559110fb054699ea0b93",
-    "d326e921d2a65562ea1a080bda982b6902a7b14c0325d29868cf42b113290f5a"
+    "d326e921d2a65562ea1a080bda982b6902a7b14c0325d29868cf42b113290f5a",
+    "3c406d4f5222e51a1f2f0bf42b5bdff96d61f3a5f243a8f7dfad9f625eb9a593"
   ],
   "titles": [
     "Hold Onto Your Buttpants, Final Fantasy Tactics: Ivalice Chronicles Is Getting New Content In 2027",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 114
+    "calls": 115
   }
 }
