@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T19:35:23.112861+00:00",
+  "updated": "2027-01-01T20:25:24.266894+00:00",
   "posts": [
+    {
+      "id": "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604",
+      "created_at": "2027-01-01T20:25:24.266894+00:00",
+      "category": "tech",
+      "headline": "Hacker News Discussion Asks Developers About Future Career Shifts",
+      "summary": "A discussion on Hacker News asks software developers what alternative careers they plan to pursue when artificial intelligence replaces development roles. The thread follows similar discussions posted by the user 11 months ago.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://news.ycombinator.com/item?id=51146328",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604",
+      "headline_ne": "हकर न्यूजको छलफलले विकासकर्ताहरूलाई भविष्यको क्यारियर परिवर्तनको बारेमा सोध्छ",
+      "summary_ne": "हकर न्यूजमा आएको एक छलफलले कृत्रिम बौद्धिकताले विकास गर्ने भूमिकाहरू प्रतिस्थापन गर्दा सफ्टवेयर विकासकर्ताहरूले कुन वैकल्पिक क्यारियर पछ्याउने योजना बनाएका छन् भनेर सोधेको छ। यो धागो ११ महिनाअघि प्रयोगकर्ताले पोस्ट गरेका यस्तै छलफलहरूसँग मिल्दोजुल्दो छ।",
+      "source_title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T20:25:24.266894+00:00"
+    },
     {
       "id": "526f43594b8435b991dcb4e42eb850ff92257c1904be3b36a3191dba0729f733",
       "created_at": "2027-01-01T19:35:23.112861+00:00",
@@ -2445,22 +2462,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-31T10:10:43.831361+00:00"
-    },
-    {
-      "id": "ba553bd7f73a4cb0cd1c2c32de0eaf2114e68da3b976defac527d4e7432b2ea7",
-      "created_at": "2026-12-31T08:40:41.016919+00:00",
-      "category": "music",
-      "headline": "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
-      "summary": "Ahead of headlining the annual Rose Parade’s Grand Finale, the singer discusses the sixth anniversary of her Apple Music show and writing a new book.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ba553bd7f73a4cb0cd1c2c32de0eaf2114e68da3b976defac527d4e7432b2ea7",
-      "source_title": "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘अमेरिकन ब्वाई’ गायिका इस्टेलका लागि सबैतिर ‘रोजेस’: ‘मेरो स्वभाव सधैँ खुसी खोज्नु हो’",
-      "summary_ne": "वार्षिक रोज परेडको ग्रान्ड फिनालेमा मुख्य प्रस्तुति दिनुअघि, गायिकाले आफ्नो एप्पल म्युजिक शोको छैटौँ वार्षिकोत्सव र नयाँ पुस्तक लेखनबारे कुराकानी गरेकी छिन्।"
     }
   ]
 }

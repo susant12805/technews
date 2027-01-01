@@ -1,6 +1,5 @@
 {
   "seen": [
-    "8ad4b16c0f5a9421d49fd1ecae86a4a3afc80128e3cd33aaf991e01de8baac6f",
     "1f1359d485f186a60fad6dee81917835ff1e9cb836c142ae98a3c899655614be",
     "53ae79a69fa794e0cc0e2ce1a12120808d1b8e3675268221741fdfec34840df6",
     "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f",
@@ -4999,10 +4998,10 @@
     "8172fc6ad1bfce41046346fb840f9919b0e8bf63a5784c55fc75703135ff590c",
     "e18ce98220ad82a6c187dff4ec01ce04e1ab515305459b761d3819179ea0b2c0",
     "fe85fec0027d0c15beb4cd40f6a320fc6ba5263a6a05a69a75549323df916cc1",
-    "14bfe597532e19d76651d019209843bad5af7abd75759c9c1516e3edcc29009c"
+    "14bfe597532e19d76651d019209843bad5af7abd75759c9c1516e3edcc29009c",
+    "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604"
   ],
   "titles": [
-    "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
     "Charge sheet filed against 50 over alleged irregularities at DDC",
     "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
     "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
@@ -5301,7 +5300,8 @@
     "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
     "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
     "Record tourist arrivals prompt Nepal to launch special tourism campaigns in India and China",
-    "What if the bottleneck is software demand, not supply?"
+    "What if the bottleneck is software demand, not supply?",
+    "Ask HN: What career will you switch to when AI replaces developers?"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 18,
       "nepal": 18,
       "music": 18,
-      "tech": 11,
+      "tech": 12,
       "science": 6,
       "business": 2,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 178
+    "calls": 179
   }
 }
