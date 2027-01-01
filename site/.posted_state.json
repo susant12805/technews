@@ -1,7 +1,5 @@
 {
   "seen": [
-    "156b64e757400e9ce6a929474198389ff6ba14b908ec29c0fb548e01563e8739",
-    "baa02c293b43036f509e7819f6b6437e8e52c2e4c5bbc652eef126b78c63f8ff",
     "39d4710af136eac0d9e7ddf1169b097bcf6bc09e5d9abeb7d8ac161a33e71896",
     "8f5ffcd3de17231a2670f6d29c130d2af5e45e0c9dac0b788bb6fce022aa30ca",
     "3c37f5bacf1697b358c7c3e66b9109cd40ba3c9c330380529ab10c7f17dc03af",
@@ -4999,10 +4997,11 @@
     "21b288a58f8b7281d48182e7938cc3585097389f5b7b2ffc7ea7af51f8a49179",
     "8154472fbf0ef58765d5317d29093ec35c1c16a916dc2861361ae884591dd800",
     "889e65f49a10f5c2a06d7e3f5dadcc8f15fd09826a222f8241d6a7bda50e82b7",
-    "ba50681315d4ad83cff670e14ba0200411fa24bb7f8ba00f80a494d55eae8c85"
+    "ba50681315d4ad83cff670e14ba0200411fa24bb7f8ba00f80a494d55eae8c85",
+    "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
+    "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872"
   ],
   "titles": [
-    "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
     "Farmers encouraged to sell paddy by getting good support price",
     "The Hits With the Most Weeks at No. 1 on Billboard’s ‘Hot’ Songs Charts: ‘You Say,’ ‘Choosin’ Texas’ & More",
     "Anthropic: The Terrible, Horrible, No Good, Bad Company",
@@ -5301,7 +5300,8 @@
     "Prime Minister’s Office unveils details of government’s two-week progress",
     "European Film & TV Biz Gears Up For Key Election Year In 2027 Amid Rise Of Far-Right",
     "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73",
-    "Tell HN: You can't ever change your Anthropic email"
+    "Tell HN: You can't ever change your Anthropic email",
+    "Meet the NSA's top secret hidden figures: the Queens of Code"
   ],
   "daily": {
     "2027-01-01": {
@@ -5310,12 +5310,12 @@
       "nepal": 15,
       "music": 15,
       "tech": 6,
-      "science": 4,
+      "science": 5,
       "business": 2
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 145
+    "calls": 146
   }
 }

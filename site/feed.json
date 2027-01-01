@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T16:00:39.230183+00:00",
+  "updated": "2027-01-01T16:25:26.582505+00:00",
   "posts": [
+    {
+      "id": "8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
+      "created_at": "2027-01-01T16:25:26.582505+00:00",
+      "category": "science",
+      "headline": "New Book Highlights Women Who Worked in NSA Computing",
+      "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+      "source_name": "Science - Ars Technica",
+      "source_url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=8631616d2d3d0e84613109037bd7630f2c72c34027ff451f8dad7459c9eee872",
+      "source_title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4d7a162c8dec8876c44a6b3a240c75a457e05049ed307d25902f16ed528b52bf",
       "created_at": "2027-01-01T16:00:39.230183+00:00",
@@ -2444,22 +2458,6 @@
       "hot": false,
       "headline_ne": "उत्तर कोरियाली नेता किम जोंग उनद्वारा आणविक शस्त्रागार विस्तार गर्ने प्रतिबद्धता",
       "summary_ne": "प्योङयाङ: उत्तर कोरियाली नेता किम जोंग उनले क्युबालगायत सार्वभौम देशहरूविरुद्ध अमेरिकी सैन्य कारबाहीलाई आफ्नो देशको रक्षा बल सुदृढ गर्नुपर्ने प्रमाणको रूपमा औंल्याउँदै देशको आणविक शस्त्रागारलाई थप विस्तार गर्ने र आणविक हतियार सम्पन्न राष्ट्रको रूपमा आफ्नो स्थितिलाई स्थायी रूपमा बलियो बनाउने प्रतिबद्धता व्यक्त गरेका छन्।"
-    },
-    {
-      "id": "fea542faf781289d1a63ccb804a67f403f006660bdf19d1025d89e337b0541eb",
-      "created_at": "2026-12-31T05:05:33.070156+00:00",
-      "category": "music",
-      "headline": "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
-      "summary": "As many of us map out our fitness goals for the new year, Miley Cyrus is letting us in on one of her go-to workouts.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Miley-Cyrus-Favorite-Workout-ViPR-PRO-4KG-Online.jpg?w=942&#038;h=623&#038;crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fea542faf781289d1a63ccb804a67f403f006660bdf19d1025d89e337b0541eb",
-      "source_title": "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ग्रामी प्रर्दशनपछि माइली साइरसले खोलाइन् आकर्षक बाहुको रहस्य: यहाँ किनमेल गर्नुहोस्",
-      "summary_ne": "हामीमध्ये धेरैजसो नयाँ वर्षको लागि फिटनेस लक्ष्यहरू बनाइरहेका बेला, माइली साइरसले हामीलाई उनको एक मनपर्ने कसरतको बारेमा बताइरहेकी छिन्।"
     }
   ]
 }
