@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T03:10:28.251188+00:00",
+  "updated": "2027-01-01T03:15:52.442116+00:00",
   "posts": [
+    {
+      "id": "15372f75db46864ebf1dbe3d20cc682482068fdd4e15213b40893d4027938b43",
+      "created_at": "2027-01-01T03:15:52.442116+00:00",
+      "category": "business",
+      "headline": "Trump Raises US Auto Tariffs on Canada in Trade Escalation",
+      "summary": "Donald Trump has raised US auto tariffs on Canada. Experts warn these levies could disrupt the North American automotive sector, which is the world's second-largest behind China.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=15372f75db46864ebf1dbe3d20cc682482068fdd4e15213b40893d4027938b43",
+      "headline_ne": "ट्रम्पले व्यापार द्वन्द्व बढाउँदै क्यानाडामाथिको अमेरिकी अटो टरिफ वृद्धि गरे",
+      "summary_ne": "डोनल्ड ट्रम्पले क्यानाडामाथिको अमेरिकी अटो टरिफ बढाएका छन्। विज्ञहरूका अनुसार यी करले चीनपछि विश्वको दोस्रो ठूलो उत्तर अमेरिकी अटोमोटिभ क्षेत्रलाई असर पार्न सक्छ।",
+      "source_title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "dfdce0165ba5a48d1566ce94ff382474c4a4448bdafccb732d6304de037da671",
       "created_at": "2027-01-01T03:10:28.251188+00:00",
@@ -2442,23 +2458,6 @@
       "hot": false,
       "headline_ne": "तस्करी र राजस्व चुहावटविरुद्ध सरकार कडा रूपमा प्रस्तुत भएको छ: मन्त्री वाग्ले",
       "summary_ne": "बाँके: अर्थमन्त्री डा. स्वर्णिम वाग्लेले अवैध आयात र राजस्व चुहावटविरुद्ध सरकारले कडा नीति अपनाएको बताएका छन्। बुधबार आन्तरिक राजस्व कार्यालय र नेपालगन्ज भन्सार कार्यालयको निरीक्षणका क्रममा मन्त्रीले सरकारले..."
-    },
-    {
-      "id": "bd6d8e45e1cf0ea9357caf935b0e7c97e2e2343b40fead802e9c6cb16426eeeb",
-      "created_at": "2026-12-30T17:05:47.841567+00:00",
-      "category": "entertainment",
-      "headline": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
-      "summary": "Women accounted for just 12% of directors working on the 250 top-grossing domestic films of 2026, according to a report from the Center for the Study of Women in Television and Film at San Diego State University. That figure is down from 13% in 2025 and 18% in 2022. The…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/22-The-Invite.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bd6d8e45e1cf0ea9357caf935b0e7c97e2e2343b40fead802e9c6cb16426eeeb",
-      "source_title": "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-30T17:05:47.841567+00:00",
-      "headline_ne": "सन् २०२६ का सर्वाधिक कमाउने २५० चलचित्रमा महिला निर्देशकको हिस्सा १२ प्रतिशत मात्र, २०२२ को तुलनामा ६ प्रतिशतले घट्यो",
-      "summary_ne": "स्याडिएगो स्टेट युनिभर्सिटीस्थित सेन्टर फर द स्टडी अफ वुमन इन टेलिभिजन एन्ड फिल्मको प्रतिवेदन अनुसार सन् २०२६ का सर्वाधिक कमाउने २५० घरेलु चलचित्रमा निर्देशन गर्ने महिलाहरूको हिस्सा मात्र १२ प्रतिशत रहेको छ। यो आँकडा २०२५ मा १३ प्रतिशत र २०२२ मा १८ प्रतिशत थियो।"
     }
   ]
 }
