@@ -1,6 +1,50 @@
 {
-  "updated": "2027-01-01T05:35:21.823648+00:00",
+  "updated": "2027-01-01T06:15:29.479730+00:00",
   "posts": [
+    {
+      "id": "c0a3e7d017ce4e56e9b443df096a1142c5ad27d5d62bb40363eac9be788776b5",
+      "created_at": "2027-01-01T06:15:29.479730+00:00",
+      "category": "music",
+      "headline": "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
+      "summary": "The title track to Stove ’s companion album will arrive on Jan. 14",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-details-youve-got-a-friend-single-1235685943/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Lana-Del-Rey-2026-Press-image.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c0a3e7d017ce4e56e9b443df096a1142c5ad27d5d62bb40363eac9be788776b5",
+      "source_title": "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "ca85aca194ded8442c68691bc604a32ece1b3a5bc76cafdd4f4f7109c2b124b2",
+      "created_at": "2027-01-01T06:15:29.362831+00:00",
+      "category": "gaming",
+      "headline": "They KEEP asking him to say this...",
+      "summary": "Read the full story at Polygon.com.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/video/they-keep-asking-him-to-say-this/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/they-keep-asking-him-to-say-this-7ad18d9a990d64f883ec3ab8647c377c.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=ca85aca194ded8442c68691bc604a32ece1b3a5bc76cafdd4f4f7109c2b124b2",
+      "source_title": "They KEEP asking him to say this...",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f05b7150b3908280530db248c45b69c7f42d47c769662345b41a9446245ccc6b",
+      "created_at": "2027-01-01T06:15:29.343284+00:00",
+      "category": "nepal",
+      "headline": "Chinese National Dies After Drowning in Pokhara's Fewa Lake",
+      "summary": "A 28-year-old Chinese national died after drowning in Fewa Lake in Pokhara. Another Chinese tourist was successfully rescued alive from the water and taken to the Western Regional Hospital.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2027/01/581761/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2025/07/Drown-Drowning-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f05b7150b3908280530db248c45b69c7f42d47c769662345b41a9446245ccc6b",
+      "headline_ne": "पोखराको फेवातालमा डुबेर एक चिनियाँ नागरिकको मृत्यु",
+      "summary_ne": "पोखराको फेवातालमा डुबेर २८ वर्षीय एक चिनियाँ नागरिकको मृत्यु भएको छ। घटनामा अर्का एक चिनियाँ पर्यटकलाई भने जीवितै उद्धार गरिएको छ।",
+      "source_title": "Chinese national dies after drowning in Fewa Lake",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "18b40f50a98ea440b8557898dad86af4a90c10366c5fa33979ea3176e9b0b587",
       "created_at": "2027-01-01T05:35:21.823648+00:00",
@@ -2411,55 +2455,6 @@
       "source_title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "ad60fd09ffa9a4c51383aee92aa6f2245bf574dd9c8e046bb5eef69b221234f0",
-      "created_at": "2026-12-30T19:25:30.576808+00:00",
-      "category": "music",
-      "headline": "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
-      "summary": "Warren’s smash took the baton from Miley Cyrus’ “Flowers.”",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ad60fd09ffa9a4c51383aee92aa6f2245bf574dd9c8e046bb5eef69b221234f0",
-      "source_title": "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "Billboard का सबै एयरप्ले चार्टहरूमा संयुक्त रूपमा सर्वाधिक हप्ता शीर्ष स्थानमा रहने गीतहरू: एलेक्स वारेनको ‘अर्डिनरी’ र अन्य",
-      "summary_ne": "वारेनको यो सुपरहिट गीतले माइली साइरसको 'फ्लावर्स'बाट पहिलो स्थानको विरासत सम्हालेको हो।"
-    },
-    {
-      "id": "fd0d210a1bb6907318eb3b095d7804dec238d171a6bb405df667350bdd87515e",
-      "created_at": "2026-12-30T19:25:30.557111+00:00",
-      "category": "nepal",
-      "headline": "Siddhartha Rana clinches gold in international karate competition",
-      "summary": "Butwal, December 30 Eleven-year-old Nepali karate player Siddhartha Rana has won a gold medal at an international karate competition held in New Delhi, India. Competing in the 37-kg kumite category at Talkatora Stadium, Rana defeated Indian player Praveen 6–0 to secure the gold…",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/siddhartha-rana-clinches-gold-in-international-karate-competition.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/1000195860.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=fd0d210a1bb6907318eb3b095d7804dec238d171a6bb405df667350bdd87515e",
-      "source_title": "Siddhartha Rana clinches gold in international karate competition",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "सिद्धार्थ राणाले अन्तर्राष्ट्रिय कराते प्रतियोगितामा जिते स्वर्ण पदक",
-      "summary_ne": "बुटवल, पुस ३० ११ वर्षीय नेपाली कराते खेलाडी सिद्धार्थ राणाले भारतको नयाँ दिल्लीमा आयोजित अन्तर्राष्ट्रिय कराते प्रतियोगितामा स्वर्ण पदक जितेका छन्। तालकटोरा स्टेडियममा भएको ३७ केजी कुमुते तौल समूहमा राणाले भारतीय खेलाडी प्रवीणलाई ६–० ले पराजित गर्दै स्वर्ण पदक पक्का गरेका हुन्।"
-    },
-    {
-      "id": "813d7a79a9ab97f474c241b41cfe532a9fb4669fb588804e8fdb031b2910801b",
-      "created_at": "2026-12-30T19:25:28.918788+00:00",
-      "category": "gaming",
-      "headline": "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
-      "summary": "Sony's free PlayStation Plus Essential games for January 2027 have been announced, and include four wildly different games.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/ghost-of-yotei-legends.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=813d7a79a9ab97f474c241b41cfe532a9fb4669fb588804e8fdb031b2910801b",
-      "source_title": "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-30T19:25:28.918788+00:00",
-      "headline_ne": "प्लेस्ट स्टेसन प्लसको जनवरी २०२७ का नि:शुल्क खेलहरूको सूची आधिकारिक रूपमा सार्वजनिक",
-      "summary_ne": "सोनीले जनवरी २०२७ का लागि प्लेस्ट स्टेसन प्लस एसियल अन्तर्गत पाइने नि:शुल्क खेलहरूको घोषणा गरेको छ, जसमा चारवटा बिल्कुलै फरक खेलहरू समावेश छन्।"
     }
   ]
 }

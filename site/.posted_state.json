@@ -1,9 +1,5 @@
 {
   "seen": [
-    "3f02e4285d62e687bdc91741b88c1061707961b27ea49d59959ce19f1e055524",
-    "e9094e566eafe581db03b8a8b218286af59c8d883bfcb4d6e679231ab1ad9cc9",
-    "44b467047ef621f4b5d13ef681ce63ae56ae950469f848c2e659c2b2b3ca5e49",
-    "445d77e783a26630801764954bc1410467d59478e6fba0cd42baf407c2c0e82d",
     "d74d0b75ec4ac494041830bdbd0bfe3dd4bbc5fcbd0cd7daa2898dbb5f4db0d7",
     "8c733446afdd32e62f79ac3e37d667cdb9e2e2121d3031cd697d1a4856652062",
     "dc2c7afcb2588439573d40c5e9771a9f3c1c7f798e3ec54f051f03770b1a41a9",
@@ -4999,12 +4995,13 @@
     "8a36b38aa3049ca67cbfd5938e7d9b65343574098cfa34580c65f85e55a1a2e1",
     "de527cdcde2d0b2de42d0322b7d7909169233661081e680903bd16140a5448c0",
     "f4dbb3b399a18bfaade402407f1b76909091c5d8bb3d6405724978f12b3f1035",
-    "4cfa864b4b23323cdd8b63c7d61ed289a79d3cd60596b488191a176b78a0fae2"
+    "4cfa864b4b23323cdd8b63c7d61ed289a79d3cd60596b488191a176b78a0fae2",
+    "f05b7150b3908280530db248c45b69c7f42d47c769662345b41a9446245ccc6b",
+    "48e24604f462129ba38ca9ba577aed31dda984eed74295c14161f37a8cc8b6df",
+    "ca85aca194ded8442c68691bc604a32ece1b3a5bc76cafdd4f4f7109c2b124b2",
+    "c0a3e7d017ce4e56e9b443df096a1142c5ad27d5d62bb40363eac9be788776b5"
   ],
   "titles": [
-    "Discounter retailer Poundstretcher on brink of administration",
-    "The first in-body CRISPR treatment is expected to be approved soon",
-    "Federal Parliament session summoned for January 4",
     "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
     "My favourite moment of the year was the worst part of GTA 6",
     "Claude’s office suite is a logical step toward workplace slopification",
@@ -5301,14 +5298,17 @@
     "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
     "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
     "New Year Resolutions",
-    "Alicia Keys Set to Return as Grammys Host for First Time Since 2020"
+    "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+    "Chinese national dies after drowning in Fewa Lake",
+    "They KEEP asking him to say this...",
+    "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 6,
+      "gaming": 7,
       "entertainment": 7,
-      "nepal": 6,
-      "music": 6,
+      "nepal": 7,
+      "music": 7,
       "tech": 2,
       "science": 1,
       "business": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 60
+    "calls": 61
   }
 }
