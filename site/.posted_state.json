@@ -1,6 +1,5 @@
 {
   "seen": [
-    "84bd4150fa3b8e28588a82604b7937a9090f88ead09939d11f9299fa00d05c14",
     "6339ef9e4c9341e4765e8c44f1a7da91ceecfda0572c5d37f7bf40facd4ad0fc",
     "99069bcb5c4c1ec3569c32d9cc38951de06e924b4b7aa9f9f7ac6f6db135124d",
     "0043960287a5458fdf9419b5525d607abab2daaf1c4c81dbd967dc527e6cc71a",
@@ -4999,10 +4998,10 @@
     "fec40bfe119579348092f3e0c7e17645445606a40bd80a76422f9364af872344",
     "9e36ff274fe7825627a0b51cc821813db53b8332f4657f54ded2a5ac6720ac0d",
     "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
-    "23afbb9461d350b35971b9112b02ef1b832a3ef7ef6aefb9965a29dade5853ee"
+    "23afbb9461d350b35971b9112b02ef1b832a3ef7ef6aefb9965a29dade5853ee",
+    "866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90"
   ],
   "titles": [
-    "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
     "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software",
     "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
     "US Embassy issues demonstration alert as protests loom in Kathmandu",
@@ -5301,7 +5300,8 @@
     "Netflix’s New Releases Coming in January 2027",
     "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
     "2027: The year of municipalities",
-    "The frustrations of Show HN in the AI age"
+    "The frustrations of Show HN in the AI age",
+    "Plaud says a hacker may have accessed your private recordings and conversations"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 19,
       "nepal": 19,
       "music": 19,
-      "tech": 13,
+      "tech": 14,
       "science": 6,
       "business": 2,
       "ai": 1

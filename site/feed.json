@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T20:55:50.029100+00:00",
+  "updated": "2027-01-01T21:10:25.402783+00:00",
   "posts": [
+    {
+      "id": "866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90",
+      "created_at": "2027-01-01T21:10:25.402783+00:00",
+      "category": "tech",
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90",
+      "source_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
       "created_at": "2027-01-01T20:55:50.029100+00:00",
@@ -2448,22 +2462,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-31T11:05:30.343918+00:00"
-    },
-    {
-      "id": "bcc4fc34a5dbee6d76a33df8f44662f88f851b9951c50c823391227db51bceba",
-      "created_at": "2026-12-31T10:40:35.595762+00:00",
-      "category": "gaming",
-      "headline": "10 Fantasy Books That Are Page-Turners From Start to Finish",
-      "summary": "Mistborn by Brandon Sanderson and Dungeon Crawler Carl by Matt Dinniman are fantasy books you simply can't put down.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/fantasy-books-page-turners-start-to-finish/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mistborn-copy-86a5c2fa14507f75fde60a7306d9ff03.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=bcc4fc34a5dbee6d76a33df8f44662f88f851b9951c50c823391227db51bceba",
-      "source_title": "10 Fantasy Books That Are Page-Turners From Start to Finish",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "शुरुदेखि अन्त्यसम्मै पढेर नछोडी नहुने १० फेन्टासी पुस्तकहरू",
-      "summary_ne": "ब्रान्डन स्यान्डरसनको 'मिस्टबोर्न' र म्याट डिनिम्यानको 'डन्जन क्रलर कार्ल' त्यस्ता फेन्टासी पुस्तकहरू हुन्, जसलाई तपाईले एकपटक हातमा लिएपछि तल राख्नै सक्नुहुन्न।"
     }
   ]
 }
