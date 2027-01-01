@@ -1,9 +1,5 @@
 {
   "seen": [
-    "1f1359d485f186a60fad6dee81917835ff1e9cb836c142ae98a3c899655614be",
-    "53ae79a69fa794e0cc0e2ce1a12120808d1b8e3675268221741fdfec34840df6",
-    "d4ab52eb6143fb059a4314cfe68bc996a30d2a60463979f3e55ebb10cf98984f",
-    "b7adef8e40f2945d25b3e783e0f0fddacb168611fa62bafdb37e447c0c63adf2",
     "fd44141e8a6956098f3cc30b77c90b856977d4d6bfd888267dd0af47c399364c",
     "906235db29f4b3d22049d3e7ac2efe89a0429dd7dbc57a25331b77bae72f2c51",
     "dce2dfad3c075fd9a0d30c8c3f799b610c31fc1d1471a2d4d27ac86101a1462e",
@@ -4999,12 +4995,13 @@
     "e18ce98220ad82a6c187dff4ec01ce04e1ab515305459b761d3819179ea0b2c0",
     "fe85fec0027d0c15beb4cd40f6a320fc6ba5263a6a05a69a75549323df916cc1",
     "14bfe597532e19d76651d019209843bad5af7abd75759c9c1516e3edcc29009c",
-    "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604"
+    "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604",
+    "286b3980b8e20513c287a86aec3234912e2001f94739ecdd36ef1d6e88f33c6c",
+    "a009a557eb0919383d8a30f8b2fa2d02b01b46be9385b018ade64cc6ef63b33e",
+    "c3e9819617e076ed32f96ebfdfd6f722fc577b6cf9e960812a848c593ad011fc",
+    "fec40bfe119579348092f3e0c7e17645445606a40bd80a76422f9364af872344"
   ],
   "titles": [
-    "Charge sheet filed against 50 over alleged irregularities at DDC",
-    "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
-    "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
     "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
     "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software",
@@ -5301,14 +5298,17 @@
     "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
     "Record tourist arrivals prompt Nepal to launch special tourism campaigns in India and China",
     "What if the bottleneck is software demand, not supply?",
-    "Ask HN: What career will you switch to when AI replaces developers?"
+    "Ask HN: What career will you switch to when AI replaces developers?",
+    "Netflix’s New Releases Coming in January 2027",
+    "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
+    "2027: The year of municipalities"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 13,
-      "entertainment": 18,
-      "nepal": 18,
-      "music": 18,
+      "entertainment": 19,
+      "nepal": 19,
+      "music": 19,
       "tech": 12,
       "science": 6,
       "business": 2,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 180
+    "calls": 181
   }
 }

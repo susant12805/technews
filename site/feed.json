@@ -1,6 +1,51 @@
 {
-  "updated": "2027-01-01T20:25:24.266894+00:00",
+  "updated": "2027-01-01T20:40:28.060758+00:00",
   "posts": [
+    {
+      "id": "fec40bfe119579348092f3e0c7e17645445606a40bd80a76422f9364af872344",
+      "created_at": "2027-01-01T20:40:28.060758+00:00",
+      "category": "nepal",
+      "headline": "2027: The year of municipalities",
+      "summary": "Nepal's GenZ question will be tested at the grassroots in local elections next year",
+      "source_name": "Nepali Times",
+      "source_url": "https://nepalitimes.com/2027-the-year-of-municipalities",
+      "image": "https://media.nepalitimes.com/cover/local%20elections%202027%20NT.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fec40bfe119579348092f3e0c7e17645445606a40bd80a76422f9364af872344",
+      "source_title": "2027: The year of municipalities",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "c3e9819617e076ed32f96ebfdfd6f722fc577b6cf9e960812a848c593ad011fc",
+      "created_at": "2027-01-01T20:40:28.053862+00:00",
+      "category": "music",
+      "headline": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
+      "summary": "The pop star's post follows a year-end email update she sent to fans on New Year’s Eve.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c3e9819617e076ed32f96ebfdfd6f722fc577b6cf9e960812a848c593ad011fc",
+      "source_title": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "a009a557eb0919383d8a30f8b2fa2d02b01b46be9385b018ade64cc6ef63b33e",
+      "created_at": "2027-01-01T20:40:28.049930+00:00",
+      "category": "entertainment",
+      "headline": "Netflix Announces New Releases for January 2027",
+      "summary": "Netflix has revealed the lineup of movies and television shows scheduled to hit the streaming service in January 2027. Viewers can check out the upcoming titles coming to the platform this month.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=a009a557eb0919383d8a30f8b2fa2d02b01b46be9385b018ade64cc6ef63b33e",
+      "headline_ne": "नेटफ्लिक्सले जनवरी २०२७ का लागि नयाँ रिलीजहरू घोषणा गर्‍यो",
+      "summary_ne": "नेटफ्लिक्सले यसै महिना स्ट्रिमिङ सेवामा आउने चलचित्र र टेलिभिजन कार्यक्रमहरूको सूची सार्वजनिक गरेको छ। दर्शकहरूले यस महिना प्लेटफर्ममा आउने आगामी शीर्षकहरू हेर्न सक्नेछन्।",
+      "source_title": "Netflix’s New Releases Coming in January 2027",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T20:40:28.049930+00:00"
+    },
     {
       "id": "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604",
       "created_at": "2027-01-01T20:25:24.266894+00:00",
@@ -2413,55 +2458,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-31T10:25:24.298944+00:00"
-    },
-    {
-      "id": "78df63c0cbfa21d35ac339768ef4761d90391dbb3eba656d5606999e4aad56e7",
-      "created_at": "2026-12-31T10:01:42.750796+00:00",
-      "category": "gaming",
-      "headline": "GTA 6 bank robbery anecdote shared from the fourth chapter",
-      "summary": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault – although this was a very temporary kind of success. After tailing the armoured van to the bank, following its…",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
-      "image": "https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-clubbing.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=78df63c0cbfa21d35ac339768ef4761d90391dbb3eba656d5606999e4aad56e7",
-      "headline_ne": "ग्रान्ड थेफ्ट अटो ६ को चौथो अध्यायको बैंक डकैतीको प्रसंग",
-      "summary_ne": "ग्रान्ड थेफ्ट अटो ६ को चौथो अध्यायको एक प्रसंगमा बैंकको तिजोरी लुट्ने अस्थायी सफलताको वर्णन गरिएको छ। खेलाडीले बख्तरबंद भ्यानको पछि लागेर बैंकभित्र प्रवेश गर्दै ताल्चा लगाएको ढोका खोलेका थिए।",
-      "source_title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "92aa27e1fd93ff502a87494190c85244c1770102ec455845ec8ce4095cef7245",
-      "created_at": "2026-12-31T09:50:49.506607+00:00",
-      "category": "entertainment",
-      "headline": "Producers of Shah Rukh Khan's 'King' Apologize Over Durga Puja Scene",
-      "summary": "The producers of Shah Rukh Khan’s “King” have issued a public apology for a fight sequence set during the Hindu festival of Durga Puja, which was cut from the Bollywood star’s action thriller after a religious backlash. “We received several heartfelt messages from many viewers…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/King-Durga-Puja.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=92aa27e1fd93ff502a87494190c85244c1770102ec455845ec8ce4095cef7245",
-      "source_title": "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "शाहरुख खानको फिल्म 'किङ' का निर्माताद्वारा दुर्गा पूजाको दृश्यलाई लिएर माफी",
-      "summary_ne": "हिन्दू पर्व दुर्गा पूजाको पृष्ठभूमिमा खिचिएको मारपिटको दृश्यलाई लिएर शाहरुख खानको फिल्म 'किङ' का निर्माताहरूले सार्वजनिक रूपमा माफी मागेका छन्। धार्मिक विरोधपछि बलिउड अभिनेताको उक्त एक्शन थ्रिलर फिल्मबाट सो दृश्य हटाइएको थियो। निर्माताहरूले भने, 'हामीलाई धेरै दर्शकहरूबाट केही भावुक सन्देशहरू प्राप्त भएका छन्...'"
-    },
-    {
-      "id": "db12e7d24674b346a06df909ec371cd27117e9329bcf74e60a6a79f01abe10c9",
-      "created_at": "2026-12-31T09:50:48.097475+00:00",
-      "category": "nepal",
-      "headline": "Minister Paudel Praises CAAN's Role in Nepal's Aviation Sector",
-      "summary": "Minister for Culture, Tourism and Civil Aviation Khadak Raj Paudel stated that the Civil Aviation Authority of Nepal has significantly contributed to the country's aviation sector. He made the remarks during a special ceremony held on Wednesday to celebrate CAAN's 28th anniversary.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/31/581676/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/07/Khadak-Raj-Paudel-e1798289882907-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=db12e7d24674b346a06df909ec371cd27117e9329bcf74e60a6a79f01abe10c9",
-      "headline_ne": "नेपालको उड्डयन क्षेत्रमा क्यानको भूमिका महत्त्वपूर्ण रहेको मन्त्री पौडेलको भनाइ",
-      "summary_ne": "संस्कृति, पर्यटन तथा नागरिक उड्डयनमन्त्री खडकराज पौडेलले नेपाल नागरिक उड्डयन प्राधिकरण (क्यान) ले देशको उड्डयन क्षेत्रको विकास, विस्तार र व्यवस्थापनमा महत्त्वपूर्ण भूमिका खेलेको बताएका छन्। उनले क्यानको २८औँ वार्षिकोत्सवका अवसरमा बुधबार आयोजित विशेष समारोहमा सो मन्तव्य व्यक्त गरेका हुन्।",
-      "source_title": "CAAN’s role vital in developing and managing aviation sector: Minister Paudel",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-31T10:10:43.831361+00:00"
     }
   ]
 }
