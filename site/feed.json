@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=7a6410f8219be2c505951b20a9adfc57b40ec8c0fd69e53306c41d52e7589357",
       "source_title": "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "जो जो ज्याज पियानोवादक इमेट कोहेनसंग इन्गेज्ड: 'आउट: ब्वाइफ्रेन्ड, इन: फियान्से'",
+      "summary_ne": "गायिकाले नयाँ वर्षको इभमा यो खुसीको खबर साझा गरेकी छिन्।"
     },
     {
       "id": "2b6b127cd35e5f0220541a52d53c6a904b30c04ae53ebf596fa6eb9b10f85b57",
@@ -58,8 +60,9 @@
       "headline_ne": "गुगलले पिक्सेल ११ स्मार्टफोनको मूल्य ३५० डलरसम्म बढाएको छ",
       "summary_ne": "गुगलले आफ्नो पिक्सेल ११ लाइनअपमा मूल्य वृद्धि गरेको छ, जस अन्तर्गत ५१२ जीबी मोडलको मूल्य १०१९ डलरबाट बढेर १०९९ डलर पुगेको छ। पिक्सेल ११ प्रो मोडलहरू मूल्य वृद्धिबाट सबैभन्दा बढी प्रभावित भएका छन्।",
       "source_title": "Google raises Pixel 11 prices by up to $350",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T18:20:23.926722+00:00"
     },
     {
       "id": "e6b9c48d9144cf0445aeff1f6d683de165aa348edd8d3ed620f7b00391126e4d",
@@ -1138,10 +1141,11 @@
       "image": "https://www.billboard.com/feed/",
       "post_url": "https://tech.susantgyawali.com.np/?slug=41c5dc0c2b3130fda3fb1eece33e88fbc7ff916368c83a2dafc9295f3171afd2",
       "source_title": "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "चेपल रोआनले आफ्नो 'जीवनको सबैभन्दा खराब वर्ष' बारे विचार पोखिन्, नयाँ एल्बमको विषयमा उत्साहजनक अपडेट दिइन्",
-      "summary_ne": "\"यो नाटकीय छ र म यसलाई टाइप गर्दा हाँस्दै छु,\" रोआनले नयाँ वर्षको पूर्वसन्ध्यामा फ्यानहरूलाई पठाएको इमेलमा लेखिन्। අන"
+      "summary_ne": "\"यो नाटकीय छ र म यसलाई टाइप गर्दा हाँस्दै छु,\" रोआनले नयाँ वर्षको पूर्वसन्ध्यामा फ्यानहरूलाई पठाएको इमेलमा लेखिन्। අන",
+      "hot_since": "2027-01-01T18:20:23.926722+00:00"
     },
     {
       "id": "3e62286e4d34b0931ff450b8cdd267b069c875fd8df8ffa46e1e0e3f59d50b2c",
