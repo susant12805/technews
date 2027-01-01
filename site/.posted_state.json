@@ -1,9 +1,5 @@
 {
   "seen": [
-    "b150d2bef2296608e9d0174945fab47e988f5a6bd5af516f4673cd03c0aa108e",
-    "da619cfc79d040f130cd6ee9b6ea790a82bd31857f22b60c95e7a10fe151495a",
-    "8075e8b3a443ddff4ebb756c844d3df79a121e16bfd5bc68ece6782f731095fb",
-    "8a9e2ed674b57814fd0a052d8286bb8f03e472e9fb089589df4f1e27a58f6c34",
     "fe14c6d4dec308c5cee63ae22b85f7f3d18bd20eb3fad85989248b98071b8746",
     "a50f4dd681ff68eac5812332db3e224e7016a093dc2c076927bdabc1fc8ca6b4",
     "5bfcb760a6728531a50e3f869df0392ed06c639a8c14c83702d9e6e279b785c4",
@@ -4999,12 +4995,13 @@
     "3c406d4f5222e51a1f2f0bf42b5bdff96d61f3a5f243a8f7dfad9f625eb9a593",
     "bd284e6c4ff1b3346e99e8c36c5c6b28f99132257709dfee38741bac8191af5c",
     "739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4",
-    "64cff4f5d0de3b2e0b742eefb4f25e4cdcd1eef03ae0059f09594e4f5a1e82aa"
+    "64cff4f5d0de3b2e0b742eefb4f25e4cdcd1eef03ae0059f09594e4f5a1e82aa",
+    "136a17914504bbd1dbe7db2aaabf00dfc1d90c753d2375bdeb5f0833572d7341",
+    "e23a5d7d13cbd7806dd70ba8839f497e9cbd00e84d14f230ce8c344b1f8e3615",
+    "b9c6435d6222473cecd146a3c4a283c5bc5d1209d5050496fbf320f4e4d3db20",
+    "17996bb20529f8d4a24a213d36bb3c7f7789aaf5428e7f4b63d5911924f2c194"
   ],
   "titles": [
-    "Zac Brown y Kendra Scott se separan tras siete meses de matrimonio",
-    "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertainment System Is Down’",
-    "AI will get cheaper to use, and pricier to build, in 2027",
     "MTV Rewind Fan Site Now Holds Over 120,000 Videos Across 120 Channels [Updated]",
     "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
     "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
@@ -5301,14 +5298,17 @@
     "Nepal Football League to kick off in Dharan on February 13",
     "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
     "Bad Bunny Producer Tainy Teases Long-Awaited New Album BESTIA with Penélope Cruz-Narrated Video",
-    "Meet the new tech laws of 2027"
+    "Meet the new tech laws of 2027",
+    "Former labour minister Yadav, ex-chief secretary among five sent to judicial custody in Malaysia recruitment fraud case",
+    "The Smashing Pumpkins Perform with MCR’s Frank Iero on New Year’s Rockin’ Eve",
+    "Christina Ricci Says Her “Lack Of Shame” Made People “Uncomfortable” During Topless ‘Yellowjackets’ Scene"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 9,
-      "entertainment": 12,
-      "nepal": 12,
-      "music": 8,
+      "entertainment": 13,
+      "nepal": 13,
+      "music": 9,
       "tech": 5,
       "science": 4,
       "business": 2
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 120
+    "calls": 121
   }
 }
