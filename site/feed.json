@@ -1,6 +1,38 @@
 {
-  "updated": "2027-01-01T07:25:25.544613+00:00",
+  "updated": "2027-01-01T08:40:34.286521+00:00",
   "posts": [
+    {
+      "id": "c117d1992a69ac4f2d88c004904765f9b200dc368b43a658396ed43701871e8f",
+      "created_at": "2027-01-01T08:40:34.286521+00:00",
+      "category": "entertainment",
+      "headline": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+      "summary": "The Bravo mainstay had the journalist laughing again on CNN's holiday special, 'New Year’s Eve Live.'",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c117d1992a69ac4f2d88c004904765f9b200dc368b43a658396ed43701871e8f",
+      "source_title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T08:40:34.286521+00:00"
+    },
+    {
+      "id": "5c7e1a013d2fb4341bfcf4e67d8e6e24a2e74cc49545c75a26238611d8562a06",
+      "created_at": "2027-01-01T08:40:34.100488+00:00",
+      "category": "nepal",
+      "headline": "RPP to register private member’s bill on citizenship continuity",
+      "summary": "The Rastriya Prajatantra Party has decided to register a private member's bill at the Federal Parliament Secretariat. The move aims to address the issue of continuity of citizenship by descent following a party directive.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2027/01/581784/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2026/06/Khusbu-Oli-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=5c7e1a013d2fb4341bfcf4e67d8e6e24a2e74cc49545c75a26238611d8562a06",
+      "headline_ne": "वंशजको नागरिकता निरन्तरतासम्बन्धी निजी विधेयक दर्ता गर्ने राप्रपाको निर्णय",
+      "summary_ne": "राष्ट्रिय प्रजातन्त्र पार्टीले वंशजको नागरिकताको निरन्तरतासम्बन्धी विषयलाई सम्बोधन गर्न संघीय संसद् सचिवालयमा निजी विधेयक दर्ता गर्ने निर्णय गरेको छ। पार्टीको पदाधिकारी बैठकको निर्देशनपछि संसदीय दलको कार्यालयमा भएको बैठकले सो निर्णय गरेको हो।",
+      "source_title": "RPP to register private member’s bill on continuity of citizenship by descent",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2027-01-01T08:40:34.100488+00:00"
+    },
     {
       "id": "8b809e5c21b1c1295acb82f8ccf2fb693d5acb4681d08cc8079289f024929f58",
       "created_at": "2027-01-01T07:25:25.544613+00:00",
@@ -2430,39 +2462,6 @@
       "hot": false,
       "headline_ne": "अर्थमन्त्रीद्वारा माघ १ गतेदेखि कडा रूपमा कर असुली गर्ने चेतावनी",
       "summary_ne": "काठमाडौँ, पुस ३० – अर्थमन्त्री डा. स्वर्णिम वाग्लेले आर्थिक ऐन, २०२६ अन्तर्गत उपलब्ध गराइएको कर छुट सुविधाको लाभ माघ १३ गतेभित्र नलिएमा सरकारले माघ १४ गतेदेखि कडा रूपमा कर असुली प्रक्रिया अगाडि αυढाउने चेतावनी दिएका छन्। वाग्लेले सो कुरा बताएका हुन्…"
-    },
-    {
-      "id": "d9355361bd738c3dd5d26e71bfb3dcae4b23d51c2987a99f598cdabd3e91cbe7",
-      "created_at": "2026-12-30T20:40:36.121618+00:00",
-      "category": "entertainment",
-      "headline": "Film Producer and Philanthropist Sidney Kimmel Dies at 98",
-      "summary": "Sidney Kimmel, a film financier, fashion icon, and philanthropist who donated over $1 billion to medical research, education, and the arts, has died in Beverly Hills at the age of 98. His death was announced by a spokesperson for his foundation.",
-      "source_name": "Deadline",
-      "source_url": "https://deadline.com/2026/12/sidney-kimmel-dead-crazy-rich-asians-1237260219/",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1457688925.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d9355361bd738c3dd5d26e71bfb3dcae4b23d51c2987a99f598cdabd3e91cbe7",
-      "headline_ne": "चलचित्र निर्माता तथा परोपकारी सिड्नी किमेलको ९८ वर्षको उमेरमा निधन",
-      "summary_ne": "चिकित्सा अनुसन्धान, शिक्षा र कला क्षेत्रमा १ अर्ब डलरभन्दा बढी सहयोग गरेका चलचित्र लगानीकर्ता, फेसन आइकन तथा परोपकारी सिड्नी किमेलको बेभरली हिल्स ९८ वर्षको उमेरमा निधन भएको छ। उनको फाउन्डेसनका प्रवक्ताले उनको निधनको घोषणा गरेका हुन्।",
-      "source_title": "Sidney Kimmel Dies: Film Producer, Fashion Mogul & Philanthropist Was 98",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-30T20:40:36.121618+00:00"
-    },
-    {
-      "id": "868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
-      "created_at": "2026-12-30T20:15:45.844281+00:00",
-      "category": "science",
-      "headline": "Trump Administration Has Four Distinct Science Policies",
-      "summary": "The administration's approach to science is even more confused than it needs to be.",
-      "source_name": "Science - Ars Technica",
-      "source_url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fourpanel-1152x648.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=868c8629587b9d9c32afdccc2e0e91e49c5b074e074ef5759fd8cbf998c3f443",
-      "headline_ne": "ट्रम्प प्रशासनसँग चारवटा भिन्न विज्ञान नीतिहरू छन्",
-      "summary_ne": "ट्रम्प प्रशासनको विज्ञानप्रतिको दृष्टिकोणमा एकीकृत रणनीतिको अभाव छ र यसले चारवटा फरक नीतिहरू सञ्चालन गरिरहेको छ। एक विश्लेषण अनुसार, यसले प्रशासनको विज्ञानप्रतिको दृष्टिकोणलाई आवश्यकभन्दा बढी अन्योलपूर्ण बनाएको छ।",
-      "source_title": "The Trump Administration doesn't have a science policy; it has four",
-      "trend": 0,
-      "hot": false
     }
   ]
 }

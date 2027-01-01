@@ -1,8 +1,5 @@
 {
   "seen": [
-    "2a26528de0413ae3858ed59f9a19f50694276b9495b3f89139229b791f1cb31e",
-    "d1be30a0c0d094f0bf18cb9ab470b2f33019c0dfcdb6f8dd62ddbc37b06f45ce",
-    "b4d5e7c3bb3a5162d6c6622a01757630c172ab196b2e09f97867396118331dac",
     "603de77027146ce83d1cd7ee387d0a0168a3fd6ad83a3771bf70592453c72a5a",
     "a7cc9f119ea1c01b575136a40d5ed0b1a8f3223d95e2f86660d97e32a98d3f1a",
     "ea9ffc2f2ca8ec7ff3d2689959b3e5841009669f6d2e1d6582b04998390ff5eb",
@@ -4999,11 +4996,12 @@
     "8b809e5c21b1c1295acb82f8ccf2fb693d5acb4681d08cc8079289f024929f58",
     "5fc3582052d01a0706268be9a0f098c1991fc454d5b32e7a4e7d070a072258cd",
     "ad46c9b5aff6ddeb6609923711b0bdeafc7a23eaa7cb87ec1afb57a04a830d3c",
-    "8da27e973a5e2f0120040bc4fcfaebd7e3e0f7d9cdae1840fd94a10ed060a721"
+    "8da27e973a5e2f0120040bc4fcfaebd7e3e0f7d9cdae1840fd94a10ed060a721",
+    "5c7e1a013d2fb4341bfcf4e67d8e6e24a2e74cc49545c75a26238611d8562a06",
+    "c4eb8aef9aa36cd93a3bf3da58e43b390c71fc532c06a6b32df84608faf6e6f0",
+    "c117d1992a69ac4f2d88c004904765f9b200dc368b43a658396ed43701871e8f"
   ],
   "titles": [
-    "Claude’s office suite is a logical step toward workplace slopification",
-    "A guide to Congress’ big plans for Big Tech",
     "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
     "Ordinances introduced to remove legal hurdles to investment, infrastructure development: Minister Gautam",
     "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
@@ -5301,13 +5299,15 @@
     "They KEEP asking him to say this...",
     "Lana Del Rey Details New ‘You’ve Got a Friend’ Single and Why It’s Her ‘Personal Favorite’",
     "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
-    "Gold price falls by Rs 600 per tola, silver remains unchanged"
+    "Gold price falls by Rs 600 per tola, silver remains unchanged",
+    "RPP to register private member’s bill on continuity of citizenship by descent",
+    "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 7,
-      "entertainment": 8,
-      "nepal": 8,
+      "entertainment": 9,
+      "nepal": 9,
       "music": 7,
       "tech": 2,
       "science": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 80
+    "calls": 81
   }
 }
