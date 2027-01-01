@@ -1,12 +1,5 @@
 {
   "seen": [
-    "8f02912c44664508e589b6377ed4d2002b5e4de74444d3488a42344d8cf5b9e3",
-    "10f138ffd75174fc8a71867b06d23688ac4b316759a6d58c5db59afbacf66d3c",
-    "d10fb2127a0e82b4daba7a4f7131c74577170982807fe01981f90615b48ebaa1",
-    "c749add2fa1ac7248bd7e364b09befb4500459433c211a6b365bfd2ed0c24996",
-    "81b4377814b27bd46ed2a4d7d89b35039b744fd365d590d01b01ad12e14eaa4c",
-    "6913132630c2d33749086e06e602d715f3f4d21f7f19ae7811eedc5f3bebae29",
-    "04e8847748bdb5feb9a90d7577241c510d4f4d4b031469ef68d1201b013dea34",
     "15dc227dc51de9d4408732e25aec219ca68f53e06883f2bf68d15d1f941a6b44",
     "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
     "d3bc0207a2ce1a56d6c611b8f971fb1182db418e884511b0741e68f0f16afda1",
@@ -4999,13 +4992,16 @@
     "97b6a8ace1b764c4207a707cb75b2cd7e83d7bcb9c7b8a242de1106a9be169cb",
     "9d20f305eb4aaf5b7bcafd2e2ed1e75289fd892718ecb5fa4c48d537221b92c4",
     "367f1e71a966fa9ac4caac5112716e5e3578dcf4525ae3ac00e9ee34efdfee91",
-    "47bc13f02e6a31c32f7d016fb93ff9a069cd7327196dc25f0c7374a32e6fa302"
+    "47bc13f02e6a31c32f7d016fb93ff9a069cd7327196dc25f0c7374a32e6fa302",
+    "6e41a26f5b723a984754259a586b9e689d4c87fd533ebc74e2c142938b4ce644",
+    "48d3dfb54956a6cf82c4b7c567f34d4ad30fdb9681d255e4770f495cc0b00120",
+    "5f1aac1c1fc2fc7cdbad393cc4593047382a52cda8b55b742bd24afa10b0822c",
+    "8aed034244592c3b3976fb174ab69d33b6f9495c71e7cc941e63778d9178bfa3",
+    "8307bd068d9924f0d78b589c9f6680b58d0780c30f5eca107a47b542a4a2e771",
+    "c617f6a06f6bd2f8f95643da33553b9be258bf87474d0f7cffa2337034f2d34a",
+    "9ff59d84d2948ee464cbf0d68c0598adbe27ecd1a855366e12f1b7ab25fd170f"
   ],
   "titles": [
-    "Intercepting cancer allows us to stop the disease before it even starts",
-    "Kalapani, Lipulekh and Limpiyadhura are integral parts of Nepal: Finance Minister Wagle",
-    "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
-    "Resident Evil Requiem Producer Wants to Tell the Stories of More Characters From the Franchise",
     "Anthropic removes Claude feature that silently scanned your devices",
     "Discounter retailer Poundstretcher on brink of administration",
     "The first in-body CRISPR treatment is expected to be approved soon",
@@ -5301,14 +5297,18 @@
     "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
     "Music Executives & Other Behind-the-Scenes Players We Lost in 2026",
     "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-    "Ask HN: Good alternatives to Claude?"
+    "Ask HN: Good alternatives to Claude?",
+    "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
+    "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+    "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
+    "New Year Resolutions"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 5,
-      "entertainment": 5,
-      "nepal": 5,
-      "music": 5,
+      "gaming": 6,
+      "entertainment": 6,
+      "nepal": 6,
+      "music": 6,
       "tech": 2,
       "science": 1,
       "business": 1
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 50
+    "calls": 51
   }
 }
