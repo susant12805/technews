@@ -1,6 +1,5 @@
 {
   "seen": [
-    "603de77027146ce83d1cd7ee387d0a0168a3fd6ad83a3771bf70592453c72a5a",
     "a7cc9f119ea1c01b575136a40d5ed0b1a8f3223d95e2f86660d97e32a98d3f1a",
     "ea9ffc2f2ca8ec7ff3d2689959b3e5841009669f6d2e1d6582b04998390ff5eb",
     "f5caf709d83e908a7b75e79f564652f3348dacc274316041918d2e5f5caf90da",
@@ -4999,10 +4998,10 @@
     "8da27e973a5e2f0120040bc4fcfaebd7e3e0f7d9cdae1840fd94a10ed060a721",
     "5c7e1a013d2fb4341bfcf4e67d8e6e24a2e74cc49545c75a26238611d8562a06",
     "c4eb8aef9aa36cd93a3bf3da58e43b390c71fc532c06a6b32df84608faf6e6f0",
-    "c117d1992a69ac4f2d88c004904765f9b200dc368b43a658396ed43701871e8f"
+    "c117d1992a69ac4f2d88c004904765f9b200dc368b43a658396ed43701871e8f",
+    "cf38c42d9f596266044a9ca659fbcbf64228c10ee195ab24f975dbbe6af29bc5"
   ],
   "titles": [
-    "Noah Kahan Gives Thanks to Fans for ‘The Dream You’ve Let Me Live’ In Sweet End-of-Year Letter: ‘Luckiest Man Alive’",
     "Ordinances introduced to remove legal hurdles to investment, infrastructure development: Minister Gautam",
     "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
     "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
@@ -5301,7 +5300,8 @@
     "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
     "Gold price falls by Rs 600 per tola, silver remains unchanged",
     "RPP to register private member’s bill on continuity of citizenship by descent",
-    "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”"
+    "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+    "Energy bills rise for millions as new price cap kicks in"
   ],
   "daily": {
     "2027-01-01": {
@@ -5311,11 +5311,11 @@
       "music": 7,
       "tech": 2,
       "science": 1,
-      "business": 1
+      "business": 2
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 81
+    "calls": 82
   }
 }
