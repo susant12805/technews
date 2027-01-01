@@ -1,6 +1,5 @@
 {
   "seen": [
-    "67389df79b13dd0cc85f32d7e5f5c30bf68f3f6fa270656a5d07927618b09bf8",
     "34648805b1fd16c2fcbfde1f13daefb60a539ea4f995e7eef8b0e52f2be2edd3",
     "01ea9e561d999e88eb8d1964372f409806e896027f03e9c4a9109e4f49d02520",
     "b596ff0e58141c0880d05a9906f5e6149c8475a207aadae9c44a0f278d45409d",
@@ -4999,10 +4998,10 @@
     "6503424f519c35ec7463388a024501547e54b259293a1a9093c0ffc727096cad",
     "44688f255967776165fd270f99e6e7918e55ce277c68c86acd6652b872cbacd6",
     "22aa6b99a143a9ac31c33f1e8ddc8ef301ee457e6aaacccf8bf9be32c117dbd6",
-    "eda988d4c5bbd759a09ad466fd736aca06b8bf7e1c8c3b7efea1e2aca31e3783"
+    "eda988d4c5bbd759a09ad466fd736aca06b8bf7e1c8c3b7efea1e2aca31e3783",
+    "edf7b9567d1f174029369a49a6646002b2581d392ca08866d54499fdaf508227"
   ],
   "titles": [
-    "Dramatic, Colorful Scene in Orion A",
     "Bing Crosby, Mariah Carey, Lady Gaga & More: Highlights of This Week’s Billboard Charts",
     "All the Latin Up-and-Comers of 2026: Aria Vega, LATIN MAFIA, RaiNao, Jombriel, Chuyín & More",
     "RSP forms seven sub-committees for local elections",
@@ -5301,7 +5300,8 @@
     "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
     "The 50 Most Anticipated Games of 2027",
     "Prof. Dr. Hemnath Joshi appointed Acting Vice-Chancellor of Shaheed Dashrath Chand Health Science University",
-    "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie"
+    "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie",
+    "Physical AI’s big year came with warning signs of a possible slowdown"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 11,
       "nepal": 11,
       "music": 7,
-      "tech": 3,
+      "tech": 4,
       "science": 4,
       "business": 2
     }
