@@ -1,9 +1,5 @@
 {
   "seen": [
-    "5a1c8f339b7ce56fa021a7341a734a1b1d9f71a3cbb2c4d9d21b43aa35df7452",
-    "afd6cada5b26de8cbfbca05ecb1a504ce2b06df003a2c07de625114c766fb395",
-    "0ad3a8fb688f84325c44c71af2dc7f2fb020c372243744fe345060053c9aa073",
-    "0e1e10587692736a687380666f25670e6cca07bb49f50032f10cf7f205aefd51",
     "95342120dbe63dc578c34a65a21c2868fee88d54d530aabd46acf13e753339e5",
     "ad5cfe47c0ff4229a2f8ae2e6f278bab0085fb512fae61734930e69804e94b7c",
     "80c9ae8c88fbc46806257a08dde623bba364a55c5e2f24fe47c0e0de5a3535d8",
@@ -4999,13 +4995,13 @@
     "5fffc70f046fad4a02879976351d8b5d61d370ec9d811de9a93f9278a4c02a4d",
     "6dae6fd9e2927f7688271952730d2ec44e3dfd10883a32bc14444333dfc8de69",
     "4dd8169ef378d5ae9f0b50044a21a4fcb081ced3d6ff3e5e85b995a1d013b3db",
-    "352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89"
+    "352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89",
+    "fec4a8d479c1347e4f5aff731a7a989ac8215b77d1760e2be59f757123083cbb",
+    "3e62286e4d34b0931ff450b8cdd267b069c875fd8df8ffa46e1e0e3f59d50b2c",
+    "41c5dc0c2b3130fda3fb1eece33e88fbc7ff916368c83a2dafc9295f3171afd2",
+    "ff7017def7de5440c8fddea2424210305ca420ed48186e14ac96855e3a3d8e93"
   ],
   "titles": [
-    "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
-    "Roger Waters, Garbage, Emilio Estefan & More React to U.S. Attack on Cuba, Some With Condemnation, Others in Support",
-    "Every \"rogue AI\" incident was prompted to go rogue",
-    "Heavy snowfall blocks roads to Muktinath and Korala",
     "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
     "PlayStation Is Now Getting Roasted Over Cardboard Boxes",
     "Stevie Wonder, Trans-Siberian Orchestra & Elton John Holiday Classics Hit Hot 100 for First Time",
@@ -5301,19 +5297,23 @@
     "‘Run for Attire’ to connect Basantapur and Patan on International Topi Day",
     "Shakira, Thalia, Chayanne and More Latin Artists Share Their Wishes for 2027",
     "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-    "Tattle HN: Opus 5.5 is aggressivly checking licenses"
+    "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+    "Partly cloudy conditions likely in hilly regions today",
+    "Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album",
+    "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It"
   ],
   "daily": {
     "2027-01-01": {
-      "gaming": 2,
-      "entertainment": 2,
-      "nepal": 2,
-      "music": 2,
+      "gaming": 3,
+      "entertainment": 3,
+      "nepal": 3,
+      "music": 3,
       "tech": 1
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 20
+    "calls": 21
   }
 }
