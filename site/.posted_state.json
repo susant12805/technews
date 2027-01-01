@@ -1,10 +1,5 @@
 {
   "seen": [
-    "d3d12ce9908fa365c220fe84e8161aed6ac4088f18c047817c7251083f63fdc9",
-    "8d064a9a9ba6330eb5f5908e08b0a9816f331a12e765412cf1d017b27cbd4079",
-    "88c712076aea5ae158db21124269b208b268c94332a7bb3e6d00f6a4d994e458",
-    "1ec835e90f0997764e0d6f0d83699fdd5f66ee9b8d42d72e51cf66139a2ae4f1",
-    "7b4bc58727c13eef2a445efebf189d7d8a6454f8f05c389f565b80640ad3af45",
     "4efd965fccff6c9cabc4285b9aed694ecc2fc5b578e74df24e804c97cc715beb",
     "07785aad337902bcdd6459420bd88b7f02dd7c3008cb00134b74cf576489660f",
     "147c1904bd16cb1b697225606ed4ce56e442a0fcc6d8098ae6255cfada722227",
@@ -4999,13 +4994,14 @@
     "9b5df58937c2b7cf9bc566d5ce98f7684a7bcf790f1b5551e7f523dd91e957b3",
     "61c0c50aa96cca9d155ac60f6b1960a885b9bb3655336a75f75de501cae1c7e9",
     "1b2397733e65a3473b41cc2b5f7aa19c87369dafa0fe8936119e58e8c191abbf",
-    "cdc6b58e3c14e6bdf3f2843ad464c3ca8afb567c10950f4b29be1ce1441b31b2"
+    "cdc6b58e3c14e6bdf3f2843ad464c3ca8afb567c10950f4b29be1ce1441b31b2",
+    "b9a608729b4e9b7cb5b1b68977d2e6c8d22e50b4e3198a2dc57d5a871d61f831",
+    "3b42cc281cd8a865feb535884c2091ff69d9cdc9fe9e9458dca722ec6db37f53",
+    "077795892220a72e416a0256f0a1a4cadf76b7f189ef5d75207f1e2d981a5531",
+    "bc20ec7426f2a9afc725d78dcb4e67ad648879edf61b6fa9cc5109422885e3e8",
+    "6c1e933bbaee515a350b390acf26393934d003439ba06c6c7225dba95893136b"
   ],
   "titles": [
-    "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
-    "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead",
-    "Nepal expresses concern over US attack on Cuba",
-    "THR’s Most Anticipated Books of 2027",
     "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
     "Roger Waters, Tom Morello, Shirley Manson Condemn US Military Strikes on Cuba",
     "Removing a fraud prevention test from Claude",
@@ -5301,22 +5297,22 @@
     "Andy Cohen Is Engaged to Kevin Sobieski",
     "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
     "Human trafficking concerns prompt stricter visit visa checks at Tribhuvan International Airport",
-    "Opus 5.6 refuses to engage in jokes about Anthropic or Dario"
+    "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "The Video Games We Played the Most in 2026",
+    "Kiefer Sutherland Hit With Battery Charge & More Over Alleged Uber Driver Assault; ’24’ Star Looking At Jail Time If Found Guilty",
+    "Gregorian New Year 2027 begins with celebrations",
+    "Love Listening to Music in Other Languages? Here’s How to Finally Understand the Lyrics"
   ],
   "daily": {
-    "2026-12-31": {
-      "entertainment": 20,
-      "nepal": 20,
-      "music": 20,
-      "gaming": 20,
-      "business": 8,
-      "tech": 12,
-      "science": 4,
-      "ai": 2
+    "2027-01-01": {
+      "gaming": 1,
+      "entertainment": 1,
+      "nepal": 1,
+      "music": 1
     }
   },
   "llm": {
-    "date": "2026-12-31",
-    "calls": 200
+    "date": "2027-01-01",
+    "calls": 8
   }
 }
