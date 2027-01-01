@@ -1,8 +1,5 @@
 {
   "seen": [
-    "162f43b70ec5f1e1c47ccec6a265b41142f16ad097bb50a2c7cb72be5d44c444",
-    "60b8ad9be12a8bae1594721977102a3455108fd55694c1ff1cf49162deb5ab02",
-    "5d6b10b98db7bbb5674b4957a91d2a727c739acd6f1ecdbcd97f0144c714c02f",
     "1e6987e4c9050fd3d680a825cc84dc53cae7eec62a4d07f93364aa0c2c77bd38",
     "6fdfc295b6bb1fcaa102a487c134a584256d7f38c5a03852eda5bdbf664aec77",
     "f4d134a368ded5719432043e490fc2d5107aed23fa23b6caccd1c5928f32608b",
@@ -4999,12 +4996,12 @@
     "e2508dacb88c44d4739784ca3af2e7a6517c3e53d704f39d686ee4442f2e76fc",
     "929f20156c66a745c91516fb0c893bfc2e99c917984d2208b732a0d777ec4838",
     "b702b38a92410dc8eb2b3572f6ca022efdf276ef133252673e22d4f1fed37f76",
-    "0f8798606dd7febff1aa30a0187921593ddd46207ae9dd83db7354f7c5e03f31"
+    "0f8798606dd7febff1aa30a0187921593ddd46207ae9dd83db7354f7c5e03f31",
+    "afc862b82a915cc426ac6090e99f65d638f3a3edfd4e432e1283b03e7ef0b33c",
+    "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
+    "2f7a7f7a7b92f62a14ef70ab8881699df4052661aead890fcc4babfbab2ad82b"
   ],
   "titles": [
-    "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
-    "A new app wants to redefine your relationship with phone calls",
-    "PlayStation has been training AI on your personal data for months",
     "Four fugitives on Interpol Red Notices arrested in UAE, brought back to Nepal",
     "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
     "‘Spider-Man: Brand New Day’ Extended Cut Starts Streaming on Netflix After Record-Breaking Theatrical Release",
@@ -5301,21 +5298,24 @@
     "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
     "Energy bills rise for millions as new price cap kicks in",
     "Read an extract from Stories of Your Life and Others by Ted Chiang",
-    "The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry"
+    "The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry",
+    "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
+    "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "Nepal records highest-ever tourist arrivals in 2026"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 7,
-      "entertainment": 9,
-      "nepal": 9,
+      "entertainment": 10,
+      "nepal": 10,
       "music": 7,
-      "tech": 2,
+      "tech": 3,
       "science": 3,
       "business": 2
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 90
+    "calls": 91
   }
 }
