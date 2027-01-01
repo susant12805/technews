@@ -1,6 +1,5 @@
 {
   "seen": [
-    "4ce95d176c6cd156125d90f9c247dcdd6697287de203af8ff73003045d655c27",
     "8f02912c44664508e589b6377ed4d2002b5e4de74444d3488a42344d8cf5b9e3",
     "10f138ffd75174fc8a71867b06d23688ac4b316759a6d58c5db59afbacf66d3c",
     "d10fb2127a0e82b4daba7a4f7131c74577170982807fe01981f90615b48ebaa1",
@@ -4999,10 +4998,10 @@
     "1b30ed37ed2e6469e929747d73b521e53e33d36c5d0423aa79e5d32e1316ffaa",
     "97b6a8ace1b764c4207a707cb75b2cd7e83d7bcb9c7b8a242de1106a9be169cb",
     "9d20f305eb4aaf5b7bcafd2e2ed1e75289fd892718ecb5fa4c48d537221b92c4",
-    "367f1e71a966fa9ac4caac5112716e5e3578dcf4525ae3ac00e9ee34efdfee91"
+    "367f1e71a966fa9ac4caac5112716e5e3578dcf4525ae3ac00e9ee34efdfee91",
+    "47bc13f02e6a31c32f7d016fb93ff9a069cd7327196dc25f0c7374a32e6fa302"
   ],
   "titles": [
-    "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
     "Intercepting cancer allows us to stop the disease before it even starts",
     "Kalapani, Lipulekh and Limpiyadhura are integral parts of Nepal: Finance Minister Wagle",
     "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
@@ -5301,7 +5300,8 @@
     "Cameras installed in high-risk areas to monitor tiger movements",
     "Andy Cohen Details Proposal During New Year’s Eve Coverage With Anderson Cooper",
     "Music Executives & Other Behind-the-Scenes Players We Lost in 2026",
-    "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026"
+    "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
+    "Ask HN: Good alternatives to Claude?"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 5,
       "nepal": 5,
       "music": 5,
-      "tech": 1,
+      "tech": 2,
       "science": 1,
       "business": 1
     }
