@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c00839e413081cfae44c7049d04baf366fa81038f38aa2f0ce15cf87c4814786",
     "3162cb18ba14548e4b1cd153cd5820746091022ca319fa1ee8b3f92220431aad",
     "9aa532f4834093146079aaea00575daefad8a67a14d1a9a95fce60e46a072f74",
     "c52ae781e5db0379131ee81ace8de2bc70ad734eb740f1bca8480c0b211de626",
@@ -4999,10 +4998,10 @@
     "a642276decdfae88803392ff2ee378dcaab2720464df5647e3e0c8ca06786f0b",
     "852ce244c981e6aaa59f0cc7cae2784dc46b46a0d5ed404023037a0284ec600e",
     "2b6b127cd35e5f0220541a52d53c6a904b30c04ae53ebf596fa6eb9b10f85b57",
-    "7a6410f8219be2c505951b20a9adfc57b40ec8c0fd69e53306c41d52e7589357"
+    "7a6410f8219be2c505951b20a9adfc57b40ec8c0fd69e53306c41d52e7589357",
+    "40df58faa15bc3a743bf8f6d32ca94064548e77228d1f4730badc3f2164d2dcb"
   ],
   "titles": [
-    "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
     "Five parties including NCP, JSP oppose US attack on Cuba",
     "Kenneth Shepard’s Top 10 Games Of 2026",
     "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -5301,7 +5300,8 @@
     "Google raises Pixel 11 prices by up to $350",
     "Dadeldhura schools record 5,500 dropouts in three years",
     "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-    "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’"
+    "JoJo Engaged to Jazz Pianist Emmet Cohen: ‘Out: Boyfriend. In: Fiancé’",
+    "TRELLIS.3"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 17,
       "nepal": 17,
       "music": 17,
-      "tech": 9,
+      "tech": 10,
       "science": 5,
       "business": 2,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 165
+    "calls": 166
   }
 }
