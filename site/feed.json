@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T21:10:25.402783+00:00",
+  "updated": "2027-01-01T21:45:29.006537+00:00",
   "posts": [
+    {
+      "id": "b51d4c040bbc3c0d09250b3e4062821a759162d112967b09adc4712ceeca897c",
+      "created_at": "2027-01-01T21:45:29.006537+00:00",
+      "category": "tech",
+      "headline": "SpaceX Takes Ownership of All Inputs to Grok",
+      "summary": "SpaceX has taken ownership of all inputs used for the Grok AI system. The update comes from recent source data regarding the platform.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b51d4c040bbc3c0d09250b3e4062821a759162d112967b09adc4712ceeca897c",
+      "headline_ne": "स्पेसएक्सले ग्रोकका लागि सबै इनपुटहरूको स्वामित्व लियो",
+      "summary_ne": "स्पेसएक्सले ग्रोक एआई प्रणालीका लागि प्रयोग हुने सबै इनपुटहरूको स्वामित्व लिएको छ। यो अपडेट प्लेटफर्मसम्बन्धी हालैको स्रोत डेटाबाट आएको हो।",
+      "source_title": "SpaceX takes ownership of all inputs to Grok",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T21:45:29.006537+00:00"
+    },
     {
       "id": "866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90",
       "created_at": "2027-01-01T21:10:25.402783+00:00",
@@ -180,8 +197,9 @@
       "headline_ne": "साबुनका फोका प्रयोग गरेर अनौठा क्वान्टम भर्टिस मोडल गर्न सकिने",
       "summary_ne": "अवरोध पार गरेर बग्ने साबुनको झोल वर्णन गर्ने गणित क्वान्टम व्यवहारसँग मिल्दोजुल्दो रहेको अनुसन्धानकर्ताहरूले पत्ता लगाएका छन्। यसले अनौठा क्वान्टम भर्टिस मोडल गर्न साबुनका फोकाहरू प्रयोग गर्न अनुमति दिन्छ।",
       "source_title": "Exotic quantum vortexes can be modeled with soap bubbles",
-      "trend": 0,
-      "hot": false
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T21:45:23.178650+00:00"
     },
     {
       "id": "40df58faa15bc3a743bf8f6d32ca94064548e77228d1f4730badc3f2164d2dcb",
@@ -2448,23 +2466,6 @@
       "hot_since": "2026-12-31T11:05:30.346836+00:00",
       "headline_ne": "‘एभेन्जर्स: डूम्सडे’ पछि मार्वलले ब्ल्याक विडोको ट्रिब्युट भिडियो सार्वजनिक गर्‍यो, डिज्नीको मुद्दासँगै स्कारलेट जोहासनलाई फर्काउन फ्यानहरूको माग",
       "summary_ne": "MCU मा स्कारलेट जोहासनको ब्ल्याक विडोको मृत्यु भइसकेको हुन सक्छ, तर ‘एभेन्जर्स: डूम्सडे’ मा देखिएझैं उनको सम्झना अझै पनि जीवित छ। हालै प्रदर्शित ‘एभेन्जर्स: डूम्सडे’ मा क्रिस इभान्सको स्टिभ रोजर्सले यलेना भेलोभासँग कुरा गर्ने क्रममा नतासा रोमनोफको मृत्युलाई स्मरण गरेका छन्।"
-    },
-    {
-      "id": "4477b4b24295a3c2590ceb973dd1a74755e246f5f4395ff691dbaa09abbddfa3",
-      "created_at": "2026-12-31T11:05:30.343918+00:00",
-      "category": "nepal",
-      "headline": "Government Renames Prime Minister’s Natural Disaster Relief Fund",
-      "summary": "The government has renamed the Prime Minister’s Natural Disaster Relief Fund to the Prime Minister’s Disaster Risk Reduction and Management Fund. The decision was made during the 22nd meeting of the National Council for Disaster Risk Reduction and Management held on Wednesday.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/31/581682/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2026/12/National-Council-for-Disaster-Risk-Reduction-and-Management-e1798712813570-400x220.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4477b4b24295a3c2590ceb973dd1a74755e246f5f4395ff691dbaa09abbddfa3",
-      "headline_ne": "प्रधानमन्त्री दैविप्रकोप उद्धार कोषको नाम परिवर्तन",
-      "summary_ne": "सरकारले प्रधानमन्त्री दैविप्रकोप उद्धार कोषको नाम परिवर्तन गरी प्रधानमन्त्री विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन कोष राख्ने निर्णय गरेको छ। बुधबार सम्पन्न राष्ट्रिय विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन राष्ट्रिय परिषद्को २२औँ बैठकले सो निर्णय गरेको हो।",
-      "source_title": "PM’s Natural Disaster Relief Fund renamed",
-      "trend": 4,
-      "hot": true,
-      "hot_since": "2026-12-31T11:05:30.343918+00:00"
     }
   ]
 }

@@ -1,9 +1,5 @@
 {
   "seen": [
-    "99069bcb5c4c1ec3569c32d9cc38951de06e924b4b7aa9f9f7ac6f6db135124d",
-    "0043960287a5458fdf9419b5525d607abab2daaf1c4c81dbd967dc527e6cc71a",
-    "11d922fc492eb294005a1e462bb7f6b33df11f569e2347b426c7951ad3a79030",
-    "25e48d3e676b082f7ba8361350778f839469d249f8b3179342ab6f44f1611ed6",
     "e22aeb20866daf72d75a4929cd3a363b3c23edc4f094e2ce7f5216d54328a0ee",
     "80181a6147b8f1270cab672ed077ab4b8aaa0fc881afb6ab601e40a442660c0a",
     "4c1706b5e9bfc1f6331e693a231cf670cea84b538e71c364310d1d13c79b6503",
@@ -4999,10 +4995,13 @@
     "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
     "23afbb9461d350b35971b9112b02ef1b832a3ef7ef6aefb9965a29dade5853ee",
     "866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90",
-    "3a368a4a39b1ab87281abac18a1cd6bc21d5c3b30a97a0bfc9b4f762991e4567"
+    "3a368a4a39b1ab87281abac18a1cd6bc21d5c3b30a97a0bfc9b4f762991e4567",
+    "a96bccb46a8cb911abdc88cb6e08ab1fa1aff0893dbc13a3fd88a957ac62d07a",
+    "b51d4c040bbc3c0d09250b3e4062821a759162d112967b09adc4712ceeca897c",
+    "832073b3621029b978be2106583339cb4e5f390b57a978f409d445d63a554bd1",
+    "80a5a0d7447dfba4616ea57d19e6c003ffd8d6fd27849e7b4e99be029ab69af9"
   ],
   "titles": [
-    "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software",
     "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
     "US Embassy issues demonstration alert as protests loom in Kathmandu",
     "Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist",
@@ -5301,7 +5300,8 @@
     "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
     "2027: The year of municipalities",
     "The frustrations of Show HN in the AI age",
-    "Plaud says a hacker may have accessed your private recordings and conversations"
+    "Plaud says a hacker may have accessed your private recordings and conversations",
+    "SpaceX takes ownership of all inputs to Grok"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 19,
       "nepal": 19,
       "music": 19,
-      "tech": 14,
+      "tech": 15,
       "science": 6,
       "business": 2,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 189
+    "calls": 190
   }
 }
