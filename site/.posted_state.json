@@ -1,6 +1,5 @@
 {
   "seen": [
-    "d3bc0207a2ce1a56d6c611b8f971fb1182db418e884511b0741e68f0f16afda1",
     "acec2468529c141b85f70afd84b19e78c38c36588e7be3f9f76c954d774ec1e0",
     "86e13a3f85eb1b5f8f8de6217571ea8fcde907b256b275d811d6ce6013178400",
     "30b40f678208bf735e6fe9f60147b59ff5100e0ba0faf2095668cb6a76bc8831",
@@ -4999,7 +4998,8 @@
     "c617f6a06f6bd2f8f95643da33553b9be258bf87474d0f7cffa2337034f2d34a",
     "9ff59d84d2948ee464cbf0d68c0598adbe27ecd1a855366e12f1b7ab25fd170f",
     "11e47b53d3cb96ba70a06737159e537a2d1aa5c387f135ac9bbaf262e2f4981c",
-    "66f4f464b61bc221498a444d5ef417414bc3faf7ed7d4971fb0c3d669f86ce31"
+    "66f4f464b61bc221498a444d5ef417414bc3faf7ed7d4971fb0c3d669f86ce31",
+    "077c7e9211823764df2efc0ea14e53c80205c3a93b940688caf0046ae8bda3fd"
   ],
   "titles": [
     "Anthropic removes Claude feature that silently scanned your devices",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 52
+    "calls": 53
   }
 }
