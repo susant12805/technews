@@ -1,10 +1,5 @@
 {
   "seen": [
-    "86e13a3f85eb1b5f8f8de6217571ea8fcde907b256b275d811d6ce6013178400",
-    "30b40f678208bf735e6fe9f60147b59ff5100e0ba0faf2095668cb6a76bc8831",
-    "dbad8821f6b15b40ee3298fa75b8bc98c7e873097bf5f6f6f7bdb32e62fdfd7b",
-    "7d4d97097b6d27aa39a023d335338e0a9d766e0a9ca0d9ed0300baaf02c5a3dd",
-    "2ae4826d00590771b7d6e73904213cb0f35906ece685b3353a2c33ccecf38973",
     "e06d43cd7ff9f92df3e295f2053803848f1654cdbb4cebac71e20f4cfbe5e8bd",
     "0377ef84a0e9eaf74531d45de1ef2c6596358dba8451da9f3334f4da12d2606c",
     "09df813692247c5c40e32515cd930f0ac400b1a5bed2c601b92b9d10c77d23c7",
@@ -4999,10 +4994,14 @@
     "11e47b53d3cb96ba70a06737159e537a2d1aa5c387f135ac9bbaf262e2f4981c",
     "66f4f464b61bc221498a444d5ef417414bc3faf7ed7d4971fb0c3d669f86ce31",
     "077c7e9211823764df2efc0ea14e53c80205c3a93b940688caf0046ae8bda3fd",
-    "6444f4a097b508a6ae51f0b41c39184503bde55328f35c96c77f6b6989e694aa"
+    "6444f4a097b508a6ae51f0b41c39184503bde55328f35c96c77f6b6989e694aa",
+    "18b40f50a98ea440b8557898dad86af4a90c10366c5fa33979ea3176e9b0b587",
+    "516649c404415d9880e78812f2b4af864f14dbf0a1dee51d44d9d82b06ad1e60",
+    "fbd383d56c30b3fdb6716d737dbbf9d4b78054765dc3f6a0ad222e5b567a50dd",
+    "b228fe6a11ff191240b5da4e146e9f28be7116cce5a641413bb2bb82fb25d4ef",
+    "da5cdeef2238c069ef5b4547817461ed146fddb6bc592f70696656cb82da7e88"
   ],
   "titles": [
-    "Anthropic removes Claude feature that silently scanned your devices",
     "Discounter retailer Poundstretcher on brink of administration",
     "The first in-body CRISPR treatment is expected to be approved soon",
     "Federal Parliament session summoned for January 4",
@@ -5301,12 +5300,13 @@
     "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
     "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
     "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
-    "New Year Resolutions"
+    "New Year Resolutions",
+    "Alicia Keys Set to Return as Grammys Host for First Time Since 2020"
   ],
   "daily": {
     "2027-01-01": {
       "gaming": 6,
-      "entertainment": 6,
+      "entertainment": 7,
       "nepal": 6,
       "music": 6,
       "tech": 2,
