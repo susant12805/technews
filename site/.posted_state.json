@@ -1,8 +1,5 @@
 {
   "seen": [
-    "a7cc9f119ea1c01b575136a40d5ed0b1a8f3223d95e2f86660d97e32a98d3f1a",
-    "ea9ffc2f2ca8ec7ff3d2689959b3e5841009669f6d2e1d6582b04998390ff5eb",
-    "f5caf709d83e908a7b75e79f564652f3348dacc274316041918d2e5f5caf90da",
     "95ca1a640bee18623d279326093e14ba96d2eb07324a58575998b19bd95b889b",
     "162f43b70ec5f1e1c47ccec6a265b41142f16ad097bb50a2c7cb72be5d44c444",
     "60b8ad9be12a8bae1594721977102a3455108fd55694c1ff1cf49162deb5ab02",
@@ -4999,11 +4996,12 @@
     "5c7e1a013d2fb4341bfcf4e67d8e6e24a2e74cc49545c75a26238611d8562a06",
     "c4eb8aef9aa36cd93a3bf3da58e43b390c71fc532c06a6b32df84608faf6e6f0",
     "c117d1992a69ac4f2d88c004904765f9b200dc368b43a658396ed43701871e8f",
-    "cf38c42d9f596266044a9ca659fbcbf64228c10ee195ab24f975dbbe6af29bc5"
+    "cf38c42d9f596266044a9ca659fbcbf64228c10ee195ab24f975dbbe6af29bc5",
+    "e2508dacb88c44d4739784ca3af2e7a6517c3e53d704f39d686ee4442f2e76fc",
+    "929f20156c66a745c91516fb0c893bfc2e99c917984d2208b732a0d777ec4838",
+    "b702b38a92410dc8eb2b3572f6ca022efdf276ef133252673e22d4f1fed37f76"
   ],
   "titles": [
-    "Ordinances introduced to remove legal hurdles to investment, infrastructure development: Minister Gautam",
-    "RECLab Prizes: ‘Mother of Sugar,’ ‘Off-Season,’ ‘La Unión’ Stand Out as Spanish Films to Track in 2027",
     "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
     "A new app wants to redefine your relationship with phone calls",
     "PlayStation has been training AI on your personal data for months",
@@ -5301,7 +5299,9 @@
     "Gold price falls by Rs 600 per tola, silver remains unchanged",
     "RPP to register private member’s bill on continuity of citizenship by descent",
     "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
-    "Energy bills rise for millions as new price cap kicks in"
+    "Energy bills rise for millions as new price cap kicks in",
+    "Read an extract from Stories of Your Life and Others by Ted Chiang",
+    "The New Scientist Book Club’s verdict on The Age of Alchemy: a fantastic romp through chemistry"
   ],
   "daily": {
     "2027-01-01": {
@@ -5310,12 +5310,12 @@
       "nepal": 9,
       "music": 7,
       "tech": 2,
-      "science": 1,
+      "science": 3,
       "business": 2
     }
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 83
+    "calls": 84
   }
 }
