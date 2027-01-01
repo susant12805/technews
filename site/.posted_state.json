@@ -1,7 +1,5 @@
 {
   "seen": [
-    "345f38eff14ec18e594918f62e318a6390a1c03c930d16956ba9dccd581c00c2",
-    "bc5fd16d6e33c71dcc1e8d653a55c016190c3a000298748504f2c22645fda294",
     "ddb17db077877a5d7cd8062063ae5a64414581b3785a56ca5dccf4f1767d993f",
     "a9077a1cc86118d1f9252fe4ecd0c4f04e8ef7dd6228ec9333a31da34d25d3d1",
     "f097506fbe0760228cdcb01a8d650306f71a939e74ffe4d3cb6bbc392af3ae9e",
@@ -4999,10 +4997,11 @@
     "03ff2ab91c3650f39953f9097ffffb2438491ea0bc8563127b0f256677619384",
     "006c2988a151569f80c6a2231fe785029f4545a535fc78f6ee2a00fdc720f554",
     "7c364ba29e775625249a22111bfc585662a337951d54874dfa9858ee2dad50bb",
-    "65297ee2f50aef489d714c5ddbc16eeab3867f6b36c5d1c54e86caa8c25e37d4"
+    "65297ee2f50aef489d714c5ddbc16eeab3867f6b36c5d1c54e86caa8c25e37d4",
+    "526f43594b8435b991dcb4e42eb850ff92257c1904be3b36a3191dba0729f733",
+    "8172fc6ad1bfce41046346fb840f9919b0e8bf63a5784c55fc75703135ff590c"
   ],
   "titles": [
-    "We dug, we pestered, we published: our favorite scoops of 2026",
     "YouTuber Any Austin Responds To Criticism For Vibe-Coding App Used In GTA 6 Video",
     "Charge sheet filed against 50 over alleged irregularities at DDC",
     "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
@@ -5301,7 +5300,8 @@
     "Exotic quantum vortexes can be modeled with soap bubbles",
     "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
     "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift",
-    "Record tourist arrivals prompt Nepal to launch special tourism campaigns in India and China"
+    "Record tourist arrivals prompt Nepal to launch special tourism campaigns in India and China",
+    "What if the bottleneck is software demand, not supply?"
   ],
   "daily": {
     "2027-01-01": {
@@ -5309,7 +5309,7 @@
       "entertainment": 18,
       "nepal": 18,
       "music": 18,
-      "tech": 10,
+      "tech": 11,
       "science": 6,
       "business": 2,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-01",
-    "calls": 171
+    "calls": 172
   }
 }

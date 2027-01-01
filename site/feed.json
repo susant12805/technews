@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T19:25:25.131069+00:00",
+  "updated": "2027-01-01T19:35:23.112861+00:00",
   "posts": [
+    {
+      "id": "526f43594b8435b991dcb4e42eb850ff92257c1904be3b36a3191dba0729f733",
+      "created_at": "2027-01-01T19:35:23.112861+00:00",
+      "category": "tech",
+      "headline": "Is software demand the real bottleneck instead of supply?",
+      "summary": "A recent discussion on Hacker News explores the possibility that software demand, rather than supply, is the true industry bottleneck. The topic is based on a blog post examining software development limits.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=526f43594b8435b991dcb4e42eb850ff92257c1904be3b36a3191dba0729f733",
+      "headline_ne": "सफ्टवेयर आपूर्ति होइन, माग नै पो मुख्य बाधा हो कि?",
+      "summary_ne": "हकर न्युजमा भएको हालैको एक छलफलले सफ्टवेयर आपूर्तिभन्दा पनि माग नै उद्योगको मुख्य बाधा हुन सक्ने सम्भावनाको खोजी गरेको छ। यो विषय सफ्टवेयर विकासको सीमाहरूको परीक्षण गर्ने ब्लग पोस्टमा आधारित छ।",
+      "source_title": "What if the bottleneck is software demand, not supply?",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-01T19:35:23.112861+00:00"
+    },
     {
       "id": "7c364ba29e775625249a22111bfc585662a337951d54874dfa9858ee2dad50bb",
       "created_at": "2027-01-01T19:25:25.131069+00:00",
@@ -42,8 +59,9 @@
       "headline_ne": "क्यालिफोर्नियामा भारी वर्षाका कारण रोज बावल खेल शनिबारसम्मका लागि स्थगित",
       "summary_ne": "क्यालिफोर्नियामा भारी वर्षा र बाढी तथा चक्रवातको चेतावनीका कारण पासोडेनामा हुने यस वर्षको रोज बावल खेल आगामी जनवरी २ शनिबारसम्मका लागि सारिएको छ। कलेज फुटबल प्लेअफ, टर्नामेन्ट अफ रोजेस र पासाडेना शहरलगायतका निकायले संयुक्त रूपमा यो स्थगितको घोषणा गरेका हुन्।",
       "source_title": "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2027-01-01T19:35:18.965694+00:00"
     },
     {
       "id": "d69c4eb4108d94bdc43b3572f6305c32ab1c05feb9ddcee52082e4b739613761",
@@ -2439,23 +2457,6 @@
       "hot": false,
       "headline_ne": "‘अमेरिकन ब्वाई’ गायिका इस्टेलका लागि सबैतिर ‘रोजेस’: ‘मेरो स्वभाव सधैँ खुसी खोज्नु हो’",
       "summary_ne": "वार्षिक रोज परेडको ग्रान्ड फिनालेमा मुख्य प्रस्तुति दिनुअघि, गायिकाले आफ्नो एप्पल म्युजिक शोको छैटौँ वार्षिकोत्सव र नयाँ पुस्तक लेखनबारे कुराकानी गरेकी छिन्।"
-    },
-    {
-      "id": "4e5606c46cbc0feb4f1daa7be530080de6b8668a1f1da94ef94814266f222a06",
-      "created_at": "2026-12-31T08:40:40.853145+00:00",
-      "category": "entertainment",
-      "headline": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
-      "summary": "Robert Eggers’ medieval horror film “Werwulf” has been refused a certificate by India’s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. “An examination committee found the film unfit for certification due to multiple…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/09-Werwulf-1.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4e5606c46cbc0feb4f1daa7be530080de6b8668a1f1da94ef94814266f222a06",
-      "source_title": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
-      "trend": 3,
-      "hot": true,
-      "headline_ne": "रोबर्ट एगर्सको फिल्म ‘वेरवुल्फ’ लाई भारतमा प्रदर्शन अनुमति अस्वीकार, सेन्सर बोर्डका प्रमुखद्वारा पुष्टि",
-      "summary_ne": "रोबर्ट एगर्सको मध्यकालीन हरर फिल्म “वेरवुल्फ” लाई भारतको सेन्ट्रल बोर्ड अफ फिल्म सर्टिफिकेसन (CBFC) ले प्रमाणपत्र दिन अस्वीकार गरेको छ, जसले गर्दा भारतमा यसको पूर्वनिर्धारित जनवरी १ को थिएटर रिलिज रोकिएको छ। “एक जाँच समितिले फिल्मलाई विभिन्न कारणले गर्दा… प्रमाणपत्रका लागि अयोग्य ठहराएको छ।”",
-      "hot_since": "2026-12-31T17:35:24.481669+00:00"
     }
   ]
 }
