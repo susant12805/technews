@@ -1,6 +1,5 @@
 {
   "seen": [
-    "963b62eb8dfde4d80e84c966de3d145b3c805e36b532fac78db3de9657ada3c6",
     "93749c948c43517fb22de43c5934323ab909518a8dab7821d00738a2ccb62a07",
     "5370b4147effa3e4ad03366c90c968fad2ba12acc3d12fd5c5d286a0b8e5a608",
     "a615f998667b86c4432e6090c64ade52d3fde5cb5dc5b2d1b4bf34628eb9f80f",
@@ -4999,10 +4998,10 @@
     "d72a6dd9c5f5b558301d33a670f53f84bb359346d3d30ab8cdd3f82b55bfc140",
     "cec690aca4f30f45218c9a3e1f3412d674d602e67d775f26d7f8612cf41e8caa",
     "41b1db4c912d139893ebc35cf7af6f2e43b5437ca08786e30dac6f980cf1fc40",
-    "502d794d46ec642ffc05cb30a712d3093424453e8153d4f211968f829b9f3792"
+    "502d794d46ec642ffc05cb30a712d3093424453e8153d4f211968f829b9f3792",
+    "51960952fba8e8ffa4f950f20a26d1d06cb3f11f71b34d89645c5f5d5ebbe3f7"
   ],
   "titles": [
-    "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
     "Floodlight installation at Gautam Buddha Cricket Stadium to begin this fiscal year",
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
     "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off",
@@ -5301,13 +5300,14 @@
     "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
     "Nepal expresses concern over evolving situation in West Asia",
     "40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream",
-    "Middle East conflict could tip world closer to recession, economist warns"
+    "Middle East conflict could tip world closer to recession, economist warns",
+    "Safety of Nepalis in West Asia is govt’s top priority: Foreign Minister Khanal"
   ],
   "daily": {
     "2027-01-02": {
       "entertainment": 10,
       "music": 4,
-      "nepal": 13,
+      "nepal": 14,
       "tech": 3,
       "gaming": 13,
       "science": 1,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 130
+    "calls": 131
   }
 }

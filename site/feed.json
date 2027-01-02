@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-02T13:30:35.019376+00:00",
+  "updated": "2027-01-02T14:40:36.451210+00:00",
   "posts": [
+    {
+      "id": "51960952fba8e8ffa4f950f20a26d1d06cb3f11f71b34d89645c5f5d5ebbe3f7",
+      "created_at": "2027-01-02T14:40:36.451210+00:00",
+      "category": "nepal",
+      "headline": "Safety of Nepalis in West Asia is Top Priority, Says Foreign Minister",
+      "summary": "Foreign Minister Shisir Khanal stated that protecting hundreds of thousands of Nepalis in West Asia is a top priority due to escalating regional tensions. He noted that the Ministry of Foreign Affairs and diplomatic missions abroad are on high alert.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2027/02/581954/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2027/01/Shisir-Khanal-e1798898589505-400x220.jpeg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=51960952fba8e8ffa4f950f20a26d1d06cb3f11f71b34d89645c5f5d5ebbe3f7",
+      "headline_ne": "पश्चिम एशियामा रहेका नेपालीहरूको सुरक्षा सरकारको पहिलो प्राथमिकता: परराष्ट्रमन्त्री खनाल",
+      "summary_ne": "परराष्ट्रमन्त्री शिशिर खनालले क्षेत्रीय तनाव बढेकाले पश्चिम एशियामा रहेका लाखौं नेपालीहरूको सुरक्षा सुनिश्चित गर्ने सरकारको प्रतिबद्धता दोहोर्याउनुभएको छ। उहाँले परराष्ट्र मन्त्रालय र विदेशस्थित नेपाली कूटनीतिक नियोगहरूलाई उच्च सतर्कतामा राखिएको बताउनुभयो।",
+      "source_title": "Safety of Nepalis in West Asia is govt’s top priority: Foreign Minister Khanal",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "e49db3535f387b0b8664381c8b02094ecb82351be0644f0daae07842a0470563",
       "created_at": "2027-01-02T13:30:35.019376+00:00",
@@ -2445,23 +2461,6 @@
       "hot_since": "2026-12-31T21:50:26.701657+00:00",
       "headline_ne": "एन्डी कोहेन केभिन सोबिएस्कीसँग इन्गेज्ड भए",
       "summary_ne": "ब्राभोका हाकिमले बिहीबार राती सीएनएनको 'न्यु इयर्स इभ लाइभ' को आयोजना गर्ने आफ्नो र एन्डरसन कुपरको १० औँ पटकको कार्यक्रमको ठीक अगाडि यो खबर साझा गरेका हुन्।"
-    },
-    {
-      "id": "ba947325f8358a40b9434f96c84659a530da6a3b7ecba0d03b0c129224d994ee",
-      "created_at": "2026-12-31T21:50:26.682511+00:00",
-      "category": "gaming",
-      "headline": "Russia Declares Metro Developer 4A Games 'Undesirable'",
-      "summary": "Russia has officially designated 4A Games, the developer behind the upcoming Metro 2039, as an undesirable organization. The declaration comes just weeks before the game's scheduled release.",
-      "source_name": "Eurogamer.net Latest Articles Feed",
-      "source_url": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
-      "image": "https://assetsio.gnwcdn.com/metro-2039_qZB5f9I.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ba947325f8358a40b9434f96c84659a530da6a3b7ecba0d03b0c129224d994ee",
-      "headline_ne": "रुसले मेट्रो गेम विकासक फोर ए गेम्सलाई 'अछूत' घोषणा गर्‍यो",
-      "summary_ne": "रुसले आगामी खेल मेट्रो २०३९ का विकासक फोर ए गेम्सलाई एक 'अछूत' संस्थाको रूपमा घोषणा गरेको छ। यो घोषणा खेलको निर्धारित रिलीज हुनुभन्दा केही साताअघि आएको हो।",
-      "source_title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T21:50:26.682511+00:00"
     }
   ]
 }
