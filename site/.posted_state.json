@@ -1,9 +1,5 @@
 {
   "seen": [
-    "6a6434df1dd7e44a1af522722a15bc64524fb55d704d2a94fc578486823cc2db",
-    "15988a42b9f8dcfbe28e6d731eef5a9f0c779ba392ba44821e8f223ad813f70e",
-    "f7087916fb9d231aa5f752bae025347e6b148007ea32fa9941bb8a3be8b208d1",
-    "0919e6d521f12aa0eb6ee6f33f28b421b096e9726b9e10f475c3ecb615ae55aa",
     "19abe2a12328028b2635347147678495cf31c758d9959b8fcc03c973185f36a8",
     "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
     "f5f550440185d4057e09d653f478a0d5b659b6ae576c581ac16af0a832591a20",
@@ -4999,12 +4995,13 @@
     "e0f8b28eb3e20801d8d0843a70c629c6c1a827916b359a56ba570cc1474aba82",
     "2fe746648fa516cdb65a6cbc003aecec70de5786c4b5b403dd54bf102aaf3a88",
     "e245c3cbddc461f8af42cb4dfad17a47007ef393ddda4ba5fb538acba36e6535",
-    "c87b8200b6dcc63446e74836bbf9afd3820d5f329757e3c6b46b3f8b42d0a669"
+    "c87b8200b6dcc63446e74836bbf9afd3820d5f329757e3c6b46b3f8b42d0a669",
+    "ad748a2bc10a3420da2d2d809ffdaec17c98c1c156a8832e59116372da525427",
+    "b7f3df32b64bd6713c785bf977406e4a938a835d50d42468ff05286ec7b335a7",
+    "bd94f9bb9b4322d0d51c7e2619aaf735f16368831441758331c794cb0859dbdf",
+    "a8bcdd0b12ace38ffe1dc8a8fd4d06004435917a16a54d50d9c62f47487b0525"
   ],
   "titles": [
-    "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
-    "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart",
-    "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
     "Govt takes tough stance against smuggling, revenue leakage: Minister Wagle",
     "‘Avengers: Doomsday’ Sparks Madvillain’s ‘All Caps’ Debut on Hot R&B/Hip-Hop Songs Chart",
     "It’s Wild Watching Steam Become Useless In Real Time",
@@ -5301,15 +5298,18 @@
     "A bad week for Anthropic and privacy",
     "AI doesn't seem to have lifted productivity",
     "Abraham Vazquez, Corridos Tumbados Singer-Songwriter Signed to Double P Records, Dies at 28",
-    "Tell HN: Going back to hand coding feels great in 2027"
+    "Tell HN: Going back to hand coding feels great in 2027",
+    "Poindexter Yothers, ‘Return From Witch Mountain’ Child Actor, Dies at 60",
+    "Tom Cruise’s $1.5 Billion Legacy Sequel Is Taking Over Paramount+ Again — and It’s Easy to Guess Why",
+    "NC President Thapa calls for party unity, urges leaders to put collective interests first"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 17,
+      "entertainment": 18,
       "music": 7,
-      "nepal": 17,
+      "nepal": 18,
       "tech": 5,
-      "gaming": 17,
+      "gaming": 18,
       "science": 1,
       "business": 1,
       "ai": 1
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 170
+    "calls": 171
   }
 }
