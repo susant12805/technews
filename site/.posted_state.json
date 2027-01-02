@@ -1,6 +1,5 @@
 {
   "seen": [
-    "c246c7b30bfd0ae13334e04f3ddd57d9d27ce6553059455aea311cfb5ad70bae",
     "4f556c756d729641c4f34521510ade9af7e1f32bba8e835ecc47c24a6d42a8bb",
     "a2425328710a8f3020cf7fa5dc736103e9f37f1e032421d9f6eec734ed726369",
     "279d0db76367700a5fd90b46ac7bd8b9a620bc16cecb2331bdc478e842119165",
@@ -4999,10 +4998,10 @@
     "3d9b135162dbe84d8e909b5139b0a1b7bf26f96d70da498b50c26ee58238fb67",
     "dc8477da29062ebefb62312f9c4be3dae0a4e5740fd9a3d3ba3d13d05ded29b8",
     "6d21a3a1a5ece2941b1ffaeae867f5a63d33ff84e8851d1da5a360a16eb647a2",
-    "5ea5c1e30df7c7ca7423bc6e0cbc9e44a9645844652a62b0238cb1e5a50721d1"
+    "5ea5c1e30df7c7ca7423bc6e0cbc9e44a9645844652a62b0238cb1e5a50721d1",
+    "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896"
   ],
   "titles": [
-    "Festivals inspire efforts to build a civilized, progressive society: Speaker Aryal",
     "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
     "Avengers: Doomsday Is Getting A Commentary Track From The Men Whose Every Word Has Made Fans Angrier About The Movie",
     "The Hottest Sneakers Designed by Musicians of 2026: Staff Picks",
@@ -5301,14 +5300,15 @@
     "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
     "Skilling inmates for creative works and earning in Manang",
     "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
-    "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix"
+    "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+    "Detecting speech without AI in just 18 KiB of C"
   ],
   "daily": {
     "2027-01-02": {
       "entertainment": 7,
       "music": 4,
       "nepal": 7,
-      "tech": 1,
+      "tech": 2,
       "gaming": 7
     }
   },

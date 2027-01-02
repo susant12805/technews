@@ -1,6 +1,21 @@
 {
-  "updated": "2027-01-02T06:15:30.158389+00:00",
+  "updated": "2027-01-02T07:15:41.915692+00:00",
   "posts": [
+    {
+      "id": "0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896",
+      "created_at": "2027-01-02T07:15:41.915692+00:00",
+      "category": "tech",
+      "headline": "Detecting speech without AI in just 18 KiB of C",
+      "summary": "https://arxiv.org/abs/2612.49265 https://news.ycombinator.com/item?id=51152038",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://arxiv.org/abs/2612.49265",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0869366599d4b2be7335601e8463f98537cee73e0300d302c555ebcf65c7c896",
+      "source_title": "Detecting speech without AI in just 18 KiB of C",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-02T07:15:41.915692+00:00"
+    },
     {
       "id": "3d9b135162dbe84d8e909b5139b0a1b7bf26f96d70da498b50c26ee58238fb67",
       "created_at": "2027-01-02T06:15:30.158389+00:00",
@@ -2448,23 +2463,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-31T18:10:32.499044+00:00"
-    },
-    {
-      "id": "22f4483aac813a014664e60c8b26b7c87c54e82dd9c65c6a4effaf08fdec2038",
-      "created_at": "2026-12-31T17:55:47.882720+00:00",
-      "category": "science",
-      "headline": "NASA Releases January 2027 Skywatching Tips Featuring Supermoon and Meteor Shower",
-      "summary": "NASA's January 2027 skywatching guide highlights a Supermoon, the Quadrantid meteor shower, Venus near the crescent Moon, and comet Encke. Stargazers can also explore two craters on the year's closest full Moon.",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=22f4483aac813a014664e60c8b26b7c87c54e82dd9c65c6a4effaf08fdec2038",
-      "headline_ne": "नासाले सुपरमुन र उल्का वर्षा समेट्दै जनवरी २०२७ को आकाश अवलोकन टिप्स सार्वजनिक गर्‍यो",
-      "summary_ne": "नासाको जनवरी २०२७ को आकाश अवलोकन गाइडमा सुपरमुन, क्वाड्रेडिड उल्का वर्षा, crescent चन्द्रमा नजिक देखिएको शुक्र ग्रह र Encke धूमकेतु समेटिएको छ। तारा हेर्नेहरूले वर्षको सबैभन्दा नजिकको पूर्ण चन्द्रमामा दुईवटा क्रेटरहरू पनि अन्वेषण गर्न सक्नेछन्।",
-      "source_title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2027-01-01T11:55:18.226203+00:00"
     }
   ]
 }
