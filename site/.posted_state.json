@@ -1,10 +1,5 @@
 {
   "seen": [
-    "dc495e5433e1bd2e2f488895997c8113002a4df35f830ea36137118c1d05d20c",
-    "6b5d73179a09ba874c616f0c48e7c68801dd27136f98d28501e7c5e35e3a1d2f",
-    "17fe1e646be0907767771fab31e8da26a6d057ebf6538c6d9ff76a6e1a5de8cd",
-    "bf36ea4889dbcde1b79373f6a70ddce06f12fc1a4771750ccc931759b151d4f3",
-    "5849133603377a1dc9e7ca998edfc71cb2b038b1d3171bc97b3dfa59f03e3e76",
     "fb94ecd924fe63310fbd8cac1aa37a23a4cef8cd02d684b6c9103594c744f485",
     "12721fc25896726ce3e2967cc38b189b56bfcc94bcb94ebe6c35768467f5aa9f",
     "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
@@ -4999,13 +4994,14 @@
     "0a54e80ab5354a43435838f83a643e95cfb46515f4078a919659ab0570e42efd",
     "cfe4eea6745c207fe420395c22f0ab3d114edd52865987fff82f4bf55e2b406f",
     "897820e72e181d5516f1cc3815152d5b70f0c2ca1d970d6109fa704262afff96",
-    "43b2bf373db9efca0542f160ea17b8a1d9769fe0fb9460dcf0ab415661c792f1"
+    "43b2bf373db9efca0542f160ea17b8a1d9769fe0fb9460dcf0ab415661c792f1",
+    "c0576c3bf44b0c091a9aec568a7fdcfaf0beba97140011ddada9c2719e6d9e72",
+    "b20dbd84514533f353eebd68efab1f4016f191a989dcb0f78ba86e33150ac48e",
+    "9f30b04086c60a8b68e0290688f36fb3a03a79315ec401a1d85ad1ff49bfea4b",
+    "ae5f52dcb94e3244d2c3ae2ffd41dfa6cdc123bd46f67987c6306555509d9c10",
+    "4b74ee7f346335ee4288da892b7266fb028e8a959ecc11373206bcc6bff1644c"
   ],
   "titles": [
-    "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-    "Show HN: Websites that closed for the holidays for security reasons",
-    "Vibe-Coded Website Steals 6 Years Of Work From Beloved Game UI Database: ‘I Won’t Lie, This Felt Like A Knife In My Chest’",
-    "New Dune film to be released in China despite cancellation of premiere",
     "Korala road comes into operation after 24 hours",
     "Patti Smith: Year of Horses Coming to Theaters in February 2027",
     "Snowy Chicago",
@@ -5301,21 +5297,26 @@
     "TU to be granted greater autonomy to expedite administrative processes: Minister Pokharel",
     "The Harry Potter Movies Are Taking Over HBO Max After the New TV Show’s Premiere",
     "Critics Choice Awards Predictions: Can ‘You Can See Everything’ Conquer Christopher Nolan’s ‘The Odyssey’?",
-    "Jamie Miller Earns First No. 1 of 2027 on U.K. Singles Chart With ‘Babydoll’"
+    "Jamie Miller Earns First No. 1 of 2027 on U.K. Singles Chart With ‘Babydoll’",
+    "491 persons benefitted from health camp",
+    "World Of Warcraft: Forever ‘Uber’ Mod Shuts Down Following Accusations Of Price-Fixing, Payola Schemes",
+    "Department Of Interior Press Office Mocks Members Of Public Who Testified Against Trump’s Plan To Remake Government-Owned D.C. Golf Course",
+    "A bad week for Anthropic and privacy"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 16,
+      "entertainment": 17,
       "music": 6,
-      "nepal": 16,
+      "nepal": 17,
       "tech": 3,
-      "gaming": 16,
+      "gaming": 17,
       "science": 1,
-      "business": 1
+      "business": 1,
+      "ai": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 160
+    "calls": 161
   }
 }
