@@ -1,10 +1,5 @@
 {
   "seen": [
-    "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33",
-    "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
-    "ce1a26f9b5d02a8ee54da82e3f1edae4ffbacc77b0f29c6f909cd132f1becb1a",
-    "d864d16a121ab35473d3f5fc2c378220d53d3a10ac990623e1ccac5f04e35f4f",
-    "7fb92d78c1ea722490500b161a8884af6ce3474ebf47a91463a3fc4ef44b8ce2",
     "d1ea3c7dcaa37b88dfbf6f7230b5e2ad585d5aeb47b172752e5c925673b8db3b",
     "3a90796d21abb29935143ed6ed9a7cccb8d0710d0ce50bc3de780269a6309b81",
     "448c1ad557ea839cd7714c71cf312df143203861f29068d77393b3852857e0b0",
@@ -4999,12 +4994,14 @@
     "237f839beeaaaec62f13ddf0e87e0fe8177040220cdce2d32b002c0ecc6069b6",
     "4afcd9068c5f122d666e95153eda21846e10af6b0ccf9f74234ad4d7a84772fa",
     "c70d47ff133c4406a7d665b81b8574c7e95135ce5a97dde46048878ac3f3ec91",
-    "042c08072397d0c51f33a6622e6f2d8131020744db074376ca94eebd0a017ba1"
+    "042c08072397d0c51f33a6622e6f2d8131020744db074376ca94eebd0a017ba1",
+    "d07ade29bcb5eb04718dbee8779e8346390e1a57b54eb3d1cf23d8edba0a56b8",
+    "eaa6e87c8fb140d1dc8163218cff4335e3795646979d0af96024069226f28db1",
+    "e9f450831c2965a4cbb2af1d2f10dc6a98583d357bcf057bf7e472efdafadbc8",
+    "99877ede46d0413c39ba192c804a20a3df71aa483882ca9c8cbd24d1ae0b6555",
+    "76965156013fdfb5f9b217b475c4f38b2e175e53d4aefa0c92ef6afba42324ec"
   ],
   "titles": [
-    "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
-    "6 Modern Fantasy Books That Rival The Lord of the Rings",
-    "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
     "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
     "Dhulikhel–Khawa road section reopens from today",
     "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’",
@@ -5301,19 +5298,22 @@
     "Kathmandu records preliminary minimum temperature of 5.4°C",
     "Chappell Roan, Sabrina Carpenter Tease New Music to Kick Off 2027",
     "Pokémon Go Treecko Community Day Classic guide",
-    "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox"
+    "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
+    "Asian waterbird census begins across Nepal’s wetlands",
+    "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+    "Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 3,
-      "music": 3,
-      "nepal": 3,
+      "entertainment": 4,
+      "music": 4,
+      "nepal": 4,
       "tech": 1,
       "gaming": 2
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 30
+    "calls": 31
   }
 }
