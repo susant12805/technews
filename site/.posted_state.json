@@ -1,9 +1,5 @@
 {
   "seen": [
-    "94988bb7321cba16611884f067580ee6e3f81371ec6a9cfdf6388d0923ace522",
-    "a934bae8d37b76c9166e3b1f64eaa43405a155b0fb55a896953302e2ce9e30ac",
-    "077f870833f8a53df5caf6e0270cde54f47a6f873d2e77c8d4abc1c12ed80b15",
-    "6cdfccfe5e211bc722cc040208d1d0b8ca8a3adf5e20c8bfb66e8f99e64df017",
     "af13dc328db620be7a00294c6172cc927b810a607809090be39e444427feda13",
     "030444d04ca8318c45619161f8dc73f651c0ae33ff22f48a2d2b344e727d1023",
     "660ff57ddcc9ce8c6c11ea6cb337d932c94824192a34521f7b21f7ad587e6200",
@@ -4999,12 +4995,13 @@
     "da55dba3092c627c6d23b1231f1b8be866143872f2920eabf5207ce4fd26512e",
     "0e36a018a7a9aecaa657cd605e94736cf19cc6e1da03d54dc32f15fabcb57cea",
     "817fb77986a6ec5a7bfc4ad4bc5854b1d0a0ae68a4fefb187ae9c7843f154525",
-    "29bd732c08cc22491d88fa62fe3f7393c77d1159b65c2f51deea5174c0afe215"
+    "29bd732c08cc22491d88fa62fe3f7393c77d1159b65c2f51deea5174c0afe215",
+    "c9c34086bda32f8f1a437ce52f3107138fc37943e824dd1060154ea546b7a40d",
+    "b178b0f4f0b7acdd131164b809c11e7de8ee8b6819863dc2977719944019e083",
+    "3f9affcc7256daa820659a48071d177b3b2f269a9c27c2362bd3ee1581a3df82",
+    "237f839beeaaaec62f13ddf0e87e0fe8177040220cdce2d32b002c0ecc6069b6"
   ],
   "titles": [
-    "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
-    "Second National Mushroom Day being observed across Nepal today",
-    "Disney Teases New Carousel of Progress Voiced By Bryan Cranston",
     "Westerly winds to bring cloudy skies today",
     "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
     "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
@@ -5301,18 +5298,21 @@
     "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73",
     "Dave Chappelle “Very Hopeful” for a Chappelle’s Show Revival with Eddie Murphy",
     "Court remands Inam Sapkota, sets bail for two others",
-    "Ask HN: What tools are you using to avoid AI lock in?"
+    "Ask HN: What tools are you using to avoid AI lock in?",
+    "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+    "Kathmandu records preliminary minimum temperature of 5.4°C",
+    "Chappell Roan, Sabrina Carpenter Tease New Music to Kick Off 2027"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 2,
-      "music": 2,
-      "nepal": 2,
+      "entertainment": 3,
+      "music": 3,
+      "nepal": 3,
       "tech": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 20
+    "calls": 21
   }
 }
