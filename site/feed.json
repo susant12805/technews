@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=4d1a780eca9299d543e71bf10cc67cb71f410f48f5240395b717eb84bdac1a50",
       "source_title": "Jamie Miller Earns First No. 1 of 2027 on U.K. Singles Chart With ‘Babydoll’",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "जेमी मिलरले ‘बेबीडोल’ मार्फत २०२७ को पहिलो युके एकल चार्टको शीर्ष स्थान हासिल गरे",
+      "summary_ne": "ओलिभिया रोड्रिगो आधिकारिक एल्बम चार्टको शीर्ष स्थानमा फर्किएकी छिन्।"
     },
     {
       "id": "a6f0b37e5757f6757bcaa0cd21b68a67b335429ba52609c0253cb3c434ce8b3c",
@@ -134,10 +136,11 @@
       "image": "https://www.rollingstone.com/wp-content/uploads/2027/01/GettyImages-2267136386.jpg?w=1600&h=900&crop=1",
       "post_url": "https://tech.susantgyawali.com.np/?slug=359ba3f2152ce96e7b0bafd78c16200d245d495371f24856f3422aed4c6521f6",
       "source_title": "Gracie Abrams and Paul Mescal Are Engaged",
-      "trend": 0,
-      "hot": false,
+      "trend": 4,
+      "hot": true,
       "headline_ne": "ग्रैसी एब्राम्स र पल मेस्केलको इन्गेजमेन्ट भयो",
-      "summary_ne": "ढुई वर्षभन्दा बढी समयको प्रेम सम्बन्धपछि गायिका तथा अभिनेत्री र अभिनेताले गरे इन्गेजमेन्टको खुलासा"
+      "summary_ne": "ढुई वर्षभन्दा बढी समयको प्रेम सम्बन्धपछि गायिका तथा अभिनेत्री र अभिनेताले गरे इन्गेजमेन्टको खुलासा",
+      "hot_since": "2027-01-02T17:10:22.040992+00:00"
     },
     {
       "id": "128c45dd89d4c41ca8138a7b7c81f627e932af10c0c892df6d69baafb5d3243a",
