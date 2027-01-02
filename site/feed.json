@@ -1,6 +1,50 @@
 {
-  "updated": "2027-01-02T04:05:43.044621+00:00",
+  "updated": "2027-01-02T05:05:37.375267+00:00",
   "posts": [
+    {
+      "id": "33d23e83c2d8d6a5aa4d86190cba9b9257c1dc8a4bc8571b9e9b6facba07b565",
+      "created_at": "2027-01-02T05:05:37.375267+00:00",
+      "category": "entertainment",
+      "headline": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
+      "summary": "At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor who played a storm chasing navigator named Allan Sanders in the 1996 movie Twister donned a Hawaiian shirt and a pair of shades before supposedly going out to…",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
+      "image": "https://deadline.com/wp-content/uploads/2022/10/MSDTWIS_EC049.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=33d23e83c2d8d6a5aa4d86190cba9b9257c1dc8a4bc8571b9e9b6facba07b565",
+      "source_title": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "1e566ce139673cedfe74a080ffed4e7f93457f0f056d1861d3aa603d6b9fdd40",
+      "created_at": "2027-01-02T05:05:37.363029+00:00",
+      "category": "gaming",
+      "headline": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+      "summary": "James Cameron’s 1986 film Aliens is now on Peacock. Watch it and relive the epic final battle with the alien queen.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=1e566ce139673cedfe74a080ffed4e7f93457f0f056d1861d3aa603d6b9fdd40",
+      "source_title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f45e07b541570d60d6c3eb8177ebf84cc460a7277d226af053ce2893bbbb8f9c",
+      "created_at": "2027-01-02T05:05:37.360328+00:00",
+      "category": "nepal",
+      "headline": "Conservationists Demand Relocation of Festival Venue in Makwanpur",
+      "summary": "Conservationists and local residents in Makwanpur have demanded the relocation of the venue allotted for the 11th national event. The request was reported by The Rising Nepal on January 2.",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/90533",
+      "image": "https://risingnepaldaily.com/storage/media/114451/Untitled-1-(1).jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f45e07b541570d60d6c3eb8177ebf84cc460a7277d226af053ce2893bbbb8f9c",
+      "headline_ne": "मकवानपुरमा महोत्सवको स्थल सार्न संरक्षणकर्मीहरूको माग",
+      "summary_ne": "मकवानपुरका संरक्षणकर्मी तथा स्थानीय बासिन्दाले ११औँ राष्ट्रिय महोत्सवका लागि तोकिएको स्थल परिवर्तन गर्न माग गरेका छन्। यो समाचार द राइजिङ नेपालले जनवरी २ मा प्रकाशित गरेको हो।",
+      "source_title": "Conservationists demand relocation of festival venue",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "72abb5c7510e54bbb46ee1505d50f0162d059d4bd81db67bf56fc52b85c6b7f7",
       "created_at": "2027-01-02T04:05:43.044621+00:00",
@@ -2416,55 +2460,6 @@
       "hot": false,
       "headline_ne": "ज्याक ज्वाएजेनका २०२६ का शीर्ष १० खेलहरू",
       "summary_ne": "यो केही वर्षयताको पहिलो वर्ष हो जसले मलाई आफ्नै नियमहरू तोडेर २० वटा खेलहरू छनौट गर्न बाध्य बनायो।"
-    },
-    {
-      "id": "9cde93505ec38ccb9652983d39c2682c09f59a71e875b646cdbd0b7af14facef",
-      "created_at": "2026-12-31T17:05:28.746783+00:00",
-      "category": "nepal",
-      "headline": "Special Court sets Rs 10m bail for former PM Madhav Nepal",
-      "summary": "The Special Court has ordered former Prime Minister Madhav Kumar Nepal to deposit Rs 10 million in bail. The order was issued in connection with a corruption case regarding the alleged misappropriation of public land in Morang district.",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/31/581712/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/10/Madhav-Nepal-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9cde93505ec38ccb9652983d39c2682c09f59a71e875b646cdbd0b7af14facef",
-      "headline_ne": "पूर्वप्रधानमन्त्री माधव नेपाललाई १० लाख धरौटीमा छाड्न विशेष अदालतको आदेश",
-      "summary_ne": "विशेष अदालतले पूर्वप्रधानमन्त्री माधवकुमार नेपाललाई १ करोड रुपैयाँ धरौटी बुझाउन आदेश दिएको छ। मोरङ जिल्लाको सार्वजनिक जग्गा अनियमितताको आरोपमा जोडिएको भ्रष्टाचार मुद्दामा सो आदेश जारी गरिएको हो।",
-      "source_title": "Special Court sets Rs 10m bail for former PM Madhav Nepal",
-      "trend": 2,
-      "hot": false
-    },
-    {
-      "id": "11fd08c1957c2318434f67d9d1b066280d4a28386527fbe752d9ab943e88ad88",
-      "created_at": "2026-12-31T16:50:50.403240+00:00",
-      "category": "music",
-      "headline": "John Legend Mourns Father's Death in Heartbreaking Tribute",
-      "summary": "Musician John Legend has shared a tribute following the death of his father. The news follows the passing of Chrissy Teigen's father in June.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=11fd08c1957c2318434f67d9d1b066280d4a28386527fbe752d9ab943e88ad88",
-      "headline_ne": "जोन लेजेन्डले बुबाको निधनमा शोक व्यक्त गरे",
-      "summary_ne": "संगीतकार जोन लेजेन्डले आफ्ना बुबाको निधनपछि एक सन्देशमार्फत शोक व्यक्त गरेका छन्। यो समाचार क्रिसी टेगेनका बुबाको जुनमा भएको निधनको महिनाौंपछि आएको हो।",
-      "source_title": "John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T18:35:24.028190+00:00"
-    },
-    {
-      "id": "7f87a0a57d6ce3e662b1e0e4c1e1f4d2b61082d88785414bfd41f8c116c2edbe",
-      "created_at": "2026-12-31T16:41:01.692052+00:00",
-      "category": "music",
-      "headline": "Iowa Wild Hockey Team to Host Ozzy Osbourne Night",
-      "summary": "The Iowa Wild hockey team is holding an Ozzy Osbourne night to mark 45 years since his famous bat-biting incident. The first 1,500 fans attending will receive a special bat-biting Ozzy bobblehead.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/iowa-wild-hockey-team-ozzy-osbourne-night/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Ozzy-Osbourne-Bobblehead.jpg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7f87a0a57d6ce3e662b1e0e4c1e1f4d2b61082d88785414bfd41f8c116c2edbe",
-      "headline_ne": "आयोवा वाइल्ड हक्की टोलीले ओजी ओस्बर्न नाइट आयोजना गर्ने",
-      "summary_ne": "आयोवा वाइल्ड हक्की टोलीले चर्चित ब्याट-टोक्ने घटनाको ४५ वर्ष पूरा भएको अवसरमा ओजी ओस्बर्न नाइट आयोजना गर्न लागेको छ। उक्त खेलमा उपस्थित हुने पहिलो १५०० दर्शकलाई विशेष ब्याट-टोक्ने ओजीको बोबलहेड उपहार दिइनेछ।",
-      "source_title": "Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Years After Bat-Biting Incident",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
