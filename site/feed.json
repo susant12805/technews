@@ -1,6 +1,55 @@
 {
-  "updated": "2027-01-01T22:00:40.384140+00:00",
+  "updated": "2027-01-02T00:01:13.134011+00:00",
   "posts": [
+    {
+      "id": "2dd9397bdf6ec00613020be1fffdc4c30f1a07e9b57590fda5e78e8548855c22",
+      "created_at": "2027-01-02T00:01:13.134011+00:00",
+      "category": "nepal",
+      "headline": "Rights commission urges government to address 258-day protest",
+      "summary": "Deepa Nepali has been staging a sit-in at Maitighar Mandala for 258 days. She is demanding an end to caste discrimination in rental housing and stronger legal protections for victims. The rights commission has now urged the government to address the protest.",
+      "source_name": "The Kathmandu Post",
+      "source_url": "https://kathmandupost.com/national/2027/01/01/rights-commission-urges-government-to-address-258-day-protest",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2027/news/deepanepali207dayprotest111120260451391000x01-1798792451.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=2dd9397bdf6ec00613020be1fffdc4c30f1a07e9b57590fda5e78e8548855c22",
+      "headline_ne": "२५८ दिनदेखिको आन्दोलन सम्बोधन गर्न अधिकार आयोगको आग्रह",
+      "summary_ne": "दीपा नेपालीले भाडामा बस्दा हुने जातीय भेदभाव अन्त्य गर्न र पीडितहरूका लागि कडा कानुनी सुरक्षाको माग गर्दै माइतीघर मण्डलामा धर्ना दिँदै आएकी छिन्। अधिकार आयोगले सरकारलाई उक्त आन्दोलन सम्बोधन गर्न आग्रह गरेको छ।",
+      "source_title": "Rights commission urges government to address 258-day protest",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "c30db6b72fb493c1b6a25c81deeb52d6169a135c26f5941dbfba48e06511d416",
+      "created_at": "2027-01-02T00:01:07.948208+00:00",
+      "category": "music",
+      "headline": "Def Leppard Documentary 'Long Live Def Leppard' Trailer Released",
+      "summary": "A trailer and the official release date for the upcoming Jeff Feuerzeig-directed documentary chronicling Def Leppard's career were released on New Year's Day. The film is titled 'Long Live Def Leppard'.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/rock/def-leppard-documentary-trailer-release-date-long-live-1236415938/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=c30db6b72fb493c1b6a25c81deeb52d6169a135c26f5941dbfba48e06511d416",
+      "headline_ne": "डिफ लेपर्ड वृत्तचित्र 'लङ लाइभ डिफ लेपर्ड' को ट्रेलर सार्वजनिक",
+      "summary_ne": "नयाँ वर्षको दिन जेफ फ्युएरजेगद्वारा निर्देशित र ब्यान्डको क्यारियर समेट्ने आगामी चलचित्रको ट्रेलर तथा आधिकारिक रिलिज मिति सार्वजनिक गरिएको छ। यस फिल्मको नाम 'लङ लाइभ डिफ लेपर्ड' रहेको छ।",
+      "source_title": "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f2108cedd7956b8870c86765d869f98e4c518b782d7bf5697297c35994d4898a",
+      "created_at": "2027-01-02T00:01:00.009613+00:00",
+      "category": "entertainment",
+      "headline": "2026 U.S. Box Office Reaches $10.6 Billion, Best Since 2019",
+      "summary": "The U.S. and Canada box office finished 2026 with $10.6 billion, marking a 17% increase from 2025 and the highest gross since 2019. Disney led all studios with $2.4 billion in earnings, according to Rentrak data.",
+      "source_name": "Deadline",
+      "source_url": "https://deadline.com/2027/01/2026-box-office-u-s-final-1237261234/",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-The-Super-Mario-Galaxy-Movie-The-Odyssey-Michael.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f2108cedd7956b8870c86765d869f98e4c518b782d7bf5697297c35994d4898a",
+      "headline_ne": "सन् २०२६ को अमेरिकी बक्स अफिस १०.६ अर्ब डलरमा सीमित, २०१२ यताकै उच्च",
+      "summary_ne": "रेन्ट्र्याकको तथ्यांक अनुसार सन् २०२६ मा अमेरिका र क्यानडाको बक्स अफिस १०.६ अर्ब डलर कमाउँदै समाप्त भएको छ। यो सन् २०२५ को तुलनामा १७ प्रतिशतले बढी हो र सन् २०१९ यताकै सबैभन्दा राम्रो वर्ष बनेको छ।",
+      "source_title": "2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-02T00:01:00.009613+00:00"
+    },
     {
       "id": "2884fd76efba5cd7b8ca7a4d319043a7e744b11f97cd1c054ab6ebc8527544c6",
       "created_at": "2027-01-01T22:00:40.384140+00:00",
@@ -1925,7 +1974,9 @@
       "source_title": "Caroline Thompson, ‘Nightmare Before Christmas’ and ‘Edward Scissorhands’ Screenwriter, Dies at 70",
       "trend": 4,
       "hot": true,
-      "hot_since": "2026-12-31T19:25:24.943687+00:00"
+      "hot_since": "2026-12-31T19:25:24.943687+00:00",
+      "headline_ne": "पटकथा लेखक क्यारोलिन थोम्पसनको ७० वर्षको उमेरमा निधन",
+      "summary_ne": "टिम बर्टनका चलचित्रहरू «एडवार्ड सिजरह्याड्स» र «द नाइटमेयर बिफोर क्रिष्टमस» लेख्ने पटकथा लेखक क्यारोलिन थोम्पसनको डिसेम्बर २९ मा क्यालिफोर्नियाको सान्ता इनेजस्थित उनको रञ्चमा एएलएस (ALS) रोगका कारण निधन भएको छ। उनी ७० वर्षकी थिइन्। थोम्पसनले «कर्प्स ब्राइड» मा पनि बर्टनसँग सहकार्य गरेकी थिइन्। उनका अन्य कामहरूमा..."
     },
     {
       "id": "6d27551caca933060fb2715dc794714e8e81592c30cac19d080c3badc809f6d8",
@@ -2418,55 +2469,6 @@
       "trend": 4,
       "hot": true,
       "hot_since": "2026-12-31T13:25:32.491772+00:00"
-    },
-    {
-      "id": "168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603",
-      "created_at": "2026-12-31T13:00:50.737286+00:00",
-      "category": "tech",
-      "headline": "The Verge Reflects on Art, Technology, and Culture in 2026",
-      "summary": "The Verge reviews cultural and technological trends of 2026, touching on topics including data centers, Apple's anniversary, and AI developments. Staff collaborated on unique creative projects such as a 3D-printed Gadsden snake and consuming a Trump phone.",
-      "source_name": "The Verge",
-      "source_url": "https://www.theverge.com/tech/1063368/art-2026-best",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=168ba8164a337da7440f971d7e8493a9778ee28aabf12f8fdc2051781234a603",
-      "headline_ne": "द भर्जले २०२६ का कला, प्रविधि र संस्कृतिमाथि गर्‍यो समीक्षा",
-      "summary_ne": "द भर्जले डाटा सेन्टर, एप्पलको वार्षिकोत्सव र एआई विकासलगायतका विषय समेट्दै २०२६ का सांस्कृतिक तथा प्राविधिक प्रवृत्तिहरूको समीक्षा गरेको छ। टोलीले थ्रीडी प्रिन्टेड ग्याड्सडेन सर्प र ट्रम्प फोन खानेजस्ता रचनात्मक परियोजनाहरूमा सहकार्य गरेको थियो।",
-      "source_title": "2026: a year in art on The Verge",
-      "trend": 0,
-      "hot": false
-    },
-    {
-      "id": "e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
-      "created_at": "2026-12-31T12:35:29.890358+00:00",
-      "category": "tech",
-      "headline": "Sri Lankan Academy Trains Hundreds to Spread AI Hate in Britain",
-      "summary": "An academy in Sri Lanka is training hundreds of people to flood Britain with racist, AI-generated content. The training operations have continued despite ongoing reports.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
-      "headline_ne": "श्रीलङ्काली एकेडेमीले बेलायतमा एआई घृणा फैलाउन सयौंलाई तालिम दिँदै",
-      "summary_ne": "श्रीलङ्काको एक एकेडेमीले बेलायतमा जातिवादी एआई-उत्पादित सामग्री फैलाउन सयौं व्यक्तिहरूलाई तालिम दिइरहेको छ। रिपोर्टहरूका बाबजुद पनि यो तालिम सञ्चालन जारी रहेको छ।",
-      "source_title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T12:35:29.890358+00:00"
-    },
-    {
-      "id": "700919a54b80208ee14f235c8ec153ddddb907aa3342d33a9514c9df29836cda",
-      "created_at": "2026-12-31T12:15:38.678794+00:00",
-      "category": "gaming",
-      "headline": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
-      "summary": "Stop buying new games (…for the most part) and set a gaming bedtime! These 9 New Year’s resolutions for gamers have a shot at lasting past January",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/gaming-new-years-resolutions-2027/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22742902/E7Tf_cbXEBsK8CY.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=700919a54b80208ee14f235c8ec153ddddb907aa3342d33a9514c9df29836cda",
-      "source_title": "9 Gaming New Year's Resolutions You Might Actually Keep in 2027",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२७ मा तपाईंले वास्तवमै पूरा गर्न सक्ने ९ वटा गेमिङ नयाँ वर्षका संकल्पहरू",
-      "summary_ne": "नयाँ खेलहरू किन्न बन्द गर्नुहोस् (धेरैजसो अवस्थामा) र गेमिङका लागि सुत्ने समय तोक्नुहोस्! गेमरहरूका लागि तयार पारिएका यी ९ वटा नयाँ वर्षका संकल्पहरू जनवरी महिनापछि पनि टिक्ने सम्भावना छ।"
     }
   ]
 }
