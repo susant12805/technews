@@ -1,7 +1,5 @@
 {
   "seen": [
-    "b0014466b5f3b0e896b9649c94463d34c98eab803f547395de883d9b50adf54c",
-    "69e607428302efaab26e231dd9ecb9e50e37c9cbe5ebee119a03f5193e3d8a50",
     "55917a8366b7c73e5eeb830c9094461567da6603f5bc79f43e2c3b4a73880ecd",
     "68aff6683cc90bcaaf9dea027d2261d7b4a114044f1f6e5a71b28b52b83fc253",
     "484f3d08ed7505c6fd91416998c191bcdf7e7d807d03e6b8dce00f536f9ffece",
@@ -4999,11 +4997,11 @@
     "52e3d628c155ba10269af3b776acb1d0371725785d92e9d1e38be1d70add567c",
     "09a88adca8b1146f14af8de9acab15c66fae36c4f110e5376b0720463cb3641b",
     "a3ccb9c172acd83168d918fa8dfb991025c3c2e248dc33745b794ed94debbba0",
-    "c1c55011907f209943d3e1d53edc0ef4241959950621d042e6b288a9361a6296"
+    "c1c55011907f209943d3e1d53edc0ef4241959950621d042e6b288a9361a6296",
+    "bb93f5d8afcb9631b956ebc9789aa3513d2622ee40a9464fd1041fa4371dfd83",
+    "6ec283347ebeb2b335d38cb5afba93efee13f3538ede1c90f5a67c90113c5537"
   ],
   "titles": [
-    "Snowfall blocks Mid-Hill Highway along Baglung–Rukum section",
-    "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
     "7 Greatest Werewolf Horror Movies of All Time",
     "Google pulls yet another Pixel AI feature that it hyped at launch",
     "The year AI hacked it all",
@@ -5301,13 +5299,15 @@
     "2026 in LLMs: The year of tools in a loop",
     "Patan Museum ranks among World’s Top 100 Art Museums",
     "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
-    "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days"
+    "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days",
+    "Farmers to receive 50 percent subsidy for agricultural ambulance",
+    "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 9,
+      "entertainment": 10,
       "music": 4,
-      "nepal": 9,
+      "nepal": 10,
       "tech": 3,
       "gaming": 8,
       "science": 1
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 90
+    "calls": 91
   }
 }

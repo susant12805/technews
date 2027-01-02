@@ -1,6 +1,36 @@
 {
-  "updated": "2027-01-02T09:01:18.855421+00:00",
+  "updated": "2027-01-02T09:50:27.052851+00:00",
   "posts": [
+    {
+      "id": "6ec283347ebeb2b335d38cb5afba93efee13f3538ede1c90f5a67c90113c5537",
+      "created_at": "2027-01-02T09:50:27.052851+00:00",
+      "category": "entertainment",
+      "headline": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=6ec283347ebeb2b335d38cb5afba93efee13f3538ede1c90f5a67c90113c5537",
+      "source_title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "bb93f5d8afcb9631b956ebc9789aa3513d2622ee40a9464fd1041fa4371dfd83",
+      "created_at": "2027-01-02T09:50:27.047663+00:00",
+      "category": "nepal",
+      "headline": "Tulsipur Offers 50 Percent Subsidy for Agricultural Ambulance",
+      "summary": "Tulsipur Sub-Metropolitan City in Dang has decided to provide farmers with a 50 percent subsidy for an agricultural ambulance. The initiative aims to support local agricultural transport.",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/90531",
+      "image": "https://risingnepaldaily.com/storage/media/114449/images-(1).jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=bb93f5d8afcb9631b956ebc9789aa3513d2622ee40a9464fd1041fa4371dfd83",
+      "headline_ne": "तुलसीपुरमा कृषकलाई कृषि एम्बुलेन्स खरिदमा ५० प्रतिशत अनुदान",
+      "summary_ne": "दाङको तुलसीपुर उपमहानगरपालिकाले कृषकहरूलाई कृषि एम्बुलेन्सका लागि ५० प्रतिशत अनुदान उपलब्ध गराउने निर्णय गरेको छ। यस पहलले स्थानीय कृषकहरूको उत्पादन ढुवानीमा सहयोग पुर्‍याउने लक्ष्य राखेको छ।",
+      "source_title": "Farmers to receive 50 percent subsidy for agricultural ambulance",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "c1c55011907f209943d3e1d53edc0ef4241959950621d042e6b288a9361a6296",
       "created_at": "2027-01-02T09:01:18.855421+00:00",
@@ -2426,40 +2456,6 @@
       "hot": false,
       "headline_ne": "द्रुत मार्ग निर्माणमा ढिलाइ हुनुको मुख्य जिम्मेवार राजनीतिक नेतृत्व हो: मन्त्री लम्साल",
       "summary_ne": "काठमाडौँ, डिसेम्बर ३१: पूर्वाधार विकासमन्त्री सुनील लम्सालले काठमाडौं-तराई/मधेस द्रुत मार्ग निर्माणमा ढिलाइ हुनुको मुख्य जिम्मेवार राजनीतिक नेतृत्व भएको बताएका छन्। उनले कानुनी, प्रशासनिक र नीतिगत सहजीकरणको अभावले गर्दा नै यो परियोजना अगाडि बढ्न नसकेको बताएका छन्।"
-    },
-    {
-      "id": "7bac1c170fabb11d0ef682aae9b2602c922043e82f06b30010cc5e77133ebde1",
-      "created_at": "2026-12-31T19:25:24.954960+00:00",
-      "category": "music",
-      "headline": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
-      "summary": "Ring in the new year by marking your calendars for April 16",
-      "source_name": "RSS: News",
-      "source_url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
-      "image": "https://media.pitchfork.com/photos/6b33fd12e8bb82b1fe7ed4cb/master/pass/GettyImages-2255666843.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=7bac1c170fabb11d0ef682aae9b2602c922043e82f06b30010cc5e77133ebde1",
-      "source_title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2026-12-31T19:45:25.064860+00:00",
-      "headline_ne": "लाना डेल रेले ‘स्टोभ’ र ‘युभ गट अ फ्रेन्ड’ नयाँ एल्बम घोषणा गरिन्",
-      "summary_ne": "अप्रिल १६ का लागि आफ्नो क्यालेन्डरमा चिन्ह लगाउँदै नयाँ वर्षको स्वागत गर्नुहोस्"
-    },
-    {
-      "id": "20fe3a1219c24f6c910e749040193f805a0fc2f3b9208956cfa696e6fd46b8f5",
-      "created_at": "2026-12-31T19:25:24.950262+00:00",
-      "category": "gaming",
-      "headline": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
-      "summary": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jason_and_lucia_13.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=20fe3a1219c24f6c910e749040193f805a0fc2f3b9208956cfa696e6fd46b8f5",
-      "source_title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T19:25:24.950262+00:00",
-      "headline_ne": "GTA ६ को अपडेटमा लुकाइएको छ अत्यधिक माग गरिएको फिचर, तर यसमा एउटा सर्त छ",
-      "summary_ne": "पछिल्लो अपडेटमा 'जीटीए ६' (GTA 6) का डेटा माइनरले भिग्नेटिङ घटाउने प्रशंसकहरूको माग गरिएको विकल्प फेला पारेका छन्, तर तपाईं यसलाई अहिले प्रयोग गर्न सक्नुहुन्न।"
     }
   ]
 }
