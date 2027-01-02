@@ -1,7 +1,5 @@
 {
   "seen": [
-    "de8d5e3ec9df62c7cd326c56af539641e602bb543364bf9d89afe5b353c08fb8",
-    "c6c53c1c3a53e0af7f0b40544cb3635060587f6b70a804727d333444c97f32ce",
     "7dc23541b0b6a13801bbeafd3da2d7bf0e5a16065478dc45aa35cba4ae83fe7d",
     "ff855fdf87fecd8f96d630e3249385d039b9ff3534ebe66b2a45c28d16d4748f",
     "5a290f09e0f66c5d576de72b60e530b149938555d0643f1196633f220c49ee33",
@@ -4999,11 +4997,11 @@
     "76965156013fdfb5f9b217b475c4f38b2e175e53d4aefa0c92ef6afba42324ec",
     "10c0b428126cab0b4541ec0eaffa42bd3ae20e7dff09129f91cb230602893f97",
     "f1f16c8f2f68be2d5e66bd589a182e33e73b203c24a3ed01f155aedfbc7a3c86",
-    "4eb31fa91edecd80a98d2a58c41cab6fa644dcfc645ff953feaf35f6f542ed94"
+    "4eb31fa91edecd80a98d2a58c41cab6fa644dcfc645ff953feaf35f6f542ed94",
+    "38648dd89c60ff64a22ecbe17731adb95d07c3d07c3e9d4b217de4f741c57cbf",
+    "0e360ab335605446c2e5c3f419527aa8e79083c62c898ff70d5b95e63b32791d"
   ],
   "titles": [
-    "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’",
-    "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
     "AI super-hackers will make masses of small attacks possible in 2027",
     "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
     "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
@@ -5301,19 +5299,21 @@
     "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
     "Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon",
     "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
-    "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics"
+    "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+    "No one will escape accountability through power or influence: Home Minister Gurung",
+    "Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 4,
+      "entertainment": 5,
       "music": 4,
-      "nepal": 4,
+      "nepal": 5,
       "tech": 1,
       "gaming": 4
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 40
+    "calls": 41
   }
 }
