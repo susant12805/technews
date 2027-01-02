@@ -1,6 +1,5 @@
 {
   "seen": [
-    "509f27301c7ad19447b29dd7f3ce45e586e40a856bc13caed6b67f31fb13fec6",
     "6e6dadb3460b37bc4add921cb8b287735833686e46ce3b0dd314f08116912189",
     "2b589e87b9b58992093257cbd3ff742409a03528693cec617d416f288115b9ad",
     "77a6cc632543d0e414b869107810f27c3989b5c1369e7d4f1440de5636a7f1a2",
@@ -4999,10 +4998,10 @@
     "ae5f52dcb94e3244d2c3ae2ffd41dfa6cdc123bd46f67987c6306555509d9c10",
     "4b74ee7f346335ee4288da892b7266fb028e8a959ecc11373206bcc6bff1644c",
     "7a4340b684e8932c0f955a447b1642f9c5f7bbbd09d85e14f1fd51518b18685e",
-    "68981459f95ae38de6eebe80822100dcb97752c5daacef14a4342a02e5e9ff08"
+    "68981459f95ae38de6eebe80822100dcb97752c5daacef14a4342a02e5e9ff08",
+    "8758e5adc9edd506e6595c7f9591af74860e2956bc83dbdb85317c90b3f4e3bf"
   ],
   "titles": [
-    "Korala road comes into operation after 24 hours",
     "Patti Smith: Year of Horses Coming to Theaters in February 2027",
     "Snowy Chicago",
     "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
@@ -5301,14 +5300,15 @@
     "491 persons benefitted from health camp",
     "World Of Warcraft: Forever ‘Uber’ Mod Shuts Down Following Accusations Of Price-Fixing, Payola Schemes",
     "Department Of Interior Press Office Mocks Members Of Public Who Testified Against Trump’s Plan To Remake Government-Owned D.C. Golf Course",
-    "A bad week for Anthropic and privacy"
+    "A bad week for Anthropic and privacy",
+    "AI doesn't seem to have lifted productivity"
   ],
   "daily": {
     "2027-01-02": {
       "entertainment": 17,
       "music": 6,
       "nepal": 17,
-      "tech": 3,
+      "tech": 4,
       "gaming": 17,
       "science": 1,
       "business": 1,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 162
+    "calls": 163
   }
 }
