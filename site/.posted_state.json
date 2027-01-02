@@ -1,6 +1,5 @@
 {
   "seen": [
-    "1c17f50e626d680d6b92f21864b33550169363071c09b9e8d9b0480b9988402a",
     "6a0615e2fb16b9d36bd4339cf553bd7263adf9c073f0e64e789b596b2dd6f0fd",
     "f51bebbbf3b60b9547bfdbad97b17fa478e0bfbc60d8c764fad9e82ce3cb2e24",
     "963b62eb8dfde4d80e84c966de3d145b3c805e36b532fac78db3de9657ada3c6",
@@ -4999,7 +4998,8 @@
     "b85466241ce002daa6ee6fcce53f66cb41bd44dbc3b524b776356a4dddf34e35",
     "e44921bd645ac22391bc9aa665836a92b69fc3758530165e9565d2c8a6f37e6c",
     "e49db3535f387b0b8664381c8b02094ecb82351be0644f0daae07842a0470563",
-    "d72a6dd9c5f5b558301d33a670f53f84bb359346d3d30ab8cdd3f82b55bfc140"
+    "d72a6dd9c5f5b558301d33a670f53f84bb359346d3d30ab8cdd3f82b55bfc140",
+    "cec690aca4f30f45218c9a3e1f3412d674d602e67d775f26d7f8612cf41e8caa"
   ],
   "titles": [
     "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 124
+    "calls": 125
   }
 }
