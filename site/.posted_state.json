@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0f0c6d1bf81ab52b85ec99fb84691ee6618bec52adf8cdfbf511eb71a5dfade3",
-    "1add9b4566dc3b5017c606214a8b2487646820f3c3369084e8d4239da5968ab2",
-    "a9bb80f03bcf56140926f2f4871a39462e6feec8e15d581bfd0cdfe3811a5dd7",
     "ce4e87144dae4c67f27e81b05649186b7916fb7469e805e43a0690d69bde972e",
     "5fa682904f47891a525ca8f00d10dde0fe0ac6531fc265ed01e4ed61904d5b18",
     "7a91a9d566c3bfd906cc32f711857384685c47613b5890ea25740c88711a7121",
@@ -4999,12 +4996,12 @@
     "c30db6b72fb493c1b6a25c81deeb52d6169a135c26f5941dbfba48e06511d416",
     "2cc59a98b54753b4457475c5c2db750f239011f48c0e7bbc440684840f821900",
     "2dd9397bdf6ec00613020be1fffdc4c30f1a07e9b57590fda5e78e8548855c22",
-    "70e0f2a0773f4d180ff34d934a8b955d6b8af08cc70a11090f17f1319f8a9f35"
+    "70e0f2a0773f4d180ff34d934a8b955d6b8af08cc70a11090f17f1319f8a9f35",
+    "5cd90ed5de93f89205e40913bcd9b14470185a3c3507d48a30ca326aa4359822",
+    "7639614264da372abcd1764b5b4dbb5c2c9c6b571e263c5377f9a15f58b2d108",
+    "74bc75156353bdd4f07b59ae7dedf0509bf99f8ecec739e0a71ca5cd747b2210"
   ],
   "titles": [
-    "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
-    "J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online",
-    "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
     "Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: ‘I Won’t Abandon Tools That Help Our Team’",
     "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
     "Second National Mushroom Day being observed across Nepal today",
@@ -5301,17 +5298,20 @@
     "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
     "2026 U.S. Box Office Ends With $10.6B, +17% From ’25 & Best Since 2019; Disney Led With $2.4B",
     "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
-    "Rights commission urges government to address 258-day protest"
+    "Rights commission urges government to address 258-day protest",
+    "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73",
+    "Dave Chappelle “Very Hopeful” for a Chappelle’s Show Revival with Eddie Murphy",
+    "Court remands Inam Sapkota, sets bail for two others"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 1,
-      "music": 1,
-      "nepal": 1
+      "entertainment": 2,
+      "music": 2,
+      "nepal": 2
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 10
+    "calls": 11
   }
 }
