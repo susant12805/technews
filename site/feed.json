@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-02T11:00:37.268391+00:00",
+  "updated": "2027-01-02T11:05:26.453815+00:00",
   "posts": [
+    {
+      "id": "045a62c35b5a12ebc40fa38fb0a95a8dfd3aacc6bfd2577888a0dd992b8e7f58",
+      "created_at": "2027-01-02T11:05:26.453815+00:00",
+      "category": "nepal",
+      "headline": "Nepali Embassy in Kuwait Issues Safety Advisory Amid Tensions",
+      "summary": "The Embassy of Nepal in Kuwait has advised Nepali nationals living in Kuwait and Iraq to stay vigilant and follow official safety instructions. The advisory was issued on Friday in response to escalating tensions in the Middle East.",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2027/02/581908/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2027/01/Kuwait-Nepali-Embassy-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=045a62c35b5a12ebc40fa38fb0a95a8dfd3aacc6bfd2577888a0dd992b8e7f58",
+      "headline_ne": "कुवेतस्थित नेपाली राजदूतवासद्वारा क्षेत्रीय तनावबीच सुरक्षा सतर्कता अपनाउन आग्रह",
+      "summary_ne": "कुवेतस्थित नेपाली राजदूतावासले कुवेत र इराकमा बसोबास गर्ने नेपाली नागरिकहरूलाई सतर्क रहन, आवश्यक सुरक्षा सावधानी अपनाउन र आधिकारिक निर्देशनहरू कडाइका साथ पालना गर्न आग्रह गरेको छ। मध्यपूर्वमा बढ्दो तनावका बीच दूतावासले शुक्रबार एक विज्ञप्ति जारी गर्दै यस्तो आह्वान गरेको हो।",
+      "source_title": "Nepali Embassy in Kuwait issues safety advisory amid regional tensions",
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2027-01-02T11:05:26.453815+00:00"
+    },
     {
       "id": "43d9f1526825942ea403ce6366c7d9180e47d30f54baf34b27aac23aee610fab",
       "created_at": "2027-01-02T11:00:37.268391+00:00",
@@ -2440,22 +2457,6 @@
       "hot_since": "2026-12-31T19:45:30.317728+00:00",
       "headline_ne": "ओपनएआईले एन्थ्रोपिकले आफ्नो सम्पूर्ण इतिहासमा गुमाएको भन्दा बढी रकम ३ महिनामै गुमायो",
       "summary_ne": "ओपनएआईले आफ्नो इतिहासमा अहिलेसम्मकै ठूलो घाटा व्यहोरेको छ। कम्पनीले मात्र ३ महिनाको अवधिमा एन्थ्रोपिकले आफ्नो स्थापनादेखि हालसम्म गुमाएको कुल रकमभन्दा बढी घाटा बेहोरेको बताइएको छ।"
-    },
-    {
-      "id": "3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855",
-      "created_at": "2026-12-31T19:30:36.188421+00:00",
-      "category": "ai",
-      "headline": "AI is coming up with math that even experts find strange",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "source_name": "AI News & Artificial Intelligence | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3e567ddae446f2b870d4f2e7b4606b0c096b0b5e7875cf34c5050a48c0a0b855",
-      "source_title": "AI is coming up with math that even experts find strange",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "एआईले यस्तो गणितीय विधि पत्ता लगाउँदैछ, जुन विज्ञहरूका लागि पनि अचम्मको छ",
-      "summary_ne": "एआईले अब आफ्नै नयाँ विचारहरू विकास गर्न थालेको देखिन्छ, जसमा गणितको एउटा अनौठो नयाँ प्रकार पनि समावेश छ।"
     }
   ]
 }
