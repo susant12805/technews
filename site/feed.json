@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-02T03:50:38.301261+00:00",
+  "updated": "2027-01-02T04:05:43.044621+00:00",
   "posts": [
+    {
+      "id": "72abb5c7510e54bbb46ee1505d50f0162d059d4bd81db67bf56fc52b85c6b7f7",
+      "created_at": "2027-01-02T04:05:43.044621+00:00",
+      "category": "gaming",
+      "headline": "J.J. Abrams' Star Trek Film Now Available to Stream for Free",
+      "summary": "A critically acclaimed Star Trek film directed by J.J. Abrams is now officially available to stream for free on Tubi. The space sci-fi movie is marking 10 years since its release.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/star-trek-beyond-1.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=72abb5c7510e54bbb46ee1505d50f0162d059d4bd81db67bf56fc52b85c6b7f7",
+      "headline_ne": "जे.जे. أبرाम्सको स्टार ट्रेक चलचित्र अब निःशुल्क स्ट्रिम गर्न उपलब्ध",
+      "summary_ne": "जे.जे. أبرाम्स द्वारा निर्देशित प्रशंसित स्टार ट्रेक चलचित्र अब ट्युबीमा निःशुल्क स्ट्रिम गर्न उपलब्ध छ। यो अन्तरिक्ष विज्ञान कथा चलचित्र यसको रिलिजको १० वर्ष पुगेको छ।",
+      "source_title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "0e360ab335605446c2e5c3f419527aa8e79083c62c898ff70d5b95e63b32791d",
       "created_at": "2027-01-02T03:50:38.301261+00:00",
@@ -2449,22 +2465,6 @@
       "source_title": "Iowa Wild Hockey Team to Celebrate Ozzy Osbourne Night 45 Years After Bat-Biting Incident",
       "trend": 0,
       "hot": false
-    },
-    {
-      "id": "0574c65b252db219f11b0ccd2069acdf15541adde1c81b6b10455107a16def01",
-      "created_at": "2026-12-31T16:15:36.910506+00:00",
-      "category": "business",
-      "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-      "source_name": "Startups | TechCrunch",
-      "source_url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0574c65b252db219f11b0ccd2069acdf15541adde1c81b6b10455107a16def01",
-      "source_title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "सन् २०२६ मा करिब १९० नयाँ युनिकर्न थपिए — हेर्नुहोस् सूची",
-      "summary_ne": "सन् २०२६ मा आर्टिफिसियल इन्टेलिजेन्स (एआई) ले लगानीकर्ताहरूमा ठूलो उत्साह जगायो, जसका कारण हरेक महिना थप स्टार्टअपहरू युनिकर्नको स्थितिमा पुगे। यस वर्ष युनिकर्न बनेका स्टार्टअपहरूको पूरा सूची यहाँ प्रस्तुत छ।"
     }
   ]
 }
