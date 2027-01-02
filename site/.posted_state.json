@@ -1,6 +1,5 @@
 {
   "seen": [
-    "660ff57ddcc9ce8c6c11ea6cb337d932c94824192a34521f7b21f7ad587e6200",
     "5a7f09b5fb642053e25b9354ac0f0f053ea4436c8bda633d89c44ab3cd1a3e33",
     "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
     "ce1a26f9b5d02a8ee54da82e3f1edae4ffbacc77b0f29c6f909cd132f1becb1a",
@@ -4999,10 +4998,10 @@
     "3f9affcc7256daa820659a48071d177b3b2f269a9c27c2362bd3ee1581a3df82",
     "237f839beeaaaec62f13ddf0e87e0fe8177040220cdce2d32b002c0ecc6069b6",
     "4afcd9068c5f122d666e95153eda21846e10af6b0ccf9f74234ad4d7a84772fa",
-    "c70d47ff133c4406a7d665b81b8574c7e95135ce5a97dde46048878ac3f3ec91"
+    "c70d47ff133c4406a7d665b81b8574c7e95135ce5a97dde46048878ac3f3ec91",
+    "042c08072397d0c51f33a6622e6f2d8131020744db074376ca94eebd0a017ba1"
   ],
   "titles": [
-    "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
     "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
     "6 Modern Fantasy Books That Rival The Lord of the Rings",
     "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
@@ -5301,7 +5300,8 @@
     "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
     "Kathmandu records preliminary minimum temperature of 5.4°C",
     "Chappell Roan, Sabrina Carpenter Tease New Music to Kick Off 2027",
-    "Pokémon Go Treecko Community Day Classic guide"
+    "Pokémon Go Treecko Community Day Classic guide",
+    "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox"
   ],
   "daily": {
     "2027-01-02": {
@@ -5309,11 +5309,11 @@
       "music": 3,
       "nepal": 3,
       "tech": 1,
-      "gaming": 1
+      "gaming": 2
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 29
+    "calls": 30
   }
 }

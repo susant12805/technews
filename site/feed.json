@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-02T02:05:26.251480+00:00",
+  "updated": "2027-01-02T02:30:35.396393+00:00",
   "posts": [
+    {
+      "id": "042c08072397d0c51f33a6622e6f2d8131020744db074376ca94eebd0a017ba1",
+      "created_at": "2027-01-02T02:30:35.396393+00:00",
+      "category": "gaming",
+      "headline": "Xbox Confirms New Games Including Wolfenstein 3 and Doom",
+      "summary": "Developers id Software and MachineGames are currently working on new games for Xbox. The upcoming titles include a proper Wolfenstein 3.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25487321/doom_dark_ages.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=042c08072397d0c51f33a6622e6f2d8131020744db074376ca94eebd0a017ba1",
+      "headline_ne": "एक्सबक्सले वुल्फस्टेन ३ र डूमसहितका नयाँ गेमहरू घोषणा गर्‍यो",
+      "summary_ne": "आइडी सफ्टवेयर र मेशिनगेम्सले एक्सबक्सका लागि नयाँ गेमहरूमा काम गरिरहेका छन्। आउँқа शीर्षकहरूमा एउटा पूर्ण वुल्फस्टेन ३ समावेश छ।",
+      "source_title": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "c70d47ff133c4406a7d665b81b8574c7e95135ce5a97dde46048878ac3f3ec91",
       "created_at": "2027-01-02T02:05:26.251480+00:00",
@@ -2454,22 +2470,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-31T15:45:22.234573+00:00"
-    },
-    {
-      "id": "712be3ac5507bc149081783bf6154b0839e1042d6685bb540de86afb58edc605",
-      "created_at": "2026-12-31T14:55:31.029009+00:00",
-      "category": "music",
-      "headline": "Cameron Winter Comments on Status of His Next Solo Album",
-      "summary": "Musician Cameron Winter stated that he needs to finish his next solo album first. He also mentioned that the new record likely will not include the new music performed during his Live at Carnegie Hall appearance.",
-      "source_name": "Consequence",
-      "source_url": "https://consequence.net/2026/12/cameron-winter-new-solo-album-update/",
-      "image": "https://consequence.net/wp-content/uploads/2026/12/Cameron-Winter.jpeg?quality=80",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=712be3ac5507bc149081783bf6154b0839e1042d6685bb540de86afb58edc605",
-      "headline_ne": "क्यामरून विन्टरले आफ्नो अर्को एकल एल्बमको बारेमा कुरा गरे",
-      "summary_ne": "संगीतकार क्यामरून विन्टरले आफ्नो अर्को एकल एल्बम पहिले सक्नुपर्ने बताएका छन्। उनले नयाँ रेकर्डमा 'लाइभ एट कार्नेगी हल' मा बजाइएका नयाँ संगीतहरू समावेश नहुन सक्ने पनि उल्लेख गरे।",
-      "source_title": "Cameron Winter on Next Solo Album: “I Need to Finish It First”",
-      "trend": 0,
-      "hot": false
     }
   ]
 }
