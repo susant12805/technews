@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=e49db3535f387b0b8664381c8b02094ecb82351be0644f0daae07842a0470563",
       "source_title": "Middle East conflict could tip world closer to recession, economist warns",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "मध्यपूर्वी द्वन्द्वले विश्वलाई मन्दीको नजिक पुर्‍याउन सक्ने अर्थशास्त्रीको चेतावनी",
+      "summary_ne": "अमेरिका, इजरायल र इरानबीचको पछिल्लो द्वन्द्व जारी रहेमा ऊर्जाको बढ्दो लागत र धितो कर्जा (मोर्टगेज) को ब्याजदर 'लगभग निश्चित' रहेको प्रोफेसर मोहम्मद एल-एरियानले बताएका छन्।"
     },
     {
       "id": "e44921bd645ac22391bc9aa665836a92b69fc3758530165e9565d2c8a6f37e6c",
@@ -40,8 +42,9 @@
       "image": "https://english.khabarhub.com/wp-content/uploads/2019/09/MOFA-640x360.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=ac72082cba5f9025b101331f7f9fc09c114a9e8ca7beba97fab3010eb0448984",
       "source_title": "Nepal expresses concern over evolving situation in West Asia",
-      "trend": 2,
-      "hot": false
+      "trend": 4,
+      "hot": true,
+      "hot_since": "2027-01-02T13:35:20.052971+00:00"
     },
     {
       "id": "53bed84d54ebcd1261e0c7746c629bce3c187d9eafc48afd02496d159f42431c",
