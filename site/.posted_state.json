@@ -1,6 +1,5 @@
 {
   "seen": [
-    "93749c948c43517fb22de43c5934323ab909518a8dab7821d00738a2ccb62a07",
     "5370b4147effa3e4ad03366c90c968fad2ba12acc3d12fd5c5d286a0b8e5a608",
     "a615f998667b86c4432e6090c64ade52d3fde5cb5dc5b2d1b4bf34628eb9f80f",
     "00857fa2a0601ba64756ef769d880e61686c64c4c4e91f88bca42367eaf5854e",
@@ -4999,10 +4998,10 @@
     "cec690aca4f30f45218c9a3e1f3412d674d602e67d775f26d7f8612cf41e8caa",
     "41b1db4c912d139893ebc35cf7af6f2e43b5437ca08786e30dac6f980cf1fc40",
     "502d794d46ec642ffc05cb30a712d3093424453e8153d4f211968f829b9f3792",
-    "51960952fba8e8ffa4f950f20a26d1d06cb3f11f71b34d89645c5f5d5ebbe3f7"
+    "51960952fba8e8ffa4f950f20a26d1d06cb3f11f71b34d89645c5f5d5ebbe3f7",
+    "9cbb76e5c4cf2ca9f3e14a763ada0029b5c69061301b3195dad29e4ed834449a"
   ],
   "titles": [
-    "Floodlight installation at Gautam Buddha Cricket Stadium to begin this fiscal year",
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
     "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off",
     "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
@@ -5301,7 +5300,8 @@
     "Nepal expresses concern over evolving situation in West Asia",
     "40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream",
     "Middle East conflict could tip world closer to recession, economist warns",
-    "Safety of Nepalis in West Asia is govt’s top priority: Foreign Minister Khanal"
+    "Safety of Nepalis in West Asia is govt’s top priority: Foreign Minister Khanal",
+    "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share"
   ],
   "daily": {
     "2027-01-02": {
@@ -5309,13 +5309,13 @@
       "music": 4,
       "nepal": 14,
       "tech": 3,
-      "gaming": 13,
+      "gaming": 14,
       "science": 1,
       "business": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 131
+    "calls": 132
   }
 }

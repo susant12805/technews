@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T14:40:36.451210+00:00",
+  "updated": "2027-01-02T14:45:31.500396+00:00",
   "posts": [
+    {
+      "id": "9cbb76e5c4cf2ca9f3e14a763ada0029b5c69061301b3195dad29e4ed834449a",
+      "created_at": "2027-01-02T14:45:31.500396+00:00",
+      "category": "gaming",
+      "headline": "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
+      "summary": "Sony is suing the US government to get back all of the tariffs it paid while President Trump's 2025 import taxes were in effect. Read more",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation",
+      "image": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9cbb76e5c4cf2ca9f3e14a763ada0029b5c69061301b3195dad29e4ed834449a",
+      "source_title": "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "51960952fba8e8ffa4f950f20a26d1d06cb3f11f71b34d89645c5f5d5ebbe3f7",
       "created_at": "2027-01-02T14:40:36.451210+00:00",
@@ -2444,23 +2458,6 @@
       "hot_since": "2026-12-31T21:50:26.761048+00:00",
       "headline_ne": "ग्लोरिलामाथि लागूऔषधको गम्भीर अभियोग, चोरीका संदिग्ध खोज्न पुगेका प्रहरीले फेला पारे गाँजा",
       "summary_ne": "घरमा चोर्न आएको भन्दै र्यापरको परिवारले प्रहरीलाई खबर गरेका थिए। प्रहरीका अनुसार उनी घरमा नभएको बेला मुख्य शयनकक्षबाट करिब तीन पाउन्ड गाँजा बरामद गरिएको छ।"
-    },
-    {
-      "id": "4cc5ae01ca99785c6db1b21f2f557b5e763cff3bda578d83deebe261bc9585eb",
-      "created_at": "2026-12-31T21:50:26.701657+00:00",
-      "category": "entertainment",
-      "headline": "Andy Cohen Is Engaged to Kevin Sobieski",
-      "summary": "The Bravo boss shared the news just ahead of his and Anderson Cooper's 10th time hosting CNN's 'New Year’s Eve Live' on Thursday night.",
-      "source_name": "The Hollywood Reporter",
-      "source_url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andy-cohen-engaged-kevin-sobieski-1236787934/",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4cc5ae01ca99785c6db1b21f2f557b5e763cff3bda578d83deebe261bc9585eb",
-      "source_title": "Andy Cohen Is Engaged to Kevin Sobieski",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T21:50:26.701657+00:00",
-      "headline_ne": "एन्डी कोहेन केभिन सोबिएस्कीसँग इन्गेज्ड भए",
-      "summary_ne": "ब्राभोका हाकिमले बिहीबार राती सीएनएनको 'न्यु इयर्स इभ लाइभ' को आयोजना गर्ने आफ्नो र एन्डरसन कुपरको १० औँ पटकको कार्यक्रमको ठीक अगाडि यो खबर साझा गरेका हुन्।"
     }
   ]
 }
