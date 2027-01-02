@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T09:50:27.052851+00:00",
+  "updated": "2027-01-02T11:00:37.268391+00:00",
   "posts": [
+    {
+      "id": "43d9f1526825942ea403ce6366c7d9180e47d30f54baf34b27aac23aee610fab",
+      "created_at": "2027-01-02T11:00:37.268391+00:00",
+      "category": "gaming",
+      "headline": "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
+      "summary": "Mortal Kombat II stars Karl Urban as Johnny Cage, recapturing the campy fun of ’90s video game adaptations. It's now streaming on Prime Video.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdmoko_wb046-eebebe032f2801ce7def304c11ce5a8a.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=43d9f1526825942ea403ce6366c7d9180e47d30f54baf34b27aac23aee610fab",
+      "source_title": "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "6ec283347ebeb2b335d38cb5afba93efee13f3538ede1c90f5a67c90113c5537",
       "created_at": "2027-01-02T09:50:27.052851+00:00",
@@ -2442,22 +2456,6 @@
       "hot": false,
       "headline_ne": "एआईले यस्तो गणितीय विधि पत्ता लगाउँदैछ, जुन विज्ञहरूका लागि पनि अचम्मको छ",
       "summary_ne": "एआईले अब आफ्नै नयाँ विचारहरू विकास गर्न थालेको देखिन्छ, जसमा गणितको एउटा अनौठो नयाँ प्रकार पनि समावेश छ।"
-    },
-    {
-      "id": "9d71074200ed20ac6b957091dc9fbff9c5cae62cd66b0e1aa90776f2f853fb15",
-      "created_at": "2026-12-31T19:25:26.640908+00:00",
-      "category": "nepal",
-      "headline": "Political leadership responsible for delays in Fast Track construction: Minister Lamsal",
-      "summary": "Kathmandu, December 31 Infrastructure Development Minister Sunil Lamsal has blamed political leadership for delays in the construction of the Kathmandu-Tarai/Madhesh Fast Track, saying a lack of legal, administrative and policy-level facilitation has held back the project.…",
-      "source_name": "OnlineKhabar English",
-      "source_url": "https://english.onlinekhabar.com/political-leadership-fast-track.html",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Sunil-Lamsal.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=9d71074200ed20ac6b957091dc9fbff9c5cae62cd66b0e1aa90776f2f853fb15",
-      "source_title": "Political leadership responsible for delays in Fast Track construction: Minister Lamsal",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "द्रुत मार्ग निर्माणमा ढिलाइ हुनुको मुख्य जिम्मेवार राजनीतिक नेतृत्व हो: मन्त्री लम्साल",
-      "summary_ne": "काठमाडौँ, डिसेम्बर ३१: पूर्वाधार विकासमन्त्री सुनील लम्सालले काठमाडौं-तराई/मधेस द्रुत मार्ग निर्माणमा ढिलाइ हुनुको मुख्य जिम्मेवार राजनीतिक नेतृत्व भएको बताएका छन्। उनले कानुनी, प्रशासनिक र नीतिगत सहजीकरणको अभावले गर्दा नै यो परियोजना अगाडि बढ्न नसकेको बताएका छन्।"
     }
   ]
 }
