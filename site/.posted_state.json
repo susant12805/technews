@@ -1,7 +1,5 @@
 {
   "seen": [
-    "7c6b873a0aafa150e46e7abbb46ed9f5116bf2906960189486f5e38dfcaa88fa",
-    "2f57bf61f3ea7bd020fecb2528fbaa564d09c049f2b07986947af333dd268b48",
     "1c17f50e626d680d6b92f21864b33550169363071c09b9e8d9b0480b9988402a",
     "6a0615e2fb16b9d36bd4339cf553bd7263adf9c073f0e64e789b596b2dd6f0fd",
     "f51bebbbf3b60b9547bfdbad97b17fa478e0bfbc60d8c764fad9e82ce3cb2e24",
@@ -4999,10 +4997,11 @@
     "53dd660ae5bb4fc7e4f2c417a849484105d50997314e35cfadba6d6df0152fd9",
     "ac72082cba5f9025b101331f7f9fc09c114a9e8ca7beba97fab3010eb0448984",
     "b85466241ce002daa6ee6fcce53f66cb41bd44dbc3b524b776356a4dddf34e35",
-    "e44921bd645ac22391bc9aa665836a92b69fc3758530165e9565d2c8a6f37e6c"
+    "e44921bd645ac22391bc9aa665836a92b69fc3758530165e9565d2c8a6f37e6c",
+    "e49db3535f387b0b8664381c8b02094ecb82351be0644f0daae07842a0470563",
+    "d72a6dd9c5f5b558301d33a670f53f84bb359346d3d30ab8cdd3f82b55bfc140"
   ],
   "titles": [
-    "Smart gadget vendors made dumb devices feel smart in 2026",
     "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
     "Floodlight installation at Gautam Buddha Cricket Stadium to begin this fiscal year",
     "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
@@ -5301,7 +5300,8 @@
     "Two killed in auto-rickshaw accident in Dang",
     "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
     "Nepal expresses concern over evolving situation in West Asia",
-    "40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream"
+    "40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream",
+    "Middle East conflict could tip world closer to recession, economist warns"
   ],
   "daily": {
     "2027-01-02": {
@@ -5310,7 +5310,8 @@
       "nepal": 13,
       "tech": 3,
       "gaming": 13,
-      "science": 1
+      "science": 1,
+      "business": 1
     }
   },
   "llm": {
