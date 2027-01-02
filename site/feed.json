@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T15:50:58.371904+00:00",
+  "updated": "2027-01-02T16:15:28.084407+00:00",
   "posts": [
+    {
+      "id": "359ba3f2152ce96e7b0bafd78c16200d245d495371f24856f3422aed4c6521f6",
+      "created_at": "2027-01-02T16:15:28.084407+00:00",
+      "category": "music",
+      "headline": "Gracie Abrams and Paul Mescal Are Engaged",
+      "summary": "Singer and actor reveal engagement after two-and-a-half years of dating",
+      "source_name": "Music News",
+      "source_url": "https://www.rollingstone.com/music/music-news/gracie-abrams-paul-mescal-engaged-1235687560/",
+      "image": "https://www.rollingstone.com/wp-content/uploads/2027/01/GettyImages-2267136386.jpg?w=1600&h=900&crop=1",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=359ba3f2152ce96e7b0bafd78c16200d245d495371f24856f3422aed4c6521f6",
+      "source_title": "Gracie Abrams and Paul Mescal Are Engaged",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "128c45dd89d4c41ca8138a7b7c81f627e932af10c0c892df6d69baafb5d3243a",
       "created_at": "2027-01-02T15:50:58.371904+00:00",
@@ -2445,23 +2459,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2027-01-01T00:00:46.496620+00:00"
-    },
-    {
-      "id": "b9a608729b4e9b7cb5b1b68977d2e6c8d22e50b4e3198a2dc57d5a871d61f831",
-      "created_at": "2027-01-01T00:00:45.232932+00:00",
-      "category": "gaming",
-      "headline": "Polygon Reveals the Video Games Played Most in 2026",
-      "summary": "Polygon has shared a look at the video games that staff could not get enough of in 2026. The list highlights titles that dominated their playtime, even if they were not all released recently.",
-      "source_name": "Polygon.com",
-      "source_url": "https://www.polygon.com/most-played-video-games-2026-hours/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-gt-6-cal-and-jaosn-playing-games-2.jpeg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=b9a608729b4e9b7cb5b1b68977d2e6c8d22e50b4e3198a2dc57d5a871d61f831",
-      "headline_ne": "पोलigonले २०२६ मा सबैभन्दा धेरै खेलिएका भिडियो गेमहरू सार्वजनिक गर्‍यो",
-      "summary_ne": "पोलigon ले २०२६ मा आफ्ना कर्मचारीहरूले अत्यधिक रूपमा खेलेका भिडियो गेमहरूको बारेमा जानकारी साझा गरेको छ। यस सूचीमा हालै मात्र रिलीज नभएका भए पनि उनीहरूको खेल्ने समयमा दबदबा बनाएका शीर्षकहरू समेटिएका छन्।",
-      "source_title": "The Video Games We Played the Most in 2026",
-      "trend": 5,
-      "hot": true,
-      "hot_since": "2027-01-01T00:00:45.232932+00:00"
     }
   ]
 }
