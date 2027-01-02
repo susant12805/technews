@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-02T07:25:21.667650+00:00",
+  "updated": "2027-01-02T08:05:43.894732+00:00",
   "posts": [
+    {
+      "id": "48c651256a39aa02332e5237d0a08811b36aa224275eba8668e59ab8ff99efb2",
+      "created_at": "2027-01-02T08:05:43.894732+00:00",
+      "category": "tech",
+      "headline": "A Look Back at Large Language Models in 2026",
+      "summary": "An analysis explores the landscape of large language models in the year 2026, focusing on tools operating in a loop. The commentary was shared on Hacker News referencing a detailed online post.",
+      "source_name": "Hacker News: Front Page",
+      "source_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=48c651256a39aa02332e5237d0a08811b36aa224275eba8668e59ab8ff99efb2",
+      "headline_ne": "सन् २०२६ मा ठूला भाषा मोडेलहरूको अवस्थामाथि एक समीक्षा",
+      "summary_ne": "एक विश्लेषणात्मक लेखले सन् २०२६ मा ठूला भाषा मोडेलहरूको अवस्था र यसका प्रवृत्तिहरूको बारेमा चर्चा गरेको छ। यो टिप्पणी ह्याकर न्युजमा एक अनलाइन पोस्टलाई सन्दर्भ गर्दै साझा गरिएको थियो।",
+      "source_title": "2026 in LLMs: The year of tools in a loop",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-02T08:05:43.894732+00:00"
+    },
     {
       "id": "1fa5f16cde1c57264905c194e6326fa43a7086faa4c05c1f54d7b01706fd27b7",
       "created_at": "2027-01-02T07:25:21.667650+00:00",
@@ -2446,22 +2463,6 @@
       "headline_ne": "मेटाक्रिटिकका अनुसार २०२६ का १० सबैभन्दा खराब चलचित्रहरू",
       "summary_ne": "हामीमध्ये धेरैजसो वर्षको अन्त्य भव्य रूपमा गर्न चाहन्छौं। त्यसको सट्टा मेटाक्रिटिकका अनुसार २०२६ का सबैभन्दा खराब चलचित्रहरूमार्फत यसलाई सामान्य रूपमा अन्त्य गरौं।",
       "hot_since": "2027-01-01T01:35:24.837095+00:00"
-    },
-    {
-      "id": "3aa25372870f7a3516476704cb14c2b1ba0deda4770b888f139e69a3a6eaa473",
-      "created_at": "2026-12-31T18:15:29.845383+00:00",
-      "category": "music",
-      "headline": "Zara Larsson Addresses Street Fight Rumors After Video Goes Viral: ‘I Can’t Help Myself’",
-      "summary": "The star also shouted out her boyfriend, Lamin, for keeping her grounded.",
-      "source_name": "Billboard",
-      "source_url": "https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/",
-      "image": "https://www.billboard.com/feed/",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3aa25372870f7a3516476704cb14c2b1ba0deda4770b888f139e69a3a6eaa473",
-      "source_title": "Zara Larsson Addresses Street Fight Rumors After Video Goes Viral: ‘I Can’t Help Myself’",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "भिडियो भाइरल भएपछि जाडा लार्सनले सडक झगडाको अफवाहबारे भनिन्: ‘म आफैलाई नियन्त्रण गर्न सक्दिनँ’",
-      "summary_ne": "गायिकाले आफूलाई संयमित राख्न सहयोग गरेको भन्दै आफ्ना प्रेमी लामिनप्रति कृतज्ञता पनि प्रकट गरिन्।"
     }
   ]
 }
