@@ -1,8 +1,5 @@
 {
   "seen": [
-    "0230f30d8c07c250e42624a1ae4fa1231375d0a6d7b68dcfd2d5f5b59e6a2e2b",
-    "f42fcb116798ac27b850f250ea2c900c84df33181868dc521c69b7975d5f98ab",
-    "cc25bf3cd18769d20401811119b71d2521cbcc0b8e1920217a333c347fa67339",
     "7c6b873a0aafa150e46e7abbb46ed9f5116bf2906960189486f5e38dfcaa88fa",
     "2f57bf61f3ea7bd020fecb2528fbaa564d09c049f2b07986947af333dd268b48",
     "1c17f50e626d680d6b92f21864b33550169363071c09b9e8d9b0480b9988402a",
@@ -4999,11 +4996,12 @@
     "ba50380dafc28aa36667f32ee6a84e7b1760b6462c408df320c61550d8b37764",
     "53bed84d54ebcd1261e0c7746c629bce3c187d9eafc48afd02496d159f42431c",
     "7f882f2d37a1e2ca64d9abb18614471593d63b2c2e18bf0d145f64be29bfd093",
-    "53dd660ae5bb4fc7e4f2c417a849484105d50997314e35cfadba6d6df0152fd9"
+    "53dd660ae5bb4fc7e4f2c417a849484105d50997314e35cfadba6d6df0152fd9",
+    "ac72082cba5f9025b101331f7f9fc09c114a9e8ca7beba97fab3010eb0448984",
+    "b85466241ce002daa6ee6fcce53f66cb41bd44dbc3b524b776356a4dddf34e35",
+    "e44921bd645ac22391bc9aa665836a92b69fc3758530165e9565d2c8a6f37e6c"
   ],
   "titles": [
-    "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
-    "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "Smart gadget vendors made dumb devices feel smart in 2026",
     "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
     "Floodlight installation at Gautam Buddha Cricket Stadium to begin this fiscal year",
@@ -5301,20 +5299,22 @@
     "These are Rich Keeble's favorite Monoco voice lines",
     "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
     "Two killed in auto-rickshaw accident in Dang",
-    "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\""
+    "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+    "Nepal expresses concern over evolving situation in West Asia",
+    "40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream"
   ],
   "daily": {
     "2027-01-02": {
       "entertainment": 10,
       "music": 4,
-      "nepal": 12,
+      "nepal": 13,
       "tech": 3,
-      "gaming": 12,
+      "gaming": 13,
       "science": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 120
+    "calls": 121
   }
 }
