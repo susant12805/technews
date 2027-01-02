@@ -1,6 +1,5 @@
 {
   "seen": [
-    "605a1152576672a2f16c580851279e3d8ca951aa352698008b9b6b886573f438",
     "69cf682f5329328b0cb08f95bad2d7c04754ed2f177e39c04f8c0819aa253d51",
     "7584fe50ab5be5347047431da8fdde2ea6449c9136b38725b5820b4499451134",
     "0230f30d8c07c250e42624a1ae4fa1231375d0a6d7b68dcfd2d5f5b59e6a2e2b",
@@ -4999,10 +4998,10 @@
     "51eeaffeb51a28c2a25fa2425e909ee6137c92e20b5e5dbb8946128238089872",
     "245b6455edd3964a7be9e9d9eed75cb363b367dd7b54cdf754eb86a091a5ac3c",
     "85c066baabb76166918ae338eecfa475c87e815b04d570c2b14c6e0996175bfa",
-    "ba50380dafc28aa36667f32ee6a84e7b1760b6462c408df320c61550d8b37764"
+    "ba50380dafc28aa36667f32ee6a84e7b1760b6462c408df320c61550d8b37764",
+    "53bed84d54ebcd1261e0c7746c629bce3c187d9eafc48afd02496d159f42431c"
   ],
   "titles": [
-    "The surprising truth about how much protein you really need",
     "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
     "Nvidia funded an explosion of AI companies — now it might leave them hanging",
     "Smart gadget vendors made dumb devices feel smart in 2026",
@@ -5301,7 +5300,8 @@
     "Nepali Embassy in Kuwait issues safety advisory amid regional tensions",
     "These are Rich Keeble's favorite Monoco voice lines",
     "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
-    "Two killed in auto-rickshaw accident in Dang"
+    "Two killed in auto-rickshaw accident in Dang",
+    "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\""
   ],
   "daily": {
     "2027-01-02": {
@@ -5309,7 +5309,7 @@
       "music": 4,
       "nepal": 12,
       "tech": 3,
-      "gaming": 11,
+      "gaming": 12,
       "science": 1
     }
   },
