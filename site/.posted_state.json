@@ -1,9 +1,5 @@
 {
   "seen": [
-    "48154c51e79a0447908bf463d4f8cbe7f8f4589884b145dc3c9c6763ecb48a36",
-    "1f5b7f43c64ed51a9bfcb7e04948030dc5b624c04cdbe61658bd60b433e43784",
-    "2e642a50a29363fd87e9a728261d101e12a114b78873ab7157ce39e806c8fbd6",
-    "8b604fe9e5a60627a15070f211b8c910e780baabfbf65fc8ce1a127ad245fac3",
     "605a1152576672a2f16c580851279e3d8ca951aa352698008b9b6b886573f438",
     "69cf682f5329328b0cb08f95bad2d7c04754ed2f177e39c04f8c0819aa253d51",
     "7584fe50ab5be5347047431da8fdde2ea6449c9136b38725b5820b4499451134",
@@ -4999,10 +4995,13 @@
     "bfef1acc2875e773b821624d9a4dcfea48fa4cbce24dc9c067cc0afdd41ecd32",
     "a0cac5094c3a1fa2015519f31f3046a3541def53d7c8b23b9562194ede23b510",
     "0c6d6e558d3343fedd5ec9b21ceb682bf667ce37fe02ce09c15445aa01a5f438",
-    "9b2b3c3859712c660ae3505ab37e576c39af478fc5e4d0e1af6a688baaabfe31"
+    "9b2b3c3859712c660ae3505ab37e576c39af478fc5e4d0e1af6a688baaabfe31",
+    "51eeaffeb51a28c2a25fa2425e909ee6137c92e20b5e5dbb8946128238089872",
+    "245b6455edd3964a7be9e9d9eed75cb363b367dd7b54cdf754eb86a091a5ac3c",
+    "85c066baabb76166918ae338eecfa475c87e815b04d570c2b14c6e0996175bfa",
+    "ba50380dafc28aa36667f32ee6a84e7b1760b6462c408df320c61550d8b37764"
   ],
   "titles": [
-    "‘Friday the 13th’ Franchise Owners Take a Machete to Paramount’s Math in Latest Lawsuit",
     "The surprising truth about how much protein you really need",
     "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
     "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -5301,13 +5300,14 @@
     "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
     "Nepali Embassy in Kuwait issues safety advisory amid regional tensions",
     "These are Rich Keeble's favorite Monoco voice lines",
-    "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits"
+    "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
+    "Two killed in auto-rickshaw accident in Dang"
   ],
   "daily": {
     "2027-01-02": {
       "entertainment": 10,
       "music": 4,
-      "nepal": 11,
+      "nepal": 12,
       "tech": 3,
       "gaming": 11,
       "science": 1
@@ -5315,6 +5315,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 110
+    "calls": 111
   }
 }
