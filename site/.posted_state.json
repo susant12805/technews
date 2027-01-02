@@ -1,9 +1,5 @@
 {
   "seen": [
-    "5370b4147effa3e4ad03366c90c968fad2ba12acc3d12fd5c5d286a0b8e5a608",
-    "a615f998667b86c4432e6090c64ade52d3fde5cb5dc5b2d1b4bf34628eb9f80f",
-    "00857fa2a0601ba64756ef769d880e61686c64c4c4e91f88bca42367eaf5854e",
-    "302be1c31fa7e65059af291725044fe19145497ae849d975aaff7a2f1510f900",
     "c21ff6fb71691d47e901fad3f85ba4c7c997c54b9b77adbc5facb271b66c832a",
     "1df92d0548b5eb1d17e60ddb1ade6987aeb3522a0d9187ac1e8fa5ed24baca3b",
     "c7878a1f81da19fc2040fca8ee881f697726defe96cca2af85b729ff28d84e36",
@@ -4999,12 +4995,13 @@
     "41b1db4c912d139893ebc35cf7af6f2e43b5437ca08786e30dac6f980cf1fc40",
     "502d794d46ec642ffc05cb30a712d3093424453e8153d4f211968f829b9f3792",
     "51960952fba8e8ffa4f950f20a26d1d06cb3f11f71b34d89645c5f5d5ebbe3f7",
-    "9cbb76e5c4cf2ca9f3e14a763ada0029b5c69061301b3195dad29e4ed834449a"
+    "9cbb76e5c4cf2ca9f3e14a763ada0029b5c69061301b3195dad29e4ed834449a",
+    "f1c16f6e7831687137e80a6805b7e9dda2306bf4636eb4222107e5eeb95d9f26",
+    "dcbfbc7f784c17fb0bd981e0dce61518f9e66f8802eef5a173ccae4f9ff4cfab",
+    "fc5ca4e0a3d9bd42de6a5a3d53350bb8737346676ae1d0ec02d731959a29d7cc",
+    "128c45dd89d4c41ca8138a7b7c81f627e932af10c0c892df6d69baafb5d3243a"
   ],
   "titles": [
-    "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "Sunsoft Had No Choice But To Sell A Million Copies Of A Terrible NES Game, Here’s How They Pulled It Off",
-    "In the Studio with Jorge Drexler Ahead of the 2027 Grammys: ‘I’m Very Proud of the Awards, But That’s Not My Starting Point’",
     "SwitchBot’s new AI Art Frame made me rethink color E Ink",
     "Google’s Gemini AI code breach is being investigated by the FBI",
     "Nepali tiles receive Indian quality certification, opening export opportunities",
@@ -5301,21 +5298,24 @@
     "40 Years Later, the Most Ridiculous ‘Karate Kid’ Ripoff Is Free to Stream",
     "Middle East conflict could tip world closer to recession, economist warns",
     "Safety of Nepalis in West Asia is govt’s top priority: Foreign Minister Khanal",
-    "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share"
+    "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
+    "TU holds 52nd Convocation Ceremony at Dashrath Stadium",
+    "Xbox CEO Says AI Will Make Gaming ‘Much Bigger’ But ‘Change Will Be Hard’",
+    "Predicting Hollywood in 2027"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 10,
+      "entertainment": 11,
       "music": 4,
-      "nepal": 14,
+      "nepal": 15,
       "tech": 3,
-      "gaming": 14,
+      "gaming": 15,
       "science": 1,
       "business": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 140
+    "calls": 141
   }
 }

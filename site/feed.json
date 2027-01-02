@@ -1,6 +1,48 @@
 {
-  "updated": "2027-01-02T14:45:31.500396+00:00",
+  "updated": "2027-01-02T15:50:58.371904+00:00",
   "posts": [
+    {
+      "id": "128c45dd89d4c41ca8138a7b7c81f627e932af10c0c892df6d69baafb5d3243a",
+      "created_at": "2027-01-02T15:50:58.371904+00:00",
+      "category": "entertainment",
+      "headline": "Predicting Hollywood in 2027",
+      "summary": "Educated guesses and back-of-the napkin math on what industry insiders will be talking about in the next 12 months.",
+      "source_name": "The Hollywood Reporter",
+      "source_url": "https://www.hollywoodreporter.com/business/business-news/predicting-hollywood-insiders-2027-1236787884/",
+      "image": null,
+      "post_url": "https://tech.susantgyawali.com.np/?slug=128c45dd89d4c41ca8138a7b7c81f627e932af10c0c892df6d69baafb5d3243a",
+      "source_title": "Predicting Hollywood in 2027",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "fc5ca4e0a3d9bd42de6a5a3d53350bb8737346676ae1d0ec02d731959a29d7cc",
+      "created_at": "2027-01-02T15:50:58.303168+00:00",
+      "category": "gaming",
+      "headline": "Xbox CEO Says AI Will Make Gaming ‘Much Bigger’ But ‘Change Will Be Hard’",
+      "summary": "Asha Sharma believes gaming will continue to 'advance superintelligence'",
+      "source_name": "Kotaku",
+      "source_url": "https://kotaku.com/xbox-ceo-says-ai-will-make-gaming-much-bigger-but-change-will-be-hard-2001015846",
+      "image": "https://kotaku.com/app/uploads/2026/08/asha-sharma-xbox-1280x723.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=fc5ca4e0a3d9bd42de6a5a3d53350bb8737346676ae1d0ec02d731959a29d7cc",
+      "source_title": "Xbox CEO Says AI Will Make Gaming ‘Much Bigger’ But ‘Change Will Be Hard’",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "f1c16f6e7831687137e80a6805b7e9dda2306bf4636eb4222107e5eeb95d9f26",
+      "created_at": "2027-01-02T15:50:58.300634+00:00",
+      "category": "nepal",
+      "headline": "Tribhuvan University holds 52nd convocation ceremony in Kathmandu",
+      "summary": "KATHMANDU: Tribhuvan University (TU) held its 52nd convocation ceremony at Dashrath Stadium in Kathmandu, with thousands of graduates receiving their academic degrees. A total of 14,694 students from Bagmati Province were conferred their degrees during the ceremony. Minister…",
+      "source_name": "Khabarhub",
+      "source_url": "https://english.khabarhub.com/2027/02/581916/",
+      "image": "https://english.khabarhub.com/wp-content/uploads/2027/01/TU-Graduation-Convocation-400x220.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=f1c16f6e7831687137e80a6805b7e9dda2306bf4636eb4222107e5eeb95d9f26",
+      "source_title": "TU holds 52nd Convocation Ceremony at Dashrath Stadium",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "9cbb76e5c4cf2ca9f3e14a763ada0029b5c69061301b3195dad29e4ed834449a",
       "created_at": "2027-01-02T14:45:31.500396+00:00",
@@ -2414,54 +2456,6 @@
       "trend": 5,
       "hot": true,
       "hot_since": "2027-01-01T00:00:45.232932+00:00"
-    },
-    {
-      "id": "61c0c50aa96cca9d155ac60f6b1960a885b9bb3655336a75f75de501cae1c7e9",
-      "created_at": "2026-12-31T23:15:34.135121+00:00",
-      "category": "tech",
-      "headline": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "summary": "https://twitter.com/thdxr/status/2138493207973376212 https://news.ycombinator.com/item?id=51138850",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "image": null,
-      "post_url": "https://tech.susantgyawali.com.np/?slug=61c0c50aa96cca9d155ac60f6b1960a885b9bb3655336a75f75de501cae1c7e9",
-      "source_title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T23:15:34.135121+00:00"
-    },
-    {
-      "id": "e48de8303ad0a67e8a61abeae9681b74d314b43b6acf8d092c8a4dd656a049f0",
-      "created_at": "2026-12-31T21:50:26.809337+00:00",
-      "category": "nepal",
-      "headline": "Human trafficking concerns prompt stricter visit visa checks at Tribhuvan International Airport",
-      "summary": "KATHMANDU: Nepalis travelling abroad on visit visas are set to face stricter document verification at Tribhuvan International Airport (TIA) following a directive from the Nepal Police’s Human Trafficking Investigation Bureau. The Bureau has written to Tribhuvan International…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2026/31/581689/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/09/tribhuvan-international-airport-2-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=e48de8303ad0a67e8a61abeae9681b74d314b43b6acf8d092c8a4dd656a049f0",
-      "source_title": "Human trafficking concerns prompt stricter visit visa checks at Tribhuvan International Airport",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "मानव तस्करीको चिन्ताले त्रिभुवन अन्तर्राष्ट्रिय विमानस्थलमा भ्रमण अनुमतिपत्र (भिजिट भिसा) को जाँचमा कडाइ",
-      "summary_ne": "काठमाडौं: नेपाल प्रहरीको मानव बेचविखन अनुसन्धान ब्युरोको निर्देशनपछि त्रिभुवन अन्तर्राष्ट्रिय विमानस्थलमा भिजिट भिसामा विदेश यात्रा गर्ने नेपालीहरूले अब थप कडा कागजात प्रमाणीकरणको सामना गर्नुपर्ने भएको छ। ब्युरोले त्रिभुवन अन्तर्राष्ट्रिय विमानस्थललाई पत्र लेखेको छ।"
-    },
-    {
-      "id": "3c66f5b4457bfbf7e5457cdd4bb4ba5a9460d259b80a93fefaa7974ff54a4889",
-      "created_at": "2026-12-31T21:50:26.761048+00:00",
-      "category": "music",
-      "headline": "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
-      "summary": "The rapper's family members called police to report a home invasion, and police said they subsequently found nearly three pounds of marijuana in the primary bedroom when she wasn't home",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/glorilla-indicted.jpg?crop=0px%2C18px%2C1800px%2C1014px&resize=1600%2C900",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=3c66f5b4457bfbf7e5457cdd4bb4ba5a9460d259b80a93fefaa7974ff54a4889",
-      "source_title": "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T21:50:26.761048+00:00",
-      "headline_ne": "ग्लोरिलामाथि लागूऔषधको गम्भीर अभियोग, चोरीका संदिग्ध खोज्न पुगेका प्रहरीले फेला पारे गाँजा",
-      "summary_ne": "घरमा चोर्न आएको भन्दै र्यापरको परिवारले प्रहरीलाई खबर गरेका थिए। प्रहरीका अनुसार उनी घरमा नभएको बेला मुख्य शयनकक्षबाट करिब तीन पाउन्ड गाँजा बरामद गरिएको छ।"
     }
   ]
 }
