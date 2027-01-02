@@ -1,6 +1,5 @@
 {
   "seen": [
-    "ece9977bb0e8a82ae5b7957f0f1fccf7bbf9a7157969b6cb66cce06662d5d89c",
     "6a6434df1dd7e44a1af522722a15bc64524fb55d704d2a94fc578486823cc2db",
     "15988a42b9f8dcfbe28e6d731eef5a9f0c779ba392ba44821e8f223ad813f70e",
     "f7087916fb9d231aa5f752bae025347e6b148007ea32fa9941bb8a3be8b208d1",
@@ -4999,10 +4998,10 @@
     "8758e5adc9edd506e6595c7f9591af74860e2956bc83dbdb85317c90b3f4e3bf",
     "e0f8b28eb3e20801d8d0843a70c629c6c1a827916b359a56ba570cc1474aba82",
     "2fe746648fa516cdb65a6cbc003aecec70de5786c4b5b403dd54bf102aaf3a88",
-    "e245c3cbddc461f8af42cb4dfad17a47007ef393ddda4ba5fb538acba36e6535"
+    "e245c3cbddc461f8af42cb4dfad17a47007ef393ddda4ba5fb538acba36e6535",
+    "c87b8200b6dcc63446e74836bbf9afd3820d5f329757e3c6b46b3f8b42d0a669"
   ],
   "titles": [
-    "Snowy Chicago",
     "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
     "Bruno Mars’ ‘I Just Might’ Breaks No. 1 Record on Hot R&B Songs Chart",
     "Women Accounted for 12% of Directors Working on 2026’s 250 Top-Grossing Movies, Down 6% From 2022",
@@ -5301,14 +5300,15 @@
     "Department Of Interior Press Office Mocks Members Of Public Who Testified Against Trump’s Plan To Remake Government-Owned D.C. Golf Course",
     "A bad week for Anthropic and privacy",
     "AI doesn't seem to have lifted productivity",
-    "Abraham Vazquez, Corridos Tumbados Singer-Songwriter Signed to Double P Records, Dies at 28"
+    "Abraham Vazquez, Corridos Tumbados Singer-Songwriter Signed to Double P Records, Dies at 28",
+    "Tell HN: Going back to hand coding feels great in 2027"
   ],
   "daily": {
     "2027-01-02": {
       "entertainment": 17,
       "music": 7,
       "nepal": 17,
-      "tech": 4,
+      "tech": 5,
       "gaming": 17,
       "science": 1,
       "business": 1,
@@ -5317,6 +5317,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 169
+    "calls": 170
   }
 }
