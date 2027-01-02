@@ -1,6 +1,5 @@
 {
   "seen": [
-    "12bafb8678142d3f9173a1756e49b8a3574f084c4926792529e1d22d2bb4a329",
     "48154c51e79a0447908bf463d4f8cbe7f8f4589884b145dc3c9c6763ecb48a36",
     "1f5b7f43c64ed51a9bfcb7e04948030dc5b624c04cdbe61658bd60b433e43784",
     "2e642a50a29363fd87e9a728261d101e12a114b78873ab7157ce39e806c8fbd6",
@@ -4999,10 +4998,10 @@
     "045a62c35b5a12ebc40fa38fb0a95a8dfd3aacc6bfd2577888a0dd992b8e7f58",
     "bfef1acc2875e773b821624d9a4dcfea48fa4cbce24dc9c067cc0afdd41ecd32",
     "a0cac5094c3a1fa2015519f31f3046a3541def53d7c8b23b9562194ede23b510",
-    "0c6d6e558d3343fedd5ec9b21ceb682bf667ce37fe02ce09c15445aa01a5f438"
+    "0c6d6e558d3343fedd5ec9b21ceb682bf667ce37fe02ce09c15445aa01a5f438",
+    "9b2b3c3859712c660ae3505ab37e576c39af478fc5e4d0e1af6a688baaabfe31"
   ],
   "titles": [
-    "Arrest warrant issued against Rudra Pandey in ‘fake PhD’ case",
     "‘Friday the 13th’ Franchise Owners Take a Machete to Paramount’s Math in Latest Lawsuit",
     "The surprising truth about how much protein you really need",
     "Queen's Domain, a very big hole, and the brilliant moment that changed everything",
@@ -5301,7 +5300,8 @@
     "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
     "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
     "Nepali Embassy in Kuwait issues safety advisory amid regional tensions",
-    "These are Rich Keeble's favorite Monoco voice lines"
+    "These are Rich Keeble's favorite Monoco voice lines",
+    "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits"
   ],
   "daily": {
     "2027-01-02": {
@@ -5309,12 +5309,12 @@
       "music": 4,
       "nepal": 11,
       "tech": 3,
-      "gaming": 10,
+      "gaming": 11,
       "science": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 109
+    "calls": 110
   }
 }

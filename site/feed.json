@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-02T12:00:39.005349+00:00",
+  "updated": "2027-01-02T12:05:28.482190+00:00",
   "posts": [
+    {
+      "id": "9b2b3c3859712c660ae3505ab37e576c39af478fc5e4d0e1af6a688baaabfe31",
+      "created_at": "2027-01-02T12:05:28.482190+00:00",
+      "category": "gaming",
+      "headline": "PlayStation Plus January 2027 Lineup Features Kena and Ghost of Yōtei Legends",
+      "summary": "PlayStation has announced its first PlayStation Plus Monthly Games for January 2027. The lineup includes Kena: Bridge of Spirits and Ghost of Yōtei Legends.",
+      "source_name": "Eurogamer.net Latest Articles Feed",
+      "source_url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+      "image": "https://assetsio.gnwcdn.com/Ghost-of-Yotei-Legends-trailer-screenshot-showing-an-enemy-with-snakes-coming-from-their-face.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=9b2b3c3859712c660ae3505ab37e576c39af478fc5e4d0e1af6a688baaabfe31",
+      "headline_ne": "प्लेस्टेशन प्लस जनवरी २०२७ का खेलहरूमा केना र घोस्ट अफ योतेई लेजेण्ड्स सामेल",
+      "summary_ne": "प्लेस्टेशनले २०२७ का लागि आफ्ना पहिलो प्लेस्टेशन प्लस मासिक खेलहरू सार्वजनिक गरेको छ। यस सुचीमा केना: ब्रिज अफ स्पिरिट्स र घोस्ट अफ योतेई लेजेण्ड्स समावेश छन्।",
+      "source_title": "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
+      "trend": 3,
+      "hot": true,
+      "hot_since": "2027-01-02T12:05:28.482190+00:00"
+    },
     {
       "id": "0c6d6e558d3343fedd5ec9b21ceb682bf667ce37fe02ce09c15445aa01a5f438",
       "created_at": "2027-01-02T12:00:39.005349+00:00",
@@ -156,10 +173,11 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/MCDFJOR-EC005-MCDPRIM-EC083-MCDHOPE-EC060-1000.jpg",
       "post_url": "https://tech.susantgyawali.com.np/?slug=1fa5f16cde1c57264905c194e6326fa43a7086faa4c05c1f54d7b01706fd27b7",
       "source_title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "जनवरीमा स्ट्रिमिङमा आएका २० उत्कृष्ट चलचित्रहरू: ‘प्राइमटाइम’, ‘फजर्ड’, ‘होप’, ‘बडी’, ‘फ्रेन्कनस्टाइन: द रिबर्न कट’ र अन्य",
-      "summary_ne": "स्ट्रिमिङमा नयाँ वर्षको सुरुवात रोबर्ट प्याटिन्सनको दोहोरो प्रस्तुतिसँगै हुँदैछ। यसभन्दा राम्रो अरू के हुन सक्छ र? ‘टु क्याच अ प्रिडेटर’ का होस्ट क्रिस ह्यान्सेनमा आधारित प्याटिन्सनको बहुचर्चित A24 ड्रामा ‘प्राइमटाइम’ HBO Max मा स्ट्रिम हुनेछ। यो चलचित्र गत शरद ऋतुमा ६५ मिलियन डलर कमाउँदै बक्स अफिसमा हिट भएको थियो..."
+      "summary_ne": "स्ट्रिमिङमा नयाँ वर्षको सुरुवात रोबर्ट प्याटिन्सनको दोहोरो प्रस्तुतिसँगै हुँदैछ। यसभन्दा राम्रो अरू के हुन सक्छ र? ‘टु क्याच अ प्रिडेटर’ का होस्ट क्रिस ह्यान्सेनमा आधारित प्याटिन्सनको बहुचर्चित A24 ड्रामा ‘प्राइमटाइम’ HBO Max मा स्ट्रिम हुनेछ। यो चलचित्र गत शरद ऋतुमा ६५ मिलियन डलर कमाउँदै बक्स अफिसमा हिट भएको थियो...",
+      "hot_since": "2027-01-02T12:05:19.542095+00:00"
     },
     {
       "id": "0d64f14a921c750763a3dad7cdef40fb3726f73064680edc1b394767374f74ac",
@@ -2439,23 +2457,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-31T20:40:26.565905+00:00"
-    },
-    {
-      "id": "f7c4c819bb9b836c9199cb79954bc1219ff89cd62caadff7a749b3a42dabf477",
-      "created_at": "2026-12-31T20:05:26.534898+00:00",
-      "category": "tech",
-      "headline": "Every new House Democrat received campaign money from Anthropic affiliates",
-      "summary": "Data shows that every newly elected Democrat in the U.S. House of Representatives has received campaign contributions from individuals associated with AI company Anthropic. The findings highlight the growing political financial network surrounding artificial intelligence companies.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-      "image": "https://opengraph.githubassets.com/fd31080f480f4517e88756d51b34ee50692d4a7fb04e7d7a6f622ff6e44abad1/kevinnbass/anthropic-political-money-and-network",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=f7c4c819bb9b836c9199cb79954bc1219ff89cd62caadff7a749b3a42dabf477",
-      "headline_ne": "हाउसका प्रत्येक नयाँ डेमोक्रेटले एन्थ्रोपिकका व्यक्तिहरूबाट चुनावी चन्दा पाएका छन्",
-      "summary_ne": "डाटाले देखाएको अनुसार अमेरिकी प्रतिनिधि सभाका प्रत्येक नव निर्वाचित डेमोक्रेटले एआई कम्पनी एन्थ्रोपिकसँग आबद्ध व्यक्तिहरूबाट चुनावी आर्थिक सहयोग प्राप्त गरेका छन्। यी तथ्याङ्कले कृत्रिम बौद्धिकता कम्पनीहरूसँग जोडिएको बढ्दो राजनीतिक वित्तीय सञ्जाललाई प्रकाश पार्छ।",
-      "source_title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T20:05:26.534898+00:00"
     }
   ]
 }
