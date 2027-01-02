@@ -1,6 +1,50 @@
 {
-  "updated": "2027-01-02T05:05:37.375267+00:00",
+  "updated": "2027-01-02T06:15:30.158389+00:00",
   "posts": [
+    {
+      "id": "3d9b135162dbe84d8e909b5139b0a1b7bf26f96d70da498b50c26ee58238fb67",
+      "created_at": "2027-01-02T06:15:30.158389+00:00",
+      "category": "gaming",
+      "headline": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+      "summary": "Ryan Gosling and Harrison Ford’s Blade Runner 2049 struggled in theaters but found a second life on streaming. Now, Denis Villeneuve’s sci-fi epic is",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/blade-runner-2049-ryan-gosling.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=3d9b135162dbe84d8e909b5139b0a1b7bf26f96d70da498b50c26ee58238fb67",
+      "source_title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "36f683a0e39a36942d3e414ac403542cf4c64e85883673c4e9c629af036e696d",
+      "created_at": "2027-01-02T06:15:30.155302+00:00",
+      "category": "entertainment",
+      "headline": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "summary": "The opener of the latest series has attracted positive reviews from critics.",
+      "source_name": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/74773660-0665-11f2-857b-116d6e26972c.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=36f683a0e39a36942d3e414ac403542cf4c64e85883673c4e9c629af036e696d",
+      "source_title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "trend": 0,
+      "hot": false
+    },
+    {
+      "id": "b6920d433d5d3f0cf6425db6b3eb7cad636433a54b87808171896938124eabfe",
+      "created_at": "2027-01-02T06:15:30.149173+00:00",
+      "category": "nepal",
+      "headline": "Manang District Prison Launches Skill Training for Inmates",
+      "summary": "The District Prison in Manang has initiated reform efforts by providing skill-based training to its inmates. The program aims to help inmates engage in creative works and earn an income.",
+      "source_name": "The Rising Nepal",
+      "source_url": "https://risingnepaldaily.com/news/90534",
+      "image": "https://risingnepaldaily.com/storage/media/114452/istockphoto-2239139169-612x612.jpg",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=b6920d433d5d3f0cf6425db6b3eb7cad636433a54b87808171896938124eabfe",
+      "headline_ne": "मनाङ कारागारमा कैदीहरूलाई सीपमूलक तालिम दिन सुरु",
+      "summary_ne": "मनाङ जिल्ला कारागारले कैदीहरूलाई सीपमूलक तालिम प्रदान गरेर सुधारको पहल सुरु गरेको छ। यस कार्यक्रमको उद्देश्य कैदीहरूलाई सिर्जनात्मक कार्यमा संलग्न गराउनु र आम्दानी गर्न सक्षम बनाउनु हो।",
+      "source_title": "Skilling inmates for creative works and earning in Manang",
+      "trend": 2,
+      "hot": false
+    },
     {
       "id": "33d23e83c2d8d6a5aa4d86190cba9b9257c1dc8a4bc8571b9e9b6facba07b565",
       "created_at": "2027-01-02T05:05:37.375267+00:00",
@@ -2416,54 +2460,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2027-01-01T11:55:18.226203+00:00"
-    },
-    {
-      "id": "6befe49fc7bcd35616f1765e53c9f84555e65046357984c40be30f7042f2a98f",
-      "created_at": "2026-12-31T17:05:28.869604+00:00",
-      "category": "music",
-      "headline": "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
-      "summary": "\"Thank you for a crazy fucking year,\" the breakout pop star tells her fans",
-      "source_name": "Music News",
-      "source_url": "https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/",
-      "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/ADELA-by-Elizabeth-Miranda.jpg?w=1600&h=900&crop=1",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=6befe49fc7bcd35616f1765e53c9f84555e65046357984c40be30f7042f2a98f",
-      "source_title": "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "अडेलाले 'न्यास्टी डर्टी ग्रस' भिडियोमार्फत बियोन्सेप्रति श्रद्धाञ्जली अर्पण गरिन्",
-      "summary_ne": "ब्रेकआउट पप स्टारले आफ्ना प्रशंसकहरूलाई भनिन्, \"एक पागल वर्षको लागि धन्यवाद।\""
-    },
-    {
-      "id": "4cdd196d622f92f09a499ff1b780a634c5b1bddf37575904d577b284bd027893",
-      "created_at": "2026-12-31T17:05:28.752679+00:00",
-      "category": "entertainment",
-      "headline": "‘Pendulum’ Examines the Darkness Inside a Hippie Cult. Director Mark Heyman Grew Up Watching His Parents Live It",
-      "summary": "In the new movie “Pendulum,” in theaters now via Vertical, Joseph Gordon-Levitt and Phoebe Dynevor play a couple looking for spiritual answers following a miscarriage, so they spend a weekend at a hippie commune where they are presented with some sinister ideas about…",
-      "source_name": "Variety",
-      "source_url": "https://variety.com/2026/film/features/pendulum-director-grew-up-hippie-cult-1236986570/",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDPEND_EC007.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=4cdd196d622f92f09a499ff1b780a634c5b1bddf37575904d577b284bd027893",
-      "source_title": "‘Pendulum’ Examines the Darkness Inside a Hippie Cult. Director Mark Heyman Grew Up Watching His Parents Live It",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "‘पेन्डुलम’ ले एक हिप्पी cult भित्रको अन्धकार पक्ष उजागर गर्छ: निर्देशक मार्क हेम्यानले आफ्ना आमाबुवाको यस्तै जीवन देखेर हुर्किए",
-      "summary_ne": "भर्टिकलमार्फत हाल हलहरूमा प्रदर्शन भइरहेको नयाँ चलचित्र ‘पेन्डुलम’ मा जोसेफ गोर्डन-लेभिट र फोएबे डाइनेभोरले गर्भपतन (मिसक्यारेज) पछि आध्यात्मिक शान्तिको खोजी गरिरहेका एक दम्पतीको भूमिका निभाएका छन्, जसले एउटा हिप्पी समुदायमा सप्ताहन्त बिताउँछन् जहाँ उनीहरूलाई केही भयानक विचारहरूसँग सामना गराइन्छ।"
-    },
-    {
-      "id": "283339ec4cf5fb5342cefd7e465c6f6373d5035b7228df8af627876d1923ac04",
-      "created_at": "2026-12-31T17:05:28.750865+00:00",
-      "category": "gaming",
-      "headline": "Zack Zwiezen’s Top 10 Games Of 2026",
-      "summary": "This is the first year in a bit that made me want to break my own rules and pick 20 games",
-      "source_name": "Kotaku",
-      "source_url": "https://kotaku.com/zack-zwiezens-top-10-games-of-2026-2001014869",
-      "image": "https://kotaku.com/app/uploads/2026/12/Top-art-ZZ-top-10-1280x720.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=283339ec4cf5fb5342cefd7e465c6f6373d5035b7228df8af627876d1923ac04",
-      "source_title": "Zack Zwiezen’s Top 10 Games Of 2026",
-      "trend": 0,
-      "hot": false,
-      "headline_ne": "ज्याक ज्वाएजेनका २०२६ का शीर्ष १० खेलहरू",
-      "summary_ne": "यो केही वर्षयताको पहिलो वर्ष हो जसले मलाई आफ्नै नियमहरू तोडेर २० वटा खेलहरू छनौट गर्न बाध्य बनायो।"
     }
   ]
 }
