@@ -1,6 +1,5 @@
 {
   "seen": [
-    "7a91a9d566c3bfd906cc32f711857384685c47613b5890ea25740c88711a7121",
     "149bbdf5e0296842470c5cd803c29a48546f5e16858abf5f53787b45fd9b5d9d",
     "7b53a8906ef9b2c0bbe9dd9d2de675fcf6fcfa7d40c5d2b0418f5abcd8bef9ee",
     "94988bb7321cba16611884f067580ee6e3f81371ec6a9cfdf6388d0923ace522",
@@ -4999,10 +4998,10 @@
     "7639614264da372abcd1764b5b4dbb5c2c9c6b571e263c5377f9a15f58b2d108",
     "74bc75156353bdd4f07b59ae7dedf0509bf99f8ecec739e0a71ca5cd747b2210",
     "e12e668664ec8a6923e4a1c87da6f0f063d3cacce3d4eac8b5f2522bc88acf25",
-    "da55dba3092c627c6d23b1231f1b8be866143872f2920eabf5207ce4fd26512e"
+    "da55dba3092c627c6d23b1231f1b8be866143872f2920eabf5207ce4fd26512e",
+    "0e36a018a7a9aecaa657cd605e94736cf19cc6e1da03d54dc32f15fabcb57cea"
   ],
   "titles": [
-    "Twitch Racing Game Plummets To Just 11-Percent Positive Rating On Steam After Embracing AI: ‘I Won’t Abandon Tools That Help Our Team’",
     "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
     "Second National Mushroom Day being observed across Nepal today",
     "Disney Teases New Carousel of Progress Voiced By Bryan Cranston",
@@ -5301,17 +5300,19 @@
     "Rights commission urges government to address 258-day protest",
     "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73",
     "Dave Chappelle “Very Hopeful” for a Chappelle’s Show Revival with Eddie Murphy",
-    "Court remands Inam Sapkota, sets bail for two others"
+    "Court remands Inam Sapkota, sets bail for two others",
+    "Ask HN: What tools are you using to avoid AI lock in?"
   ],
   "daily": {
     "2027-01-02": {
       "entertainment": 2,
       "music": 2,
-      "nepal": 2
+      "nepal": 2,
+      "tech": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 17
+    "calls": 18
   }
 }
