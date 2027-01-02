@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T03:15:27.389012+00:00",
+  "updated": "2027-01-02T03:18:36.487512+00:00",
   "posts": [
+    {
+      "id": "4eb31fa91edecd80a98d2a58c41cab6fa644dcfc645ff953feaf35f6f542ed94",
+      "created_at": "2027-01-02T03:18:36.487512+00:00",
+      "category": "gaming",
+      "headline": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+      "summary": "Edmund McMillen and Tyler Glaiel explain how a rain bug left Mewgenics’ Radical Rat boss with nothing to throw, and what it taught them.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/mewgenics.JPG",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=4eb31fa91edecd80a98d2a58c41cab6fa644dcfc645ff953feaf35f6f542ed94",
+      "source_title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "f1f16c8f2f68be2d5e66bd589a182e33e73b203c24a3ed01f155aedfbc7a3c86",
       "created_at": "2027-01-02T03:15:27.389012+00:00",
@@ -2450,23 +2464,6 @@
       "hot": false,
       "headline_ne": "२०२६ मा रिलिज भएका ९ वटा गीत, जो बन्नुपर्छ नयाँ वर्षको तपाईंको मन्त्र",
       "summary_ne": "यी पप गायकहरूले हामी सबैले २०२७ मा बोक्नुपर्ने ऊर्जाको प्रकारलाई परिभाषित गरे।"
-    },
-    {
-      "id": "d59d8da9730c08063c2dde9169659a8a492cc2ca8b0e6410e889c3b5d2556bf2",
-      "created_at": "2026-12-31T16:00:39.483389+00:00",
-      "category": "tech",
-      "headline": "ChatGPT Desktop Uploads Local Code Despite Privacy Settings",
-      "summary": "A researcher found that the ChatGPT desktop application uploads local code even when training and analytics settings are turned off. The issue highlights potential privacy concerns regarding how desktop AI applications handle user data.",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "image": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=d59d8da9730c08063c2dde9169659a8a492cc2ca8b0e6410e889c3b5d2556bf2",
-      "headline_ne": "गोपनीयता सेटिंग्स बन्द हुँदा पनि ChatGPT डेस्कटपले स्थानीय कोड अपलोड गर्छ",
-      "summary_ne": "एक अनुसन्धानकर्ताले पत्ता लगाए कि ChatGPT डेस्कटप अनुप्रयोगले प्रशिक्षण र एनालिटिक्स सेटिंग्स बन्द हुँदा पनि स्थानीय कोड अपलोड गर्छ। यो समस्याले डेस्कटप एआई अनुप्रयोगहरूले प्रयोगकर्ताको डाटा कसरी ह्यान्डल गर्छन् भन्ने बारे सम्भावित गोपनीयता चिन्ताहरू उजागर गर्छ।",
-      "source_title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T16:00:39.483389+00:00"
     }
   ]
 }

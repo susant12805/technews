@@ -1,6 +1,5 @@
 {
   "seen": [
-    "448c1ad557ea839cd7714c71cf312df143203861f29068d77393b3852857e0b0",
     "de8d5e3ec9df62c7cd326c56af539641e602bb543364bf9d89afe5b353c08fb8",
     "c6c53c1c3a53e0af7f0b40544cb3635060587f6b70a804727d333444c97f32ce",
     "7dc23541b0b6a13801bbeafd3da2d7bf0e5a16065478dc45aa35cba4ae83fe7d",
@@ -4999,10 +4998,10 @@
     "99877ede46d0413c39ba192c804a20a3df71aa483882ca9c8cbd24d1ae0b6555",
     "76965156013fdfb5f9b217b475c4f38b2e175e53d4aefa0c92ef6afba42324ec",
     "10c0b428126cab0b4541ec0eaffa42bd3ae20e7dff09129f91cb230602893f97",
-    "f1f16c8f2f68be2d5e66bd589a182e33e73b203c24a3ed01f155aedfbc7a3c86"
+    "f1f16c8f2f68be2d5e66bd589a182e33e73b203c24a3ed01f155aedfbc7a3c86",
+    "4eb31fa91edecd80a98d2a58c41cab6fa644dcfc645ff953feaf35f6f542ed94"
   ],
   "titles": [
-    "Dhulikhel–Khawa road section reopens from today",
     "Meta AI Boss Says People Are ‘Retards,’ Worries Tech Giants Will Hollow Out Entirety Of Human Society ‘Like Slurping A Bone Marrow’",
     "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
     "AI super-hackers will make masses of small attacks possible in 2027",
@@ -5301,7 +5300,8 @@
     "Asian waterbird census begins across Nepal’s wetlands",
     "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
     "Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon",
-    "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise"
+    "Zelda: Breath of the Wild Officially Saved Nintendo's Franchise",
+    "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics"
   ],
   "daily": {
     "2027-01-02": {
@@ -5309,7 +5309,7 @@
       "music": 4,
       "nepal": 4,
       "tech": 1,
-      "gaming": 3
+      "gaming": 4
     }
   },
   "llm": {
