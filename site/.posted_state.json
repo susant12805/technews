@@ -1,6 +1,5 @@
 {
   "seen": [
-    "fc7346e1d133e05a00a138df7437429c8dd7746f1e1352f15f11ddbd71a26c35",
     "0f0c6d1bf81ab52b85ec99fb84691ee6618bec52adf8cdfbf511eb71a5dfade3",
     "1add9b4566dc3b5017c606214a8b2487646820f3c3369084e8d4239da5968ab2",
     "a9bb80f03bcf56140926f2f4871a39462e6feec8e15d581bfd0cdfe3811a5dd7",
@@ -4999,7 +4998,8 @@
     "f2108cedd7956b8870c86765d869f98e4c518b782d7bf5697297c35994d4898a",
     "c30db6b72fb493c1b6a25c81deeb52d6169a135c26f5941dbfba48e06511d416",
     "2cc59a98b54753b4457475c5c2db750f239011f48c0e7bbc440684840f821900",
-    "2dd9397bdf6ec00613020be1fffdc4c30f1a07e9b57590fda5e78e8548855c22"
+    "2dd9397bdf6ec00613020be1fffdc4c30f1a07e9b57590fda5e78e8548855c22",
+    "70e0f2a0773f4d180ff34d934a8b955d6b8af08cc70a11090f17f1319f8a9f35"
   ],
   "titles": [
     "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
@@ -5312,6 +5312,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 8
+    "calls": 10
   }
 }
