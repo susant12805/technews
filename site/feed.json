@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T18:30:32.010094+00:00",
+  "updated": "2027-01-02T18:45:33.382138+00:00",
   "posts": [
+    {
+      "id": "e0f8b28eb3e20801d8d0843a70c629c6c1a827916b359a56ba570cc1474aba82",
+      "created_at": "2027-01-02T18:45:33.382138+00:00",
+      "category": "music",
+      "headline": "Corridos Tumbados Singer-Songwriter Abraham Vazquez Dies at 28",
+      "summary": "Abraham Vazquez, a singer-songwriter signed to Double P Records, has died at the age of 28. Fellow musicians Peso Pluma and Natanael Cano expressed their condolences for their colleague and friend.",
+      "source_name": "Billboard",
+      "source_url": "https://www.billboard.com/music/latin/abraham-vazquez-death-corridos-tumbados-singer-dies-1236415985/",
+      "image": "https://www.billboard.com/feed/",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=e0f8b28eb3e20801d8d0843a70c629c6c1a827916b359a56ba570cc1474aba82",
+      "source_title": "Abraham Vazquez, Corridos Tumbados Singer-Songwriter Signed to Double P Records, Dies at 28",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "8758e5adc9edd506e6595c7f9591af74860e2956bc83dbdb85317c90b3f4e3bf",
       "created_at": "2027-01-02T18:30:32.010094+00:00",
@@ -2443,22 +2457,6 @@
       "hot": false,
       "headline_ne": "लेनी विल्सनले नयाँ वर्षको इवको प्रस्तुतिअघि नयाँ एल्बम 'गोल्डेन वेस्ट' र एकल गीत 'राइड अल नाइट' घोषणा गरिन्",
       "summary_ne": "'राइड अल नाइट' अहिले रिलिज भएको छ।"
-    },
-    {
-      "id": "0e14720e775f210b8543afde72789142db39656db42a5ea67bd9c5957797b84e",
-      "created_at": "2027-01-01T02:40:26.983380+00:00",
-      "category": "nepal",
-      "headline": "42 landless squatters to receive land ownership certificates by mid-January",
-      "summary": "BANEPA: Forty-two landless squatter families in Torikhoriya, Ward No. 2 of Panauti Municipality, Kavrepalanchok, are set to receive land ownership certificates by mid-January as part of the first phase of a land registration initiative. A meeting of the district committee…",
-      "source_name": "Khabarhub",
-      "source_url": "https://english.khabarhub.com/2027/01/581743/",
-      "image": "https://english.khabarhub.com/wp-content/uploads/2025/05/Land-ownership-certificate-400x220.jpg",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=0e14720e775f210b8543afde72789142db39656db42a5ea67bd9c5957797b84e",
-      "source_title": "42 landless squatters to receive land ownership certificates by mid-January",
-      "trend": 2,
-      "hot": false,
-      "headline_ne": "माघको मध्यसम्ममा ४२ भूमिहीन सुकुम्बासीलाई जग्गा धनीपुर्जा वितरण गरिने",
-      "summary_ne": "बनेपा: जग्गा दर्ता अभियानको पहिलो चरणअन्तर्गत काभ्रेपलाञ्चोकको पनौती नगरपालिका वडा नं. २ तोरीखोरियाका ४२ भूमिहीन सुकुम्बासी परिवारले आगामी माघको मध्यसम्ममा जग्गा धनीपुर्जा प्राप्त गर्ने भएका छन्। जिल्ला समितिको बैठकले…"
     }
   ]
 }
