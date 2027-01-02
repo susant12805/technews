@@ -1,8 +1,5 @@
 {
   "seen": [
-    "3e08b99d92342adbd139a75f433e324ce73c1a7334b4429a8ce6566465f52cee",
-    "2f61ad2784094ce5e02b36d3c28e09fd79b6d20d13a2d994b7514e2219acdd25",
-    "0f864c9067380a3135eb96bb07c624c9a29f134cffe2a5005711952130a3b9d6",
     "84b6ff45a472674b37a82b1ee0b99d5c031a65135fc10abc738b9cf81f0a4961",
     "3262e62d53b42c67d643c9eb5dd65903abd46f5b4ce8f161e5f1e4e66a53a24f",
     "92367cd45d189f12fdaab0b67c71d5ff67ac25b23cbc3ed7292292b0f1b859ef",
@@ -4999,10 +4996,12 @@
     "359ba3f2152ce96e7b0bafd78c16200d245d495371f24856f3422aed4c6521f6",
     "b8c3a767aaeea58386ef35f5aa2b8ff03cf20678c7531418fbbbc36448240fcd",
     "c538a44db065b762647bb65967c15a9609df116ef795ee68ab2ffdf91a4e4e40",
-    "8bbec7572f8305a143904bff5bfa20f681ff427677630e09eeafcb5619a470e7"
+    "8bbec7572f8305a143904bff5bfa20f681ff427677630e09eeafcb5619a470e7",
+    "3c9e8c83de1eb35b01a7169e1cfb6bbdeb2b798248ecad4dc98a1f359da41f9d",
+    "f54d9626dd3dc6fecb83b76cc7744895d17cfcf1e3529128bf94e6d34fd666a0",
+    "b8d4d7499965beecbfe12c20b13304ce177847725de7ae1d6d894c16ca971cb6"
   ],
   "titles": [
-    "Nepali tiles receive Indian quality certification, opening export opportunities",
     "The Dumbest Video Game Discourses of 2026",
     "Paul Mescal, John Malkovich, Lesley Manville, Rosalind Eleazar, Hannah Waddingham & Lashana Lynch Among Stars Set To Hit The West End In 2027",
     "Beating Neural Nets with Code",
@@ -5301,11 +5300,12 @@
     "Xbox CEO Says AI Will Make Gaming ‘Much Bigger’ But ‘Change Will Be Hard’",
     "Predicting Hollywood in 2027",
     "Gracie Abrams and Paul Mescal Are Engaged",
-    "Box Office: ‘Avengers: Doomsday’ Holds at No. 1 With $21 Million, ‘Jumanji 3’ Follows With $12.3 Million on New Year’s Day"
+    "Box Office: ‘Avengers: Doomsday’ Holds at No. 1 With $21 Million, ‘Jumanji 3’ Follows With $12.3 Million on New Year’s Day",
+    "2027 Kicks Off With $161M+ First Weekend, Best New Year’s Frame Since 2018 – Box Office"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 12,
+      "entertainment": 13,
       "music": 5,
       "nepal": 15,
       "tech": 3,
@@ -5316,6 +5316,6 @@
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 147
+    "calls": 148
   }
 }
