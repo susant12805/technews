@@ -1,7 +1,5 @@
 {
   "seen": [
-    "3578ca333cababad92c1d9230c9e3892f9262a4a8d9f82aa36898e44e4533d4f",
-    "128c32fd0736da45e533404d39a304391ec7b86adc7e93132c57506d9569d8bf",
     "b0014466b5f3b0e896b9649c94463d34c98eab803f547395de883d9b50adf54c",
     "69e607428302efaab26e231dd9ecb9e50e37c9cbe5ebee119a03f5193e3d8a50",
     "55917a8366b7c73e5eeb830c9094461567da6603f5bc79f43e2c3b4a73880ecd",
@@ -4999,10 +4997,11 @@
     "5659e0840b0cac512a90f64743d0d1236eff6220ed1fb9e9f95d10000a6842cf",
     "48c651256a39aa02332e5237d0a08811b36aa224275eba8668e59ab8ff99efb2",
     "52e3d628c155ba10269af3b776acb1d0371725785d92e9d1e38be1d70add567c",
-    "09a88adca8b1146f14af8de9acab15c66fae36c4f110e5376b0720463cb3641b"
+    "09a88adca8b1146f14af8de9acab15c66fae36c4f110e5376b0720463cb3641b",
+    "a3ccb9c172acd83168d918fa8dfb991025c3c2e248dc33745b794ed94debbba0",
+    "c1c55011907f209943d3e1d53edc0ef4241959950621d042e6b288a9361a6296"
   ],
   "titles": [
-    "'Giant of Northern Soul' Russ Winstanley dies",
     "Snowfall blocks Mid-Hill Highway along Baglung–Rukum section",
     "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
     "7 Greatest Werewolf Horror Movies of All Time",
@@ -5301,7 +5300,8 @@
     "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
     "2026 in LLMs: The year of tools in a loop",
     "Patan Museum ranks among World’s Top 100 Art Museums",
-    "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record"
+    "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+    "Biodegradable sunscreen achieves SPF of 76 and stays on skin for days"
   ],
   "daily": {
     "2027-01-02": {
@@ -5309,11 +5309,12 @@
       "music": 4,
       "nepal": 9,
       "tech": 3,
-      "gaming": 8
+      "gaming": 8,
+      "science": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 83
+    "calls": 84
   }
 }
