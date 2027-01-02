@@ -1,7 +1,5 @@
 {
   "seen": [
-    "2b45558ea86d13bcc1008c88bfa20a1bd93b5a2eed7e699542de6e91bddd071a",
-    "067a627bc39ab45289b7fa7bd76f3d1c03a7fec7d08a75eaa355b40a359e3dcc",
     "3578ca333cababad92c1d9230c9e3892f9262a4a8d9f82aa36898e44e4533d4f",
     "128c32fd0736da45e533404d39a304391ec7b86adc7e93132c57506d9569d8bf",
     "b0014466b5f3b0e896b9649c94463d34c98eab803f547395de883d9b50adf54c",
@@ -4999,11 +4997,11 @@
     "0d64f14a921c750763a3dad7cdef40fb3726f73064680edc1b394767374f74ac",
     "1fa5f16cde1c57264905c194e6326fa43a7086faa4c05c1f54d7b01706fd27b7",
     "5659e0840b0cac512a90f64743d0d1236eff6220ed1fb9e9f95d10000a6842cf",
-    "48c651256a39aa02332e5237d0a08811b36aa224275eba8668e59ab8ff99efb2"
+    "48c651256a39aa02332e5237d0a08811b36aa224275eba8668e59ab8ff99efb2",
+    "52e3d628c155ba10269af3b776acb1d0371725785d92e9d1e38be1d70add567c",
+    "09a88adca8b1146f14af8de9acab15c66fae36c4f110e5376b0720463cb3641b"
   ],
   "titles": [
-    "Indian Ambassador Dalela calls on Chief Election Commissioner Karki",
-    "5 Hilariously Dark ‘Far Side’ Comics Starring Polar Bears",
     "'Giant of Northern Soul' Russ Winstanley dies",
     "Snowfall blocks Mid-Hill Highway along Baglung–Rukum section",
     "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
@@ -5301,19 +5299,21 @@
     "Triyuga Municipality rescues 17 street people",
     "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
     "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
-    "2026 in LLMs: The year of tools in a loop"
+    "2026 in LLMs: The year of tools in a loop",
+    "Patan Museum ranks among World’s Top 100 Art Museums",
+    "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record"
   ],
   "daily": {
     "2027-01-02": {
-      "entertainment": 8,
+      "entertainment": 9,
       "music": 4,
-      "nepal": 8,
+      "nepal": 9,
       "tech": 3,
       "gaming": 8
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 80
+    "calls": 81
   }
 }
