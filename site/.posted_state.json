@@ -1,7 +1,5 @@
 {
   "seen": [
-    "dcd2d0b5964571e14ddcdbb08a73c85896b835a1e7e517874942926ae2ff5003",
-    "0305059be31bb3f6c6bfcc1b4590cec3a9bb8b8d1aed4a0b6451a2d76269c5ae",
     "12bafb8678142d3f9173a1756e49b8a3574f084c4926792529e1d22d2bb4a329",
     "48154c51e79a0447908bf463d4f8cbe7f8f4589884b145dc3c9c6763ecb48a36",
     "1f5b7f43c64ed51a9bfcb7e04948030dc5b624c04cdbe61658bd60b433e43784",
@@ -4999,10 +4997,11 @@
     "825d11c08f5761ba6dcdf5b340b458556c950a51ca09b1affed1bfb0ecbfd822",
     "43d9f1526825942ea403ce6366c7d9180e47d30f54baf34b27aac23aee610fab",
     "045a62c35b5a12ebc40fa38fb0a95a8dfd3aacc6bfd2577888a0dd992b8e7f58",
-    "bfef1acc2875e773b821624d9a4dcfea48fa4cbce24dc9c067cc0afdd41ecd32"
+    "bfef1acc2875e773b821624d9a4dcfea48fa4cbce24dc9c067cc0afdd41ecd32",
+    "a0cac5094c3a1fa2015519f31f3046a3541def53d7c8b23b9562194ede23b510",
+    "0c6d6e558d3343fedd5ec9b21ceb682bf667ce37fe02ce09c15445aa01a5f438"
   ],
   "titles": [
-    "The year AI hacked it all",
     "Arrest warrant issued against Rudra Pandey in ‘fake PhD’ case",
     "‘Friday the 13th’ Franchise Owners Take a Machete to Paramount’s Math in Latest Lawsuit",
     "The surprising truth about how much protein you really need",
@@ -5301,7 +5300,8 @@
     "Farmers to receive 50 percent subsidy for agricultural ambulance",
     "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
     "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
-    "Nepali Embassy in Kuwait issues safety advisory amid regional tensions"
+    "Nepali Embassy in Kuwait issues safety advisory amid regional tensions",
+    "These are Rich Keeble's favorite Monoco voice lines"
   ],
   "daily": {
     "2027-01-02": {
@@ -5309,12 +5309,12 @@
       "music": 4,
       "nepal": 11,
       "tech": 3,
-      "gaming": 9,
+      "gaming": 10,
       "science": 1
     }
   },
   "llm": {
     "date": "2027-01-02",
-    "calls": 108
+    "calls": 109
   }
 }

@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-02T11:05:26.453815+00:00",
+  "updated": "2027-01-02T12:00:39.005349+00:00",
   "posts": [
+    {
+      "id": "0c6d6e558d3343fedd5ec9b21ceb682bf667ce37fe02ce09c15445aa01a5f438",
+      "created_at": "2027-01-02T12:00:39.005349+00:00",
+      "category": "gaming",
+      "headline": "These are Rich Keeble's favorite Monoco voice lines",
+      "summary": "Read the full story at Polygon.com.",
+      "source_name": "Polygon.com",
+      "source_url": "https://www.polygon.com/video/monoco-expedition-33-rich-keeble-favorite-lines/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/monoco-va-s-top-voice-lines-25492b2ef9a259f0f3f0bd96991bcfea.png",
+      "post_url": "https://tech.susantgyawali.com.np/?slug=0c6d6e558d3343fedd5ec9b21ceb682bf667ce37fe02ce09c15445aa01a5f438",
+      "source_title": "These are Rich Keeble's favorite Monoco voice lines",
+      "trend": 0,
+      "hot": false
+    },
     {
       "id": "045a62c35b5a12ebc40fa38fb0a95a8dfd3aacc6bfd2577888a0dd992b8e7f58",
       "created_at": "2027-01-02T11:05:26.453815+00:00",
@@ -2442,23 +2456,6 @@
       "trend": 3,
       "hot": true,
       "hot_since": "2026-12-31T20:05:26.534898+00:00"
-    },
-    {
-      "id": "ee6c3cb13cdbab53b979f7a69e521e032268bc52966eb20df795e31707ea952f",
-      "created_at": "2026-12-31T19:45:30.317728+00:00",
-      "category": "tech",
-      "headline": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "summary": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ https://news.ycombinator.com/item?id=51133791",
-      "source_name": "Hacker News: Front Page",
-      "source_url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
-      "post_url": "https://tech.susantgyawali.com.np/?slug=ee6c3cb13cdbab53b979f7a69e521e032268bc52966eb20df795e31707ea952f",
-      "source_title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "trend": 3,
-      "hot": true,
-      "hot_since": "2026-12-31T19:45:30.317728+00:00",
-      "headline_ne": "ओपनएआईले एन्थ्रोपिकले आफ्नो सम्पूर्ण इतिहासमा गुमाएको भन्दा बढी रकम ३ महिनामै गुमायो",
-      "summary_ne": "ओपनएआईले आफ्नो इतिहासमा अहिलेसम्मकै ठूलो घाटा व्यहोरेको छ। कम्पनीले मात्र ३ महिनाको अवधिमा एन्थ्रोपिकले आफ्नो स्थापनादेखि हालसम्म गुमाएको कुल रकमभन्दा बढी घाटा बेहोरेको बताइएको छ।"
     }
   ]
 }
