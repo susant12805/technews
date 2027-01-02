@@ -13,7 +13,9 @@
       "post_url": "https://tech.susantgyawali.com.np/?slug=a8bcdd0b12ace38ffe1dc8a8fd4d06004435917a16a54d50d9c62f47487b0525",
       "source_title": "NC President Thapa calls for party unity, urges leaders to put collective interests first",
       "trend": 0,
-      "hot": false
+      "hot": false,
+      "headline_ne": "कांग्रेस सभापति थापाद्वारा पार्टी एकतामा जोड, सामूहिक हितलाई पहिलो प्राथमिकता दिन नेताहरूलाई आग्रह",
+      "summary_ne": "बुटवलः नेपाली कांग्रेसका सभापति गगनकुमार थापाले देशका मुख्य चुनौतीहरूको पहिचान गरी तिनको समाधानका लागि प्रभावकारी रणनीति बनाउनुपर्नेमा जोड दिनुभएको छ। समसामयिक समस्याहरू समाधान गर्न असफल भएमा देश गम्भीर संकटमा फस्न सक्ने चेतावनी उहाँले दिनुभएको छ।"
     },
     {
       "id": "bd94f9bb9b4322d0d51c7e2619aaf735f16368831441758331c794cb0859dbdf",
@@ -104,10 +106,11 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2304538389.jpg?w=1024",
       "post_url": "https://tech.susantgyawali.com.np/?slug=4b74ee7f346335ee4288da892b7266fb028e8a959ecc11373206bcc6bff1644c",
       "source_title": "A bad week for Anthropic and privacy",
-      "trend": 0,
-      "hot": false,
+      "trend": 3,
+      "hot": true,
       "headline_ne": "एन्थ्रोपिक र गोपनीयताका लागि एक नराम्रो साता",
-      "summary_ne": "पूरा समाचार AI News & Artificial Intelligence | TechCrunch मा पढ्नुहोस्।"
+      "summary_ne": "पूरा समाचार AI News & Artificial Intelligence | TechCrunch मा पढ्नुहोस्।",
+      "hot_since": "2027-01-02T19:35:34.706569+00:00"
     },
     {
       "id": "ae5f52dcb94e3244d2c3ae2ffd41dfa6cdc123bd46f67987c6306555509d9c10",
